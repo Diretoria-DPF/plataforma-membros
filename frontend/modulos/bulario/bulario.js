@@ -1,0 +1,358 @@
+/*
+ * Plataforma de Membros LAIFT
+ * © 2026 Daniel Pires Francisco. Todos os direitos reservados.
+ * Licença proprietária: ver LICENSE na raiz do repositório.
+ */
+// Tela do Bulário: biblioteca das fichas (busca e filtros por classe, parte do corpo e condição, "como funciona") e a
+// ficha detalhada (para que serve, como usar, cuidados, guardar, descartar; linguagem simples ou técnica; termos
+// explicáveis; embalagem ilustrada fictícia e analogias). Regras em bulario-core.js. Nada é gravado nem enviado.
+// Só DOM seguro (createElement e textContent).
+(function (root) {
+  'use strict';
+
+  var doc = root.document;
+  var B = root.LaiftBulario;
+  var M = root.LaiftModulo;
+  if (!B || !M) return;
+  var el = M.el, svg = M.svg;
+  var app = doc.getElementById('lm-app');
+
+  var filtros = { busca: '', classe: '', sistema: '', condicao: '' };
+  var nivel = 'simples';
+  var rolagemLista = 0;
+  var fichaAtual = null;
+
+  // ------------------------------------------------------------ biblioteca
+  function seletor(chave, lista, rotuloTodos, aoMudar) {
+    var s = el('select');
+    s.appendChild(M.opcao('', rotuloTodos));
+    lista.forEach(function (o) { s.appendChild(M.opcao(o.id, o.nome + ' (' + o.total + ')')); });
+    s.value = filtros[chave];
+    s.addEventListener('change', function () { filtros[chave] = s.value; aoMudar(); });
+    return s;
+  }
+
+  function cartao(i) {
+    var li = el('li', 'bu-item');
+    var topo = el('div', 'bu-item-topo');
+    topo.appendChild(el('h2', 'bu-nome', i.nome));
+    topo.appendChild(el('span', 'lm-etiqueta', i.classe_nome));
+    var chips = el('ul', 'bu-chips');
+    chips.setAttribute('aria-label', 'Parte do corpo e condições');
+    chips.appendChild(el('li', 'bu-chip bu-chip-sistema', i.sistema_nome));
+    i.condicoes_nomes.forEach(function (c) { chips.appendChild(el('li', 'bu-chip', c)); });
+    var como = el('p', 'bu-como');
+    como.appendChild(el('strong', '', 'Como funciona: '));
+    como.appendChild(doc.createTextNode(i.como_funciona));
+    var b = M.botao('Abrir a ficha', 'lm-btn-sec bu-abrir', function () { abrirFicha(i.id); });
+    b.setAttribute('aria-label', 'Abrir a ficha de ' + i.nome);
+    b.dataset.med = i.id;
+    li.appendChild(topo); li.appendChild(chips); li.appendChild(como); li.appendChild(b);
+    return li;
+  }
+
+  function biblioteca(focoEm) {
+    fichaAtual = null;
+    var op = B.opcoesFiltros();
+    var busca = el('input');
+    busca.type = 'search'; busca.id = 'bu-busca'; busca.maxLength = 60; busca.autocomplete = 'off';
+    busca.placeholder = 'Ex.: enalapril, insulina'; busca.value = filtros.busca;
+    var contagem = el('p', 'lm-status bu-contagem');
+    contagem.setAttribute('role', 'status');
+    contagem.setAttribute('aria-live', 'polite');
+    var grade = el('ul', 'bu-grade');
+
+    function listar() {
+      var achados = B.filtrar(filtros);
+      contagem.textContent = achados.length + ' de ' + B.TOTAL + ' medicamentos';
+      M.limpar(grade);
+      if (!achados.length) grade.appendChild(el('li', 'bu-vazio', 'Nenhum medicamento encontrado. Tente outro nome ou limpe os filtros.'));
+      achados.forEach(function (i) { grade.appendChild(cartao(i)); });
+    }
+
+    var sClasse = seletor('classe', op.classes, 'Todas', listar);
+    var sSistema = seletor('sistema', op.sistemas, 'Todas as partes', listar);
+    var sCond = seletor('condicao', op.condicoes, 'Todas', listar);
+    sClasse.id = 'bu-classe'; sSistema.id = 'bu-sistema'; sCond.id = 'bu-condicao';
+    busca.addEventListener('input', function () { filtros.busca = busca.value; listar(); });
+    var limpar = M.botao('Limpar filtros', 'lm-btn-sec', function () {
+      filtros = { busca: '', classe: '', sistema: '', condicao: '' };
+      busca.value = ''; sClasse.value = ''; sSistema.value = ''; sCond.value = '';
+      listar();
+      busca.focus();
+    });
+    var form = el('form', 'bu-filtros');
+    form.setAttribute('role', 'search');
+    form.setAttribute('aria-label', 'Filtros do bulário');
+    form.addEventListener('submit', function (e) { e.preventDefault(); });
+    [M.campo('Buscar pelo nome', busca), M.campo('Classe farmacológica', sClasse), M.campo('Parte do corpo', sSistema), M.campo('Condição', sCond), limpar]
+      .forEach(function (n) { form.appendChild(n); });
+
+    var sec = el('section', 'lm-secao');
+    sec.setAttribute('aria-label', 'Biblioteca de fichas');
+    sec.appendChild(form);
+    sec.appendChild(contagem);
+    sec.appendChild(grade);
+    M.substituir(app, [
+      M.cabecalho('Bulário', 'Biblioteca das fichas de medicamentos: procure pelo nome e filtre por classe, parte do corpo ou condição. Toque em "Abrir a ficha" para ler tudo em linguagem simples ou técnica.', B.SELO),
+      sec,
+      el('p', 'lm-rodape', 'Rascunho: textos a revisar com farmacêutico. ' + B.FONTE + ' Para decisões sobre o seu tratamento, procure o farmacêutico ou o prescritor.'),
+    ]);
+    listar();
+    doc.title = 'Bulário · LAIFT';
+    if (focoEm) {
+      var alvo = app.querySelector('.bu-abrir[data-med="' + focoEm + '"]');
+      root.scrollTo(0, rolagemLista);
+      if (alvo) alvo.focus({ preventScroll: true });
+    }
+  }
+
+  // ------------------------------------------------------------ embalagem fictícia e analogias (SVG próprio)
+  var COR = { branco: '#f6f4ee', azul: '#6aa7e0', amarelo: '#f2d44d', rosa: '#f1a1c0', verde: '#7cc47f', laranja: '#f0a050' };
+  function corDe(i) { return COR[B.CORES_COMPRIMIDO[i]] || COR.branco; }
+
+  function comprimido(formato, cor, cx, cy, s) {
+    s = s || 1;
+    var f = corDe(cor);
+    if (formato === 'oval') return svg('ellipse', { cx: cx, cy: cy, rx: 11 * s, ry: 6.5 * s, fill: f, stroke: '#7a7a72', 'stroke-width': 1.2 });
+    if (formato === 'capsula') return svg('g', {},
+      svg('rect', { x: cx - 12 * s, y: cy - 5.5 * s, width: 24 * s, height: 11 * s, rx: 5.5 * s, fill: f, stroke: '#7a7a72', 'stroke-width': 1.2 }),
+      svg('line', { x1: cx, y1: cy - 5.5 * s, x2: cx, y2: cy + 5.5 * s, stroke: '#7a7a72', 'stroke-width': 1 }));
+    return svg('circle', { cx: cx, cy: cy, r: 7.5 * s, fill: f, stroke: '#7a7a72', 'stroke-width': 1.2 });
+  }
+
+  function embalagem(f) {
+    var nome = f.nome;
+    var cor = B.CORES_COMPRIMIDO.indexOf((f.comprimido && f.comprimido.cor_padrao) || 'branco');
+    var formato = (f.comprimido && f.comprimido.formato) || 'redondo';
+    var raiz = svg('svg', { class: 'bu-embalagem', viewBox: '0 0 220 150', role: 'img', 'aria-label': nome + ': ' + B.ILUSTRACAO },
+      svg('rect', { x: 0, y: 0, width: 220, height: 150, rx: 12, class: 'bu-emb-fundo' }));
+    function rotulo(x, y, w) {
+      return svg('g', {},
+        svg('rect', { x: x, y: y, width: w, height: 30, rx: 4, fill: '#ffffff', stroke: '#b8c4bc' }),
+        M.textoSvg(x + w / 2, y + 13, nome.length > 22 ? nome.slice(0, 21) + '…' : nome, 'bu-emb-nome', { 'text-anchor': 'middle' }),
+        M.textoSvg(x + w / 2, y + 25, B.ILUSTRACAO, 'bu-emb-ficticia', { 'text-anchor': 'middle' }));
+    }
+    var forma = f.forma;
+    if (forma === 'caixa') {
+      raiz.appendChild(svg('rect', { x: 40, y: 28, width: 140, height: 90, rx: 6, fill: '#e8f1ee', stroke: '#7da393', 'stroke-width': 2 }));
+      raiz.appendChild(svg('rect', { x: 40, y: 28, width: 140, height: 18, fill: '#0f6f62', opacity: 0.85 }));
+      raiz.appendChild(rotulo(52, 58, 116));
+      raiz.appendChild(M.textoSvg(52, 108, 'FICTÍCIO', 'bu-emb-faixa'));
+      raiz.appendChild(comprimido(formato, cor, 150, 100, 1.1));
+    } else if (forma === 'blister') {
+      raiz.appendChild(svg('rect', { x: 28, y: 22, width: 164, height: 78, rx: 8, fill: '#d9dfe3', stroke: '#8d99a1', 'stroke-width': 2 }));
+      for (var i = 0; i < 4; i++) for (var j = 0; j < 2; j++) {
+        raiz.appendChild(svg('ellipse', { cx: 56 + i * 36, cy: 46 + j * 30, rx: 13, ry: 11, fill: '#eef2f4', stroke: '#8d99a1' }));
+        raiz.appendChild(comprimido(formato, cor, 56 + i * 36, 46 + j * 30, 0.95));
+      }
+      raiz.appendChild(rotulo(52, 108, 116));
+    } else if (forma === 'frasco') {
+      raiz.appendChild(svg('rect', { x: 66, y: 14, width: 52, height: 22, rx: 4, fill: '#0f6f62' }));
+      raiz.appendChild(svg('rect', { x: 58, y: 34, width: 68, height: 100, rx: 12, fill: '#f0c987', opacity: 0.9, stroke: '#b88a3a', 'stroke-width': 2 }));
+      raiz.appendChild(rotulo(50, 62, 84));
+      [[160, 120], [182, 132], [170, 106]].forEach(function (p) { raiz.appendChild(comprimido(formato, cor, p[0], p[1], 1.2)); });
+    } else if (forma === 'caneta') {
+      raiz.appendChild(svg('rect', { x: 22, y: 56, width: 150, height: 36, rx: 10, fill: '#f4f6f5', stroke: '#8d99a1', 'stroke-width': 2 }));
+      raiz.appendChild(svg('rect', { x: 22, y: 56, width: 52, height: 36, rx: 10, fill: corDe(cor), stroke: '#8d99a1', 'stroke-width': 2 }));
+      raiz.appendChild(svg('rect', { x: 172, y: 63, width: 26, height: 22, rx: 4, fill: '#d9dfe3', stroke: '#8d99a1', 'stroke-width': 2 }));
+      raiz.appendChild(svg('line', { x1: 198, y1: 74, x2: 212, y2: 74, stroke: '#8d99a1', 'stroke-width': 2 }));
+      raiz.appendChild(svg('rect', { x: 84, y: 64, width: 40, height: 20, rx: 3, fill: '#ffffff', stroke: '#b8c4bc' }));
+      raiz.appendChild(M.textoSvg(104, 78, '• • •', 'bu-emb-nome', { 'text-anchor': 'middle' }));
+      raiz.appendChild(rotulo(48, 104, 124));
+    } else if (forma === 'frasco_insulina') {
+      raiz.appendChild(svg('rect', { x: 78, y: 14, width: 64, height: 24, rx: 5, fill: corDe(cor), stroke: '#6b756f' }));
+      raiz.appendChild(svg('rect', { x: 70, y: 38, width: 80, height: 96, rx: 10, fill: '#e6f3f7', opacity: 0.95, stroke: '#6f9aa6', 'stroke-width': 2 }));
+      raiz.appendChild(svg('rect', { x: 72, y: 90, width: 76, height: 42, rx: 8, fill: '#cfe8ef' }));
+      raiz.appendChild(rotulo(60, 52, 100));
+    } else {
+      raiz.appendChild(svg('rect', { x: 46, y: 30, width: 128, height: 88, rx: 6, fill: '#f3e4c8', stroke: '#b88a3a', 'stroke-width': 2 }));
+      raiz.appendChild(svg('path', { d: 'M70 108 q10 -26 28 -16 q10 -16 24 -2 q16 -4 14 14 q-26 8 -66 4z', fill: '#d9a35a', stroke: '#8a5e22' }));
+      raiz.appendChild(svg('path', { d: 'M148 60 q18 -22 30 -8 q-6 20 -30 8z', fill: '#6cb26a', stroke: '#3f7d3d' }));
+      raiz.appendChild(rotulo(56, 40, 100));
+    }
+    return raiz;
+  }
+
+  function g(cls) { return svg.apply(null, ['g', { class: cls }].concat(Array.prototype.slice.call(arguments, 1))); }
+
+  function cena(id) {
+    var r = svg('svg', { class: 'bu-anim bu-anim-' + id, viewBox: '0 0 240 140', 'data-estado': 'antes', 'aria-hidden': 'true', focusable: 'false' },
+      svg('rect', { width: 240, height: 140, rx: 12, class: 'bu-anim-fundo' }));
+    if (id === 'adesao') {
+      r.appendChild(svg('rect', { x: 0, y: 112, width: 240, height: 28, class: 'chao' }));
+      r.appendChild(g('planta', svg('line', { x1: 120, y1: 98, x2: 120, y2: 44, stroke: '#3f9a4a', 'stroke-width': 5, 'stroke-linecap': 'round' }),
+        svg('ellipse', { cx: 102, cy: 60, rx: 16, ry: 8, class: 'folha', transform: 'rotate(-25 102 60)' }), svg('ellipse', { cx: 138, cy: 52, rx: 16, ry: 8, class: 'folha', transform: 'rotate(25 138 52)' })));
+      r.appendChild(svg('path', { d: 'M96 96 h48 l-6 30 h-36z', fill: '#b5683c', stroke: '#7a4524' }));
+      r.appendChild(g('regador', svg('rect', { x: 28, y: 22, width: 40, height: 26, rx: 5, fill: '#6aa7e0', stroke: '#3b78b0' }), svg('path', { d: 'M68 30 l22 10 l-4 5 l-18 -6z', fill: '#6aa7e0', stroke: '#3b78b0' })));
+      [0, 1, 2].forEach(function (i) { r.appendChild(svg('circle', { cx: 94 + i * 7, cy: 56 + i * 4, r: 3.2, class: 'gota' })); });
+    } else if (id === 'meiavida') {
+      r.appendChild(svg('rect', { x: 90, y: 50, width: 60, height: 60, rx: 8, class: 'gelo-fantasma' }));
+      r.appendChild(svg('ellipse', { cx: 120, cy: 112, rx: 28, ry: 6, class: 'poca' }));
+      r.appendChild(svg('rect', { x: 90, y: 50, width: 60, height: 60, rx: 8, class: 'gelo' }));
+      r.appendChild(svg('path', { d: 'M100 62 l12 -4', class: 'brilho' }));
+      r.appendChild(M.textoSvg(120, 28, '½', 'anim-grande', { 'text-anchor': 'middle' }));
+    } else if (id === 'sorvete') {
+      r.appendChild(svg('circle', { cx: 200, cy: 32, r: 15, class: 'sol' }));
+      for (var i = 0; i < 6; i++) r.appendChild(svg('line', { x1: 200 + Math.cos(i * 1.05) * 20, y1: 32 + Math.sin(i * 1.05) * 20, x2: 200 + Math.cos(i * 1.05) * 28, y2: 32 + Math.sin(i * 1.05) * 28, class: 'raio-sol' }));
+      r.appendChild(M.textoSvg(32, 36, '❄', 'gelo-sinal', { 'font-size': 22 }));
+      r.appendChild(svg('path', { d: 'M104 78 L120 126 L136 78z', fill: '#e0b070', stroke: '#a87a38' }));
+      r.appendChild(g('bola', svg('circle', { cx: 120, cy: 68, r: 24, class: 'bola-sorvete' })));
+      r.appendChild(svg('path', { d: 'M104 90 q0 18 6 18 q6 0 6 -18z', class: 'gota-sorvete' }));
+    } else if (id === 'torneira') {
+      r.appendChild(svg('rect', { x: 20, y: 26, width: 110, height: 14, rx: 4, fill: '#8d99a1' }));
+      r.appendChild(svg('rect', { x: 118, y: 26, width: 14, height: 28, rx: 3, fill: '#8d99a1' }));
+      r.appendChild(g('registro', svg('rect', { x: 56, y: 12, width: 34, height: 8, rx: 3, fill: '#c0392b' }), svg('rect', { x: 70, y: 18, width: 6, height: 10, fill: '#8d99a1' })));
+      r.appendChild(svg('rect', { x: 122, y: 54, width: 6, height: 52, rx: 3, class: 'jato' }));
+      r.appendChild(svg('path', { d: 'M104 106 h48 l-6 30 h-36z', fill: '#e8ecee', stroke: '#8d99a1', 'stroke-width': 2 }));
+      r.appendChild(svg('rect', { x: 108, y: 112, width: 40, height: 20, class: 'agua-balde' }));
+    } else {
+      r.appendChild(svg('rect', { x: 58, y: 38, width: 116, height: 64, rx: 10, fill: 'none', class: 'bat-corpo' }));
+      r.appendChild(svg('rect', { x: 174, y: 59, width: 10, height: 22, rx: 3, class: 'bat-polo' }));
+      r.appendChild(svg('rect', { x: 64, y: 44, width: 104, height: 52, rx: 6, class: 'bat-nivel' }));
+      r.appendChild(M.textoSvg(116, 128, '!', 'bat-alerta', { 'text-anchor': 'middle' }));
+    }
+    return r;
+  }
+
+  function blocoAnalogia(a) {
+    var fig = el('figure', 'bu-analogia');
+    var s = cena(a.id);
+    var leg = el('figcaption', 'bu-analogia-leg');
+    leg.appendChild(el('strong', '', a.titulo));
+    leg.appendChild(el('span', '', a.legenda));
+    var b = M.botao('Tocar para ver', 'lm-btn-sec bu-analogia-botao');
+    b.setAttribute('aria-pressed', 'false');
+    b.setAttribute('aria-label', 'Tocar para ver: ' + a.titulo);
+    var porque = el('p', 'bu-analogia-porque');
+    porque.appendChild(el('b', '', 'Por quê: '));
+    porque.appendChild(doc.createTextNode(a.porque));
+    function alternar() {
+      var depois = s.getAttribute('data-estado') === 'antes';
+      s.setAttribute('data-estado', depois ? 'depois' : 'antes');
+      b.setAttribute('aria-pressed', String(depois));
+      b.textContent = depois ? 'Ver o antes' : 'Tocar para ver';
+    }
+    b.addEventListener('click', alternar);
+    s.addEventListener('click', alternar);
+    fig.appendChild(s); fig.appendChild(leg); fig.appendChild(b); fig.appendChild(porque);
+    return fig;
+  }
+
+  // ------------------------------------------------------------ ficha detalhada
+  function paragrafo(f, secao, destino) {
+    var p = el('p', 'bu-texto');
+    var nota = null;
+    B.trechosDaBula(f.secoes[secao][nivel]).forEach(function (tr) {
+      if (!tr.termo) { p.appendChild(doc.createTextNode(tr.texto)); return; }
+      var def = f.termos.filter(function (x) { return x.chave === tr.termo; })[0];
+      var b = M.botao(tr.texto, 'bu-termo');
+      b.setAttribute('aria-expanded', 'false');
+      b.setAttribute('aria-label', tr.texto + ': o que isso quer dizer');
+      b.addEventListener('click', function () {
+        if (nota) {
+          nota.parentNode.removeChild(nota); nota = null;
+          Array.prototype.forEach.call(p.querySelectorAll('.bu-termo'), function (x) { x.setAttribute('aria-expanded', 'false'); });
+          return;
+        }
+        nota = el('p', 'bu-termo-nota');
+        nota.setAttribute('role', 'note');
+        nota.appendChild(el('b', '', 'O que isso quer dizer: '));
+        nota.appendChild(doc.createTextNode(def ? def.significa : ''));
+        p.parentNode.insertBefore(nota, p.nextSibling);
+        b.setAttribute('aria-expanded', 'true');
+      });
+      p.appendChild(b);
+    });
+    destino.appendChild(p);
+  }
+
+  function abrirFicha(id) {
+    var f = B.ficha(id);
+    if (!f) return;
+    rolagemLista = root.scrollY || 0;
+    fichaAtual = id;
+    var item = B.itens().filter(function (i) { return i.id === id; })[0];
+    var voltar = M.botao('← Voltar à biblioteca', 'lm-btn-sec bu-voltar', function () { biblioteca(id); });
+    var corpo = el('div', 'bu-corpo');
+    var seletorNivel = el('div', 'lm-grupo-botoes');
+    seletorNivel.setAttribute('role', 'group');
+    seletorNivel.setAttribute('aria-label', 'Nível da linguagem');
+
+    function desenhar() {
+      M.limpar(corpo);
+      B.SECOES.forEach(function (s) {
+        var sec = el('section', 'bu-secao-ficha');
+        sec.appendChild(el('h3', '', B.ROTULO_SECAO[s]));
+        paragrafo(f, s, sec);
+        corpo.appendChild(sec);
+      });
+      var dl = el('dl', 'bu-glossario');
+      f.termos.forEach(function (x) { dl.appendChild(el('dt', '', x.termo)); dl.appendChild(el('dd', '', x.significa)); });
+      var det = el('details', 'bu-termos');
+      det.appendChild(el('summary', '', 'O que isso quer dizer: todos os termos'));
+      det.appendChild(dl);
+      corpo.appendChild(det);
+      Array.prototype.forEach.call(seletorNivel.querySelectorAll('button'), function (b) { b.setAttribute('aria-pressed', String(b.dataset.nivel === nivel)); });
+    }
+    [['simples', 'Linguagem simples'], ['tecnico', 'Linguagem técnica']].forEach(function (n) {
+      var b = M.botao(n[1], 'lm-btn-sec', function () { nivel = n[0]; desenhar(); });
+      b.dataset.nivel = n[0];
+      seletorNivel.appendChild(b);
+    });
+
+    var cab = el('div', 'bu-ficha-cab');
+    var fig = el('figure', 'bu-ficha-emb');
+    fig.appendChild(embalagem(f));
+    fig.appendChild(el('figcaption', 'lm-mini', B.ILUSTRACAO));
+    var lado = el('div', 'bu-ficha-lado');
+    lado.appendChild(el('span', 'lm-etiqueta', item ? item.classe_nome : f.classe));
+    if (item) {
+      var chips = el('ul', 'bu-chips');
+      chips.appendChild(el('li', 'bu-chip bu-chip-sistema', item.sistema_nome));
+      item.condicoes_nomes.forEach(function (c) { chips.appendChild(el('li', 'bu-chip', c)); });
+      lado.appendChild(chips);
+      var como = el('p', 'bu-como');
+      como.appendChild(el('strong', '', 'Como funciona: '));
+      como.appendChild(doc.createTextNode(item.como_funciona));
+      lado.appendChild(como);
+    }
+    lado.appendChild(el('p', 'lm-selo', 'Rascunho: revisar com farmacêutico'));
+    lado.appendChild(seletorNivel);
+    cab.appendChild(fig); cab.appendChild(lado);
+
+    var art = el('article', 'lm-secao bu-ficha');
+    art.setAttribute('aria-labelledby', 'bu-ficha-titulo');
+    var h = el('h2', 'bu-ficha-titulo', f.nome);
+    h.id = 'bu-ficha-titulo';
+    h.tabIndex = -1;
+    art.appendChild(h);
+    art.appendChild(cab);
+    art.appendChild(corpo);
+    var analogias = B.analogiasDa(f);
+    if (analogias.length) {
+      var an = el('details', 'bu-analogias');
+      an.open = true;
+      an.appendChild(el('summary', '', 'Analogias do dia a dia (toque para ver)'));
+      analogias.forEach(function (a) { an.appendChild(blocoAnalogia(a)); });
+      art.appendChild(an);
+    }
+    var rod = el('footer', 'bu-ficha-rodape');
+    rod.appendChild(el('p', 'lm-mini', B.AVISO_FICHA));
+    rod.appendChild(el('p', 'lm-mini', 'Fonte de consulta: ' + f.fonte.nome + '. ' + f.fonte.nota));
+    art.appendChild(rod);
+
+    M.substituir(app, [M.cabecalho('Bulário', '', B.SELO), voltar, art]);
+    desenhar();
+    doc.title = f.nome + ' · Bulário · LAIFT';
+    root.scrollTo(0, 0);
+    h.focus({ preventScroll: true });
+  }
+
+  doc.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && fichaAtual) biblioteca(fichaAtual);
+  });
+
+  root.LaiftBularioTela = { abrirFicha: abrirFicha, biblioteca: biblioteca };
+  biblioteca();
+})(typeof window !== 'undefined' ? window : globalThis);

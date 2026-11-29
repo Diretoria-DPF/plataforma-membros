@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <!-- CSP do módulo: só a própria origem; os dados vêm de dados/*.json do próprio site (sem chamada a terceiros). -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; worker-src 'none'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <!-- Identidade da Plataforma de Membros (redireciona ao login se aberto fora dela) -->
+  <script src="../shared/laift-identity.js"></script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex">
+  <title>Mapa de saúde · LAIFT</title>
+  <link rel="stylesheet" href="../shared/laift-tokens.css">
+  <link rel="stylesheet" href="../shared/laift-dialog.css">
+  <link rel="stylesheet" href="../shared/laift-modulo.css">
+  <link rel="stylesheet" href="mapa.css">
+</head>
+<body>
+  <main id="lm-app" class="lm-app">
+    <header class="lm-cabeca">
+      <p class="lm-marca">LAIFT · Aprender</p>
+      <h1 class="lm-titulo" tabindex="-1">Mapa de saúde</h1>
+      <p class="lm-sub">Mapa-múndi com dados abertos da OMS e do Banco Mundial: escolha uma camada, toque num país e veja o número com o ano e a fonte.</p>
+      <p class="lm-selo">Conteúdo educativo — valores de fontes abertas, sem uso para decisão clínica individual</p>
+    </header>
+    <div class="mp-grade">
+      <aside class="lm-secao mp-painel" aria-label="Controles do mapa">
+        <div id="mp-camadas" role="group" aria-label="Camadas"></div>
+        <form id="mp-busca-form" class="mp-busca" role="search" autocomplete="off">
+          <label class="lm-campo"><span class="lm-campo-rotulo">Buscar país</span>
+            <input id="mp-busca" type="search" list="mp-lista-paises" maxlength="60" placeholder="Ex.: Brasil">
+          </label>
+          <datalist id="mp-lista-paises"></datalist>
+        </form>
+        <p id="mp-aviso-busca" class="lm-mini" role="status"></p>
+        <details id="mp-legenda-caixa" class="mp-legenda" open>
+          <summary>Legenda</summary>
+          <div id="mp-legenda"></div>
+        </details>
+      </aside>
+      <section id="mp-area" class="mp-area" aria-label="Mapa-múndi">
+        <div class="mp-zoom" role="group" aria-label="Zoom">
+          <button type="button" id="mp-z-mais" class="lm-btn-sec" aria-label="Aproximar">+</button>
+          <button type="button" id="mp-z-menos" class="lm-btn-sec" aria-label="Afastar">&minus;</button>
+          <button type="button" id="mp-z-reset" class="lm-btn-sec" aria-label="Ver o mundo todo">&#8962;</button>
+        </div>
+        <svg id="mp-svg" viewBox="0 0 1000 500" role="group" aria-label="Países do mundo. Use Tab para percorrer e Enter para abrir a ficha." preserveAspectRatio="xMidYMid meet" tabindex="0"></svg>
+        <p id="mp-indisponivel" class="mp-indisponivel" role="status" hidden></p>
+      </section>
+      <aside id="mp-ficha" class="lm-secao mp-ficha" aria-label="Ficha do país" hidden tabindex="-1">
+        <button type="button" id="mp-ficha-fechar" class="lm-btn-sec mp-fechar">Fechar</button>
+        <h2 id="mp-ficha-nome"></h2>
+        <div id="mp-ficha-corpo"></div>
+      </aside>
+    </div>
+    <p class="lm-rodape">Valores de fontes abertas (OMS, Global Health Observatory; Banco Mundial; fronteiras do Natural Earth), com o ano de cada país. Os dados foram baixados para este site: o mapa não chama serviço de terceiros.</p>
+  </main>
+  <script src="../shared/laift-dialog.js"></script>
+  <script src="../shared/laift-modulo.js"></script>
+  <script src="mapa-core.js"></script>
+  <script src="mapa.js"></script>
+</body>
+</html>

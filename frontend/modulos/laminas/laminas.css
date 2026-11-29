@@ -1,0 +1,48 @@
+/*
+ * Plataforma de Membros LAIFT
+ * © 2026 Daniel Pires Francisco. Todos os direitos reservados.
+ * Licença proprietária: ver LICENSE na raiz do repositório.
+ */
+/* Lâminas e célula: quiz de lâminas e célula interativa. Base em ../shared/laift-modulo.css. */
+:root { --module-accent-light: #5b3a9c; --module-accent-dark: #b9a0f0; --module-on-accent-dark: #1b0f33; }
+.la-progresso { margin: 0 0 10px; font-weight: 600; color: var(--laift-muted); }
+.la-palco { display: grid; grid-template-columns: minmax(0, 1fr); gap: 16px; }
+@media (min-width: 900px) { .la-palco { grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); } }
+.la-coluna { min-width: 0; }
+.la-quadro, .la-figura { margin: 0 0 10px; }
+.lamina { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; border: 2px solid var(--laift-border); border-radius: var(--laift-radius-sm); background: #fbf3f7; }
+.lamina-fundo { fill: #fbf3f7; }
+.lamina-macro .lamina-fundo { fill: #eef3ef; }
+.lamina-moldura { stroke: #00000022; stroke-width: 2; }
+.la-opcoes { margin: 0 0 12px; padding: 8px 12px 12px; border: 1px solid var(--laift-border); border-radius: var(--laift-radius-sm); }
+.la-opcoes legend { padding: 0 6px; font-weight: 700; }
+.la-opcao { display: flex; align-items: center; gap: 12px; min-height: 48px; padding: 4px 8px; border-radius: var(--laift-radius-sm); cursor: pointer; }
+.la-opcao input { flex: none; width: 22px; height: 22px; margin: 0; accent-color: var(--module-accent); }
+.la-res-ok { background: var(--laift-success-soft); }
+.la-res-extra { background: var(--laift-danger-soft); }
+.la-selo { display: inline-block; padding: 1px 10px; border-radius: var(--laift-radius-pill); font-size: 0.75rem; font-weight: 700; border: 1px solid currentColor; }
+.la-selo-ok { color: var(--laift-success); }
+.la-selo-extra { color: var(--laift-danger); }
+.la-devolutiva h3 { margin: 8px 0 4px; }
+.la-devolutiva h4 { margin: 10px 0 2px; font-size: 0.92rem; }
+.la-nota { font-size: 1.3rem; font-weight: 800; margin: 6px 0 12px; }
+.la-revisao { list-style: none; padding: 0; margin: 0 0 14px; display: grid; gap: 6px; }
+.la-revisao li { padding: 8px 12px; border-radius: var(--laift-radius-sm); border: 1px solid var(--laift-border); }
+.la-certa { background: var(--laift-success-soft); }
+.la-errada { background: var(--laift-warning-soft); }
+.la-palco-celula { margin: 12px 0; }
+@media (min-width: 900px) { .la-palco-celula { grid-template-columns: minmax(0, 1.5fr) minmax(280px, 1fr); } }
+.celula-svg { display: block; width: 100%; height: auto; background: var(--laift-surface-alt); border: 1px solid var(--laift-border); border-radius: var(--laift-radius-sm); }
+.organela { cursor: pointer; }
+.organela:hover, .organela:focus-visible { filter: drop-shadow(0 0 3px var(--laift-focus-color)); outline: none; }
+.organela.la-selecionada { filter: drop-shadow(0 0 3px var(--laift-focus-color)) drop-shadow(0 0 6px var(--laift-focus-color)); }
+.la-oculta { display: none; }
+.la-perfil { padding: 14px; border-radius: var(--laift-radius-md); border: 1px solid var(--laift-border); background: var(--laift-surface-alt); align-self: start; }
+.la-perfil h3 { margin: 0 0 6px; }
+.la-perfil-bloco h4 { margin: 12px 0 2px; font-size: 0.82rem; text-transform: uppercase; letter-spacing: 0.04em; color: var(--laift-muted); }
+.la-perfil-bloco p { margin: 0; }
+.la-camadas { display: flex; flex-wrap: wrap; gap: 4px 18px; margin: 0 0 12px; padding: 4px 12px 8px; border: 1px solid var(--laift-border); border-radius: var(--laift-radius-sm); }
+.la-camadas legend { padding: 0 6px; font-weight: 700; }
+.la-camada { display: flex; align-items: center; gap: 8px; min-height: 44px; cursor: pointer; }
+.la-camada input { width: 22px; height: 22px; margin: 0; accent-color: var(--module-accent); }
+.la-chip { border-radius: var(--laift-radius-pill); font-size: 0.9rem; }

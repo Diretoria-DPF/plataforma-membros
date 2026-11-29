@@ -1,0 +1,31 @@
+/*
+ * Plataforma de Membros LAIFT
+ * © 2026 Daniel Pires Francisco. Todos os direitos reservados.
+ * Licença proprietária: ver LICENSE na raiz do repositório.
+ */
+/* Saúde: atalhos oficiais, guias de preparo e agenda só no aparelho. Base em ../shared/laift-modulo.css. */
+:root { --module-accent-light: #a12a5a; --module-accent-dark: #f08bb4; --module-on-accent-dark: #2b0716; }
+.sa-emergencia {
+  margin: 0 0 16px; padding: 12px 14px; border-radius: var(--laift-radius-md); font-weight: 700;
+  background: var(--laift-danger-soft); color: var(--laift-text); border: 2px solid var(--laift-danger);
+}
+.sa-atalhos { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: minmax(0, 1fr); gap: 10px; }
+@media (min-width: 640px) { .sa-atalhos { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 1000px) { .sa-atalhos { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.sa-atalho { display: flex; flex-direction: column; gap: 6px; align-items: flex-start; padding: 12px 14px; border-radius: var(--laift-radius-md); background: var(--laift-bg); border: 1px solid var(--laift-border); }
+.sa-atalho-emergencia { border: 2px solid var(--laift-danger); background: var(--laift-danger-soft); }
+.sa-atalho-link { display: inline-flex; align-items: center; min-height: 44px; font-size: 1.05rem; font-weight: 700; color: var(--module-accent); }
+.sa-atalho-desc { margin: 0; font-size: 0.92rem; }
+.sa-guia h3 { margin: 4px 0; }
+.sa-etapas { padding-left: 22px; }
+.sa-etapas li { margin: 0 0 8px; }
+.sa-porque { display: block; font-size: 0.9rem; color: var(--laift-muted); }
+.sa-colunas { display: grid; grid-template-columns: minmax(0, 1fr); gap: 4px 20px; }
+@media (min-width: 720px) { .sa-colunas { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.sa-privacidade { margin: 6px 0 12px; padding: 8px 10px; border-radius: var(--laift-radius-sm); background: var(--laift-info-soft); font-size: 0.9rem; }
+.sa-form { display: grid; grid-template-columns: minmax(0, 1fr); gap: 10px; align-items: end; }
+@media (min-width: 720px) { .sa-form { grid-template-columns: 2fr 1fr 1fr auto; } }
+.sa-lembretes { list-style: none; margin: 0 0 10px; padding: 0; display: grid; gap: 8px; }
+.sa-lembrete { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; padding: 10px 12px; border-radius: var(--laift-radius-sm); background: var(--laift-bg); border: 1px solid var(--laift-border); }
+.sa-lembrete-texto { display: flex; flex-direction: column; }
+.sa-passados .sa-lembrete { opacity: 0.8; }

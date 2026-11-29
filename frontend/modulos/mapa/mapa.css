@@ -1,0 +1,58 @@
+/*
+ * Plataforma de Membros LAIFT
+ * © 2026 Daniel Pires Francisco. Todos os direitos reservados.
+ * Licença proprietária: ver LICENSE na raiz do repositório.
+ */
+/* Mapa de saúde: mapa-múndi, camadas, legenda e ficha do país. Base em ../shared/laift-modulo.css.
+   Escala sequencial de 5 classes (verde), com versão escura; "sem dados" em cinza neutro. */
+:root {
+  --module-accent-light: #0f6378; --module-accent-dark: #6fd0e6; --module-on-accent-dark: #04222a;
+  --mp-mar: #dbe9f3; --mp-sem: #d4d8dc;
+  --mp-c0: #eaf3e0; --mp-c1: #bfe0a8; --mp-c2: #7dc07d; --mp-c3: #3e9a6b; --mp-c4: #146a52;
+}
+html[data-theme="dark"], html.laift-always-dark {
+  --mp-mar: #0b1a28; --mp-sem: #3a4652;
+  --mp-c0: #1d3a35; --mp-c1: #2a6a55; --mp-c2: #3f9a6a; --mp-c3: #8fcf7a; --mp-c4: #e3f2a8;
+}
+@media (prefers-color-scheme: dark) {
+  html:not([data-theme]) {
+    --mp-mar: #0b1a28; --mp-sem: #3a4652;
+    --mp-c0: #1d3a35; --mp-c1: #2a6a55; --mp-c2: #3f9a6a; --mp-c3: #8fcf7a; --mp-c4: #e3f2a8;
+  }
+}
+.mp-grade { display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; }
+@media (min-width: 900px) { .mp-grade { grid-template-columns: 300px minmax(0, 1fr); } }
+.mp-painel { display: flex; flex-direction: column; gap: 10px; margin: 0; }
+.mp-grupo { margin: 10px 0 6px; font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.04em; color: var(--laift-muted); }
+.mp-grupo:first-child { margin-top: 0; }
+.mp-linha { display: flex; flex-wrap: wrap; gap: 6px; }
+.mp-linha .lm-btn-sec { padding: 6px 10px; font-size: 0.9rem; }
+.mp-legenda summary { cursor: pointer; font-weight: 700; min-height: 44px; display: flex; align-items: center; }
+.mp-leg-titulo { margin: 4px 0; font-size: 0.9rem; }
+.mp-leg-lista { list-style: none; margin: 0; padding: 0; }
+.mp-leg-lista li { display: flex; align-items: center; gap: 8px; font-size: 0.9rem; padding: 2px 0; }
+.mp-amostra { width: 22px; height: 14px; border-radius: 3px; border: 1px solid var(--laift-border); flex: none; }
+.mp-area { position: relative; background: var(--mp-mar); border: 1px solid var(--laift-border); border-radius: var(--laift-radius-md); overflow: hidden; touch-action: none; align-self: start; }
+#mp-svg { display: block; width: 100%; height: auto; aspect-ratio: 2 / 1; cursor: grab; }
+#mp-svg.mp-arrastando { cursor: grabbing; }
+.mp-pais { fill: var(--mp-sem); stroke: var(--laift-surface); stroke-width: 0.4; vector-effect: non-scaling-stroke; cursor: pointer; }
+.mp-pais.mp-c0 { fill: var(--mp-c0); } .mp-pais.mp-c1 { fill: var(--mp-c1); } .mp-pais.mp-c2 { fill: var(--mp-c2); }
+.mp-pais.mp-c3 { fill: var(--mp-c3); } .mp-pais.mp-c4 { fill: var(--mp-c4); }
+.mp-pais:hover { stroke: var(--laift-text); stroke-width: 1.2; }
+.mp-pais:focus-visible { stroke: var(--laift-focus-color); stroke-width: 2.5; outline: none; }
+.mp-pais.mp-sel { stroke: var(--laift-text); stroke-width: 2; }
+.mp-c-0 { background: var(--mp-c0); } .mp-c-1 { background: var(--mp-c1); } .mp-c-2 { background: var(--mp-c2); }
+.mp-c-3 { background: var(--mp-c3); } .mp-c-4 { background: var(--mp-c4); } .mp-c-sem { background: var(--mp-sem); }
+.mp-zoom { position: absolute; top: 8px; right: 8px; display: flex; flex-direction: column; gap: 6px; z-index: 2; }
+.mp-zoom .lm-btn-sec { width: 44px; padding: 0; font-size: 1.2rem; }
+.mp-indisponivel { position: absolute; left: 8px; bottom: 8px; margin: 0; max-width: 80%; padding: 6px 10px; background: var(--laift-surface); border: 1px solid var(--laift-border); border-radius: var(--laift-radius-sm); font-size: 0.9rem; }
+.mp-ficha { grid-column: 1 / -1; position: relative; margin: 0; }
+.mp-ficha h2 { margin: 0 0 8px; padding-right: 6rem; }
+.mp-fechar { position: absolute; top: 10px; right: 10px; }
+.mp-ficha dl { margin: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 10px; }
+.mp-item { padding: 8px 10px; border-radius: var(--laift-radius-sm); border: 1px solid var(--laift-border); background: var(--laift-bg); }
+.mp-item dt { font-size: 0.85rem; color: var(--laift-muted); }
+.mp-item dd { margin: 0; font-size: 1.1rem; font-weight: 700; }
+.mp-meta { font-size: 0.8rem; font-weight: 400; color: var(--laift-muted); }
+.mp-ficha a { color: var(--module-accent); overflow-wrap: anywhere; }
+@media (max-width: 800px) { .mp-legenda:not([open]) #mp-legenda { display: none; } }
