@@ -685,6 +685,7 @@ const ClinicEngine = (() => {
     resetResolutionForm();
     if (snap) restorePausedSession(snap);
     if (window.ClinicLearnUI) window.ClinicLearnUI.onCaseStart(selected, state, !!snap);
+    if (window.ClinicPwUI) window.ClinicPwUI.onCaseStart(selected, !!snap);
     updateClockUI();
     updateMetersUI();
     switchTab('prontuarioTab');

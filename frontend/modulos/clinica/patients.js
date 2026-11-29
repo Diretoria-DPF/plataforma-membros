@@ -124,6 +124,15 @@ const clinicalCases = [
         resultado: "Ausência de hemorragias agudas, desvios de linha média ou lesões expansivas."
       }
     ],
+    // Tabela PW e plano de cuidado (clinic-farmacoterapia.js). Rascunho até revisão do farmacêutico (revisado_por).
+    farmacoterapia: {
+      status: "rascunho",
+      revisado_por: null,
+      fonte: "Cipolle RJ, Strand LM, Morley PC. Pharmaceutical Care Practice. 3ª ed. McGraw-Hill, 2012",
+      prm: [
+        { classe: "necessidade", categoria: "PW-1", descricao: "Síndrome colinérgica aguda ainda sem tratamento: precisa do antídoto (atropina, com pralidoxima conforme o protocolo) além do suporte.", objetivo: ["OBJ-necessidade"], intervencao: ["prescritor", "monitorar", "urgencia"], monitoramento: ["sintomas", "labs", "alarme"] },
+      ]
+    },
     gabaritoPreceptor: {
       diagnostico: "Intoxicação exógena aguda grave por inseticida inibidor da acetilcolinesterase (Organofosforado) manifestando Síndrome Colinérgica (efeitos muscarínicos e nicotínicos preponderantes).",
       conduta: "Desobstrução imediata de vias aéreas com aspiração de secreções, oxigenoterapia e suporte ventilatório conforme a necessidade; Administração endovenosa de ATROPINA em doses repetidas e tituladas pela resposta clínica (redução da broncorreia e das secreções, melhora da frequência cardíaca e da pressão arterial), com esquema e doses conforme o protocolo do serviço e a orientação do CIATox; Remoção imediata de roupas contaminadas e lavagem dérmica vigorosa com água corrente e sabão, com proteção da equipe; Benzodiazepínico se houver convulsão; Avaliação do uso de PRALIDOXIMA (reativador de colinesterase), cujo benefício é discutido na literatura, conforme indicação e disponibilidade no protocolo local; Cautela com bloqueadores neuromusculares como a succinilcolina.",
@@ -231,6 +240,15 @@ const clinicalCases = [
         resultado: "Estruturas ósseas íntegras, sem fraturas ou derrames articulares."
       }
     ],
+    // Tabela PW e plano de cuidado (clinic-farmacoterapia.js). Rascunho até revisão do farmacêutico (revisado_por).
+    farmacoterapia: {
+      status: "rascunho",
+      revisado_por: null,
+      fonte: "Cipolle RJ, Strand LM, Morley PC. Pharmaceutical Care Practice. 3ª ed. McGraw-Hill, 2012",
+      prm: [
+        { classe: "seguranca", categoria: "PW-6", descricao: "Interação: a claritromicina inibe o CYP3A4 e aumenta a exposição à sinvastatina, com toxicidade por dose (rabdomiólise).", objetivo: ["OBJ-seguranca"], intervencao: ["educar", "prescritor", "monitorar", "urgencia"], monitoramento: ["sintomas", "labs", "alarme"] },
+      ]
+    },
     gabaritoPreceptor: {
       diagnostico: "Rabdomiólise grave induzida por interação farmacocinética (inibição enzimática do CYP3A4 pela Claritromicina elevando os níveis séricos de Sinvastatina), complicada com Lesão Renal Aguda (KDIGO estágio 3) por Mioglobinúria e Hipercalemia.",
       conduta: "Suspensão imediata da Sinvastatina e da Claritromicina; Internação hospitalar para hidratação venosa vigorosa com Cristaloides (Solução Salina 0,9%) visando manter diurese elevada, conforme protocolo; A alcalinização urinária com bicarbonato de sódio é medida controversa, sem benefício comprovado, e só deve ser considerada em indicação específica, com monitorização de pH, cálcio e potássio; Monitoramento eletrocardiográfico e dosagem seriada de Potássio; Substituição do antibiótico por opção sem interação com CYP3A4 (ex: Amoxicilina com Clavulanato ou Azitromicina).",
@@ -329,6 +347,15 @@ const clinicalCases = [
         resultado: "Edema difuso de partes moles periarticular. Ausência de fraturas ou dentes de serpente retidos."
       }
     ],
+    // Tabela PW e plano de cuidado (clinic-farmacoterapia.js). Rascunho até revisão do farmacêutico (revisado_por).
+    farmacoterapia: {
+      status: "rascunho",
+      revisado_por: null,
+      fonte: "Cipolle RJ, Strand LM, Morley PC. Pharmaceutical Care Practice. 3ª ed. McGraw-Hill, 2012",
+      prm: [
+        { classe: "necessidade", categoria: "PW-1", descricao: "Envenenamento botrópico com sangramento ainda sem tratamento: precisa do soro antibotrópico.", objetivo: ["OBJ-necessidade"], intervencao: ["prescritor", "monitorar", "urgencia"], monitoramento: ["sintomas", "labs", "alarme"] },
+      ]
+    },
     gabaritoPreceptor: {
       diagnostico: "Acidente Ofídico Botrópico (envenenamento por Bothrops - Jararaca) com edema progressivo, Síndrome Hemorrágica e Coagulopatia de Consumo (sangue incoagulável); classificar a gravidade (moderada ou grave) pelos critérios do manual do Ministério da Saúde.",
       conduta: "Administração intravenosa imediata de SORO ANTIBOTRÓPICO (SAB), com o número de ampolas definido pela classificação de gravidade do caso (edema extenso, sangramento e sangue incoagulável) conforme o manual do Ministério da Saúde e a bula vigente, e reavaliação do tempo de coagulação após a soroterapia; Hidratação venosa vigorosa para prevenção de lesão renal aguda; Analgesia com analgésicos comuns ou opioides (evitar estritamente AINEs devido à coagulopatia); Elevação do membro acometido; Profilaxia antitetânica; Monitoramento de síndrome compartimental.",
@@ -427,6 +454,16 @@ const clinicalCases = [
         resultado: "Mucosa gástrica com discreto eritema antral. Ausência de bezoares ou sangramentos."
       }
     ],
+    // Tabela PW e plano de cuidado (clinic-farmacoterapia.js). Rascunho até revisão do farmacêutico (revisado_por).
+    farmacoterapia: {
+      status: "rascunho",
+      revisado_por: null,
+      fonte: "Cipolle RJ, Strand LM, Morley PC. Pharmaceutical Care Practice. 3ª ed. McGraw-Hill, 2012",
+      prm: [
+        { classe: "seguranca", categoria: "PW-6", descricao: "Dose tóxica de paracetamol (acima de 150 mg/kg): risco de lesão do fígado por dose alta.", objetivo: ["OBJ-seguranca"], intervencao: ["prescritor", "monitorar", "urgencia"], monitoramento: ["labs", "alarme"] },
+        { classe: "necessidade", categoria: "PW-1", descricao: "Precisa do antídoto N-acetilcisteína, sem esperar os exames do fígado.", objetivo: ["OBJ-necessidade"], intervencao: ["prescritor", "monitorar", "urgencia"], monitoramento: ["labs"] },
+      ]
+    },
     gabaritoPreceptor: {
       diagnostico: "Intoxicação Exógena Aguda por Paracetamol (Acetaminofeno) em dose tóxica (> 150 mg/kg), com alto risco de hepatotoxicidade e necrose centrolobular.",
       conduta: "Início imediato do antídoto específico N-ACETILCISTEÍNA (NAC), sem aguardar exames de função hepática, em esquema de infusão prolongada com doses e velocidades conforme o protocolo do serviço e a orientação do CIATox; Carvão ativado apenas se indicado pela janela de tempo desde a ingestão (benefício maior na primeira hora), pelo risco de aspiração (vômitos, rebaixamento da consciência) e por coingestões, sem nunca atrasar a NAC; Monitoramento seriado de transaminases, função renal e coagulograma; Notificação compulsória e contato com o CIATox; Avaliação do risco de suicídio com vigilância contínua e avaliação psiquiátrica e psicossocial após a estabilização clínica.",

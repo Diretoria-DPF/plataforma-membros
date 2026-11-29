@@ -11,6 +11,7 @@
   <link rel="stylesheet" href="../shared/style.css">
   <link rel="stylesheet" href="../shared/laift-dialog.css">
   <link rel="stylesheet" href="clinic-aprendizado.css">
+  <link rel="stylesheet" href="clinic-farmacoterapia.css">
   <!-- Fase 3: estilos só dos elementos novos (aviso no chat, cota de IA,
        nota do preceptor). O tema/design da clínica é da Equipe 4. -->
   <style>
@@ -168,6 +169,7 @@
           <button class="clinic-tab-btn active" role="tab" aria-selected="true" aria-controls="prontuarioTab" id="tab-prontuario" data-tab="prontuarioTab">📋 Prontuário & Sinais</button>
           <button class="clinic-tab-btn" role="tab" aria-selected="false" aria-controls="dialogoTab" id="tab-dialogo" data-tab="dialogoTab">🗣️ Anamnese (Chat)</button>
           <button class="clinic-tab-btn" role="tab" aria-selected="false" aria-controls="examesTab" id="tab-exames" data-tab="examesTab">🔬 Laboratório & Exames</button>
+          <button class="clinic-tab-btn" role="tab" aria-selected="false" aria-controls="farmacoterapiaTab" id="tab-farmacoterapia" data-tab="farmacoterapiaTab">💊 Farmacoterapia (PW)</button>
           <button class="clinic-tab-btn highlight" role="tab" aria-selected="false" aria-controls="fechamentoTab" id="tab-fechamento" data-tab="fechamentoTab">📝 Diagnóstico & Conduta</button>
         </nav>
 
@@ -245,6 +247,24 @@
             </div>
           </div>
 
+          <!-- OSCE farmacêutico: Tabela PW e Plano de cuidado por caixas (clinic-farmacoterapia-ui.js) -->
+          <div id="farmacoterapiaTab" class="clinic-tab-pane" role="tabpanel" aria-labelledby="tab-farmacoterapia">
+            <div class="pw-workspace">
+              <section class="sheet-box pw-secao" aria-labelledby="pwTabelaTitulo">
+                <h4 id="pwTabelaTitulo">Tabela PW: problemas da farmacoterapia</h4>
+                <p class="pw-intro">Marque, em cada necessidade, os problemas da farmacoterapia que você identificou neste caso. Depois de confirmar, você vê o que acertou, o que faltou e o que marcou a mais.</p>
+                <p id="pwFonte" class="pw-mini"></p>
+                <div id="pwTabelaBox"></div>
+              </section>
+              <section class="sheet-box pw-secao" aria-labelledby="pwPlanoTitulo">
+                <h4 id="pwPlanoTitulo">Plano de cuidado (atenção farmacêutica)</h4>
+                <p class="pw-intro">Para cada problema, escolha o objetivo terapêutico, as intervenções educativas ou de encaminhamento e o que monitorar.</p>
+                <p id="pwAvisoPlano" class="pw-aviso"></p>
+                <div id="pwPlanoBox"></div>
+              </section>
+            </div>
+          </div>
+
           <div id="fechamentoTab" class="clinic-tab-pane" role="tabpanel" aria-labelledby="tab-fechamento">
             <div class="resolution-form">
               <div class="form-group">
@@ -307,6 +327,7 @@
         <ul>
           <li><strong>Anamnese Interativa:</strong> Converse com o paciente em linguagem natural ou realize exames físicos pelo chat.</li>
           <li><strong>Biblioteca Comunitária:</strong> Casos gerados pela liga; abrir um caso não consome sua cota de IA.</li>
+          <li><strong>Farmacoterapia (PW):</strong> Em cada caso do plantão, marque os problemas da farmacoterapia na Tabela PW e monte o plano de cuidado (objetivo, intervenção e monitoramento), com devolutiva. Intervenção é educar, encaminhar ao prescritor, monitorar ou orientar urgência/192, nunca prescrever.</li>
           <li><strong>Geração com IA:</strong> Crie novos casos clínicos sob demanda. Cada pessoa tem uma cota diária de uso da IA (conversa, avaliação e geração), mostrada no topo da clínica.</li>
         </ul>
       </div>
@@ -351,6 +372,8 @@
   <script src="clinic-core.js"></script>
   <script src="clinic-aprendizado.js"></script>
   <script src="clinic-aprendizado-ui.js"></script>
+  <script src="clinic-farmacoterapia.js"></script>
+  <script src="clinic-farmacoterapia-ui.js"></script>
   <script src="clinic-engine.js"></script>
   <script src="clinica-page.js"></script>
 </body>

@@ -78,6 +78,16 @@
         { id: 'habito_intestinal', nome: 'Avaliação do hábito intestinal', custoTempoMin: 5, impactoVitalidade: 0, impactoPaciencia: 1, essencial: true, resultado: 'Constipação instalada, sem sinais de obstrução. Nenhum laxante em uso.' },
         { id: 'rx_torax', nome: 'Radiografia de tórax', custoTempoMin: 25, impactoVitalidade: -2, impactoPaciencia: -8, essencial: false, resultado: 'Sem achado novo que mude a conduta analgésica neste momento.' }
       ],
+      // Tabela PW e plano de cuidado (clinic-farmacoterapia.js). Rascunho até revisão do farmacêutico (revisado_por).
+      farmacoterapia: {
+        status: 'rascunho',
+        revisado_por: null,
+        fonte: 'Cipolle RJ, Strand LM, Morley PC. Pharmaceutical Care Practice. 3ª ed. McGraw-Hill, 2012',
+        prm: [
+          { classe: 'necessidade', categoria: 'PW-1', descricao: 'Dor oncológica mal controlada com a analgesia atual: precisa de opioide forte, iniciado pelo prescritor.', objetivo: ['OBJ-necessidade'], intervencao: ['educar', 'prescritor', 'monitorar'], monitoramento: ['sintomas', 'labs', 'alarme'] },
+          { classe: 'necessidade', categoria: 'PW-1', descricao: 'Prevenção da constipação pelo opioide: precisa de laxante desde a primeira dose.', objetivo: ['OBJ-necessidade'], intervencao: ['educar', 'prescritor', 'monitorar'], monitoramento: ['sintomas'] },
+        ]
+      },
       gabaritoPreceptor: {
         diagnostico: 'Dor oncológica não controlada com analgesia de degrau inferior, com indicação de opioide forte em paciente sem exposição prévia (virgem de opioide forte).',
         conduta: 'Iniciar opioide forte de liberação imediata em dose baixa, com intervalos regulares e dose de resgate prevista, conforme o protocolo do serviço; reavaliar dor, sedação e frequência respiratória em intervalos curtos e ajustar de forma gradual pela resposta; iniciar laxante desde a primeira dose e considerar antiemético no começo; considerar a função renal na escolha do fármaco; prescrever em notificação de receita A, com quantidade compatível com o tempo de tratamento; orientar a pessoa e a família sobre sinais de sedação excessiva, guarda segura em casa e descarte das sobras; esclarecer o medo de dependência, distinguindo dependência física esperada de transtorno por uso.',
@@ -120,6 +130,15 @@
         { id: 'revisao_medicacoes', nome: 'Revisão de todas as medicações em uso', custoTempoMin: 10, impactoVitalidade: 0, impactoPaciencia: 2, essencial: true, resultado: 'Sem outro sedativo associado. Opioide em dose estável, sem ajuste recente, laxante em uso regular.' },
         { id: 'tc_cranio_rot', nome: 'Tomografia de crânio', custoTempoMin: 30, impactoVitalidade: -3, impactoPaciencia: -12, essencial: false, resultado: 'Sem lesão aguda. Exame sem impacto na conduta neste momento.' }
       ],
+      // Tabela PW e plano de cuidado (clinic-farmacoterapia.js). Rascunho até revisão do farmacêutico (revisado_por).
+      farmacoterapia: {
+        status: 'rascunho',
+        revisado_por: null,
+        fonte: 'Cipolle RJ, Strand LM, Morley PC. Pharmaceutical Care Practice. 3ª ed. McGraw-Hill, 2012',
+        prm: [
+          { classe: 'seguranca', categoria: 'PW-6', descricao: 'Acúmulo de metabólitos ativos do opioide com a função renal reduzida: neurotoxicidade por dose alta para o rim.', objetivo: ['OBJ-seguranca'], intervencao: ['educar', 'prescritor', 'monitorar', 'urgencia'], monitoramento: ['sintomas', 'labs', 'alarme'] },
+        ]
+      },
       gabaritoPreceptor: {
         diagnostico: 'Neurotoxicidade induzida por opioide (sonolência, alucinações e mioclonias) em paciente idosa com função renal reduzida e dor controlada.',
         conduta: 'Reconhecer que a dor está controlada e que o problema é o efeito adverso: hidratar e corrigir fatores contribuintes; trocar de opioide (rotação) por um fármaco de menor acúmulo de metabólitos ativos na insuficiência renal, escolhido conforme o protocolo do serviço; calcular a dose do novo opioide pela tabela de equianalgesia adotada pelo serviço e reduzir a dose calculada, porque a tolerância cruzada entre opioides é incompleta; manter dose de resgate e reavaliar dor e efeitos com frequência nos primeiros dias; evitar associar outros depressores do sistema nervoso central; reconhecer que fármacos como a metadona exigem manejo por equipe com experiência; escriturar a troca de prescrição e orientar a família sobre o descarte do opioide anterior.',
@@ -163,6 +182,15 @@
         { id: 'ecg_intox', nome: 'Eletrocardiograma', custoTempoMin: 5, impactoVitalidade: 0, impactoPaciencia: 0, essencial: true, resultado: 'Ritmo sinusal, sem alargamento de QRS nem alteração de QT.' },
         { id: 'tc_cranio_intox', nome: 'Tomografia de crânio', custoTempoMin: 30, impactoVitalidade: -4, impactoPaciencia: -10, essencial: false, resultado: 'Sem lesão. Exame dispensável diante do quadro tóxico claro.' }
       ],
+      // Tabela PW e plano de cuidado (clinic-farmacoterapia.js). Rascunho até revisão do farmacêutico (revisado_por).
+      farmacoterapia: {
+        status: 'rascunho',
+        revisado_por: null,
+        fonte: 'Cipolle RJ, Strand LM, Morley PC. Pharmaceutical Care Practice. 3ª ed. McGraw-Hill, 2012',
+        prm: [
+          { classe: 'seguranca', categoria: 'PW-6', descricao: 'Dose alta de benzodiazepínico somada ao álcool: depressão do sistema nervoso central e da respiração.', objetivo: ['OBJ-seguranca'], intervencao: ['prescritor', 'monitorar', 'urgencia'], monitoramento: ['sintomas', 'alarme'] },
+        ]
+      },
       gabaritoPreceptor: {
         diagnostico: 'Intoxicação exógena aguda por benzodiazepínico associado a álcool, com depressão do sistema nervoso central e hipoventilação, em contexto de ingestão voluntária.',
         conduta: 'Priorizar via aérea, oxigenação e ventilação, com monitorização contínua e acesso venoso; tratar o quadro com suporte, pois a maioria dos casos de benzodiazepínico isolado evolui bem com suporte; avaliar descontaminação gastrointestinal somente se a janela de tempo e o nível de consciência permitirem, evitando carvão ativado quando houver rebaixamento e risco de aspiração; reservar o antagonista flumazenil para casos selecionados, e não de rotina, porque pode precipitar convulsões em quem usa o fármaco de forma crônica e em coingestão de substâncias que reduzem o limiar convulsivo; pesquisar coingestões; contatar o CIATox para orientação; manter observação até a recuperação do nível de consciência; avaliar o risco de nova tentativa, manter vigilância contínua e solicitar avaliação psiquiátrica e psicossocial; notificar o caso.',
@@ -206,6 +234,16 @@
         { id: 'coingestao_nalox', nome: 'Pesquisa de coingestões (incluindo paracetamol)', custoTempoMin: 30, impactoVitalidade: 0, impactoPaciencia: -2, essencial: true, resultado: 'Sem outra substância relevante evidente; segue a dúvida sobre associações do medicamento ingerido, que devem ser pesquisadas.' },
         { id: 'tc_cranio_nalox', nome: 'Tomografia de crânio', custoTempoMin: 30, impactoVitalidade: -8, impactoPaciencia: -10, essencial: false, resultado: 'Sem lesão. Atrasar o tratamento da hipoventilação para fazer este exame não se justifica.' }
       ],
+      // Tabela PW e plano de cuidado (clinic-farmacoterapia.js). Rascunho até revisão do farmacêutico (revisado_por).
+      farmacoterapia: {
+        status: 'rascunho',
+        revisado_por: null,
+        fonte: 'Cipolle RJ, Strand LM, Morley PC. Pharmaceutical Care Practice. 3ª ed. McGraw-Hill, 2012',
+        prm: [
+          { classe: 'seguranca', categoria: 'PW-6', descricao: 'Dose alta de opioide em quem não tem tolerância: depressão respiratória.', objetivo: ['OBJ-seguranca'], intervencao: ['educar', 'prescritor', 'monitorar', 'urgencia'], monitoramento: ['sintomas', 'alarme'] },
+          { classe: 'necessidade', categoria: 'PW-1', descricao: 'Precisa do antagonista naloxona em doses tituladas, com observação pelo risco de ressedação.', objetivo: ['OBJ-necessidade'], intervencao: ['prescritor', 'monitorar', 'urgencia'], monitoramento: ['sintomas', 'alarme'] },
+        ]
+      },
       gabaritoPreceptor: {
         diagnostico: 'Intoxicação exógena aguda por opioide, com depressão respiratória e rebaixamento da consciência (síndrome opioide).',
         conduta: 'Abrir a via aérea e ventilar com bolsa-válvula-máscara e oxigênio, porque a hipoxemia é o risco imediato; administrar naloxona em doses tituladas, repetidas até restabelecer a ventilação adequada, sem a meta de acordar a pessoa por completo, para evitar abstinência abrupta em quem tem dependência física; lembrar que a naloxona tem ação mais curta do que muitos opioides, com risco de nova depressão respiratória (ressedação), e por isso manter observação prolongada, com novas doses ou infusão conforme o protocolo do serviço; pesquisar coingestões e associações com outros fármacos; contatar o CIATox; notificar o caso, orientar a família sobre guarda segura de medicamentos controlados e sobre o acesso à naloxona.',
