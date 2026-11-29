@@ -15,7 +15,8 @@
   background: var(--laift-bg); border: 1px solid var(--laift-border); border-top: 4px solid var(--module-accent);
 }
 .bu-item-topo { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 6px; }
-.bu-nome { margin: 0; font-size: 1.1rem; text-transform: capitalize; }
+.bu-nome { margin: 0; font-size: 1.1rem; }
+.bu-nome::first-letter, .bu-ficha-titulo::first-letter { text-transform: uppercase; }
 .bu-chips { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px; }
 .bu-chip { padding: 2px 10px; border-radius: var(--laift-radius-pill); font-size: 0.8rem; background: var(--laift-surface-alt); border: 1px solid var(--laift-border); }
 .bu-chip-sistema { background: var(--laift-info-soft); }
@@ -23,7 +24,7 @@
 .bu-abrir { align-self: flex-start; }
 .bu-vazio { padding: 16px; color: var(--laift-muted); }
 .bu-voltar { margin: 0 0 12px; }
-.bu-ficha-titulo { margin: 0 0 12px; font-size: 1.4rem; text-transform: capitalize; }
+.bu-ficha-titulo { margin: 0 0 12px; font-size: 1.4rem; }
 .bu-ficha-titulo:focus { outline: none; }
 .bu-ficha-cab { display: grid; grid-template-columns: minmax(0, 1fr); gap: 14px; margin: 0 0 12px; }
 @media (min-width: 720px) { .bu-ficha-cab { grid-template-columns: minmax(200px, 300px) minmax(0, 1fr); } }

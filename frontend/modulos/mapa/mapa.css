@@ -21,7 +21,9 @@ html[data-theme="dark"], html.laift-always-dark {
   }
 }
 .mp-grade { display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; }
-@media (min-width: 900px) { .mp-grade { grid-template-columns: 300px minmax(0, 1fr); } }
+/* No celular o mapa vem primeiro; os controles ficam logo abaixo. */
+.mp-area { order: -1; }
+@media (min-width: 900px) { .mp-grade { grid-template-columns: 300px minmax(0, 1fr); } .mp-area { order: 0; } }
 .mp-painel { display: flex; flex-direction: column; gap: 10px; margin: 0; }
 .mp-grupo { margin: 10px 0 6px; font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.04em; color: var(--laift-muted); }
 .mp-grupo:first-child { margin-top: 0; }
