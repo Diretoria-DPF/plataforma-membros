@@ -236,6 +236,9 @@ test('catálogo, artes, contexto da Guia e _headers: 9 módulos, os nativos com 
   }
   const headers = read('_headers');
   assert.doesNotMatch(headers, /modulos\/treino|DPF Saúde/);
-  for (const id of IDS) assert.match(headers, new RegExp(`/modulos/${id}/\\*\\n  ! Content-Security-Policy\\n  Content-Security-Policy: frame-ancestors 'self' https://dpflabs.com https://www.dpflabs.com`));
+  // A mesma regra de frame-ancestors dos módulos que já existem (a da Clínica), repetida em cada pasta nova.
+  const regra = /\/modulos\/clinica\/\*\n(  ! Content-Security-Policy\n  Content-Security-Policy: frame-ancestors [^\n]+)/.exec(headers);
+  assert.ok(regra, 'regra da Clínica encontrada');
+  for (const id of IDS) assert.ok(headers.includes(`/modulos/${id}/*\n${regra[1]}\n`), `${id}: frame-ancestors como os outros módulos`);
   for (const f of ['home-v3.js', 'learn-v2.js', 'assistant-hints.js']) assert.doesNotMatch(read(f), /\bosce\b|clipboard/, `${f}: sem a entrada antiga`);
 });

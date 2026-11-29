@@ -4,17 +4,22 @@ Mudanças relevantes da plataforma, da mais recente para a mais antiga. As datas
 
 ## [Não publicado]
 
-### Adicionado (29/11/2026: módulos do app DPF Saúde & Treino na Início e no Aprender)
-- **Cinco módulos novos no catálogo** (`modulos/shared/catalogo.js`), com ícone e cor na Início v3 e no Aprender:
-  - **Treino OSCE**: tabela PW e plano de cuidado por caixas de seleção, com devolutiva;
-  - **Bulário**;
-  - **Saúde**: atalhos oficiais, guias e lembretes guardados só no aparelho;
-  - **Lâminas e célula**;
-  - **Mapa de saúde**.
-- **Código:** cópia estática do build do app em `frontend/modulos/treino/`. Roda só no navegador, com casos fictícios, e todo o conteúdo está em rascunho até revisão.
-- **Segurança:** CSP própria em `<meta>` e `frame-ancestors` no `_headers`.
-- **Testes:** os que contavam 5 módulos agora contam 10.
-- **Reversão:** voltar ao ramo `backup/antes-modulos-29-11`, ou reverter o commit e publicar.
+### Alterado (29/11/2026: módulos integrados à LAIFT, sem cópia de outro app)
+- **Saiu a cópia estática do outro app** (`frontend/modulos/treino/`) e o módulo "Treino OSCE", que duplicava a Clínica Virtual. Nenhuma tela da LAIFT mostra outra marca.
+- **OSCE farmacêutico dentro da Clínica Virtual**: aba nova "Farmacoterapia (PW)" no caso (`clinic-farmacoterapia.js`, regras puras, e `clinic-farmacoterapia-ui.js`):
+  - **Tabela PW** por caixas: 4 necessidades e 7 categorias;
+  - **Plano de cuidado**: problema, objetivo terapêutico, intervenção (só educar, encaminhar ao prescritor, monitorar ou orientar urgência/192) e monitoramento;
+  - devolutiva com acertou, faltou e marcado a mais, mais a explicação curta. Não muda a nota do preceptor.
+  - **Gabarito** no campo `farmacoterapia` dos 8 casos do plantão, em rascunho (`revisado_por: null`). Fonte: Cipolle, Strand e Morley, *Pharmaceutical Care Practice*, 3ª ed., 2012. Caso gerado por IA ou do acervo não tem gabarito, e a tela avisa.
+- **Quatro módulos nativos**, cada um com pasta, `index.html` (CSP em `<meta>`, `laift-identity.js`, tokens da LAIFT) e tela próprios. A base comum fica em `modulos/shared/laift-modulo.css` e `laift-modulo.js`:
+  - **Bulário** (`modulos/bulario/`): 18 fichas com busca, filtros por classe, parte do corpo e condição, "como funciona" e ficha detalhada (linguagem simples ou técnica, termos explicáveis, embalagem fictícia, analogias). Selo "Conteúdo educativo — não substitui a bula oficial nem o farmacêutico";
+  - **Saúde** (`modulos/saude/`): atalhos oficiais (Meu SUS Digital, ANS, 136, 192, 188), guias da consulta e do exame e lembretes só no aparelho (`localStorage`, título sem dado pessoal, "Apagar toda a agenda");
+  - **Lâminas e célula** (`modulos/laminas/`): quiz de 8 lâminas desenhadas em SVG (macro, micro e zoom) e célula interativa com 13 organelas e o citosol;
+  - **Mapa de saúde** (`modulos/mapa/`): mapa-múndi com camadas da OMS e do Banco Mundial. Os dados ficam em `dados/*.json` no próprio site, sem chamada a terceiros.
+- **Catálogo com 9 módulos** (os 5 de antes mais os 4 nativos, caminhos `modulos/<id>/index.html`), com arte e cor na Início v3 e no Aprender, contexto da Guia e `frame-ancestors` no `_headers` para cada pasta. Cache `v55`.
+- **Conteúdo**: portado do app de origem para JavaScript simples, sem TypeScript nem build, só em português e todo em rascunho até a revisão do farmacêutico.
+- **Testes**: novos `clinic-farmacoterapia.test.mjs` e `modulos-nativos.test.mjs` (PW, plano de cuidado, filtros do bulário, agenda, lâminas, célula, mapa e padrão das páginas) e o E2E `modulos-nativos` (cada módulo aberto pela Início, no computador e no celular). Os testes que contavam módulos agora contam 9.
+- **Reversão:** reverter os commits do ramo `claude/modulos-nativos` e publicar.
 
 ### Alterado (Memória de estudo: texto final e jornada guiada)
 - **Consentimento**: texto conferido com o código (`docs/memoria-consentimento.md`), com declaração de 18 anos na tela (não gravada no servidor), cartão do Perfil em 3 passos e "Agora não" sem reabrir na sessão; passo opcional no onboarding de membro e admin, só quando o cartão está disponível. Sem telemetria nova, flags desligadas.
