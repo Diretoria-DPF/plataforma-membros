@@ -79,8 +79,23 @@ https://:version.:name.:subdomain.workers.dev/*
   ! Content-Security-Policy
   Content-Security-Policy: frame-ancestors 'self' https://dpflabs.com https://www.dpflabs.com
 
-# Treino OSCE, Bulário, Saúde, Lâminas e Mapa (cópia estática do app DPF Saúde & Treino; roda só no navegador)
-/modulos/treino/*
+# Bulário (módulo nativo; roda só no navegador)
+/modulos/bulario/*
+  ! Content-Security-Policy
+  Content-Security-Policy: frame-ancestors 'self' https://dpflabs.com https://www.dpflabs.com
+
+# Saúde (módulo nativo; roda só no navegador)
+/modulos/saude/*
+  ! Content-Security-Policy
+  Content-Security-Policy: frame-ancestors 'self' https://dpflabs.com https://www.dpflabs.com
+
+# Lâminas e célula (módulo nativo; roda só no navegador)
+/modulos/laminas/*
+  ! Content-Security-Policy
+  Content-Security-Policy: frame-ancestors 'self' https://dpflabs.com https://www.dpflabs.com
+
+# Mapa de saúde (módulo nativo; roda só no navegador)
+/modulos/mapa/*
   ! Content-Security-Policy
   Content-Security-Policy: frame-ancestors 'self' https://dpflabs.com https://www.dpflabs.com
 

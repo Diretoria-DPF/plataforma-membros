@@ -88,9 +88,9 @@ test('todayItems: quiz do dia só com dados do servidor; simulado e caso clínic
   assert.deepEqual(v2.todayItems(null).map((i) => i.kind), ['simulado', 'caso']);
 });
 
-test('moduleCards: dez módulos com aproveitamento real; sem dado, convite; nunca número inventado', () => {
+test('moduleCards: nove módulos com aproveitamento real; sem dado, convite; nunca número inventado', () => {
   const cards = v2.moduleCards({ farmacologia: { attempts: 5, accuracyPct: 72 }, toxicologia: { attempts: 2, accuracyPct: null }, laboratorio: { attempts: 1, accuracyPct: 140 } });
-  assert.deepEqual(cards.map((c) => c.id), ['farmaco', 'toxico', 'clinica', 'lab', 'anatomia', 'osce', 'bulario', 'saude', 'laminas', 'mapa']);
+  assert.deepEqual(cards.map((c) => c.id), ['farmaco', 'toxico', 'clinica', 'lab', 'anatomia', 'bulario', 'saude', 'laminas', 'mapa']);
   assert.equal(cards[0].text, '72% de acerto');
   assert.equal(cards[1].text, '2 atividades');
   assert.equal(cards[2].text, 'Comece por aqui');
@@ -145,7 +145,7 @@ test('buildToday e buildModules: ações das linhas e dos cartões', () => {
   today[2].listeners.click();
   assert.deepEqual(calls, [['open', 'farmaco'], ['open', 'clinica']]);
   const mods = all(v2.buildModules(ctx), (n) => n.tag === 'button');
-  assert.equal(mods.length, 10);
+  assert.equal(mods.length, 9);
   mods[3].listeners.click();
   assert.deepEqual(calls[2], ['sheet', 'lab']);
 });

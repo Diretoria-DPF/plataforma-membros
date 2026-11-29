@@ -24,10 +24,10 @@ function countQuestions(rel) {
   return sandbox.allQuestions.length;
 }
 
-test('dez módulos, com nomes únicos e sem "&"', () => {
-  assert.deepEqual(C.MODULES.map((m) => m.id), ['farmaco', 'toxico', 'clinica', 'lab', 'anatomia', 'osce', 'bulario', 'saude', 'laminas', 'mapa']);
+test('nove módulos, com nomes únicos e sem "&"', () => {
+  assert.deepEqual(C.MODULES.map((m) => m.id), ['farmaco', 'toxico', 'clinica', 'lab', 'anatomia', 'bulario', 'saude', 'laminas', 'mapa']);
   const names = C.MODULES.map((m) => m.name);
-  assert.equal(new Set(names).size, 10);
+  assert.equal(new Set(names).size, 9);
   names.forEach((n) => assert.ok(!n.includes('&')));
 });
 

@@ -117,9 +117,9 @@ test('todayItems: quiz do dia, próximo evento e votação aberta; só entra o q
   assert.match(v3.todayItems({ nextEvents: [{ title: 'X', eventDate: '2026-11-05T22:00:00Z', isRegistered: true }] }, null, NOW)[0].sub, /Inscrição confirmada/);
 });
 
-test('subjectCards: dez assuntos com cor, arte e aproveitamento real; sem dado, convite', () => {
+test('subjectCards: nove assuntos com cor, arte e aproveitamento real; sem dado, convite', () => {
   const cards = v3.subjectCards({ farmacologia: { attempts: 5, accuracyPct: 72 }, toxicologia: { attempts: 2, accuracyPct: null }, clinica: { attempts: 0, accuracyPct: null } });
-  assert.deepEqual(cards.map((c) => c.id), ['farmaco', 'toxico', 'clinica', 'lab', 'anatomia', 'osce', 'bulario', 'saude', 'laminas', 'mapa']);
+  assert.deepEqual(cards.map((c) => c.id), ['farmaco', 'toxico', 'clinica', 'lab', 'anatomia', 'bulario', 'saude', 'laminas', 'mapa']);
   assert.equal(cards[0].pct, 72);
   assert.equal(cards[0].text, '72% de acerto');
   assert.equal(cards[1].pct, null);
@@ -218,12 +218,12 @@ test('"Para hoje" e "Seus assuntos": botões reais, faixa com cartões, barra co
   assert.equal(v3.buildToday(ctxFor(fakeDoc(), { eng: null, summary: {} }).ctx), null, 'sem itens, a seção some');
   const subjects = v3.buildSubjects(ctx);
   const cards = all(subjects, (n) => hasClass(n, 'v3-subject'));
-  assert.equal(cards.length, 10);
+  assert.equal(cards.length, 9);
   assert.equal(cards[0].style.props['--c1'], '#0f6f62');
   const bar = all(cards[0], (n) => hasClass(n, 'v3-bar'))[0];
   assert.equal(bar.attrs['aria-label'], 'Aproveitamento de 70%');
   assert.equal(all(cards[1], (n) => hasClass(n, 'v3-bar'))[0].attrs['aria-label'], 'Sem nota registrada');
-  assert.equal(all(subjects, (n) => n.tag === 'svg').length >= 10, true);
+  assert.equal(all(subjects, (n) => n.tag === 'svg').length >= 9, true);
 });
 
 test('carga: usa resumo, engajamento e estatísticas reais, marca o painel e descarta resposta atrasada', async () => {

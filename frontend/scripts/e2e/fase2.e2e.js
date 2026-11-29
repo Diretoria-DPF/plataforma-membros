@@ -100,7 +100,7 @@ async function memberScenario() {
     }));
     check(stats.accuracy === '87%' && stats.answered === '30' && stats.sims === '3' && stats.cases === '2' && stats.lab === '1',
       'hub mostra as estatísticas de apiLearnGetMyStats (' + [stats.accuracy, stats.answered, stats.sims, stats.cases, stats.lab].join(', ') + ')');
-    check(stats.modules === 10 && stats.toxPct === '90%' && stats.labPct === '—', 'desempenho por módulo renderizado (10 módulos; sem nota → "—")');
+    check(stats.modules === 9 && stats.toxPct === '90%' && stats.labPct === '—', 'desempenho por módulo renderizado (9 módulos; sem nota → "—")');
     check(stats.badges === 7 && stats.unlocked === 3, 'conquistas renderizadas com o estado vindo do servidor (3 de 7)');
     check(stats.hostileAsText && stats.injectedImg === 0, 'rótulo de conquista é renderizado como texto (sem HTML injetado)');
     const statsCall = app.calls.worker.find((c) => c.action === 'apiLearnGetMyStats');

@@ -94,7 +94,7 @@ async function flagOnScenario(vp) {
     check(((await page.textContent('.v3-streak')) || '').replace(/\s+/g, '') === '4diasseguidos', 'sequência de 4 dias');
     check((await page.locator('.v3-today li').count()) === 3, 'Para hoje: quiz do dia, próximo evento e votação aberta');
     check((await page.textContent('.v3-today')).includes('Aula aberta de Toxicologia'), 'o evento vem do resumo real');
-    check((await page.locator('.v3-subject').count()) === 10, 'dez assuntos (5 originais + 5 do app de treino)');
+    check((await page.locator('.v3-subject').count()) === 9, 'nove assuntos (5 originais + 4 nativos)');
     check(((await page.textContent('.v3-subject')) || '').includes('72% de acerto'), 'progresso do assunto vem das estatísticas reais');
 
     const strip = await page.locator('.v3-strip').evaluate((n) => ({ scrollable: n.scrollWidth > n.clientWidth, snap: getComputedStyle(n).scrollSnapType, overflowX: getComputedStyle(n).overflowX }));
