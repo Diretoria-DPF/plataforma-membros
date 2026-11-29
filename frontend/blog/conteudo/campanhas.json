@@ -16,7 +16,7 @@
       "serie": "campanhas",
       "ordem_na_serie": 1,
       "icone": "laco",
-      "fixado": true,
+      "fixado": false,
       "leitura_min": 17,
       "status": "ativo",
       "fontes": [
@@ -1438,6 +1438,1371 @@
           "tom": "atencao",
           "titulo": "Atenção",
           "texto": "Material educacional. Não substitui consulta nem orientação de profissional de saúde. Notou alguma alteração nas mamas? Procure uma Unidade Básica de Saúde. Compartilhe com quem você ama."
+        }
+      ]
+    },
+    {
+      "slug": "novembro-azul-2026",
+      "titulo": "Novembro Azul 2026: saúde do homem, sinais de alerta e seus direitos",
+      "resumo": "Entenda o Novembro Azul, a saúde do homem e o câncer de próstata no Brasil e no mundo: sinais de alerta, SUS, direitos, mitos e verdades.",
+      "data": "2026-11-29",
+      "atualizado_em": "2026-11-29",
+      "tags": [
+        "novembro-azul",
+        "saude-do-homem",
+        "cancer-de-prostata",
+        "prevencao",
+        "direitos"
+      ],
+      "serie": "campanhas",
+      "ordem_na_serie": 2,
+      "icone": "laco",
+      "fixado": true,
+      "leitura_min": 18,
+      "status": "ativo",
+      "fontes": [
+        "docs/blog/campanhas/novembro-azul/fatos-prostata.md (checado em 2026-11-29)",
+        "docs/blog/campanhas/novembro-azul/fatos-homem.md (checado em 2026-11-29)",
+        "docs/blog/campanhas/novembro-azul/fatos-direitos-mitos.md (checado em 2026-11-29)",
+        "docs/blog/campanhas/novembro-azul/fatos-brasil-mundo.md (checado em 2026-11-29)"
+      ],
+      "blocos": [
+        {
+          "t": "destaque",
+          "tom": "atencao",
+          "texto": "Conteúdo educativo. Não substitui consulta com profissional de saúde. Notou algum sinal diferente no seu corpo? Procure uma Unidade Básica de Saúde."
+        },
+        {
+          "t": "p",
+          "texto": "Este texto explica o que é o Novembro Azul e mostra números do câncer de próstata no Brasil e no mundo. Também traz os sinais que pedem avaliação, o caminho no SUS, seus direitos e alguns mitos."
+        },
+        {
+          "t": "sumario",
+          "titulo": "Nesta publicação"
+        },
+        {
+          "t": "h2",
+          "texto": "O que é o Novembro Azul"
+        },
+        {
+          "t": "p",
+          "texto": "Segundo o Ministério da Saúde, novembro é o mês de conscientização, isto é, de chamar a atenção para a saúde do homem. O cuidado, porém, vale o ano todo. [Ministério da Saúde](#ref-hom-ms-cuidado-2025)."
+        },
+        {
+          "t": "fatos",
+          "itens": [
+            {
+              "rotulo": "Quando",
+              "valor": "Em novembro"
+            },
+            {
+              "rotulo": "Foco",
+              "valor": "Saúde do homem"
+            },
+            {
+              "rotulo": "Política",
+              "valor": "PNAISH: Política Nacional de Atenção Integral à Saúde do Homem"
+            }
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "A PNAISH foi instituída no Sistema Único de Saúde (SUS) pela [Portaria nº 1.944, de 2009](#ref-hom-portaria-1944), do Ministério da Saúde. Em 2021, a [Portaria GM/MS nº 3.562/2021](#ref-hom-portaria-3562) alterou a norma que trata da política."
+        },
+        {
+          "t": "p",
+          "texto": "A política tem cinco eixos, isto é, temas principais, segundo o [Ministério da Saúde](#ref-hom-ms-saude-homem):"
+        },
+        {
+          "t": "lista",
+          "itens": [
+            "Acesso e acolhimento",
+            "Saúde sexual e saúde reprodutiva",
+            "Paternidade e cuidado",
+            "Doenças prevalentes (as mais comuns) na população masculina",
+            "Prevenção de violências e acidentes"
+          ]
+        },
+        {
+          "t": "h2",
+          "texto": "Por que os homens procuram menos o serviço de saúde"
+        },
+        {
+          "t": "p",
+          "texto": "Segundo o Ministério da Saúde, os homens raramente procuram a Unidade Básica de Saúde (UBS), o posto de saúde mais perto de casa, para prevenção. Assim, chegam com a doença em estado mais agravado. [Ministério da Saúde (2022)](#ref-hom-ms-prevencao-2022)."
+        },
+        {
+          "t": "p",
+          "texto": "A expectativa de vida ao nascer é o número médio de anos que se espera viver. Em 2025, foi de 73,5 anos para os homens e 80,1 anos para as mulheres, segundo dados do IBGE divulgados pela [Agência Gov](#ref-hom-ibge-vida-2025). A diferença é de 6,6 anos."
+        },
+        {
+          "t": "p",
+          "texto": "A própria política cita barreiras que afastam os homens do atendimento. Veja as principais, segundo o [documento de princípios da política, de 2008](#ref-hom-pnaish-principios):"
+        },
+        {
+          "t": "lista",
+          "itens": [
+            "Horário: o funcionamento dos serviços coincide com a carga horária do trabalho.",
+            "Cultura: a doença é vista como sinal de fragilidade.",
+            "Medo: o medo de que o médico descubra que algo vai mal com a saúde."
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "Fora do Brasil, o quadro é parecido. Em relatório divulgado em 2019, a [OPAS](#ref-mun-opas-masculinidades-2019) (Organização Pan-Americana da Saúde) estimou que 1 em cada 5 homens nas Américas não chegaria aos 50 anos. Segundo ela, os homens tendem a cuidar menos de si e a demorar a buscar atendimento."
+        },
+        {
+          "t": "h2",
+          "texto": "Os números no Brasil"
+        },
+        {
+          "t": "p",
+          "texto": "Os números a seguir são do [Instituto Nacional de Câncer (INCA)](#ref-pro-inca-sintese-2026). Alguns são estimativas, e os anos são diferentes. Cada número traz o seu ano."
+        },
+        {
+          "t": "p",
+          "texto": "Sem contar o câncer de pele não melanoma, um dos tipos de câncer de pele, o câncer de próstata é o mais frequente entre os homens no Brasil e em todas as regiões, segundo a estimativa do [INCA](#ref-pro-inca-sintese-2026) para 2026 a 2028."
+        },
+        {
+          "t": "painel",
+          "titulo": "Câncer de próstata em números",
+          "kpis": [
+            {
+              "valor": 77920,
+              "casas": 0,
+              "sufixo": " por ano",
+              "rotulo": "casos novos de câncer de próstata no Brasil",
+              "detalhe": "Estimativa do INCA para 2026 a 2028.",
+              "ref": "pro-inca-sintese-2026"
+            },
+            {
+              "valor": 74.62,
+              "casas": 2,
+              "sufixo": " por 100 mil homens",
+              "rotulo": "taxa bruta estimada de casos novos no Brasil",
+              "detalhe": "Estimativa do INCA para 2026 a 2028.",
+              "ref": "pro-inca-sintese-2026"
+            },
+            {
+              "valor": 17826,
+              "casas": 0,
+              "sufixo": " mortes",
+              "rotulo": "por câncer de próstata no Brasil, em 2024",
+              "ref": "pro-inca-populacao"
+            }
+          ],
+          "graficos": [
+            {
+              "titulo": "Taxa bruta estimada por região",
+              "unidade": "casos por 100 mil homens",
+              "casas": 2,
+              "itens": [
+                {
+                  "rotulo": "Sudeste",
+                  "valores": [
+                    94.9
+                  ]
+                },
+                {
+                  "rotulo": "Nordeste",
+                  "valores": [
+                    70.49
+                  ]
+                },
+                {
+                  "rotulo": "Centro-Oeste",
+                  "valores": [
+                    68.95
+                  ]
+                },
+                {
+                  "rotulo": "Sul",
+                  "valores": [
+                    56.09
+                  ]
+                },
+                {
+                  "rotulo": "Norte",
+                  "valores": [
+                    29.94
+                  ]
+                }
+              ],
+              "nota": "Estimativa do INCA para 2026 a 2028, por região. A taxa bruta não é ajustada pela idade da população: sozinha, não mostra se um homem de uma região tem mais risco que outro.",
+              "ref": "pro-inca-sintese-2026"
+            }
+          ]
+        },
+        {
+          "t": "h2",
+          "texto": "No Brasil: a realidade por região"
+        },
+        {
+          "t": "painel",
+          "titulo": "Bahia e Salvador em números",
+          "kpis": [
+            {
+              "valor": 6540,
+              "casas": 0,
+              "sufixo": " casos novos",
+              "rotulo": "estimados na Bahia em 2026",
+              "detalhe": "O número de casos depende do tamanho da população. Entre os estados, a Bahia fica atrás só de São Paulo, Minas Gerais e Rio de Janeiro. [Estimativa por estado](#ref-br-inca-estados-2026).",
+              "ref": "br-inca-bahia-2026"
+            },
+            {
+              "valor": 1070,
+              "casas": 0,
+              "sufixo": " casos novos",
+              "rotulo": "estimados em Salvador em 2026",
+              "detalhe": "As taxas de Salvador estão na tabela abaixo. [Estimativa de Salvador](#ref-br-inca-salvador-2026).",
+              "ref": "br-inca-salvador-2026"
+            }
+          ],
+          "tabelas": [
+            {
+              "titulo": "Taxas estimadas para 2026, por 100 mil homens",
+              "colunas": [
+                "Local",
+                "Taxa bruta",
+                "Taxa ajustada por idade"
+              ],
+              "linhas": [
+                [
+                  "Bahia",
+                  90.43,
+                  63.16
+                ],
+                [
+                  "Salvador",
+                  88.66,
+                  70.27
+                ]
+              ],
+              "nota": "Estimativas do INCA para 2026, não contagens. Taxa bruta: sem ajuste pela idade da população. Taxa ajustada: ajustada pela idade, com população padrão. A taxa bruta, sozinha, não mostra se um local tem mais risco que outro. [Fonte de Salvador](#ref-br-inca-salvador-2026).",
+              "ref": "br-inca-bahia-2026",
+              "casas": 2
+            }
+          ]
+        },
+        {
+          "t": "h2",
+          "texto": "A próstata e o câncer de próstata"
+        },
+        {
+          "t": "p",
+          "texto": "A próstata é uma glândula do homem. Ela fica abaixo da bexiga, envolve a uretra (o canal da urina) e produz parte do sêmen, o líquido da ejaculação. [Ministério da Saúde](#ref-pro-ms-prostata)."
+        },
+        {
+          "t": "p",
+          "texto": "Na fase inicial, o câncer de próstata costuma não dar sinais. [INCA](#ref-pro-inca-populacao)."
+        },
+        {
+          "t": "h2",
+          "texto": "Sinais que pedem avaliação"
+        },
+        {
+          "t": "p",
+          "texto": "Procure a UBS se notar algum destes sinais. Segundo o [INCA](#ref-pro-inca-populacao), eles pedem avaliação:"
+        },
+        {
+          "t": "lista",
+          "itens": [
+            "Dificuldade para urinar.",
+            "Jato de urina mais fraco.",
+            "Necessidade de urinar mais vezes, de dia ou à noite.",
+            "Sangue na urina."
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "Na maior parte das vezes, esses sintomas não são causados por câncer. Mesmo assim, precisam ser investigados ([INCA](#ref-pro-inca-populacao))."
+        },
+        {
+          "t": "destaque",
+          "tom": "atencao",
+          "texto": "Sintoma não espera novembro. Procure uma UBS."
+        },
+        {
+          "t": "h2",
+          "texto": "Fatores de risco"
+        },
+        {
+          "t": "lista",
+          "itens": [
+            "Idade: os casos e as mortes aumentam de forma significativa [depois dos 60 anos](#ref-pro-inca-populacao).",
+            "Família: ter [pai ou irmão com câncer de próstata antes dos 60 anos](#ref-pro-inca-populacao) aumenta o risco.",
+            "Excesso de gordura corporal: sobrepeso e obesidade aumentam o risco de câncer de próstata avançado ([INCA](#ref-pro-inca-populacao)).",
+            "Homens negros (dado dos EUA): nos Estados Unidos, o câncer de próstata ocorre mais neles do que em homens brancos, segundo o [NCI](#ref-pro-nci-rastreamento)."
+          ]
+        },
+        {
+          "t": "h2",
+          "texto": "Rastreamento: o que dizem as fontes"
+        },
+        {
+          "t": "p",
+          "texto": "Rastreamento é examinar quem não tem sintoma ([INCA](#ref-pro-inca-profissionais)). O Ministério da Saúde não recomenda o rastreamento populacional do câncer de próstata ([Nota Técnica nº 9/2023](#ref-pro-ms-nt-9-2023)). O INCA também não recomenda exames de rotina com essa finalidade ([INCA](#ref-pro-inca-populacao))."
+        },
+        {
+          "t": "p",
+          "texto": "O motivo: o rastreamento aumenta os diagnósticos sem reduzir de forma significativa as mortes pela doença, e traz importantes danos à saúde ([Nota Técnica nº 9/2023](#ref-pro-ms-nt-9-2023))."
+        },
+        {
+          "t": "p",
+          "texto": "Por isso, o Ministério orienta que campanhas não convoquem homens sem sintomas para o PSA, exame de sangue que mede uma proteína da próstata ([Ministério da Saúde](#ref-pro-ms-prostata)), nem para o toque retal ([Nota Técnica nº 9/2023](#ref-pro-ms-nt-9-2023))."
+        },
+        {
+          "t": "p",
+          "texto": "Os danos incluem falsos positivos, isto é, resultados que indicam câncer quando ele não existe ([INCA](#ref-pro-inca-profissionais)). Também há o sobrediagnóstico e o sobretratamento: achar tumores de crescimento lento e tratar o que talvez não causaria problemas ([INCA](#ref-pro-inca-profissionais))."
+        },
+        {
+          "t": "comparativo",
+          "rotulos": {
+            "tema": "Tema",
+            "antes": "Sem sintomas",
+            "agora": "Com sintomas"
+          },
+          "itens": [
+            {
+              "tema": "O que fazer",
+              "antes": "Converse com a equipe de saúde sobre seus riscos. Se quiser o exame, decidam juntos.",
+              "agora": "Procure a UBS para ser investigado ([Ministério da Saúde](#ref-pro-ms-noticia-2024)). Não espere novembro.",
+              "ref": "pro-ms-nt-9-2023"
+            },
+            {
+              "tema": "O que é",
+              "antes": "Rastreamento: exame em quem não tem sintoma.",
+              "agora": "Diagnóstico precoce: investigação de quem tem sinal ou sintoma.",
+              "ref": "pro-inca-profissionais"
+            },
+            {
+              "tema": "Quem decide",
+              "antes": "Você e o profissional de saúde, juntos, com base nos riscos e benefícios.",
+              "agora": "A equipe de saúde investiga os sinais e indica os exames.",
+              "ref": "pro-inca-profissionais"
+            }
+          ]
+        },
+        {
+          "t": "h2",
+          "texto": "No mundo"
+        },
+        {
+          "t": "painel",
+          "titulo": "Câncer de próstata no mundo",
+          "kpis": [
+            {
+              "valor": 1546112,
+              "casas": 0,
+              "sufixo": " casos novos",
+              "rotulo": "no mundo em 2024, segundo a IARC (Agência Internacional de Pesquisa em Câncer)",
+              "detalhe": "Em homens, é o segundo câncer em número de casos, atrás só do de pulmão.",
+              "ref": "mun-iarc-mundo-2024"
+            },
+            {
+              "valor": 419849,
+              "casas": 0,
+              "sufixo": " mortes",
+              "rotulo": "por câncer de próstata no mundo em 2024, segundo a IARC",
+              "ref": "mun-iarc-prostata-2024"
+            }
+          ],
+          "graficos": [
+            {
+              "titulo": "Casos novos por continente em 2024",
+              "unidade": "casos",
+              "casas": 0,
+              "itens": [
+                {
+                  "rotulo": "Europa",
+                  "valores": [
+                    462099
+                  ]
+                },
+                {
+                  "rotulo": "Ásia",
+                  "valores": [
+                    426203
+                  ]
+                },
+                {
+                  "rotulo": "América do Norte",
+                  "valores": [
+                    306913
+                  ]
+                },
+                {
+                  "rotulo": "América Latina e Caribe",
+                  "valores": [
+                    215448
+                  ]
+                },
+                {
+                  "rotulo": "África",
+                  "valores": [
+                    111533
+                  ]
+                },
+                {
+                  "rotulo": "Oceania",
+                  "valores": [
+                    23916
+                  ]
+                }
+              ],
+              "nota": "Totais por continente, não taxas. Não mostram o risco de cada homem.",
+              "ref": "mun-iarc-prostata-2024"
+            }
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "Nos Estados Unidos, a [USPSTF](#ref-pro-uspstf-2018), força-tarefa de especialistas, publicou em 2018 que, dos 55 aos 69 anos, a decisão sobre o PSA de rastreamento é individual. A partir dos 70 anos, ela é contra esse exame."
+        },
+        {
+          "t": "comparativo",
+          "titulo": "Como alguns órgãos tratam o rastreamento",
+          "rotulos": {
+            "tema": "Órgão",
+            "antes": "O que diz",
+            "agora": "Detalhe"
+          },
+          "itens": [
+            {
+              "tema": "Reino Unido: comitê nacional de rastreamento (UK NSC), 2026",
+              "antes": "Não recomenda rastrear todos os homens com o PSA (antígeno prostático específico).",
+              "agora": "Concluiu que rastrear toda a população provavelmente faria mais mal que bem (segundo editorial científico de 2026).",
+              "ref": "mun-editorial-psa-2026"
+            },
+            {
+              "tema": "EUA: Instituto Nacional do Câncer (NCI), resumo para profissionais, 2025",
+              "antes": "A evidência não basta para dizer se o PSA ou o exame de toque reduz mortes por câncer de próstata.",
+              "agora": "Descreve falso positivo (resultado que indica doença que não existe), sobrediagnóstico (achar tumor que não causaria problema) e riscos da biópsia e do tratamento. Não traz diretriz formal.",
+              "ref": "mun-nci-pdq-profissionais"
+            },
+            {
+              "tema": "Agência Internacional de Pesquisa em Câncer (IARC)",
+              "antes": "Aponta grandes diferenças de casos e mortes entre países.",
+              "agora": "Considera o sobrediagnóstico (achar tumor que não causaria problema) uma preocupação séria.",
+              "ref": "mun-iarc-tema"
+            }
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "Órgãos de outros países pesam benefícios e danos de formas diferentes. No Brasil, vale a orientação do Ministério da Saúde e do INCA: sem sintoma, não há exame de rotina, e quem quiser o exame conversa com a equipe sobre riscos e benefícios ([Nota Técnica nº 9/2023](#ref-pro-ms-nt-9-2023)). Com sintoma, procure a UBS."
+        },
+        {
+          "t": "h2",
+          "texto": "Exames: PSA, toque e biópsia"
+        },
+        {
+          "t": "guia",
+          "itens": [
+            {
+              "icone": "laboratorio",
+              "nome": "PSA",
+              "campos": [
+                {
+                  "rotulo": "O que é",
+                  "texto": "Exame de sangue que mede uma proteína da próstata."
+                },
+                {
+                  "rotulo": "O que o resultado quer dizer",
+                  "texto": "Valor alto pode ser câncer, mas também doença benigna da próstata. Sozinho, não confirma o câncer."
+                }
+              ],
+              "ref": "pro-ms-prostata"
+            },
+            {
+              "icone": "clinica",
+              "nome": "Toque retal",
+              "campos": [
+                {
+                  "rotulo": "O que é",
+                  "texto": "Exame feito pelo médico, que avalia o tamanho, a forma e a textura da próstata."
+                },
+                {
+                  "rotulo": "Quem indica",
+                  "texto": "O profissional de saúde, ao investigar sinais ou numa decisão compartilhada."
+                }
+              ],
+              "ref": "pro-ms-prostata"
+            },
+            {
+              "icone": "laboratorio",
+              "nome": "Biópsia",
+              "campos": [
+                {
+                  "rotulo": "O que é",
+                  "texto": "Retirada de pedaços do tecido da próstata para análise."
+                },
+                {
+                  "rotulo": "O que confirma",
+                  "texto": "A biópsia é o exame que confirma o câncer de próstata."
+                }
+              ],
+              "ref": "pro-ms-prostata"
+            }
+          ]
+        },
+        {
+          "t": "h2",
+          "texto": "O caminho no SUS"
+        },
+        {
+          "t": "p",
+          "texto": "Pela [Portaria nº 6.591/2025](#ref-br-portaria-6591), a atenção primária (a UBS) é a principal porta de entrada do cuidado do câncer no SUS. Em caso de suspeita, a UBS avalia e encaminha para a rede de oncologia (cuidado do câncer) ([Ministério da Saúde](#ref-br-ms-atencao-cancer))."
+        },
+        {
+          "t": "p",
+          "texto": "Segundo o [Ministério da Saúde (2023)](#ref-br-ms-cuidados-2023), na UBS o homem encontra, entre outros serviços:"
+        },
+        {
+          "t": "lista",
+          "itens": [
+            "Acolhimento e consultas",
+            "Vacinação e atualização do cartão de vacinação",
+            "Cuidado com a boca",
+            "Pré-natal do parceiro",
+            "Controle do tabagismo"
+          ]
+        },
+        {
+          "t": "etapas",
+          "itens": [
+            {
+              "titulo": "Sinais",
+              "texto": "Com sinais ou sintomas, procure a UBS. A orientação é buscar atendimento sem demora ([Ministério da Saúde](#ref-pro-ms-noticia-2024))."
+            },
+            {
+              "titulo": "Exames",
+              "texto": "Quando a principal suspeita é câncer, os exames devem ser feitos em até 30 dias, com pedido justificado do médico ([Lei nº 13.896/2019](#ref-dir-lei-13896))."
+            },
+            {
+              "titulo": "Diagnóstico",
+              "texto": "A biópsia confirma o câncer de próstata ([Ministério da Saúde](#ref-pro-ms-prostata))."
+            },
+            {
+              "titulo": "Tratamento",
+              "texto": "O primeiro tratamento deve começar em até 60 dias, contados do diagnóstico em laudo patológico (o laudo do exame de tecido). Pode ser antes, se o caso exigir ([Lei nº 12.732/2012](#ref-dir-lei-12732)). Para a lei, o tratamento começa com a cirurgia, a radioterapia ou a quimioterapia."
+            }
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "No SUS, o tratamento é feito em hospitais habilitados em oncologia, chamados Unacon (Unidade de Assistência de Alta Complexidade em Oncologia) ou Cacon (Centro de Assistência de Alta Complexidade em Oncologia) ([Ministério da Saúde](#ref-pro-ms-tratamento-sus))."
+        },
+        {
+          "t": "p",
+          "texto": "As opções mais comuns são cirurgia, radioterapia (uso de radiação contra o tumor) e terapia hormonal (tratamento que age sobre os hormônios). O tratamento depende de cada caso ([INCA](#ref-pro-inca-profissionais))."
+        },
+        {
+          "t": "p",
+          "texto": "Em alguns casos de baixo risco, pode-se adotar a vigilância ativa: acompanhar de perto, com exames periódicos, em vez de tratar logo ([INCA](#ref-pro-inca-profissionais))."
+        },
+        {
+          "t": "h2",
+          "texto": "Câncer de pênis e de testículo"
+        },
+        {
+          "t": "guia",
+          "itens": [
+            {
+              "icone": "anatomia",
+              "nome": "Câncer de pênis",
+              "campos": [
+                {
+                  "rotulo": "Fatores de risco",
+                  "texto": "Má higiene íntima, fimose (estreitamento do prepúcio) e infecção pelo vírus HPV (papilomavírus humano)."
+                },
+                {
+                  "rotulo": "Sinais",
+                  "texto": "Ferida ou úlcera que persiste. Caroço na glande (a cabeça do pênis), no prepúcio ou no corpo do pênis. Mudança de cor ou de espessura da pele. Procure avaliação se notar algum deles."
+                },
+                {
+                  "rotulo": "Prevenção",
+                  "texto": "Lave o pênis todo dia com água e sabão, e use preservativo em qualquer relação sexual. A vacina contra o HPV é recomendada para todas as pessoas que podem receber a vacina ([INCA](#ref-hom-inca-penis-prof))."
+                }
+              ],
+              "ref": "hom-inca-penis"
+            },
+            {
+              "icone": "anatomia",
+              "nome": "Câncer de testículo",
+              "campos": [
+                {
+                  "rotulo": "Quem tem mais",
+                  "texto": "É mais comum em faixas etárias jovens ([INCA](#ref-hom-inca-testiculo-prof))."
+                },
+                {
+                  "rotulo": "Sinal mais comum",
+                  "texto": "Nódulo duro no testículo, geralmente sem dor."
+                },
+                {
+                  "rotulo": "O que fazer",
+                  "texto": "Ao notar alguma alteração, procure avaliação médica, de preferência com um urologista."
+                },
+                {
+                  "rotulo": "Exame sem sinais",
+                  "texto": "O INCA não recomenda rastreamento do câncer de testículo em quem não tem sinais ([INCA](#ref-hom-inca-testiculo-prof)). Mas considera o autoexame dos testículos um hábito importante para notar alterações cedo, mesmo sem um jeito padrão de fazê-lo ([INCA](#ref-hom-inca-testiculo))."
+                }
+              ],
+              "ref": "hom-inca-testiculo"
+            }
+          ]
+        },
+        {
+          "t": "h2",
+          "texto": "Cuidado em cada fase da vida"
+        },
+        {
+          "t": "faixas",
+          "itens": [
+            {
+              "faixa": "adolescentes",
+              "rotulo": "Adolescentes",
+              "texto": "A vacina contra o HPV (papilomavírus humano) é indicada no SUS para meninas e meninos de 9 a 14 anos.",
+              "ref": "hom-ms-hpv-2026"
+            },
+            {
+              "faixa": "jovens",
+              "rotulo": "Jovens",
+              "texto": "O câncer de testículo é mais comum em faixas etárias jovens.",
+              "dicas": [
+                "Notou um caroço duro no testículo? Procure um médico, de preferência urologista. [INCA](#ref-hom-inca-testiculo)."
+              ],
+              "ref": "hom-inca-testiculo-prof"
+            },
+            {
+              "faixa": "adultas",
+              "rotulo": "Adultos",
+              "texto": "Sem sintoma, converse com a equipe de saúde sobre seus riscos. A decisão sobre o exame é compartilhada com o profissional.",
+              "ref": "pro-ms-nt-9-2023"
+            },
+            {
+              "faixa": "idosas",
+              "rotulo": "Idosos",
+              "idade": "a partir de 60 anos",
+              "texto": "Depois dos 60 anos, os casos e as mortes por câncer de próstata aumentam de forma importante.",
+              "dicas": [
+                "Sem sintoma, converse sobre seus riscos. Com sinais urinários, procure a UBS."
+              ],
+              "ref": "pro-inca-populacao"
+            },
+            {
+              "faixa": "todas",
+              "rotulo": "Todas as idades",
+              "texto": "Com sinal ou sintoma, procure atendimento médico sem demora. Procure a UBS do seu bairro.",
+              "ref": "pro-ms-noticia-2024"
+            }
+          ]
+        },
+        {
+          "t": "h2",
+          "texto": "Seus direitos"
+        },
+        {
+          "t": "guia",
+          "itens": [
+            {
+              "nome": "Programa de controle do câncer de próstata",
+              "campos": [
+                {
+                  "rotulo": "O que a lei prevê",
+                  "texto": "Um programa nacional. Os exames de detecção precoce são feitos quando o médico considerar necessário."
+                },
+                {
+                  "rotulo": "Lei",
+                  "texto": "Lei nº 10.289/2001"
+                },
+                {
+                  "rotulo": "Como pedir",
+                  "texto": "Com sintoma, procure a UBS do seu bairro."
+                }
+              ],
+              "ref": "dir-lei-10289"
+            },
+            {
+              "nome": "Exames em até 30 dias",
+              "campos": [
+                {
+                  "rotulo": "O que a lei prevê",
+                  "texto": "Quando a principal suspeita é câncer, os exames para confirmar o diagnóstico devem ser feitos em até 30 dias, com pedido justificado do médico."
+                },
+                {
+                  "rotulo": "Lei",
+                  "texto": "Lei nº 13.896/2019"
+                },
+                {
+                  "rotulo": "Como pedir",
+                  "texto": "Leve os sinais à UBS e peça a investigação."
+                }
+              ],
+              "ref": "dir-lei-13896"
+            },
+            {
+              "nome": "Tratamento em até 60 dias",
+              "campos": [
+                {
+                  "rotulo": "O que a lei prevê",
+                  "texto": "O primeiro tratamento do câncer pelo SUS deve começar em até 60 dias após o diagnóstico em laudo patológico. Para a lei, o tratamento começa com a cirurgia, a radioterapia ou a quimioterapia."
+                },
+                {
+                  "rotulo": "Lei",
+                  "texto": "Lei nº 12.732/2012"
+                },
+                {
+                  "rotulo": "Como pedir",
+                  "texto": "Depois do diagnóstico, converse com a equipe de saúde sobre o início do tratamento."
+                }
+              ],
+              "ref": "dir-lei-12732"
+            },
+            {
+              "nome": "Política Nacional de Prevenção e Controle do Câncer",
+              "campos": [
+                {
+                  "rotulo": "O que a lei prevê",
+                  "texto": "Institui a Política Nacional de Prevenção e Controle do Câncer no SUS."
+                },
+                {
+                  "rotulo": "Lei",
+                  "texto": "Lei nº 14.758/2023"
+                }
+              ],
+              "ref": "dir-lei-14758"
+            },
+            {
+              "nome": "Acompanhante durante o tratamento",
+              "campos": [
+                {
+                  "rotulo": "O que a lei prevê",
+                  "texto": "Quem já tem diagnóstico de câncer, homem ou mulher, tem direito a acompanhante no atendimento e no período de tratamento."
+                },
+                {
+                  "rotulo": "Para quem vale",
+                  "texto": "Vale para quem já tem o diagnóstico. A lei não cobre consulta ou exame antes disso."
+                },
+                {
+                  "rotulo": "Lei",
+                  "texto": "Lei nº 14.238/2021"
+                }
+              ],
+              "ref": "dir-lei-14238"
+            },
+            {
+              "nome": "Acompanhante para pessoa idosa",
+              "campos": [
+                {
+                  "rotulo": "O que a lei prevê",
+                  "texto": "Pessoa com 60 anos ou mais, internada ou em observação, tem direito a acompanhante."
+                },
+                {
+                  "rotulo": "Lei",
+                  "texto": "Lei nº 10.741/2003"
+                },
+                {
+                  "rotulo": "Como pedir",
+                  "texto": "Avise a equipe do hospital ao ser internado."
+                }
+              ],
+              "ref": "dir-lei-10741"
+            },
+            {
+              "nome": "Auxílio por incapacidade sem carência",
+              "campos": [
+                {
+                  "rotulo": "O que a regra prevê",
+                  "texto": "Quem tem câncer e contribui para o INSS pode receber o benefício sem cumprir a carência (tempo mínimo de contribuição), se a perícia confirmar a incapacidade."
+                },
+                {
+                  "rotulo": "Como pedir",
+                  "texto": "Procure o INSS para pedir o benefício."
+                }
+              ],
+              "ref": "dir-inss-auxilio"
+            },
+            {
+              "nome": "Isenção de Imposto de Renda",
+              "campos": [
+                {
+                  "rotulo": "O que a regra prevê",
+                  "texto": "Quem tem câncer é isento de Imposto de Renda sobre aposentadoria, reforma e pensão, com laudo de serviço médico oficial."
+                },
+                {
+                  "rotulo": "Como pedir",
+                  "texto": "Veja os documentos pedidos na [página do INCA](#ref-dir-inca-direitos)."
+                }
+              ],
+              "ref": "dir-inca-direitos"
+            },
+            {
+              "nome": "FGTS e PIS/Pasep na fase sintomática",
+              "campos": [
+                {
+                  "rotulo": "O que a regra prevê",
+                  "texto": "Na fase sintomática (quando a doença já dá sinais), você pode sacar o FGTS com relatório médico emitido há no máximo 30 dias. Quem se cadastrou no PIS ou no Pasep antes de 1988 também pode sacar o saldo."
+                },
+                {
+                  "rotulo": "Como pedir",
+                  "texto": "Veja os documentos pedidos na [página do INCA](#ref-dir-inca-direitos)."
+                }
+              ],
+              "ref": "dir-inca-direitos"
+            }
+          ]
+        },
+        {
+          "t": "h2",
+          "texto": "Mitos e verdades"
+        },
+        {
+          "t": "deck",
+          "instrucao": "Toque em cada carta para ver a resposta.",
+          "cartas": [
+            {
+              "frase": "Homem sem sintoma deve fazer PSA todo ano.",
+              "veredito": "mito",
+              "explicacao": "O INCA não recomenda exame de rotina para quem não tem sintoma. Quem quer fazer o exame deve conversar com a equipe de saúde sobre riscos e benefícios, segundo o [Ministério da Saúde](#ref-pro-ms-nt-9-2023).",
+              "ref": "pro-inca-populacao"
+            },
+            {
+              "frase": "PSA alto quer dizer câncer.",
+              "veredito": "mito",
+              "explicacao": "O PSA é um exame de sangue que mede uma proteína da próstata. Valor alto pode vir de câncer, mas também de doença benigna da próstata. Para confirmar, é preciso fazer biópsia.",
+              "ref": "pro-ms-prostata"
+            },
+            {
+              "frase": "Câncer de próstata sempre dá sintoma.",
+              "veredito": "mito",
+              "explicacao": "No começo, o câncer de próstata costuma não dar sinais ([INCA](#ref-pro-inca-populacao)). Mesmo assim, o INCA não recomenda exames de rotina para quem não tem sintoma. Converse com a equipe sobre seus riscos, sobretudo se houver casos na família.",
+              "ref": "pro-inca-populacao"
+            },
+            {
+              "frase": "Todo tratamento deixa o homem impotente ou incontinente.",
+              "veredito": "depende",
+              "explicacao": "Perda de urina e dificuldade de ereção são efeitos possíveis, não certos. Converse com a equipe sobre os efeitos de cada opção.",
+              "ref": "pro-inca-profissionais"
+            },
+            {
+              "frase": "Só homem idoso tem câncer de próstata.",
+              "veredito": "depende",
+              "explicacao": "O risco cresce com a idade, sobretudo depois dos 60 anos. Antes dos 40, a doença é rara, segundo a [American Cancer Society](#ref-mit-acs-risco).",
+              "ref": "pro-inca-populacao"
+            },
+            {
+              "frase": "A limpeza diária ajuda a prevenir o câncer de pênis.",
+              "veredito": "verdade",
+              "explicacao": "Sim, a limpeza diária com água e sabão ajuda. Mas ela não é o único cuidado: o preservativo é imprescindível em qualquer relação sexual, segundo o [INCA](#ref-hom-inca-penis).",
+              "ref": "hom-inca-penis"
+            },
+            {
+              "frase": "Sintoma urinário é sempre câncer.",
+              "veredito": "mito",
+              "explicacao": "Na maior parte das vezes, esses sintomas não são causados por câncer. Mesmo assim, precisam ser investigados.",
+              "ref": "pro-inca-populacao"
+            },
+            {
+              "frase": "O toque retal é o único exame que importa.",
+              "veredito": "mito",
+              "explicacao": "No toque retal, o médico avalia tamanho, forma e textura da próstata. Há também o PSA, e a confirmação do câncer depende de biópsia.",
+              "ref": "pro-ms-prostata"
+            }
+          ]
+        },
+        {
+          "t": "h2",
+          "texto": "Cuidado com promessas de cura"
+        },
+        {
+          "t": "p",
+          "texto": "A Agência Nacional de Vigilância Sanitária (Anvisa) diz que suplemento não pode prometer curar, tratar ou prevenir doença. Se prometer, desconfie de golpe. [Fonte](#ref-anv-golpe-2026)."
+        },
+        {
+          "t": "p",
+          "texto": "A Anvisa também alerta para vídeos falsos feitos com inteligência artificial (deepfake), que imitam a imagem e a voz de pessoas para vender produtos. [Fonte](#ref-anv-golpe-2026)."
+        },
+        {
+          "t": "p",
+          "texto": "Para conferir um suplemento, use o site de consultas da Anvisa. O rótulo de produto registrado ou notificado traz a frase “Alimento registrado na Anvisa” ou “Alimento notificado na Anvisa”, com o número. Sem notificação nem sempre quer dizer irregular, e produto regularizado não prova que trata doença. [Como saber](#ref-anv-consulta-suplemento)."
+        },
+        {
+          "t": "h2",
+          "texto": "Saúde mental também é saúde"
+        },
+        {
+          "t": "p",
+          "texto": "Pedir ajuda é cuidado. Em 2021, o Brasil registrou 15.507 suicídios, e 77,8% deles foram de homens ([Boletim Epidemiológico](#ref-hom-ms-boletim-suicidio)). Se você está sofrendo ou pensa em tirar a própria vida, fale com alguém de confiança e procure ajuda agora. Veja onde, segundo o [Ministério da Saúde](#ref-hom-ms-suicidio-prevencao):"
+        },
+        {
+          "t": "lista",
+          "itens": [
+            "CAPS (Centro de Atenção Psicossocial) e UBS.",
+            "Em emergência: UPA 24h, SAMU no 192, pronto-socorro ou hospital.",
+            "CVV (Centro de Valorização da Vida): ligue 188. A ligação é gratuita e funciona 24 horas, todos os dias."
+          ]
+        },
+        {
+          "t": "h2",
+          "texto": "Hábitos que ajudam"
+        },
+        {
+          "t": "p",
+          "texto": "Estes hábitos podem reduzir o risco, mas não eliminam a chance de adoecer."
+        },
+        {
+          "t": "habitos",
+          "itens": [
+            {
+              "emoji": "🏃",
+              "titulo": "Cuide do peso e mexa-se",
+              "efeito": "reduz-risco",
+              "texto": "Sobrepeso e obesidade aumentam o risco de câncer de próstata avançado, segundo o INCA. A [OMS](#ref-hom-oms-atividade) recomenda pelo menos 150 minutos por semana de atividade física moderada para adultos.",
+              "ref": "pro-inca-populacao"
+            },
+            {
+              "emoji": "🍷",
+              "titulo": "Evite a bebida alcoólica",
+              "efeito": "evitar",
+              "texto": "Não existe nível de consumo de álcool considerado seguro em relação ao risco de câncer, segundo a OMS.",
+              "ref": "hom-oms-alcool"
+            },
+            {
+              "emoji": "🚭",
+              "titulo": "Não fume",
+              "efeito": "evitar",
+              "texto": "O tabagismo tem relação com vários tipos de câncer. O Sistema Único de Saúde (SUS) oferece tratamento gratuito para quem quer parar.",
+              "ref": "hom-inca-tabagismo"
+            },
+            {
+              "emoji": "🧼",
+              "titulo": "Higiene íntima diária",
+              "efeito": "protege",
+              "texto": "Lave o pênis todo dia com água e sabão. O preservativo é imprescindível em qualquer relação sexual.",
+              "ref": "hom-inca-penis"
+            },
+            {
+              "emoji": "💉",
+              "titulo": "Vacina contra o HPV",
+              "efeito": "protege",
+              "texto": "O INCA recomenda a vacina para todas as pessoas que podem receber a vacina. No SUS, a de rotina é para meninas e meninos de 9 a 14 anos, segundo o [Ministério da Saúde](#ref-hom-ms-hpv-2026).",
+              "ref": "hom-inca-penis-prof"
+            }
+          ]
+        },
+        {
+          "t": "h2",
+          "texto": "Referências"
+        },
+        {
+          "t": "referencias",
+          "itens": [
+            {
+              "id": "hom-ms-cuidado-2025",
+              "titulo": "Ministério da Saúde fortalece ações para ampliar o cuidado à saúde dos homens",
+              "orgao": "Ministério da Saúde",
+              "href": "https://www.gov.br/saude/pt-br/assuntos/noticias/2025/novembro/ministerio-da-saude-fortalece-acoes-para-ampliar-o-cuidado-a-saude-dos-homens",
+              "acesso": "2026-11-29",
+              "tipo": "noticia"
+            },
+            {
+              "id": "hom-portaria-1944",
+              "titulo": "Portaria nº 1.944, de 2009: institui a Política Nacional de Atenção Integral à Saúde do Homem",
+              "orgao": "Ministério da Saúde",
+              "href": "https://bvsms.saude.gov.br/bvs/saudelegis/gm/2009/prt1944_27_08_2009.html",
+              "acesso": "2026-11-29",
+              "tipo": "lei"
+            },
+            {
+              "id": "hom-portaria-3562",
+              "titulo": "Portaria GM/MS nº 3.562, de 2021: Política Nacional de Atenção Integral à Saúde do Homem",
+              "orgao": "Ministério da Saúde",
+              "href": "https://bvsms.saude.gov.br/bvs/saudelegis/gm/2021/prt3562_15_12_2021.html",
+              "acesso": "2026-11-29",
+              "tipo": "lei"
+            },
+            {
+              "id": "hom-ms-saude-homem",
+              "titulo": "Saúde do Homem",
+              "orgao": "Ministério da Saúde",
+              "href": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/s/saude-do-homem",
+              "acesso": "2026-11-29",
+              "tipo": "guia"
+            },
+            {
+              "id": "hom-ms-prevencao-2022",
+              "titulo": "Saúde do homem: acompanhamento e prevenção podem reduzir casos de doenças crônicas",
+              "orgao": "Ministério da Saúde",
+              "href": "https://www.gov.br/saude/pt-br/assuntos/noticias/2022/novembro/saude-do-homem-acompanhamento-e-prevencao-podem-reduzir-casos-de-doencas-cronicas-nao-transmissiveis",
+              "acesso": "2026-11-29",
+              "tipo": "noticia"
+            },
+            {
+              "id": "hom-ibge-vida-2025",
+              "titulo": "Expectativa de vida no Brasil alcança 76,9 anos (dados do IBGE para 2025)",
+              "orgao": "Agência Gov",
+              "href": "https://agenciagov.ebc.com.br/noticias/202611/expectativa-de-vida-no-brasil-alcanca-76-9-anos-e-bate-recorde-historico",
+              "acesso": "2026-11-29",
+              "tipo": "noticia"
+            },
+            {
+              "id": "hom-pnaish-principios",
+              "titulo": "Política Nacional de Atenção Integral à Saúde do Homem: princípios e diretrizes (2008)",
+              "orgao": "Ministério da Saúde",
+              "href": "https://bvsms.saude.gov.br/bvs/publicacoes/politica_nacional_atencao_homem.pdf",
+              "acesso": "2026-11-29",
+              "tipo": "guia"
+            },
+            {
+              "id": "pro-inca-sintese-2026",
+              "titulo": "Estimativa 2026: síntese de resultados e comentários",
+              "orgao": "Instituto Nacional de Câncer (INCA)",
+              "href": "https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/sintese-de-resultados-e-comentarios",
+              "acesso": "2026-11-29",
+              "tipo": "dados"
+            },
+            {
+              "id": "pro-inca-populacao",
+              "titulo": "Câncer de próstata: versão para população",
+              "orgao": "Instituto Nacional de Câncer (INCA)",
+              "href": "https://www.gov.br/inca/pt-br/assuntos/cancer/tipos/prostata/versao-para-populacao",
+              "acesso": "2026-11-29",
+              "tipo": "guia"
+            },
+            {
+              "id": "pro-ms-prostata",
+              "titulo": "Saúde de A a Z: câncer de próstata",
+              "orgao": "Ministério da Saúde",
+              "href": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/c/cancer-de-prostata",
+              "acesso": "2026-11-29",
+              "tipo": "guia"
+            },
+            {
+              "id": "br-inca-bahia-2026",
+              "titulo": "Bahia: estimativa dos casos novos",
+              "orgao": "Instituto Nacional de Câncer (INCA)",
+              "href": "https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/bahia",
+              "acesso": "2026-11-29",
+              "tipo": "dados"
+            },
+            {
+              "id": "br-inca-salvador-2026",
+              "titulo": "Salvador: estimativa dos casos novos",
+              "orgao": "Instituto Nacional de Câncer (INCA)",
+              "href": "https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/salvador",
+              "acesso": "2026-11-29",
+              "tipo": "dados"
+            },
+            {
+              "id": "br-inca-estados-2026",
+              "titulo": "Estimativa 2026: casos novos por estado",
+              "orgao": "Instituto Nacional de Câncer (INCA)",
+              "href": "https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/brasil/por-estado",
+              "acesso": "2026-11-29",
+              "tipo": "dados"
+            },
+            {
+              "id": "br-portaria-6591",
+              "titulo": "Portaria GM/MS nº 6.591, de 2025: Rede de Prevenção e Controle do Câncer",
+              "orgao": "Ministério da Saúde",
+              "href": "https://bvsms.saude.gov.br/bvs/saudelegis/gm/2025/prt6591_07_02_2025.html",
+              "acesso": "2026-11-29",
+              "tipo": "lei"
+            },
+            {
+              "id": "br-ms-atencao-cancer",
+              "titulo": "Atenção ao Câncer",
+              "orgao": "Ministério da Saúde",
+              "href": "https://www.gov.br/saude/pt-br/composicao/saes/atencao-ao-cancer",
+              "acesso": "2026-11-29",
+              "tipo": "guia"
+            },
+            {
+              "id": "br-ms-cuidados-2023",
+              "titulo": "Confira cuidados ofertados no SUS para a saúde do homem",
+              "orgao": "Ministério da Saúde",
+              "href": "https://www.gov.br/saude/pt-br/assuntos/noticias/2023/agosto/confira-cuidados-ofertados-no-sus-para-a-saude-do-homem",
+              "acesso": "2026-11-29",
+              "tipo": "noticia"
+            },
+            {
+              "id": "mun-iarc-mundo-2024",
+              "titulo": "World fact sheet, GLOBOCAN 2024",
+              "orgao": "International Agency for Research on Cancer (IARC)",
+              "href": "https://gco.iarc.who.int/media/globocan/factsheets/populations/900-world-fact-sheet.pdf",
+              "acesso": "2026-11-29",
+              "tipo": "dados"
+            },
+            {
+              "id": "mun-iarc-prostata-2024",
+              "titulo": "Prostate fact sheet, GLOBOCAN 2024",
+              "orgao": "International Agency for Research on Cancer (IARC)",
+              "href": "https://gco.iarc.who.int/media/globocan/factsheets/cancers/27-prostate-fact-sheet.pdf",
+              "acesso": "2026-11-29",
+              "tipo": "dados"
+            },
+            {
+              "id": "mun-opas-masculinidades-2019",
+              "titulo": "1 in 5 men will not reach the age of 50 in the Americas",
+              "orgao": "Organização Pan-Americana da Saúde (OPAS)",
+              "href": "https://www.paho.org/en/news/18-11-2019-1-5-men-will-not-reach-age-50-americas-due-issues-relating-toxic-masculinity",
+              "acesso": "2026-11-29",
+              "tipo": "noticia"
+            },
+            {
+              "id": "mun-editorial-psa-2026",
+              "titulo": "A turning point in the prostate-specific antigen screening debate",
+              "orgao": "Investigative and Clinical Urology (2026)",
+              "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13747901/",
+              "doi": "10.4111/icu.20260392",
+              "acesso": "2026-11-29",
+              "tipo": "artigo"
+            },
+            {
+              "id": "mun-nci-pdq-profissionais",
+              "titulo": "Prostate Cancer Screening (PDQ), versão para profissionais",
+              "orgao": "National Cancer Institute (EUA)",
+              "href": "https://www.cancer.gov/types/prostate/hp/prostate-screening-pdq",
+              "acesso": "2026-11-29",
+              "tipo": "guia"
+            },
+            {
+              "id": "mun-iarc-tema",
+              "titulo": "Prostate cancer",
+              "orgao": "International Agency for Research on Cancer (IARC)",
+              "href": "https://www.iarc.who.int/cancer-type/prostate-cancer/",
+              "acesso": "2026-11-29",
+              "tipo": "guia"
+            },
+            {
+              "id": "anv-golpe-2026",
+              "titulo": "Viu alguém indicando medicamento ou suplemento alimentar? Cuidado, pode não ser seguro",
+              "orgao": "Agência Nacional de Vigilância Sanitária (Anvisa)",
+              "href": "https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2026/viu-alguem-indicando-medicamento-ou-suplemento-alimentar-cuidado-pode-nao-ser-seguro",
+              "acesso": "2026-11-29",
+              "tipo": "noticia"
+            },
+            {
+              "id": "anv-consulta-suplemento",
+              "titulo": "Como saber se um suplemento alimentar é autorizado?",
+              "orgao": "Agência Nacional de Vigilância Sanitária (Anvisa)",
+              "href": "https://www.gov.br/anvisa/pt-br/assuntos/alimentos/suplementos-alimentares/como-saber-se-um-suplemento-alimentar-e-autorizado",
+              "acesso": "2026-11-29",
+              "tipo": "guia"
+            },
+            {
+              "id": "pro-ms-nt-9-2023",
+              "titulo": "Nota Técnica nº 9/2023: recomendação pelo não rastreamento populacional do câncer de próstata",
+              "orgao": "Ministério da Saúde",
+              "href": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2023/nota-tecnica-no-9-2023.pdf",
+              "acesso": "2026-11-29",
+              "tipo": "guia"
+            },
+            {
+              "id": "pro-inca-profissionais",
+              "titulo": "Câncer de próstata: versão para profissionais de saúde",
+              "orgao": "Instituto Nacional de Câncer (INCA)",
+              "href": "https://www.gov.br/inca/pt-br/assuntos/cancer/tipos/prostata/versao-para-profissionais-de-saude",
+              "acesso": "2026-11-29",
+              "tipo": "guia"
+            },
+            {
+              "id": "pro-ms-noticia-2024",
+              "titulo": "Saúde orienta que a atenção aos sinais e sintomas traz mais benefícios que o rastreamento populacional",
+              "orgao": "Ministério da Saúde",
+              "href": "https://www.gov.br/saude/pt-br/assuntos/noticias/2024/novembro/saude-orienta-que-a-atencao-aos-sinais-e-sintomas-traz-mais-beneficios-que-o-rastreamento-populacional",
+              "acesso": "2026-11-29",
+              "tipo": "noticia"
+            },
+            {
+              "id": "pro-ms-tratamento-sus",
+              "titulo": "Saúde de A a Z: tratamento do câncer",
+              "orgao": "Ministério da Saúde",
+              "href": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/c/cancer/tratamento",
+              "acesso": "2026-11-29",
+              "tipo": "guia"
+            },
+            {
+              "id": "pro-nci-rastreamento",
+              "titulo": "Prostate Cancer Screening (PDQ), versão para pacientes",
+              "orgao": "National Cancer Institute (EUA)",
+              "href": "https://www.cancer.gov/types/prostate/patient/prostate-screening-pdq",
+              "acesso": "2026-11-29",
+              "tipo": "guia"
+            },
+            {
+              "id": "pro-uspstf-2018",
+              "titulo": "Screening for Prostate Cancer: US Preventive Services Task Force Recommendation Statement",
+              "orgao": "US Preventive Services Task Force (JAMA, 2018)",
+              "href": "https://jamanetwork.com/journals/jama/fullarticle/2680553",
+              "doi": "10.1001/jama.2018.3710",
+              "acesso": "2026-11-29",
+              "tipo": "artigo"
+            },
+            {
+              "id": "dir-lei-13896",
+              "titulo": "Lei nº 13.896/2019",
+              "orgao": "Presidência da República (Planalto)",
+              "href": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/lei/L13896.htm",
+              "acesso": "2026-11-29",
+              "tipo": "lei"
+            },
+            {
+              "id": "dir-lei-12732",
+              "titulo": "Lei nº 12.732/2012",
+              "orgao": "Presidência da República (Planalto)",
+              "href": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2012/lei/l12732.htm",
+              "acesso": "2026-11-29",
+              "tipo": "lei"
+            },
+            {
+              "id": "hom-inca-penis",
+              "titulo": "Câncer de pênis: versão para a população",
+              "orgao": "Instituto Nacional de Câncer (INCA)",
+              "href": "https://www.gov.br/inca/pt-br/assuntos/cancer/tipos/penis/versao-para-populacao",
+              "acesso": "2026-11-29",
+              "tipo": "guia"
+            },
+            {
+              "id": "hom-inca-penis-prof",
+              "titulo": "Câncer de pênis: versão para profissionais de saúde",
+              "orgao": "Instituto Nacional de Câncer (INCA)",
+              "href": "https://www.gov.br/inca/pt-br/assuntos/cancer/tipos/penis/versao-para-profissionais-de-saude",
+              "acesso": "2026-11-29",
+              "tipo": "guia"
+            },
+            {
+              "id": "hom-inca-testiculo",
+              "titulo": "Câncer de testículo: versão para a população",
+              "orgao": "Instituto Nacional de Câncer (INCA)",
+              "href": "https://www.gov.br/inca/pt-br/assuntos/cancer/tipos/testiculo/versao-para-populacao",
+              "acesso": "2026-11-29",
+              "tipo": "guia"
+            },
+            {
+              "id": "hom-inca-testiculo-prof",
+              "titulo": "Câncer de testículo: versão para profissionais de saúde",
+              "orgao": "Instituto Nacional de Câncer (INCA)",
+              "href": "https://www.gov.br/inca/pt-br/assuntos/cancer/tipos/testiculo/versao-para-profissionais-de-saude",
+              "acesso": "2026-11-29",
+              "tipo": "guia"
+            },
+            {
+              "id": "dir-lei-10289",
+              "titulo": "Lei nº 10.289/2001 (Programa Nacional de Controle do Câncer de Próstata)",
+              "orgao": "Presidência da República (Planalto)",
+              "href": "https://www.planalto.gov.br/ccivil_03/leis/leis_2001/l10289.htm",
+              "acesso": "2026-11-29",
+              "tipo": "lei"
+            },
+            {
+              "id": "dir-lei-14758",
+              "titulo": "Lei nº 14.758/2023 (Política Nacional de Prevenção e Controle do Câncer)",
+              "orgao": "Presidência da República (Planalto)",
+              "href": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/L14758.htm",
+              "acesso": "2026-11-29",
+              "tipo": "lei"
+            },
+            {
+              "id": "dir-inss-auxilio",
+              "titulo": "Auxílio por incapacidade temporária",
+              "orgao": "Instituto Nacional do Seguro Social (INSS)",
+              "href": "https://www.gov.br/inss/pt-br/direitos-e-deveres/beneficios-por-incapacidade/auxilio-por-incapacidade-temporaria",
+              "acesso": "2026-11-29",
+              "tipo": "guia"
+            },
+            {
+              "id": "dir-inca-direitos",
+              "titulo": "Direitos sociais da pessoa com câncer",
+              "orgao": "Instituto Nacional de Câncer (INCA)",
+              "href": "https://www.gov.br/inca/pt-br/acesso-a-informacao/perguntas-frequentes/direitos-sociais-da-pessoa-com-cancer",
+              "acesso": "2026-11-29",
+              "tipo": "guia"
+            },
+            {
+              "id": "dir-lei-14238",
+              "titulo": "Lei nº 14.238/2021 (Estatuto da Pessoa com Câncer)",
+              "orgao": "Presidência da República (Planalto)",
+              "href": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/L14238.htm",
+              "acesso": "2026-11-29",
+              "tipo": "lei"
+            },
+            {
+              "id": "dir-lei-10741",
+              "titulo": "Lei nº 10.741/2003 (Estatuto da Pessoa Idosa)",
+              "orgao": "Presidência da República (Planalto)",
+              "href": "https://www.planalto.gov.br/ccivil_03/leis/2003/l10.741.htm",
+              "acesso": "2026-11-29",
+              "tipo": "lei"
+            },
+            {
+              "id": "mit-acs-risco",
+              "titulo": "Prostate Cancer Risk Factors",
+              "orgao": "American Cancer Society",
+              "href": "https://www.cancer.org/cancer/types/prostate-cancer/causes-risks-prevention/risk-factors.html",
+              "acesso": "2026-11-29",
+              "tipo": "guia"
+            },
+            {
+              "id": "hom-ms-hpv-2026",
+              "titulo": "Jovens de 15 a 19 anos podem se vacinar contra o HPV até dezembro",
+              "orgao": "Ministério da Saúde",
+              "href": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/julho/jovens-de-15-a-19-anos-podem-se-vacinar-contra-o-hpv-ate-dezembro",
+              "acesso": "2026-11-29",
+              "tipo": "noticia"
+            },
+            {
+              "id": "hom-ms-boletim-suicidio",
+              "titulo": "Boletim Epidemiológico, volume 55, número 4 (2024): suicídios no Brasil de 2010 a 2021",
+              "orgao": "Ministério da Saúde",
+              "href": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/boletins/epidemiologicos/edicoes/2024/boletim-epidemiologico-volume-55-no-04.pdf",
+              "acesso": "2026-11-29",
+              "tipo": "dados"
+            },
+            {
+              "id": "hom-ms-suicidio-prevencao",
+              "titulo": "Prevenção do suicídio: onde buscar ajuda",
+              "orgao": "Ministério da Saúde",
+              "href": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/s/suicidio-prevencao",
+              "acesso": "2026-11-29",
+              "tipo": "guia"
+            },
+            {
+              "id": "hom-oms-atividade",
+              "titulo": "Physical activity",
+              "orgao": "Organização Mundial da Saúde (OMS)",
+              "href": "https://www.who.int/news-room/fact-sheets/detail/physical-activity",
+              "acesso": "2026-11-29",
+              "tipo": "guia"
+            },
+            {
+              "id": "hom-oms-alcool",
+              "titulo": "Alcohol and cancer",
+              "orgao": "Organização Mundial da Saúde (OMS), Escritório Europeu",
+              "href": "https://www.who.int/europe/news-room/fact-sheets/item/alcohol-and-cancer",
+              "acesso": "2026-11-29",
+              "tipo": "guia"
+            },
+            {
+              "id": "hom-inca-tabagismo",
+              "titulo": "Tabagismo",
+              "orgao": "Instituto Nacional de Câncer (INCA)",
+              "href": "https://www.gov.br/inca/pt-br/assuntos/causas-e-prevencao-do-cancer/tabagismo",
+              "acesso": "2026-11-29",
+              "tipo": "guia"
+            }
+          ]
+        },
+        {
+          "t": "contato",
+          "titulo": "Fale com a Liga"
+        },
+        {
+          "t": "destaque",
+          "tom": "atencao",
+          "titulo": "Atenção",
+          "texto": "Conteúdo educativo. Não substitui consulta com profissional de saúde. Notou algum sinal diferente no seu corpo? Procure uma Unidade Básica de Saúde."
         }
       ]
     }

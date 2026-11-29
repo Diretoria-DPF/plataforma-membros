@@ -1,0 +1,70 @@
+{
+  "parte": 1,
+  "blocos": [
+    { "t": "destaque", "tom": "atencao", "texto": "Conteúdo educativo. Não substitui consulta com profissional de saúde. Notou algum sinal diferente no seu corpo? Procure uma Unidade Básica de Saúde." },
+    { "t": "p", "texto": "Este texto explica o que é o Novembro Azul. Ele mostra alguns números do câncer de próstata no Brasil. Também traz o que as fontes oficiais dizem sobre a saúde do homem." },
+    { "t": "sumario", "titulo": "Nesta publicação" },
+    { "t": "h2", "texto": "O que é o Novembro Azul" },
+    { "t": "p", "texto": "Segundo o Ministério da Saúde, novembro é o mês de conscientização, isto é, de chamar a atenção para a saúde do homem. O cuidado, porém, vale o ano todo. [Ministério da Saúde](#ref-hom-ms-cuidado-2025)." },
+    { "t": "fatos", "itens": [
+      { "rotulo": "Quando", "valor": "Em novembro" },
+      { "rotulo": "Foco", "valor": "Saúde do homem" },
+      { "rotulo": "Política", "valor": "PNAISH: Política Nacional de Atenção Integral à Saúde do Homem" }
+    ] },
+    { "t": "p", "texto": "A PNAISH foi instituída no Sistema Único de Saúde (SUS) pela [Portaria nº 1.944, de 2009](#ref-hom-portaria-1944), uma norma do ministério. Em 2021, a [Portaria nº 3.562](#ref-hom-portaria-3562) alterou a norma que trata da política." },
+    { "t": "p", "texto": "A política tem cinco eixos, isto é, temas principais, segundo o [Ministério da Saúde](#ref-hom-ms-saude-homem):" },
+    { "t": "lista", "itens": [
+      "Acesso e acolhimento",
+      "Saúde sexual e saúde reprodutiva",
+      "Paternidade e cuidado",
+      "Doenças prevalentes (as mais comuns) na população masculina",
+      "Prevenção de violências e acidentes"
+    ] },
+    { "t": "h2", "texto": "Por que os homens procuram menos o serviço de saúde" },
+    { "t": "p", "texto": "Segundo o Ministério da Saúde, os homens raramente procuram a Unidade Básica de Saúde (UBS), o posto de saúde mais perto de casa, para prevenção. Assim, chegam com a doença em estado mais agravado. [Ministério da Saúde (2022)](#ref-hom-ms-prevencao-2022)." },
+    { "t": "p", "texto": "A expectativa de vida ao nascer é o número médio de anos que se espera viver. Em 2025, foi de 73,5 anos para os homens e 80,1 anos para as mulheres, segundo o [IBGE](#ref-hom-ibge-vida-2025). A diferença é de 6,6 anos." },
+    { "t": "p", "texto": "A própria política cita barreiras que afastam os homens do atendimento. Veja as principais, segundo a [Política Nacional de 2008](#ref-hom-pnaish-principios):" },
+    { "t": "lista", "itens": [
+      "Horário: o funcionamento dos serviços coincide com a carga horária do trabalho.",
+      "Cultura: a doença é vista como sinal de fragilidade.",
+      "Medo: o medo de que o médico descubra que algo vai mal com a saúde."
+    ] },
+    { "t": "h2", "texto": "Os números no Brasil" },
+    { "t": "p", "texto": "Os números a seguir são do [Instituto Nacional de Câncer (INCA)](#ref-pro-inca-sintese-2026). Alguns são estimativas, e os anos são diferentes. Cada número traz o seu ano." },
+    { "t": "p", "texto": "Sem contar o câncer de pele não melanoma, um dos tipos de câncer de pele, o câncer de próstata é o primeiro entre os homens no Brasil. O dado se repete em todas as regiões do país, segundo o [INCA](#ref-pro-inca-sintese-2026)." },
+    { "t": "painel", "titulo": "Câncer de próstata em números",
+      "kpis": [
+        { "valor": 77920, "casas": 0, "sufixo": " por ano", "rotulo": "casos novos de câncer de próstata no Brasil", "detalhe": "Estimativa do INCA para 2026 a 2028.", "ref": "pro-inca-sintese-2026" },
+        { "valor": 74.62, "casas": 2, "sufixo": " por 100 mil homens", "rotulo": "risco estimado de casos novos no Brasil", "detalhe": "Estimativa do INCA para 2026 a 2028.", "ref": "pro-inca-sintese-2026" },
+        { "valor": 17826, "casas": 0, "sufixo": " mortes", "rotulo": "por câncer de próstata no Brasil, em 2024", "ref": "pro-inca-populacao" }
+      ],
+      "graficos": [
+        { "titulo": "Casos estimados por região", "unidade": "casos por 100 mil homens", "casas": 2,
+          "itens": [
+            { "rotulo": "Sudeste", "valores": [94.90] },
+            { "rotulo": "Nordeste", "valores": [70.49] },
+            { "rotulo": "Centro-Oeste", "valores": [68.95] },
+            { "rotulo": "Sul", "valores": [56.09] },
+            { "rotulo": "Norte", "valores": [29.94] }
+          ],
+          "nota": "Estimativa do INCA para 2026 a 2028, por região.",
+          "ref": "pro-inca-sintese-2026" }
+      ]
+    },
+    { "t": "h2", "texto": "A próstata e o câncer de próstata" },
+    { "t": "p", "texto": "A próstata é uma glândula do homem. Ela fica abaixo da bexiga, envolve a uretra (o canal da urina) e produz parte do sêmen, o líquido da ejaculação. [Ministério da Saúde](#ref-pro-ms-prostata)." },
+    { "t": "p", "texto": "Na fase inicial, o câncer de próstata costuma não dar sinais. [INCA](#ref-pro-inca-populacao)." }
+  ],
+  "referencias": [
+    { "id": "hom-ms-cuidado-2025", "titulo": "Ministério da Saúde fortalece ações para ampliar o cuidado à saúde dos homens", "orgao": "Ministério da Saúde", "href": "https://www.gov.br/saude/pt-br/assuntos/noticias/2025/novembro/ministerio-da-saude-fortalece-acoes-para-ampliar-o-cuidado-a-saude-dos-homens", "acesso": "2026-11-29", "tipo": "noticia" },
+    { "id": "hom-portaria-1944", "titulo": "Portaria nº 1.944, de 2009: institui a Política Nacional de Atenção Integral à Saúde do Homem", "orgao": "Ministério da Saúde", "href": "https://bvsms.saude.gov.br/bvs/saudelegis/gm/2009/prt1944_27_08_2009.html", "acesso": "2026-11-29", "tipo": "lei" },
+    { "id": "hom-portaria-3562", "titulo": "Portaria GM/MS nº 3.562, de 2021: Política Nacional de Atenção Integral à Saúde do Homem", "orgao": "Ministério da Saúde", "href": "https://bvsms.saude.gov.br/bvs/saudelegis/gm/2021/prt3562_15_12_2021.html", "acesso": "2026-11-29", "tipo": "lei" },
+    { "id": "hom-ms-saude-homem", "titulo": "Saúde do Homem", "orgao": "Ministério da Saúde", "href": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/s/saude-do-homem", "acesso": "2026-11-29", "tipo": "guia" },
+    { "id": "hom-ms-prevencao-2022", "titulo": "Saúde do homem: acompanhamento e prevenção podem reduzir casos de doenças crônicas", "orgao": "Ministério da Saúde", "href": "https://www.gov.br/saude/pt-br/assuntos/noticias/2022/novembro/saude-do-homem-acompanhamento-e-prevencao-podem-reduzir-casos-de-doencas-cronicas-nao-transmissiveis", "acesso": "2026-11-29", "tipo": "noticia" },
+    { "id": "hom-ibge-vida-2025", "titulo": "Expectativa de vida no Brasil alcança 76,9 anos (dados do IBGE para 2025)", "orgao": "Agência Gov", "href": "https://agenciagov.ebc.com.br/noticias/202611/expectativa-de-vida-no-brasil-alcanca-76-9-anos-e-bate-recorde-historico", "acesso": "2026-11-29", "tipo": "noticia" },
+    { "id": "hom-pnaish-principios", "titulo": "Política Nacional de Atenção Integral à Saúde do Homem: princípios e diretrizes (2008)", "orgao": "Ministério da Saúde", "href": "https://bvsms.saude.gov.br/bvs/publicacoes/politica_nacional_atencao_homem.pdf", "acesso": "2026-11-29", "tipo": "guia" },
+    { "id": "pro-inca-sintese-2026", "titulo": "Estimativa 2026: síntese de resultados e comentários", "orgao": "Instituto Nacional de Câncer (INCA)", "href": "https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/sintese-de-resultados-e-comentarios", "acesso": "2026-11-29", "tipo": "dados" },
+    { "id": "pro-inca-populacao", "titulo": "Câncer de próstata: versão para população", "orgao": "Instituto Nacional de Câncer (INCA)", "href": "https://www.gov.br/inca/pt-br/assuntos/cancer/tipos/prostata/versao-para-populacao", "acesso": "2026-11-29", "tipo": "guia" },
+    { "id": "pro-ms-prostata", "titulo": "Saúde de A a Z: câncer de próstata", "orgao": "Ministério da Saúde", "href": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/c/cancer-de-prostata", "acesso": "2026-11-29", "tipo": "guia" }
+  ]
+}

@@ -285,3 +285,16 @@ Fonte fora da lista: use o DOI (`doi.org`) ou a página equivalente em gov.br; s
 - Sem nome de pessoa (inclusive autores de artigos: cite título, periódico/órgão e DOI), sem foto, sem e-mail pessoal.
 - Homens também têm câncer de mama: mencionar com o número confirmado.
 - Emoji só no bloco `habitos`.
+
+## 10. Extensão para `novembro-azul-2026` (2026-11-29)
+
+- Fonte única de fatos: `docs/blog/campanhas/novembro-azul/fatos-prostata.md`, `fatos-homem.md` e `fatos-direitos-mitos.md`
+  (status CONFIRMADO ou CORRIGIDO; nas CORRIGIDAS vale a frase corrigida). Fato fora delas não entra. Plano: `PLANO.md` da mesma pasta.
+- Aviso obrigatório no topo e no fim (`destaque` tom `atencao`): "Conteúdo educativo. Não substitui consulta com
+  profissional de saúde. Notou algum sinal diferente no seu corpo? Procure uma Unidade Básica de Saúde."
+- Rastreamento (Nota Técnica 9/2023, Ministério da Saúde e INCA): nada no post, nos slides ou em QR convoca quem não tem
+  sintoma para PSA ou toque. Mensagem central: "Sem sintoma, converse sobre seus riscos. Com sintoma, procure a UBS."
+  Não escrever "os danos superam os benefícios" nem "não há benefício"; não dizer que "ninguém sem sintoma faz".
+- Saúde mental: linguagem segura (sem método nem detalhe), sempre com os canais de ajuda confirmados.
+- Sem dose de medicamento. Emoji só no bloco `habitos`.
+- Apenas uma campanha fica com `fixado: true`: ao publicar esta, desfixar `outubro-rosa-2026`.
