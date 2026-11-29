@@ -26,6 +26,9 @@ const path = require('path');
 
 const ROOT = path.join(__dirname, '..');
 const campanha = require('./blog-blocos-campanha.js');
+// Cor própria de uma campanha (padrão: o rosa das publicações).
+const TEMAS = ['azul'];
+const atributoTema = (p) => (p.tema ? ` data-tema="${esc(p.tema)}"` : '');
 
 const SERIES = ['liga', 'modulos', 'plataforma', 'campanhas'];
 const STATUS = {
@@ -234,7 +237,7 @@ function relacionadosDe(post, indice) {
 function renderRelacionados(post, ctx) {
   const lista = relacionadosDe(post, ctx.indice);
   if (!lista.length) return '';
-  const itens = lista.map((p) => `<li><a class="blog-card" href="/${esc(p.href)}" data-serie="${esc(p.serie)}">`
+  const itens = lista.map((p) => `<li><a class="blog-card" href="/${esc(p.href)}" data-serie="${esc(p.serie)}"${atributoTema(p)}>`
     + `${icone(p.icone, 'blog-card__icone')}<span class="blog-card__titulo">${esc(p.titulo)}</span>`
     + `<span class="blog-card__meta">${p.leitura_min} min de leitura</span></a></li>`).join('');
   return `<section class="blog-relacionados" aria-labelledby="t-rel"><h2 id="t-rel">Continue lendo</h2><ul>${itens}</ul></section>`;
@@ -303,7 +306,7 @@ ${renderMeta(post, ctx)}
 ${renderCabecalho()}
 <main id="conteudo">
 ${renderBreadcrumbs(post)}
-<article class="blog-artigo" data-serie="${esc(post.serie)}">
+<article class="blog-artigo" data-serie="${esc(post.serie)}"${atributoTema(post)}>
 <header class="blog-artigo__cabecalho">
 ${icone(post.icone, 'blog-artigo__icone')}
 <h1>${esc(post.titulo)}</h1>
@@ -357,6 +360,7 @@ function validarCampos(post, erros) {
   if (!Array.isArray(post.tags) || !post.tags.length || post.tags.length > MAX.tags
     || post.tags.some((t) => !/^[a-z0-9-]{2,24}$/.test(t))) erros.push('tags inválidas');
   if (!SERIES.includes(post.serie)) erros.push(`serie deve ser uma de ${SERIES.join(', ')}`);
+  if (post.tema !== undefined && !TEMAS.includes(post.tema)) erros.push(`tema deve ser um de ${TEMAS.join(', ')}`);
   if (!ICONES.includes(post.icone)) erros.push(`icone desconhecido: ${post.icone}`);
   if (!(post.leitura_min >= 1 && post.leitura_min <= MAX.leitura)) erros.push('leitura_min fora de 1..20');
   if (post.status !== undefined && !STATUS[post.status]) erros.push(`status inválido: ${post.status}`);
@@ -409,7 +413,7 @@ function indiceDe(posts) {
   const meta = (p) => ({
     slug: p.slug, titulo: p.titulo, resumo: p.resumo, data: p.data, tags: p.tags, serie: p.serie,
     ordem_na_serie: p.ordem_na_serie || 0, icone: p.icone, fixado: !!p.fixado, leitura_min: p.leitura_min,
-    href: `blog/${p.slug}.html`,
+    href: `blog/${p.slug}.html`, ...(p.tema ? { tema: p.tema } : {}),
   });
   return posts.map(meta).sort((a, b) => (Number(b.fixado) - Number(a.fixado)) || b.data.localeCompare(a.data) || a.slug.localeCompare(b.slug));
 }

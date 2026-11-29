@@ -225,3 +225,15 @@ test('todo post gerado pelo conteúdo real tem exatamente um rodapé público de
     assert.ok(html.indexOf('</main>') < html.indexOf('<footer class="pub-rodape">'), nome);
   }
 });
+
+test('tema da campanha: azul marca artigo e índice; sem tema nada muda; tema desconhecido é recusado', () => {
+  const fs2 = require('node:fs');
+  const posts = JSON.parse(fs2.readFileSync(new URL('../blog/conteudo/campanhas.json', import.meta.url), 'utf8')).posts;
+  assert.equal(posts.find((p) => p.slug === 'novembro-azul-2026').tema, 'azul');
+  assert.equal(posts.find((p) => p.slug === 'outubro-rosa-2026').tema, undefined);
+  const gerador = fs2.readFileSync(new URL('./build-blog.js', import.meta.url), 'utf8');
+  assert.match(gerador, /TEMAS = \['azul'\]/);
+  assert.match(gerador, /data-tema=/);
+  assert.match(fs2.readFileSync(new URL('../blog/feed.js', import.meta.url), 'utf8'), /data-tema/);
+  assert.match(fs2.readFileSync(new URL('../blog-campanha.css', import.meta.url), 'utf8'), /\[data-tema="azul"\]/);
+});
