@@ -143,7 +143,8 @@
 
     var saida = devolutiva();
     if (res) {
-      saida.appendChild(el('h4', '', 'Resultado da tabela PW: ' + res.percentual + '%'));
+      saida.appendChild(el('h4', '', 'Resultado da tabela PW: ' + res.acertos.length + ' de ' + (res.acertos.length + res.faltas.length) + ' certos' + (res.excessos.length ? ' · ' + res.excessos.length + ' marcado(s) a mais' : '')));
+      saida.appendChild(el('p', 'cf-nota', 'Pontuação: ' + res.percentual + '% (cada marcação a mais desconta um acerto).'));
       if (res.completo) saida.appendChild(el('p', 'pw-ok-texto', 'Tudo certo: as caixas marcadas batem com o gabarito do caso.'));
       var fmt = function (i) { return i.numero + '. ' + i.nome + ': ' + i.explicacao; };
       saida.appendChild(listaItens('O que você acertou', res.acertos, fmt));
