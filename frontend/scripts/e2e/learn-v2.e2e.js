@@ -85,11 +85,11 @@ async function checkContent(page) {
   check((await page.locator('.l2-ring').getAttribute('aria-label')) === '3 de 10 questões hoje', 'anel traz a meta real (3 de 10)');
   check((await page.locator('.l2-week__dot').count()) === 7 && (await page.locator('.l2-week__dot.is-on').count()) === 4, 'sete pontos, quatro acesos pela sequência real');
   check((await page.locator('.l2-today li').count()) === 4, 'Para hoje: quiz do dia, missão da semana, simulado e caso clínico');
-  check((await page.locator('.l2-module').count()) === 5, 'cinco módulos');
+  check((await page.locator('.l2-module').count()) === 10, 'dez módulos');
   check(((await page.textContent('#l2-weak-title')) || '') === 'Para reforçar' && ((await page.textContent('.l2-slot--weak')) || '').includes('Antídotos'), 'Para reforçar traz o tópico fraco real (ENG-06)');
   check(((await page.textContent('.l2-module')) || '').includes('72% de acerto'), 'o aproveitamento do módulo vem das estatísticas reais');
   check(((await page.textContent('[data-l2-stat="accuracy"]')) || '').startsWith('72%'), 'aproveitamento geral real');
-  check((await page.locator('[data-l2-perf]').count()) === 5, 'desempenho por módulo: cinco linhas');
+  check((await page.locator('[data-l2-perf]').count()) === 10, 'desempenho por módulo: dez linhas');
   check((await page.locator('.l2-badge').count()) === 2 && (await page.locator('.l2-badge.is-on').count()) === 1, 'conquistas reais (uma desbloqueada)');
   const text = await page.textContent('#learn-v2');
   check(!/\bLia\b/.test(text) && !/gr[aá]tis/i.test(text), 'sem "Lia" nem "grátis" na tela');
@@ -215,7 +215,7 @@ async function errorScenario() {
 async function legacyChecks(app, reason) {
   const { page } = app;
   await page.waitForSelector('#learn-modules .learn-card', { timeout: 15000 });
-  check((await page.locator('#learn-modules .learn-card').count()) === 5 && await page.locator('#learn-modules').isVisible(), reason + ': o hub de sempre aparece com os cinco módulos');
+  check((await page.locator('#learn-modules .learn-card').count()) === 10 && await page.locator('#learn-modules').isVisible(), reason + ': o hub de sempre aparece com os dez módulos');
   await page.waitForSelector('#learn-progress:not(.hidden)', { timeout: 15000 });
   check(await page.locator('#learn-stat-accuracy').isVisible(), reason + ': números do hub de sempre');
   check((await page.locator('#learn-v2 > *').count()) === 0, reason + ': nada da tela nova no DOM');

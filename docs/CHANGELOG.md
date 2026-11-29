@@ -4,6 +4,18 @@ Mudanças relevantes da plataforma, da mais recente para a mais antiga. As datas
 
 ## [Não publicado]
 
+### Adicionado (29/11/2026: módulos do app DPF Saúde & Treino na Início e no Aprender)
+- **Cinco módulos novos no catálogo** (`modulos/shared/catalogo.js`), com ícone e cor na Início v3 e no Aprender:
+  - **Treino OSCE**: tabela PW e plano de cuidado por caixas de seleção, com devolutiva;
+  - **Bulário**;
+  - **Saúde**: atalhos oficiais, guias e lembretes guardados só no aparelho;
+  - **Lâminas e célula**;
+  - **Mapa de saúde**.
+- **Código:** cópia estática do build do app em `frontend/modulos/treino/`. Roda só no navegador, com casos fictícios, e todo o conteúdo está em rascunho até revisão.
+- **Segurança:** CSP própria em `<meta>` e `frame-ancestors` no `_headers`.
+- **Testes:** os que contavam 5 módulos agora contam 10.
+- **Reversão:** voltar ao ramo `backup/antes-modulos-29-11`, ou reverter o commit e publicar.
+
 ### Alterado (Memória de estudo: texto final e jornada guiada)
 - **Consentimento**: texto conferido com o código (`docs/memoria-consentimento.md`), com declaração de 18 anos na tela (não gravada no servidor), cartão do Perfil em 3 passos e "Agora não" sem reabrir na sessão; passo opcional no onboarding de membro e admin, só quando o cartão está disponível. Sem telemetria nova, flags desligadas.
 - **Política de Privacidade**: seções sobre Tutor, memória de estudo e página pública de verificação de certificados. `LEGAL_VERSIONS` não mudou.

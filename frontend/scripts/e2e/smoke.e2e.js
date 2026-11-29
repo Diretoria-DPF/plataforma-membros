@@ -10,6 +10,8 @@
 const { startApp, check } = require('./harness');
 
 const MODULES = ['farmaco', 'toxico', 'clinica', 'lab', 'anatomia'];
+// Módulos do app DPF Saúde & Treino (modulos/treino/): cópia estática, sem a identidade da plataforma; entram só na contagem do hub.
+const MODULOS_TREINO = ['osce', 'bulario', 'saude', 'laminas', 'mapa'];
 
 // Erros esperados do ambiente de teste: bibliotecas de CDN abortadas de
 // propósito. Lista explícita de globais — um "x is not defined" qualquer
@@ -59,7 +61,7 @@ module.exports = async function smoke() {
 
     await app.login();
     await app.showPanel('panel-learn');
-    check((await app.page.locator('.learn-card').count()) === MODULES.length, `hub mostra ${MODULES.length} módulos`);
+    check((await app.page.locator('.learn-card').count()) === MODULES.length + MODULOS_TREINO.length, `hub mostra ${MODULES.length + MODULOS_TREINO.length} módulos`);
 
     for (const id of MODULES) {
       const frame = await app.openModule(id);

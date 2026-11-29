@@ -28,6 +28,11 @@
     clinica: { c1: '#b3262e', c2: '#e0585f', art: 'heart' },
     lab: { c1: '#1f5fa8', c2: '#4f93dd', art: 'molecule' },
     anatomia: { c1: '#0b6e4f', c2: '#3bbd8b', art: 'body' },
+    osce: { c1: '#8a4b0f', c2: '#d1822f', art: 'clipboard' },
+    bulario: { c1: '#24516e', c2: '#3f86b3', art: 'book' },
+    saude: { c1: '#a12a5a', c2: '#d9578c', art: 'cross' },
+    laminas: { c1: '#5b3a9c', c2: '#8d6bd6', art: 'lens' },
+    mapa: { c1: '#0f6378', c2: '#2aa0bd', art: 'globe' },
   };
   var SUBJECTS = [];
   /** Preenche os assuntos quando o catálogo existe; sem ele (script que falhou) fica vazio e o "Tentar de novo" preenche depois. */
@@ -47,6 +52,11 @@
     heart: [['path', { d: 'M32 54S10 40 10 25a11 11 0 0 1 22-3 11 11 0 0 1 22 3c0 15-22 29-22 29z' }], ['path', { d: 'M14 32h10l4-8 6 14 4-6h12' }]],
     molecule: [['circle', { cx: 20, cy: 22, r: 7 }], ['circle', { cx: 44, cy: 20, r: 5 }], ['circle', { cx: 34, cy: 44, r: 8 }], ['path', { d: 'M26 25l6 12M39 23l-3 14M25 20l14-1' }]],
     body: [['circle', { cx: 32, cy: 14, r: 7 }], ['path', { d: 'M32 22v18M20 30h24M32 40l-9 16M32 40l9 16' }]],
+    clipboard: [['rect', { x: 14, y: 10, width: 36, height: 46, rx: 4 }], ['path', { d: 'M24 10v-2h16v2M22 26h20M22 34h20M22 42h12' }]],
+    book: [['path', { d: 'M10 14c8-4 16-4 22 2 6-6 14-6 22-2v36c-8-4-16-4-22 2-6-6-14-6-22-2z' }], ['path', { d: 'M32 16v36' }]],
+    cross: [['path', { d: 'M26 10h12v16h16v12H38v16H26V38H10V26h16z' }]],
+    lens: [['circle', { cx: 28, cy: 28, r: 16 }], ['path', { d: 'M40 40l14 14M22 26a6 6 0 0 1 6-6' }]],
+    globe: [['circle', { cx: 32, cy: 32, r: 22 }], ['path', { d: 'M10 32h44M32 10c-8 8-8 36 0 44M32 10c8 8 8 36 0 44' }]],
   };
 
   /** Ícones de interface (viewBox 24): listas de caminhos. */

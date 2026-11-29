@@ -39,6 +39,11 @@
     clinica: 'clinic',
     lab: 'lab',
     anatomia: 'atlas',
+    osce: 'clinic',
+    bulario: 'learn',
+    saude: 'learn',
+    laminas: 'lab',
+    mapa: 'learn',
   });
 
   var HINT_KEY_BY_MODULE = Object.freeze({ farmaco: 'pharma', toxico: 'toxic' });

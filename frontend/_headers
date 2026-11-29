@@ -79,6 +79,11 @@ https://:version.:name.:subdomain.workers.dev/*
   ! Content-Security-Policy
   Content-Security-Policy: frame-ancestors 'self' https://dpflabs.com https://www.dpflabs.com
 
+# Treino OSCE, Bulário, Saúde, Lâminas e Mapa (cópia estática do app DPF Saúde & Treino; roda só no navegador)
+/modulos/treino/*
+  ! Content-Security-Policy
+  Content-Security-Policy: frame-ancestors 'self' https://dpflabs.com https://www.dpflabs.com
+
 # Blog: os posts mudam pouco (cache de 1 h). O índice muda a cada post novo,
 # por isso tem 5 min. stale-while-revalidate deixa servir a cópia antiga por
 # até 1 dia enquanto a nova é buscada.

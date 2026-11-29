@@ -25,6 +25,17 @@
       desc: 'Ensaios de bancada, sínteses, identificação de compostos e estúdio molecular 3D.', tags: ['Bancada', 'Estúdio 3D'] },
     { id: 'anatomia', stat: 'anatomia', icon: '🧬', name: 'Anatomia e PK 3D', path: 'modulos/anatomia-3d/index.html', subBase: 'Corpo humano e vias', context: 'atlas',
       desc: 'Corpo humano 3D, farmacocinética visual e vias metabólicas.', tags: ['Simulação PK', 'Atlas 3D'] },
+    // Rodada 3 (29/11/2026): módulos do app DPF Saúde & Treino, cópia estática em modulos/treino/ (rascunho até revisão).
+    { id: 'osce', stat: 'osce', icon: '📋', name: 'Treino OSCE', path: 'modulos/treino/index.html', subBase: 'Atendimento farmacêutico', context: 'clinic',
+      desc: 'Pacientes simulados em PT/EN/ES, tabela PW e plano de cuidado por caixas de seleção, com devolutiva.', tags: ['Tabela PW', 'Plano de cuidado'] },
+    { id: 'bulario', stat: 'bulario', icon: '📖', name: 'Bulário', path: 'modulos/treino/index.html#/bulario', subBase: 'Fichas de medicamentos', context: 'pharma',
+      desc: 'Fichas educativas com busca e filtros por classe, parte do corpo e condição.', tags: ['Fichas', 'Filtros'] },
+    { id: 'saude', stat: 'saude', icon: '🏥', name: 'Saúde', path: 'modulos/treino/index.html#/saude', subBase: 'Guia e atalhos oficiais', context: 'learn',
+      desc: 'Atalhos oficiais (Meu SUS Digital, ANS, 136, 192, 188), guia da consulta e do exame e lembretes só no aparelho.', tags: ['Guia', 'Lembretes'] },
+    { id: 'laminas', stat: 'laminas', icon: '🔍', name: 'Lâminas e célula', path: 'modulos/treino/index.html#/laminas', subBase: 'Histologia e organelas', context: 'lab',
+      desc: 'Quiz de leitura de lâminas desenhadas e célula interativa com organelas.', tags: ['Quiz de lâminas', 'Célula'] },
+    { id: 'mapa', stat: 'mapa', icon: '🌍', name: 'Mapa de saúde', path: 'modulos/treino/mapa/index.html', subBase: 'Dados abertos OMS e Banco Mundial', context: 'learn',
+      desc: 'Mapa-múndi com expectativa de vida, gasto em saúde, malária, tuberculose, clima e CO2, com fonte em cada número.', tags: ['OMS', 'Banco Mundial'] },
   ];
 
   function questionText(id) {
