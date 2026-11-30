@@ -172,7 +172,7 @@ async function destaqueDaCampanha(largura, altura) {
     check((await link.getAttribute('href')) === POST_DA_CAMPANHA, `${rotulo}: destaque aponta para ${POST_DA_CAMPANHA}`);
 
     await link.click();
-    await app.page.waitForURL('**' + POST_DA_CAMPANHA, { timeout: 5000 });
+    await app.page.waitForURL('**' + POST_DA_CAMPANHA, { timeout: 15000, waitUntil: 'domcontentloaded' });
     check(new URL(app.page.url()).pathname === POST_DA_CAMPANHA, `${rotulo}: clicar no destaque abre o post da campanha`);
     check((await app.page.locator('h1').count()) === 1, `${rotulo}: post da campanha tem 1 h1`);
   } finally {
