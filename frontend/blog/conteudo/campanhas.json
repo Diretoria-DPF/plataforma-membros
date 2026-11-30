@@ -1446,7 +1446,7 @@
       "titulo": "Novembro Azul 2026: saúde do homem, sinais de alerta e seus direitos",
       "resumo": "Entenda o Novembro Azul, a saúde do homem e o câncer de próstata no Brasil e no mundo: sinais de alerta, SUS, direitos, mitos e verdades.",
       "data": "2026-11-29",
-      "atualizado_em": "2026-11-29",
+      "atualizado_em": "2026-11-30",
       "tags": [
         "novembro-azul",
         "saude-do-homem",
@@ -1529,7 +1529,7 @@
         },
         {
           "t": "p",
-          "texto": "Segundo o Ministério da Saúde, os homens raramente procuram a Unidade Básica de Saúde (UBS), o posto de saúde mais perto de casa, para prevenção. Assim, chegam com a doença em estado mais agravado. [Ministério da Saúde (2022)](#ref-hom-ms-prevencao-2022)."
+          "texto": "Em entrevista publicada pelo Ministério da Saúde em 2022, um consultor técnico disse que os homens raramente procuram a Unidade Básica de Saúde (UBS) para prevenção ou acompanhamento. Ao falar de doenças crônicas, disse que assim chegam ao atendimento com a doença mais agravada. [Ministério da Saúde (2022)](#ref-hom-ms-prevencao-2022)."
         },
         {
           "t": "p",
@@ -1537,19 +1537,19 @@
         },
         {
           "t": "p",
-          "texto": "A própria política cita barreiras que afastam os homens do atendimento. Veja as principais, segundo o [documento de princípios da política, de 2008](#ref-hom-pnaish-principios):"
+          "texto": "Veja algumas barreiras citadas no [documento de princípios da política, de 2008](#ref-hom-pnaish-principios), anterior à [versão de 2021](#ref-hom-portaria-3562):"
         },
         {
           "t": "lista",
           "itens": [
-            "Horário: o funcionamento dos serviços coincide com a carga horária do trabalho.",
+            "Horário: homens alegam que o funcionamento dos serviços coincide com o trabalho. O documento pondera que muitas mulheres também trabalham e procuram os serviços.",
             "Cultura: a doença é vista como sinal de fragilidade.",
             "Medo: o medo de que o médico descubra que algo vai mal com a saúde."
           ]
         },
         {
           "t": "p",
-          "texto": "Fora do Brasil, o quadro é parecido. Em relatório divulgado em 2019, a [OPAS](#ref-mun-opas-masculinidades-2019) (Organização Pan-Americana da Saúde) estimou que 1 em cada 5 homens nas Américas não chegaria aos 50 anos. Segundo ela, os homens tendem a cuidar menos de si e a demorar a buscar atendimento."
+          "texto": "Nas Américas, região que inclui o Brasil, o tema também aparece. Em relatório divulgado em 2019, a [OPAS](#ref-mun-opas-masculinidades-2019) (Organização Pan-Americana da Saúde) estimou que 1 em cada 5 homens nas Américas não chegaria aos 50 anos. Segundo ela, os homens tendem a cuidar menos de si e a demorar a buscar atendimento."
         },
         {
           "t": "h2",
@@ -1557,7 +1557,7 @@
         },
         {
           "t": "p",
-          "texto": "Os números a seguir são do [Instituto Nacional de Câncer (INCA)](#ref-pro-inca-sintese-2026). Alguns são estimativas, e os anos são diferentes. Cada número traz o seu ano."
+          "texto": "Os números a seguir são do Instituto Nacional de Câncer (INCA): [casos estimados](#ref-pro-inca-sintese-2026) e [mortes](#ref-pro-inca-populacao). Alguns são estimativas, e os anos são diferentes. Cada número traz o seu ano."
         },
         {
           "t": "p",
@@ -1579,7 +1579,7 @@
               "valor": 74.62,
               "casas": 2,
               "sufixo": " por 100 mil homens",
-              "rotulo": "taxa bruta estimada de casos novos no Brasil",
+              "rotulo": "risco estimado de casos novos no Brasil",
               "detalhe": "Estimativa do INCA para 2026 a 2028.",
               "ref": "pro-inca-sintese-2026"
             },
@@ -1593,7 +1593,7 @@
           ],
           "graficos": [
             {
-              "titulo": "Taxa bruta estimada por região",
+              "titulo": "Risco estimado por região",
               "unidade": "casos por 100 mil homens",
               "casas": 2,
               "itens": [
@@ -1628,7 +1628,7 @@
                   ]
                 }
               ],
-              "nota": "Estimativa do INCA para 2026 a 2028, por região. A taxa bruta não é ajustada pela idade da população: sozinha, não mostra se um homem de uma região tem mais risco que outro.",
+              "nota": "Estimativa do INCA para 2026 a 2028. O INCA apresenta os valores como risco estimado de casos novos a cada 100 mil homens.",
               "ref": "pro-inca-sintese-2026"
             }
           ]
@@ -1646,7 +1646,7 @@
               "casas": 0,
               "sufixo": " casos novos",
               "rotulo": "estimados na Bahia em 2026",
-              "detalhe": "O número de casos depende do tamanho da população. Entre os estados, a Bahia fica atrás só de São Paulo, Minas Gerais e Rio de Janeiro. [Estimativa por estado](#ref-br-inca-estados-2026).",
+              "detalhe": "Entre os estados, a Bahia fica atrás só de São Paulo, Minas Gerais e Rio de Janeiro em número de casos. [Estimativa por estado](#ref-br-inca-estados-2026).",
               "ref": "br-inca-bahia-2026"
             },
             {
@@ -1664,7 +1664,7 @@
               "colunas": [
                 "Local",
                 "Taxa bruta",
-                "Taxa ajustada por idade"
+                "Taxa ajustada"
               ],
               "linhas": [
                 [
@@ -1678,7 +1678,7 @@
                   70.27
                 ]
               ],
-              "nota": "Estimativas do INCA para 2026, não contagens. Taxa bruta: sem ajuste pela idade da população. Taxa ajustada: ajustada pela idade, com população padrão. A taxa bruta, sozinha, não mostra se um local tem mais risco que outro. [Fonte de Salvador](#ref-br-inca-salvador-2026).",
+              "nota": "Estimativas do INCA para 2026, não são contagens. O INCA informa a taxa bruta e a taxa ajustada, calculada com a população padrão mundial de 1960. [Fonte de Salvador](#ref-br-inca-salvador-2026).",
               "ref": "br-inca-bahia-2026",
               "casas": 2
             }
@@ -1745,15 +1745,15 @@
         },
         {
           "t": "p",
-          "texto": "O motivo: o rastreamento aumenta os diagnósticos sem reduzir de forma significativa as mortes pela doença, e traz importantes danos à saúde ([Nota Técnica nº 9/2023](#ref-pro-ms-nt-9-2023))."
+          "texto": "O motivo: a [Nota Técnica nº 9/2023](#ref-pro-ms-nt-9-2023) cita revisões de estudos em que o rastreamento aumenta os diagnósticos, sem reduzir de forma significativa as mortes pela doença, e traz danos importantes. A mesma nota registra que um grande estudo europeu, com 16 anos de acompanhamento, viu menos mortes pela doença com o rastreamento, junto com muito diagnóstico em excesso."
         },
         {
           "t": "p",
-          "texto": "Por isso, o Ministério orienta que campanhas não convoquem homens sem sintomas para o PSA, exame de sangue que mede uma proteína da próstata ([Ministério da Saúde](#ref-pro-ms-prostata)), nem para o toque retal ([Nota Técnica nº 9/2023](#ref-pro-ms-nt-9-2023))."
+          "texto": "Por isso, o Ministério recomenda a gestores de saúde estaduais e municipais não fazer campanhas que convoquem homens sem sintomas para rastreamento com PSA, exame de sangue que mede uma proteína da próstata ([Ministério da Saúde](#ref-pro-ms-prostata)), ou toque retal ([Nota Técnica nº 9/2023](#ref-pro-ms-nt-9-2023))."
         },
         {
           "t": "p",
-          "texto": "Os danos incluem falsos positivos, isto é, resultados que indicam câncer quando ele não existe ([INCA](#ref-pro-inca-profissionais)). Também há o sobrediagnóstico e o sobretratamento: achar tumores de crescimento lento e tratar o que talvez não causaria problemas ([INCA](#ref-pro-inca-profissionais))."
+          "texto": "Entre os danos estão os falsos positivos, resultados que indicam câncer quando ele não existe ([Ministério da Saúde](#ref-pro-ms-prostata)). Há também o sobrediagnóstico e o sobretratamento: achar tumores de crescimento lento e tratar o que talvez não causasse problemas ([INCA](#ref-pro-inca-profissionais))."
         },
         {
           "t": "comparativo",
@@ -1765,8 +1765,8 @@
           "itens": [
             {
               "tema": "O que fazer",
-              "antes": "Converse com a equipe de saúde sobre seus riscos. Se quiser o exame, decidam juntos.",
-              "agora": "Procure a UBS para ser investigado ([Ministério da Saúde](#ref-pro-ms-noticia-2024)). Não espere novembro.",
+              "antes": "O rastreamento de rotina não é recomendado. Se você tem risco elevado, fale com a equipe: a Nota Técnica cita diretrizes que recomendam avaliar esses homens com PSA e toque. Se pedir o exame, decidam juntos, pesando riscos e benefícios.",
+              "agora": "Busque atendimento médico o quanto antes ([Ministério da Saúde](#ref-pro-ms-noticia-2024)). A porta de entrada é a atenção primária, como a UBS. Não espere novembro.",
               "ref": "pro-ms-nt-9-2023"
             },
             {
@@ -1777,9 +1777,9 @@
             },
             {
               "tema": "Quem decide",
-              "antes": "Você e o profissional de saúde, juntos, com base nos riscos e benefícios.",
-              "agora": "A equipe de saúde investiga os sinais e indica os exames.",
-              "ref": "pro-inca-profissionais"
+              "antes": "Você e o profissional de saúde, juntos, quando você pede o exame de rastreamento.",
+              "agora": "O médico investiga os sinais e orienta quais exames são necessários.",
+              "ref": "pro-ms-noticia-2024"
             }
           ]
         },
@@ -1857,7 +1857,7 @@
         },
         {
           "t": "p",
-          "texto": "Nos Estados Unidos, a [USPSTF](#ref-pro-uspstf-2018), força-tarefa de especialistas, publicou em 2018 que, dos 55 aos 69 anos, a decisão sobre o PSA de rastreamento é individual. A partir dos 70 anos, ela é contra esse exame."
+          "texto": "Nos Estados Unidos, a [USPSTF](#ref-pro-uspstf-2018), força-tarefa de especialistas, publicou em 2018 que, dos 55 aos 69 anos, a decisão sobre o PSA de rastreamento é individual, depois de conversar com o médico sobre benefícios e danos. A partir dos 70 anos, ela é contra esse exame. Um editorial de 2026 informa que uma nova orientação é esperada ([editorial](#ref-mun-editorial-psa-2026))."
         },
         {
           "t": "comparativo",
@@ -1871,13 +1871,13 @@
             {
               "tema": "Reino Unido: comitê nacional de rastreamento (UK NSC), 2026",
               "antes": "Não recomenda rastrear todos os homens com o PSA (antígeno prostático específico).",
-              "agora": "Concluiu que rastrear toda a população provavelmente faria mais mal que bem (segundo editorial científico de 2026).",
+              "agora": "Concluiu que rastrear toda a população provavelmente faria mais mal que bem. Passou a recomendar PSA a cada 2 anos, dos 45 aos 61, só para um grupo de alto risco: homens com alteração no gene BRCA2 e história familiar relevante (segundo editorial científico de 2026).",
               "ref": "mun-editorial-psa-2026"
             },
             {
               "tema": "EUA: Instituto Nacional do Câncer (NCI), resumo para profissionais, 2025",
               "antes": "A evidência não basta para dizer se o PSA ou o exame de toque reduz mortes por câncer de próstata.",
-              "agora": "Descreve falso positivo (resultado que indica doença que não existe), sobrediagnóstico (achar tumor que não causaria problema) e riscos da biópsia e do tratamento. Não traz diretriz formal.",
+              "agora": "Descreve falso positivo (resultado que indica doença que não existe), sobrediagnóstico (achar tumor que não causaria problema) e riscos da biópsia e do tratamento. Não traz diretriz formal. É um resumo de evidências, não uma posição oficial do instituto.",
               "ref": "mun-nci-pdq-profissionais"
             },
             {
@@ -1890,7 +1890,7 @@
         },
         {
           "t": "p",
-          "texto": "Órgãos de outros países pesam benefícios e danos de formas diferentes. No Brasil, vale a orientação do Ministério da Saúde e do INCA: sem sintoma, não há exame de rotina, e quem quiser o exame conversa com a equipe sobre riscos e benefícios ([Nota Técnica nº 9/2023](#ref-pro-ms-nt-9-2023)). Com sintoma, procure a UBS."
+          "texto": "Órgãos de outros países pesam benefícios e danos de formas diferentes. No Brasil, o Ministério da Saúde e o INCA não recomendam o rastreamento de rotina em quem não tem sintoma; quem pede o exame conversa sobre riscos e benefícios. Com sintoma ou risco elevado, procure a UBS para avaliar se é preciso investigar ([Nota Técnica nº 9/2023](#ref-pro-ms-nt-9-2023))."
         },
         {
           "t": "h2",
@@ -1924,7 +1924,7 @@
                 },
                 {
                   "rotulo": "Quem indica",
-                  "texto": "O profissional de saúde, ao investigar sinais ou numa decisão compartilhada."
+                  "texto": "O profissional de saúde, ao investigar sinais ou risco elevado, ou em decisão compartilhada ([Nota Técnica nº 9/2023](#ref-pro-ms-nt-9-2023))."
                 }
               ],
               "ref": "pro-ms-prostata"
@@ -1985,7 +1985,7 @@
             },
             {
               "titulo": "Tratamento",
-              "texto": "O primeiro tratamento deve começar em até 60 dias, contados do diagnóstico em laudo patológico (o laudo do exame de tecido). Pode ser antes, se o caso exigir ([Lei nº 12.732/2012](#ref-dir-lei-12732)). Para a lei, o tratamento começa com a cirurgia, a radioterapia ou a quimioterapia."
+              "texto": "O primeiro tratamento deve começar em até 60 dias, contados do diagnóstico em laudo patológico (o laudo do exame de tecido). Pode ser antes, se o caso exigir ([Lei nº 12.732/2012](#ref-dir-lei-12732)). Para contar o prazo, a lei considera iniciado o tratamento com a cirurgia ou com o começo da radioterapia ou da quimioterapia, conforme o caso."
             }
           ]
         },
@@ -2022,7 +2022,7 @@
                 },
                 {
                   "rotulo": "Prevenção",
-                  "texto": "Lave o pênis todo dia com água e sabão, e use preservativo em qualquer relação sexual. A vacina contra o HPV é recomendada para todas as pessoas que podem receber a vacina ([INCA](#ref-hom-inca-penis-prof))."
+                  "texto": "Lave o pênis todo dia com água e sabão, e use preservativo em qualquer relação sexual. O INCA indica a vacinação contra o HPV para todas as pessoas elegíveis, ou seja, dentro dos critérios; no SUS, confira o seu grupo na UBS ([INCA](#ref-hom-inca-penis-prof))."
                 }
               ],
               "ref": "hom-inca-penis"
@@ -2062,7 +2062,7 @@
             {
               "faixa": "adolescentes",
               "rotulo": "Adolescentes",
-              "texto": "A vacina contra o HPV (papilomavírus humano) é indicada no SUS para meninas e meninos de 9 a 14 anos.",
+              "texto": "A vacina contra o HPV (papilomavírus humano) é indicada no SUS para meninas e meninos de 9 a 14 anos. Até o fim de 2026, quem tem de 15 a 19 anos e não se vacinou, ou não tem registro, também pode se vacinar. Há grupos com regras próprias.",
               "ref": "hom-ms-hpv-2026"
             },
             {
@@ -2077,7 +2077,7 @@
             {
               "faixa": "adultas",
               "rotulo": "Adultos",
-              "texto": "Sem sintoma, converse com a equipe de saúde sobre seus riscos. A decisão sobre o exame é compartilhada com o profissional.",
+              "texto": "Sem sintoma, converse sobre seus riscos. Com risco elevado, a equipe avalia se é preciso investigar. Se você pedir o exame de rastreamento, a decisão é compartilhada.",
               "ref": "pro-ms-nt-9-2023"
             },
             {
@@ -2110,7 +2110,7 @@
               "campos": [
                 {
                   "rotulo": "O que a lei prevê",
-                  "texto": "Um programa nacional. Os exames de detecção precoce são feitos quando o médico considerar necessário."
+                  "texto": "Um programa nacional. As unidades do SUS são obrigadas a fazer exames de detecção precoce quando, a critério médico, forem necessários."
                 },
                 {
                   "rotulo": "Lei",
@@ -2146,7 +2146,7 @@
               "campos": [
                 {
                   "rotulo": "O que a lei prevê",
-                  "texto": "O primeiro tratamento do câncer pelo SUS deve começar em até 60 dias após o diagnóstico em laudo patológico. Para a lei, o tratamento começa com a cirurgia, a radioterapia ou a quimioterapia."
+                  "texto": "O primeiro tratamento do câncer pelo SUS deve começar em até 60 dias após o diagnóstico em laudo patológico. Para contar o prazo, a lei considera iniciado o tratamento com a cirurgia ou com o começo da radioterapia ou da quimioterapia, conforme o caso."
                 },
                 {
                   "rotulo": "Lei",
@@ -2182,7 +2182,7 @@
                 },
                 {
                   "rotulo": "Para quem vale",
-                  "texto": "Vale para quem já tem o diagnóstico. A lei não cobre consulta ou exame antes disso."
+                  "texto": "O direito a acompanhante desta lei é para quem já tem diagnóstico. Ela não exclui direitos previstos em outras leis."
                 },
                 {
                   "rotulo": "Lei",
@@ -2196,7 +2196,7 @@
               "campos": [
                 {
                   "rotulo": "O que a lei prevê",
-                  "texto": "Pessoa com 60 anos ou mais, internada ou em observação, tem direito a acompanhante."
+                  "texto": "Pessoa com 60 anos ou mais, internada ou em observação, tem direito a acompanhante em tempo integral, segundo o critério médico. Se não for possível, o profissional deve justificar por escrito."
                 },
                 {
                   "rotulo": "Lei",
@@ -2214,7 +2214,7 @@
               "campos": [
                 {
                   "rotulo": "O que a regra prevê",
-                  "texto": "Quem tem câncer e contribui para o INSS pode receber o benefício sem cumprir a carência (tempo mínimo de contribuição), se a perícia confirmar a incapacidade."
+                  "texto": "Quem tem câncer e qualidade de segurado do INSS não precisa cumprir carência (tempo mínimo de contribuição). A perícia precisa comprovar incapacidade para o trabalho ou a atividade habitual por mais de 15 dias seguidos."
                 },
                 {
                   "rotulo": "Como pedir",
@@ -2242,11 +2242,11 @@
               "campos": [
                 {
                   "rotulo": "O que a regra prevê",
-                  "texto": "Na fase sintomática (quando a doença já dá sinais), você pode sacar o FGTS com relatório médico emitido há no máximo 30 dias. Quem se cadastrou no PIS ou no Pasep antes de 1988 também pode sacar o saldo."
+                  "texto": "Trabalhador com câncer na fase sintomática (quando a doença já dá sinais), ou com dependente com câncer, pode sacar o FGTS; um dos documentos é o relatório médico emitido há no máximo 30 dias. Quem se cadastrou no PIS ou no Pasep antes de 1988, nas mesmas situações, pode sacar o saldo das cotas e rendimentos."
                 },
                 {
                   "rotulo": "Como pedir",
-                  "texto": "Veja os documentos pedidos na [página do INCA](#ref-dir-inca-direitos)."
+                  "texto": "Confirme regras e documentos na Caixa (no caso do Pasep, no Banco do Brasil). Veja a [página do INCA](#ref-dir-inca-direitos)."
                 }
               ],
               "ref": "dir-inca-direitos"
@@ -2276,18 +2276,18 @@
             {
               "frase": "Câncer de próstata sempre dá sintoma.",
               "veredito": "mito",
-              "explicacao": "No começo, o câncer de próstata costuma não dar sinais ([INCA](#ref-pro-inca-populacao)). Mesmo assim, o INCA não recomenda exames de rotina para quem não tem sintoma. Converse com a equipe sobre seus riscos, sobretudo se houver casos na família.",
+              "explicacao": "No começo, o câncer de próstata costuma não dar sinais ([INCA](#ref-pro-inca-populacao)). Mesmo assim, o rastreamento de rotina não é recomendado. Pai ou irmão com a doença antes dos 60 anos aumenta o risco: conte à equipe de saúde, que avalia se é preciso investigar.",
               "ref": "pro-inca-populacao"
             },
             {
               "frase": "Todo tratamento deixa o homem impotente ou incontinente.",
-              "veredito": "depende",
-              "explicacao": "Perda de urina e dificuldade de ereção são efeitos possíveis, não certos. Converse com a equipe sobre os efeitos de cada opção.",
+              "veredito": "mito",
+              "explicacao": "Não é certo que aconteça. Perda de urina e dificuldade de ereção são efeitos possíveis, e variam com o tratamento. Converse com a equipe sobre cada opção.",
               "ref": "pro-inca-profissionais"
             },
             {
               "frase": "Só homem idoso tem câncer de próstata.",
-              "veredito": "depende",
+              "veredito": "mito",
               "explicacao": "O risco cresce com a idade, sobretudo depois dos 60 anos. Antes dos 40, a doença é rara, segundo a [American Cancer Society](#ref-mit-acs-risco).",
               "ref": "pro-inca-populacao"
             },
@@ -2325,7 +2325,7 @@
         },
         {
           "t": "p",
-          "texto": "Para conferir um suplemento, use o site de consultas da Anvisa. O rótulo de produto registrado ou notificado traz a frase “Alimento registrado na Anvisa” ou “Alimento notificado na Anvisa”, com o número. Sem notificação nem sempre quer dizer irregular, e produto regularizado não prova que trata doença. [Como saber](#ref-anv-consulta-suplemento)."
+          "texto": "Para conferir um suplemento registrado ou notificado, consulte o site da Anvisa pelo número do registro ou do processo; a situação ativa indica produto regularizado. Alguns são regularizados na vigilância sanitária local, sem banco de dados único: consulte a da cidade do fabricante ([como saber](#ref-anv-consulta-suplemento)). Produto regularizado não pode prometer tratar ou curar doença ([Anvisa](#ref-anv-golpe-2026))."
         },
         {
           "t": "h2",
@@ -2349,7 +2349,7 @@
         },
         {
           "t": "p",
-          "texto": "Estes hábitos podem reduzir o risco, mas não eliminam a chance de adoecer."
+          "texto": "Cada hábito age sobre riscos diferentes, e nenhum elimina a chance de adoecer."
         },
         {
           "t": "habitos",
@@ -2378,16 +2378,16 @@
             {
               "emoji": "🧼",
               "titulo": "Higiene íntima diária",
-              "efeito": "protege",
-              "texto": "Lave o pênis todo dia com água e sabão. O preservativo é imprescindível em qualquer relação sexual.",
+              "efeito": "reduz-risco",
+              "texto": "Lavar o pênis todo dia com água e sabão ajuda a prevenir o câncer de pênis.",
               "ref": "hom-inca-penis"
             },
             {
               "emoji": "💉",
               "titulo": "Vacina contra o HPV",
-              "efeito": "protege",
-              "texto": "O INCA recomenda a vacina para todas as pessoas que podem receber a vacina. No SUS, a de rotina é para meninas e meninos de 9 a 14 anos, segundo o [Ministério da Saúde](#ref-hom-ms-hpv-2026).",
-              "ref": "hom-inca-penis-prof"
+              "efeito": "reduz-risco",
+              "texto": "A vacina previne a infecção pelo HPV, vírus ligado a [cânceres como o de pênis](#ref-hom-inca-penis-prof). No SUS, a rotina vai dos 9 aos 14 anos.",
+              "ref": "hom-ms-hpv-2026"
             }
           ]
         },

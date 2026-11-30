@@ -16,7 +16,7 @@ CUIDADO: isso não é convite para exame em quem não tem sintoma. O caminho est
     "s04_brasil": """DIGA: o INCA estima 77.920 casos novos por ano de 2026 a 2028 (estimativa, não contagem). Em 2024 foram 17.826 mortes. Sem contar o câncer de pele não melanoma, é o câncer mais frequente entre os homens no Brasil e em todas as regiões.
 FONTE: INCA (Instituto Nacional de Câncer).
 CUIDADO: são estimativas e número de mortes, não de risco individual.""",
-    "s04b_regioes": """DIGA: por 100 mil homens, Sudeste 94,90; Nordeste 70,49; Centro-Oeste 68,95; Sul 56,09; Norte 29,94. A taxa bruta do Brasil é 74,62.
+    "s04b_regioes": """DIGA: por 100 mil homens, Sudeste 94,90; Nordeste 70,49; Centro-Oeste 68,95; Sul 56,09; Norte 29,94. O risco estimado para o Brasil é 74,62. São os valores que o INCA apresenta como risco estimado.
 EXPLIQUE: são taxas brutas, não ajustadas pela idade da população. Por isso, elas não comparam risco entre regiões: não diga que um homem de uma região tem mais risco que o de outra.
 CUIDADO: o mapa é um esquema em blocos, sem escala geográfica.""",
     "s05_bahia": """DIGA: para 2026, o INCA estima 6.540 casos novos na Bahia e 1.070 em Salvador. Entre os estados, a Bahia fica atrás só de São Paulo, Minas Gerais e Rio de Janeiro em número de casos, que depende do tamanho da população.
@@ -32,6 +32,7 @@ CUIDADO: avaliar, sem pânico. Não opine sobre o sintoma de ninguém na sala.""
 Nos Estados Unidos, o câncer de próstata ocorre mais em homens negros que em homens brancos (NCI). É um dado dos EUA.
 CUIDADO: fator de risco não é sentença nem culpa. Não generalize o dado dos EUA para o Brasil e não trate a doença como "de um grupo". Quem tem caso na família: conversar com a equipe sobre os riscos. As barras do desenho são ilustrativas, não são dados.""",
     "s09_rastreamento": """SLIDE-CHAVE. Fale devagar e repita.
+RESSALVAS: quem tem risco elevado deve falar com a equipe; a Nota Técnica 9/2023 cita diretrizes que recomendam avaliar esses homens com PSA e toque. A mesma nota registra um estudo europeu com menos mortes pela doença, junto com muito diagnóstico em excesso.
 DIGA: rastreamento é examinar quem não tem sintoma. O Ministério da Saúde não recomenda o rastreamento populacional do câncer de próstata, e o INCA não recomenda exames de rotina com essa finalidade. O motivo, na Nota Técnica 9/2023: o rastreamento aumenta os diagnósticos sem reduzir de forma significativa as mortes pela doença, e traz importantes danos à saúde.
 Os danos incluem falso positivo (indica câncer que não existe), sobrediagnóstico e sobretratamento (achar tumor de crescimento lento e tratar o que talvez não causaria problema).
 Quem quiser o exame conversa com a equipe sobre riscos e benefícios, e decidem juntos. Com sintoma é diferente: procure a UBS para ser investigado.
@@ -50,20 +51,21 @@ CUIDADO: sem dose e sem nome de remédio. Não indique tratamento para caso indi
     "s13_penis_testiculo": """DIGA, PÊNIS: fatores de risco são má higiene íntima, fimose (estreitamento do prepúcio) e infecção pelo HPV (papilomavírus humano). Sinais: ferida ou úlcera que persiste; caroço na glande (a cabeça do pênis), no prepúcio ou no corpo do pênis; mudança de cor ou espessura da pele. Prevenção: água e sabão todo dia, preservativo em qualquer relação sexual e vacina HPV, recomendada pelo INCA a todas as pessoas que podem recebê-la.
 DIGA, TESTÍCULO: é mais comum em faixas etárias jovens. O sinal mais comum é um nódulo duro, geralmente sem dor. Notou alteração? Procure avaliação médica, de preferência com urologista. O INCA não recomenda rastreamento em quem não tem sinais, mas considera o autoexame um hábito importante para notar alterações cedo, mesmo sem um jeito padrão de fazê-lo.
 CUIDADO: não mostre foto de lesão. A prevenção escrita no rodapé do quadro vale para o câncer de pênis.""",
-    "s14_mito_pergunta": """PERGUNTE uma frase por vez. A plateia vota levantando a mão: mito, verdade ou depende. Ninguém precisa justificar. Se alguém disser "depende", acolha: uma das respostas é essa.
+    "s14_mito_pergunta": """PERGUNTE uma frase por vez. A plateia vota levantando a mão: mito ou verdade. Ninguém precisa justificar. Acolha quem errar: é dúvida comum. Uma das respostas é essa.
 Não revele nada neste slide. As respostas estão no próximo.
 CUIDADO: não ria de quem errar; são dúvidas comuns.""",
     "s15_mito_resposta": """REVELE uma a uma.
 1. MITO. O INCA não recomenda exame de rotina para quem não tem sintoma. Quem quer fazer o exame deve conversar com a equipe sobre riscos e benefícios (Ministério da Saúde).
 DIGA: converse com o médico ou com a equipe de saúde.
 2. MITO. Valor alto pode vir de câncer, mas também de doença benigna. Para confirmar, é preciso biópsia.
-3. DEPENDE. Pode acontecer, mas não com todos: perda de urina e dificuldade de ereção são efeitos possíveis, não certos. Converse com a equipe sobre cada opção.
+3. MITO. Não é certo que aconteça: perda de urina e dificuldade de ereção são efeitos possíveis. Converse com a equipe sobre cada opção.
 4. VERDADE. A limpeza diária com água e sabão ajuda, mas não é o único cuidado: use preservativo em toda relação sexual (INCA).
 EXTRA, se perguntarem: "câncer de próstata sempre dá sintoma?" Mito: no começo costuma não dar sinais; mesmo assim, o INCA não recomenda exame de rotina sem sintoma. "Sintoma urinário é sempre câncer?" Mito, mas precisa ser investigado.""",
     "s16_saude_mental": """DIGA com calma: pedir ajuda é cuidado. Se você está sofrendo ou pensa em tirar a própria vida, fale com alguém de confiança e procure ajuda agora.
 CANAIS (Ministério da Saúde): CAPS (Centro de Atenção Psicossocial) e UBS. Em emergência: UPA 24h, SAMU 192, pronto-socorro ou hospital. CVV (Centro de Valorização da Vida): ligue 188; a ligação é gratuita e funciona 24 horas, todos os dias.
 CUIDADO: não fale de método nem de detalhes, não conte casos e não peça relatos em público. Se alguém demonstrar sofrimento, converse em particular, não deixe a pessoa sozinha sem encaminhamento e acione um dos canais; em emergência, SAMU 192.""",
-    "s17_habitos_direitos": """DIGA, HÁBITOS: podem reduzir o risco, mas não eliminam a chance de adoecer. Sobrepeso e obesidade aumentam o risco de câncer de próstata avançado (INCA). A OMS recomenda a adultos pelo menos 150 minutos por semana de atividade física moderada. Não há nível de álcool considerado seguro quanto ao risco de câncer (OMS). Fumar tem relação com vários tipos de câncer; o SUS trata de graça quem quer parar. Vacina HPV: o INCA recomenda a todas as pessoas que podem recebê-la; no SUS, a de rotina é para meninas e meninos de 9 a 14 anos.
+    "s17_habitos_direitos": """VACINA: até o fim de 2026, quem tem de 15 a 19 anos e não se vacinou, ou não tem registro, também pode se vacinar contra o HPV no SUS.
+DIGA, HÁBITOS: podem reduzir o risco, mas não eliminam a chance de adoecer. Sobrepeso e obesidade aumentam o risco de câncer de próstata avançado (INCA). A OMS recomenda a adultos pelo menos 150 minutos por semana de atividade física moderada. Não há nível de álcool considerado seguro quanto ao risco de câncer (OMS). Fumar tem relação com vários tipos de câncer; o SUS trata de graça quem quer parar. Vacina HPV: o INCA recomenda a todas as pessoas que podem recebê-la; no SUS, a de rotina é para meninas e meninos de 9 a 14 anos.
 DIGA, DIREITOS: Lei 10.289/2001, programa de controle do câncer de próstata, com exames de detecção precoce quando o médico considerar necessário. Leis dos 30 e dos 60 dias. Lei 14.758/2023, Política Nacional de Prevenção e Controle do Câncer. Lei 14.238/2021: quem já tem diagnóstico de câncer tem direito a acompanhante no atendimento e no tratamento (não cobre consulta ou exame antes do diagnóstico). Lei 10.741/2003: pessoa com 60 anos ou mais, internada ou em observação, tem direito a acompanhante.
 BENEFÍCIOS: auxílio por incapacidade sem carência, se quem contribui para o INSS tiver a incapacidade confirmada na perícia; isenção de Imposto de Renda sobre aposentadoria, reforma e pensão, com laudo de serviço médico oficial; saque do FGTS na fase sintomática, com relatório médico de no máximo 30 dias, e do PIS/Pasep para quem se cadastrou antes de 1988. Documentos: página de direitos sociais do INCA.
 CUIDADO: ter câncer não é culpa de ninguém. Não prometa benefício a um caso individual.""",
@@ -74,3 +76,4 @@ ABRA para perguntas. Não responda caso individual: encaminhe à UBS.""",
     "s19_fontes": """DEIXE este slide na tela durante as perguntas. Aponte os canais de ajuda: UBS; CAPS; CVV 188 (grátis, 24 horas); SAMU 192; em emergência, também UPA 24h, pronto-socorro ou hospital.
 CUIDADO: não responda caso individual e não convoque quem não tem sintoma para PSA ou toque.""",
 }
+

@@ -24,8 +24,8 @@ def s09_rastreamento(slide, ctx):
         texto(slide, esquerda + 36, 402, 484, 144, frase, pt=30, negrito=True, alinhar="centro",
               ancora="meio")
     arred(slide, 56, 568, 1168, 96, GELO)
-    texto(slide, 70, 568, 1140, 96, "Sem sintoma, o Ministério da Saúde e o INCA não indicam exame de rotina. "
-          "Quer fazer exame? Decida junto com o profissional.", pt=28, tom=MARINHO, negrito=True,
+    texto(slide, 70, 568, 1140, 96, "Sem sintoma, não há indicação de exame de rotina (Ministério da Saúde e INCA). "
+          "Risco elevado? Fale com a equipe de saúde.", pt=28, tom=MARINHO, negrito=True,
           alinhar="centro", ancora="meio")
     rodape(slide, "Ministério da Saúde, Nota Técnica 9/2023; INCA, versões para população e profissionais "
                   "(acesso em 2026).")
@@ -119,9 +119,9 @@ def s13_penis_testiculo(slide, ctx):
 
 def s14_mito_pergunta(slide, ctx):
     caixa(slide, 0, 0, 1280, 720, MARINHO)
-    texto(slide, 56, 20, 1168, 60, "Levante a mão: mito, verdade ou depende?", pt=34, tom=BRANCO, negrito=True,
+    texto(slide, 56, 20, 1168, 60, "Levante a mão: mito ou verdade?", pt=34, tom=BRANCO, negrito=True,
           ancora="meio", nome="titulo")
-    etiquetas = ((VERMELHO, "MITO"), (VERDE, "VERDADE"), (AMBAR, "DEPENDE"))
+    etiquetas = ((VERMELHO, "MITO"), (VERDE, "VERDADE"))
     for indice, (tom, rotulo) in enumerate(etiquetas):
         esquerda = 56 + indice * 244
         arred(slide, esquerda, 96, 220, 52, tom, BRANCO, 3, .25)
@@ -145,7 +145,7 @@ def s15_mito_resposta(slide, ctx):
     respostas = [("MITO", VERMELHO, "Converse sobre seus riscos. Exame de rotina não é indicado sem sintoma "
                                      "(Ministério da Saúde e INCA)."),
                  ("MITO", VERMELHO, "Só a biópsia confirma."),
-                 ("DEPENDE", AMBAR, "Pode acontecer, mas não com todos."),
+                 ("MITO", VERMELHO, "São efeitos possíveis, não certos."),
                  ("VERDADE", VERDE, "Use também preservativo.")]
     for indice, (veredito, tom, frase) in enumerate(respostas):
         topo = 124 + indice * 138
@@ -197,7 +197,7 @@ def s17_habitos_direitos(slide, ctx):
         arred(slide, x, y, 376, 160, GELO)
         selo_icone(slide, x + 16, y + 24, 112, desenho)
         texto(slide, x + 144, y + 6, 218, 148, nome, pt=30, negrito=True, ancora="meio")
-    texto(slide, 56, 486, 770, 40, "* SUS, rotina: meninas e meninos, 9 a 14 anos.", pt=26)
+    texto(slide, 56, 486, 770, 40, "* SUS: 9 a 14; 15 a 19 até o fim de 2026.", pt=26)
     arred(slide, 56, 540, 770, 122, MARINHO, raio=.12)
     selo_icone(slide, 76, 550, 102, icone_lei)
     texto(slide, 200, 540, 606, 122, "Direitos: no SUS há prazos definidos em lei.", pt=36, tom=AMBAR, negrito=True,

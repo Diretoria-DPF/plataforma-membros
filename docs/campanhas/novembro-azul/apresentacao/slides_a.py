@@ -134,8 +134,8 @@ def s04b_regioes(slide, ctx):
         arred(slide, x, y, w, h, fundo, MARINHO, 2, .14)
         texto(slide, x + 4, y + 6, w - 8, h - 12, f"{nome}\n{valor}", pt=30, tom=tinta, negrito=True,
               alinhar="centro", ancora="meio", nome="fonte-mapa-rotulo")
-    rodape(slide, "INCA (Instituto Nacional de Câncer), estimativa 2026–2028. Taxas brutas: não comparam "
-                  "risco entre regiões.")
+    rodape(slide, "INCA (Instituto Nacional de Câncer), estimativa 2026–2028. Valores apresentados como "
+                  "risco estimado.")
 
 
 def s05_bahia(slide, ctx):
