@@ -2,6 +2,27 @@
 
 **Atualizado em 2026-10-08.** Para retomar: leia as seções "Atualização de 2026-10-08" e "Atualização de 2026-10-08 (rodada 2)" (logo antes de "Pull requests"), depois `docs/AMBIENTES.md` (runbook de ativação) e `docs/riscos-residuais.md`. O plano completo, com DoD e rollback por fase, está em `C:\Users\Administrador\.claude\plans\c-users-administrador-desktop-an-lise-c-merry-reddy.md`.
 
+## Atualização de 2026-11-29: módulos nativos e Farmacoterapia (PW) na Clínica
+- **O que entrou:**
+  - **Clínica Virtual:** aba "Farmacoterapia (PW)" com a tabela PW (Cipolle/Strand/Morley) e o plano de cuidado por caixas de
+    seleção, com devolutiva. Arquivos: `modulos/clinica/clinic-farmacoterapia*.js`. O gabarito está no campo
+    `farmacoterapia` dos 8 casos de `patients.js`, em **rascunho** (`revisado_por: null`), e a PW não muda a nota do
+    preceptor.
+  - **Quatro módulos nativos** com pasta própria: `modulos/bulario/`, `saude/`, `laminas/` e `mapa/`, sobre a base comum
+    `modulos/shared/laift-modulo.{css,js}`.
+  - **Catálogo** com 9 módulos, mais arte e cor em `home-v3.js` e `learn-v2.js`, contexto em `assistant-hints.js` e blocos
+    em `_headers`.
+  - **Testes:** `scripts/clinic-farmacoterapia.test.mjs`, `scripts/modulos-nativos.test.mjs` e `e2e/modulos-nativos.e2e.js`.
+- **Origem:** a lógica foi portada do repositório `dpf-saude-treino` (TypeScript) para JS no padrão da plataforma. Não há
+  cópia do app aqui; uma versão anterior com cópia (`modulos/treino/`) foi removida por decisão do dono.
+- **Ponto de retorno:** ramo `backup/antes-modulos-29-11`.
+- **Pendências:**
+  - revisão do farmacêutico (gabarito PW, plano de cuidado, bulário) e docente (lâminas e organelas);
+  - desempenho dos módulos novos na conta (`apiLearnGetMyStats`, `learning_attempts`);
+  - textos só em PT;
+  - teste de tema em `e2e/fase2` instável.
+- **Continuidade entre todas as frentes:** `Diretoria-DPF/dpf-labs` → `docs/central/CENTRAL.md` e `COMO-CONTINUAR.md`.
+
 ## Em uma frase
 A UX v2 (fases A a E), a Guia viva, o RAG, o feedback e a moderação foram **mesclados na `main` pela #38 em 2026-10-08 (10:38 UTC)**, atrás de feature flags, e o Worker e o site foram publicados. **O banco de produção ainda precisa do runbook de `docs/AMBIENTES.md`** (backup Neon, migrações 020–022 e 024, reindexação e, por último, a 023). Até lá os recursos novos ficam inertes: a migração 023 só liga as flags da renovação quando for aplicada, e ela não religa o que um admin já desligou.
 
