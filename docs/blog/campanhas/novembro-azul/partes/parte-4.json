@@ -1,0 +1,80 @@
+{
+  "parte": 4,
+  "blocos": [
+    { "t": "h2", "texto": "No Brasil: a realidade por região" },
+    { "t": "painel", "titulo": "Bahia e Salvador em números",
+      "kpis": [
+        { "valor": 6540, "casas": 0, "sufixo": " casos novos", "rotulo": "estimados na Bahia em 2026 (estimativa do INCA)", "detalhe": "O número de casos depende do tamanho da população. Entre os estados, a Bahia fica atrás só de São Paulo, Minas Gerais e Rio de Janeiro. [Estimativa por estado](#ref-br-inca-estados-2026).", "ref": "br-inca-bahia-2026" },
+        { "valor": 1070, "casas": 0, "sufixo": " casos novos", "rotulo": "estimados em Salvador em 2026 (estimativa do INCA)", "detalhe": "As taxas de Salvador estão na tabela abaixo. [Estimativa de Salvador](#ref-br-inca-salvador-2026).", "ref": "br-inca-salvador-2026" }
+      ],
+      "tabelas": [
+        { "titulo": "Taxas estimadas para 2026, por 100 mil homens",
+          "colunas": ["Local", "Taxa bruta", "Taxa ajustada por idade"],
+          "linhas": [["Bahia", "90,43", "63,16"], ["Salvador", "88,66", "70,27"]],
+          "nota": "Estimativas do INCA para 2026, não contagens. Taxa bruta: sem ajuste pela idade da população. Taxa ajustada: ajustada pela idade, com população padrão. A taxa bruta, sozinha, não mostra se um local tem mais risco que outro.",
+          "ref": "br-inca-bahia-2026" }
+      ]
+    },
+    { "t": "h2", "texto": "O que o SUS oferece" },
+    { "t": "p", "texto": "A atenção primária é a principal porta de entrada do cuidado do câncer no SUS. Pela [Portaria nº 6.591/2025](#ref-br-portaria-6591), em caso de suspeita ela divide o cuidado com a atenção especializada, para investigar ou confirmar." },
+    { "t": "p", "texto": "O SUS tem uma rede de serviços de oncologia, isto é, de cuidado do câncer, habilitados e acompanhados pelo [Ministério da Saúde](#ref-br-ms-atencao-cancer). Quem tem suspeita começa pela UBS, que avalia e encaminha." },
+    { "t": "p", "texto": "Segundo o [Ministério da Saúde](#ref-br-ms-cuidados-2023), na UBS o homem encontra, entre outros serviços:" },
+    { "t": "lista", "itens": [
+      "Acolhimento e consultas",
+      "Vacinação e atualização do cartão de vacinação",
+      "Cuidado com a boca",
+      "Pré-natal do parceiro",
+      "Controle do tabagismo"
+    ] },
+    { "t": "h2", "texto": "No mundo" },
+    { "t": "painel", "titulo": "Câncer de próstata no mundo",
+      "kpis": [
+        { "valor": 1546112, "casas": 0, "sufixo": " casos novos", "rotulo": "no mundo em 2024, segundo a IARC (Agência Internacional de Pesquisa em Câncer)", "detalhe": "Em homens, é o segundo câncer em número de casos, atrás só do de pulmão.", "ref": "mun-iarc-mundo-2024" },
+        { "valor": 419849, "casas": 0, "sufixo": " mortes", "rotulo": "por câncer de próstata no mundo em 2024, segundo a IARC", "ref": "mun-iarc-prostata-2024" },
+        { "valor": 5, "casas": 0, "prefixo": "1 em cada ", "sufixo": " homens", "rotulo": "nas Américas não chega aos 50 anos, segundo a OPAS (Organização Pan-Americana da Saúde)", "detalhe": "Dado do relatório divulgado em 2019. Não é um dado sobre câncer de próstata; fala da saúde dos homens em geral.", "ref": "mun-opas-masculinidades-2019" }
+      ],
+      "graficos": [
+        { "titulo": "Casos novos por continente em 2024", "unidade": "casos", "casas": 0,
+          "itens": [
+            { "rotulo": "Europa", "valores": [462099] },
+            { "rotulo": "Ásia", "valores": [426203] },
+            { "rotulo": "América do Norte", "valores": [306913] },
+            { "rotulo": "América Latina e Caribe", "valores": [215448] },
+            { "rotulo": "África", "valores": [111533] },
+            { "rotulo": "Oceania", "valores": [23916] }
+          ],
+          "nota": "Totais por continente, não taxas. Não mostram o risco de cada homem.",
+          "ref": "mun-iarc-prostata-2024" }
+      ]
+    },
+    { "t": "comparativo", "titulo": "Como alguns órgãos tratam o rastreamento",
+      "rotulos": { "tema": "Órgão", "antes": "Posição", "agora": "Ponto destacado" },
+      "itens": [
+        { "tema": "Reino Unido: comitê nacional de rastreamento (UK NSC)", "antes": "Não recomenda rastrear todos os homens com o antígeno prostático específico (PSA).", "agora": "Concluiu que o rastreamento de toda a população provavelmente causaria mais dano que benefício.", "ref": "mun-editorial-psa-2026" },
+        { "tema": "EUA: Instituto Nacional do Câncer (NCI), resumo para profissionais", "antes": "A evidência não basta para dizer se o PSA ou o exame de toque reduz mortes por câncer de próstata.", "agora": "Descreve falso positivo (resultado que indica doença que não existe), sobrediagnóstico (achar tumor que não causaria problema) e riscos da biópsia e do tratamento. Não traz diretriz formal.", "ref": "mun-nci-pdq-profissionais" },
+        { "tema": "Agência Internacional de Pesquisa em Câncer (IARC)", "antes": "Cita o sobrediagnóstico como preocupação importante.", "agora": "Aponta grandes diferenças de casos e mortes entre países.", "ref": "mun-iarc-tema" }
+      ]
+    },
+    { "t": "p", "texto": "Esses órgãos olham o tema por ângulos diferentes, e cada posição acima é a do órgão citado. Sem sintoma, converse sobre seus riscos com a equipe de saúde. Com sintoma, procure a UBS." },
+    { "t": "h2", "texto": "Cuidado com promessas de cura" },
+    { "t": "p", "texto": "A Agência Nacional de Vigilância Sanitária (Anvisa) diz que suplemento não pode prometer curar, tratar ou prevenir doença. Se prometer, desconfie de golpe. [Fonte](#ref-anv-golpe-2026)." },
+    { "t": "p", "texto": "A Anvisa também alerta para vídeos falsos feitos com inteligência artificial (deepfake), que imitam a imagem e a voz de pessoas para vender produtos. [Fonte](#ref-anv-golpe-2026)." },
+    { "t": "p", "texto": "Para conferir um suplemento, use o site de consultas da Anvisa. O rótulo de produto registrado ou notificado traz a frase Alimento registrado na Anvisa ou Alimento notificado na Anvisa, com o número. Sem notificação nem sempre quer dizer irregular, e produto regularizado não prova que trata doença. [Como saber](#ref-anv-consulta-suplemento)." }
+  ],
+  "referencias": [
+    { "id": "br-inca-bahia-2026", "titulo": "Bahia: estimativa dos casos novos", "orgao": "Instituto Nacional de Câncer (INCA)", "href": "https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/bahia", "acesso": "2026-11-29", "tipo": "dados" },
+    { "id": "br-inca-salvador-2026", "titulo": "Salvador: estimativa dos casos novos", "orgao": "Instituto Nacional de Câncer (INCA)", "href": "https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/salvador", "acesso": "2026-11-29", "tipo": "dados" },
+    { "id": "br-inca-estados-2026", "titulo": "Estimativa 2026: casos novos por estado", "orgao": "Instituto Nacional de Câncer (INCA)", "href": "https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/brasil/por-estado", "acesso": "2026-11-29", "tipo": "dados" },
+    { "id": "br-portaria-6591", "titulo": "Portaria GM/MS nº 6.591, de 2025: Rede de Prevenção e Controle do Câncer", "orgao": "Ministério da Saúde", "href": "https://bvsms.saude.gov.br/bvs/saudelegis/gm/2025/prt6591_07_02_2025.html", "acesso": "2026-11-29", "tipo": "lei" },
+    { "id": "br-ms-atencao-cancer", "titulo": "Atenção ao Câncer", "orgao": "Ministério da Saúde", "href": "https://www.gov.br/saude/pt-br/composicao/saes/atencao-ao-cancer", "acesso": "2026-11-29", "tipo": "guia" },
+    { "id": "br-ms-cuidados-2023", "titulo": "Confira cuidados ofertados no SUS para a saúde do homem", "orgao": "Ministério da Saúde", "href": "https://www.gov.br/saude/pt-br/assuntos/noticias/2023/agosto/confira-cuidados-ofertados-no-sus-para-a-saude-do-homem", "acesso": "2026-11-29", "tipo": "noticia" },
+    { "id": "mun-iarc-mundo-2024", "titulo": "World fact sheet, GLOBOCAN 2024", "orgao": "International Agency for Research on Cancer (IARC)", "href": "https://gco.iarc.who.int/media/globocan/factsheets/populations/900-world-fact-sheet.pdf", "acesso": "2026-11-29", "tipo": "dados" },
+    { "id": "mun-iarc-prostata-2024", "titulo": "Prostate fact sheet, GLOBOCAN 2024", "orgao": "International Agency for Research on Cancer (IARC)", "href": "https://gco.iarc.who.int/media/globocan/factsheets/cancers/27-prostate-fact-sheet.pdf", "acesso": "2026-11-29", "tipo": "dados" },
+    { "id": "mun-opas-masculinidades-2019", "titulo": "1 in 5 men will not reach the age of 50 in the Americas", "orgao": "Organização Pan-Americana da Saúde (OPAS)", "href": "https://www.paho.org/en/news/18-11-2019-1-5-men-will-not-reach-age-50-americas-due-issues-relating-toxic-masculinity", "acesso": "2026-11-29", "tipo": "noticia" },
+    { "id": "mun-editorial-psa-2026", "titulo": "A turning point in the prostate-specific antigen screening debate", "orgao": "Investigative and Clinical Urology (2026)", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13747901/", "doi": "10.4111/icu.20260392", "acesso": "2026-11-29", "tipo": "artigo" },
+    { "id": "mun-nci-pdq-profissionais", "titulo": "Prostate Cancer Screening (PDQ), versão para profissionais", "orgao": "National Cancer Institute (EUA)", "href": "https://www.cancer.gov/types/prostate/hp/prostate-screening-pdq", "acesso": "2026-11-29", "tipo": "guia" },
+    { "id": "mun-iarc-tema", "titulo": "Prostate cancer", "orgao": "International Agency for Research on Cancer (IARC)", "href": "https://www.iarc.who.int/cancer-type/prostate-cancer/", "acesso": "2026-11-29", "tipo": "guia" },
+    { "id": "anv-golpe-2026", "titulo": "Viu alguém indicando medicamento ou suplemento alimentar? Cuidado, pode não ser seguro", "orgao": "Agência Nacional de Vigilância Sanitária (Anvisa)", "href": "https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2026/viu-alguem-indicando-medicamento-ou-suplemento-alimentar-cuidado-pode-nao-ser-seguro", "acesso": "2026-11-29", "tipo": "noticia" },
+    { "id": "anv-consulta-suplemento", "titulo": "Como saber se um suplemento alimentar é autorizado?", "orgao": "Agência Nacional de Vigilância Sanitária (Anvisa)", "href": "https://www.gov.br/anvisa/pt-br/assuntos/alimentos/suplementos-alimentares/como-saber-se-um-suplemento-alimentar-e-autorizado", "acesso": "2026-11-29", "tipo": "guia" }
+  ]
+}

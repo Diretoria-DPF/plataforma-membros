@@ -1,0 +1,110 @@
+# Fatos — Próstata e câncer de próstata (Novembro Azul 2026)
+Checagem: 2026-11-29 · ficha P1 · 15 fontes abertas
+
+Método: páginas abertas por WebFetch, que devolve resumo e trechos curtos. A Nota Técnica 9/2023 (PDF) foi lida na íntegra.
+Nas demais, o trecho é o que a ferramenta devolveu como literal. A revisão R deve conferir por amostra.
+
+## 1. Afirmações
+| id | afirmação pronta (PT-BR simples) | número / lei | fonte (título · órgão · link · id ref) | acessado em | status | evidência (≤ 15 palavras) |
+|---|---|---|---|---|---|---|
+| pro-01 | A próstata é uma glândula do homem. Fica abaixo da bexiga, envolve a uretra e produz parte do sêmen. | — | Câncer de próstata · MS · https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/c/cancer-de-prostata · pro-ms-prostata | 2026-11-29 | CONFIRMADO | "glândula localizada abaixo da bexiga e que envolve a uretra." |
+| pro-02 | O INCA estima 77.920 casos novos de câncer de próstata por ano no Brasil, de 2026 a 2028. São 74,62 por 100 mil homens. | 77.920; 74,62; 2026 a 2028 | Estimativa 2026: síntese de resultados · INCA · https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/sintese-de-resultados-e-comentarios · pro-inca-sintese-2026 | 2026-11-29 | CONFIRMADO | "com risco estimado de 74,62 casos novos a cada 100 mil homens" |
+| pro-03 | Sem contar o câncer de pele não melanoma, é o câncer mais frequente em homens no Brasil e em todas as regiões. | 1º entre homens | Estimativa 2026: síntese de resultados · INCA · https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/sintese-de-resultados-e-comentarios · pro-inca-sintese-2026 | 2026-11-29 | CONFIRMADO | "Entre os homens, é o câncer mais incidente no Brasil e em todas as regiões" |
+| pro-04 | Em 2024, o Brasil registrou 17.826 mortes por câncer de próstata. | 17.826; 2024 | Câncer de próstata: versão para população · INCA · https://www.gov.br/inca/pt-br/assuntos/cancer/tipos/prostata/versao-para-populacao · pro-inca-populacao | 2026-11-29 | CONFIRMADO | "17.826 (Atlas de Mortalidade por Câncer - SIM, 2024)" |
+| pro-05 | Casos estimados por 100 mil homens: Sudeste 94,90; Nordeste 70,49; Centro-Oeste 68,95; Sul 56,09; Norte 29,94. | risco estimado, 2026 a 2028 | Estimativa 2026: síntese de resultados · INCA · https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/sintese-de-resultados-e-comentarios · pro-inca-sintese-2026 | 2026-11-29 | CONFIRMADO | "94,90 casos a cada 100 mil homens na região Sudeste" |
+| pro-06 | No início, o câncer de próstata costuma não dar sinais. | — | Câncer de próstata: versão para população · INCA · https://www.gov.br/inca/pt-br/assuntos/cancer/tipos/prostata/versao-para-populacao · pro-inca-populacao | 2026-11-29 | CONFIRMADO | "Em sua fase inicial, o câncer da próstata tem evolução silenciosa." |
+| pro-07 | Procure avaliação se tiver: dificuldade de urinar, jato mais fraco, vontade de urinar mais vezes (de dia ou à noite) ou sangue na urina. | — | Câncer de próstata: versão para população · INCA · https://www.gov.br/inca/pt-br/assuntos/cancer/tipos/prostata/versao-para-populacao · pro-inca-populacao | 2026-11-29 | CORRIGIDO | "Necessidade de urinar mais vezes durante o dia ou à noite" |
+| pro-08 | Na maioria das vezes, esses sintomas não são causados por câncer, mas precisam ser investigados. | — | Câncer de próstata: versão para população · INCA · https://www.gov.br/inca/pt-br/assuntos/cancer/tipos/prostata/versao-para-populacao · pro-inca-populacao | 2026-11-29 | CONFIRMADO | "Na maior parte das vezes, esses sintomas não são causados por câncer" |
+| pro-09 | O risco cresce com a idade: casos e mortes aumentam muito depois dos 60 anos. | 60 anos | Câncer de próstata: versão para população · INCA · https://www.gov.br/inca/pt-br/assuntos/cancer/tipos/prostata/versao-para-populacao · pro-inca-populacao | 2026-11-29 | CONFIRMADO | "tanto a incidência quanto a mortalidade aumentam significativamente após os 60 anos" |
+| pro-10 | Ter pai ou irmão com câncer de próstata antes dos 60 anos aumenta o risco. | 60 anos | Câncer de próstata: versão para população · INCA · https://www.gov.br/inca/pt-br/assuntos/cancer/tipos/prostata/versao-para-populacao · pro-inca-populacao | 2026-11-29 | CONFIRMADO | "Pai ou irmão com câncer de próstata antes dos 60 anos" |
+| pro-11 | Segundo o Instituto Nacional de Câncer dos Estados Unidos, o câncer de próstata ocorre mais em homens negros que em homens brancos. | dado dos EUA | Prostate Cancer Screening (PDQ), paciente · NCI · https://www.cancer.gov/types/prostate/patient/prostate-screening-pdq · pro-nci-rastreamento | 2026-11-29 | CORRIGIDO | "Prostate cancer occurs more often in Black men than in White men." |
+| pro-12 | O excesso de gordura corporal (sobrepeso e obesidade) aumenta o risco de câncer de próstata avançado. | — | Câncer de próstata: versão para população · INCA · https://www.gov.br/inca/pt-br/assuntos/cancer/tipos/prostata/versao-para-populacao · pro-inca-populacao | 2026-11-29 | CONFIRMADO | "Excesso de gordura corporal (sobrepeso e obesidade) aumenta o risco" |
+| pro-13 | O Ministério da Saúde não recomenda o rastreamento populacional do câncer de próstata. O INCA não recomenda exames de rotina com esse fim. | Nota Técnica nº 9/2023, de outubro de 2023 | Nota Técnica nº 9/2023 · Ministério da Saúde · https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2023/nota-tecnica-no-9-2023.pdf · pro-ms-nt-9-2023 | 2026-11-29 | CONFIRMADO | "o Ministério da Saúde não recomenda o rastreamento populacional do câncer de próstata" |
+| pro-14 | Motivo: o rastreamento aumenta os diagnósticos sem reduzir de forma significativa as mortes pela doença, e traz danos importantes. | falso positivo, biópsia, sobrediagnóstico, sobretratamento | Nota Técnica nº 9/2023 · Ministério da Saúde · https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2023/nota-tecnica-no-9-2023.pdf · pro-ms-nt-9-2023 | 2026-11-29 | CORRIGIDO | "sem redução significativa da mortalidade específica e com importantes danos à saúde" |
+| pro-15 | Quem pede o exame sem ter sintoma deve conversar sobre riscos e benefícios e decidir junto com o profissional. | — | Nota Técnica nº 9/2023 · Ministério da Saúde · https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2023/nota-tecnica-no-9-2023.pdf · pro-ms-nt-9-2023 | 2026-11-29 | CONFIRMADO | "tomada de decisão compartilhada com os homens que solicitarem exames de rastreio" |
+| pro-16 | Nos Estados Unidos, a força-tarefa USPSTF (2018) indica decisão individual dos 55 aos 69 anos e é contra o PSA de rastreio a partir dos 70. | grau C (55 a 69); grau D (70 ou mais) | Screening for Prostate Cancer: USPSTF Recommendation Statement (2018) · JAMA · https://jamanetwork.com/journals/jama/fullarticle/2680553 · pro-uspstf-2018 | 2026-11-29 | CONFIRMADO | "(PSA)–based screening for prostate cancer should be an individual one" |
+| pro-17 | Quem tem sinal ou sintoma deve ser investigado. Isso é diagnóstico precoce. Rastreamento é examinar quem não tem sintoma. | — | Câncer de próstata: versão para profissionais · INCA · https://www.gov.br/inca/pt-br/assuntos/cancer/tipos/prostata/versao-para-profissionais-de-saude · pro-inca-profissionais | 2026-11-29 | CONFIRMADO | "abordagem de pessoas com sinais e/ou sintomas iniciais da doença" |
+| pro-18 | O PSA é um exame de sangue. Valor alto pode ser câncer, mas também doença benigna da próstata. | — | Câncer de próstata · MS · https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/c/cancer-de-prostata · pro-ms-prostata | 2026-11-29 | CONFIRMADO | "Níveis altos dessa proteína podem significar câncer, mas também doenças benignas da próstata." |
+| pro-19 | No toque retal, o médico avalia o tamanho, a forma e a textura da próstata. | — | Câncer de próstata · MS · https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/c/cancer-de-prostata · pro-ms-prostata | 2026-11-29 | CORRIGIDO | "o médico avalia tamanho, forma e textura da próstata" |
+| pro-20 | Para confirmar o câncer de próstata, é preciso fazer uma biópsia (retirar pedaços do tecido para análise). | — | Câncer de próstata · MS · https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/c/cancer-de-prostata · pro-ms-prostata | 2026-11-29 | CONFIRMADO | "Para confirmar o câncer de próstata é preciso fazer uma biópsia." |
+| pro-21 | O tratamento depende do caso. Pode incluir cirurgia, radioterapia, terapia com hormônios ou vigilância ativa. | — | Câncer de próstata: versão para profissionais · INCA · https://www.gov.br/inca/pt-br/assuntos/cancer/tipos/prostata/versao-para-profissionais-de-saude · pro-inca-profissionais | 2026-11-29 | CONFIRMADO | "a cirurgia, a radioterapia e a terapia hormonal costumam ser as opções mais comuns" |
+| pro-22 | Em alguns casos de baixo risco, pode-se adotar a vigilância ativa: acompanhar de perto, com exames periódicos, em vez de tratar logo. | — | Câncer de próstata: versão para profissionais · INCA · https://www.gov.br/inca/pt-br/assuntos/cancer/tipos/prostata/versao-para-profissionais-de-saude · pro-inca-profissionais | 2026-11-29 | CORRIGIDO | "Essa estratégia, chamada vigilância ativa, envolve a realização periódica dos exames" |
+| pro-23 | No SUS, o tratamento do câncer é feito em hospitais habilitados em oncologia, chamados Unacon ou Cacon. | — | Câncer: tratamento · MS · https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/c/cancer/tratamento · pro-ms-tratamento-sus | 2026-11-29 | CONFIRMADO | "habilitados como Unidade de Assistência de Alta Complexidade em Oncologia (Unacon)" |
+| pro-24 | (nova) O Ministério da Saúde orienta gestores a não fazer campanhas que chamem homens sem sintomas para PSA ou toque. | NT 9/2023, item 3.1 | Nota Técnica nº 9/2023 · Ministério da Saúde · https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2023/nota-tecnica-no-9-2023.pdf · pro-ms-nt-9-2023 | 2026-11-29 | CONFIRMADO | "Não realizar campanhas para convocar homens assintomáticos para a realização de rastreamento" |
+| pro-25 | (nova) A nota registra que diretrizes indicam PSA e toque para avaliar homens com risco alto. Quem tem risco alto deve conversar com a equipe. | NT 9/2023, item 2.14 | Nota Técnica nº 9/2023 · Ministério da Saúde · https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2023/nota-tecnica-no-9-2023.pdf · pro-ms-nt-9-2023 | 2026-11-29 | CONFIRMADO | "para avaliação de homens com elevado risco para neoplasia prostática significativa" |
+
+Evidências de apoio (todas de páginas abertas):
+
+| apoia | trecho | página |
+|---|---|---|
+| pro-01 (sêmen) | "um líquido que compõe parte do sêmen." | pro-ms-prostata |
+| pro-02 (casos) | "77.920 novos casos para cada ano do triênio" | pro-inca-populacao |
+| pro-03 (exclusão) | "segundo mais comum entre os homens (atrás apenas do câncer de pele não melanoma)" | pro-inca-introducao |
+| pro-13 (INCA) | "Portanto, o INCA não recomenda a realização de exames de rotina com essa finalidade." | pro-inca-populacao |
+| pro-13 (sem sintoma) | "não é indicado que homens sem sinais ou sintomas façam exames." | pro-ms-prostata |
+| pro-14 (INCA) | "Não há evidência científica de que o rastreamento do câncer de próstata traga mais benefícios" | pro-inca-populacao |
+| pro-14 (falso positivo) | "Os riscos ou malefícios incluem os resultados falso-positivos" | pro-inca-profissionais |
+| pro-14 (sobrediagnóstico) | "o sobrediagnóstico e o sobretratamento, relacionados à identificação de tumores de comportamento indolente" | pro-inca-profissionais |
+| pro-14 (efeitos) | "consequências relacionadas à disfunção sexual e urinária" | pro-ms-nt-9-2023 |
+| pro-14 (efeitos) | "The most common side effects are erectile dysfunction and urinary incontinence." | pro-nci-rastreamento |
+| pro-15 (atual) | "essas práticas devem ser uma decisão compartilhada entre o paciente e o profissional de saúde" | pro-ms-noticia-2024 |
+| pro-16 (70 anos ou mais) | "recommends against PSA-based screening for prostate cancer in men 70 years and older" | pro-uspstf-2018 |
+| pro-16 (conversa) | "an opportunity to discuss the potential benefits and harms of screening" | pro-uspstf-2018 |
+| pro-17 (rastreamento) | "aplicação de teste ou exame numa população assintomática, aparentemente saudável" | pro-inca-profissionais |
+| pro-17 (investigar) | "A partir desses sinais deve-se buscar atendimento médico o mais rápido possível." | pro-ms-noticia-2024 |
+| pro-20 | "O diagnóstico de certeza do câncer é feito pelo estudo histopatológico do tecido" | pro-inca-profissionais |
+| pro-22 (para quem) | "Em pacientes com doença classificada como de baixo risco" | pro-inca-profissionais |
+| pro-23 (SUS) | "Todos os estados brasileiros têm pelo menos um hospital habilitado em oncologia" | pro-ms-tratamento-sus |
+
+## 2. Itens do plano: o que foi corrigido ou descartado
+| id do plano | o que o plano supunha | status | correto / motivo |
+|---|---|---|---|
+| pro-07 | Sinais incluem dor para urinar e sangue no sêmen | CORRIGIDO | A lista do INCA (população) tem 4 itens: dificuldade de urinar; jato menor; urinar mais vezes de dia ou à noite; sangue na urina. Não tem "dor para urinar" nem "sêmen". O MS acrescenta "Demora em começar e terminar de urinar". A versão para profissionais cita alteração urinária, hematúria visível e disfunção erétil. |
+| aviso (§3) e slide 7 | "sangue na urina ou no sêmen" | CORRIGIDO | Retirar "no sêmen" do aviso, do slide 7 e de qualquer pergunta do teste. |
+| pro-08 | "avaliação, não pânico" | CONFIRMADO | O INCA diz que os sintomas se parecem com os do crescimento benigno e que precisam ser investigados. "Não entrar em pânico" é redação nossa, não da fonte. |
+| pro-11 | INCA e NCI trariam o risco em homens negros | CORRIGIDO | Nas 4 páginas do INCA e do MS sobre próstata em que se procurou, raça/cor não apareceu. O dado vem do NCI e se refere ao contexto dos EUA ("Black men"; a página de prevenção usa "African American men"). Não apresentar como posição brasileira. |
+| pro-14 | "Os danos superam os benefícios comprovados" | CORRIGIDO | O INCA diz que não há evidência de mais benefícios que riscos. A NT diz que não há redução significativa da mortalidade e há danos importantes. A NT também cita um estudo europeu com redução de mortalidade, junto de muito sobrediagnóstico. Não escrever "não há nenhum benefício". |
+| pro-19 | Toque retal é um exame "rápido" | CORRIGIDO | Nenhum trecho aberto diz "rápido". Retirar o adjetivo, inclusive do slide 10. |
+| pro-22 | Vigilância ativa "pode ser a indicação" (NCI) | CORRIGIDO | Base no INCA (baixo risco). O resumo do NCI para pacientes não usa "low risk"; fala em homens mais velhos sem sintomas, entre outros grupos. O INCA diz que em adultos jovens com tumores de crescimento rápido isso não costuma ser recomendado. |
+| pro-23 | O SUS oferece o tratamento em Unacon/Cacon | CONFIRMADO | Não citar quantidade de unidades: o número varia entre páginas. |
+
+Nenhuma linha foi inteiramente DESCARTADA. Foram retirados os trechos "dor para urinar", "sangue no sêmen" e "rápido".
+
+## 3. Referências para o bloco `referencias` (JSON válido; só fontes de linhas CONFIRMADO/CORRIGIDO)
+```json
+[
+  { "id": "pro-ms-nt-9-2023", "titulo": "Nota Técnica nº 9/2023: recomendação pelo não rastreamento populacional do câncer de próstata", "orgao": "Ministério da Saúde", "href": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2023/nota-tecnica-no-9-2023.pdf", "acesso": "2026-11-29", "tipo": "guia" },
+  { "id": "pro-inca-populacao", "titulo": "Câncer de próstata: versão para população", "orgao": "Instituto Nacional de Câncer (INCA)", "href": "https://www.gov.br/inca/pt-br/assuntos/cancer/tipos/prostata/versao-para-populacao", "acesso": "2026-11-29", "tipo": "guia" },
+  { "id": "pro-inca-profissionais", "titulo": "Câncer de próstata: versão para profissionais de saúde", "orgao": "Instituto Nacional de Câncer (INCA)", "href": "https://www.gov.br/inca/pt-br/assuntos/cancer/tipos/prostata/versao-para-profissionais-de-saude", "acesso": "2026-11-29", "tipo": "guia" },
+  { "id": "pro-inca-introducao", "titulo": "Câncer de próstata: introdução", "orgao": "Instituto Nacional de Câncer (INCA)", "href": "https://www.gov.br/inca/pt-br/assuntos/cancer/tipos/prostata/introducao", "acesso": "2026-11-29", "tipo": "guia" },
+  { "id": "pro-inca-sintese-2026", "titulo": "Estimativa 2026: síntese de resultados e comentários", "orgao": "Instituto Nacional de Câncer (INCA)", "href": "https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/sintese-de-resultados-e-comentarios", "acesso": "2026-11-29", "tipo": "dados" },
+  { "id": "pro-ms-prostata", "titulo": "Saúde de A a Z: câncer de próstata", "orgao": "Ministério da Saúde", "href": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/c/cancer-de-prostata", "acesso": "2026-11-29", "tipo": "guia" },
+  { "id": "pro-ms-noticia-2024", "titulo": "Saúde orienta que a atenção aos sinais e sintomas traz mais benefícios que o rastreamento populacional", "orgao": "Ministério da Saúde", "href": "https://www.gov.br/saude/pt-br/assuntos/noticias/2024/novembro/saude-orienta-que-a-atencao-aos-sinais-e-sintomas-traz-mais-beneficios-que-o-rastreamento-populacional", "acesso": "2026-11-29", "tipo": "noticia" },
+  { "id": "pro-ms-tratamento-sus", "titulo": "Saúde de A a Z: tratamento do câncer", "orgao": "Ministério da Saúde", "href": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/c/cancer/tratamento", "acesso": "2026-11-29", "tipo": "guia" },
+  { "id": "pro-nci-rastreamento", "titulo": "Prostate Cancer Screening (PDQ), versão para pacientes", "orgao": "National Cancer Institute (EUA)", "href": "https://www.cancer.gov/types/prostate/patient/prostate-screening-pdq", "acesso": "2026-11-29", "tipo": "guia" },
+  { "id": "pro-uspstf-2018", "titulo": "Screening for Prostate Cancer: US Preventive Services Task Force Recommendation Statement", "orgao": "US Preventive Services Task Force (JAMA, 2018)", "href": "https://jamanetwork.com/journals/jama/fullarticle/2680553", "doi": "10.1001/jama.2018.3710", "acesso": "2026-11-29", "tipo": "artigo" }
+]
+```
+
+## 4. Lacunas
+- **Data da posição brasileira:** a NT 9/2023 tem assinaturas de outubro de 2023, inclusive da direção do INCA. A notícia do INCA sobre ela foi publicada em outubro de 2023. A notícia do MS de novembro de 2024 (atualizada, segundo a página, em outubro de 2026) mantém a referência ao não rastreamento populacional.
+- A mesma notícia do MS diz que o rastreamento "deve ser avaliado conforme cada caso", sem a ferramenta mostrar a frase inteira. Não usar esse fragmento sozinho.
+- **Nota do INCA de 2025** ("Parâmetros de programação para o diagnóstico precoce do câncer de próstata", ninho.inca.gov.br): a busca a localizou, mas o link retornou 404. Não foi lida e não é citada. Não se encontrou documento que revogue a NT 9/2023; isso não prova que não exista.
+- **USPSTF:** o link `https://doi.org/10.1001/jama.2018.3710` só redirecionou, e o destino do redirecionamento deu 403. O artigo abriu em jamanetwork.com (primeiros 100 mil caracteres). O site da USPSTF, que está fora de `HOSTS_FONTES` e não é citado, mostrava o aviso de que o tema está em atualização. Escrever "recomendação de 2018, em revisão" só com decisão da revisão R, pois falta fonte citável.
+- **American Cancer Society, novembro de 2026:** resultados de busca (não abertos; PMC bloqueou e Wiley deu 403) indicam diretriz nova que recomenda rastreio com PSA. Pode aparecer na imprensa e em perguntas da plateia. Não entra no material. Por isso, não escrever que "todas as instituições" concordam. Uma reportagem não aberta cita ainda posição diferente de sociedade médica brasileira.
+- **Mortes:** a população do INCA traz 17.826 (2024); a síntese da Estimativa 2026 traz 17.258 (2023). Usar um só número, sempre com o ano. A ficha adota o de 2024.
+- **História familiar:** o INCA cita pai ou irmão antes dos 60 anos; a página do MS inclui também o avô.
+- **pro-22:** o trecho com o verbo da frase sobre baixo risco não veio literal. A ferramenta atingiu o limite de uso antes da releitura. Os dois fragmentos literais (baixo risco e definição) vêm da mesma página. Conferir na revisão R.
+- Página "Onde tratar pelo SUS": o endereço em www.inca.gov.br deu 404. A página em gov.br/inca abriu sem a lista e sem os termos Unacon e Cacon.
+- O PubMed (exigiu cookies) e o link `/view` da nota citado na notícia do INCA (404) não abriram.
+
+## 5. Proposta
+- **Aviso:** "Conteúdo educativo. Não substitui consulta com profissional de saúde. Tem dificuldade para urinar, sangue na urina ou notou alguma alteração no pênis ou nos testículos? Procure uma Unidade Básica de Saúde." (A parte de pênis e testículos depende da ficha P2.)
+- **Painel (KPIs):** 77.920 casos novos por ano, 2026 a 2028 (pro-02); câncer mais frequente em homens, sem contar pele não melanoma (pro-03); 17.826 mortes em 2024 (pro-04). Gráfico opcional por região (pro-05), rotulado "casos estimados por 100 mil homens".
+- **Sinais (lista):** dificuldade de urinar; jato mais fraco; urinar mais vezes, de dia ou à noite; sangue na urina (pro-07). Em seguida, pro-08.
+- **Risco (lista):** idade (pro-09); pai ou irmão antes dos 60 (pro-10); excesso de gordura e doença avançada (pro-12); homens negros, com a atribuição ao NCI (pro-11).
+- **Comparativo:** sem sintomas: o MS não recomenda rastreamento populacional; se quiser o exame ou tiver risco alto, converse sobre riscos e benefícios (pro-13, pro-15, pro-25). Com sintomas: procure a UBS para investigar, sem esperar novembro (pro-17; "UBS" e "sem esperar novembro" são a mensagem editorial).
+- **Guia de exames:** PSA (pro-18): valor alto não confirma câncer. Toque (pro-19). Biópsia (pro-20): confirma o diagnóstico.
+- **Tratamento:** pro-21, pro-22, pro-23.
+- **Atenção para a campanha (pro-24):** post, slides e QR não podem convidar homens sem sintomas a fazer PSA ou toque.
+- **Deck:** apoio para mit-01 (pro-13, pro-15; veredito sugerido: mito), mit-02 (pro-18: mito), mit-03 (pro-06: mito), mit-06 (pro-09: depende) e mit-08 (pro-08: mito).

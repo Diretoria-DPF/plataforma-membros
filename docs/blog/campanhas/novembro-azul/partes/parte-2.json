@@ -1,0 +1,134 @@
+{
+  "parte": 2,
+  "blocos": [
+    { "t": "h2", "texto": "Sinais que pedem avaliação" },
+    { "t": "p", "texto": "Estes sinais pedem avaliação. Procure a UBS (Unidade Básica de Saúde) para ser avaliado ([Ministério da Saúde](#ref-pro-ms-noticia-2024))." },
+    { "t": "p", "texto": "Os sinais que pedem avaliação, segundo o [INCA](#ref-pro-inca-populacao), são:" },
+    {
+      "t": "lista",
+      "itens": [
+        "Dificuldade para urinar.",
+        "Jato de urina mais fraco.",
+        "Necessidade de urinar mais vezes, de dia ou à noite.",
+        "Sangue na urina."
+      ]
+    },
+    { "t": "p", "texto": "Na maior parte das vezes, esses sintomas não são causados por câncer. Mesmo assim, precisam ser investigados ([INCA](#ref-pro-inca-populacao))." },
+    { "t": "destaque", "tom": "atencao", "texto": "Sintoma não espera novembro. Procure uma UBS." },
+    { "t": "h2", "texto": "Fatores de risco" },
+    {
+      "t": "lista",
+      "itens": [
+        "Idade: os casos e as mortes aumentam de forma significativa [depois dos 60 anos](#ref-pro-inca-populacao).",
+        "Família: ter [pai ou irmão com câncer de próstata antes dos 60 anos](#ref-pro-inca-populacao) aumenta o risco.",
+        "Excesso de gordura corporal: sobrepeso e obesidade aumentam o risco de câncer de próstata avançado ([INCA](#ref-pro-inca-populacao)).",
+        "Origem: nos Estados Unidos, o câncer de próstata ocorre mais em homens negros do que em homens brancos, segundo o [NCI](#ref-pro-nci-rastreamento)."
+      ]
+    },
+    { "t": "h2", "texto": "Rastreamento: o que dizem as fontes" },
+    { "t": "p", "texto": "Rastreamento é examinar quem não tem sintoma ([INCA](#ref-pro-inca-profissionais)). O Ministério da Saúde não recomenda o rastreamento populacional do câncer de próstata ([Nota Técnica nº 9/2023](#ref-pro-ms-nt-9-2023))." },
+    { "t": "p", "texto": "Por isso, o Ministério orienta que campanhas não convoquem homens sem sintomas para o PSA, exame de sangue que mede uma proteína da próstata ([Ministério da Saúde](#ref-pro-ms-prostata)), nem para o toque retal ([Nota Técnica nº 9/2023](#ref-pro-ms-nt-9-2023))." },
+    { "t": "p", "texto": "O motivo: o rastreamento aumenta os diagnósticos sem reduzir de forma significativa as mortes pela doença, e traz importantes danos à saúde ([Nota Técnica nº 9/2023](#ref-pro-ms-nt-9-2023))." },
+    { "t": "p", "texto": "Os danos incluem falsos positivos, isto é, resultados que indicam câncer quando ele não existe ([INCA](#ref-pro-inca-profissionais)). Também há o sobrediagnóstico e o sobretratamento: achar tumores de crescimento lento e tratar o que talvez não causaria problemas ([INCA](#ref-pro-inca-profissionais))." },
+    {
+      "t": "comparativo",
+      "rotulos": { "tema": "Tema", "antes": "Sem sintomas", "agora": "Com sintomas" },
+      "itens": [
+        { "tema": "O que fazer", "antes": "Converse com a equipe de saúde sobre seus riscos. Se quiser o exame, decidam juntos.", "agora": "Procure a UBS para ser investigado ([Ministério da Saúde](#ref-pro-ms-noticia-2024)). Não espere novembro.", "ref": "pro-ms-nt-9-2023" },
+        { "tema": "O que é", "antes": "Rastreamento: exame em quem não tem sintoma.", "agora": "Diagnóstico precoce: investigação de quem tem sinal ou sintoma.", "ref": "pro-inca-profissionais" },
+        { "tema": "Quem decide", "antes": "Você e o profissional de saúde, juntos, com base nos riscos e benefícios.", "agora": "Quem tem sinal deve ser investigado.", "ref": "pro-inca-profissionais" }
+      ]
+    },
+    { "t": "p", "texto": "Nos Estados Unidos, a [USPSTF](#ref-pro-uspstf-2018), força-tarefa de especialistas, indica decisão individual dos 55 aos 69 anos. Para homens de 70 anos ou mais, é contra o exame PSA de rastreamento." },
+    { "t": "p", "texto": "Instituições de outros países têm posições diferentes. A conversa com a equipe de saúde ajuda a decidir caso a caso." },
+    { "t": "h2", "texto": "Exames: PSA, toque e biópsia" },
+    {
+      "t": "guia",
+      "itens": [
+        {
+          "icone": "laboratorio",
+          "nome": "PSA",
+          "campos": [
+            { "rotulo": "O que é", "texto": "Exame de sangue que mede uma proteína da próstata." },
+            { "rotulo": "O que o resultado quer dizer", "texto": "Valor alto pode ser câncer, mas também doença benigna da próstata. Sozinho, não confirma o câncer." }
+          ],
+          "ref": "pro-ms-prostata"
+        },
+        {
+          "icone": "clinica",
+          "nome": "Toque retal",
+          "campos": [
+            { "rotulo": "O que é", "texto": "Exame feito pelo médico, que avalia o tamanho, a forma e a textura da próstata." },
+            { "rotulo": "Quando pensar nele", "texto": "Sem sintoma, converse com a equipe sobre seus riscos antes de decidir ([Nota Técnica nº 9/2023](#ref-pro-ms-nt-9-2023))." }
+          ],
+          "ref": "pro-ms-prostata"
+        },
+        {
+          "icone": "laboratorio",
+          "nome": "Biópsia",
+          "campos": [
+            { "rotulo": "O que é", "texto": "Retirada de pedaços do tecido da próstata para análise." },
+            { "rotulo": "O que confirma", "texto": "A biópsia é o exame que confirma o câncer de próstata." }
+          ],
+          "ref": "pro-ms-prostata"
+        }
+      ]
+    },
+    { "t": "h2", "texto": "O caminho no SUS" },
+    {
+      "t": "etapas",
+      "itens": [
+        { "titulo": "Sinais", "texto": "Com sinais ou sintomas, procure a UBS. A orientação é buscar atendimento sem demora ([Ministério da Saúde](#ref-pro-ms-noticia-2024))." },
+        { "titulo": "Exames", "texto": "Quando a principal suspeita é câncer, os exames devem ser feitos em até 30 dias, com pedido justificado do médico ([Lei nº 13.896/2019](#ref-dir-lei-13896))." },
+        { "titulo": "Diagnóstico", "texto": "A biópsia confirma o câncer de próstata ([Ministério da Saúde](#ref-pro-ms-prostata))." },
+        { "titulo": "Tratamento", "texto": "O primeiro tratamento deve começar em até 60 dias, contados do diagnóstico em laudo patológico (o laudo do exame de tecido). Pode ser antes, se o caso exigir ([Lei nº 12.732/2012](#ref-dir-lei-12732))." }
+      ]
+    },
+    { "t": "p", "texto": "No SUS, o tratamento é feito em hospitais habilitados em oncologia, chamados Unacon ou Cacon ([Ministério da Saúde](#ref-pro-ms-tratamento-sus))." },
+    { "t": "p", "texto": "As opções mais comuns são cirurgia, radioterapia (uso de radiação contra o tumor) e terapia hormonal (remédios que atuam sobre os hormônios). O tratamento depende de cada caso ([INCA](#ref-pro-inca-profissionais))." },
+    { "t": "p", "texto": "Em alguns casos de baixo risco, pode-se adotar a vigilância ativa: acompanhar de perto, com exames periódicos, em vez de tratar logo ([INCA](#ref-pro-inca-profissionais))." },
+    { "t": "h2", "texto": "Câncer de pênis e de testículo" },
+    {
+      "t": "guia",
+      "itens": [
+        {
+          "icone": "anatomia",
+          "nome": "Câncer de pênis",
+          "campos": [
+            { "rotulo": "Fatores de risco", "texto": "Má higiene íntima, fimose (estreitamento do prepúcio) e infecção pelo vírus HPV (papilomavírus humano)." },
+            { "rotulo": "Sinais", "texto": "Ferida ou úlcera que persiste. Caroço na glande, no prepúcio ou no corpo do pênis. Mudança de cor ou de espessura da pele. Procure avaliação se notar algum deles." },
+            { "rotulo": "Prevenção", "texto": "Lave o pênis todo dia com água e sabão, e use preservativo em qualquer relação sexual. A vacina contra o HPV é recomendada para todas as pessoas elegíveis ([INCA](#ref-hom-inca-penis-prof))." }
+          ],
+          "ref": "hom-inca-penis"
+        },
+        {
+          "icone": "anatomia",
+          "nome": "Câncer de testículo",
+          "campos": [
+            { "rotulo": "Quem tem mais", "texto": "É mais comum em faixas etárias jovens ([INCA](#ref-hom-inca-testiculo-prof))." },
+            { "rotulo": "Sinal mais comum", "texto": "Nódulo duro no testículo, geralmente sem dor." },
+            { "rotulo": "O que fazer", "texto": "Ao notar alguma alteração, procure avaliação médica, de preferência com um urologista." },
+            { "rotulo": "Exame de rotina", "texto": "Sem sinal, não há evidência científica de que o rastreamento traga mais benefícios do que riscos. Por isso, não é recomendado ([INCA](#ref-hom-inca-testiculo-prof))." }
+          ],
+          "ref": "hom-inca-testiculo"
+        }
+      ]
+    }
+  ],
+  "referencias": [
+    { "id": "pro-ms-nt-9-2023", "titulo": "Nota Técnica nº 9/2023: recomendação pelo não rastreamento populacional do câncer de próstata", "orgao": "Ministério da Saúde", "href": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2023/nota-tecnica-no-9-2023.pdf", "acesso": "2026-11-29", "tipo": "guia" },
+    { "id": "pro-inca-populacao", "titulo": "Câncer de próstata: versão para população", "orgao": "Instituto Nacional de Câncer (INCA)", "href": "https://www.gov.br/inca/pt-br/assuntos/cancer/tipos/prostata/versao-para-populacao", "acesso": "2026-11-29", "tipo": "guia" },
+    { "id": "pro-inca-profissionais", "titulo": "Câncer de próstata: versão para profissionais de saúde", "orgao": "Instituto Nacional de Câncer (INCA)", "href": "https://www.gov.br/inca/pt-br/assuntos/cancer/tipos/prostata/versao-para-profissionais-de-saude", "acesso": "2026-11-29", "tipo": "guia" },
+    { "id": "pro-ms-noticia-2024", "titulo": "Saúde orienta que a atenção aos sinais e sintomas traz mais benefícios que o rastreamento populacional", "orgao": "Ministério da Saúde", "href": "https://www.gov.br/saude/pt-br/assuntos/noticias/2024/novembro/saude-orienta-que-a-atencao-aos-sinais-e-sintomas-traz-mais-beneficios-que-o-rastreamento-populacional", "acesso": "2026-11-29", "tipo": "noticia" },
+    { "id": "pro-ms-prostata", "titulo": "Saúde de A a Z: câncer de próstata", "orgao": "Ministério da Saúde", "href": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/c/cancer-de-prostata", "acesso": "2026-11-29", "tipo": "guia" },
+    { "id": "pro-ms-tratamento-sus", "titulo": "Saúde de A a Z: tratamento do câncer", "orgao": "Ministério da Saúde", "href": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/c/cancer/tratamento", "acesso": "2026-11-29", "tipo": "guia" },
+    { "id": "pro-nci-rastreamento", "titulo": "Prostate Cancer Screening (PDQ), versão para pacientes", "orgao": "National Cancer Institute (EUA)", "href": "https://www.cancer.gov/types/prostate/patient/prostate-screening-pdq", "acesso": "2026-11-29", "tipo": "guia" },
+    { "id": "pro-uspstf-2018", "titulo": "Screening for Prostate Cancer: US Preventive Services Task Force Recommendation Statement", "orgao": "US Preventive Services Task Force (JAMA, 2018)", "href": "https://jamanetwork.com/journals/jama/fullarticle/2680553", "doi": "10.1001/jama.2018.3710", "acesso": "2026-11-29", "tipo": "artigo" },
+    { "id": "dir-lei-13896", "titulo": "Lei nº 13.896/2019", "orgao": "Presidência da República (Planalto)", "href": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/lei/L13896.htm", "acesso": "2026-11-29", "tipo": "lei" },
+    { "id": "dir-lei-12732", "titulo": "Lei nº 12.732/2012", "orgao": "Presidência da República (Planalto)", "href": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2012/lei/l12732.htm", "acesso": "2026-11-29", "tipo": "lei" },
+    { "id": "hom-inca-penis", "titulo": "Câncer de pênis: versão para a população", "orgao": "Instituto Nacional de Câncer (INCA)", "href": "https://www.gov.br/inca/pt-br/assuntos/cancer/tipos/penis/versao-para-populacao", "acesso": "2026-11-29", "tipo": "guia" },
+    { "id": "hom-inca-penis-prof", "titulo": "Câncer de pênis: versão para profissionais de saúde", "orgao": "Instituto Nacional de Câncer (INCA)", "href": "https://www.gov.br/inca/pt-br/assuntos/cancer/tipos/penis/versao-para-profissionais-de-saude", "acesso": "2026-11-29", "tipo": "guia" },
+    { "id": "hom-inca-testiculo", "titulo": "Câncer de testículo: versão para a população", "orgao": "Instituto Nacional de Câncer (INCA)", "href": "https://www.gov.br/inca/pt-br/assuntos/cancer/tipos/testiculo/versao-para-populacao", "acesso": "2026-11-29", "tipo": "guia" },
+    { "id": "hom-inca-testiculo-prof", "titulo": "Câncer de testículo: versão para profissionais de saúde", "orgao": "Instituto Nacional de Câncer (INCA)", "href": "https://www.gov.br/inca/pt-br/assuntos/cancer/tipos/testiculo/versao-para-profissionais-de-saude", "acesso": "2026-11-29", "tipo": "guia" }
+  ]
+}

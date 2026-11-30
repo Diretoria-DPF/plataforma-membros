@@ -46,6 +46,33 @@
   --campanha-on: #2a0716;
 }
 
+/* Tema azul (Novembro Azul): mesmos tokens, outra cor. */
+:is(.blog-artigo, .blog-card)[data-serie="campanhas"][data-tema="azul"],
+.blog-campanha-destaque[data-tema="azul"] {
+  --campanha-acento: #1d5fa6;
+  --campanha-forte: #174e8a;
+  --campanha-suave: #e3eefb;
+  --campanha-on: #ffffff;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) :is(.blog-artigo, .blog-card)[data-serie="campanhas"][data-tema="azul"],
+  :root:not([data-theme="light"]) .blog-campanha-destaque[data-tema="azul"] {
+  --campanha-acento: #9cc8ff;
+  --campanha-forte: #b8d8ff;
+  --campanha-suave: #14263d;
+  --campanha-on: #04152b;
+}
+}
+
+:root[data-theme="dark"] :is(.blog-artigo, .blog-card)[data-serie="campanhas"][data-tema="azul"],
+:root[data-theme="dark"] .blog-campanha-destaque[data-tema="azul"] {
+  --campanha-acento: #9cc8ff;
+  --campanha-forte: #b8d8ff;
+  --campanha-suave: #14263d;
+  --campanha-on: #04152b;
+}
+
 /* ---------- 2. [hidden] vence o display destes blocos ---------- */
 .blog-campanha-destaque[hidden],
 .blog-deck__filtros[hidden],

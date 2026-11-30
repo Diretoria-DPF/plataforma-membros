@@ -136,6 +136,7 @@ function carregarIndice() {
 function criarCartao(post, posicao, total) {
   const cartao = criarNo('article', 'blog-card');
   cartao.setAttribute('data-serie', post.serie);
+  if (post.tema) cartao.setAttribute('data-tema', post.tema);
   cartao.setAttribute('aria-posinset', String(posicao));
   cartao.setAttribute('aria-setsize', String(total));
   if (!reduzirMovimento()) {
@@ -287,6 +288,7 @@ function mostrarDestaque(posts) {
   els.destaque.hidden = !campanha;
   els.destaque.removeAttribute('data-aguarda');
   if (!campanha) return;
+  if (campanha.tema) els.destaque.setAttribute('data-tema', campanha.tema);
   els.destaqueTitulo.textContent = campanha.titulo;
   els.destaqueResumo.textContent = campanha.resumo;
   els.destaqueLink.setAttribute('href', '/' + campanha.href);

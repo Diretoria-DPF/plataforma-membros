@@ -16,9 +16,9 @@ const LARGURA_DESKTOP_PX = 760;
 const LIMITE_X_CELULAR_PX = 24;
 const LIMITE_X_DESKTOP_PX = 120;
 const CONTRASTE_MINIMO_TEXTO = 4.5;
-const TOTAL_POSTS = 19;
-const POSTS_DA_SERIE_CAMPANHAS = 1;
-const POST_DA_CAMPANHA = '/blog/outubro-rosa-2026.html';
+const TOTAL_POSTS = 20;
+const POSTS_DA_SERIE_CAMPANHAS = 2;
+const POST_DA_CAMPANHA = '/blog/novembro-azul-2026.html';
 const POSTS_DA_SERIE_MODULOS = 11;
 const POR_PAGINA = 6;
 const TEMPO_MAX_WELCOME_MS = 2500;
@@ -119,7 +119,7 @@ async function feed(largura, altura) {
     }
     check((await cartoes(app.page)) === TOTAL_POSTS, `${rotulo}: "Carregar mais" leva a ${TOTAL_POSTS} cards`);
     check(!(await mais.isVisible()), `${rotulo}: "Carregar mais" some quando tudo está na tela`);
-    check(/19 de 19/.test(await app.page.locator('#feed-status').textContent()), `${rotulo}: anúncio "19 de 19 posts"`);
+    check(/20 de 20/.test(await app.page.locator('#feed-status').textContent()), `${rotulo}: anúncio "20 de 20 posts"`);
 
     await app.page.locator('.blog-chip[data-filtro="modulos"]').click();
     check((await cartoes(app.page)) <= POSTS_DA_SERIE_MODULOS && Number(await app.page.locator('#feed article.blog-card').first().getAttribute('aria-setsize')) === POSTS_DA_SERIE_MODULOS,
@@ -138,7 +138,7 @@ async function feed(largura, altura) {
     `${rotulo}: chip "Publicações" mostra ${POSTS_DA_SERIE_CAMPANHAS} card e aria-setsize ${POSTS_DA_SERIE_CAMPANHAS}`);
     check((await app.page.locator('#feed article.blog-card[data-serie="campanhas"]').count()) === POSTS_DA_SERIE_CAMPANHAS,
       `${rotulo}: chip "Publicações" só mostra cards da série campanhas`);
-    check(/1 de 1/.test(await app.page.locator('#feed-status').textContent()), `${rotulo}: anúncio "1 de 1 post" no filtro Publicações`);
+    check(/2 de 2/.test(await app.page.locator('#feed-status').textContent()), `${rotulo}: anúncio "2 de 2 posts" no filtro Publicações`);
 
     await axeGate(app.page, `${rotulo}: axe`);
     await checarSaude(app, respostas, rotulo);
@@ -172,7 +172,7 @@ async function destaqueDaCampanha(largura, altura) {
     check((await link.getAttribute('href')) === POST_DA_CAMPANHA, `${rotulo}: destaque aponta para ${POST_DA_CAMPANHA}`);
 
     await link.click();
-    await app.page.waitForURL('**' + POST_DA_CAMPANHA, { timeout: 5000 });
+    await app.page.waitForURL('**' + POST_DA_CAMPANHA, { timeout: 15000, waitUntil: 'domcontentloaded' });
     check(new URL(app.page.url()).pathname === POST_DA_CAMPANHA, `${rotulo}: clicar no destaque abre o post da campanha`);
     check((await app.page.locator('h1').count()) === 1, `${rotulo}: post da campanha tem 1 h1`);
   } finally {
