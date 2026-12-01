@@ -99,7 +99,8 @@
       var b3 = M.botao('Ver em 3D', 'lm-btn-sec rq-ver3d', function () {
         root.LabReacoes3D.abrir([{ nome: p.nomePt, m3d: i3.m3d }], 'Modelo 3D: ' + p.nomePt, b3);
       });
-      b3.setAttribute('aria-label', 'Ver ' + p.nomePt + ' em 3D');
+      // O nome acessível começa pelo texto visível (WCAG 2.5.3, regra label-content-name-mismatch do axe)
+      b3.setAttribute('aria-label', 'Ver em 3D: ' + p.nomePt);
       f.appendChild(b3);
     }
     return f;
