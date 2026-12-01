@@ -172,7 +172,7 @@ pode ter o próprio bloco; a regra do bloco único vale só para `styles.css`/`u
 ## 3. Rodapé público no blog (S2)
 Texto exato (o mesmo de `liga.html:231-236`, caminhos absolutos porque os posts ficam em `/blog/`), numa linha:
 ```html
-<footer class="pub-rodape"><p class="pub-rodape__marca">LAIFT · Liga Acadêmica Interdisciplinar de Farmacologia e Toxicologia</p><p class="pub-rodape__local">UNINASSAU – Centro Universitário Maurício de Nassau · Salvador, Bahia</p><ul class="pub-rodape__links"><li><a href="/liga.html">Conheça a LAIFT</a></li><li><a href="/processo-seletivo.html">Processo seletivo</a></li><li><a href="/edital.html">Edital</a></li><li><a href="/blog.html">Blog</a></li><li><a href="/termos.html">Termos de Uso</a></li><li><a href="/privacidade.html">Privacidade</a></li></ul><p class="pub-rodape__copy">© 2026 LAIFT</p></footer>
+<footer class="pub-rodape"><p class="pub-rodape__marca">LAIFT · Liga Acadêmica Interdisciplinar de Farmacologia e Toxicologia</p><p class="pub-rodape__local">UNINASSAU – Centro Universitário Maurício de Nassau · Salvador, Bahia</p><ul class="pub-rodape__links"><li><a href="/liga.html">Conheça a LAIFT</a></li><li><a href="/processo-seletivo.html">Processo seletivo</a></li><li><a href="/edital.html">Edital</a></li><li><a href="/blog.html">Blog</a></li><li><a href="/termos.html">Termos de Uso</a></li><li><a href="/privacidade.html">Privacidade</a></li><li><a href="/licencas.html">Créditos e licenças</a></li></ul><p class="pub-rodape__copy">© 2026 LAIFT</p></footer>
 ```
 - Posição: **logo depois de `</main>`** (`main.nextElementSibling` é o footer) em `blog.html` (antes do `<dialog class="blog-modal">`),
   em `blog/404.html` e no modelo dos posts (`scripts/build-blog.js`: constante `RODAPE` no topo, perto de `renderCabecalho`; no template,
@@ -185,7 +185,7 @@ Texto exato (o mesmo de `liga.html:231-236`, caminhos absolutos porque os posts 
 - `blog/contato.js` clona `.blog-contato__lista`: o rodapé não usa essa classe, nada muda.
 - Testes: `scripts/build-blog.test.mjs` (acrescentar): `renderPostPage(postBase(), { site: SITE_SEM_EMAIL }).html` contém
   `</main>\n<footer class="pub-rodape">` e os 6 `href` na ordem; `scripts/e2e/blog.e2e.js` (acrescentar `rodapePublico(caminho, largura)`
-  e chamar para `blog.html` 375, um post 375 e `blog/404.html` 1280): 1 footer depois do `main`, 6 links absolutos na ordem, alvos ≥ 44 px,
+  e chamar para `blog.html` 375, um post 375 e `blog/404.html` 1280): 1 footer depois do `main`, 7 links absolutos na ordem (o 7º, Créditos e licenças, entrou em 01/12/2026), alvos ≥ 44 px,
   rodapé abaixo do último `.blog-contato`, e no post, rolado até o fim, a `.blog-barra--visivel` não cruza nenhum link do rodapé.
 
 ## 4. Endereço da instituição (H1)

@@ -5,7 +5,9 @@
  * Licença proprietária: ver LICENSE na raiz do repositório.
  */
 /**
- * Fotos reais das células do sangue, do Human Protein Atlas (HPA, CC BY-SA 4.0), para a aba "Células do sangue".
+ * Fotos reais das células do sangue, do Human Protein Atlas (HPA, CC BY 4.0, conforme proteinatlas.org/about/licence),
+ * para a aba "Células do sangue". O crédito segue o pedido do HPA: "image credit: Human Protein Atlas", link direto para a
+ * imagem na versão do atlas (vNN.proteinatlas.org) e citação de Uhlén et al. 2015.
  *
  * Para cada célula, uma proteína marcadora clássica daquele tipo celular (lista MARCADORES, com a obra que a apoia).
  * O script lê o XML do gene no HPA, escolhe o anticorpo com a melhor validação, confere na anotação do próprio HPA
@@ -28,6 +30,7 @@ import { fileURLToPath } from 'node:url';
 const RAIZ = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..', '..');
 const PASTA = path.join(RAIZ, 'frontend/modulos/anatomia-3d/data/atlas/celulas');
 const FOTOS = path.join(PASTA, 'fotos');
+const VERSAO_HPA = '26'; // versão do atlas citada no link (proteinatlas.org/about/releases)
 const RECORTE = path.join(path.dirname(fileURLToPath(import.meta.url)), 'recorte-marcacao.py');
 
 // celula -> marcador. "celulas" = trecho do nome do tipo celular na anotação do HPA para aquele tecido.
@@ -110,7 +113,7 @@ for (const m of MARCADORES) {
   const destino = path.join(FOTOS, `${m.celula}.webp`);
   const { x, y, lado } = melhor.rec;
   execFileSync('convert', [melhor.bruto, '-crop', `${lado}x${lado}+${x}+${y}`, '+repage', '-strip', '-resize', '640x640>', '-quality', '62', destino]);
-  const pagina = `https://www.proteinatlas.org/${c.ens}-${m.gene}/tissue/${m.tecido.toLowerCase().replace(/ /g, '+')}`;
+  const pagina = `https://v${VERSAO_HPA}.proteinatlas.org/${c.ens}-${m.gene}/tissue/${m.tecido.toLowerCase().replace(/ /g, '+')}`;
   fotos.push({
     celula: m.celula,
     arquivo: `fotos/${m.celula}.webp`,
@@ -123,9 +126,9 @@ for (const m of MARCADORES) {
     anotacaoHpa: `${c.celulaHpa}: coloração ${c.nivel}`,
     pagina,
     imagemOriginal: c.imagem,
-    credito: `Human Protein Atlas (proteinatlas.org), anticorpo ${c.anticorpo}`,
-    licenca: 'CC BY-SA 4.0',
-    licencaUrl: 'https://creativecommons.org/licenses/by-sa/4.0/',
+    credito: `Crédito da imagem: Human Protein Atlas (anticorpo ${c.anticorpo})`,
+    licenca: 'CC BY 4.0',
+    licencaUrl: 'https://creativecommons.org/licenses/by/4.0/',
     alteracoes: 'recorte da região com marcação, reduzido a 640 px e convertido para WebP pela LAIFT',
     recorte: melhor.rec,
     obraMarcador: m.obra,
@@ -135,8 +138,8 @@ for (const m of MARCADORES) {
 fs.rmSync(tmp, { recursive: true, force: true });
 const saida = {
   versao: 1,
-  fonte: 'Human Protein Atlas — proteinatlas.org. Uhlén M. et al. Tissue-based map of the human proteome. Science 347(6220):1260419, 2015.',
-  licenca: 'CC BY-SA 4.0 (as fotos reduzidas seguem a mesma licença)',
+  fonte: `Human Protein Atlas, versão ${VERSAO_HPA}.0 (v${VERSAO_HPA}.proteinatlas.org). Uhlén M. et al. Tissue-based map of the human proteome. Science 347(6220):1260419, 2015. DOI 10.1126/science.1260419.`,
+  licenca: 'CC BY 4.0 (página de licença do HPA, conferida em 01/12/2026)',
   baixadoEm: new Date().toISOString().slice(0, 10),
   fotos,
 };

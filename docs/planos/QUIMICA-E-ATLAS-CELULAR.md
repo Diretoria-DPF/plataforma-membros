@@ -68,8 +68,8 @@ tipo (ex.: o eritrócito sem núcleo, o hepatócito rico em retículo e mitocôn
 como nas lâminas, para não depender de licenças de terceiros.
 
 **C3. Tecidos.** As lâminas 2D ganham ligação com o órgão no Atlas. Imagens reais só de fontes abertas: o
-[Human Protein Atlas](https://www.proteinatlas.org/about/licence) é CC BY-SA 4.0 (exige crédito e que obras derivadas
-mantenham a mesma licença), e há atlas brasileiros abertos, como o
+[Human Protein Atlas](https://www.proteinatlas.org/about/licence) é CC BY 4.0 (exige crédito; conferido no texto da página em
+01/12/2026, que corrige a leitura anterior de CC BY-SA), e há atlas brasileiros abertos, como o
 [Atlas digital de Biologia celular e tecidual da UFRGS](https://www.professor.ufrgs.br/tatianamontanari/files/livroatlasbiocel.pdf)
 e a [Histologia Interativa da UNIFAL](https://www.unifal-mg.edu.br/comunicacao/print/8433), cujas licenças serão conferidas antes de qualquer uso.
 
@@ -108,7 +108,7 @@ a internacional.
 2. **Piloto da Q3:** quais 5 sínteses? Sugestão: ácido acetilsalicílico, paracetamol, uma esterificação, uma
    neutralização e uma saponificação.
 3. **Nomes em português:** quem revisa (farmacêutico ou docente de química)?
-4. **Imagens com licença CC BY-SA** (Human Protein Atlas): aceitar, sabendo que obras derivadas mantêm a mesma licença,
+4. **Imagens do Human Protein Atlas** (CC BY 4.0, corrigido em 01/12; antes registrado como CC BY-SA): aceitar com crédito,
    ou usar só desenhos próprios?
 5. **Primeiro sistema do Atlas celular:** sangue (sugestão) ou outro?
 

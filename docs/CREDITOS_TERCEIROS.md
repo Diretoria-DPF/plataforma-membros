@@ -11,8 +11,8 @@ conferir antes da página pública.
 | three.js 0.186.1 | MIT | conferida (`THIRD_PARTY_LICENSES.md`) | Atlas 3D | só no arquivo de licenças |
 | 3Dmol.js 2.5.5 | BSD-3-Clause | conferida | Atlas (moléculas), Laboratório, Estúdio, Reações químicas (janela 3D) | arquivo de licenças; na janela 3D das Reações, nota "Visualização: 3Dmol.js (BSD-3)" |
 | Chart.js 4.5.1 | MIT | conferida | Atlas (farmacocinética) | só no arquivo de licenças |
-| Draco decoder (Google) | Apache-2.0 | a confirmar | Atlas (descompactar modelos) | nenhum |
-| meshoptimizer decoder | MIT | a confirmar | Atlas | nenhum |
+| Draco decoder (Google) | Apache-2.0 | conferida (página do projeto google/draco, 01/12) | Atlas (descompactar modelos) | página /licencas |
+| meshoptimizer decoder | MIT | conferida (cabeçalho do arquivo distribuído, 01/12) | Atlas | página /licencas |
 | SmilesDrawer 2.1.7 e 2.3.0 | MIT | conferida | Laboratório, Quiz | só no arquivo de licenças |
 | OpenChemLib 8.6.0 | BSD-3-Clause | conferida | Estúdio; gera os modelos 3D das Reações (no build, `tools/lab/gerar-desenhos-reacoes.mjs`) | arquivo de licenças; nota na janela 3D das Reações |
 | RDKit MinimalLib 2026.3.6 (pelo CDN jsDelivr) | BSD-3-Clause | conferida | Estúdio (e o motor de grupos funcionais) | só no arquivo de licenças |
@@ -38,9 +38,9 @@ CC BY-SA exige crédito **e** que obras derivadas desses modelos mantenham a mes
 | PubChem (NCBI/NIH) | Laboratório, Quiz, Estúdio (nomes, estruturas, propriedades) | dados majoritariamente de domínio público; o NCBI pede citação | a confirmar |
 | NCI CACTUS | Laboratório (estrutura e imagem de reserva) | termos do NCI | a confirmar |
 | Wikidata | Laboratório (nº CAS) | CC0 | a confirmar |
-| ChEBI (EBI) | Quiz, Laboratório (papel biológico) | CC BY 4.0 | a confirmar |
-| ChEMBL (EBI) | Estúdio (atividades biológicas) | CC BY-SA 3.0 | a confirmar |
-| UniChem (EBI) | Estúdio (identificadores cruzados) | a confirmar | a confirmar |
+| ChEBI (EBI) | Quiz, Laboratório (papel biológico), conferência das Reações | CC BY 4.0 | conferida (ebi.ac.uk/chebi, 01/12) |
+| ChEMBL (EBI) | Estúdio (atividades biológicas) | CC BY-SA 3.0 | conferida (ebi.ac.uk/chembl, 01/12) |
+| UniChem (EBI) | Estúdio (identificadores cruzados) | termos de uso do EMBL-EBI (atribuição pela boa prática científica) | termos do EMBL-EBI conferidos (01/12); página própria do UniChem não carregou |
 | RxNav / RxClass (NLM) | Quiz (classe ATC, RxCUI) | termos de uso da NLM (pedem atribuição) | a confirmar |
 | openFDA | Toxicologia (alertas) | domínio público, com aviso de isenção | a confirmar |
 | RCSB PDB | Atlas (estruturas de proteínas, pelo proxy) | CC0, com pedido de citação | a confirmar |
@@ -49,7 +49,7 @@ CC BY-SA exige crédito **e** que obras derivadas desses modelos mantenham a mes
 ## 4. Previstas no plano das reações e do Atlas celular (`docs/planos/QUIMICA-E-ATLAS-CELULAR.md`)
 | Fonte | Para quê | Licença | Situação |
 |---|---|---|---|
-| Human Protein Atlas (fotos de tecidos e células) | **em uso**: 7 fotos na aba Células do sangue (Lâminas), com crédito na legenda de cada foto (anticorpo, link da página do HPA, licença com link e alterações feitas); lista em `anatomia-3d/data/atlas/celulas/sangue-fotos.json` | CC BY-SA 4.0 (as fotos recortadas seguem a mesma licença) | conferida (página de licença do HPA, 01/12) |
+| Human Protein Atlas (fotos de tecidos e células) | **em uso**: 7 fotos na aba Células do sangue (Lâminas), com crédito na legenda de cada foto (anticorpo, link da página do HPA, licença com link e alterações feitas); lista em `anatomia-3d/data/atlas/celulas/sangue-fotos.json` | CC BY 4.0 | conferida no texto da [página de licença do HPA](https://www.proteinatlas.org/about/licence) em 01/12 (**corrigido**: a 1ª versão deste inventário dizia CC BY-SA 4.0). O HPA pede "image credit: Human Protein Atlas", link direto para a imagem na versão do atlas (v26.proteinatlas.org) e a citação de Uhlén et al., Science 2015 |
 | Rhea | reações bioquímicas | CC BY 4.0 | conferida (página de licença do Rhea, 01/12) |
 | Gene Ontology (organelas da aba Células do sangue) | componentes celulares | CC BY 4.0 | conferida ([política do GO](https://geneontology.org/docs/go-citation-policy/), 01/12) |
 | Cell Ontology (tipos celulares da aba Células do sangue) | tipos celulares | CC BY 4.0 | conferida no [Bioregistry](https://bioregistry.io/cl) (registro de terceiros), 01/12 |
@@ -60,13 +60,15 @@ CC BY-SA exige crédito **e** que obras derivadas desses modelos mantenham a mes
 | SureChEMBL (EMBL-EBI) | busca de patentes como critério de veracidade (interno) | CC BY-SA 3.0 (a confirmar) | a confirmar |
 
 ## 5. Onde os créditos devem aparecer
-1. **Página pública "Créditos e licenças"** (a criar), gerada a partir de um registro único em código, com todas as
-   linhas das seções 1 a 4 em uso.
+1. **Página pública "Créditos e licenças"** (`/licencas`, criada em 01/12): gerada de `frontend/licencas-dados.js` por
+   `frontend/scripts/gerar-licencas.mjs`. Só mostra licença conferida; o que não deu para ler na fonte aparece com o
+   link dos termos da fonte. Pendente de leitura (hosts fora da rede desta sessão): PubChem, CACTUS, RxNav, openFDA,
+   RCSB PDB, Europe PMC, OpenAlex, Crossref.
 2. **Espaço de créditos de cada módulo** (rodapé ou botão "Créditos"): só as fontes daquele módulo. O Atlas já tem o
    dele; a tela Reações químicas e a aba Células do sangue já têm o seu (01/12; o da aba cita o HPA quando a célula tem
    foto); faltam Laboratório (bancada), Estúdio,
    Quiz, Toxicologia e Biblioteca.
 3. **Na própria imagem** quando for foto de terceiros (ex.: Human Protein Atlas): legenda com autor ou fonte, licença e
-   link, como pede a CC BY-SA.
+   link, como pedem a licença e a própria fonte (o HPA pede "image credit" e o link da imagem na versão do atlas).
 4. **Livros do acervo**: citação (autor, título, edição, capítulo e página) na ficha que se apoia neles. Não são
    créditos de licença; o texto da plataforma é próprio.

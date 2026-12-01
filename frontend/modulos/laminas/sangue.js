@@ -7,7 +7,7 @@
 // hematopoese navegável, da célula-tronco às células maduras. Lê os dados conferidos do Atlas
 // (anatomia-3d/data/atlas/celulas/sangue.json, termos da Cell Ontology e da Gene Ontology) e as obras aprovadas
 // (fontes.json). Cada célula mostra de onde vem, o que origina, onde vive, as organelas e as funções e, quando há,
-// uma foto real do Human Protein Atlas (celulas/sangue-fotos.json, CC BY-SA 4.0) com legenda e crédito. Só textContent.
+// uma foto real do Human Protein Atlas (celulas/sangue-fotos.json, CC BY 4.0) com legenda e crédito. Só textContent.
 (function (root) {
   'use strict';
 
@@ -88,7 +88,10 @@
     return a;
   }
 
-  /** Foto real com legenda e o crédito que a CC BY-SA pede: autor, licença (com link), alterações e link da fonte. */
+  /**
+   * Foto real com legenda e o crédito que o HPA pede (proteinatlas.org/about/licence): "image credit: Human Protein
+   * Atlas", link direto para a imagem na versão do atlas, licença CC BY 4.0 com link e as alterações feitas.
+   */
   function figura(f) {
     var fig = el('figure', 'sg-foto');
     var img = el('img');
@@ -102,7 +105,6 @@
     var cap = el('figcaption');
     cap.appendChild(el('p', 'sg-foto-legenda', f.legenda));
     var cr = el('p', 'lm-mini sg-foto-credito');
-    cr.appendChild(doc.createTextNode('Foto: '));
     cr.appendChild(link(f.credito, f.pagina));
     cr.appendChild(doc.createTextNode(' · Licença '));
     cr.appendChild(link(f.licenca, f.licencaUrl));
@@ -180,7 +182,7 @@
 
     var cred = el('footer', 'sg-creditos');
     cred.appendChild(el('h4', '', 'Créditos'));
-    cred.appendChild(el('p', 'lm-mini', 'Tipos celulares: Cell Ontology (CC BY 4.0). Organelas: Gene Ontology (CC BY 4.0). Termos consultados pela EBI (OLS).' + (foto ? ' Foto: Human Protein Atlas (CC BY-SA 4.0), crédito na legenda.' : '') + ' Textos e organização: LAIFT.'));
+    cred.appendChild(el('p', 'lm-mini', 'Tipos celulares: Cell Ontology (CC BY 4.0). Organelas: Gene Ontology (CC BY 4.0). Termos consultados pela EBI (OLS).' + (foto ? ' Foto: Human Protein Atlas (CC BY 4.0), crédito na legenda; Uhlén M. et al., Science 2015, DOI 10.1126/science.1260419.' : '') + ' Textos e organização: LAIFT.'));
     if (root.LaiftReviewSeal) {
       cred.appendChild(M.botao('Reportar erro', 'lm-btn-sec lm-reportar', function () {
         root.LaiftReviewSeal.report({ kind: 'célula', module: 'laminas-sangue', id: c.id, topic: c.nome, excerpt: c.resumo });

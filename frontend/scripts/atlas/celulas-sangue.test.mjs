@@ -56,7 +56,7 @@ test('as células maduras do sangue periférico estão todas presentes', () => {
   }
 });
 
-test('fotos do Human Protein Atlas: célula existe, arquivo leve e crédito completo da CC BY-SA', () => {
+test('fotos do Human Protein Atlas: célula existe, arquivo leve e crédito completo pedido pelo HPA (CC BY 4.0)', () => {
   const F = JSON.parse(fs.readFileSync(path.join(DIR, 'celulas', 'sangue-fotos.json'), 'utf8'));
   const ids = new Set(S.celulas.map((c) => c.id));
   assert.ok(F.fotos.length >= 5);
@@ -65,9 +65,10 @@ test('fotos do Human Protein Atlas: célula existe, arquivo leve e crédito comp
     const arq = path.join(DIR, 'celulas', f.arquivo);
     assert.ok(fs.existsSync(arq), `${f.arquivo} ausente`);
     assert.ok(fs.statSync(arq).size <= 130 * 1024, `${f.arquivo}: acima de 130 KB`);
-    assert.equal(f.licenca, 'CC BY-SA 4.0');
-    assert.match(f.licencaUrl, /^https:\/\/creativecommons\.org\/licenses\/by-sa\/4\.0\/$/);
-    assert.match(f.pagina, /^https:\/\/www\.proteinatlas\.org\/ENSG\d+-/);
+    assert.equal(f.licenca, 'CC BY 4.0');
+    assert.match(f.licencaUrl, /^https:\/\/creativecommons\.org\/licenses\/by\/4\.0\/$/);
+    assert.match(f.pagina, /^https:\/\/v\d+\.proteinatlas\.org\/ENSG\d+-/, 'link direto com a versão do atlas, como pede o HPA');
+    assert.ok(f.credito.startsWith('Crédito da imagem: Human Protein Atlas'), f.credito);
     assert.ok(f.credito.includes('Human Protein Atlas') && f.alteracoes && f.legenda && f.anticorpo, f.celula);
     assert.ok(OBRAS.has(f.obraMarcador), `${f.celula}: obra ${f.obraMarcador} não aprovada`);
   }

@@ -58,7 +58,7 @@ module.exports = async function laminasSangue() {
         links: Array.from(document.querySelectorAll('.sg-foto-credito a')).map((a) => a.href),
       }));
       check(/mieloperoxidase/.test(foto.legenda), `${tag}: foto real do neutrófilo com legenda (${foto.legenda})`);
-      check(/Human Protein Atlas/.test(foto.credito) && foto.links.some((h) => h.includes('proteinatlas.org')) && foto.links.some((h) => h.includes('creativecommons.org/licenses/by-sa/4.0')), `${tag}: crédito do HPA com licença CC BY-SA e links`);
+      check(/Human Protein Atlas/.test(foto.credito) && foto.links.some((h) => h.includes('proteinatlas.org')) && foto.links.some((h) => h.includes('creativecommons.org/licenses/by/4.0')) && foto.links.some((h) => /v\d+\.proteinatlas\.org/.test(h)), `${tag}: crédito do HPA com licença CC BY 4.0, link da imagem na versão do atlas`);
       check(/Human Protein Atlas/.test(ficha.creditos), `${tag}: o rodapé de créditos cita o HPA`);
       await f.locator('.sg-trilha .sg-link').first().click();
       check((await f.textContent('#sg-ficha-titulo')) === 'Célula-tronco hematopoética', `${tag}: a linhagem é navegável`);
