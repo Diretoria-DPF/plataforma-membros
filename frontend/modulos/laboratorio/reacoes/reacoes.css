@@ -45,3 +45,28 @@
 .rq-fontes { margin: 4px 0 12px; padding-left: 18px; }
 .rq-voltar-lab { display: inline-flex; align-items: center; min-height: 44px; padding: 0 14px; margin-bottom: 8px; text-decoration: none; }
 .rq-etapa-nav button:disabled { opacity: 0.45; cursor: not-allowed; }
+
+/* ---------- 3D (reacoes-3d.js) ---------- */
+.rq-ver3d { margin-top: 6px; min-height: 44px; align-self: flex-start; }
+.rq-antes-depois { min-height: 44px; margin: 4px 0 12px; }
+.rq-3d-fundo { position: fixed; inset: 0; z-index: 1000; background: rgba(15, 23, 42, 0.6); display: flex; align-items: center; justify-content: center; padding: 12px; }
+body.rq-3d-aberto { overflow: hidden; }
+.rq-3d { width: min(980px, 100%); max-height: calc(100dvh - 24px); overflow-y: auto; background: var(--laift-surface); color: var(--laift-text); border: 1px solid var(--laift-border); border-radius: 14px; padding: 16px; display: flex; flex-direction: column; gap: 12px; box-shadow: 0 20px 50px rgba(0, 0, 0, 0.35); }
+.rq-3d-topo { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.rq-3d-topo h3 { margin: 0; font-size: 1.05rem; }
+.rq-3d-fechar, .rq-3d-estilo, .rq-3d-girar { min-height: 44px; }
+.rq-3d-controles { display: flex; flex-wrap: wrap; gap: 8px; }
+.rq-3d-estilo[aria-pressed="true"], .rq-3d-girar[aria-pressed="true"] { border-color: var(--module-accent); box-shadow: inset 0 0 0 2px var(--module-accent); }
+.rq-3d-grade { display: grid; gap: 12px; grid-template-columns: 1fr; align-items: center; }
+@media (min-width: 720px) { .rq-3d-duas { grid-template-columns: 1fr auto 1fr; } }
+.rq-3d-seta { font-size: 1.8rem; font-weight: 700; color: var(--module-accent); text-align: center; }
+@media (max-width: 719px) { .rq-3d-seta { transform: rotate(90deg); } }
+.rq-3d-painel { margin: 0; display: flex; flex-direction: column; gap: 6px; }
+.rq-3d-area { position: relative; width: 100%; height: min(52vh, 380px); min-height: 240px; border: 1px solid var(--laift-border); border-radius: 10px; overflow: hidden; touch-action: none; }
+.rq-3d-duas .rq-3d-area { height: min(40vh, 340px); }
+.rq-3d-nome { font-weight: 600; font-size: 0.95rem; }
+.rq-3d-legenda { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px 14px; font-size: 0.85rem; }
+.rq-3d-legenda li { display: inline-flex; align-items: center; gap: 6px; }
+.rq-3d-ponto { width: 14px; height: 14px; border-radius: 50%; border: 1px solid var(--laift-border-strong, #64748b); flex: none; }
+.rq-3d-dica, .rq-3d-nota, .rq-3d-aviso { margin: 0; }
+.rq-3d-aviso:empty { display: none; }

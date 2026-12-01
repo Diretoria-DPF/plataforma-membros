@@ -83,6 +83,15 @@ for (const r of D.REACOES) {
   }
 }
 
+// Resultado confirmado antes (✔ ou ≈) não se perde só porque a base ficou indisponível nesta rodada.
+const anteriores = new Map();
+if (fs.existsSync(SAIDA)) {
+  for (const l of fs.readFileSync(SAIDA, 'utf8').split('\n')) {
+    const c = l.split(' | ');
+    if (c.length >= 6 && /✔|≈/.test(l)) anteriores.set(c[1].trim(), l);
+  }
+}
+
 const linhas = [];
 let iguais = 0;
 let conectividade = 0;
@@ -92,6 +101,13 @@ for (const e of especies.values()) {
   const pc = await referencia(e.nomeEn);
   await espera(300);
   let situacao;
+  const antes = anteriores.get(e.nomeEn);
+  if (pc.erro && /indisponível/.test(pc.erro) && antes && antes.includes(`\`${local}\``)) {
+    linhas.push(antes);
+    if (antes.includes('✔')) iguais++; else conectividade++;
+    process.stdout.write(`(mantido)                ${e.nomeEn}\n`);
+    continue;
+  }
   if (pc.erro) { situacao = `✘ ${pc.erro}`; problemas++; }
   else if (pc.inchikey === local) { situacao = '✔ igual'; iguais++; }
   else if (pc.inchikey.split('-')[0] === local.split('-')[0]) { situacao = '≈ mesma conectividade'; conectividade++; }

@@ -94,6 +94,14 @@
     var gs = grupos(p.smiles);
     if (gs.length) leg.appendChild(chipsGrupos(gs));
     f.appendChild(leg);
+    var i3 = info(p.smiles, 220);
+    if (i3 && i3.m3d && root.LabReacoes3D) {
+      var b3 = M.botao('Ver em 3D', 'lm-btn-sec rq-ver3d', function () {
+        root.LabReacoes3D.abrir([{ nome: p.nomePt, m3d: i3.m3d }], 'Modelo 3D: ' + p.nomePt, b3);
+      });
+      b3.setAttribute('aria-label', 'Ver ' + p.nomePt + ' em 3D');
+      f.appendChild(b3);
+    }
     return f;
   }
 
@@ -111,6 +119,31 @@
     linha.appendChild(seta);
     lado(r.produtos);
     return linha;
+  }
+
+  /**
+   * "Antes e depois em 3D": a molécula com mais átomos pesados de cada lado (a principal da reação), lado a lado.
+   * Sem 3D nos dois lados (ex.: só sais), não aparece.
+   */
+  function antesDepois3D(r) {
+    if (!root.LabReacoes3D) return null;
+    function principal(lado) {
+      var melhor = null;
+      lado.forEach(function (p) {
+        var i = info(p.smiles, 220);
+        if (!i || !i.m3d) return;
+        var n = root.LabReacoes3D.pesados(i.m3d);
+        if (!melhor || n > melhor.n) melhor = { n: n, nome: p.nomePt, m3d: i.m3d };
+      });
+      return melhor;
+    }
+    var a = principal(r.reagentes);
+    var d = principal(r.produtos);
+    if (!a || !d) return null;
+    var b = M.botao('Antes e depois em 3D', 'lm-btn rq-antes-depois', function () {
+      root.LabReacoes3D.abrir([a, d], 'Antes e depois: ' + a.nome.split(' (')[0] + ' → ' + d.nome.split(' (')[0], b);
+    });
+    return b;
   }
 
   function idsGrupos(lista) {
@@ -213,6 +246,8 @@
     art.appendChild(h);
     art.appendChild(el('span', 'lm-etiqueta', CATEGORIA[r.categoria] + ' · nível ' + r.nivel));
     art.appendChild(equacao(r));
+    var ad = atual ? antesDepois3D(r) : null;
+    if (ad) art.appendChild(ad);
     if (!atual) art.appendChild(el('p', 'lm-mini', 'Os desenhos e os grupos funcionais não carregaram agora. Tente abrir a reação de novo.'));
     var cond = el('p', 'rq-condicoes');
     cond.appendChild(el('strong', '', 'Condições: '));

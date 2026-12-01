@@ -101,3 +101,38 @@ test('desenhos prontos (reacoes/desenhos/*.json) estão atualizados com os dados
   const extras = fs.readdirSync(dir).filter((f) => !esperado[f.replace(/\.json$/, '')]);
   assert.deepEqual(extras, []);
 });
+
+test('3D das espécies: ligações com comprimento real, mesma conectividade e quiralidade preservada', () => {
+  const fs = require('node:fs');
+  const dir = new URL('../modulos/laboratorio/reacoes/desenhos/', import.meta.url);
+  let total = 0;
+  for (const f of fs.readdirSync(dir)) {
+    const j = JSON.parse(fs.readFileSync(new URL(f, dir), 'utf8'));
+    for (const [chave, e] of Object.entries(j.especies)) {
+      if (!e.m3d) continue;
+      total++;
+      const smiles = chave.split('|')[0];
+      // comprimentos de ligação: 0,9 a 2,4 Å (O–H ~0,97; C–H ~1,09; C–C ~1,5; C–Br ~1,95; Br–Br ~2,28)
+      const l = e.m3d.split('\n');
+      const [na, nb] = [Number(l[3].slice(0, 3)), Number(l[3].slice(3, 6))];
+      const xyz = l.slice(4, 4 + na).map((x) => [x.slice(0, 10), x.slice(10, 20), x.slice(20, 30)].map(Number));
+      for (const bl of l.slice(4 + na, 4 + na + nb)) {
+        const [a, b] = [Number(bl.slice(0, 3)) - 1, Number(bl.slice(3, 6)) - 1];
+        const d = Math.hypot(xyz[a][0] - xyz[b][0], xyz[a][1] - xyz[b][1], xyz[a][2] - xyz[b][2]);
+        assert.ok(d > 0.9 && d < 2.4, `${f} ${smiles}: ligação ${a + 1}-${b + 1} com ${d.toFixed(2)} Å`);
+      }
+      const orig = R.get_mol(smiles);
+      const m3 = R.get_mol(e.m3d, JSON.stringify({ removeHs: true }));
+      assert.ok(m3, `${f} ${smiles}: molfile ilegível`);
+      const chave1 = (m) => R.get_inchikey_for_inchi(m.get_inchi()).split('-')[0];
+      assert.equal(chave1(m3), chave1(orig), `${f} ${smiles}: conectividade do 3D difere`);
+      // estereoquímica que o SMILES define (@, / ou \) precisa sair igual do 3D (um espelho trocaria o enantiômero).
+      // Compara pela InChIKey completa: o InChI padrão não inventa estereocentro no fósforo do fosfato (O e OH equivalentes).
+      const inchikey = (m) => R.get_inchikey_for_inchi(m.get_inchi());
+      if (/[@/\\]/.test(smiles)) assert.equal(inchikey(m3), inchikey(orig), `${f} ${smiles}: quiralidade do 3D difere`);
+      orig.delete();
+      m3.delete();
+    }
+  }
+  assert.ok(total >= 140, `só ${total} espécies com 3D`);
+});

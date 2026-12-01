@@ -58,6 +58,8 @@
   const LIVRO_ORG = 'Solomons, Fryhle e Snyder — Química Orgânica';
   const LIVRO_BIOQ = 'Nelson e Cox — Princípios de Bioquímica de Lehninger';
   const LIVRO_GERAL = 'Química geral (referência a definir na revisão)';
+  const LIVRO_INORG = 'J. D. Lee — Química Inorgânica não tão Concisa';
+  const LIVRO_MED = 'Barreiro e Fraga — Química Medicinal: as bases moleculares da ação dos fármacos (3ª ed.)';
   const fonte = (livro, tema) => ({ tipo: 'livro', livro, tema });
 
   const CATEGORIAS = Object.freeze([
@@ -555,6 +557,212 @@
       ],
       relevancia: 'Fabricação de sabões e base para entender as lipases da digestão.',
       fontes: [fonte(LIVRO_BIOQ, 'Lipídeos: triacilgliceróis'), fonte(LIVRO_ORG, 'Saponificação')],
+    },
+
+    // ---------------------------------------------------------------- Ampliação de 01/12/2026
+    {
+      id: 'sodio-agua', sinonimos: ['metal alcalino e água'], nome: 'Sódio metálico com água', categoria: 'oxirreducao', nivel: 'básico',
+      reagentes: [p({ smiles: '[Na]', nomePt: 'sódio (metal)', nomeEn: 'sodium' }, 2), p(E.agua, 2)], produtos: [p(E.naoh, 2), p(E.h2)],
+      condicoes: 'Temperatura ambiente; só pedaços pequenos, com proteção facial (a reação é violenta).',
+      etapas: [
+        { titulo: 'O metal cede elétrons', texto: 'Cada átomo de sódio perde um elétron e vira Na⁺; o sódio é oxidado.' },
+        { titulo: 'A água recebe', texto: 'Os elétrons reduzem a água: sai gás hidrogênio e sobra o íon hidróxido.', especies: ['[H][H]', '[OH-]'] },
+        { titulo: 'Base forte', texto: 'Na⁺ e OH⁻ ficam em solução: hidróxido de sódio. O calor liberado pode inflamar o H₂.' },
+      ],
+      relevancia: 'Exemplo clássico da reatividade dos metais alcalinos (grupo 1); explica por que eles são guardados em óleo.',
+      fontes: [fonte(LIVRO_INORG, 'Grupo 1: metais alcalinos e reação com a água')],
+    },
+    {
+      id: 'sintese-nacl', sinonimos: ['sal de cozinha'], nome: 'Sódio com cloro: formação do cloreto de sódio', categoria: 'oxirreducao', nivel: 'básico',
+      reagentes: [p({ smiles: '[Na]', nomePt: 'sódio (metal)', nomeEn: 'sodium' }, 2), p({ smiles: 'ClCl', nomePt: 'cloro (dicloro)', nomeEn: 'dichlorine' })], produtos: [p(E.nacl, 2)],
+      condicoes: 'Reação direta, muito exotérmica (chama amarela). Demonstração apenas em capela.',
+      etapas: [
+        { titulo: 'Transferência de elétrons', texto: 'O sódio (eletronegatividade 0,93) cede um elétron ao cloro (3,16): a diferença grande forma ligação iônica.' },
+        { titulo: 'Rede cristalina', texto: 'Na⁺ e Cl⁻ se organizam num cristal cúbico; a energia de rede liberada torna a reação muito favorável.' },
+      ],
+      relevancia: 'Mostra a ligação iônica entre metal e não metal; o produto é o sal do soro fisiológico.',
+      fontes: [fonte(LIVRO_INORG, 'Ligação iônica e energia de rede; halogênios')],
+    },
+    {
+      id: 'calcinacao-calcario', sinonimos: ['cal virgem'], nome: 'Calcinação do calcário (decomposição térmica)', categoria: 'decomposicao', nivel: 'básico',
+      reagentes: [p({ smiles: '[Ca+2].[O-]C([O-])=O', nomePt: 'carbonato de cálcio', nomeEn: 'calcium carbonate' })],
+      produtos: [p({ smiles: '[Ca+2].[O-2]', nomePt: 'óxido de cálcio (cal virgem)', nomeEn: 'calcium oxide' }), p(E.co2)],
+      condicoes: 'Forno a cerca de 900 °C.',
+      etapas: [
+        { titulo: 'Calor quebra o carbonato', texto: 'O íon carbonato perde um oxigênio para o cálcio e sai como CO₂ gasoso.' },
+        { titulo: 'O gás sai do sistema', texto: 'Com o CO₂ indo embora, o equilíbrio é deslocado para os produtos.' },
+      ],
+      relevancia: 'Produção de cal para construção e tratamento de água; exemplo de decomposição que depende de temperatura.',
+      fontes: [fonte(LIVRO_INORG, 'Grupo 2: carbonatos e sua estabilidade térmica')],
+    },
+    {
+      id: 'cal-agua', sinonimos: ['cal hidratada', 'óxido básico'], nome: 'Cal virgem com água (óxido básico forma base)', categoria: 'acido_base', nivel: 'básico',
+      reagentes: [p({ smiles: '[Ca+2].[O-2]', nomePt: 'óxido de cálcio (cal virgem)', nomeEn: 'calcium oxide' }), p(E.agua)],
+      produtos: [p({ smiles: '[Ca+2].[OH-].[OH-]', nomePt: 'hidróxido de cálcio (cal hidratada)', nomeEn: 'calcium hydroxide' })],
+      condicoes: 'Temperatura ambiente; esquenta muito.',
+      etapas: [
+        { titulo: 'O óxido recebe um próton', texto: 'O íon óxido (O²⁻) é uma base muito forte: tira um H⁺ da água e as duas espécies viram OH⁻.' },
+        { titulo: 'Base', texto: 'Fica hidróxido de cálcio, pouco solúvel (a "água de cal").' },
+      ],
+      relevancia: 'Regra geral: óxidos de metal com água formam bases. Também é a base do teste de CO₂ com água de cal.',
+      fontes: [fonte(LIVRO_INORG, 'Óxidos básicos do grupo 2')],
+    },
+    {
+      id: 'chuva-acida-so3', sinonimos: ['óxido ácido', 'ácido sulfúrico'], nome: 'Trióxido de enxofre com água (óxido ácido forma ácido)', categoria: 'acido_base', nivel: 'básico',
+      reagentes: [p({ smiles: 'O=S(=O)=O', nomePt: 'trióxido de enxofre', nomeEn: 'sulfur trioxide' }), p(E.agua)],
+      produtos: [p({ smiles: 'OS(=O)(=O)O', nomePt: 'ácido sulfúrico', nomeEn: 'sulfuric acid' })],
+      condicoes: 'Muito exotérmica; na indústria o SO₃ é absorvido em ácido sulfúrico, não direto em água.',
+      etapas: [
+        { titulo: 'Ataque da água', texto: 'O oxigênio da água ataca o enxofre, que é muito deficiente em elétrons.' },
+        { titulo: 'Rearranjo dos prótons', texto: 'Um H passa para um dos oxigênios e forma-se o H₂SO₄.' },
+      ],
+      relevancia: 'Regra geral: óxidos de não metal com água formam ácidos. É a origem da chuva ácida.',
+      fontes: [fonte(LIVRO_INORG, 'Grupo 16: óxidos de enxofre e ácido sulfúrico')],
+    },
+    {
+      id: 'precipitacao-baso4', sinonimos: ['contraste radiológico'], nome: 'Precipitação do sulfato de bário', categoria: 'precipitacao', nivel: 'básico',
+      reagentes: [p({ smiles: '[Ba+2].[Cl-].[Cl-]', nomePt: 'cloreto de bário', nomeEn: 'barium chloride' }), p({ smiles: '[Na+].[Na+].[O-]S([O-])(=O)=O', nomePt: 'sulfato de sódio', nomeEn: 'sodium sulfate' })],
+      produtos: [p({ smiles: '[Ba+2].[O-]S([O-])(=O)=O', nomePt: 'sulfato de bário', nomeEn: 'barium sulfate' }), p(E.nacl, 2)],
+      condicoes: 'Soluções aquosas, temperatura ambiente.',
+      etapas: [
+        { titulo: 'Íons livres', texto: 'Em água, os dois sais estão separados em íons.' },
+        { titulo: 'Encontro Ba²⁺ + SO₄²⁻', texto: 'Esse par forma um sal muito pouco solúvel, que precipita como sólido branco.' },
+      ],
+      relevancia: 'O BaSO₄ é tão insolúvel que pode ser ingerido como contraste radiológico; já o íon Ba²⁺ livre é tóxico.',
+      fontes: [fonte(LIVRO_INORG, 'Grupo 2: solubilidade dos sulfatos')],
+    },
+    {
+      id: 'salicilato-metila', sinonimos: ['óleo de gaultéria', 'pomada analgésica'], nome: 'Síntese do salicilato de metila (esterificação)', categoria: 'acila', nivel: 'intermediário',
+      reagentes: [p(E.acidoSalicilico), p({ smiles: 'CO', nomePt: 'metanol', nomeEn: 'methanol' })],
+      produtos: [p({ smiles: 'COC(=O)c1ccccc1O', nomePt: '2-hidroxibenzoato de metila (salicilato de metila)', nomeEn: 'methyl salicylate' }), p(E.agua)],
+      condicoes: 'H₂SO₄ concentrado como catalisador, refluxo; excesso de metanol desloca o equilíbrio.',
+      etapas: [
+        { titulo: 'Carbonila ativada', texto: 'O ácido protona a carbonila do ácido salicílico.' },
+        { titulo: 'Ataque do metanol', texto: 'O metanol ataca e forma o intermediário tetraédrico.' },
+        { titulo: 'Sai água', texto: 'Uma hidroxila protonada sai como água e fica o éster metílico, de cheiro característico.', especies: ['COC(=O)c1ccccc1O'] },
+      ],
+      relevancia: 'Mesmo ácido salicílico do AAS, mas agora é a carboxila que vira éster (no AAS é o fenol). Usado em pomadas analgésicas.',
+      fontes: [fonte(LIVRO_ORG, 'Esterificação de Fischer'), fonte(LIVRO_MED, 'Ácido acetilsalicílico e salicilatos (cap. 4)')],
+    },
+    {
+      id: 'sintese-benzocaina', sinonimos: ['anestésico local'], nome: 'Síntese da benzocaína (esterificação do PABA)', categoria: 'acila', nivel: 'intermediário',
+      reagentes: [p({ smiles: 'Nc1ccc(cc1)C(=O)O', nomePt: 'ácido 4-aminobenzoico (PABA)', nomeEn: '4-aminobenzoic acid' }), p(E.etanol)],
+      produtos: [p({ smiles: 'CCOC(=O)c1ccc(N)cc1', nomePt: '4-aminobenzoato de etila (benzocaína)', nomeEn: 'benzocaine' }), p(E.agua)],
+      condicoes: 'Etanol em excesso com H₂SO₄, refluxo; neutraliza-se com carbonato para precipitar o produto.',
+      etapas: [
+        { titulo: 'A amina é protonada', texto: 'No meio ácido, o grupo NH₂ vira NH₃⁺ e não compete como nucleófilo.' },
+        { titulo: 'Esterificação de Fischer', texto: 'O etanol ataca a carbonila ativada; sai água e forma-se o éster etílico.' },
+        { titulo: 'Neutralização', texto: 'Com base fraca, a amina volta a NH₂ e a benzocaína precipita.', especies: ['CCOC(=O)c1ccc(N)cc1'] },
+      ],
+      relevancia: 'Anestésico local de uso tópico; mostra como proteger um grupo (a amina) só pelo pH.',
+      fontes: [fonte(LIVRO_ORG, 'Esterificação de Fischer'), fonte(LIVRO_MED, 'Grupos funcionais dos fármacos sintéticos (cap. 3)')],
+    },
+    {
+      id: 'williamson-eter', sinonimos: ['éter etílico', 'síntese de Williamson'], nome: 'Síntese de éter de Williamson', categoria: 'substituicao', nivel: 'intermediário',
+      reagentes: [p({ smiles: 'CC[O-].[Na+]', nomePt: 'etóxido de sódio', nomeEn: 'sodium ethoxide' }), p({ smiles: 'CCBr', nomePt: 'bromoetano', nomeEn: 'bromoethane' })],
+      produtos: [p({ smiles: 'CCOCC', nomePt: 'etoxietano (éter dietílico)', nomeEn: 'diethyl ether' }), p({ smiles: '[Na+].[Br-]', nomePt: 'brometo de sódio', nomeEn: 'sodium bromide' })],
+      condicoes: 'Etanol anidro; haleto primário (com haleto terciário predomina a eliminação).',
+      etapas: [
+        { titulo: 'Nucleófilo forte', texto: 'O íon etóxido tem carga negativa no oxigênio.' },
+        { titulo: 'SN2', texto: 'Ele ataca o carbono ligado ao bromo pelo lado oposto, num só passo, e o brometo sai.', especies: ['CCOCC', '[Br-]'] },
+      ],
+      relevancia: 'Método geral de preparar éteres; o éter dietílico foi um dos primeiros anestésicos gerais.',
+      fontes: [fonte(LIVRO_ORG, 'Éteres: síntese de Williamson (SN2)')],
+    },
+    {
+      id: 'reducao-nitrobenzeno', sinonimos: ['anilina'], nome: 'Redução do nitrobenzeno a anilina', categoria: 'redox_organica', nivel: 'intermediário',
+      reagentes: [p({ smiles: 'O=[N+]([O-])c1ccccc1', nomePt: 'nitrobenzeno', nomeEn: 'nitrobenzene' }), p(E.h2, 3)],
+      produtos: [p({ smiles: 'Nc1ccccc1', nomePt: 'anilina (benzenamina)', nomeEn: 'aniline' }), p(E.agua, 2)],
+      condicoes: 'H₂ com catalisador de paládio ou níquel (ou ferro e HCl, no método clássico).',
+      etapas: [
+        { titulo: 'Nitroso', texto: 'O grupo nitro recebe hidrogênio e perde um oxigênio como água: forma-se o nitrosobenzeno.', especies: ['O=Nc1ccccc1'] },
+        { titulo: 'Hidroxilamina', texto: 'Mais hidrogênio leva à N-fenil-hidroxilamina.', especies: ['ONc1ccccc1'] },
+        { titulo: 'Amina', texto: 'O último oxigênio sai como água e fica a anilina.' },
+      ],
+      relevancia: 'Caminho industrial das aminas aromáticas (corantes, sulfas, paracetamol). No organismo, a redução de grupos nitro passa pelos mesmos intermediários reativos.',
+      fontes: [fonte(LIVRO_ORG, 'Aminas: redução de nitrocompostos'), fonte(LIVRO_MED, 'Metabolismo: redução (cap. 2)')],
+    },
+    {
+      id: 'hidrolise-nitrila', nome: 'Hidrólise ácida de nitrila', categoria: 'hidrolise', nivel: 'intermediário',
+      reagentes: [p({ smiles: 'CC#N', nomePt: 'etanonitrila (acetonitrila)', nomeEn: 'acetonitrile' }), p(E.agua, 2)],
+      produtos: [p(E.acidoAcetico), p(E.amonia)],
+      condicoes: 'Ácido forte aquoso e aquecimento prolongado (a amônia sai como sal de amônio no meio ácido).',
+      etapas: [
+        { titulo: 'Amida', texto: 'A água se adiciona à tripla ligação C≡N e forma uma amida.', especies: ['CC(N)=O'] },
+        { titulo: 'Ácido', texto: 'A amida hidrolisa e libera o ácido carboxílico e a amônia.' },
+      ],
+      relevancia: 'Converte nitrila em ácido carboxílico, ganhando um carbono a partir de cianeto na síntese.',
+      fontes: [fonte(LIVRO_ORG, 'Nitrilas: hidrólise')],
+    },
+    {
+      id: 'sulfonacao-benzeno', nome: 'Sulfonação do benzeno', categoria: 'aromatica', nivel: 'avançado',
+      reagentes: [p(E.benzeno), p({ smiles: 'O=S(=O)=O', nomePt: 'trióxido de enxofre', nomeEn: 'sulfur trioxide' })],
+      produtos: [p({ smiles: 'OS(=O)(=O)c1ccccc1', nomePt: 'ácido benzenossulfônico', nomeEn: 'benzenesulfonic acid' })],
+      condicoes: 'Ácido sulfúrico fumegante (H₂SO₄ com SO₃), aquecimento; reversível.',
+      etapas: [
+        { titulo: 'Eletrófilo', texto: 'O SO₃ (ou HSO₃⁺) é o eletrófilo.' },
+        { titulo: 'Complexo sigma', texto: 'O anel ataca o enxofre e perde temporariamente a aromaticidade.' },
+        { titulo: 'Rearomatização', texto: 'Sai um H⁺ do anel e a aromaticidade volta.' },
+      ],
+      relevancia: 'Base de detergentes e das sulfonamidas (sulfas).',
+      fontes: [fonte(LIVRO_ORG, 'Substituição eletrofílica aromática: sulfonação')],
+    },
+    {
+      id: 'transesterificacao-biodiesel', sinonimos: ['biodiesel'], nome: 'Transesterificação de triglicerídeo (biodiesel)', categoria: 'acila', nivel: 'intermediário',
+      reagentes: [p({ smiles: 'CCCCCCCCCCCCCCCC(=O)OCC(COC(=O)CCCCCCCCCCCCCCC)OC(=O)CCCCCCCCCCCCCCC', nomePt: 'propano-1,2,3-triil trihexadecanoato (tripalmitina)', nomeEn: 'tripalmitin' }), p({ smiles: 'CO', nomePt: 'metanol', nomeEn: 'methanol' }, 3)],
+      produtos: [p({ smiles: 'OCC(O)CO', nomePt: 'propano-1,2,3-triol (glicerol)', nomeEn: 'glycerol' }), p({ smiles: 'CCCCCCCCCCCCCCCC(=O)OC', nomePt: 'hexadecanoato de metila (palmitato de metila)', nomeEn: 'methyl palmitate' }, 3)],
+      condicoes: 'Catalisador básico (metóxido de sódio), cerca de 60 °C; excesso de metanol.',
+      etapas: [
+        { titulo: 'Metóxido', texto: 'A base gera o metóxido, que ataca a carbonila de um dos ésteres.' },
+        { titulo: 'Troca de álcool', texto: 'O éster passa a ser metílico e a glicerina vai sendo liberada, um braço por vez.' },
+      ],
+      relevancia: 'Produção de biodiesel; mesma lógica da saponificação, mas com metanol no lugar da água.',
+      fontes: [fonte(LIVRO_ORG, 'Derivados de ácido: transesterificação')],
+    },
+    {
+      id: 'combustao-etanol', sinonimos: ['álcool combustível'], nome: 'Combustão completa do etanol', categoria: 'combustao', nivel: 'básico',
+      reagentes: [p(E.etanol), p(E.o2, 3)], produtos: [p(E.co2, 2), p(E.agua, 3)],
+      condicoes: 'Ignição; chama azulada com oxigênio suficiente.',
+      etapas: [
+        { titulo: 'Quebra das ligações', texto: 'O calor da ignição rompe ligações C-H, C-C e O=O e forma radicais.' },
+        { titulo: 'Produtos estáveis', texto: 'Todos os carbonos terminam em CO₂ e os hidrogênios em água, liberando muita energia.' },
+      ],
+      relevancia: 'Combustível renovável; com pouco oxigênio forma CO, tóxico.',
+      fontes: [fonte(LIVRO_GERAL, 'Combustão e entalpia de combustão')],
+    },
+    {
+      id: 'fermentacao-acetica', sinonimos: ['vinagre'], nome: 'Fermentação acética (vinagre)', categoria: 'bioquimica', nivel: 'básico',
+      reagentes: [p(E.etanol), p(E.o2)], produtos: [p(E.acidoAcetico), p(E.agua)],
+      condicoes: 'Bactérias do gênero Acetobacter, com ar.',
+      etapas: [
+        { titulo: 'Etanol a etanal', texto: 'A álcool-desidrogenase da bactéria oxida o etanol a etanal.', especies: ['CC=O'] },
+        { titulo: 'Etanal a ácido', texto: 'A aldeído-desidrogenase oxida o etanal a ácido acético; os elétrons vão para o oxigênio.' },
+      ],
+      relevancia: 'Produção de vinagre; no fígado humano o etanol segue a mesma sequência.',
+      fontes: [fonte(LIVRO_BIOQ, 'Oxidação do etanol; desidrogenases')],
+    },
+    {
+      id: 'fotossintese', nome: 'Fotossíntese (balanço global)', categoria: 'bioquimica', nivel: 'básico',
+      reagentes: [p(E.co2, 6), p(E.agua, 6)], produtos: [p(E.glicose), p(E.o2, 6)],
+      condicoes: 'Luz, clorofila, nos cloroplastos.',
+      etapas: [
+        { titulo: 'Fase clara', texto: 'A luz quebra a água: sai O₂ e formam-se ATP e NADPH.' },
+        { titulo: 'Ciclo de Calvin', texto: 'O CO₂ é fixado e, com ATP e NADPH, vira açúcar.' },
+      ],
+      relevancia: 'Inverso da respiração celular; todo o oxigênio liberado vem da água.',
+      fontes: [fonte(LIVRO_BIOQ, 'Fotossíntese e ciclo de Calvin')],
+    },
+    {
+      id: 'inversao-sacarose', sinonimos: ['açúcar invertido'], nome: 'Hidrólise da sacarose (açúcar invertido)', categoria: 'hidrolise', nivel: 'intermediário',
+      reagentes: [p({ smiles: 'OC[C@H]1O[C@@](CO)(O[C@H]2O[C@H](CO)[C@@H](O)[C@H](O)[C@H]2O)[C@@H](O)[C@@H]1O', nomePt: 'sacarose', nomeEn: 'sucrose' }), p(E.agua)],
+      produtos: [p({ smiles: 'OC[C@H]1O[C@H](O)[C@H](O)[C@@H](O)[C@@H]1O', nomePt: 'α-D-glicopiranose (glicose)', nomeEn: 'alpha-D-glucopyranose' }), p({ smiles: 'OC[C@@]1(O)O[C@H](CO)[C@@H](O)[C@@H]1O', nomePt: 'β-D-frutofuranose (frutose)', nomeEn: 'beta-D-fructofuranose' })],
+      condicoes: 'Ácido diluído e calor, ou a enzima invertase (sacarase).',
+      etapas: [
+        { titulo: 'Ligação glicosídica', texto: 'A sacarose une glicose e frutose por um acetal; o ácido protona o oxigênio dessa ligação.' },
+        { titulo: 'Água entra', texto: 'A ligação se rompe e a água completa as duas metades: glicose e frutose.' },
+      ],
+      relevancia: 'Mel e xaropes; no intestino, a sacarase faz o mesmo antes da absorção.',
+      fontes: [fonte(LIVRO_BIOQ, 'Dissacarídeos e ligação glicosídica')],
     },
   ];
 

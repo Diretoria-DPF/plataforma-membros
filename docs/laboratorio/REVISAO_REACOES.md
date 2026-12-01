@@ -48,3 +48,20 @@ e o 3-hidroxibutanal (reação `aldol-etanal`; ausente do ChEBI, PubChem indispo
 | `fermentacao-alcoolica` — Fermentação alcoólica (equação global) | bioquimica | aguardando o farmacêutico | — | — | — |
 | `respiracao-celular` — Respiração celular (equação global) | bioquimica | aguardando o farmacêutico | — | — | — |
 | `saponificacao-triglicerideo` — Saponificação de triglicerídeo (sabão) | bioquimica | aguardando o farmacêutico | — | — | — |
+| `sodio-agua` — Sódio metálico com água | oxirreducao | aguardando o farmacêutico | — | — | incluída em 01/12/2026 |
+| `sintese-nacl` — Sódio com cloro: formação do cloreto de sódio | oxirreducao | aguardando o farmacêutico | — | — | incluída em 01/12/2026 |
+| `calcinacao-calcario` — Calcinação do calcário (decomposição térmica) | decomposicao | aguardando o farmacêutico | — | — | incluída em 01/12/2026 |
+| `cal-agua` — Cal virgem com água (óxido básico forma base) | acido_base | aguardando o farmacêutico | — | — | incluída em 01/12/2026 |
+| `chuva-acida-so3` — Trióxido de enxofre com água (óxido ácido forma ácido) | acido_base | aguardando o farmacêutico | — | — | incluída em 01/12/2026 |
+| `precipitacao-baso4` — Precipitação do sulfato de bário | precipitacao | aguardando o farmacêutico | — | — | incluída em 01/12/2026 |
+| `salicilato-metila` — Síntese do salicilato de metila (esterificação) | acila | aguardando o farmacêutico | — | — | incluída em 01/12/2026 |
+| `sintese-benzocaina` — Síntese da benzocaína (esterificação do PABA) | acila | aguardando o farmacêutico | — | — | incluída em 01/12/2026 |
+| `williamson-eter` — Síntese de éter de Williamson | substituicao | aguardando o farmacêutico | — | — | incluída em 01/12/2026 |
+| `reducao-nitrobenzeno` — Redução do nitrobenzeno a anilina | redox_organica | aguardando o farmacêutico | — | — | incluída em 01/12/2026 |
+| `hidrolise-nitrila` — Hidrólise ácida de nitrila | hidrolise | aguardando o farmacêutico | — | — | incluída em 01/12/2026 |
+| `sulfonacao-benzeno` — Sulfonação do benzeno | aromatica | aguardando o farmacêutico | — | — | incluída em 01/12/2026 |
+| `transesterificacao-biodiesel` — Transesterificação de triglicerídeo (biodiesel) | acila | aguardando o farmacêutico | — | — | incluída em 01/12/2026 |
+| `combustao-etanol` — Combustão completa do etanol | combustao | aguardando o farmacêutico | — | — | incluída em 01/12/2026 |
+| `fermentacao-acetica` — Fermentação acética (vinagre) | bioquimica | aguardando o farmacêutico | — | — | incluída em 01/12/2026 |
+| `fotossintese` — Fotossíntese (balanço global) | bioquimica | aguardando o farmacêutico | — | — | incluída em 01/12/2026 |
+| `inversao-sacarose` — Hidrólise da sacarose (açúcar invertido) | hidrolise | aguardando o farmacêutico | — | — | incluída em 01/12/2026 |

@@ -4,7 +4,7 @@ Gerado por `tools/lab/verificar-reacoes.mjs` em 2026-12-01. Cada espécie foi bu
 nome em inglês no ChEBI (EBI) e, se não encontrada, no PubChem; a InChIKey oficial foi comparada com a da estrutura
 (SMILES) guardada no banco, calculada pelo RDKit.
 
-**Resumo:** 77 espécies; 73 iguais; 2 com a mesma conectividade (diferença de forma iônica,
+**Resumo:** 101 espécies; 97 iguais; 2 com a mesma conectividade (diferença de forma iônica,
 protonação ou estereoquímica); 2 com problema.
 
 | Espécie | Nome em inglês | Referência | InChIKey do banco | InChIKey da referência | Situação |
@@ -86,3 +86,27 @@ protonação ou estereoquímica); 2 com problema.
 | propano-1,2,3-triil trihexadecanoato (tripalmitina) | tripalmitin | [ChEBI CHEBI:77393](https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:77393) | `PVNIQBQSYATKKL-UHFFFAOYSA-N` | `PVNIQBQSYATKKL-UHFFFAOYSA-N` | ✔ igual |
 | propano-1,2,3-triol (glicerol) | glycerol | [ChEBI CHEBI:17754](https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:17754) | `PEDCQBHIVMGVHV-UHFFFAOYSA-N` | `PEDCQBHIVMGVHV-UHFFFAOYSA-N` | ✔ igual |
 | hexadecanoato de sódio (palmitato de sódio) | sodium palmitate | [ChEBI CHEBI:234557](https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:234557) | `GGXKEBACDBNFAF-UHFFFAOYSA-M` | `GGXKEBACDBNFAF-UHFFFAOYSA-M` | ✔ igual |
+| sódio (metal) | sodium | [ChEBI CHEBI:26708](https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:26708) | `KEAYESYHFKHZAL-UHFFFAOYSA-N` | `KEAYESYHFKHZAL-UHFFFAOYSA-N` | ✔ igual |
+| cloro (dicloro) | dichlorine | [ChEBI CHEBI:29310](https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:29310) | `KZBUYRJDOAKODT-UHFFFAOYSA-N` | `KZBUYRJDOAKODT-UHFFFAOYSA-N` | ✔ igual |
+| carbonato de cálcio | calcium carbonate | [ChEBI CHEBI:3311](https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:3311) | `VTYYLEPIZMXCLO-UHFFFAOYSA-L` | `VTYYLEPIZMXCLO-UHFFFAOYSA-L` | ✔ igual |
+| óxido de cálcio (cal virgem) | calcium oxide | [ChEBI CHEBI:31344](https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:31344) | `BRPQOXSCLDDYGP-UHFFFAOYSA-N` | `BRPQOXSCLDDYGP-UHFFFAOYSA-N` | ✔ igual |
+| hidróxido de cálcio (cal hidratada) | calcium hydroxide | [ChEBI CHEBI:31341](https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:31341) | `AXCZMVOFGPJBDE-UHFFFAOYSA-L` | `AXCZMVOFGPJBDE-UHFFFAOYSA-L` | ✔ igual |
+| trióxido de enxofre | sulfur trioxide | [ChEBI CHEBI:29384](https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:29384) | `AKEJUJNQAAGONA-UHFFFAOYSA-N` | `AKEJUJNQAAGONA-UHFFFAOYSA-N` | ✔ igual |
+| ácido sulfúrico | sulfuric acid | [ChEBI CHEBI:26836](https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:26836) | `QAOWNCQODCNURD-UHFFFAOYSA-N` | `QAOWNCQODCNURD-UHFFFAOYSA-N` | ✔ igual |
+| cloreto de bário | barium chloride | [ChEBI CHEBI:63317](https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:63317) | `WDIHJSXYQDMJHN-UHFFFAOYSA-L` | `WDIHJSXYQDMJHN-UHFFFAOYSA-L` | ✔ igual |
+| sulfato de sódio | sodium sulfate | [ChEBI CHEBI:32149](https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:32149) | `PMZURENOXWZQFD-UHFFFAOYSA-L` | `PMZURENOXWZQFD-UHFFFAOYSA-L` | ✔ igual |
+| sulfato de bário | barium sulfate | [ChEBI CHEBI:133326](https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:133326) | `TZCXTZWJZNENPQ-UHFFFAOYSA-L` | `TZCXTZWJZNENPQ-UHFFFAOYSA-L` | ✔ igual |
+| 2-hidroxibenzoato de metila (salicilato de metila) | methyl salicylate | [ChEBI CHEBI:31832](https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:31832) | `OSWPMRLSEDHDFF-UHFFFAOYSA-N` | `OSWPMRLSEDHDFF-UHFFFAOYSA-N` | ✔ igual |
+| ácido 4-aminobenzoico (PABA) | 4-aminobenzoic acid | [ChEBI CHEBI:30753](https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:30753) | `ALYNCZNDIQEVRV-UHFFFAOYSA-N` | `ALYNCZNDIQEVRV-UHFFFAOYSA-N` | ✔ igual |
+| 4-aminobenzoato de etila (benzocaína) | benzocaine | [ChEBI CHEBI:116735](https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:116735) | `BLFLLBZGZJTVJG-UHFFFAOYSA-N` | `BLFLLBZGZJTVJG-UHFFFAOYSA-N` | ✔ igual |
+| etóxido de sódio | sodium ethoxide | [ChEBI CHEBI:52096](https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:52096) | `QDRKDTQENPPHOJ-UHFFFAOYSA-N` | `QDRKDTQENPPHOJ-UHFFFAOYSA-N` | ✔ igual |
+| bromoetano | bromoethane | [ChEBI CHEBI:47232](https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:47232) | `RDHPKYGYEGBMSE-UHFFFAOYSA-N` | `RDHPKYGYEGBMSE-UHFFFAOYSA-N` | ✔ igual |
+| etoxietano (éter dietílico) | diethyl ether | [ChEBI CHEBI:35702](https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:35702) | `RTZKZFJDLAIYFH-UHFFFAOYSA-N` | `RTZKZFJDLAIYFH-UHFFFAOYSA-N` | ✔ igual |
+| brometo de sódio | sodium bromide | [ChEBI CHEBI:63004](https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:63004) | `JHJLBTNAGRQEKS-UHFFFAOYSA-M` | `JHJLBTNAGRQEKS-UHFFFAOYSA-M` | ✔ igual |
+| anilina (benzenamina) | aniline | [ChEBI CHEBI:17296](https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:17296) | `PAYRUJLWNCNPSJ-UHFFFAOYSA-N` | `PAYRUJLWNCNPSJ-UHFFFAOYSA-N` | ✔ igual |
+| etanonitrila (acetonitrila) | acetonitrile | [ChEBI CHEBI:38472](https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:38472) | `WEVYAHXRMPXWCK-UHFFFAOYSA-N` | `WEVYAHXRMPXWCK-UHFFFAOYSA-N` | ✔ igual |
+| ácido benzenossulfônico | benzenesulfonic acid | [ChEBI CHEBI:64455](https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:64455) | `SRSXLGNVWSONIS-UHFFFAOYSA-N` | `SRSXLGNVWSONIS-UHFFFAOYSA-N` | ✔ igual |
+| hexadecanoato de metila (palmitato de metila) | methyl palmitate | [ChEBI CHEBI:69187](https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:69187) | `FLIACVVOZYBSBS-UHFFFAOYSA-N` | `FLIACVVOZYBSBS-UHFFFAOYSA-N` | ✔ igual |
+| sacarose | sucrose | [ChEBI CHEBI:17992](https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:17992) | `CZMRCDWAGMRECN-UGDNZRGBSA-N` | `CZMRCDWAGMRECN-UGDNZRGBSA-N` | ✔ igual |
+| α-D-glicopiranose (glicose) | alpha-D-glucopyranose | [ChEBI CHEBI:17925](https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:17925) | `WQZGKKKJIJFFOK-DVKNGEFBSA-N` | `WQZGKKKJIJFFOK-DVKNGEFBSA-N` | ✔ igual |
+| β-D-frutofuranose (frutose) | beta-D-fructofuranose | [ChEBI CHEBI:28645](https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:28645) | `RFSUNEUAIZKAJO-ARQDHWQXSA-N` | `RFSUNEUAIZKAJO-ARQDHWQXSA-N` | ✔ igual |

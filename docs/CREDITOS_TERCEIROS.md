@@ -9,12 +9,12 @@ conferir antes da página pública.
 | Parte | Licença | Situação | Onde é usada | Crédito hoje |
 |---|---|---|---|---|
 | three.js 0.186.1 | MIT | conferida (`THIRD_PARTY_LICENSES.md`) | Atlas 3D | só no arquivo de licenças |
-| 3Dmol.js 2.5.5 | BSD-3-Clause | conferida | Atlas (moléculas), Laboratório, Estúdio | só no arquivo de licenças |
+| 3Dmol.js 2.5.5 | BSD-3-Clause | conferida | Atlas (moléculas), Laboratório, Estúdio, Reações químicas (janela 3D) | arquivo de licenças; na janela 3D das Reações, nota "Visualização: 3Dmol.js (BSD-3)" |
 | Chart.js 4.5.1 | MIT | conferida | Atlas (farmacocinética) | só no arquivo de licenças |
 | Draco decoder (Google) | Apache-2.0 | a confirmar | Atlas (descompactar modelos) | nenhum |
 | meshoptimizer decoder | MIT | a confirmar | Atlas | nenhum |
 | SmilesDrawer 2.1.7 e 2.3.0 | MIT | conferida | Laboratório, Quiz | só no arquivo de licenças |
-| OpenChemLib 8.6.0 | BSD-3-Clause | conferida | Estúdio | só no arquivo de licenças |
+| OpenChemLib 8.6.0 | BSD-3-Clause | conferida | Estúdio; gera os modelos 3D das Reações (no build, `tools/lab/gerar-desenhos-reacoes.mjs`) | arquivo de licenças; nota na janela 3D das Reações |
 | RDKit MinimalLib 2026.3.6 (pelo CDN jsDelivr) | BSD-3-Clause | conferida | Estúdio (e o motor de grupos funcionais) | só no arquivo de licenças |
 | html5-qrcode 2.3.8 | Apache-2.0 | conferida | Terminal de presença | só no arquivo de licenças |
 | qrcode-generator (Kazuhiko Arase) | MIT | conferida | Crachá (QR) | cabeçalho do arquivo |
