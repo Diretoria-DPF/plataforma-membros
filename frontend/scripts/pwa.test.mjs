@@ -187,3 +187,17 @@ test('sw.js F-017: rede que falha cai para o cache', async () => {
   await h.result.done;
   assert.equal(h.stores.length, 0);
 });
+
+test('manifest: atalhos (MOB-08) relativos, com ícone, e cada #tela= mapeado no app.js', () => {
+  const app = read('frontend/app.js');
+  const mapa = /SHORTCUT_PANELS = (\{[^}]*\})/.exec(app);
+  assert.ok(mapa, 'SHORTCUT_PANELS ausente em app.js');
+  assert.ok(Array.isArray(manifest.shortcuts) && manifest.shortcuts.length >= 1 && manifest.shortcuts.length <= 4);
+  for (const s of manifest.shortcuts) {
+    const tela = /^\.\/#tela=([a-z]{1,20})$/.exec(s.url);
+    assert.ok(tela, 'url relativa no formato ./#tela=<nome>: ' + s.url);
+    assert.ok(mapa[1].includes(tela[1] + ':'), 'tela sem painel no app.js: ' + tela[1]);
+    assert.ok(s.name && s.icons && s.icons.length, 'atalho sem nome ou ícone: ' + s.url);
+    for (const i of s.icons) assert.ok(fs.existsSync(path.join(root, 'frontend', i.src)), 'ícone ausente: ' + i.src);
+  }
+});

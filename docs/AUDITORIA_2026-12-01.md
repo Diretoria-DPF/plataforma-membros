@@ -46,5 +46,31 @@ Depois que esta correção entrar na `main`, o Dependabot precisa refazer o #263
 4. Operação: monitor externo do `/health` (OPS-01), treino de restauração (OPS-03), remetente de e-mail no domínio (OPS-04), consumo do Neon (OPS-02/09), HSTS longo.
 5. Jurídico: LGPD-01 (exclusão self-service), LGPD-02 (menores), LGPD-03 (Política v2 e re-aceite), licenças NC do Atlas.
 
-## 4. Entrevista
+## 4. Inventário de flags (produção, 2026-12-01)
+**Ligadas (40):** `admin_v2_enabled`, `agents_curator_enabled`, `agents_enabled`, `agents_tutor_enabled`,
+`attendance_qr_rotating_only`, `chatbot_enabled`, `clinical_sim_enabled`, `courses_enabled`, `entrada_v2_enabled`,
+`event_prereq_enabled`, `events_v2_enabled`, `feedback_enabled`, `highlights_enabled`, `home_v2_enabled`,
+`lab_chem_proxy_enabled`, `learn_v2_enabled`, `lia_hibrida_enabled`, `lia_library_enabled`, `lia_visitor_ai_enabled`,
+`library_ai_summary`, `library_enabled`, `library_member_suggest`, `library_v2_enabled`, `memory_enabled`,
+`mentoring_enabled`, `mentoring_v2_enabled`, `messages_v2_enabled`, `moderation_enabled`, `profile_v2_enabled`,
+`proposals_v2_enabled`, `rag_cache_enabled`, `rag_enabled`, `selection_ai_enabled`, `selection_enabled`,
+`selection_v2_enabled`, `session_cookie_enabled`, `tasks_v2_enabled`, `team_v2_enabled`, `use_orchestrator`, `ux_v2_enabled`.
+
+**Desligadas (4), com o que falta para ligar:**
+| Flag | Código | Falta |
+|---|---|---|
+| `certificates_enabled` | pronto (emissão, verificação pública, export do titular) | **nenhum curso importado** (0 em `courses`); `CERTIFICATE_SECRET` no Worker; Política e Termos com certificados (página pública, consentimento, prazo); ordem em `docs/cursos-operacao.md` |
+| `lab_boletim_conta_enabled` | **pronto nesta sessão** (Worker + laboratório + Perfil) | citar na Política o desempenho do Laboratório na conta; ligar e conferir em 2 aparelhos |
+| `mfa_required` | pronto | decisão do dono (MFA obrigatório para cargos privilegiados) |
+| `nvidia_fallback` | pronto | confirmar os termos do nível gratuito da NVIDIA (risco I6) |
+
+**Citadas no código, sem linha no banco (ausente = desligada):**
+| Flag | Estado |
+|---|---|
+| `research_enabled` | código pronto (`researchService.js`, pesquisa externa da Guia); falta a migração que cria a linha e a decisão de ligar |
+| `rag_rerank_enabled` | código pronto (`rerankService.js`); falta linha no banco e calibração no staging |
+| `selection_open` | abre/fecha a inscrição nativa do processo seletivo; hoje a inscrição é pelo Google Forms; só com vagas e datas definidas |
+| `minors_enabled` | **a construir**: depende do controle de idade (LGPD-02) e de parecer jurídico; hoje bloqueia por padrão |
+
+## 5. Entrevista
 As perguntas que definem a próxima rodada foram enviadas no chat em 2026-12-01. As respostas devem ser registradas aqui.
