@@ -16,7 +16,8 @@ import { on, off, emit, EVENTS } from './core/bus.js';
 import { get as storeGet, set as storeSet, subscribe as storeSubscribe } from './core/store.js';
 import { LAYERS, SYSTEMS, MODES, DEFAULT_MODE } from './core/contracts.js';
 
-import { createRenderer, hasWebGL2 } from './engine/renderer.js';
+import { createRenderer, hasWebGL2, isSoftwareRenderer } from './engine/renderer.js';
+import { motivoListaSem3D, startListaSem3D } from './ui/lista-sem-3d.js';
 import { createCameraRig } from './engine/camera-rig.js';
 import { createControls, toNdc } from './engine/controls.js';
 import { createAssetLoader } from './engine/assets.js';
@@ -328,6 +329,17 @@ async function boot() {
   const bus = { on, off, emit, EVENTS };
   const storeApi = { get: storeGet, set: storeSet, subscribe: storeSubscribe };
 
+  // MOB-11: sem WebGL 2 ou com 3D por software, abre em lista (busca, navegador e fichas), sem tocar no WebGL.
+  const tabStorage = (() => { try { return window.sessionStorage; } catch (e) { return null; } })();
+  const motivoLista = motivoListaSem3D({
+    flag: ATLAS_FLAGS.listaSem3D, temWebGL2: hasWebGL2(), porSoftware: () => isSoftwareRenderer(), storage: tabStorage,
+  });
+  if (motivoLista) {
+    const contentStoreLista = await createContentStore();
+    startListaSem3D({ motivo: motivoLista, contentStore: contentStoreLista, bus, store: storeApi, tts: ATLAS_FLAGS.tts, storage: tabStorage });
+    emit('atlas:ready', { sem3d: motivoLista });
+    return;
+  }
   if (!hasWebGL2()) {
     throw new AtlasBootError(
       'Este aparelho ou navegador não tem WebGL 2, necessário para o 3D.',

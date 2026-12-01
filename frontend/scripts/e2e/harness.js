@@ -217,7 +217,9 @@ async function startApp(opts = {}) {
   // ou as chaves que quiserem (js/core/flags.js lê window.__atlasFlags).
   // O Service Worker (flag `offline`) fica desligado nos cenários: ele atenderia
   // os arquivos do atlas antes das rotas dos testes. Só atlas-offline o liga.
-  const atlasFlags = Object.assign({ offline: false, quizSetup: false }, opts.atlasFlags !== undefined ? opts.atlasFlags : { onboarding: false, hints: false });
+  // `listaSem3D` desligada: o Chromium dos testes desenha por software (SwiftShader) e cairia no modo lista (MOB-11);
+  // só atlas-sem-3d a liga.
+  const atlasFlags = Object.assign({ offline: false, quizSetup: false, listaSem3D: false }, opts.atlasFlags !== undefined ? opts.atlasFlags : { onboarding: false, hints: false });
   await context.addInitScript((flags) => { window.__atlasFlags = flags; }, atlasFlags);
   if (!opts.firstLogin) {
     // Onboarding visto antes do app carregar (o script só lê o storage ao entrar).
