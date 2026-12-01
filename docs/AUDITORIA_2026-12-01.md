@@ -45,8 +45,8 @@ Depois que esta correção entrar na `main`, o Dependabot precisa refazer o #263
 **Segunda rodada (01/12, decisões da entrevista):**
 6. Migração 059 aplicada em produção (backup `backup-pre-059-2026-12-01`).
 7. CON-01: "Reportar erro" também na ficha do Bulário e na devolutiva do Lâminas (capturas aprovadas).
-8. Bulário sem os avisos "Rascunho: revisar com farmacêutico" no texto público (decisão do dono). **Lâminas e Saúde ainda mostram o mesmo aviso**: aplicar a mesma decisão se o dono confirmar.
-9. MOB-11: Atlas em lista quando falta WebGL 2 ou o 3D é por software (flag `listaSem3D`, ligada); e2e `atlas-sem-3d` com axe; suíte do Atlas (634 verificações) verde. Capturas em `docs/qa/capturas-atlas-lista-2026-12-01/`, aguardando aprovação.
+8. Bulário sem os avisos "Rascunho: revisar com farmacêutico" no texto público (decisão do dono). Lâminas e Saúde: mesma decisão aplicada (o status interno dos dados segue "rascunho").
+9. MOB-11: Atlas em lista quando falta WebGL 2 ou o 3D é por software (flag `listaSem3D`, ligada); e2e `atlas-sem-3d` com axe; suíte do Atlas (634 verificações) verde. Capturas aprovadas pelo dono em 01/12.
 10. Minuta jurídica: `docs/juridico/MINUTA_CERTIFICADOS_E_LABORATORIO.md` (inclui o achado da seção 6 da Política desatualizada).
 
 **Ainda abertos (agente):** MOB-05 (imagens WebP/AVIF), MOB-06 (fontes e alvos do Laboratório), TEC-01 (vendorizar libs do jsDelivr), CON-01 (selo "ainda não revisada"), e2e `lab-experiencia` com contraste de `#molDensity` no tema claro (já falha na `main`, fora do CI), revisar #257–#261 (Actions com salto de versão maior), versão do cache (`sw.js`) depois da mescla.
