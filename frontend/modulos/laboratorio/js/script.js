@@ -6,9 +6,7 @@
 (function() {
   'use strict';
 
-  // =========================================================================
   // 1. SISTEMA DE TELEMETRIA E DIAGNÓSTICO
-  // =========================================================================
   const relatorioErros = [];
   window.addEventListener('error', function(e) {
     relatorioErros.push(`[ERRO] ${e.message} (Linha: ${e.lineno})`);
@@ -21,9 +19,7 @@
     }
   });
 
-  // =========================================================================
   // 2. SISTEMA DE ÁUDIO SINTÉTICO (Web Audio API)
-  // =========================================================================
   let audioCtx = null;
   function initAudio() {
     if (!audioCtx) {
@@ -72,9 +68,7 @@
     }
   }
 
-  // =========================================================================
   // 3. TABELAS FÍSICO-QUÍMICAS E GATEWAYS
-  // =========================================================================
   // Registro de formulações: agora pela ponte da plataforma
   // (window.LaiftApi → apiLearnRecordLabFormulation), não mais pelo Apps Script.
   const h = LaiftDom.h;
@@ -135,15 +129,11 @@
 
   const PRECIP_TABLE = LQ.PRECIP_TABLE;
 
-  // =========================================================================
   // 4. MOTOR DE BANCO DE DADOS LOCAL (IndexedDB)
-  // =========================================================================
   // Cache local em IndexedDB: js/lab-cache-local.js (extraído na O3, mesmo comportamento).
   const DB_CACHE = window.LabCacheLocal.criarCacheLocal(window.indexedDB || null);
 
-  // =========================================================================
   // 5. ESTADO GLOBAL DO LABORATÓRIO
-  // =========================================================================
   const sys = {
     maxVol: 250,
     vol: 0,
@@ -262,9 +252,7 @@
     return vendorCarga[nome];
   }
 
-  // =========================================================================
   // 6. VISUALIZADOR 2D HÍBRIDO & 3D (BLINDADO CONTRA ERRO NO 3DMOL)
-  // =========================================================================
   function initSmilesDrawer() {
     try {
       if (typeof SmilesDrawer !== 'undefined' && !smilesDrawerInstance) {
@@ -653,9 +641,7 @@
 
   window.atualizarInspecaoMolecular = atualizarInspecaoMolecular;
 
-  // =========================================================================
   // 7. DOSSIÊ TÉCNICO MULTIBASES (PUBCHEM / CHEBI / WIKIDATA)
-  // =========================================================================
   window.abrirDossieCompostoAtual = async function() {
     const btn = document.getElementById('btnDossieLab');
     const nome = (btn ? btn.getAttribute('data-composto') : null) || compostoAtualParaDossie;
@@ -759,9 +745,7 @@
     }
   }
 
-  // =========================================================================
   // 8. VERIFICAÇÃO UNIFICADA DE SÍNTESE E REAÇÕES
-  // =========================================================================
   // Andamento por reação (reagente limitante, tempo simulado e faixa de temperatura: ver lab-quimica.js).
   const sinteseEstado = new Map();
   const sinteseAviso = new Map();
@@ -830,9 +814,7 @@
     return mudou;
   }
 
-  // =========================================================================
   // 9. CHAT DO PRECEPTOR COM IA
-  // =========================================================================
   window.toggleLabChat = function() {
     const drawer = document.getElementById('labChatDrawer');
     if (drawer) {
@@ -948,9 +930,7 @@
     }
   }
 
-  // =========================================================================
   // 10. SISTEMA DE MISSÕES E ROTEIROS PRÁTICOS
-  // =========================================================================
   // Missões e progresso: js/lab-missoes.js (extraído na O3, mesmo comportamento).
   const missoes = window.LabMissoes.MISSOES;
   const leituraMissao = () => window.LabMissoes.leituraDaBancada(sys, calcularpH, reacoesCatalogadas);
@@ -1005,9 +985,7 @@
     }
   }
 
-  // =========================================================================
   // 11. SEGURANÇA, RESET E CONTROLE DE VIDRARIA
-  // =========================================================================
   function dispararAlerta(titulo, msg) {
     if (window.pararAdicao) window.pararAdicao();
     window.setModoTermico('ambiente');
@@ -1132,9 +1110,7 @@
     log(`Vidraria em uso: ${v.replace(/_/g,' ')} (${sys.maxVol} mL)`, 'log-info');
   }
 
-  // =========================================================================
   // 12. ANIMAÇÃO DE ADIÇÃO E DESPEJO
-  // =========================================================================
   function animarDespejo(modo) {
     const zone = document.getElementById('glasswareZone');
     if (!zone) return;
@@ -1213,9 +1189,7 @@
     pararAnimacaoJato();
   }
 
-  // =========================================================================
   // 13. CINÉTICA REACIONAL, EQUILÍBRIO E FENÔMENOS DE BANCADA
-  // =========================================================================
   function processarCarga(reag, qtdAdd) {
     if (qtdAdd <= 0 || sys.shattered) return;
     reagentesAdicionados.add(reag);
@@ -1343,9 +1317,7 @@
     }
   }
 
-  // =========================================================================
   // 14. pH, RENDERIZAÇÃO DA BANCADA E HUD ANALÍTICO
-  // =========================================================================
   function calcularpH() {
     return LQ.calcularPH(sys.especies, sys.vol);
   }
@@ -1500,9 +1472,7 @@
     log('Curva de titulação/pH resetada.');
   }
 
-  // =========================================================================
   // 15. LOOP TÉRMICO E CONTROLES FÍSICOS
-  // =========================================================================
   window.setVelocidade = function(v) {
     velocidadeTempo = v;
     document.querySelectorAll('.btn-time').forEach(b => b.classList.remove('active-btn'));
@@ -1609,9 +1579,7 @@
     guiaAtualizar();
   }
 
-  // =========================================================================
   // 16. CATÁLOGO DE REAGENTES DINÂMICO
-  // =========================================================================
   function construirCatalogo() {
     const grupos = [
       ['💊 Precursores & Síntese Farmacêutica', [
@@ -1728,9 +1696,7 @@
     }
   }
 
-  // =========================================================================
   // 17. CONTROLES DE INTERFACE, MODAIS E EXPORTAÇÃO GLOBAL
-  // =========================================================================
   // Unidade da quantidade conforme o reagente selecionado (g, mL).
   function atualizarUnidadeQuantidade() {
     const el = document.getElementById('qtdUnidade');
@@ -1822,9 +1788,7 @@
   window.consultarDadosPubChem = consultarDadosPubChem;
   window.catalogarFormulacaoNoBanco = catalogarFormulacaoNoBanco;
 
-  // =========================================================================
   // 18. INTEGRAÇÃO BIDIRECIONAL COM O ESTÚDIO 3D (BROADCASTCHANNEL, IFRAME & LOCALSTORAGE)
-  // =========================================================================
 
   window.abrirStudio = function() {
     const modal = document.getElementById('studioIframeModal');
@@ -1918,9 +1882,7 @@
     }
   });
 
-  // =========================================================================
   // 19. LIGAÇÕES DE INTERFACE (sem handlers inline — preparo da CSP)
-  // =========================================================================
   window.fecharDossieLab = function() {
     const modal = document.getElementById('dossieLabModal');
     if (modal) modal.style.display = 'none';
@@ -1980,9 +1942,7 @@
     if (drawer && drawer.style.display === 'flex') drawer.style.display = 'none';
   });
 
-  // =========================================================================
   // 20. INICIALIZAÇÃO SEQUENCIAL
-  // =========================================================================
   construirCatalogo();
   atualizarUnidadeQuantidade();
   resetarLaboratorio();

@@ -146,3 +146,17 @@ test('segurança: só busca a rubrica fixa; sem innerHTML, eval, beacon, WebSock
 test('CSS do cartão: em fluxo normal, sem position fixed/absolute/sticky', () => {
   assert.doesNotMatch(ler('desempenho.css'), /position\s*:/);
 });
+
+test('puxarLabDaConta: mescla só com a flag ligada e nunca rejeita', async () => {
+  const mem = () => { const m = {}; return { getItem: (k) => (k in m ? m[k] : null), setItem: (k, v) => { m[k] = v; }, removeItem: (k) => { delete m[k]; } }; };
+  const linha = { competencia: 'pesagem', acertos: 3, erros: 0, dicas: 0, pulos: 0, fora_de_ordem: 0, sem_apoio: 1 };
+  const win = (res) => ({ LabBoletim: B, localStorage: mem(), App: { callLearningApi: () => res } });
+  const ligada = win(Promise.resolve({ success: true, enabled: true, competencias: [linha] }));
+  await D.puxarLabDaConta(ligada);
+  assert.equal(B.ler(ligada.localStorage).c.pesagem.acertos, 3);
+  const desligada = win(Promise.resolve({ success: true, enabled: false, competencias: [linha] }));
+  await D.puxarLabDaConta(desligada);
+  assert.deepEqual(B.ler(desligada.localStorage), B.vazio());
+  await D.puxarLabDaConta(win(Promise.reject(new Error('rede'))));
+  await D.puxarLabDaConta({ LabBoletim: B });
+});

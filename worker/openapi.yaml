@@ -161,6 +161,9 @@ paths:
                 - "$ref": "#/components/schemas/apiLearnGetMyAttendanceQr"
                 - "$ref": "#/components/schemas/apiLearnGetMyStats"
                 - "$ref": "#/components/schemas/apiLearnGetWeakTopics"
+                - "$ref": "#/components/schemas/apiLearnLabBoletimClear"
+                - "$ref": "#/components/schemas/apiLearnLabBoletimGet"
+                - "$ref": "#/components/schemas/apiLearnLabBoletimSync"
                 - "$ref": "#/components/schemas/apiLearnLabChem"
                 - "$ref": "#/components/schemas/apiLearnLabPreceptor"
                 - "$ref": "#/components/schemas/apiLearnLibraryGetArticle"
@@ -2339,6 +2342,52 @@ components:
             - description: "sessionToken"
           minItems: 0
           maxItems: 1
+    apiLearnLabBoletimClear:
+      type: "object"
+      required:
+        - "action"
+        - "args"
+      description: "Exige sessão (primeiro argumento: token)."
+      properties:
+        action:
+          const: "apiLearnLabBoletimClear"
+        args:
+          type: "array"
+          prefixItems:
+            - description: "sessionToken"
+          minItems: 0
+          maxItems: 1
+    apiLearnLabBoletimGet:
+      type: "object"
+      required:
+        - "action"
+        - "args"
+      description: "Exige sessão (primeiro argumento: token)."
+      properties:
+        action:
+          const: "apiLearnLabBoletimGet"
+        args:
+          type: "array"
+          prefixItems:
+            - description: "sessionToken"
+          minItems: 0
+          maxItems: 1
+    apiLearnLabBoletimSync:
+      type: "object"
+      required:
+        - "action"
+        - "args"
+      description: "Exige sessão (primeiro argumento: token)."
+      properties:
+        action:
+          const: "apiLearnLabBoletimSync"
+        args:
+          type: "array"
+          prefixItems:
+            - description: "sessionToken"
+            - description: "input"
+          minItems: 0
+          maxItems: 2
     apiLearnLabChem:
       type: "object"
       required:
