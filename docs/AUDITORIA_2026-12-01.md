@@ -49,7 +49,17 @@ Depois que esta correção entrar na `main`, o Dependabot precisa refazer o #263
 9. MOB-11: Atlas em lista quando falta WebGL 2 ou o 3D é por software (flag `listaSem3D`, ligada); e2e `atlas-sem-3d` com axe; suíte do Atlas (634 verificações) verde. Capturas aprovadas pelo dono em 01/12.
 10. Minuta jurídica: `docs/juridico/MINUTA_CERTIFICADOS_E_LABORATORIO.md` (inclui o achado da seção 6 da Política desatualizada).
 
-**Ainda abertos (agente):** MOB-05 (imagens WebP/AVIF), MOB-06 (fontes e alvos do Laboratório), TEC-01 (vendorizar libs do jsDelivr), CON-01 (selo "ainda não revisada"), e2e `lab-experiencia` com contraste de `#molDensity` no tema claro (já falha na `main`, fora do CI), revisar #257–#261 (Actions com salto de versão maior), versão do cache (`sw.js`) depois da mescla.
+O #265 foi mesclado em 01/12 (`97960c3`, com cache v57); site e API publicados com sucesso.
+
+**Terceira rodada (01/12, depois da mescla):**
+11. Contraste de `#molDensity` no tema claro corrigido (e2e `lab-experiencia` verde).
+12. MOB-05: a splash, a Liga e o blog usam `laift-marca-336.png` (44 KB, em paleta, gerada por `tools/pwa/generate-icons.mjs --so-marcas`) no lugar do PNG de 285 KB; cache do SW do blog v2; `Cache-Control` de 1 dia para `/icons/*` e a marca.
+13. Driver do Neon 1.2.1 no próprio ramo (substitui o #263: o comando `@dependabot rebase` desta sessão chega ao GitHub alterado pelo filtro de segurança e o bot o ignora). Fechar o #263 depois da mescla.
+14. MOB-06 conferido no navegador: **0** textos abaixo de 12 px e **0** alvos abaixo de 44 px no Laboratório (375 e 1280 px). Já estava resolvido.
+15. TEC-01: todas as bibliotecas saíram do CDN, menos o RDKit, que **fica no jsDelivr por decisão registrada** (`THIRD_PARTY_LICENSES.md`: o `.wasm` de 7,3 MB engordaria o histórico). A lacuna de SRI do `.wasm` tem um caminho sem esse custo (caminho 2 de `docs/LAB_ESTUDIO_WASM_SRI.md`: conferir o hash no cliente), a decidir.
+16. PRs de Actions #257–#261 revisados: compatíveis (o `github-script` 9 só quebra `require('@actions/github')`/`getOctokit` declarado, que os workflows não usam; `setup-python` 7 tirou `pip-install`, não usado; os demais só passam a Node 24). Prontos para mesclar.
+
+**Ainda abertos:** decisão do SRI do `.wasm` do RDKit; `onboarding` e `visual-qa` (e2e fora do CI) já falham na `main`.
 
 **Ramos para apagar** (o proxy da sessão não permite; o dono apaga): 12 com PR mesclado (`chore/cache-v49…v53`, `feat/blog-novembro-azul`, `feat/memoria-acordeao`, `feat/t2-jornada-memoria`, `fix/aprender-blocos`, `fix/cursos-e2e-estavel`, `fix/desktop-lateral-sobreposicao`, `fix/limpeza-visual`) e 2 sem commit fora da `main` (`claude/modulos-nativos`, `claude/modulos-treino`). **Também podem ser apagados (analisados em 01/12, nada a aproveitar):** `claude/upbeat-mccarthy-yv39ed` (adiciona e depois remove o portfólio, que foi para o `dpf-labs`), `fix/demo-sem-persistencia` (o mesmo conteúdo já está na `main`: `demo-storage.js`, seus testes e o e2e `demo`) e `fix/atlas-stage1-data-selection` (a `main` já sincroniza a seleção com o estado em `engine/selection.js`, linhas 102–118).
 
