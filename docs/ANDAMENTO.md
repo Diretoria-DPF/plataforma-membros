@@ -7,7 +7,7 @@
 - **O PR #263 (Neon 1.2.1) quebraria 6 consultas em produção**; corrigido com `worker/src/dbQuery.js` (`queryText`), compatível
   com as duas versões. Depois de mesclar, pedir `@dependabot rebase` no #263.
 - No mesmo PR (#265): desempenho do Laboratório na conta (flag `lab_boletim_conta_enabled`), quiz do Lâminas no desempenho
-  (**migração 059: aplicar antes de mesclar**), atalhos do app instalado (MOB-08) e e2e de tema estável.
+  (migração 059 **já aplicada** em produção em 01/12, com backup `backup-pre-059-2026-12-01`), atalhos do app instalado (MOB-08) e e2e de tema estável.
 
 ## Atualização de 2026-11-29: módulos nativos e Farmacoterapia (PW) na Clínica
 - **O que entrou:**
