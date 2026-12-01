@@ -157,7 +157,7 @@
     palco.appendChild(esquerda);
     palco.appendChild(direita);
     sec.appendChild(palco);
-    sec.appendChild(el('p', 'lm-mini', 'Rascunho: revisar com farmacêutico. ' + L.AVISO_LAMINAS));
+    sec.appendChild(el('p', 'lm-mini', L.AVISO_LAMINAS));
     return sec;
   }
 
@@ -244,7 +244,7 @@
     palco.appendChild(fig);
     palco.appendChild(perfil);
     [titulo, el('p', '', 'Toque numa organela no desenho, ou escolha na lista, para ver a estrutura, a função e a bioquímica e biofísica resumidas. Ligue e desligue as camadas para ver cada parte.'),
-      palco, camadasBox, el('h3', '', 'Organelas'), lista, el('p', 'lm-mini', 'Rascunho: revisar com farmacêutico.')].forEach(function (n) { sec.appendChild(n); });
+      palco, camadasBox, el('h3', '', 'Organelas'), lista].forEach(function (n) { sec.appendChild(n); });
     aplicar();
     return sec;
   }
@@ -261,7 +261,7 @@
       abas.appendChild(b);
     });
     M.substituir(app, [
-      M.cabecalho('Lâminas e célula', 'Treine a leitura de lâminas de tecidos e explore uma célula com suas organelas. Todos os desenhos são esquemas feitos para este ambiente.', 'Rascunho educativo — esquemas desenhados, sem imagens de terceiros'),
+      M.cabecalho('Lâminas e célula', 'Treine a leitura de lâminas de tecidos e explore uma célula com suas organelas. Todos os desenhos são esquemas feitos para este ambiente.', 'Conteúdo educativo — esquemas desenhados, sem imagens de terceiros'),
       abas,
       estado.aba === 'quiz' ? quiz() : celula(),
     ]);
