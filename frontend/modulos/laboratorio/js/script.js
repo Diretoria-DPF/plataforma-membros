@@ -1089,29 +1089,30 @@
     if (!sel || !vessel) return;
 
     const v = sel.value;
+    // Proporção da vidraria (--kw/--kh) sobre o tamanho-base da tela (lab-leiaute.css)
     vessel.className = 'glass-vessel';
     sys.isClosed = false;
 
     if (v === 'tubo_20') {
       sys.maxVol = 20;
       vessel.classList.add('vessel-beaker');
-      vessel.style.width = '55px';
-      vessel.style.height = '180px';
+      vessel.style.setProperty('--kw', '0.29');
+      vessel.style.setProperty('--kh', '0.78');
     } else if (v === 'becker_250') {
       sys.maxVol = 250;
       vessel.classList.add('vessel-beaker');
-      vessel.style.width = '190px';
-      vessel.style.height = '230px';
+      vessel.style.setProperty('--kw', '1');
+      vessel.style.setProperty('--kh', '1');
     } else if (v === 'becker_1000') {
       sys.maxVol = 1000;
       vessel.classList.add('vessel-beaker');
-      vessel.style.width = '230px';
-      vessel.style.height = '260px';
+      vessel.style.setProperty('--kw', '1.21');
+      vessel.style.setProperty('--kh', '1.13');
     } else if (v === 'erlen_250') {
       sys.maxVol = 250;
       vessel.classList.add('vessel-flask');
-      vessel.style.width = '190px';
-      vessel.style.height = '230px';
+      vessel.style.setProperty('--kw', '1');
+      vessel.style.setProperty('--kh', '1');
       sys.isClosed = true;
     }
 

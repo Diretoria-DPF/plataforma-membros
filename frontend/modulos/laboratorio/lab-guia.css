@@ -258,6 +258,7 @@ html[data-theme="light"] .lmt-fora { color: #991b1b; }
 .lab-atalho { display: inline-flex; align-items: center; min-height: 44px; padding: 0 14px; border: 1px solid #546e7a; border-radius: 6px; color: #b0bec5; font-size: 0.85rem; text-decoration: none; }
 .lab-atalho:hover, .lab-atalho:focus-visible { background: #546e7a; color: #fff; }
 html[data-theme="light"] .lab-atalho { color: var(--laift-text); border-color: var(--laift-border-strong); }
+html[data-theme="light"] .lab-atalho:hover, html[data-theme="light"] .lab-atalho:focus-visible { color: #fff; }
 
 /* ---------- Janela baixa em retrato (altura útil abaixo de 540 px): a janela rola em vez de espremer a bancada ----------
    Com a faixa e o cabeçalho, a grade ficava com ~10 px. Agora a grade tem altura própria e a barra inferior
