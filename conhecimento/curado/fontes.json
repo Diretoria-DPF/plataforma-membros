@@ -1,0 +1,20 @@
+{
+  "obras": {
+    "bf2015": { "tipo": "livro", "ref": "BARREIRO, E. J.; FRAGA, C. A. M. Química medicinal: as bases moleculares da ação dos fármacos. 3. ed. Porto Alegre: Artmed, 2015. ISBN 978-85-8271-118-7", "acervo": "Google Drive (PDF)", "uso": "conceitos e capítulos citados pelo sumário; o texto da base é próprio" },
+    "lee": { "tipo": "livro", "ref": "LEE, J. D. Concise Inorganic Chemistry (edição em inglês do acervo; conferir a edição no exemplar)", "acervo": "Google Drive (PDF)", "uso": "química descritiva dos elementos e comportamento ao misturar" },
+    "solomons": { "tipo": "livro", "ref": "SOLOMONS, T. W. G.; FRYHLE, C. B. Química orgânica (edição do acervo; conferir no exemplar)", "acervo": "Google Drive (PDF digitalizado, sem texto pesquisável)", "uso": "grupos funcionais, acidez e basicidade (faixas de pKa)" },
+    "goodman": { "tipo": "livro", "ref": "BRUNTON, L. L. et al. (ed.). Goodman & Gilman: as bases farmacológicas da terapêutica (edição do acervo; conferir no exemplar)", "acervo": "Google Drive (PDF)", "uso": "uso clínico dos fármacos" }
+  },
+  "bases": {
+    "wikidata": { "ref": "Wikidata (Wikimedia), consulta SPARQL em query.wikidata.org", "licenca": "CC0 1.0", "uso": "propriedades dos elementos" },
+    "chebi": { "ref": "ChEBI (EMBL-EBI), pelo OLS4", "licenca": "CC BY 4.0", "uso": "identidade das espécies (InChIKey)" },
+    "lab": { "ref": "Bancos do Laboratório LAIFT (frontend/modulos/laboratorio)", "licenca": "proprietária LAIFT", "uso": "espécies, rotas, sínteses, processos de farmacotécnica e ensaios" }
+  },
+  "criterios": [
+    "1. Livro do acervo citado com capítulo e página vale como fonte principal (pedido do dono: priorizar os livros).",
+    "2. Base de referência aberta (Wikidata, ChEBI, PubChem) confere números e identidades.",
+    "3. Patente concedida que descreve o processo conta como evidência de que o processo funciona.",
+    "4. Quando duas fontes divergem, fica o valor mais próximo da fonte primária e a divergência é registrada.",
+    "5. Campo 'conferir' = true marca o que ainda precisa ser lido no exemplar físico ou na fonte primária."
+  ]
+}

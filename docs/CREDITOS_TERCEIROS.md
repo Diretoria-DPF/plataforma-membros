@@ -56,6 +56,8 @@ CC BY-SA exige crédito **e** que obras derivadas desses modelos mantenham a mes
 | Uberon | anatomia (tecidos e órgãos) | a confirmar | a confirmar |
 | UniProt | proteínas | CC BY 4.0 | a confirmar |
 | Tabelas ASCT+B do Human Reference Atlas | órgão → estrutura → tipo celular | CC BY 4.0 (a confirmar para as tabelas) | a confirmar |
+| Wikidata (propriedades dos 118 elementos) | base de conhecimento interna (`conhecimento/`), não exibida | CC0 1.0 | a confirmar (CC0 não exige crédito; citar por boa prática) |
+| SureChEMBL (EMBL-EBI) | busca de patentes como critério de veracidade (interno) | CC BY-SA 3.0 (a confirmar) | a confirmar |
 
 ## 5. Onde os créditos devem aparecer
 1. **Página pública "Créditos e licenças"** (a criar), gerada a partir de um registro único em código, com todas as

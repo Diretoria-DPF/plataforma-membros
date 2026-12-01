@@ -1,0 +1,1299 @@
+{
+ "versao": 1,
+ "nota": "Texto próprio da LAIFT; as fontes indicam onde conferir. 'conferir': true até a leitura no exemplar e a revisão do farmacêutico.",
+ "grupos": [
+  {
+   "id": "anidrido",
+   "carater": "neutro",
+   "pKa": null,
+   "pKaSobre": null,
+   "ligacaoH": {
+    "doador": false,
+    "aceptor": true
+   },
+   "interacoes": [
+    "dipolo-dipolo"
+   ],
+   "metabolismo": [
+    "Hidrólise"
+   ],
+   "reatividade": "Acilante forte: reage com água (dá dois ácidos), álcoois (dá éster) e aminas (dá amida).",
+   "papel": "Reagente de síntese, não costuma ficar no fármaco final. Ex.: anidrido acético acetila o ácido salicílico na síntese do AAS.",
+   "alerta": "Reage com proteínas e com a umidade; corrosivo.",
+   "exemplos": [
+    "anidrido acético"
+   ],
+   "fontes": [
+    "bf2015 cap. 1, Interações no reconhecimento molecular, p. 4-15",
+    "bf2015 cap. 2, Hidrólise, p. 71"
+   ],
+   "conferir": true
+  },
+  {
+   "id": "haleto_acila",
+   "carater": "neutro",
+   "pKa": null,
+   "pKaSobre": null,
+   "ligacaoH": {
+    "doador": false,
+    "aceptor": true
+   },
+   "interacoes": [
+    "dipolo-dipolo"
+   ],
+   "metabolismo": [
+    "Hidrólise"
+   ],
+   "reatividade": "Acilante mais reativo que o anidrido; hidrolisa rápido em água liberando HX.",
+   "papel": "Intermediário de síntese de ésteres e amidas.",
+   "alerta": "Corrosivo; libera ácido halogenídrico.",
+   "exemplos": [
+    "cloreto de acetila"
+   ],
+   "fontes": [
+    "bf2015 cap. 1, Interações no reconhecimento molecular, p. 4-15",
+    "bf2015 cap. 2, Hidrólise, p. 71"
+   ],
+   "conferir": true
+  },
+  {
+   "id": "acido_sulfonico",
+   "carater": "acido",
+   "pKa": [
+    -3,
+    1
+   ],
+   "pKaSobre": "do próprio grupo",
+   "ligacaoH": {
+    "doador": true,
+    "aceptor": true
+   },
+   "interacoes": [
+    "iônica (como sulfonato)",
+    "ligação-H"
+   ],
+   "metabolismo": [],
+   "reatividade": "Ácido forte: em água fica quase todo ionizado.",
+   "papel": "Forma sais de fármacos básicos (ex.: mesilato, besilato) para melhorar a solubilidade.",
+   "alerta": null,
+   "exemplos": [
+    "ácido metanossulfônico"
+   ],
+   "fontes": [
+    "bf2015 cap. 1, Interações no reconhecimento molecular, p. 4-15",
+    "bf2015 cap. 1, pKa, p. 32",
+    "solomons (acidez e basicidade; conferir capítulo e página no exemplar)"
+   ],
+   "conferir": true
+  },
+  {
+   "id": "sulfonamida",
+   "carater": "acido",
+   "pKa": [
+    5,
+    11
+   ],
+   "pKaSobre": "do N-H (as sulfas com N-heteroarila ficam na parte baixa da faixa)",
+   "ligacaoH": {
+    "doador": true,
+    "aceptor": true
+   },
+   "interacoes": [
+    "ligação-H",
+    "iônica (quando ionizada)"
+   ],
+   "metabolismo": [
+    "Acetilação"
+   ],
+   "reatividade": "N-H fracamente ácido; estável à hidrólise.",
+   "papel": "Farmacóforo das sulfas antibacterianas e de diuréticos; boa doadora e aceptora de ligação-H.",
+   "alerta": "Alergia a sulfas (hipersensibilidade) em parte dos pacientes.",
+   "exemplos": [
+    "sulfametoxazol",
+    "hidroclorotiazida"
+   ],
+   "fontes": [
+    "bf2015 cap. 1, Interações no reconhecimento molecular, p. 4-15",
+    "bf2015 cap. 1, pKa, p. 32",
+    "bf2015 cap. 2, Acetilação, p. 81",
+    "solomons (acidez e basicidade; conferir capítulo e página no exemplar)"
+   ],
+   "conferir": true
+  },
+  {
+   "id": "ester_fosfato",
+   "carater": "acido",
+   "pKa": [
+    1,
+    7
+   ],
+   "pKaSobre": "dos O-H do fosfato (1ª e 2ª ionização)",
+   "ligacaoH": {
+    "doador": true,
+    "aceptor": true
+   },
+   "interacoes": [
+    "iônica",
+    "ligação-H"
+   ],
+   "metabolismo": [
+    "Hidrólise"
+   ],
+   "reatividade": "Ionizado no pH do sangue; fosfatases cortam a ligação P-O.",
+   "papel": "Usado em pró-fármacos para dar solubilidade em água (o fosfato é removido no organismo); presente no DNA, ATP e fosfolipídios.",
+   "alerta": null,
+   "exemplos": [
+    "fosfato de dexametasona",
+    "ATP"
+   ],
+   "fontes": [
+    "bf2015 cap. 1, Interações no reconhecimento molecular, p. 4-15",
+    "bf2015 cap. 1, pKa, p. 32",
+    "bf2015 cap. 2, Hidrólise, p. 71",
+    "solomons (acidez e basicidade; conferir capítulo e página no exemplar)"
+   ],
+   "conferir": true
+  },
+  {
+   "id": "carboxilato",
+   "carater": "ionico",
+   "pKa": [
+    3,
+    5
+   ],
+   "pKaSobre": "do ácido conjugado (RCOOH)",
+   "ligacaoH": {
+    "doador": false,
+    "aceptor": true
+   },
+   "interacoes": [
+    "iônica",
+    "ligação-H"
+   ],
+   "metabolismo": [
+    "Glicuronidação"
+   ],
+   "reatividade": "Forma ionizada do ácido carboxílico; muito solúvel em água.",
+   "papel": "Sal do fármaco ácido (ex.: diclofenaco sódico): dissolve mais rápido.",
+   "alerta": null,
+   "exemplos": [
+    "acetato de sódio",
+    "diclofenaco sódico"
+   ],
+   "fontes": [
+    "bf2015 cap. 1, Interações no reconhecimento molecular, p. 4-15",
+    "bf2015 cap. 1, pKa, p. 32",
+    "bf2015 cap. 2, Glicuronidação, p. 78",
+    "solomons (acidez e basicidade; conferir capítulo e página no exemplar)"
+   ],
+   "conferir": true
+  },
+  {
+   "id": "acido_carboxilico",
+   "carater": "acido",
+   "pKa": [
+    3,
+    5
+   ],
+   "pKaSobre": "do O-H",
+   "ligacaoH": {
+    "doador": true,
+    "aceptor": true
+   },
+   "interacoes": [
+    "iônica (como carboxilato)",
+    "ligação-H"
+   ],
+   "metabolismo": [
+    "Glicuronidação",
+    "Conjugação com glicina"
+   ],
+   "reatividade": "Ácido fraco: no pH do plasma (~7,4) fica quase todo ionizado; no estômago (pH ~1) quase todo neutro.",
+   "papel": "Frequente em anti-inflamatórios (AINEs); interage com resíduos de arginina e lisina do alvo; aumenta a solubilidade e reduz a passagem por membranas.",
+   "alerta": "Acil-glicuronídeos reativos em alguns fármacos.",
+   "exemplos": [
+    "ácido acetilsalicílico",
+    "ibuprofeno"
+   ],
+   "fontes": [
+    "bf2015 cap. 1, Interações no reconhecimento molecular, p. 4-15",
+    "bf2015 cap. 1, pKa, p. 32",
+    "bf2015 cap. 2, Glicuronidação, p. 78",
+    "bf2015 cap. 2, Conjugação com glicina, p. 80",
+    "solomons (acidez e basicidade; conferir capítulo e página no exemplar)"
+   ],
+   "conferir": true
+  },
+  {
+   "id": "ester",
+   "carater": "neutro",
+   "pKa": null,
+   "pKaSobre": null,
+   "ligacaoH": {
+    "doador": false,
+    "aceptor": true
+   },
+   "interacoes": [
+    "ligação-H (aceptor)",
+    "dipolo-dipolo"
+   ],
+   "metabolismo": [
+    "Hidrólise"
+   ],
+   "reatividade": "Hidrolisa (esterases no organismo; ácido ou base no laboratório) e dá ácido + álcool.",
+   "papel": "Muito usado em pró-fármacos para aumentar a lipofilicidade e a absorção; o éster é cortado por esterases.",
+   "alerta": null,
+   "exemplos": [
+    "ácido acetilsalicílico",
+    "enalapril"
+   ],
+   "fontes": [
+    "bf2015 cap. 1, Interações no reconhecimento molecular, p. 4-15",
+    "bf2015 cap. 2, Hidrólise, p. 71",
+    "bf2015 cap. 8, Bioisósteros de ésteres e amidas, p. 357"
+   ],
+   "conferir": true
+  },
+  {
+   "id": "lactona",
+   "carater": "neutro",
+   "pKa": null,
+   "pKaSobre": null,
+   "ligacaoH": {
+    "doador": false,
+    "aceptor": true
+   },
+   "interacoes": [
+    "ligação-H (aceptor)"
+   ],
+   "metabolismo": [
+    "Hidrólise"
+   ],
+   "reatividade": "Éster dentro de anel; anéis de 3-4 átomos são tensos e muito reativos.",
+   "papel": "Presente em produtos naturais (ex.: estatinas na forma lactona, que abre no organismo).",
+   "alerta": null,
+   "exemplos": [
+    "lovastatina"
+   ],
+   "fontes": [
+    "bf2015 cap. 1, Interações no reconhecimento molecular, p. 4-15",
+    "bf2015 cap. 2, Hidrólise, p. 71"
+   ],
+   "conferir": true
+  },
+  {
+   "id": "ureia",
+   "carater": "neutro",
+   "pKa": [
+    0,
+    1
+   ],
+   "pKaSobre": "do ácido conjugado (base muito fraca)",
+   "ligacaoH": {
+    "doador": true,
+    "aceptor": true
+   },
+   "interacoes": [
+    "ligação-H (doador e aceptor)"
+   ],
+   "metabolismo": [
+    "Hidrólise"
+   ],
+   "reatividade": "Muito estável; duas N-H doadoras e uma C=O aceptora.",
+   "papel": "Faz várias ligações-H com o alvo (ex.: inibidores de quinases tipo sorafenibe).",
+   "alerta": null,
+   "exemplos": [
+    "ureia",
+    "sorafenibe"
+   ],
+   "fontes": [
+    "bf2015 cap. 1, Interações no reconhecimento molecular, p. 4-15",
+    "bf2015 cap. 1, pKa, p. 32",
+    "bf2015 cap. 2, Hidrólise, p. 71",
+    "solomons (acidez e basicidade; conferir capítulo e página no exemplar)"
+   ],
+   "conferir": true
+  },
+  {
+   "id": "carbamato",
+   "carater": "neutro",
+   "pKa": null,
+   "pKaSobre": null,
+   "ligacaoH": {
+    "doador": true,
+    "aceptor": true
+   },
+   "interacoes": [
+    "ligação-H"
+   ],
+   "metabolismo": [
+    "Hidrólise"
+   ],
+   "reatividade": "Mais estável que o éster e menos que a amida.",
+   "papel": "Inibidores de colinesterase carbamoilam a enzima (ex.: neostigmina); usado em pró-fármacos.",
+   "alerta": null,
+   "exemplos": [
+    "neostigmina",
+    "rivastigmina"
+   ],
+   "fontes": [
+    "bf2015 cap. 1, Interações no reconhecimento molecular, p. 4-15",
+    "bf2015 cap. 2, Hidrólise, p. 71"
+   ],
+   "conferir": true
+  },
+  {
+   "id": "lactama_aromatica",
+   "carater": "neutro",
+   "pKa": null,
+   "pKaSobre": null,
+   "ligacaoH": {
+    "doador": true,
+    "aceptor": true
+   },
+   "interacoes": [
+    "ligação-H",
+    "empilhamento pi"
+   ],
+   "metabolismo": [],
+   "reatividade": "Amida em anel aromático (ex.: piridona, uracila).",
+   "papel": "Comum em bases do DNA/RNA e em fármacos heterocíclicos.",
+   "alerta": null,
+   "exemplos": [
+    "uracila"
+   ],
+   "fontes": [
+    "bf2015 cap. 1, Interações no reconhecimento molecular, p. 4-15"
+   ],
+   "conferir": true
+  },
+  {
+   "id": "imida",
+   "carater": "acido",
+   "pKa": [
+    8,
+    10
+   ],
+   "pKaSobre": "do N-H entre as duas carbonilas",
+   "ligacaoH": {
+    "doador": true,
+    "aceptor": true
+   },
+   "interacoes": [
+    "ligação-H"
+   ],
+   "metabolismo": [
+    "Hidrólise"
+   ],
+   "reatividade": "N-H mais ácido que o da amida por estar entre duas C=O.",
+   "papel": "Presente em anticonvulsivantes (ex.: fenitoína, etossuximida) e na talidomida.",
+   "alerta": "Talidomida: teratogênica.",
+   "exemplos": [
+    "fenitoína",
+    "talidomida"
+   ],
+   "fontes": [
+    "bf2015 cap. 1, Interações no reconhecimento molecular, p. 4-15",
+    "bf2015 cap. 1, pKa, p. 32",
+    "bf2015 cap. 2, Hidrólise, p. 71",
+    "solomons (acidez e basicidade; conferir capítulo e página no exemplar)"
+   ],
+   "conferir": true
+  },
+  {
+   "id": "amida",
+   "carater": "neutro",
+   "pKa": [
+    -1,
+    0
+   ],
+   "pKaSobre": "do ácido conjugado (praticamente não básica)",
+   "ligacaoH": {
+    "doador": true,
+    "aceptor": true
+   },
+   "interacoes": [
+    "ligação-H (doador e aceptor)"
+   ],
+   "metabolismo": [
+    "Hidrólise"
+   ],
+   "reatividade": "Muito estável à hidrólise (bem mais que o éster); ligação C-N com caráter de dupla.",
+   "papel": "É a ligação peptídica das proteínas; nos fármacos dá estabilidade e ligações-H com o alvo. Bioisóstero frequente de éster.",
+   "alerta": null,
+   "exemplos": [
+    "paracetamol",
+    "lidocaína"
+   ],
+   "fontes": [
+    "bf2015 cap. 1, Interações no reconhecimento molecular, p. 4-15",
+    "bf2015 cap. 1, pKa, p. 32",
+    "bf2015 cap. 2, Hidrólise, p. 71",
+    "bf2015 cap. 8, Bioisósteros de ésteres e amidas, p. 357",
+    "solomons (acidez e basicidade; conferir capítulo e página no exemplar)"
+   ],
+   "conferir": true
+  },
+  {
+   "id": "aldeido",
+   "carater": "neutro",
+   "pKa": null,
+   "pKaSobre": null,
+   "ligacaoH": {
+    "doador": false,
+    "aceptor": true
+   },
+   "interacoes": [
+    "dipolo-dipolo",
+    "ligação-H (aceptor)"
+   ],
+   "metabolismo": [
+    "Redução"
+   ],
+   "reatividade": "Oxida fácil a ácido carboxílico e reduz a álcool; reage com aminas (imina).",
+   "papel": "Raro em fármacos finais (reativo); comum como intermediário e em aromas.",
+   "alerta": "Reage com proteínas; alguns são irritantes.",
+   "exemplos": [
+    "benzaldeído",
+    "vanilina"
+   ],
+   "fontes": [
+    "bf2015 cap. 1, Interações no reconhecimento molecular, p. 4-15",
+    "bf2015 cap. 2, Redução, p. 66"
+   ],
+   "conferir": true
+  },
+  {
+   "id": "formaldeido",
+   "carater": "neutro",
+   "pKa": null,
+   "pKaSobre": null,
+   "ligacaoH": {
+    "doador": false,
+    "aceptor": true
+   },
+   "interacoes": [
+    "dipolo-dipolo"
+   ],
+   "metabolismo": [],
+   "reatividade": "O aldeído mais simples e mais reativo; polimeriza e reage com aminas.",
+   "papel": "Desinfetante e fixador (formol); não é usado como fármaco.",
+   "alerta": "Tóxico e carcinogênico.",
+   "exemplos": [
+    "formaldeído"
+   ],
+   "fontes": [
+    "bf2015 cap. 1, Interações no reconhecimento molecular, p. 4-15"
+   ],
+   "conferir": true
+  },
+  {
+   "id": "cetona",
+   "carater": "neutro",
+   "pKa": null,
+   "pKaSobre": null,
+   "ligacaoH": {
+    "doador": false,
+    "aceptor": true
+   },
+   "interacoes": [
+    "ligação-H (aceptor)",
+    "dipolo-dipolo"
+   ],
+   "metabolismo": [
+    "Redução"
+   ],
+   "reatividade": "Menos reativa que o aldeído; reduzida a álcool secundário no organismo.",
+   "papel": "Comum em esteroides (ex.: progesterona) e em muitos fármacos.",
+   "alerta": null,
+   "exemplos": [
+    "acetona",
+    "progesterona"
+   ],
+   "fontes": [
+    "bf2015 cap. 1, Interações no reconhecimento molecular, p. 4-15",
+    "bf2015 cap. 2, Redução, p. 66"
+   ],
+   "conferir": true
+  },
+  {
+   "id": "nitrila",
+   "carater": "neutro",
+   "pKa": null,
+   "pKaSobre": null,
+   "ligacaoH": {
+    "doador": false,
+    "aceptor": true
+   },
+   "interacoes": [
+    "ligação-H (aceptor)",
+    "dipolo-dipolo"
+   ],
+   "metabolismo": [],
+   "reatividade": "Estável no organismo; hidrolisa a amida e ácido em condições fortes.",
+   "papel": "Aceptor de ligação-H pequeno; usado para ajustar polaridade e bloquear metabolismo (ex.: vildagliptina, citalopram).",
+   "alerta": null,
+   "exemplos": [
+    "citalopram"
+   ],
+   "fontes": [
+    "bf2015 cap. 1, Interações no reconhecimento molecular, p. 4-15"
+   ],
+   "conferir": true
+  },
+  {
+   "id": "nitro",
+   "carater": "neutro",
+   "pKa": null,
+   "pKaSobre": null,
+   "ligacaoH": {
+    "doador": false,
+    "aceptor": true
+   },
+   "interacoes": [
+    "dipolo-dipolo"
+   ],
+   "metabolismo": [
+    "Redução"
+   ],
+   "reatividade": "Forte retirador de elétrons; reduzido no organismo a amina, passando por intermediários reativos.",
+   "papel": "Antimicrobianos ativados por redução (ex.: metronidazol, nitrofurantoína).",
+   "alerta": "Grupo toxicofórico: intermediários da redução podem ser mutagênicos.",
+   "exemplos": [
+    "metronidazol"
+   ],
+   "fontes": [
+    "bf2015 cap. 1, Interações no reconhecimento molecular, p. 4-15",
+    "bf2015 cap. 2, Redução, p. 66",
+    "bf2015 cap. 4, Grupamento toxicofórico, p. 223"
+   ],
+   "conferir": true
+  },
+  {
+   "id": "azo",
+   "carater": "neutro",
+   "pKa": null,
+   "pKaSobre": null,
+   "ligacaoH": {
+    "doador": false,
+    "aceptor": true
+   },
+   "interacoes": [
+    "empilhamento pi"
+   ],
+   "metabolismo": [
+    "Redução"
+   ],
+   "reatividade": "Ligação N=N conjugada (cor); bactérias do intestino reduzem a duas aminas.",
+   "papel": "Pró-fármaco ativado no cólon (ex.: sulfassalazina); corantes.",
+   "alerta": "Algumas aminas liberadas são tóxicas.",
+   "exemplos": [
+    "sulfassalazina"
+   ],
+   "fontes": [
+    "bf2015 cap. 1, Interações no reconhecimento molecular, p. 4-15",
+    "bf2015 cap. 2, Redução, p. 66"
+   ],
+   "conferir": true
+  },
+  {
+   "id": "guanidina",
+   "carater": "base",
+   "pKa": [
+    12,
+    13.6
+   ],
+   "pKaSobre": "do ácido conjugado (guanidínio)",
+   "ligacaoH": {
+    "doador": true,
+    "aceptor": true
+   },
+   "interacoes": [
+    "iônica",
+    "ligação-H"
+   ],
+   "metabolismo": [],
+   "reatividade": "Base muito forte: fica protonada em praticamente todo o organismo.",
+   "papel": "Imita a arginina; forma ponte salina com carboxilatos do alvo (ex.: metformina).",
+   "alerta": null,
+   "exemplos": [
+    "metformina",
+    "arginina"
+   ],
+   "fontes": [
+    "bf2015 cap. 1, Interações no reconhecimento molecular, p. 4-15",
+    "bf2015 cap. 1, pKa, p. 32",
+    "solomons (acidez e basicidade; conferir capítulo e página no exemplar)"
+   ],
+   "conferir": true
+  },
+  {
+   "id": "imina",
+   "carater": "base",
+   "pKa": [
+    5,
+    9
+   ],
+   "pKaSobre": "do ácido conjugado",
+   "ligacaoH": {
+    "doador": false,
+    "aceptor": true
+   },
+   "interacoes": [
+    "ligação-H (aceptor)"
+   ],
+   "metabolismo": [
+    "Hidrólise"
+   ],
+   "reatividade": "Hidrolisa em meio aquoso ácido de volta a aldeído/cetona + amina.",
+   "papel": "Intermediário em reações (ex.: aminação redutiva) e no ciclo visual (retinal); ligação com piridoxal fosfato.",
+   "alerta": null,
+   "exemplos": [
+    "retinilideno"
+   ],
+   "fontes": [
+    "bf2015 cap. 1, Interações no reconhecimento molecular, p. 4-15",
+    "bf2015 cap. 1, pKa, p. 32",
+    "bf2015 cap. 2, Hidrólise, p. 71",
+    "solomons (acidez e basicidade; conferir capítulo e página no exemplar)"
+   ],
+   "conferir": true
+  },
+  {
+   "id": "amonio",
+   "carater": "ionico",
+   "pKa": null,
+   "pKaSobre": "carga positiva permanente (não depende do pH)",
+   "ligacaoH": {
+    "doador": false,
+    "aceptor": false
+   },
+   "interacoes": [
+    "iônica",
+    "cátion-pi"
+   ],
+   "metabolismo": [],
+   "reatividade": "Sempre carregado; não atravessa bem membranas.",
+   "papel": "Fármacos que não entram no sistema nervoso central (ex.: bloqueadores neuromusculares); antissépticos (quaternários de amônio).",
+   "alerta": null,
+   "exemplos": [
+    "cloreto de benzalcônio",
+    "rocurônio"
+   ],
+   "fontes": [
+    "bf2015 cap. 1, Interações no reconhecimento molecular, p. 4-15"
+   ],
+   "conferir": true
+  },
+  {
+   "id": "amina_aromatica",
+   "carater": "base",
+   "pKa": [
+    4,
+    5
+   ],
+   "pKaSobre": "do ácido conjugado (anilínio)",
+   "ligacaoH": {
+    "doador": true,
+    "aceptor": true
+   },
+   "interacoes": [
+    "ligação-H"
+   ],
+   "metabolismo": [
+    "Acetilação",
+    "Oxidação de heteroátomo"
+   ],
+   "reatividade": "Base fraca (o par de elétrons conjuga com o anel); oxida e escurece ao ar.",
+   "papel": "Presente em sulfas e anestésicos locais (ex.: benzocaína); acetilada no fígado.",
+   "alerta": "Pode formar metabólitos reativos (hidroxilaminas) — atenção toxicológica.",
+   "exemplos": [
+    "anilina",
+    "benzocaína"
+   ],
+   "fontes": [
+    "bf2015 cap. 1, Interações no reconhecimento molecular, p. 4-15",
+    "bf2015 cap. 1, pKa, p. 32",
+    "bf2015 cap. 2, Acetilação, p. 81",
+    "bf2015 cap. 2, Oxidação de heteroátomo, p. 60",
+    "solomons (acidez e basicidade; conferir capítulo e página no exemplar)"
+   ],
+   "conferir": true
+  },
+  {
+   "id": "amina_primaria",
+   "carater": "base",
+   "pKa": [
+    9,
+    11
+   ],
+   "pKaSobre": "do ácido conjugado (R-NH3+)",
+   "ligacaoH": {
+    "doador": true,
+    "aceptor": true
+   },
+   "interacoes": [
+    "iônica",
+    "ligação-H"
+   ],
+   "metabolismo": [
+    "Acetilação",
+    "X-desalquilação"
+   ],
+   "reatividade": "No pH do plasma fica quase toda protonada.",
+   "papel": "Neurotransmissores (ex.: dopamina, serotonina) e muitos fármacos; forma sal com ácidos (cloridratos).",
+   "alerta": null,
+   "exemplos": [
+    "anfetamina",
+    "dopamina"
+   ],
+   "fontes": [
+    "bf2015 cap. 1, Interações no reconhecimento molecular, p. 4-15",
+    "bf2015 cap. 1, pKa, p. 32",
+    "bf2015 cap. 2, Acetilação, p. 81",
+    "bf2015 cap. 2, X-desalquilação, p. 60",
+    "solomons (acidez e basicidade; conferir capítulo e página no exemplar)"
+   ],
+   "conferir": true
+  },
+  {
+   "id": "amina_secundaria",
+   "carater": "base",
+   "pKa": [
+    9,
+    11
+   ],
+   "pKaSobre": "do ácido conjugado",
+   "ligacaoH": {
+    "doador": true,
+    "aceptor": true
+   },
+   "interacoes": [
+    "iônica",
+    "ligação-H"
+   ],
+   "metabolismo": [
+    "X-desalquilação"
+   ],
+   "reatividade": "Base; sofre N-desalquilação pelo citocromo P450.",
+   "papel": "Comum em betabloqueadores e antidepressivos (ex.: propranolol).",
+   "alerta": null,
+   "exemplos": [
+    "propranolol"
+   ],
+   "fontes": [
+    "bf2015 cap. 1, Interações no reconhecimento molecular, p. 4-15",
+    "bf2015 cap. 1, pKa, p. 32",
+    "bf2015 cap. 2, X-desalquilação, p. 60",
+    "solomons (acidez e basicidade; conferir capítulo e página no exemplar)"
+   ],
+   "conferir": true
+  },
+  {
+   "id": "amina_terciaria",
+   "carater": "base",
+   "pKa": [
+    8,
+    10.5
+   ],
+   "pKaSobre": "do ácido conjugado",
+   "ligacaoH": {
+    "doador": false,
+    "aceptor": true
+   },
+   "interacoes": [
+    "iônica",
+    "cátion-pi"
+   ],
+   "metabolismo": [
+    "X-desalquilação",
+    "Oxidação de heteroátomo"
+   ],
+   "reatividade": "Base; N-desalquilação e N-oxidação no fígado.",
+   "papel": "Muito frequente em fármacos do sistema nervoso central; a forma neutra atravessa membranas e a protonada liga ao alvo.",
+   "alerta": null,
+   "exemplos": [
+    "lidocaína",
+    "imipramina"
+   ],
+   "fontes": [
+    "bf2015 cap. 1, Interações no reconhecimento molecular, p. 4-15",
+    "bf2015 cap. 1, pKa, p. 32",
+    "bf2015 cap. 2, X-desalquilação, p. 60",
+    "bf2015 cap. 2, Oxidação de heteroátomo, p. 60",
+    "solomons (acidez e basicidade; conferir capítulo e página no exemplar)"
+   ],
+   "conferir": true
+  },
+  {
+   "id": "hemiacetal",
+   "carater": "neutro",
+   "pKa": null,
+   "pKaSobre": null,
+   "ligacaoH": {
+    "doador": true,
+    "aceptor": true
+   },
+   "interacoes": [
+    "ligação-H"
+   ],
+   "metabolismo": [],
+   "reatividade": "Em equilíbrio com a forma aberta (aldeído + álcool).",
+   "papel": "É a forma cíclica dos açúcares (ex.: glicose).",
+   "alerta": null,
+   "exemplos": [
+    "glicose"
+   ],
+   "fontes": [
+    "bf2015 cap. 1, Interações no reconhecimento molecular, p. 4-15"
+   ],
+   "conferir": true
+  },
+  {
+   "id": "acetal",
+   "carater": "neutro",
+   "pKa": null,
+   "pKaSobre": null,
+   "ligacaoH": {
+    "doador": false,
+    "aceptor": true
+   },
+   "interacoes": [
+    "ligação-H (aceptor)"
+   ],
+   "metabolismo": [
+    "Hidrólise"
+   ],
+   "reatividade": "Estável em meio básico; hidrolisa em meio ácido.",
+   "papel": "Ligação glicosídica dos açúcares e de glicosídeos naturais (ex.: digoxina).",
+   "alerta": null,
+   "exemplos": [
+    "sacarose",
+    "digoxina"
+   ],
+   "fontes": [
+    "bf2015 cap. 1, Interações no reconhecimento molecular, p. 4-15",
+    "bf2015 cap. 2, Hidrólise, p. 71"
+   ],
+   "conferir": true
+  },
+  {
+   "id": "fenol",
+   "carater": "acido",
+   "pKa": [
+    8,
+    10.5
+   ],
+   "pKaSobre": "do O-H",
+   "ligacaoH": {
+    "doador": true,
+    "aceptor": true
+   },
+   "interacoes": [
+    "ligação-H",
+    "empilhamento pi"
+   ],
+   "metabolismo": [
+    "Glicuronidação",
+    "Sulfatação",
+    "Metilação"
+   ],
+   "reatividade": "Ácido fraco (bem mais ácido que o álcool); oxida e é antioxidante.",
+   "papel": "Presente em catecolaminas, opioides (morfina) e paracetamol; conjugado (glicuronídeo e sulfato) e excretado.",
+   "alerta": null,
+   "exemplos": [
+    "fenol",
+    "paracetamol",
+    "morfina"
+   ],
+   "fontes": [
+    "bf2015 cap. 1, Interações no reconhecimento molecular, p. 4-15",
+    "bf2015 cap. 1, pKa, p. 32",
+    "bf2015 cap. 2, Glicuronidação, p. 78",
+    "bf2015 cap. 2, Sulfatação, p. 79",
+    "bf2015 cap. 2, Metilação, p. 80",
+    "solomons (acidez e basicidade; conferir capítulo e página no exemplar)"
+   ],
+   "conferir": true
+  },
+  {
+   "id": "alcool",
+   "carater": "neutro",
+   "pKa": [
+    15,
+    18
+   ],
+   "pKaSobre": "do O-H (ácido muito fraco)",
+   "ligacaoH": {
+    "doador": true,
+    "aceptor": true
+   },
+   "interacoes": [
+    "ligação-H (doador e aceptor)"
+   ],
+   "metabolismo": [
+    "Glicuronidação"
+   ],
+   "reatividade": "Oxida a aldeído/cetona e ácido; forma ésteres.",
+   "papel": "Aumenta a solubilidade em água e faz ligações-H com o alvo.",
+   "alerta": null,
+   "exemplos": [
+    "etanol",
+    "propranolol"
+   ],
+   "fontes": [
+    "bf2015 cap. 1, Interações no reconhecimento molecular, p. 4-15",
+    "bf2015 cap. 1, pKa, p. 32",
+    "bf2015 cap. 2, Glicuronidação, p. 78",
+    "solomons (acidez e basicidade; conferir capítulo e página no exemplar)"
+   ],
+   "conferir": true
+  },
+  {
+   "id": "tiol",
+   "carater": "acido",
+   "pKa": [
+    8,
+    11
+   ],
+   "pKaSobre": "do S-H",
+   "ligacaoH": {
+    "doador": true,
+    "aceptor": true
+   },
+   "interacoes": [
+    "ligação-H fraca",
+    "coordenação a metais"
+   ],
+   "metabolismo": [
+    "Metilação"
+   ],
+   "reatividade": "Oxida fácil a dissulfeto; liga a metais (ex.: zinco).",
+   "papel": "Liga ao zinco da ECA no captopril; quelante de metais pesados (dimercaprol).",
+   "alerta": null,
+   "exemplos": [
+    "captopril",
+    "cisteína"
+   ],
+   "fontes": [
+    "bf2015 cap. 1, Interações no reconhecimento molecular, p. 4-15",
+    "bf2015 cap. 1, pKa, p. 32",
+    "bf2015 cap. 2, Metilação, p. 80",
+    "solomons (acidez e basicidade; conferir capítulo e página no exemplar)"
+   ],
+   "conferir": true
+  },
+  {
+   "id": "tioeter",
+   "carater": "neutro",
+   "pKa": null,
+   "pKaSobre": null,
+   "ligacaoH": {
+    "doador": false,
+    "aceptor": false
+   },
+   "interacoes": [
+    "hidrofóbica"
+   ],
+   "metabolismo": [
+    "Oxidação de heteroátomo"
+   ],
+   "reatividade": "Oxida a sulfóxido e sulfona no fígado.",
+   "papel": "Presente em fenotiazinas e na metionina.",
+   "alerta": null,
+   "exemplos": [
+    "metionina",
+    "clorpromazina"
+   ],
+   "fontes": [
+    "bf2015 cap. 1, Interações no reconhecimento molecular, p. 4-15",
+    "bf2015 cap. 2, Oxidação de heteroátomo, p. 60"
+   ],
+   "conferir": true
+  },
+  {
+   "id": "dissulfeto",
+   "carater": "neutro",
+   "pKa": null,
+   "pKaSobre": null,
+   "ligacaoH": {
+    "doador": false,
+    "aceptor": false
+   },
+   "interacoes": [
+    "hidrofóbica",
+    "covalente (troca tiol-dissulfeto)"
+   ],
+   "metabolismo": [],
+   "reatividade": "Reduzido a dois tióis; troca com tióis de proteínas.",
+   "papel": "Pontes dissulfeto estabilizam proteínas (insulina); o metabólito ativo do clopidogrel liga ao receptor por dissulfeto.",
+   "alerta": null,
+   "exemplos": [
+    "cistina"
+   ],
+   "fontes": [
+    "bf2015 cap. 1, Interações no reconhecimento molecular, p. 4-15",
+    "bf2015 cap. 1, Ligação covalente, p. 12; cap. 6, Inibidores covalentes, p. 264"
+   ],
+   "conferir": true
+  },
+  {
+   "id": "peroxido",
+   "carater": "neutro",
+   "pKa": null,
+   "pKaSobre": null,
+   "ligacaoH": {
+    "doador": false,
+    "aceptor": true
+   },
+   "interacoes": [],
+   "metabolismo": [],
+   "reatividade": "Ligação O-O fraca: quebra liberando radicais.",
+   "papel": "Antimaláricos (artemisinina): a ponte peróxido é essencial à ação; antissépticos (peróxido de hidrogênio).",
+   "alerta": "Oxidante; pode ser instável.",
+   "exemplos": [
+    "artemisinina",
+    "peróxido de hidrogênio"
+   ],
+   "fontes": [
+    "bf2015 cap. 1, Interações no reconhecimento molecular, p. 4-15"
+   ],
+   "conferir": true
+  },
+  {
+   "id": "epoxido",
+   "carater": "neutro",
+   "pKa": null,
+   "pKaSobre": null,
+   "ligacaoH": {
+    "doador": false,
+    "aceptor": true
+   },
+   "interacoes": [
+    "covalente"
+   ],
+   "metabolismo": [
+    "Epoxidação",
+    "Conjugação com glutationa",
+    "Hidrólise"
+   ],
+   "reatividade": "Anel de 3 átomos tenso: abre com nucleófilos (água, glutationa, DNA).",
+   "papel": "Formado no metabolismo de aromáticos e alcenos; alguns são intermediários tóxicos; eliminado por epóxido-hidrolase e glutationa.",
+   "alerta": "Grupo toxicofórico: pode alquilar o DNA.",
+   "exemplos": [
+    "óxido de etileno"
+   ],
+   "fontes": [
+    "bf2015 cap. 1, Interações no reconhecimento molecular, p. 4-15",
+    "bf2015 cap. 2, Epoxidação, p. 59",
+    "bf2015 cap. 2, Conjugação com glutationa, p. 81",
+    "bf2015 cap. 2, Hidrólise, p. 71",
+    "bf2015 cap. 4, Grupamento toxicofórico, p. 223",
+    "bf2015 cap. 1, Ligação covalente, p. 12; cap. 6, Inibidores covalentes, p. 264"
+   ],
+   "conferir": true
+  },
+  {
+   "id": "eter",
+   "carater": "neutro",
+   "pKa": null,
+   "pKaSobre": null,
+   "ligacaoH": {
+    "doador": false,
+    "aceptor": true
+   },
+   "interacoes": [
+    "ligação-H (aceptor)"
+   ],
+   "metabolismo": [
+    "X-desalquilação"
+   ],
+   "reatividade": "Pouco reativo; O-desalquilação pelo citocromo P450.",
+   "papel": "Liga partes da molécula sem doar ligação-H (ex.: metoxila da codeína, convertida em morfina pela O-desmetilação).",
+   "alerta": null,
+   "exemplos": [
+    "codeína",
+    "éter etílico"
+   ],
+   "fontes": [
+    "bf2015 cap. 1, Interações no reconhecimento molecular, p. 4-15",
+    "bf2015 cap. 2, X-desalquilação, p. 60"
+   ],
+   "conferir": true
+  },
+  {
+   "id": "haleto_alquila",
+   "carater": "neutro",
+   "pKa": null,
+   "pKaSobre": null,
+   "ligacaoH": {
+    "doador": false,
+    "aceptor": false
+   },
+   "interacoes": [
+    "hidrofóbica"
+   ],
+   "metabolismo": [
+    "Conjugação com glutationa"
+   ],
+   "reatividade": "Sofre substituição (SN1/SN2) e eliminação; agente alquilante.",
+   "papel": "Anestésicos inalatórios halogenados; mostardas nitrogenadas alquilam o DNA (antitumorais).",
+   "alerta": "Agentes alquilantes podem ser mutagênicos.",
+   "exemplos": [
+    "halotano",
+    "ciclofosfamida (mostarda)"
+   ],
+   "fontes": [
+    "bf2015 cap. 1, Interações no reconhecimento molecular, p. 4-15",
+    "bf2015 cap. 2, Conjugação com glutationa, p. 81",
+    "bf2015 cap. 4, Grupamento toxicofórico, p. 223"
+   ],
+   "conferir": true
+  },
+  {
+   "id": "haleto_arila",
+   "carater": "neutro",
+   "pKa": null,
+   "pKaSobre": null,
+   "ligacaoH": {
+    "doador": false,
+    "aceptor": false
+   },
+   "interacoes": [
+    "hidrofóbica",
+    "ligação halogênio"
+   ],
+   "metabolismo": [],
+   "reatividade": "Estável; flúor e cloro no anel bloqueiam a hidroxilação naquele ponto.",
+   "papel": "Aumenta a lipofilicidade e a duração do efeito (ex.: flúor em fluoroquinolonas e fluoxetina).",
+   "alerta": null,
+   "exemplos": [
+    "fluoxetina",
+    "diclofenaco"
+   ],
+   "fontes": [
+    "bf2015 cap. 1, Interações no reconhecimento molecular, p. 4-15"
+   ],
+   "conferir": true
+  },
+  {
+   "id": "alcino",
+   "carater": "neutro",
+   "pKa": [
+    25,
+    25
+   ],
+   "pKaSobre": "do C-H terminal (só no alcino terminal)",
+   "ligacaoH": {
+    "doador": false,
+    "aceptor": false
+   },
+   "interacoes": [
+    "hidrofóbica"
+   ],
+   "metabolismo": [],
+   "reatividade": "Adiciona hidrogênio, halogênio e água; o terminal forma acetiletos.",
+   "papel": "Etinilestradiol (bloqueia o metabolismo do estradiol); 'química click'.",
+   "alerta": null,
+   "exemplos": [
+    "etinilestradiol"
+   ],
+   "fontes": [
+    "bf2015 cap. 1, Interações no reconhecimento molecular, p. 4-15",
+    "bf2015 cap. 1, pKa, p. 32",
+    "solomons (acidez e basicidade; conferir capítulo e página no exemplar)"
+   ],
+   "conferir": true
+  },
+  {
+   "id": "alqueno",
+   "carater": "neutro",
+   "pKa": null,
+   "pKaSobre": null,
+   "ligacaoH": {
+    "doador": false,
+    "aceptor": false
+   },
+   "interacoes": [
+    "hidrofóbica"
+   ],
+   "metabolismo": [
+    "Epoxidação"
+   ],
+   "reatividade": "Adição eletrofílica (H2, Br2, HX, água); isomeria cis/trans.",
+   "papel": "Rigidez e geometria da molécula (isômeros E/Z com atividade diferente, ex.: tamoxifeno).",
+   "alerta": null,
+   "exemplos": [
+    "eteno",
+    "tamoxifeno"
+   ],
+   "fontes": [
+    "bf2015 cap. 1, Interações no reconhecimento molecular, p. 4-15",
+    "bf2015 cap. 2, Epoxidação, p. 59"
+   ],
+   "conferir": true
+  },
+  {
+   "id": "anel_aromatico",
+   "carater": "neutro",
+   "pKa": null,
+   "pKaSobre": null,
+   "ligacaoH": {
+    "doador": false,
+    "aceptor": false
+   },
+   "interacoes": [
+    "empilhamento pi",
+    "hidrofóbica",
+    "cátion-pi"
+   ],
+   "metabolismo": [
+    "Hidroxilações",
+    "Epoxidação"
+   ],
+   "reatividade": "Substituição eletrofílica aromática; muito estável.",
+   "papel": "Presente na grande maioria dos fármacos sintéticos; faz contato hidrofóbico e empilhamento com resíduos aromáticos do alvo.",
+   "alerta": null,
+   "exemplos": [
+    "benzeno",
+    "paracetamol"
+   ],
+   "fontes": [
+    "bf2015 cap. 1, Interações no reconhecimento molecular, p. 4-15",
+    "bf2015 cap. 2, Hidroxilações, p. 52",
+    "bf2015 cap. 2, Epoxidação, p. 59"
+   ],
+   "conferir": true
+  },
+  {
+   "id": "heteroaromatico5",
+   "carater": "neutro",
+   "pKa": null,
+   "pKaSobre": null,
+   "ligacaoH": {
+    "doador": false,
+    "aceptor": true
+   },
+   "interacoes": [
+    "empilhamento pi",
+    "ligação-H (conforme o heteroátomo)"
+   ],
+   "metabolismo": [
+    "Hidroxilações"
+   ],
+   "reatividade": "Anéis como furano, tiofeno, pirrol, imidazol e tiazol; reatividade conforme o heteroátomo.",
+   "papel": "Imidazol (histidina, antifúngicos azólicos), tiazol, tetrazol (bioisóstero do ácido carboxílico).",
+   "alerta": null,
+   "exemplos": [
+    "imidazol",
+    "cetoconazol"
+   ],
+   "fontes": [
+    "bf2015 cap. 1, Interações no reconhecimento molecular, p. 4-15",
+    "bf2015 cap. 2, Hidroxilações, p. 52",
+    "bf2015 cap. 8, Bioisósteros de ésteres e amidas, p. 357"
+   ],
+   "conferir": true
+  }
+ ]
+}

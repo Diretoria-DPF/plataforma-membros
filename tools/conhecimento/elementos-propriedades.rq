@@ -1,0 +1,14 @@
+SELECT ?z ?sym ?ptbr ?pt ?en ?mass ?eneg ?dens ?mp ?bp ?ie ?conf ?disc WHERE {
+  ?el wdt:P31 wd:Q11344; wdt:P1086 ?z; wdt:P246 ?sym. FILTER(?z >= 1 && ?z <= 118)
+  OPTIONAL { ?el rdfs:label ?ptbr FILTER(lang(?ptbr)="pt-br") }
+  OPTIONAL { ?el rdfs:label ?pt FILTER(lang(?pt)="pt") }
+  OPTIONAL { ?el rdfs:label ?en FILTER(lang(?en)="en") }
+  OPTIONAL { ?el wdt:P2067 ?mass }
+  OPTIONAL { ?el wdt:P1108 ?eneg }
+  OPTIONAL { ?el p:P2054/psv:P2054 [wikibase:quantityAmount ?dens; wikibase:quantityUnit wd:Q13147228] }
+  OPTIONAL { ?el p:P2101/psv:P2101 [wikibase:quantityAmount ?mp; wikibase:quantityUnit wd:Q25267] }
+  OPTIONAL { ?el p:P2102/psv:P2102 [wikibase:quantityAmount ?bp; wikibase:quantityUnit wd:Q25267] }
+  OPTIONAL { ?el p:P2260/psv:P2260 [wikibase:quantityAmount ?ie; wikibase:quantityUnit wd:Q83327] }
+  OPTIONAL { ?el wdt:P8000 ?conf }
+  OPTIONAL { ?el wdt:P575 ?disc }
+} ORDER BY ?z
