@@ -75,7 +75,13 @@ jobs:
           node-version: '20'
 
       # SEO/robots, aviso de mudança de domínio, redirecionamento do www e o
-      # script de cabeçalhos de copyright. Não precisam de npm install.
+      # script de cabeçalhos de copyright. As dependências do front entram por
+      # causa dos testes de química (grupos funcionais e balanço das reações), que
+      # usam o RDKit (@rdkit/rdkit, só devDependency).
+      - name: Dependências do front (RDKit dos testes de química)
+        working-directory: frontend
+        run: npm ci
+
       - name: Testes unitários do front e das ferramentas
         run: node --test frontend/scripts/*.test.mjs tools/license/*.test.mjs tools/ci/*.test.mjs frontend/redirect-www/*.test.mjs
 

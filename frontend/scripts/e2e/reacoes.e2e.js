@@ -17,7 +17,7 @@ module.exports = async function reacoes() {
     try {
       await app.login();
       const lab = await app.openModule('lab');
-      await lab.waitForSelector('#btnOpenReacoes', { timeout: 20000 });
+      await lab.waitForSelector('#btnOpenReacoes', { state: 'attached', timeout: 20000 });
       const externasAntes = app.calls.external.length; // a bancada já busca a imagem do reagente selecionado
       await lab.evaluate(() => window.abrirReacoes());
       await lab.waitForSelector('.rq-lista', { timeout: 20000 });
@@ -28,8 +28,16 @@ module.exports = async function reacoes() {
       const filtradas = await lab.locator('.rq-card').count();
       check(filtradas >= 1 && filtradas < n, `${tag}: a busca filtra (${filtradas})`);
       await lab.fill('#rq-busca', '');
+      const respostas = [];
+      app.page.on('response', (r) => { if (/\/reacoes\/desenhos\//.test(r.url())) respostas.push(`${r.status()} ${r.url().split('/reacoes/')[1]}`); });
+      app.page.on('requestfailed', (r) => { if (/\/reacoes\/desenhos\//.test(r.url())) respostas.push(`falhou ${r.failure() && r.failure().errorText} ${r.url().split('/reacoes/')[1]}`); });
       await lab.locator('[data-reacao="sintese-aas"]').click();
-      await lab.waitForSelector('.rq-equacao .rq-estrutura svg', { timeout: 60000 });
+      const desenhou = await lab.waitForSelector('.rq-equacao .rq-estrutura svg', { timeout: 30000 }).then(() => true, () => false);
+      if (!desenhou) {
+        const aviso = await lab.evaluate(() => (document.querySelector('.rq-reacao') || document.body).textContent.slice(0, 160));
+        check(false, `${tag}: os desenhos não apareceram (respostas: ${respostas.join('; ') || 'nenhuma'}; tela: ${aviso})`);
+        continue;
+      }
       const info = await lab.evaluate(() => ({
         desenhos: document.querySelectorAll('.rq-equacao .rq-estrutura svg').length,
         grupos: Array.from(document.querySelectorAll('.rq-equacao .rq-grupo')).map((g) => g.textContent),
