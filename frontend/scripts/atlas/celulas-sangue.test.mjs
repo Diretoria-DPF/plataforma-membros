@@ -1,0 +1,57 @@
+/*
+ * Plataforma de Membros LAIFT
+ * © 2026 Daniel Pires Francisco. Todos os direitos reservados.
+ * Licença proprietária: ver LICENSE na raiz do repositório.
+ */
+// Atlas celular, sangue (plano C5): árvore da hematopoese coerente, termos CL/GO no formato certo e só obras aprovadas.
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const DIR = path.join(path.dirname(fileURLToPath(import.meta.url)), '..', '..', 'modulos', 'anatomia-3d', 'data', 'atlas');
+const S = JSON.parse(fs.readFileSync(path.join(DIR, 'celulas', 'sangue.json'), 'utf8'));
+const OBRAS = new Set(JSON.parse(fs.readFileSync(path.join(DIR, 'fontes.json'), 'utf8')).obras.map((o) => o.id));
+
+test('ids únicos, uma raiz e todo pai existe (árvore sem ciclo)', () => {
+  const porId = new Map(S.celulas.map((c) => [c.id, c]));
+  assert.equal(porId.size, S.celulas.length);
+  assert.deepEqual(S.celulas.filter((c) => c.pai === null).map((c) => c.id), ['celula_tronco']);
+  for (const c of S.celulas) {
+    const vistos = new Set();
+    let at = c;
+    while (at.pai) {
+      assert.ok(porId.has(at.pai), `${c.id}: pai ${at.pai} inexistente`);
+      assert.ok(!vistos.has(at.id), `${c.id}: ciclo`);
+      vistos.add(at.id);
+      at = porId.get(at.pai);
+    }
+    assert.equal(at.id, 'celula_tronco');
+  }
+});
+
+test('termos CL e GO no formato da ontologia, sem repetição', () => {
+  const cls = S.celulas.map((c) => c.cl);
+  assert.equal(new Set(cls).size, cls.length);
+  for (const c of S.celulas) assert.match(c.cl, /^CL:\d{7}$/, c.id);
+  for (const o of S.organelas) assert.match(o.go, /^GO:\d{7}$/, o.id);
+});
+
+test('organelas citadas existem; obras citadas estão em fontes.json; textos em português', () => {
+  const orgs = new Set(S.organelas.map((o) => o.id));
+  for (const c of S.celulas) {
+    assert.ok(c.nome && c.resumo && c.local, c.id);
+    for (const o of c.organelas) assert.ok(orgs.has(o), `${c.id}: organela ${o}`);
+    assert.ok(c.fontes.length >= 1, c.id);
+    for (const f of c.fontes) assert.ok(OBRAS.has(f.obraId), `${c.id}: obra ${f.obraId} fora de fontes.json`);
+  }
+  assert.equal(S.revisao.status, 'rascunho');
+});
+
+test('as células maduras do sangue periférico estão todas presentes', () => {
+  const maduras = new Set(S.celulas.filter((c) => c.madura).map((c) => c.id));
+  for (const id of ['hemacia', 'plaqueta', 'neutrofilo', 'eosinofilo', 'basofilo', 'monocito', 'linfocito_b', 'linfocito_t', 'celula_nk']) {
+    assert.ok(maduras.has(id), id);
+  }
+});

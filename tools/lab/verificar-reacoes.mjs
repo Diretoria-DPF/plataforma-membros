@@ -9,7 +9,8 @@
  * busca o composto pelo nome em inglês (nomeEn) e compara a InChIKey do PubChem com a da estrutura (SMILES) guardada,
  * calculada pelo RDKit. Gera docs/laboratorio/VERIFICACAO_REACOES.md com o resultado de cada espécie.
  *
- *   node tools/lab/verificar-reacoes.mjs          (precisa de rede para pubchem.ncbi.nlm.nih.gov)
+ *   NODE_USE_ENV_PROXY=1 node tools/lab/verificar-reacoes.mjs   (rede para pubchem.ncbi.nlm.nih.gov; a variável faz o fetch
+ *   do Node usar o HTTPS_PROXY, onde houver proxy)
  *
  * Igual = mesma InChIKey. "Mesma conectividade" = só o primeiro bloco da InChIKey bate (difere estereoquímica,
  * protonação ou forma iônica). Não é teste de CI: depende de rede e do ritmo do PubChem (no máximo 4 consultas/s).
