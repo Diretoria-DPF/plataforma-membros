@@ -1,3 +1,8 @@
+/*
+ * Plataforma de Membros LAIFT
+ * © 2026 Daniel Pires Francisco. Todos os direitos reservados.
+ * Licença proprietária: ver LICENSE na raiz do repositório.
+ */
 // MOB-11: quando o Atlas abre em lista (sem o corpo 3D) e quando tenta o 3D.
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
