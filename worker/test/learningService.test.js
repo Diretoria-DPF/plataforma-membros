@@ -240,6 +240,7 @@ describe('LearningService.getMyStats', () => {
       clinica: { attempts: 2, accuracyPct: 83 },
       laboratorio: { attempts: 1, accuracyPct: null },
       anatomia: { attempts: 1, accuracyPct: null },
+      laminas: { attempts: 0, accuracyPct: null },
     });
     const unlocked = stats.badges.filter((b) => b.unlocked).map((b) => b.id);
     expect(unlocked).toEqual(['primeiro_simulado', 'toxicologista', 'clinico', 'bancada', 'centena', 'constancia']);

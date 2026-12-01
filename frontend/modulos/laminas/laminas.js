@@ -5,8 +5,9 @@
  */
 // Tela de Lâminas e célula: quiz de leitura de lâminas desenhadas (visões macro, micro e zoom; devolutiva com as pistas
 // do microscópio e a origem no órgão) e célula eucariótica interativa (camadas, organelas clicáveis e perfil de cada
-// uma). Regras em laminas-core.js; desenhos SVG próprios em laminas-desenho.js e celula-desenho.js. O estado fica só na
-// tela; nada é gravado nem enviado. Só DOM seguro (createElement e textContent).
+// uma). Regras em laminas-core.js; desenhos SVG próprios em laminas-desenho.js e celula-desenho.js. O estado fica na tela;
+// só o placar da rodada concluída vai para o desempenho da conta (apiLearnSubmitQuizAttempt, módulo 'laminas', migração
+// 059), uma vez por rodada (chave de idempotência). Sem sessão, nada é enviado. Só DOM seguro (createElement e textContent).
 (function (root) {
   'use strict';
 
@@ -29,6 +30,26 @@
     estado.visao = 'micro';
     estado.respondida = null;
     estado.escolha = '';
+    estado.chave = novaChave();
+    estado.enviada = false;
+  }
+
+  function novaChave() {
+    try { return root.crypto && typeof root.crypto.randomUUID === 'function' ? root.crypto.randomUUID() : null; } catch (e) { return null; }
+  }
+
+  /** Placar da rodada para o desempenho da conta: uma vez por rodada; falha ou falta de sessão ficam só na tela. */
+  function registrarRodada(p) {
+    if (estado.enviada || !p.total || !root.LaiftApi || typeof root.LaiftApi.call !== 'function') return;
+    estado.enviada = true;
+    var orgaos = [];
+    estado.respostas.forEach(function (r) {
+      var o = L.lamina(r.questao.lamina).orgao;
+      if (orgaos.indexOf(o) === -1) orgaos.push(o);
+    });
+    var envio = { module: 'laminas', mode: 'estudo', correct: p.acertos, total: p.total, topics: orgaos };
+    if (estado.chave) envio.idempotencyKey = estado.chave;
+    root.LaiftApi.call('apiLearnSubmitQuizAttempt', envio);
   }
 
   // ------------------------------------------------------------ quiz
@@ -42,6 +63,7 @@
 
     if (estado.indice >= estado.rodada.length) {
       var p = L.pontuar(estado.respostas);
+      registrarRodada(p);
       sec.appendChild(el('h3', '', 'Resultado da rodada'));
       sec.appendChild(el('p', 'la-nota', 'Você acertou ' + p.acertos + ' de ' + p.total + ' (' + p.percentual + '%).'));
       var ul = el('ul', 'la-revisao');

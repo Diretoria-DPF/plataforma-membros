@@ -285,8 +285,8 @@ Object.assign(RATE_LIMITS, {
   ATTENDANCE_CHECKIN: { MAX_ATTEMPTS: 900, WINDOW_SECONDS: 3600 },
 });
 
-export const LEARNING_MODULES = ['farmacologia', 'toxicologia', 'clinica', 'laboratorio', 'anatomia'];
-export const LEARNING_QUIZ_MODULES = ['farmacologia', 'toxicologia', 'anatomia'];
+export const LEARNING_MODULES = ['farmacologia', 'toxicologia', 'clinica', 'laboratorio', 'anatomia', 'laminas'];
+export const LEARNING_QUIZ_MODULES = ['farmacologia', 'toxicologia', 'anatomia', 'laminas'];
 export const ATTENDANCE_CHECKIN_METHODS = ['qr', 'manual', 'lista'];
 // Status em que o terminal fiscal aceita check-in (o gatilho do banco
 // aplica a mesma regra à inscrição criada na porta).
