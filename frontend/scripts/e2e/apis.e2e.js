@@ -404,11 +404,11 @@ module.exports = async function apis() {
     }, null, { timeout: 15000 }).catch(() => {});
     const imgInfo = await frame.evaluate(() => {
       const img = document.getElementById('moleculeImg');
-      return { src: img.src, display: img.style.display };
+      return { src: img.src, display: img.style.display, complete: img.complete, w: img.naturalWidth };
     });
     fail.pubchem.length = 0;
     // O fallback de imagem usa o SMILES (não o nome/pubchemQuery) na URL do CACTUS — ver carregarImagemExterna.
-    check(/^https:\/\/cactus\.nci\.nih\.gov\/chemical\/structure\/.+\/image\?/.test(imgInfo.src) && imgInfo.display === 'block', 'laboratório: PNG do PubChem falha → cai para a imagem do CACTUS (mock) no card 2D');
+    check(/^https:\/\/cactus\.nci\.nih\.gov\/chemical\/structure\/.+\/image\?/.test(imgInfo.src) && imgInfo.display === 'block', 'laboratório: PNG do PubChem falha → cai para a imagem do CACTUS (mock) no card 2D' + ` (${JSON.stringify(imgInfo)})`);
     check(calls.pubchem.some((c) => c.url.includes('ComposicaoImagemE2E') && /\/PNG/.test(c.url)), 'laboratório: PNG do PubChem tentado antes do fallback de imagem');
 
     // Fecha o modal do dossiê (ficou aberto desde o passo acima) antes de seguir.
