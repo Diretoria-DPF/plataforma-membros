@@ -496,7 +496,8 @@
   let pedidoEstrutura = 0;
   function desenharEstruturaSmiles(smiles, nomeExibicao, pubchemQuery, formula, peso) {
     const pedido = ++pedidoEstrutura;
-    if (smiles && smiles !== '--' && typeof SmilesDrawer === 'undefined' && !vendorFim.smiles) {
+    // Misturas e sais (SMILES com ".") não usam o SmilesDrawer: vão direto para a imagem, sem esperar a biblioteca.
+    if (smiles && smiles !== '--' && !smiles.includes('.') && typeof SmilesDrawer === 'undefined' && !vendorFim.smiles) {
       carregarVendor('smiles').then(() => {
         if (pedido === pedidoEstrutura) desenharEstruturaSmiles(smiles, nomeExibicao, pubchemQuery, formula, peso);
       });
@@ -524,6 +525,7 @@
     if (placeholder) placeholder.style.display = 'none';
 
     let desenhouComSucesso = false;
+    let reservaPedida = false; // o erro do SmilesDrawer já pede a imagem de reserva; não pedir de novo abaixo
 
     if (typeof SmilesDrawer !== 'undefined' && !smiles.includes('.')) {
       try {
@@ -540,6 +542,7 @@
           smilesDrawerInstance.draw(tree, 'moleculeCanvas', 'dark', false);
           desenhouComSucesso = true;
         }, function() {
+          reservaPedida = true;
           if (pedido === pedidoEstrutura) carregarImagemExterna(smiles, nomeExibicao, pubchemQuery, formula, peso);
         });
       } catch (err) {
@@ -547,7 +550,7 @@
       }
     }
 
-    if (!desenhouComSucesso) {
+    if (!desenhouComSucesso && !reservaPedida) {
       carregarImagemExterna(smiles, nomeExibicao, pubchemQuery, formula, peso);
     }
 
@@ -2002,7 +2005,11 @@
   }
   initSmilesDrawer();
 
+  // Redesenho de segurança do reagente inicial. Só vale se nada foi desenhado depois de agendado: antes ele passava por
+  // cima da molécula que a pessoa (ou o teste) abriu nesses 150 ms.
+  const pedidoNoBoot = pedidoEstrutura;
   setTimeout(() => {
+    if (pedidoEstrutura !== pedidoNoBoot) return;
     const sel = getSelectedReagent();
     if (sel) atualizarInspecaoMolecular(sel);
   }, 150);
