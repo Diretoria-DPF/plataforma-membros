@@ -25,7 +25,8 @@
     function json(u) { return root.fetch(u, { credentials: 'same-origin' }).then(function (r) { if (!r.ok) throw new Error(u); return r.json(); }); }
     // As fotos são opcionais: se o arquivo faltar, a aba segue sem elas.
     var fotos = json(BASE + 'celulas/sangue-fotos.json').catch(function () { return { fotos: [] }; });
-    carga = Promise.all([json(BASE + 'celulas/sangue.json'), json(BASE + 'fontes.json'), fotos]).then(function (x) {
+    var reais = root.LaiftLaminasFotos ? root.LaiftLaminasFotos.carregar() : Promise.resolve();
+    carga = Promise.all([json(BASE + 'celulas/sangue.json'), json(BASE + 'fontes.json'), fotos, reais]).then(function (x) {
       var obras = {};
       x[1].obras.forEach(function (o) { obras[o.id] = o; });
       var porId = {};
@@ -177,7 +178,17 @@
     art.appendChild(el('span', 'lm-etiqueta', (c.madura ? 'Madura' : 'Em formação') + ' · ' + c.local));
     art.appendChild(el('p', 'sg-resumo', c.resumo));
     var foto = dados.fotoDe[c.id];
-    if (foto) art.appendChild(figura(foto));
+    var esfregaco = root.LaiftLaminasFotos ? root.LaiftLaminasFotos.foto('sangue-' + c.id) : null;
+    if (esfregaco) {
+      // Foto real do esfregaço (como no microscópio) em destaque; a imuno-histoquímica do HPA fica como complemento.
+      art.appendChild(root.LaiftLaminasFotos.figura(esfregaco, { alt: 'Foto de ' + c.nome + ' num esfregaço de sangue corado' }));
+      if (foto) {
+        var mais = el('details', 'sg-pesquisa');
+        mais.appendChild(el('summary', '', 'Na pesquisa: a proteína marcada (imuno-histoquímica)'));
+        mais.appendChild(figura(foto));
+        art.appendChild(mais);
+      }
+    } else if (foto) art.appendChild(figura(foto));
 
     var cadeia = linhagem(c);
     if (cadeia.length > 1) {
@@ -241,7 +252,7 @@
 
     var cred = el('footer', 'sg-creditos');
     cred.appendChild(el('h4', '', 'Créditos'));
-    cred.appendChild(el('p', 'lm-mini', 'Tipos celulares: Cell Ontology (CC BY 4.0). Organelas: Gene Ontology (CC BY 4.0). Termos consultados pela EBI (OLS).' + (foto ? ' Foto: Human Protein Atlas (CC BY 4.0), crédito na legenda; Uhlén M. et al., Science 2015, DOI 10.1126/science.1260419.' : '') + ' Textos e organização: LAIFT.'));
+    cred.appendChild(el('p', 'lm-mini', 'Tipos celulares: Cell Ontology (CC BY 4.0). Organelas: Gene Ontology (CC BY 4.0). Termos consultados pela EBI (OLS).' + (esfregaco ? ' Foto do esfregaço: Wikimedia Commons, autor e licença na legenda.' : '') + (foto ? ' Foto de imuno-histoquímica: Human Protein Atlas (CC BY 4.0), crédito na legenda; Uhlén M. et al., Science 2015, DOI 10.1126/science.1260419.' : '') + ' Textos e organização: LAIFT.'));
     if (root.LaiftReviewSeal) {
       cred.appendChild(M.botao('Reportar erro', 'lm-btn-sec lm-reportar', function () {
         root.LaiftReviewSeal.report({ kind: 'célula', module: 'laminas-sangue', id: c.id, topic: c.nome, excerpt: c.resumo });
