@@ -10,6 +10,7 @@ import * as C from '../constants.js';
 import * as S from '../security.js';
 import * as E from '../errors.js';
 import * as Logging from '../logging.js';
+import { queryText } from '../dbQuery.js';
 import { sendEmail } from '../mailer.js';
 import { getCached, setCached, invalidateCached, CACHE_KEYS, EVENTS_TTL_SECONDS } from '../cache.js';
 
@@ -110,7 +111,7 @@ export async function listEvents(sql, env, identity) {
 
   let sharedEvents = await getCached(env, tierKey);
   if (!sharedEvents) {
-    const rows = await sql(
+    const rows = await queryText(sql,
       `SELECT e.id AS id, e.title AS title, e.description AS description, e.event_date AS event_date,
               e.visibility AS visibility, e.capacity AS capacity, e.status AS status, e.image_url AS image_url,
               e.location AS location,

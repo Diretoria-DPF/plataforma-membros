@@ -27,6 +27,11 @@ import { neon } from '@neondatabase/serverless';
  * original nunca sai daqui: quem chama recebe uma mensagem genérica (o comportamento normal, URL válida, não muda).
  */
 export function createDb(databaseUrl) {
+  // O driver 1.x deixou de recusar a URL malformada na criação (só falharia na 1ª consulta, ecoando a URL). A checagem
+  // aqui mantém o mesmo contrato nas duas versões: erro genérico na hora, sem repetir a URL.
+  if (typeof databaseUrl !== 'string' || !isParsableUrl(databaseUrl.trim())) {
+    throw new Error('DATABASE_URL ausente ou malformada.');
+  }
   try {
     return neon(databaseUrl);
   } catch (err) {
@@ -43,6 +48,7 @@ export function createDb(databaseUrl) {
  * O driver não tem tempo limite próprio: quem lê no caminho do tutor limita o tempo (Promise.race em memoryProvider.js).
  */
 const memoryClients = new Map();
+
 
 /** A URL tem cara de URL? (não a ecoa: o formato inválido vira só um `false`). */
 function isParsableUrl(url) {

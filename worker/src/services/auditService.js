@@ -8,6 +8,7 @@
  */
 import * as C from '../constants.js';
 import * as S from '../security.js';
+import { queryText } from '../dbQuery.js';
 
 function assertAdmin(identity) {
   S.requireRole(identity, [C.ROLES.ADMIN]);
@@ -38,7 +39,7 @@ export async function listAuditLogs(sql, identity, input) {
   const limitIdx = params.length + 1;
   const offsetIdx = params.length + 2;
 
-  const rows = await sql(
+  const rows = await queryText(sql,
     `SELECT a.id AS id, a.correlation_id AS correlation_id, a.action AS action, a.target_type AS target_type,
             a.target_id AS target_id, a.result AS result, a.details AS details, a.created_at AS created_at,
             p.full_name AS actor_name
@@ -51,7 +52,7 @@ export async function listAuditLogs(sql, identity, input) {
   // Contagem com teto: lê no máximo cap+1 linhas em vez de varrer audit_logs inteira a cada
   // página. Se passar do teto, o total é um LIMITE INFERIOR (totalIsLowerBound = true).
   const cap = C.LIMITS.AUDIT_COUNT_CAP;
-  const countRows = await sql(
+  const countRows = await queryText(sql,
     `SELECT count(*) AS total FROM (SELECT 1 FROM audit_logs a ${whereClause} LIMIT ${cap + 1}) capped`,
     params
   );

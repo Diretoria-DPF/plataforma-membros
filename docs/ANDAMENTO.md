@@ -2,6 +2,11 @@
 
 **Atualizado em 2026-10-08.** Para retomar: leia as seções "Atualização de 2026-10-08" e "Atualização de 2026-10-08 (rodada 2)" (logo antes de "Pull requests"), depois `docs/AMBIENTES.md` (runbook de ativação) e `docs/riscos-residuais.md`. O plano completo, com DoD e rollback por fase, está em `C:\Users\Administrador\.claude\plans\c-users-administrador-desktop-an-lise-c-merry-reddy.md`.
 
+## Atualização de 2026-12-01: auditoria do ambiente e compatibilidade com o driver do Neon 1.x
+- Estado conferido (testes, banco, flags, CI, PRs e ramos) e pontos de continuidade em `docs/AUDITORIA_2026-12-01.md`.
+- **O PR #263 (Neon 1.2.1) quebraria 6 consultas em produção**; corrigido com `worker/src/dbQuery.js` (`queryText`), compatível
+  com as duas versões. Depois de mesclar, pedir `@dependabot rebase` no #263.
+
 ## Atualização de 2026-11-29: módulos nativos e Farmacoterapia (PW) na Clínica
 - **O que entrou:**
   - **Clínica Virtual:** aba "Farmacoterapia (PW)" com a tabela PW (Cipolle/Strand/Morley) e o plano de cuidado por caixas de

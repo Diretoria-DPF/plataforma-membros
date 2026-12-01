@@ -13,6 +13,7 @@ import * as C from '../constants.js';
 import * as S from '../security.js';
 import * as E from '../errors.js';
 import * as Logging from '../logging.js';
+import { queryText } from '../dbQuery.js';
 
 function assertAdmin(identity) {
   S.requireRole(identity, [C.ROLES.ADMIN]);
@@ -57,7 +58,7 @@ export async function listUsers(sql, identity, input) {
   const limitParamIndex = params.length + 1;
   const offsetParamIndex = params.length + 2;
 
-  const rows = await sql(
+  const rows = await queryText(sql,
     `SELECT id, full_name, email, role, status, email_confirmed_at, created_at, league_position, directorate
      FROM profiles ${whereClause}
      ORDER BY ${sortColumn} ${sortDirection}
@@ -65,7 +66,7 @@ export async function listUsers(sql, identity, input) {
     params.concat([pageSize, offset])
   );
 
-  const countRows = await sql(`SELECT count(*) AS total FROM profiles ${whereClause}`, params);
+  const countRows = await queryText(sql, `SELECT count(*) AS total FROM profiles ${whereClause}`, params);
 
   return {
     success: true,
