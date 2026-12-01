@@ -32,12 +32,16 @@ on:
       - 'frontend/llms.txt'
       - '.github/workflows/worker-test.yml'
   workflow_dispatch: {}
+  # Também é chamado pelos deploys (deploy-frontend-cloudflare.yml, deploy-worker.yml): nada vai para o ar sem
+  # estes testes passarem no código exato que será publicado.
+  workflow_call: {}
 
 permissions:
   contents: read
 
 concurrency:
-  group: tests-${{ github.ref }}
+  # O nome do workflow que chamou entra no grupo: a execução de um deploy não cancela a de um PR, e vice-versa.
+  group: tests-${{ github.workflow }}-${{ github.ref }}
   cancel-in-progress: true
 
 jobs:
