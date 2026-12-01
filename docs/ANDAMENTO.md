@@ -8,6 +8,8 @@
   com as duas versões. Depois de mesclar, pedir `@dependabot rebase` no #263.
 - No mesmo PR (#265): desempenho do Laboratório na conta (flag `lab_boletim_conta_enabled`), quiz do Lâminas no desempenho
   (migração 059 **já aplicada** em produção em 01/12, com backup `backup-pre-059-2026-12-01`), atalhos do app instalado (MOB-08) e e2e de tema estável.
+- Ainda no #265: "Reportar erro" no Bulário e no Lâminas, Bulário sem avisos de rascunho, Atlas em lista sem 3D (MOB-11,
+  flag `listaSem3D`) e a minuta jurídica de certificados e desempenho do Laboratório. Detalhes em `docs/AUDITORIA_2026-12-01.md`.
 
 ## Atualização de 2026-11-29: módulos nativos e Farmacoterapia (PW) na Clínica
 - **O que entrou:**

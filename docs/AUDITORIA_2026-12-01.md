@@ -42,7 +42,14 @@ Depois que esta correção entrar na `main`, o Dependabot precisa refazer o #263
 
 **Conferido e já resolvido no código (o quadro da auditoria geral estava desatualizado):** SEC-10 (`getState()` sem token), OPS-06 (`httpStatus.js`), OPS-08 (`client-errors.js` + `apiLogClientError`), ROL-05 (RLS forçado nas 82 tabelas de produção), MOB-02 (fila offline do quiz), ENG-01 ("Continuar de onde parou"), ENG-03 (quiz diário), ENG-07 (novidades).
 
-**Ainda abertos (agente):** MOB-11 (Atlas sem WebGL; passar pelos agentes do Atlas), MOB-05 (imagens WebP/AVIF), MOB-06 (fontes e alvos do Laboratório), TEC-01 (vendorizar libs do jsDelivr), CON-01 (selo "ainda não revisada"), e2e `lab-experiencia` com contraste de `#molDensity` no tema claro (já falha na `main`, fora do CI), revisar #257–#261 (Actions com salto de versão maior), versão do cache (`sw.js`) depois da mescla.
+**Segunda rodada (01/12, decisões da entrevista):**
+6. Migração 059 aplicada em produção (backup `backup-pre-059-2026-12-01`).
+7. CON-01: "Reportar erro" também na ficha do Bulário e na devolutiva do Lâminas (capturas aprovadas).
+8. Bulário sem os avisos "Rascunho: revisar com farmacêutico" no texto público (decisão do dono). **Lâminas e Saúde ainda mostram o mesmo aviso**: aplicar a mesma decisão se o dono confirmar.
+9. MOB-11: Atlas em lista quando falta WebGL 2 ou o 3D é por software (flag `listaSem3D`, ligada); e2e `atlas-sem-3d` com axe; suíte do Atlas (634 verificações) verde. Capturas em `docs/qa/capturas-atlas-lista-2026-12-01/`, aguardando aprovação.
+10. Minuta jurídica: `docs/juridico/MINUTA_CERTIFICADOS_E_LABORATORIO.md` (inclui o achado da seção 6 da Política desatualizada).
+
+**Ainda abertos (agente):** MOB-05 (imagens WebP/AVIF), MOB-06 (fontes e alvos do Laboratório), TEC-01 (vendorizar libs do jsDelivr), CON-01 (selo "ainda não revisada"), e2e `lab-experiencia` com contraste de `#molDensity` no tema claro (já falha na `main`, fora do CI), revisar #257–#261 (Actions com salto de versão maior), versão do cache (`sw.js`) depois da mescla.
 
 **Ramos para apagar** (o proxy da sessão não permite; o dono apaga): 12 com PR mesclado (`chore/cache-v49…v53`, `feat/blog-novembro-azul`, `feat/memoria-acordeao`, `feat/t2-jornada-memoria`, `fix/aprender-blocos`, `fix/cursos-e2e-estavel`, `fix/desktop-lateral-sobreposicao`, `fix/limpeza-visual`) e 2 sem commit fora da `main` (`claude/modulos-nativos`, `claude/modulos-treino`). **Também podem ser apagados (analisados em 01/12, nada a aproveitar):** `claude/upbeat-mccarthy-yv39ed` (adiciona e depois remove o portfólio, que foi para o `dpf-labs`), `fix/demo-sem-persistencia` (o mesmo conteúdo já está na `main`: `demo-storage.js`, seus testes e o e2e `demo`) e `fix/atlas-stage1-data-selection` (a `main` já sincroniza a seleção com o estado em `engine/selection.js`, linhas 102–118).
 
