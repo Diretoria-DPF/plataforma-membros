@@ -136,3 +136,13 @@ test('3D das espécies: ligações com comprimento real, mesma conectividade e q
   }
   assert.ok(total >= 140, `só ${total} espécies com 3D`);
 });
+
+test('grupos funcionais da bancada (painel/grupos-especies.json) estão em dia: rode node tools/lab/gerar-grupos-bancada.mjs', async () => {
+  const fs = require('node:fs');
+  const { gerar } = await import('../../tools/lab/gerar-grupos-bancada.mjs');
+  const atual = fs.readFileSync(new URL('../modulos/laboratorio/painel/grupos-especies.json', import.meta.url), 'utf8');
+  assert.equal(atual, await gerar());
+  const j = JSON.parse(atual);
+  assert.deepEqual(j.especies['O=C(O)C1=CC=CC=C1O'], ['acido_carboxilico', 'fenol', 'anel_aromatico'], 'ácido salicílico');
+  for (const ids of Object.values(j.especies)) ids.forEach((id) => assert.ok(j.grupos[id] && j.grupos[id].nome, id));
+});
