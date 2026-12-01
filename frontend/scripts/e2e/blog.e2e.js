@@ -404,7 +404,7 @@ async function instalavelNoIphone() {
   }
 }
 
-/** Rodapé público (CONTRATO §3): footer.pub-rodape logo depois de main, 6 links absolutos na ordem, alvo vertical >= 44 px,
+/** Rodapé público (CONTRATO §3): footer.pub-rodape logo depois de main, 7 links absolutos na ordem, alvo vertical >= 44 px,
  *  abaixo do último .blog-contato (feed e post) e, no post, sem cruzar a barra flutuante ao fim da rolagem. */
 const LINKS_DO_RODAPE = [
   ['/liga.html', 'Conheça a LAIFT'],
@@ -413,6 +413,7 @@ const LINKS_DO_RODAPE = [
   ['/blog.html', 'Blog'],
   ['/termos.html', 'Termos de Uso'],
   ['/privacidade.html', 'Privacidade'],
+  ['/licencas.html', 'Créditos e licenças'],
 ];
 
 function cruzam(a, b) {
@@ -436,7 +437,7 @@ async function rodapePublico(caminho, largura, altura) {
     const links = app.page.locator('footer.pub-rodape .pub-rodape__links a');
     const hrefs = await links.evaluateAll((els) => els.map((el) => el.getAttribute('href')));
     const textos = (await links.allTextContents()).map((t) => t.trim());
-    check(JSON.stringify(hrefs) === JSON.stringify(LINKS_DO_RODAPE.map(([href]) => href)), `${rotulo}: 6 links absolutos na ordem (achou: ${hrefs.join(' ')})`);
+    check(JSON.stringify(hrefs) === JSON.stringify(LINKS_DO_RODAPE.map(([href]) => href)), `${rotulo}: ${LINKS_DO_RODAPE.length} links absolutos na ordem (achou: ${hrefs.join(' ')})`);
     check(JSON.stringify(textos) === JSON.stringify(LINKS_DO_RODAPE.map(([, texto]) => texto)), `${rotulo}: textos dos links na ordem`);
     for (const link of await links.all()) {
       const caixa = await link.boundingBox();

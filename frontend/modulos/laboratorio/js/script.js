@@ -496,7 +496,8 @@
   let pedidoEstrutura = 0;
   function desenharEstruturaSmiles(smiles, nomeExibicao, pubchemQuery, formula, peso) {
     const pedido = ++pedidoEstrutura;
-    if (smiles && smiles !== '--' && typeof SmilesDrawer === 'undefined' && !vendorFim.smiles) {
+    // Misturas e sais (SMILES com ".") não usam o SmilesDrawer: vão direto para a imagem, sem esperar a biblioteca.
+    if (smiles && smiles !== '--' && !smiles.includes('.') && typeof SmilesDrawer === 'undefined' && !vendorFim.smiles) {
       carregarVendor('smiles').then(() => {
         if (pedido === pedidoEstrutura) desenharEstruturaSmiles(smiles, nomeExibicao, pubchemQuery, formula, peso);
       });
@@ -524,6 +525,7 @@
     if (placeholder) placeholder.style.display = 'none';
 
     let desenhouComSucesso = false;
+    let reservaPedida = false; // o erro do SmilesDrawer já pede a imagem de reserva; não pedir de novo abaixo
 
     if (typeof SmilesDrawer !== 'undefined' && !smiles.includes('.')) {
       try {
@@ -540,6 +542,7 @@
           smilesDrawerInstance.draw(tree, 'moleculeCanvas', 'dark', false);
           desenhouComSucesso = true;
         }, function() {
+          reservaPedida = true;
           if (pedido === pedidoEstrutura) carregarImagemExterna(smiles, nomeExibicao, pubchemQuery, formula, peso);
         });
       } catch (err) {
@@ -547,7 +550,7 @@
       }
     }
 
-    if (!desenhouComSucesso) {
+    if (!desenhouComSucesso && !reservaPedida) {
       carregarImagemExterna(smiles, nomeExibicao, pubchemQuery, formula, peso);
     }
 
@@ -1089,29 +1092,30 @@
     if (!sel || !vessel) return;
 
     const v = sel.value;
+    // Proporção da vidraria (--kw/--kh) sobre o tamanho-base da tela (lab-leiaute.css)
     vessel.className = 'glass-vessel';
     sys.isClosed = false;
 
     if (v === 'tubo_20') {
       sys.maxVol = 20;
       vessel.classList.add('vessel-beaker');
-      vessel.style.width = '55px';
-      vessel.style.height = '180px';
+      vessel.style.setProperty('--kw', '0.29');
+      vessel.style.setProperty('--kh', '0.78');
     } else if (v === 'becker_250') {
       sys.maxVol = 250;
       vessel.classList.add('vessel-beaker');
-      vessel.style.width = '190px';
-      vessel.style.height = '230px';
+      vessel.style.setProperty('--kw', '1');
+      vessel.style.setProperty('--kh', '1');
     } else if (v === 'becker_1000') {
       sys.maxVol = 1000;
       vessel.classList.add('vessel-beaker');
-      vessel.style.width = '230px';
-      vessel.style.height = '260px';
+      vessel.style.setProperty('--kw', '1.21');
+      vessel.style.setProperty('--kh', '1.13');
     } else if (v === 'erlen_250') {
       sys.maxVol = 250;
       vessel.classList.add('vessel-flask');
-      vessel.style.width = '190px';
-      vessel.style.height = '230px';
+      vessel.style.setProperty('--kw', '1');
+      vessel.style.setProperty('--kh', '1');
       sys.isClosed = true;
     }
 
@@ -1801,6 +1805,8 @@
 
   // 18. INTEGRAÇÃO BIDIRECIONAL COM O ESTÚDIO 3D (BROADCASTCHANNEL, IFRAME & LOCALSTORAGE)
 
+  window.abrirReacoes = function() { window.location.href = 'reacoes/index.html'; };
+
   window.abrirStudio = function() {
     const modal = document.getElementById('studioIframeModal');
     const iframe = document.getElementById('studioIframe');
@@ -1903,7 +1909,7 @@
   // (ver ../shared/safe-dom.js). O chat do preceptor (lab-preceptor.js)
   // entra com enviarDuvidaRapida/limparChatPreceptor.
   LaiftDom.delegateActions(document, [
-    'toggleLabFullscreen', 'abrirStudio', 'fecharStudio', 'abrirManual', 'fecharManual',
+    'toggleLabFullscreen', 'abrirStudio', 'abrirReacoes', 'fecharStudio', 'abrirManual', 'fecharManual',
     'iniciarAdicao', 'pararAdicao', 'desfazerAcao', 'setModoTermico', 'toggleAgitador',
     'resetarLaboratorio', 'toggleLabChat', 'toggleFoco', 'switchRightTab', 'setModoVisualizacao',
     'abrirDossieCompostoAtual', 'fecharDossieLab', 'limparCurvaPH', 'limparRegistro',
@@ -1999,7 +2005,11 @@
   }
   initSmilesDrawer();
 
+  // Redesenho de segurança do reagente inicial. Só vale se nada foi desenhado depois de agendado: antes ele passava por
+  // cima da molécula que a pessoa (ou o teste) abriu nesses 150 ms.
+  const pedidoNoBoot = pedidoEstrutura;
   setTimeout(() => {
+    if (pedidoEstrutura !== pedidoNoBoot) return;
     const sel = getSelectedReagent();
     if (sel) atualizarInspecaoMolecular(sel);
   }, 150);

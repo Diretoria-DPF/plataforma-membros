@@ -15,6 +15,11 @@ Arquivo-mestre para retomar o trabalho em **qualquer chat novo**, sem depender d
   dispara, integra os arquivos quentes (`index.html`, `app.js`, `scripts/build.js`, `sw.js`), roda build/e2e, comita e abre a PR.
 - **O dono só revisa e mescla.** Nada de auto-merge. PR sem linhas de atribuição nos commits.
 - **Portão visual:** capturas (375 e 1280 px, claro e escuro) aprovadas pelo dono **antes** de abrir PR de interface.
+- **Testes sempre (pedido do dono em 01/12/2026: "nada sobe quebrado").** Antes de cada push: `npm run build`, os unitários
+  completos (`node --test frontend/scripts/*.test.mjs frontend/scripts/atlas/*.test.mjs`) e os e2e da área mexida (e os de
+  `csp`, `sem-sobreposicao` e `lab-mobile` quando a mudança é de interface). Na publicação, o **portão de testes** dos deploys
+  roda tudo de novo no commit que vai para o ar (ver `docs/DEPLOYMENT.md`, "Portão de testes"); falhou, não publica. Depois de
+  publicar, o teste de fumaça confere a produção. `frontend/scripts/portao-deploy.test.mjs` falha se o portão for removido.
 - **Sem invenção:** vagas, datas, notas, pesos e nomes de pessoa ficam "a divulgar". Texto de saúde só com fonte aberta verificada.
   Detalhe de segurança (ex.: validade do QR de presença) não vai em texto público.
 - **Interface:** tudo como concluído (nada de "em revisão", "planejado", "proposta", "pendente").

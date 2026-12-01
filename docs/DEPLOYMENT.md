@@ -119,6 +119,20 @@ Para usar um modelo só, ponha o mesmo valor nas duas vars `GROQ_MODEL_*`.
 Cotas diárias por papel e o disjuntor global (3.000 chamadas/dia) ficam em
 `worker/src/constants.js` (`AI_QUOTAS`, `AI_GLOBAL_DAILY_MAX`).
 
+## Portão de testes (nada sobe sem validação)
+
+Pedido da Diretoria em 01/12/2026. Os dois deploys de produção chamam os **mesmos workflows de teste dos PRs** e rodam de
+novo no commit exato que vai para o ar; qualquer falha **bloqueia** a publicação:
+
+| Deploy | Testes antes de publicar | Depois de publicar |
+|---|---|---|
+| Front (`deploy-frontend-cloudflare.yml`) | unitários do front e do Atlas; e2e `csp` e `smoke`; `worker-test.yml` (Worker, migrações SQL, unitários, ferramentas de banco); `e2e-modulos.yml` (módulos); `atlas-e2e.yml` (Atlas) | `tools/ci/smoke.mjs` no site e na API do ambiente |
+| Worker (`deploy-worker.yml`) | `worker-test.yml` inteiro + `npm test` da Worker | `tools/ci/smoke.mjs` em laift.com.br e api.laift.com.br |
+
+Os três workflows de teste aceitam `workflow_call`; o grupo de concorrência inclui o nome do workflow que chamou, para a
+execução de um deploy não cancelar a de um PR. O teste `frontend/scripts/portao-deploy.test.mjs` falha se o portão for
+removido. Publicar à mão (Actions → Run workflow) passa pelo mesmo portão.
+
 ## 4. Deploy do Worker
 
 ### Publicação automática (recomendada, sem terminal)

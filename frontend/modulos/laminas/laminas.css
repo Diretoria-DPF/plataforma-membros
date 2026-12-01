@@ -46,3 +46,36 @@
 .la-camada { display: flex; align-items: center; gap: 8px; min-height: 44px; cursor: pointer; }
 .la-camada input { width: 22px; height: 22px; margin: 0; accent-color: var(--module-accent); }
 .la-chip { border-radius: var(--laift-radius-pill); font-size: 0.9rem; }
+
+/* Aba Células do sangue (sangue.js): árvore à esquerda e ficha à direita no desktop; empilhadas no celular. */
+.sg-corpo { display: grid; gap: 16px; grid-template-columns: 1fr; }
+@media (min-width: 900px) { .sg-corpo { grid-template-columns: minmax(260px, 340px) 1fr; align-items: start; } }
+.sg-arvore { border: 1px solid var(--laift-border); border-radius: var(--laift-radius-md, 10px); padding: 12px; background: var(--laift-surface); }
+.sg-ramo { list-style: none; margin: 0; padding-left: 16px; border-left: 2px solid var(--laift-border); }
+.sg-raiz { padding-left: 0; border-left: 0; }
+.sg-no { margin: 4px 0; }
+.sg-celula { min-height: 44px; width: 100%; text-align: left; padding: 6px 10px 6px 26px; border-radius: 8px; border: 1px solid transparent; background: none; color: var(--laift-text); font: inherit; cursor: pointer; position: relative; }
+.sg-celula::before { content: ''; position: absolute; left: 9px; top: 50%; width: 10px; height: 10px; margin-top: -5px; border-radius: 50%; border: 2px solid var(--module-accent, #0f6f62); }
+.sg-celula.sg-madura::before { background: var(--module-accent, #0f6f62); }
+.sg-celula[aria-pressed="true"] { background: var(--module-accent-soft, rgba(15, 111, 98, 0.12)); border-color: var(--module-accent, #0f6f62); font-weight: 700; }
+.sg-legenda { list-style: none; padding: 0; margin: 10px 0 0; display: flex; flex-direction: column; gap: 4px; }
+.sg-legenda li { display: flex; align-items: center; gap: 6px; }
+.sg-ponto { display: inline-block; width: 10px; height: 10px; border-radius: 50%; border: 2px solid var(--module-accent, #0f6f62); }
+.sg-ponto-madura { background: var(--module-accent, #0f6f62); }
+.sg-titulo { margin: 0 0 8px; }
+.sg-resumo { margin: 12px 0; }
+.sg-trilha { margin: 4px 0 8px; padding-left: 20px; }
+.sg-trilha li { margin: 2px 0; }
+.sg-link { background: none; border: 0; padding: 4px 0; min-height: 32px; color: var(--module-accent, #0f6f62); text-decoration: underline; font: inherit; cursor: pointer; }
+.sg-lista { margin: 4px 0; padding-left: 20px; }
+.sg-chips { list-style: none; margin: 4px 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px; }
+.sg-chip { padding: 3px 10px; border-radius: 999px; border: 1px solid var(--laift-border); font-size: 0.85rem; }
+.sg-referencias, .sg-creditos { margin-top: 16px; padding-top: 12px; border-top: 1px solid var(--laift-border); }
+
+/* Foto real (Human Protein Atlas) na ficha da célula, com legenda e crédito */
+.sg-foto { margin: 12px 0 4px; }
+.sg-foto img { display: block; width: 100%; max-width: 420px; height: auto; aspect-ratio: 1; border-radius: 10px; border: 1px solid var(--laift-border); background: var(--laift-surface-alt); }
+.sg-foto figcaption { margin-top: 8px; max-width: 60ch; }
+.sg-foto-legenda { margin: 0 0 4px; line-height: 1.45; }
+.sg-foto-credito { margin: 0; line-height: 1.5; }
+.sg-foto-credito a { overflow-wrap: anywhere; }

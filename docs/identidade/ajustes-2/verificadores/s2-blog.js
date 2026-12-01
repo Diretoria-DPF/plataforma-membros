@@ -21,7 +21,7 @@ const ROSA = {
 };
 const LINKS_RODAPE = [
   ['/liga.html', 'Conheça a LAIFT'], ['/processo-seletivo.html', 'Processo seletivo'], ['/edital.html', 'Edital'],
-  ['/blog.html', 'Blog'], ['/termos.html', 'Termos de Uso'], ['/privacidade.html', 'Privacidade'],
+  ['/blog.html', 'Blog'], ['/termos.html', 'Termos de Uso'], ['/privacidade.html', 'Privacidade'], ['/licencas.html', 'Créditos e licenças'],
 ];
 
 function estaticos(app) {
@@ -154,7 +154,7 @@ async function rodape(app, caminho, tema, largura) {
     v.confere(s.borda >= 1, `${onde}: estilo do rodapé de publico.css aplicado (borda superior ${s.borda} px)`);
     if (s.fimContato !== null) v.confere(s.fimContato <= s.topo, `${onde}: rodapé abaixo de "Fale com a Liga"`);
     const pares = s.links.map((l) => [l.href, l.texto]);
-    v.confere(JSON.stringify(pares) === JSON.stringify(LINKS_RODAPE), `${onde}: 6 links do rodapé, absolutos e na ordem (${pares.map((p) => p[0]).join(' ')})`);
+    v.confere(JSON.stringify(pares) === JSON.stringify(LINKS_RODAPE), `${onde}: ${LINKS_RODAPE.length} links do rodapé, absolutos e na ordem (${pares.map((p) => p[0]).join(' ')})`);
     v.confere(s.links.length > 0 && s.links.every((l) => l.h >= 44), `${onde}: links do rodapé com alvo >= 44 px`);
     v.confere(s.transborda <= 0, `${onde}: sem rolagem horizontal`);
     await page.evaluate(() => window.scrollTo(0, document.scrollingElement.scrollHeight));

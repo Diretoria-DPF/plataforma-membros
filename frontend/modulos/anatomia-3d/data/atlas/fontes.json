@@ -25,7 +25,11 @@
     { "id": "gardner", "titulo": "Anatomia: Estudo Regional do Corpo Humano", "autores": "Gardner E, Gray DJ, O'Rahilly R", "edicao": "4ª", "tipo": "textbook" },
     { "id": "machado", "titulo": "Neuroanatomia Funcional", "autores": "Machado A, Haertel LM", "edicao": "3ª", "tipo": "textbook" },
     { "id": "curi", "titulo": "Fisiologia Básica", "autores": "Curi R, Procopio J (orgs.)", "edicao": "2ª", "tipo": "textbook" },
-    { "id": "airton", "titulo": "Farmacologia Clínica", "autores": "a confirmar pelo conselho (provável: Fuchs FD, Wannmacher L — Farmacologia Clínica e Terapêutica)", "edicao": "6ª", "tipo": "textbook", "confirmar": true }
+    { "id": "airton", "titulo": "Farmacologia Clínica", "autores": "a confirmar pelo conselho (provável: Fuchs FD, Wannmacher L — Farmacologia Clínica e Terapêutica)", "edicao": "6ª", "tipo": "textbook", "confirmar": true },
+    { "id": "hoffbrand", "titulo": "Fundamentos em Hematologia de Hoffbrand (Essential Haematology)", "autores": "Hoffbrand AV, Moss PAH", "edicao": "7ª (Artmed, 2017)", "tipo": "textbook" },
+    { "id": "zago", "titulo": "Tratado de Hematologia", "autores": "Zago MA, Falcão RP, Pasquini R", "edicao": "1ª (Atheneu, 2013) — conferir no exemplar", "tipo": "textbook" },
+    { "id": "verrastro", "titulo": "Hematologia e Hemoterapia: fundamentos de morfologia, fisiologia, patologia e clínica", "autores": "Verrastro T, Lorenzi TF, Wendel Neto S", "edicao": "1ª (Atheneu, 2005) — conferir no exemplar", "tipo": "textbook" },
+    { "id": "lehninger", "titulo": "Princípios de Bioquímica de Lehninger", "autores": "Nelson DL, Cox MM", "edicao": "6ª (Artmed, 2014)", "tipo": "textbook" }
   ],
   "excecoesPermitidas": true,
   "dominiosPermitidos": ["pt.wikipedia.org", "www.wikidata.org", "humanatlas.io", "www.ebi.ac.uk", "obolibrary.org"]

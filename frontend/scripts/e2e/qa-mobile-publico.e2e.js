@@ -11,7 +11,7 @@
 const { startApp, check } = require('./harness');
 
 const PHONES = [{ w: 320, h: 568 }, { w: 360, h: 800 }, { w: 390, h: 844 }];
-const PAGES = ['privacidade.html', 'termos.html', '404.html', 'liga.html', 'blog.html', 'edital.html', 'processo-seletivo.html', 'biblioteca.html'];
+const PAGES = ['privacidade.html', 'termos.html', 'licencas.html', '404.html', 'liga.html', 'blog.html', 'edital.html', 'processo-seletivo.html', 'biblioteca.html'];
 
 /** Rolagem horizontal da página e controles de navegação (voltar e rodapé) com menos de 44 px. */
 function probe() {

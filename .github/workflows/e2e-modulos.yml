@@ -1,19 +1,23 @@
 name: Testes e2e dos módulos
 
 # Roda as suítes e2e dos módulos que não entram no check do Atlas (atlas-e2e.yml).
-# É um workflow separado e sem `needs`: não bloqueia nem atrasa os outros jobs.
+# Nos PRs é um workflow separado e sem `needs`. No deploy do front (workflow_call) ele é obrigatório: a
+# publicação só acontece se estas suítes passarem.
 # Só as suítes que passam de forma estável ficam na lista; as quebradas ficam
 # de fora até serem consertadas, e a lista é o registro disso.
 on:
   pull_request:
   workflow_dispatch: {}
+  # Também é chamado pelos deploys (deploy-frontend-cloudflare.yml, deploy-worker.yml): nada vai para o ar sem
+  # estes testes passarem no código exato que será publicado.
+  workflow_call: {}
 
 permissions:
   contents: read
 
 # Um push novo na mesma PR cancela a execução anterior (poupa minutos do GitHub Actions).
 concurrency:
-  group: e2e-modulos-${{ github.ref }}
+  group: e2e-modulos-${{ github.workflow }}-${{ github.ref }}
   cancel-in-progress: true
 
 jobs:
@@ -64,4 +68,4 @@ jobs:
           liga entrada-v2 profile-v2 parsers apis assistant casca-robusta
           qa-mobile-clinica qa-mobile-cracha qa-mobile.
           lab-mobile lab-motor lab-tutor
-          cursos sem-sobreposicao learn-metricas memory atalhos
+          cursos sem-sobreposicao learn-metricas memory atalhos reacoes laminas-sangue

@@ -7,8 +7,11 @@ name: Publicar front-end na Cloudflare (Workers static assets)
 # mão (aba Actions → este workflow → escolha a branch em "Use workflow from").
 # Qualquer outra branch é recusada: nada de publicar branch de trabalho em produção.
 #
-# Antes de publicar, roda os testes unitários do front e os e2e "csp" e "smoke"
-# (um CSP quebrado ou um script externo não liberado BLOQUEIA a publicação).
+# PORTÃO DE TESTES (pedido da Diretoria, 01/12/2026: "nada sobe sem os testes de validação"). Antes de publicar,
+# roda no código exato que vai para o ar: os unitários do front (com as dependências instaladas antes, porque os
+# testes de química usam o RDKit), os e2e "csp" e "smoke", e chama os mesmos workflows de teste dos PRs:
+# worker-test.yml (Worker, migrações, unitários e ferramentas de banco), e2e-modulos.yml (módulos) e
+# atlas-e2e.yml (Atlas). Qualquer falha BLOQUEIA a publicação.
 # Depois de publicar, tools/ci/smoke.mjs confere o site e a API do ambiente.
 # A página /biblioteca busca o catálogo AO VIVO na API (sem rebuild); o job de deploy só
 # grava o instantâneo da primeira pintura (SEO e reserva). Não há schedule.
@@ -56,16 +59,17 @@ jobs:
             *) echo "::error::Este workflow só publica a partir da branch main (produção) ou staging (homologação). Escolha uma delas em \"Use workflow from\"."; exit 1 ;;
           esac
 
-      # SEO/robots, domínio, MFA, PWA, home, staging… Não precisam de npm install.
-      - name: Testes unitários do front
-        run: node --test frontend/scripts/*.test.mjs frontend/redirect-www/*.test.mjs
-
+      # As dependências vêm ANTES dos unitários: os testes de química (reações, grupos funcionais, base de
+      # conhecimento) usam o RDKit (@rdkit/rdkit). Sem isso o deploy falhava logo no 1º passo.
       - name: Instala dependências do front e o navegador do Playwright
         working-directory: frontend
         run: |
           npm ci || npm install
-          npm install --no-save playwright@1.64.1
+          npm install --no-save playwright@1.64.1 axe-core
           npx playwright install --with-deps chromium
+
+      - name: Testes unitários do front e do Atlas
+        run: node --test frontend/scripts/*.test.mjs frontend/scripts/atlas/*.test.mjs frontend/redirect-www/*.test.mjs
 
       - name: Gera o build
         working-directory: frontend
@@ -76,8 +80,16 @@ jobs:
         working-directory: frontend
         run: node scripts/e2e/run.js csp smoke
 
+  # Os mesmos testes dos PRs, rodando de novo no commit que será publicado.
+  validacao-worker-e-unitarios:
+    uses: ./.github/workflows/worker-test.yml
+  validacao-modulos:
+    uses: ./.github/workflows/e2e-modulos.yml
+  validacao-atlas:
+    uses: ./.github/workflows/atlas-e2e.yml
+
   publicar:
-    needs: testes
+    needs: [testes, validacao-worker-e-unitarios, validacao-modulos, validacao-atlas]
     runs-on: ubuntu-latest
     environment: ${{ github.ref_name == 'main' && 'production' || 'staging' }}
     env:

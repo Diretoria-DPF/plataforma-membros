@@ -1,0 +1,86 @@
+{
+ "versao": 1,
+ "criterio": "patente encontrada = processo descrito e reivindicado; evidência de que funciona, não prova final",
+ "verificacoes": [
+  {
+   "reacao": "sintese-aas",
+   "consulta": "\"aspirin\" AND \"salicylic acid\"",
+   "fonte": "SureChEMBL (EMBL-EBI)",
+   "em": "2026-12-01",
+   "estado": "indisponível",
+   "detalhe": "HTTP 503"
+  },
+  {
+   "reacao": "sintese-paracetamol",
+   "consulta": "\"acetaminophen\" AND \"4-aminophenol\"",
+   "fonte": "SureChEMBL (EMBL-EBI)",
+   "em": "2026-12-01",
+   "estado": "indisponível",
+   "detalhe": "HTTP 503"
+  },
+  {
+   "reacao": "cloridrato-lidocaina",
+   "consulta": "\"lidocaine hydrochloride\" AND \"lidocaine\"",
+   "fonte": "SureChEMBL (EMBL-EBI)",
+   "em": "2026-12-01",
+   "estado": "indisponível",
+   "detalhe": "HTTP 503"
+  },
+  {
+   "reacao": "esterificacao-fischer",
+   "consulta": "\"ethyl acetate\" AND \"acetic acid\"",
+   "fonte": "SureChEMBL (EMBL-EBI)",
+   "em": "2026-12-01",
+   "estado": "indisponível",
+   "detalhe": "HTTP 503"
+  },
+  {
+   "reacao": "nitracao-benzeno",
+   "consulta": "\"nitrobenzene\" AND \"benzene\"",
+   "fonte": "SureChEMBL (EMBL-EBI)",
+   "em": "2026-12-01",
+   "estado": "indisponível",
+   "detalhe": "HTTP 503"
+  },
+  {
+   "reacao": "friedel-crafts-acilacao",
+   "consulta": "\"acetophenone\" AND \"benzene\"",
+   "fonte": "SureChEMBL (EMBL-EBI)",
+   "em": "2026-12-01",
+   "estado": "indisponível",
+   "detalhe": "HTTP 503"
+  },
+  {
+   "reacao": "hidrogenacao-eteno",
+   "consulta": "\"ethane\" AND \"ethylene\"",
+   "fonte": "SureChEMBL (EMBL-EBI)",
+   "em": "2026-12-01",
+   "estado": "indisponível",
+   "detalhe": "HTTP 503"
+  },
+  {
+   "reacao": "hidratacao-eteno",
+   "consulta": "\"ethanol\" AND \"ethylene\"",
+   "fonte": "SureChEMBL (EMBL-EBI)",
+   "em": "2026-12-01",
+   "estado": "indisponível",
+   "detalhe": "HTTP 503"
+  },
+  {
+   "reacao": "saponificacao-triglicerideo",
+   "consulta": "\"glycerol\" AND \"tripalmitin\"",
+   "fonte": "SureChEMBL (EMBL-EBI)",
+   "em": "2026-12-01",
+   "estado": "indisponível",
+   "detalhe": "HTTP 503"
+  },
+  {
+   "reacao": "fermentacao-alcoolica",
+   "consulta": "\"ethanol\" AND \"beta-D-glucopyranose\"",
+   "fonte": "SureChEMBL (EMBL-EBI)",
+   "em": "2026-12-01",
+   "estado": "indisponível",
+   "detalhe": "HTTP 503"
+  }
+ ]
+}
