@@ -397,7 +397,9 @@
     ctx.fillText(sTrunc, canvas.width / 2, 128);
   }
 
+  let geracaoImagem = 0; // o erro de uma imagem antiga não troca a imagem da molécula atual
   function carregarImagemExterna(smiles, nomeExibicao, pubchemQuery, formula, peso) {
+    const geracao = ++geracaoImagem;
     const canvas = document.getElementById('moleculeCanvas');
     const imgEl = document.getElementById('moleculeImg');
     const termo = pubchemQuery || nomeExibicao || smiles;
@@ -412,7 +414,9 @@
       const urlPubChem = `https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/${encodeURIComponent(termo)}/PNG?image_size=280x150`;
 
       imgEl.onerror = function() {
+        if (geracao !== geracaoImagem) return;
         imgEl.onerror = function() {
+          if (geracao !== geracaoImagem) return;
           imgEl.style.display = 'none';
           imgEl.removeAttribute('data-active');
           if (canvas && modoVisualizacao === '2D') canvas.style.display = 'block';
@@ -487,9 +491,15 @@
     }
   }
 
+  // Só o pedido mais recente desenha: com o SmilesDrawer ainda baixando, um pedido antigo que esperava podia rodar
+  // depois do atual e deixar na tela a estrutura da molécula anterior.
+  let pedidoEstrutura = 0;
   function desenharEstruturaSmiles(smiles, nomeExibicao, pubchemQuery, formula, peso) {
+    const pedido = ++pedidoEstrutura;
     if (smiles && smiles !== '--' && typeof SmilesDrawer === 'undefined' && !vendorFim.smiles) {
-      carregarVendor('smiles').then(() => desenharEstruturaSmiles(smiles, nomeExibicao, pubchemQuery, formula, peso));
+      carregarVendor('smiles').then(() => {
+        if (pedido === pedidoEstrutura) desenharEstruturaSmiles(smiles, nomeExibicao, pubchemQuery, formula, peso);
+      });
       return;
     }
     const canvas = document.getElementById('moleculeCanvas');
@@ -519,6 +529,7 @@
       try {
         initSmilesDrawer();
         SmilesDrawer.parse(smiles, function(tree) {
+          if (pedido !== pedidoEstrutura) return;
           if (modoVisualizacao === '2D') {
             canvas.style.display = 'block';
             if (imgEl) {
@@ -529,7 +540,7 @@
           smilesDrawerInstance.draw(tree, 'moleculeCanvas', 'dark', false);
           desenhouComSucesso = true;
         }, function() {
-          carregarImagemExterna(smiles, nomeExibicao, pubchemQuery, formula, peso);
+          if (pedido === pedidoEstrutura) carregarImagemExterna(smiles, nomeExibicao, pubchemQuery, formula, peso);
         });
       } catch (err) {
         console.warn('[SmilesDrawer] Erro:', err);
