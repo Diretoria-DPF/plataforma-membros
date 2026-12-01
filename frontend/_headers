@@ -125,6 +125,14 @@ https://:version.:name.:subdomain.workers.dev/*
   ! Cache-Control
   Cache-Control: public, max-age=300
 
+# MOB-05: ícones do app e a marca (PNG sem versão no nome): 1 dia de cache e, depois, a cópia antiga serve por até
+# 7 dias enquanto a nova é buscada. Trocar a imagem chega a todos em até 1 dia, sem precisar de hash no nome.
+/icons/*
+  Cache-Control: public, max-age=86400, stale-while-revalidate=604800
+
+/modulos/cracha/*.png
+  Cache-Control: public, max-age=86400, stale-while-revalidate=604800
+
 # MOB-09: cache longo e imutável SÓ onde a versão está no próprio caminho (a pasta traz o número da
 # versão e o <script> confere o hash por SRI): trocar de versão = trocar de URL. Nada do shell
 # (HTML, sw.js, JS/CSS próprios) entra aqui: esses nomes não têm hash e continuam revalidando a cada

@@ -74,7 +74,7 @@
     inner.className = 'splash-inner';
     var logo = doc.createElement('img');
     logo.className = 'splash-logo';
-    logo.setAttribute('src', 'modulos/cracha/laift-marca.png');
+    logo.setAttribute('src', 'modulos/cracha/laift-marca-336.png');
     logo.setAttribute('alt', '');
     logo.setAttribute('width', '96');
     logo.setAttribute('height', '96');
