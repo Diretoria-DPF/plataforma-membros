@@ -6,7 +6,8 @@
 // Aba "Sangue" do módulo Lâminas e célula (Atlas celular, plano docs/planos/QUIMICA-E-ATLAS-CELULAR.md, C5): a
 // hematopoese navegável, da célula-tronco às células maduras. Lê os dados conferidos do Atlas
 // (anatomia-3d/data/atlas/celulas/sangue.json, termos da Cell Ontology e da Gene Ontology) e as obras aprovadas
-// (fontes.json). Cada célula mostra de onde vem, o que origina, onde vive, as organelas e as funções. Só textContent.
+// (fontes.json). Cada célula mostra de onde vem, o que origina, onde vive, as organelas e as funções e, quando há,
+// uma foto real do Human Protein Atlas (celulas/sangue-fotos.json, CC BY-SA 4.0) com legenda e crédito. Só textContent.
 (function (root) {
   'use strict';
 
@@ -22,14 +23,18 @@
   function carregar() {
     if (carga) return carga;
     function json(u) { return root.fetch(u, { credentials: 'same-origin' }).then(function (r) { if (!r.ok) throw new Error(u); return r.json(); }); }
-    carga = Promise.all([json(BASE + 'celulas/sangue.json'), json(BASE + 'fontes.json')]).then(function (x) {
+    // As fotos são opcionais: se o arquivo faltar, a aba segue sem elas.
+    var fotos = json(BASE + 'celulas/sangue-fotos.json').catch(function () { return { fotos: [] }; });
+    carga = Promise.all([json(BASE + 'celulas/sangue.json'), json(BASE + 'fontes.json'), fotos]).then(function (x) {
       var obras = {};
       x[1].obras.forEach(function (o) { obras[o.id] = o; });
       var porId = {};
       x[0].celulas.forEach(function (c) { porId[c.id] = c; });
       var orgs = {};
       x[0].organelas.forEach(function (o) { orgs[o.id] = o; });
-      dados = { s: x[0], obras: obras, porId: porId, orgs: orgs };
+      var fotoDe = {};
+      (x[2].fotos || []).forEach(function (f) { fotoDe[f.celula] = f; });
+      dados = { s: x[0], obras: obras, porId: porId, orgs: orgs, fotoDe: fotoDe };
       return dados;
     }).catch(function () { carga = null; return null; });
     return carga;
@@ -75,6 +80,38 @@
     return nav;
   }
 
+  function link(texto, href) {
+    var a = el('a', '', texto);
+    a.href = href;
+    a.target = '_blank';
+    a.rel = 'noopener noreferrer';
+    return a;
+  }
+
+  /** Foto real com legenda e o crédito que a CC BY-SA pede: autor, licença (com link), alterações e link da fonte. */
+  function figura(f) {
+    var fig = el('figure', 'sg-foto');
+    var img = el('img');
+    img.src = BASE + 'celulas/' + f.arquivo;
+    img.alt = 'Microscopia: ' + f.tecido + ' corada para ' + f.proteina + ' (a legenda abaixo descreve a foto)';
+    img.width = 640;
+    img.height = 640;
+    img.loading = 'lazy';
+    img.decoding = 'async';
+    fig.appendChild(img);
+    var cap = el('figcaption');
+    cap.appendChild(el('p', 'sg-foto-legenda', f.legenda));
+    var cr = el('p', 'lm-mini sg-foto-credito');
+    cr.appendChild(doc.createTextNode('Foto: '));
+    cr.appendChild(link(f.credito, f.pagina));
+    cr.appendChild(doc.createTextNode(' · Licença '));
+    cr.appendChild(link(f.licenca, f.licencaUrl));
+    cr.appendChild(doc.createTextNode(' · ' + f.alteracoes[0].toUpperCase() + f.alteracoes.slice(1) + '.'));
+    cap.appendChild(cr);
+    fig.appendChild(cap);
+    return fig;
+  }
+
   function ficha(c, redesenhar) {
     var art = el('article', 'lm-secao sg-ficha');
     art.setAttribute('aria-labelledby', 'sg-ficha-titulo');
@@ -84,6 +121,8 @@
     art.appendChild(h);
     art.appendChild(el('span', 'lm-etiqueta', (c.madura ? 'Madura' : 'Em formação') + ' · ' + c.local));
     art.appendChild(el('p', 'sg-resumo', c.resumo));
+    var foto = dados.fotoDe[c.id];
+    if (foto) art.appendChild(figura(foto));
 
     var cadeia = linhagem(c);
     if (cadeia.length > 1) {
@@ -141,7 +180,7 @@
 
     var cred = el('footer', 'sg-creditos');
     cred.appendChild(el('h4', '', 'Créditos'));
-    cred.appendChild(el('p', 'lm-mini', 'Tipos celulares: Cell Ontology (CC BY 4.0). Organelas: Gene Ontology (CC BY 4.0). Termos consultados pela EBI (OLS). Textos e organização: LAIFT.'));
+    cred.appendChild(el('p', 'lm-mini', 'Tipos celulares: Cell Ontology (CC BY 4.0). Organelas: Gene Ontology (CC BY 4.0). Termos consultados pela EBI (OLS).' + (foto ? ' Foto: Human Protein Atlas (CC BY-SA 4.0), crédito na legenda.' : '') + ' Textos e organização: LAIFT.'));
     if (root.LaiftReviewSeal) {
       cred.appendChild(M.botao('Reportar erro', 'lm-btn-sec lm-reportar', function () {
         root.LaiftReviewSeal.report({ kind: 'célula', module: 'laminas-sangue', id: c.id, topic: c.nome, excerpt: c.resumo });

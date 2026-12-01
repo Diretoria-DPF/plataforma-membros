@@ -71,3 +71,11 @@
 .sg-chips { list-style: none; margin: 4px 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px; }
 .sg-chip { padding: 3px 10px; border-radius: 999px; border: 1px solid var(--laift-border); font-size: 0.85rem; }
 .sg-referencias, .sg-creditos { margin-top: 16px; padding-top: 12px; border-top: 1px solid var(--laift-border); }
+
+/* Foto real (Human Protein Atlas) na ficha da célula, com legenda e crédito */
+.sg-foto { margin: 12px 0 4px; }
+.sg-foto img { display: block; width: 100%; max-width: 420px; height: auto; aspect-ratio: 1; border-radius: 10px; border: 1px solid var(--laift-border); background: var(--laift-surface-alt); }
+.sg-foto figcaption { margin-top: 8px; max-width: 60ch; }
+.sg-foto-legenda { margin: 0 0 4px; line-height: 1.45; }
+.sg-foto-credito { margin: 0; line-height: 1.5; }
+.sg-foto-credito a { overflow-wrap: anywhere; }

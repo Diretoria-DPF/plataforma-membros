@@ -6,7 +6,7 @@
 /**
  * laminas-sangue.e2e.js — aba "Células do sangue" do módulo Lâminas e célula (Atlas celular, sangue): a árvore da
  * hematopoese mostra as 22 células, tocar numa abre a ficha com a linhagem até a célula-tronco, as organelas, as
- * referências e os créditos; nenhuma chamada a outro domínio.
+ * referências, a foto real do Human Protein Atlas com legenda e crédito, e os créditos; nenhuma chamada a outro domínio.
  */
 const { startApp, check } = require('./harness');
 const { axeGate } = require('./axe-gate');
@@ -51,6 +51,15 @@ module.exports = async function laminasSangue() {
       check(ficha.orgs.some((o) => /azurófilo/.test(o)), `${tag}: mostra os grânulos azurófilos`);
       check(/CL:0000775/.test(ficha.termo || ''), `${tag}: cita o termo da Cell Ontology (${ficha.termo})`);
       check(/Cell Ontology/.test(ficha.creditos) && /Gene Ontology/.test(ficha.creditos), `${tag}: créditos das ontologias`);
+      await f.waitForFunction(() => { const i = document.querySelector('.sg-foto img'); return i && i.complete && i.naturalWidth > 0; }, null, { timeout: 15000 });
+      const foto = await f.evaluate(() => ({
+        legenda: document.querySelector('.sg-foto-legenda').textContent,
+        credito: document.querySelector('.sg-foto-credito').textContent,
+        links: Array.from(document.querySelectorAll('.sg-foto-credito a')).map((a) => a.href),
+      }));
+      check(/mieloperoxidase/.test(foto.legenda), `${tag}: foto real do neutrófilo com legenda (${foto.legenda})`);
+      check(/Human Protein Atlas/.test(foto.credito) && foto.links.some((h) => h.includes('proteinatlas.org')) && foto.links.some((h) => h.includes('creativecommons.org/licenses/by-sa/4.0')), `${tag}: crédito do HPA com licença CC BY-SA e links`);
+      check(/Human Protein Atlas/.test(ficha.creditos), `${tag}: o rodapé de créditos cita o HPA`);
       await f.locator('.sg-trilha .sg-link').first().click();
       check((await f.textContent('#sg-ficha-titulo')) === 'Célula-tronco hematopoética', `${tag}: a linhagem é navegável`);
       await axeGate(f, `lâminas, células do sangue ${tag}`);

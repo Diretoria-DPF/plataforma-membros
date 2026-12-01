@@ -49,7 +49,7 @@ CC BY-SA exige crédito **e** que obras derivadas desses modelos mantenham a mes
 ## 4. Previstas no plano das reações e do Atlas celular (`docs/planos/QUIMICA-E-ATLAS-CELULAR.md`)
 | Fonte | Para quê | Licença | Situação |
 |---|---|---|---|
-| Human Protein Atlas (fotos de tecidos e células) | Atlas celular e Lâminas | CC BY-SA 4.0 | conferida (página de licença do HPA, 01/12) |
+| Human Protein Atlas (fotos de tecidos e células) | **em uso**: 7 fotos na aba Células do sangue (Lâminas), com crédito na legenda de cada foto (anticorpo, link da página do HPA, licença com link e alterações feitas); lista em `anatomia-3d/data/atlas/celulas/sangue-fotos.json` | CC BY-SA 4.0 (as fotos recortadas seguem a mesma licença) | conferida (página de licença do HPA, 01/12) |
 | Rhea | reações bioquímicas | CC BY 4.0 | conferida (página de licença do Rhea, 01/12) |
 | Gene Ontology (organelas da aba Células do sangue) | componentes celulares | CC BY 4.0 | conferida ([política do GO](https://geneontology.org/docs/go-citation-policy/), 01/12) |
 | Cell Ontology (tipos celulares da aba Células do sangue) | tipos celulares | CC BY 4.0 | conferida no [Bioregistry](https://bioregistry.io/cl) (registro de terceiros), 01/12 |
@@ -63,7 +63,8 @@ CC BY-SA exige crédito **e** que obras derivadas desses modelos mantenham a mes
 1. **Página pública "Créditos e licenças"** (a criar), gerada a partir de um registro único em código, com todas as
    linhas das seções 1 a 4 em uso.
 2. **Espaço de créditos de cada módulo** (rodapé ou botão "Créditos"): só as fontes daquele módulo. O Atlas já tem o
-   dele; a tela Reações químicas e a aba Células do sangue já têm o seu (01/12); faltam Laboratório (bancada), Estúdio,
+   dele; a tela Reações químicas e a aba Células do sangue já têm o seu (01/12; o da aba cita o HPA quando a célula tem
+   foto); faltam Laboratório (bancada), Estúdio,
    Quiz, Toxicologia e Biblioteca.
 3. **Na própria imagem** quando for foto de terceiros (ex.: Human Protein Atlas): legenda com autor ou fonte, licença e
    link, como pede a CC BY-SA.

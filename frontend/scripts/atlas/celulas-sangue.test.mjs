@@ -55,3 +55,20 @@ test('as células maduras do sangue periférico estão todas presentes', () => {
     assert.ok(maduras.has(id), id);
   }
 });
+
+test('fotos do Human Protein Atlas: célula existe, arquivo leve e crédito completo da CC BY-SA', () => {
+  const F = JSON.parse(fs.readFileSync(path.join(DIR, 'celulas', 'sangue-fotos.json'), 'utf8'));
+  const ids = new Set(S.celulas.map((c) => c.id));
+  assert.ok(F.fotos.length >= 5);
+  for (const f of F.fotos) {
+    assert.ok(ids.has(f.celula), `${f.celula}: célula inexistente`);
+    const arq = path.join(DIR, 'celulas', f.arquivo);
+    assert.ok(fs.existsSync(arq), `${f.arquivo} ausente`);
+    assert.ok(fs.statSync(arq).size <= 130 * 1024, `${f.arquivo}: acima de 130 KB`);
+    assert.equal(f.licenca, 'CC BY-SA 4.0');
+    assert.match(f.licencaUrl, /^https:\/\/creativecommons\.org\/licenses\/by-sa\/4\.0\/$/);
+    assert.match(f.pagina, /^https:\/\/www\.proteinatlas\.org\/ENSG\d+-/);
+    assert.ok(f.credito.includes('Human Protein Atlas') && f.alteracoes && f.legenda && f.anticorpo, f.celula);
+    assert.ok(OBRAS.has(f.obraMarcador), `${f.celula}: obra ${f.obraMarcador} não aprovada`);
+  }
+});
