@@ -134,6 +134,12 @@
       saida.appendChild(pistas);
       saida.appendChild(el('h4', '', 'Visão macro: ' + l.orgao));
       saida.appendChild(el('p', '', correcao.macro));
+      // CON-01: aviso de erro sobre esta lâmina para a diretoria (feedback já existente, pela plataforma).
+      if (root.LaiftReviewSeal) {
+        saida.appendChild(M.botao('Reportar erro', 'lm-btn-sec lm-reportar', function () {
+          root.LaiftReviewSeal.report({ kind: 'lâmina', module: 'laminas', id: q.lamina, topic: l.nome, excerpt: correcao.pistas[0] || l.nome });
+        }));
+      }
     }
     direita.appendChild(saida);
     var acao = M.botao(resp ? (estado.indice + 1 >= estado.rodada.length ? 'Ver o resultado' : 'Próxima lâmina') : 'Responder', 'lm-btn la-acao', function () {

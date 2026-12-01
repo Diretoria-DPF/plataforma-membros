@@ -340,6 +340,12 @@
     var rod = el('footer', 'bu-ficha-rodape');
     rod.appendChild(el('p', 'lm-mini', B.AVISO_FICHA));
     rod.appendChild(el('p', 'lm-mini', 'Fonte de consulta: ' + f.fonte.nome + '. ' + f.fonte.nota));
+    // CON-01: aviso de erro para a diretoria (feedback já existente, pela plataforma); sem sessão, o diálogo explica.
+    if (root.LaiftReviewSeal) {
+      rod.appendChild(M.botao('Reportar erro', 'lm-btn-sec lm-reportar', function () {
+        root.LaiftReviewSeal.report({ kind: 'ficha', module: 'bulario', id: id, topic: f.nome, excerpt: item ? item.como_funciona : f.nome });
+      }));
+    }
     art.appendChild(rod);
 
     M.substituir(app, [M.cabecalho('Bulário', '', B.SELO), voltar, art]);
