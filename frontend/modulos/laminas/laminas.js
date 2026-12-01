@@ -254,7 +254,9 @@
     var abas = el('div', 'lm-grupo-botoes la-abas');
     abas.setAttribute('role', 'group');
     abas.setAttribute('aria-label', 'Lâminas e célula');
-    [['quiz', 'Quiz de lâminas'], ['celula', 'Célula interativa']].forEach(function (a) {
+    var abasDisp = [['quiz', 'Quiz de lâminas'], ['celula', 'Célula interativa']];
+    if (root.LaiftLaminasSangue) abasDisp.push(['sangue', 'Células do sangue']);
+    abasDisp.forEach(function (a) {
       var b = M.botao(a[1], 'lm-btn-sec', function () { estado.aba = a[0]; atualizar(); });
       b.setAttribute('aria-pressed', String(estado.aba === a[0]));
       b.dataset.aba = a[0];
@@ -263,7 +265,7 @@
     M.substituir(app, [
       M.cabecalho('Lâminas e célula', 'Treine a leitura de lâminas de tecidos e explore uma célula com suas organelas. Todos os desenhos são esquemas feitos para este ambiente.', 'Conteúdo educativo — esquemas desenhados, sem imagens de terceiros'),
       abas,
-      estado.aba === 'quiz' ? quiz() : celula(),
+      estado.aba === 'quiz' ? quiz() : (estado.aba === 'sangue' && root.LaiftLaminasSangue ? root.LaiftLaminasSangue.render() : celula()),
     ]);
     var n;
     if (foco === 'visoes') { n = app.querySelector('.la-visoes [aria-pressed="true"]'); if (n) n.focus(); }

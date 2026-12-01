@@ -1,0 +1,179 @@
+/*
+ * Plataforma de Membros LAIFT
+ * © 2026 Daniel Pires Francisco. Todos os direitos reservados.
+ * Licença proprietária: ver LICENSE na raiz do repositório.
+ */
+// Aba "Sangue" do módulo Lâminas e célula (Atlas celular, plano docs/planos/QUIMICA-E-ATLAS-CELULAR.md, C5): a
+// hematopoese navegável, da célula-tronco às células maduras. Lê os dados conferidos do Atlas
+// (anatomia-3d/data/atlas/celulas/sangue.json, termos da Cell Ontology e da Gene Ontology) e as obras aprovadas
+// (fontes.json). Cada célula mostra de onde vem, o que origina, onde vive, as organelas e as funções. Só textContent.
+(function (root) {
+  'use strict';
+
+  var doc = root.document;
+  var M = root.LaiftModulo;
+  if (!M) return;
+  var el = M.el;
+  var BASE = '../anatomia-3d/data/atlas/';
+  var dados = null;
+  var carga = null;
+  var selecionada = 'hemacia';
+
+  function carregar() {
+    if (carga) return carga;
+    function json(u) { return root.fetch(u, { credentials: 'same-origin' }).then(function (r) { if (!r.ok) throw new Error(u); return r.json(); }); }
+    carga = Promise.all([json(BASE + 'celulas/sangue.json'), json(BASE + 'fontes.json')]).then(function (x) {
+      var obras = {};
+      x[1].obras.forEach(function (o) { obras[o.id] = o; });
+      var porId = {};
+      x[0].celulas.forEach(function (c) { porId[c.id] = c; });
+      var orgs = {};
+      x[0].organelas.forEach(function (o) { orgs[o.id] = o; });
+      dados = { s: x[0], obras: obras, porId: porId, orgs: orgs };
+      return dados;
+    }).catch(function () { carga = null; return null; });
+    return carga;
+  }
+
+  function filhos(id) { return dados.s.celulas.filter(function (c) { return c.pai === id; }); }
+  function linhagem(c) {
+    var cadeia = [];
+    var at = c;
+    while (at) { cadeia.unshift(at); at = at.pai ? dados.porId[at.pai] : null; }
+    return cadeia;
+  }
+
+  function arvore(redesenhar) {
+    function ramo(c) {
+      var li = el('li', 'sg-no');
+      var b = M.botao(c.nome, 'sg-celula' + (c.madura ? ' sg-madura' : ''), function () { selecionada = c.id; redesenhar(c.id); });
+      b.setAttribute('aria-pressed', String(c.id === selecionada));
+      b.dataset.celula = c.id;
+      li.appendChild(b);
+      var fs = filhos(c.id);
+      if (fs.length) {
+        var ul = el('ul', 'sg-ramo');
+        fs.forEach(function (f) { ul.appendChild(ramo(f)); });
+        li.appendChild(ul);
+      }
+      return li;
+    }
+    var nav = el('nav', 'sg-arvore');
+    nav.setAttribute('aria-label', 'Árvore da hematopoese');
+    var raiz = dados.s.celulas.filter(function (c) { return c.pai === null; })[0];
+    var ul = el('ul', 'sg-ramo sg-raiz');
+    ul.appendChild(ramo(raiz));
+    nav.appendChild(ul);
+    var leg = el('ul', 'lm-mini sg-legenda');
+    [['sg-ponto sg-ponto-madura', 'célula madura'], ['sg-ponto', 'célula em formação (medula óssea)']].forEach(function (x) {
+      var li = el('li');
+      li.appendChild(el('span', x[0]));
+      li.appendChild(doc.createTextNode(' ' + x[1]));
+      leg.appendChild(li);
+    });
+    nav.appendChild(leg);
+    return nav;
+  }
+
+  function ficha(c, redesenhar) {
+    var art = el('article', 'lm-secao sg-ficha');
+    art.setAttribute('aria-labelledby', 'sg-ficha-titulo');
+    var h = el('h3', 'sg-titulo', c.nome);
+    h.id = 'sg-ficha-titulo';
+    h.tabIndex = -1;
+    art.appendChild(h);
+    art.appendChild(el('span', 'lm-etiqueta', (c.madura ? 'Madura' : 'Em formação') + ' · ' + c.local));
+    art.appendChild(el('p', 'sg-resumo', c.resumo));
+
+    var cadeia = linhagem(c);
+    if (cadeia.length > 1) {
+      art.appendChild(el('h4', '', 'De onde vem'));
+      var trilha = el('ol', 'sg-trilha');
+      cadeia.forEach(function (x) {
+        var li = el('li');
+        if (x.id === c.id) li.appendChild(el('strong', '', x.nome));
+        else li.appendChild(M.botao(x.nome, 'sg-link', function () { selecionada = x.id; redesenhar(x.id); }));
+        trilha.appendChild(li);
+      });
+      art.appendChild(trilha);
+    }
+    var fs = filhos(c.id);
+    if (fs.length) {
+      art.appendChild(el('h4', '', 'Dá origem a'));
+      var g = el('div', 'lm-grupo-botoes');
+      fs.forEach(function (f) { g.appendChild(M.botao(f.nome, 'lm-btn-sec', function () { selecionada = f.id; redesenhar(f.id); })); });
+      art.appendChild(g);
+    }
+    if (c.funcoes && c.funcoes.length) {
+      art.appendChild(el('h4', '', 'Funções'));
+      var uf = el('ul', 'sg-lista');
+      c.funcoes.forEach(function (t) { uf.appendChild(el('li', '', t)); });
+      art.appendChild(uf);
+    }
+    art.appendChild(el('h4', '', 'Organelas e estruturas em destaque'));
+    var uo = el('ul', 'sg-chips');
+    c.organelas.forEach(function (id) {
+      var o = dados.orgs[id];
+      if (!o) return;
+      var li = el('li', 'sg-chip', o.nome);
+      li.title = 'Gene Ontology ' + o.go;
+      uo.appendChild(li);
+    });
+    art.appendChild(uo);
+
+    var ref = el('div', 'sg-referencias');
+    ref.appendChild(el('h4', '', 'Referências'));
+    var ur = el('ul', 'sg-lista');
+    c.fontes.forEach(function (f) {
+      var o = dados.obras[f.obraId];
+      ur.appendChild(el('li', '', (o ? o.autores + ' — ' + o.titulo + (o.edicao ? ', ' + o.edicao : '') : f.obraId) + '. Tema: ' + f.tema + '.'));
+    });
+    ref.appendChild(ur);
+    var termo = el('p', 'lm-mini');
+    termo.appendChild(doc.createTextNode('Termo na Cell Ontology: '));
+    var a = el('a', '', c.cl + ' (' + c.clRotulo + ')');
+    a.href = 'https://www.ebi.ac.uk/ols4/ontologies/cl/classes?obo_id=' + encodeURIComponent(c.cl);
+    a.target = '_blank';
+    a.rel = 'noopener noreferrer';
+    termo.appendChild(a);
+    ref.appendChild(termo);
+    art.appendChild(ref);
+
+    var cred = el('footer', 'sg-creditos');
+    cred.appendChild(el('h4', '', 'Créditos'));
+    cred.appendChild(el('p', 'lm-mini', 'Tipos celulares: Cell Ontology (CC BY 4.0). Organelas: Gene Ontology (CC BY 4.0). Termos consultados pela EBI (OLS). Textos e organização: LAIFT.'));
+    if (root.LaiftReviewSeal) {
+      cred.appendChild(M.botao('Reportar erro', 'lm-btn-sec lm-reportar', function () {
+        root.LaiftReviewSeal.report({ kind: 'célula', module: 'laminas-sangue', id: c.id, topic: c.nome, excerpt: c.resumo });
+      }));
+    }
+    art.appendChild(cred);
+    return art;
+  }
+
+  /** Seção da aba. Monta de forma assíncrona (busca os dados na primeira vez). */
+  function render() {
+    var sec = el('section', 'lm-secao sg-sangue');
+    sec.appendChild(el('h2', '', 'Células do sangue'));
+    sec.appendChild(el('p', '', 'Todas as células do sangue nascem de uma célula-tronco da medula óssea. Toque numa célula da árvore para ver de onde ela vem, o que faz e as organelas que mais se destacam nela.'));
+    var corpo = el('div', 'sg-corpo');
+    corpo.appendChild(el('p', 'lm-mini', 'Carregando as células…'));
+    sec.appendChild(corpo);
+    carregar().then(function (d) {
+      M.limpar(corpo);
+      if (!d) { corpo.appendChild(el('p', '', 'Não foi possível carregar as células agora. Tente de novo.')); return; }
+      function redesenhar(foco) {
+        M.substituir(corpo, [arvore(redesenhar), ficha(dados.porId[selecionada] || dados.porId.hemacia, redesenhar)]);
+        if (foco) {
+          var t = doc.getElementById('sg-ficha-titulo');
+          if (t && root.matchMedia && !root.matchMedia('(min-width: 900px)').matches) t.focus();
+          else { var b = corpo.querySelector('[data-celula="' + foco + '"]'); if (b) b.focus(); }
+        }
+      }
+      redesenhar();
+    });
+    return sec;
+  }
+
+  root.LaiftLaminasSangue = { render: render, carregar: carregar };
+})(typeof window !== 'undefined' ? window : globalThis);

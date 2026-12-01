@@ -51,7 +51,9 @@ CC BY-SA exige crédito **e** que obras derivadas desses modelos mantenham a mes
 |---|---|---|---|
 | Human Protein Atlas (fotos de tecidos e células) | Atlas celular e Lâminas | CC BY-SA 4.0 | conferida (página de licença do HPA, 01/12) |
 | Rhea | reações bioquímicas | CC BY 4.0 | conferida (página de licença do Rhea, 01/12) |
-| Cell Ontology, Uberon, Gene Ontology | nomes e hierarquia de células, tecidos e organelas | CC BY (versões a confirmar) | a confirmar |
+| Gene Ontology (organelas da aba Células do sangue) | componentes celulares | CC BY 4.0 | conferida ([política do GO](https://geneontology.org/docs/go-citation-policy/), 01/12) |
+| Cell Ontology (tipos celulares da aba Células do sangue) | tipos celulares | CC BY 4.0 | conferida no [Bioregistry](https://bioregistry.io/cl) (registro de terceiros), 01/12 |
+| Uberon | anatomia (tecidos e órgãos) | a confirmar | a confirmar |
 | UniProt | proteínas | CC BY 4.0 | a confirmar |
 | Tabelas ASCT+B do Human Reference Atlas | órgão → estrutura → tipo celular | CC BY 4.0 (a confirmar para as tabelas) | a confirmar |
 
@@ -59,7 +61,8 @@ CC BY-SA exige crédito **e** que obras derivadas desses modelos mantenham a mes
 1. **Página pública "Créditos e licenças"** (a criar), gerada a partir de um registro único em código, com todas as
    linhas das seções 1 a 4 em uso.
 2. **Espaço de créditos de cada módulo** (rodapé ou botão "Créditos"): só as fontes daquele módulo. O Atlas já tem o
-   dele; faltam Laboratório, Estúdio, Quiz, Toxicologia, Lâminas e Biblioteca.
+   dele; a tela Reações químicas e a aba Células do sangue já têm o seu (01/12); faltam Laboratório (bancada), Estúdio,
+   Quiz, Toxicologia e Biblioteca.
 3. **Na própria imagem** quando for foto de terceiros (ex.: Human Protein Atlas): legenda com autor ou fonte, licença e
    link, como pede a CC BY-SA.
 4. **Livros do acervo**: citação (autor, título, edição, capítulo e página) na ficha que se apoia neles. Não são
