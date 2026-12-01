@@ -9,7 +9,7 @@ import assert from 'node:assert/strict';
 import { createRequire } from 'node:module';
 
 const require = createRequire(import.meta.url);
-const G = require('../modulos/laboratorio/js/lab-grupos-funcionais.js');
+const G = require('../modulos/laboratorio/reacoes/grupos-funcionais.js');
 let R;
 before(async () => { R = await require('@rdkit/rdkit')(); });
 
