@@ -96,7 +96,7 @@
     M.substituir(app, [
       M.cabecalho('Bulário', 'Biblioteca das fichas de medicamentos: procure pelo nome e filtre por classe, parte do corpo ou condição. Toque em "Abrir a ficha" para ler tudo em linguagem simples ou técnica.', B.SELO),
       sec,
-      el('p', 'lm-rodape', 'Rascunho: textos a revisar com farmacêutico. ' + B.FONTE + ' Para decisões sobre o seu tratamento, procure o farmacêutico ou o prescritor.'),
+      el('p', 'lm-rodape', B.FONTE + ' Para decisões sobre o seu tratamento, procure o farmacêutico ou o prescritor.'),
     ]);
     listar();
     doc.title = 'Bulário · LAIFT';
@@ -317,7 +317,6 @@
       como.appendChild(doc.createTextNode(item.como_funciona));
       lado.appendChild(como);
     }
-    lado.appendChild(el('p', 'lm-selo', 'Rascunho: revisar com farmacêutico'));
     lado.appendChild(seletorNivel);
     cab.appendChild(fig); cab.appendChild(lado);
 
