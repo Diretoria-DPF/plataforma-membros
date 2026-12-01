@@ -2019,5 +2019,8 @@
   log('Bancada pronta. Escolha um reagente, informe a quantidade e toque em Adicionar.', 'log-info');
   const faixaBoot = document.getElementById('faixaBoot');
   if (faixaBoot) faixaBoot.remove();
+  // Painel do processo (painel/lab-processo.js): depois da abertura, fora da carga inicial; só lê o estado.
+  window.labInfoEspecie = infoDaEspecie;
+  setTimeout(() => { const s = document.createElement('script'); s.src = 'painel/lab-processo.js'; document.head.appendChild(s); }, 600);
 
 })();

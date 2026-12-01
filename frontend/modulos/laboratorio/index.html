@@ -14,6 +14,7 @@
   <link rel="stylesheet" href="style.css">
   <link rel="stylesheet" href="lab-guia.css">
   <link rel="stylesheet" href="lab-leiaute.css">
+  <link rel="stylesheet" href="painel/lab-processo.css">
 
   <!-- Identidade da Plataforma de Membros (redireciona ao login se aberto fora dela e aplica o tema antes da
        primeira pintura: por isso é o único script síncrono, e pequeno). -->
@@ -248,7 +249,7 @@
       <div class="right-tab-bar" role="tablist" aria-label="Painéis de análise">
         <button class="rtab-btn active" data-tab="tabMol" data-action="switchRightTab" data-arg="tabMol">🔬 Molécula</button>
         <button class="rtab-btn" data-tab="tabPH" data-action="switchRightTab" data-arg="tabPH">📈 Curva pH</button>
-        <button class="rtab-btn" data-tab="tabLog" data-action="switchRightTab" data-arg="tabLog">📋 Vaso/Log</button>
+        <button class="rtab-btn" data-tab="tabLog" data-action="switchRightTab" data-arg="tabLog">🧪 Processo</button>
         <button class="rtab-btn" data-tab="tabMissao" data-action="switchRightTab" data-arg="tabMissao">🎯 Missões</button>
       </div>
 
@@ -328,11 +329,11 @@
         <div class="rtab-pane" id="tabLog">
           <div class="panel" style="height: 100%; display: flex; flex-direction: column;">
             <div class="panel-section-header">
-              <h3><span class="icon-dot"></span> Espécies Ativas</h3>
+              <h3><span class="icon-dot"></span> Processo da reação</h3>
               <button class="btn btn-clear" data-action="limparRegistro">Limpar</button>
             </div>
             <div id="speciesTags" style="margin-bottom: 8px; min-height: 26px;"></div>
-            <div class="log-stream" id="logStream" role="log" aria-live="polite" aria-label="Registro da bancada" style="flex: 1; overflow-y: auto;"></div>
+            <div class="log-stream" id="logStream" role="log" aria-live="polite" aria-label="Registro da bancada" tabindex="0" style="flex: 1; overflow-y: auto;"></div>
           </div>
         </div>
 
