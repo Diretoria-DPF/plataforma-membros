@@ -33,16 +33,23 @@ Correção (compatível com 0.10 e 1.x; comportamento atual inalterado):
 Depois que esta correção entrar na `main`, o Dependabot precisa refazer o #263 (comentar `@dependabot rebase` no PR) e o CI deve ficar verde.
 
 ## 3. Pontos que precisam de continuidade
-**Agente (sem depender do dono):**
-1. Mesclar esta correção e então o #263; revisar #257–#261 (saltos de versão maior das Actions: `github-script` 7→9, `upload-artifact` 4→7, `cache` 4→6, `setup-python` 5→7, `deploy-pages` 4→5).
-2. Pendências de 29/11: desempenho dos módulos nativos (Bulário, Saúde, Lâminas, Mapa) na conta (`apiLearnGetMyStats`, `learning_attempts`) e o teste de tema instável em `e2e/fase2`.
-3. Auditoria geral, itens abertos de código: SEC-10 (`App.getState()` expõe o token), OPS-06 (status HTTP real), OPS-08 (erros do front; a tabela 045 já existe), MOB-02, MOB-05, MOB-06, MOB-08, MOB-11, ENG-01/03/04/05/07, ROL-05, TEC-01, CON-01.
-4. Limpeza de ramos antigos e fechamento das issues #262 e #67.
+**Feito nesta sessão (PR [#265](https://github.com/Diretoria-DPF/plataforma-membros/pull/265)):**
+1. Compatibilidade com o driver do Neon 1.x (seção 2).
+2. Desempenho do Laboratório na conta, atrás de `lab_boletim_conta_enabled` (Worker `apiLearnLabBoletimGet/Sync/Clear`, laboratório e cartão do Perfil). Mescla por máximo; "Apagar" apaga aparelho e conta.
+3. Pendências de 29/11: o quiz do **Lâminas** passa a contar em `byModule.laminas` (migração **059**, aplicar antes do Worker). Bulário, Saúde e Mapa são de consulta, sem nota: não há o que contar. E2E de tema da `fase2` estabilizado.
+4. MOB-08: atalhos do app instalado (Aprender, Eventos, Mensagens, Biblioteca) com `#tela=<nome>`; e2e `atalhos` no CI.
+5. Issues #262 e #67 fechadas.
+
+**Conferido e já resolvido no código (o quadro da auditoria geral estava desatualizado):** SEC-10 (`getState()` sem token), OPS-06 (`httpStatus.js`), OPS-08 (`client-errors.js` + `apiLogClientError`), ROL-05 (RLS forçado nas 82 tabelas de produção), MOB-02 (fila offline do quiz), ENG-01 ("Continuar de onde parou"), ENG-03 (quiz diário), ENG-07 (novidades).
+
+**Ainda abertos (agente):** MOB-11 (Atlas sem WebGL; passar pelos agentes do Atlas), MOB-05 (imagens WebP/AVIF), MOB-06 (fontes e alvos do Laboratório), TEC-01 (vendorizar libs do jsDelivr), CON-01 (selo "ainda não revisada"), e2e `lab-experiencia` com contraste de `#molDensity` no tema claro (já falha na `main`, fora do CI), revisar #257–#261 (Actions com salto de versão maior), versão do cache (`sw.js`) depois da mescla.
+
+**Ramos para apagar** (o proxy da sessão não permite; o dono apaga): 12 com PR mesclado (`chore/cache-v49…v53`, `feat/blog-novembro-azul`, `feat/memoria-acordeao`, `feat/t2-jornada-memoria`, `fix/aprender-blocos`, `fix/cursos-e2e-estavel`, `fix/desktop-lateral-sobreposicao`, `fix/limpeza-visual`) e 2 sem commit fora da `main` (`claude/modulos-nativos`, `claude/modulos-treino`). **Com commits nunca mesclados (decidir):** `claude/upbeat-mccarthy-yv39ed` (2), `fix/atlas-stage1-data-selection` (1), `fix/demo-sem-persistencia` (2, PR #198 fechado sem mesclar).
 
 **Dono:**
 1. Revisão do farmacêutico (gabarito PW dos 8 casos, plano de cuidado, Bulário) e docente (Lâminas e organelas): enquanto isso o conteúdo segue em rascunho.
 2. Ligar `certificates_enabled`: antes, Política e Termos atualizados e `CERTIFICATE_SECRET` no Worker (`docs/cursos-operacao.md`).
-3. `lab_boletim_conta_enabled`, `mfa_required` (MFA obrigatório para cargos), `nvidia_fallback` (termos da NVIDIA não confirmados, I6).
+3. Aplicar a migração **059** em produção (backup Neon antes) **antes** de mesclar o #265; depois ligar `lab_boletim_conta_enabled` (citar na Política). `mfa_required` (MFA obrigatório para cargos), `nvidia_fallback` (termos da NVIDIA não confirmados, I6).
 4. Operação: monitor externo do `/health` (OPS-01), treino de restauração (OPS-03), remetente de e-mail no domínio (OPS-04), consumo do Neon (OPS-02/09), HSTS longo.
 5. Jurídico: LGPD-01 (exclusão self-service), LGPD-02 (menores), LGPD-03 (Política v2 e re-aceite), licenças NC do Atlas.
 
