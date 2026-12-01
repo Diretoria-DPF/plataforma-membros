@@ -38,6 +38,12 @@ module.exports = async function laminasSangue() {
       const n = await f.locator('.sg-celula').count();
       check(n === 22, `${tag}: a árvore mostra as 22 células (${n})`);
       check((await f.textContent('#sg-ficha-titulo')) === 'Hemácia (eritrócito)', `${tag}: começa pela hemácia`);
+      // C2: a célula por dentro. Hemácia madura sem núcleo; membrana à vista.
+      const hem = await f.evaluate(() => {
+        const g = (id) => document.querySelector(`.sg-por-dentro [data-id="${id}"]`);
+        return { tem: !!document.querySelector('.sg-por-dentro svg'), nucleoOculto: g('nucleo') && g('nucleo').classList.contains('la-oculta'), membrana: g('membrana') && !g('membrana').classList.contains('la-oculta') };
+      });
+      check(hem.tem && hem.nucleoOculto && hem.membrana, `${tag}: hemácia por dentro sem núcleo e com membrana (${JSON.stringify(hem)})`);
       await f.click('[data-celula="neutrofilo"]');
       const ficha = await f.evaluate(() => ({
         titulo: document.getElementById('sg-ficha-titulo').textContent,
@@ -49,8 +55,13 @@ module.exports = async function laminasSangue() {
       check(ficha.titulo === 'Neutrófilo', `${tag}: tocar abre a ficha do neutrófilo (${ficha.titulo})`);
       check(ficha.trilha[0] === 'Célula-tronco hematopoética' && ficha.trilha[ficha.trilha.length - 1] === 'Neutrófilo', `${tag}: a linhagem vai da célula-tronco ao neutrófilo (${ficha.trilha.join(' → ')})`);
       check(ficha.orgs.some((o) => /azurófilo/.test(o)), `${tag}: mostra os grânulos azurófilos`);
+      check(await f.evaluate(() => document.querySelector('.sg-por-dentro [data-id="nucleo"]').classList.contains('sg-org-destaque')), `${tag}: no neutrófilo o núcleo aparece em destaque`);
+      await f.focus('.sg-por-dentro [data-id="nucleo"]');
+      await app.page.keyboard.press('Enter');
+      check(/Núcleo/.test(await f.textContent('.sg-org-perfil')), `${tag}: o núcleo, ativado pelo teclado, mostra a função`);
       check(/CL:0000775/.test(ficha.termo || ''), `${tag}: cita o termo da Cell Ontology (${ficha.termo})`);
       check(/Cell Ontology/.test(ficha.creditos) && /Gene Ontology/.test(ficha.creditos), `${tag}: créditos das ontologias`);
+      await f.evaluate(() => document.querySelector('.sg-foto').scrollIntoView({ block: 'center' })); // a foto é lazy
       await f.waitForFunction(() => { const i = document.querySelector('.sg-foto img'); return i && i.complete && i.naturalWidth > 0; }, null, { timeout: 15000 });
       const foto = await f.evaluate(() => ({
         legenda: document.querySelector('.sg-foto-legenda').textContent,

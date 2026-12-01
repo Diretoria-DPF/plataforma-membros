@@ -73,3 +73,16 @@ test('fotos do Human Protein Atlas: célula existe, arquivo leve e crédito comp
     assert.ok(OBRAS.has(f.obraMarcador), `${f.celula}: obra ${f.obraMarcador} não aprovada`);
   }
 });
+
+test('organelas ausentes (célula por dentro): ids do desenho da célula, com nota e obra aprovada', async () => {
+  const L = (await import('../../modulos/laminas/laminas-core.js')).default;
+  const desenho = new Set(L.ORGANELAS.map((o) => o.id));
+  const com = S.celulas.filter((c) => c.ausentes);
+  assert.deepEqual(com.map((c) => c.id).sort(), ['hemacia', 'plaqueta', 'reticulocito']);
+  for (const c of com) {
+    c.ausentes.forEach((id) => assert.ok(desenho.has(id), `${c.id}: ${id} não existe no desenho`));
+    assert.ok(c.ausentesNota && OBRAS.has(c.ausentesFonte.obraId), c.id);
+    c.organelas.forEach((id) => assert.ok(!c.ausentes.includes(id), `${c.id}: ${id} em destaque e ausente`));
+  }
+  assert.ok(S.celulas.find((c) => c.id === 'hemacia').ausentes.includes('nucleo'));
+});

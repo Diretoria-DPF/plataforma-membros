@@ -79,3 +79,14 @@
 .sg-foto-legenda { margin: 0 0 4px; line-height: 1.45; }
 .sg-foto-credito { margin: 0; line-height: 1.5; }
 .sg-foto-credito a { overflow-wrap: anywhere; }
+
+/* "A célula por dentro" na ficha das células do sangue */
+.sg-por-dentro { margin-top: 12px; }
+.sg-por-dentro-fig { margin: 8px 0; }
+.sg-por-dentro-fig svg { width: 100%; max-width: 440px; height: auto; display: block; }
+.sg-por-dentro-fig figcaption { margin-top: 6px; max-width: 60ch; }
+.sg-org-comum { opacity: 0.32; }
+.sg-org-destaque { filter: drop-shadow(0 0 2px var(--laift-focus-color)); }
+.sg-org-perfil { padding: 10px 12px; border: 1px solid var(--laift-border); border-radius: 10px; max-width: 60ch; }
+.sg-org-perfil h5 { margin: 0 0 4px; font-size: 1rem; }
+.sg-org-perfil p { margin: 0 0 4px; }
