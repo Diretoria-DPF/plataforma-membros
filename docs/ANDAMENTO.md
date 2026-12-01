@@ -2,6 +2,15 @@
 
 **Atualizado em 2026-10-08.** Para retomar: leia as seções "Atualização de 2026-10-08" e "Atualização de 2026-10-08 (rodada 2)" (logo antes de "Pull requests"), depois `docs/AMBIENTES.md` (runbook de ativação) e `docs/riscos-residuais.md`. O plano completo, com DoD e rollback por fase, está em `C:\Users\Administrador\.claude\plans\c-users-administrador-desktop-an-lise-c-merry-reddy.md`.
 
+## Atualização de 2026-12-01: auditoria do ambiente e compatibilidade com o driver do Neon 1.x
+- Estado conferido (testes, banco, flags, CI, PRs e ramos) e pontos de continuidade em `docs/AUDITORIA_2026-12-01.md`.
+- **O PR #263 (Neon 1.2.1) quebraria 6 consultas em produção**; corrigido com `worker/src/dbQuery.js` (`queryText`), compatível
+  com as duas versões. Depois de mesclar, pedir `@dependabot rebase` no #263.
+- No mesmo PR (#265): desempenho do Laboratório na conta (flag `lab_boletim_conta_enabled`), quiz do Lâminas no desempenho
+  (migração 059 **já aplicada** em produção em 01/12, com backup `backup-pre-059-2026-12-01`), atalhos do app instalado (MOB-08) e e2e de tema estável.
+- Ainda no #265: "Reportar erro" no Bulário e no Lâminas, Bulário sem avisos de rascunho, Atlas em lista sem 3D (MOB-11,
+  flag `listaSem3D`) e a minuta jurídica de certificados e desempenho do Laboratório. Detalhes em `docs/AUDITORIA_2026-12-01.md`.
+
 ## Atualização de 2026-11-29: módulos nativos e Farmacoterapia (PW) na Clínica
 - **O que entrou:**
   - **Clínica Virtual:** aba "Farmacoterapia (PW)" com a tabela PW (Cipolle/Strand/Morley) e o plano de cuidado por caixas de

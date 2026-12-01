@@ -5,8 +5,9 @@
  */
 // Tela de Lâminas e célula: quiz de leitura de lâminas desenhadas (visões macro, micro e zoom; devolutiva com as pistas
 // do microscópio e a origem no órgão) e célula eucariótica interativa (camadas, organelas clicáveis e perfil de cada
-// uma). Regras em laminas-core.js; desenhos SVG próprios em laminas-desenho.js e celula-desenho.js. O estado fica só na
-// tela; nada é gravado nem enviado. Só DOM seguro (createElement e textContent).
+// uma). Regras em laminas-core.js; desenhos SVG próprios em laminas-desenho.js e celula-desenho.js. O estado fica na tela;
+// só o placar da rodada concluída vai para o desempenho da conta (apiLearnSubmitQuizAttempt, módulo 'laminas', migração
+// 059), uma vez por rodada (chave de idempotência). Sem sessão, nada é enviado. Só DOM seguro (createElement e textContent).
 (function (root) {
   'use strict';
 
@@ -29,6 +30,26 @@
     estado.visao = 'micro';
     estado.respondida = null;
     estado.escolha = '';
+    estado.chave = novaChave();
+    estado.enviada = false;
+  }
+
+  function novaChave() {
+    try { return root.crypto && typeof root.crypto.randomUUID === 'function' ? root.crypto.randomUUID() : null; } catch (e) { return null; }
+  }
+
+  /** Placar da rodada para o desempenho da conta: uma vez por rodada; falha ou falta de sessão ficam só na tela. */
+  function registrarRodada(p) {
+    if (estado.enviada || !p.total || !root.LaiftApi || typeof root.LaiftApi.call !== 'function') return;
+    estado.enviada = true;
+    var orgaos = [];
+    estado.respostas.forEach(function (r) {
+      var o = L.lamina(r.questao.lamina).orgao;
+      if (orgaos.indexOf(o) === -1) orgaos.push(o);
+    });
+    var envio = { module: 'laminas', mode: 'estudo', correct: p.acertos, total: p.total, topics: orgaos };
+    if (estado.chave) envio.idempotencyKey = estado.chave;
+    root.LaiftApi.call('apiLearnSubmitQuizAttempt', envio);
   }
 
   // ------------------------------------------------------------ quiz
@@ -42,6 +63,7 @@
 
     if (estado.indice >= estado.rodada.length) {
       var p = L.pontuar(estado.respostas);
+      registrarRodada(p);
       sec.appendChild(el('h3', '', 'Resultado da rodada'));
       sec.appendChild(el('p', 'la-nota', 'Você acertou ' + p.acertos + ' de ' + p.total + ' (' + p.percentual + '%).'));
       var ul = el('ul', 'la-revisao');
@@ -112,6 +134,12 @@
       saida.appendChild(pistas);
       saida.appendChild(el('h4', '', 'Visão macro: ' + l.orgao));
       saida.appendChild(el('p', '', correcao.macro));
+      // CON-01: aviso de erro sobre esta lâmina para a diretoria (feedback já existente, pela plataforma).
+      if (root.LaiftReviewSeal) {
+        saida.appendChild(M.botao('Reportar erro', 'lm-btn-sec lm-reportar', function () {
+          root.LaiftReviewSeal.report({ kind: 'lâmina', module: 'laminas', id: q.lamina, topic: l.nome, excerpt: correcao.pistas[0] || l.nome });
+        }));
+      }
     }
     direita.appendChild(saida);
     var acao = M.botao(resp ? (estado.indice + 1 >= estado.rodada.length ? 'Ver o resultado' : 'Próxima lâmina') : 'Responder', 'lm-btn la-acao', function () {
@@ -129,7 +157,7 @@
     palco.appendChild(esquerda);
     palco.appendChild(direita);
     sec.appendChild(palco);
-    sec.appendChild(el('p', 'lm-mini', 'Rascunho: revisar com farmacêutico. ' + L.AVISO_LAMINAS));
+    sec.appendChild(el('p', 'lm-mini', L.AVISO_LAMINAS));
     return sec;
   }
 
@@ -216,7 +244,7 @@
     palco.appendChild(fig);
     palco.appendChild(perfil);
     [titulo, el('p', '', 'Toque numa organela no desenho, ou escolha na lista, para ver a estrutura, a função e a bioquímica e biofísica resumidas. Ligue e desligue as camadas para ver cada parte.'),
-      palco, camadasBox, el('h3', '', 'Organelas'), lista, el('p', 'lm-mini', 'Rascunho: revisar com farmacêutico.')].forEach(function (n) { sec.appendChild(n); });
+      palco, camadasBox, el('h3', '', 'Organelas'), lista].forEach(function (n) { sec.appendChild(n); });
     aplicar();
     return sec;
   }
@@ -233,7 +261,7 @@
       abas.appendChild(b);
     });
     M.substituir(app, [
-      M.cabecalho('Lâminas e célula', 'Treine a leitura de lâminas de tecidos e explore uma célula com suas organelas. Todos os desenhos são esquemas feitos para este ambiente.', 'Rascunho educativo — esquemas desenhados, sem imagens de terceiros'),
+      M.cabecalho('Lâminas e célula', 'Treine a leitura de lâminas de tecidos e explore uma célula com suas organelas. Todos os desenhos são esquemas feitos para este ambiente.', 'Conteúdo educativo — esquemas desenhados, sem imagens de terceiros'),
       abas,
       estado.aba === 'quiz' ? quiz() : celula(),
     ]);

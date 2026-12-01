@@ -161,3 +161,20 @@ test('nenhum código do boletim envia dados: sem fetch, XHR, beacon, WebSocket n
     assert.doesNotMatch(src, /\bfetch\(|XMLHttpRequest|sendBeacon|WebSocket|innerHTML|insertAdjacentHTML|document\.write/, f);
   }
 });
+
+// Conta (055, lab_boletim_conta_enabled): mesclar pelo máximo de cada contador, ida e volta com paraConta.
+test('mesclar: máximo por contador, idempotente, ignora competência inválida e volta igual por paraConta', () => {
+  const local = { v: 1, c: { pesagem: { acertos: 4, erros: 1, dicas: 0, pulos: 0, foraDeOrdem: 0, semApoio: 2 } } };
+  const conta = [
+    { competencia: 'pesagem', acertos: 2, erros: 3, dicas: 1, pulos: 0, fora_de_ordem: 0, sem_apoio: 1 },
+    { competencia: 'diluicao', acertos: 1, erros: 0, dicas: 0, pulos: 0, fora_de_ordem: 2, sem_apoio: 0 },
+    { competencia: 'NÃO VALE', acertos: 9 },
+  ];
+  const m = B.mesclar(local, conta);
+  assert.deepEqual(m.c.pesagem, { acertos: 4, erros: 3, dicas: 1, pulos: 0, foraDeOrdem: 0, semApoio: 2 });
+  assert.deepEqual(m.c.diluicao, { acertos: 1, erros: 0, dicas: 0, pulos: 0, foraDeOrdem: 2, semApoio: 0 });
+  assert.equal(Object.keys(m.c).length, 2);
+  assert.deepEqual(B.mesclar(m, conta), m);
+  assert.deepEqual(B.mesclar(B.vazio(), B.paraConta(m)), m);
+  assert.deepEqual(B.mesclar(local, null), B.normalizar(local));
+});

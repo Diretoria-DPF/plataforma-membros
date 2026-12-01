@@ -386,7 +386,7 @@ describe('resumo de progresso (apiMentoringGetMenteeProgress)', () => {
       { streak: { current: 2, best: 5, activeToday: true }, last: { module: 'clinica' } });
     expect(JSON.stringify(out)).not.toMatch(/badges|last|activeToday/);
     expect(out.streak).toEqual({ current: 2, best: 5 });
-    expect(summarize(null, null).modules).toHaveLength(5);
+    expect(summarize(null, null).modules).toHaveLength(6);
   });
 });
 

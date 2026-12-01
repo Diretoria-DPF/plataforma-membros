@@ -186,7 +186,7 @@ async function themeScenario() {
     await app.login();
     await app.showPanel('panel-learn');
     const frame = await app.openModule('toxico');
-    await frame.waitForFunction(() => document.documentElement.getAttribute('data-theme') === 'dark', null, { timeout: 5000 }).catch(() => {});
+    await frame.waitForFunction(() => document.documentElement.getAttribute('data-theme') === 'dark', null, { timeout: 15000 }).catch(() => {});
     const initial = await frame.evaluate(() => ({ attr: document.documentElement.getAttribute('data-theme'), api: window.LaiftIdentity.getTheme() }));
     check(initial.attr === 'dark' && initial.api === 'dark', 'módulo abre com o tema escuro da plataforma');
 
@@ -198,18 +198,21 @@ async function themeScenario() {
     await app.showPanel('panel-profile');
     await app.page.selectOption('#pref-theme', 'light');
     await app.page.click('#form-preferences button[type=submit]');
-    await frame.waitForFunction(() => document.documentElement.getAttribute('data-theme') === 'light', null, { timeout: 5000 }).catch(() => {});
+    // Espera o atributo E o evento (CI lento: 5 s não bastavam). O que importa é o módulo receber 'light' e não terminar em
+    // outro tema; um segundo aviso igual (reaplicação pela plataforma) não é erro.
+    await frame.waitForFunction(() => document.documentElement.getAttribute('data-theme') === 'light' && (window.__themeEvents || []).length > 0, null, { timeout: 15000 }).catch(() => {});
     const afterLight = await frame.evaluate(() => ({ attr: document.documentElement.getAttribute('data-theme'), events: window.__themeEvents }));
-    check(afterLight.attr === 'light' && afterLight.events.join() === 'light', 'trocar o tema na plataforma atualiza o módulo já aberto (+ evento laift:themechange)');
+    const eventosOk = afterLight.events.length > 0 && afterLight.events.every((t) => t === 'light');
+    check(afterLight.attr === 'light' && eventosOk, 'trocar o tema na plataforma atualiza o módulo já aberto (+ evento laift:themechange)' + (eventosOk ? '' : ': ' + afterLight.events.join()));
 
     await app.page.emulateMedia({ colorScheme: 'dark' });
     await app.page.selectOption('#pref-theme', 'system');
     await app.page.click('#form-preferences button[type=submit]');
-    await frame.waitForFunction(() => document.documentElement.getAttribute('data-theme') === 'dark', null, { timeout: 5000 }).catch(() => {});
+    await frame.waitForFunction(() => document.documentElement.getAttribute('data-theme') === 'dark', null, { timeout: 15000 }).catch(() => {});
     check((await frame.evaluate(() => document.documentElement.getAttribute('data-theme'))) === 'dark', '"sistema" é resolvido pelo matchMedia da plataforma (escuro)');
 
     await app.page.emulateMedia({ colorScheme: 'light' });
-    await frame.waitForFunction(() => document.documentElement.getAttribute('data-theme') === 'light', null, { timeout: 5000 }).catch(() => {});
+    await frame.waitForFunction(() => document.documentElement.getAttribute('data-theme') === 'light', null, { timeout: 15000 }).catch(() => {});
     check((await frame.evaluate(() => document.documentElement.getAttribute('data-theme'))) === 'light', 'com "sistema", a troca de tema do sistema chega ao módulo aberto');
 
     const errs = realErrors(app);

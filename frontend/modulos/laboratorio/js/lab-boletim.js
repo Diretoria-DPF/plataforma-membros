@@ -9,7 +9,7 @@
  * proficiência por grupo. Sem nota, sem posição, sem comparação. Os limiares (rubrica.limiares, rubrica.pesoDica,
  * rubrica.dominioSemApoio) são DADOS aprovados pelo dono: definem o rótulo de cada competência e quando sugerir
  * treino (`sugestao`). O cartão "Desempenho" do Perfil (desempenho.js) lê o mesmo armazenamento. Guardado só no aparelho; a versão na conta é a
- * migração 055 (escrita, não aplicada, atrás da flag lab_boletim_conta_enabled): `paraConta` é o contrato dela.
+ * migração 055 (atrás da flag lab_boletim_conta_enabled): `paraConta` envia e `mesclar` recebe, por máximo em cada contador.
  */
 (function (raiz) {
   'use strict';
@@ -126,7 +126,20 @@
     try { armazenamento.removeItem(CHAVE); return true; } catch (e) { return false; }
   }
 
-  /** Contrato da tabela lab_boletim_competencia (055): uma linha por grupo com prática. Não é enviada hoje. */
+  /** Junta as linhas da conta pelo máximo de cada contador (só crescem; juntar de novo não soma). */
+  function mesclar(boletim, linhasConta) {
+    const b = normalizar(boletim);
+    for (const l of Array.isArray(linhasConta) ? linhasConta : []) {
+      const g = l && typeof l.competencia === 'string' ? l.competencia : '';
+      if (!ID.test(g)) continue;
+      const atual = b.c[g] || zero();
+      const conta = { acertos: l.acertos, erros: l.erros, dicas: l.dicas, pulos: l.pulos, foraDeOrdem: l.fora_de_ordem, semApoio: l.sem_apoio };
+      b.c[g] = Object.fromEntries(CONTADORES.map((k) => [k, Math.max(atual[k], inteiro(conta[k]))]));
+    }
+    return b;
+  }
+
+  /** Contrato da tabela lab_boletim_competencia (055): uma linha por grupo com prática. */
   function paraConta(boletim) {
     const b = normalizar(boletim);
     return Object.keys(b.c).map((g) => {
@@ -135,7 +148,7 @@
     });
   }
 
-  const API = { CHAVE, ORDEM, COLUNAS_CONTA, sugestao, vazio, normalizar, registrar, resumo, validarRubrica, ler, salvar, apagar, paraConta };
+  const API = { CHAVE, ORDEM, COLUNAS_CONTA, sugestao, vazio, normalizar, registrar, resumo, validarRubrica, ler, salvar, apagar, paraConta, mesclar };
   if (emNode) module.exports = API;
   if (raiz) raiz.LabBoletim = API;
 })(typeof window !== 'undefined' ? window : (typeof globalThis !== 'undefined' ? globalThis : null));

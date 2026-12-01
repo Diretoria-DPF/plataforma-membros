@@ -828,3 +828,38 @@ body.atlas-fullscreen-fallback { background: var(--atlas-canvas-bg); }
 
 /* A.3 (Onda 3.5): "Continuar de onde parei" na barra */
 .atlas-continue { min-height: 44px; max-width: 14rem; margin-left: 6px; padding: 4px 10px; border-radius: 999px; border: 1px solid var(--laift-primary, #1d4ed8); background: var(--laift-surface); color: var(--laift-primary-text, #1e40af); font-size: 0.78rem; font-weight: 600; cursor: pointer; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+
+/* MOB-11: Atlas em lista (sem o corpo 3D; js/ui/lista-sem-3d.js). O aviso ocupa a área do corpo; sem 3D não há
+   ferramentas de câmera nem modos (quiz e trilhas apontam estruturas no corpo). */
+body[data-sem3d] .atlas-toolbar,
+body[data-sem3d] .atlas-mode-switch { display: none; }
+body[data-sem3d] .atlas-canvas {
+  display: flex; align-items: center; justify-content: center;
+  padding: 24px 16px;
+  background: var(--laift-bg);
+}
+.atlas-sem3d-aviso {
+  max-width: 34rem;
+  display: flex; flex-direction: column; align-items: center; gap: 12px;
+  text-align: center;
+  color: var(--laift-text);
+}
+.atlas-sem3d-texto { margin: 0; line-height: 1.5; }
+/* Navegador aberto por cima da área do corpo (tablet e iframe < 1280 px): o aviso fica à direita dele. */
+@media (min-width: 600px) and (min-height: 600px) {
+  body[data-sem3d]:has(#atlas-left-panel[data-open="true"]) .atlas-canvas { padding-left: calc(var(--atlas-panel-w-tablet) + 16px); }
+}
+.atlas-sem3d-btn {
+  min-height: var(--atlas-touch-min);
+  padding: 0 16px;
+  border-radius: var(--laift-radius-md, 8px);
+  border: 1px solid var(--laift-border-strong, currentColor);
+  background: var(--laift-surface);
+  color: var(--laift-text);
+  font: inherit;
+  cursor: pointer;
+}
+.atlas-sem3d-ver { border-color: var(--module-accent); }
+.atlas-sem3d-peek { margin: 0; font-weight: 700; }
+.atlas-sem3d-peek-vazio { padding: 4px 0; }
+.atlas-sem3d-peek-vazio .lm-mini { margin: 4px 0 0; font-size: 13px; color: var(--laift-muted); }

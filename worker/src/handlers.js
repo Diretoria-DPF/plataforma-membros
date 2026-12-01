@@ -42,6 +42,7 @@ import * as MessageService from './services/messageService.js';
 // Fase 2 — Dados & Presença (docs/PLANO_FASES_2_3_4.md, Contrato 2)
 import * as LearningService from './services/learningService.js';
 import * as EngagementService from './services/engagementService.js';
+import * as LabBoletimService from './services/labBoletimService.js';
 import * as AttendanceService from './services/attendanceService.js';
 import * as AttendanceOverview from './services/attendanceOverviewService.js';
 // Fase 3 — IA (Groq) e clínica virtual
@@ -347,6 +348,10 @@ export const API_REGISTRY = {
   // Retorno pessoal (ENG-01/02/03, docs/engajamento.md): sequência, meta diária e última atividade; nada é público.
   apiLearnGetEngagement: (sql, env, [sessionToken]) => runWithSession(sql, env, sessionToken, (identity) => EngagementService.getEngagement(sql, identity)),
   apiLearnSetDailyGoal: (sql, env, [sessionToken, input]) => runWithSession(sql, env, sessionToken, (identity) => EngagementService.setDailyGoal(sql, identity, asInput(input))),
+  // Desempenho do Laboratório na conta (migração 055, flag lab_boletim_conta_enabled): só a própria pessoa; mescla por máximo.
+  apiLearnLabBoletimGet: (sql, env, [sessionToken]) => runWithSession(sql, env, sessionToken, (identity) => LabBoletimService.getMine(sql, identity)),
+  apiLearnLabBoletimSync: (sql, env, [sessionToken, input]) => runWithSession(sql, env, sessionToken, (identity) => LabBoletimService.sync(sql, identity, asInput(input))),
+  apiLearnLabBoletimClear: (sql, env, [sessionToken]) => runWithSession(sql, env, sessionToken, (identity) => LabBoletimService.clear(sql, identity)),
   apiLearnRecordLabFormulation: (sql, env, [sessionToken, input]) => runWithSession(sql, env, sessionToken, (identity, cid) => LearningService.recordLabFormulation(sql, identity, asInput(input), cid)),
   apiLearnGetMyAttendanceQr: (sql, env, [sessionToken, input]) => runWithSession(sql, env, sessionToken, (identity) => AttendanceService.getMyAttendanceQr(env, identity, asInput(input))),
   apiAdminAttendanceListEvents: (sql, env, [sessionToken]) => runWithSession(sql, env, sessionToken, (identity) => AttendanceService.listEvents(sql, identity)),

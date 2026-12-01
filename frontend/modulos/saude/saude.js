@@ -211,7 +211,7 @@
     secaoAtalhos(),
     secaoGuias(),
     secaoAgenda(),
-    el('p', 'lm-rodape', S.AVISO + ' Rascunho: revisar com farmacêutico.'),
+    el('p', 'lm-rodape', S.AVISO),
   ]);
   doc.title = 'Saúde · LAIFT';
 })(typeof window !== 'undefined' ? window : globalThis);
