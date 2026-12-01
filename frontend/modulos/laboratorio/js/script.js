@@ -1801,6 +1801,8 @@
 
   // 18. INTEGRAÇÃO BIDIRECIONAL COM O ESTÚDIO 3D (BROADCASTCHANNEL, IFRAME & LOCALSTORAGE)
 
+  window.abrirReacoes = function() { window.location.href = 'reacoes/index.html'; };
+
   window.abrirStudio = function() {
     const modal = document.getElementById('studioIframeModal');
     const iframe = document.getElementById('studioIframe');
@@ -1903,7 +1905,7 @@
   // (ver ../shared/safe-dom.js). O chat do preceptor (lab-preceptor.js)
   // entra com enviarDuvidaRapida/limparChatPreceptor.
   LaiftDom.delegateActions(document, [
-    'toggleLabFullscreen', 'abrirStudio', 'fecharStudio', 'abrirManual', 'fecharManual',
+    'toggleLabFullscreen', 'abrirStudio', 'abrirReacoes', 'fecharStudio', 'abrirManual', 'fecharManual',
     'iniciarAdicao', 'pararAdicao', 'desfazerAcao', 'setModoTermico', 'toggleAgitador',
     'resetarLaboratorio', 'toggleLabChat', 'toggleFoco', 'switchRightTab', 'setModoVisualizacao',
     'abrirDossieCompostoAtual', 'fecharDossieLab', 'limparCurvaPH', 'limparRegistro',

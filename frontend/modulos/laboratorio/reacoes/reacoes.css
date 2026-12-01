@@ -1,0 +1,47 @@
+/*
+ * Plataforma de Membros LAIFT
+ * © 2026 Daniel Pires Francisco. Todos os direitos reservados.
+ * Licença proprietária: ver LICENSE na raiz do repositório.
+ */
+/* Tela Reações químicas (laboratorio/reacoes). Celular primeiro; tokens de laift-tokens.css. */
+:root { --module-accent: var(--laift-primary, #0f6f62); --module-accent-soft: color-mix(in srgb, var(--module-accent) 14%, transparent); }
+
+.rq-filtros { display: grid; gap: 12px; grid-template-columns: 1fr; }
+@media (min-width: 700px) { .rq-filtros { grid-template-columns: 1fr 1fr; } }
+.rq-total { margin: 8px 0 0; }
+.rq-classe { margin-top: 20px; }
+.rq-classe-titulo { margin: 0 0 8px; font-size: 1.05rem; }
+.rq-grade .rq-classe { display: grid; gap: 12px; grid-template-columns: 1fr; }
+@media (min-width: 700px) { .rq-grade .rq-classe { grid-template-columns: repeat(2, 1fr); } .rq-classe-titulo { grid-column: 1 / -1; } }
+@media (min-width: 1100px) { .rq-grade .rq-classe { grid-template-columns: repeat(3, 1fr); } }
+.rq-card { display: flex; flex-direction: column; gap: 8px; padding: 14px; border: 1px solid var(--laift-border); border-radius: var(--laift-radius-md, 10px); background: var(--laift-surface); }
+.rq-card h4 { margin: 0; font-size: 1rem; }
+.rq-card .lm-etiqueta { align-self: flex-start; }
+.rq-abrir { margin-top: auto; align-self: flex-start; min-height: 44px; }
+
+.rq-voltar { margin: 12px 0; min-height: 44px; }
+.rq-titulo { margin: 0 0 8px; }
+.rq-equacao { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 16px 0; }
+.rq-sinal, .rq-seta { font-size: 1.6rem; font-weight: 700; color: var(--laift-muted); padding: 0 4px; }
+.rq-seta { color: var(--module-accent); }
+.rq-especie { margin: 0; flex: 1 1 200px; max-width: 260px; display: flex; flex-direction: column; gap: 6px; }
+.rq-estrutura { background: #fff; border-radius: 8px; border: 1px solid var(--laift-border); display: flex; align-items: center; justify-content: center; min-height: 120px; overflow: hidden; }
+.rq-estrutura svg { width: 100%; height: auto; display: block; }
+.rq-estrutura .lm-mini { color: #475569; padding: 8px; text-align: center; word-break: break-all; }
+.rq-estrutura-mini { flex: 0 1 170px; min-height: 90px; }
+.rq-legenda { display: flex; flex-direction: column; gap: 2px; }
+.rq-nome { font-size: 0.95rem; }
+.rq-ingles { font-size: 0.8rem; color: var(--laift-muted); font-style: italic; }
+.rq-grupos { list-style: none; margin: 4px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px; }
+.rq-grupo { display: inline-flex; align-items: center; gap: 6px; font-size: 0.8rem; padding: 2px 8px; border-radius: 999px; border: 1px solid var(--laift-border); background: var(--laift-surface); }
+.rq-ponto { width: 10px; height: 10px; border-radius: 50%; flex: none; }
+.rq-condicoes, .rq-relevancia { margin: 8px 0; }
+.rq-muda-rotulo { margin: 8px 0 0; font-weight: 600; }
+.rq-etapa-num { margin: 0; font-size: 0.85rem; color: var(--module-accent); font-weight: 700; }
+.rq-etapa h4 { margin: 4px 0; }
+.rq-etapa-especies { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; }
+.rq-etapa-nav { margin-top: 12px; }
+.rq-etapa-nav .lm-btn, .rq-etapa-nav .lm-btn-sec { min-height: 44px; }
+.rq-fontes { margin: 4px 0 12px; padding-left: 18px; }
+.rq-voltar-lab { display: inline-flex; align-items: center; min-height: 44px; padding: 0 14px; margin-bottom: 8px; text-decoration: none; }
+.rq-etapa-nav button:disabled { opacity: 0.45; cursor: not-allowed; }
