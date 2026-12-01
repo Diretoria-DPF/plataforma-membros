@@ -9,8 +9,8 @@
  * contra a estrutura no PubChem (tools/lab/verificar-reacoes.mjs); o balanço de átomos e cargas de cada equação é
  * conferido pelo RDKit nos testes (frontend/scripts/lab-reacoes.test.mjs).
  *
- * Estado editorial: RASCUNHO até a revisão do farmacêutico (revisao.status = 'rascunho'). As fontes citam o tema do
- * livro de referência; a página exata entra na revisão.
+ * O estado editorial de cada reação fica em docs/laboratorio/REVISAO_REACOES.md (fora do site). As fontes citam o tema
+ * do livro de referência; a página exata entra na conferência do farmacêutico.
  */
 (function (raiz) {
   'use strict';
@@ -26,8 +26,8 @@
     hidroxido: { smiles: '[OH-]', nomePt: 'íon hidróxido', nomeEn: 'hydroxide' },
     brometo: { smiles: '[Br-]', nomePt: 'íon brometo', nomeEn: 'bromide' },
     hbr: { smiles: 'Br', nomePt: 'brometo de hidrogênio', nomeEn: 'hydrogen bromide' },
-    bromo: { smiles: 'BrBr', nomePt: 'bromo (dibromo)', nomeEn: 'bromine' },
-    h2: { smiles: '[H][H]', nomePt: 'hidrogênio (di-hidrogênio)', nomeEn: 'hydrogen' },
+    bromo: { smiles: 'BrBr', nomePt: 'bromo (dibromo)', nomeEn: 'dibromine' },
+    h2: { smiles: '[H][H]', nomePt: 'hidrogênio (di-hidrogênio)', nomeEn: 'dihydrogen' },
     o2: { smiles: 'O=O', nomePt: 'oxigênio (dioxigênio)', nomeEn: 'oxygen' },
     co2: { smiles: 'O=C=O', nomePt: 'dióxido de carbono', nomeEn: 'carbon dioxide' },
     amonia: { smiles: 'N', nomePt: 'amônia (azano)', nomeEn: 'ammonia' },
@@ -94,7 +94,7 @@
       fontes: [fonte(LIVRO_GERAL, 'Ácidos, bases e neutralização')],
     },
     {
-      id: 'bicarbonato-hcl', nome: 'Bicarbonato com ácido (efervescência)', categoria: 'acido_base', nivel: 'básico',
+      id: 'bicarbonato-hcl', sinonimos: ['antiácido', 'efervescente'], nome: 'Bicarbonato com ácido (efervescência)', categoria: 'acido_base', nivel: 'básico',
       reagentes: [p({ smiles: '[Na+].OC([O-])=O', nomePt: 'hidrogenocarbonato de sódio (bicarbonato de sódio)', nomeEn: 'sodium bicarbonate' }), p(E.hcl)],
       produtos: [p(E.nacl), p(E.agua), p(E.co2)],
       condicoes: 'Solução aquosa; borbulhamento de CO₂.',
@@ -106,7 +106,7 @@
       fontes: [fonte(LIVRO_GERAL, 'Ácidos e bases; equilíbrio do ácido carbônico')],
     },
     {
-      id: 'cloridrato-lidocaina', nome: 'Formação de sal de fármaco (cloridrato)', categoria: 'acido_base', nivel: 'intermediário',
+      id: 'cloridrato-lidocaina', sinonimos: ['anestésico local', 'sal de fármaco'], nome: 'Formação de sal de fármaco (cloridrato)', categoria: 'acido_base', nivel: 'intermediário',
       reagentes: [p({ smiles: 'CCN(CC)CC(=O)Nc1c(C)cccc1C', nomePt: '2-(dietilamino)-N-(2,6-dimetilfenil)acetamida (lidocaína)', nomeEn: 'lidocaine' }), p(E.hcl)],
       produtos: [p({ smiles: 'CC[NH+](CC)CC(=O)Nc1c(C)cccc1C.[Cl-]', nomePt: 'cloridrato de lidocaína', nomeEn: 'lidocaine hydrochloride' })],
       condicoes: 'Solvente polar; a base livre reage com HCl.',
@@ -171,7 +171,7 @@
     },
     // ---------------------------------------------------------------- Decomposição
     {
-      id: 'decomposicao-peroxido', nome: 'Decomposição da água oxigenada', categoria: 'decomposicao', nivel: 'básico',
+      id: 'decomposicao-peroxido', sinonimos: ['água oxigenada', 'catalase'], nome: 'Decomposição da água oxigenada', categoria: 'decomposicao', nivel: 'básico',
       reagentes: [p({ smiles: 'OO', nomePt: 'peróxido de hidrogênio (água oxigenada)', nomeEn: 'hydrogen peroxide' }, 2)],
       produtos: [p(E.agua, 2), p(E.o2)],
       condicoes: 'Catalisada por MnO₂ ou pela enzima catalase; espuma de O₂.',
@@ -209,7 +209,7 @@
       fontes: [fonte(LIVRO_ORG, 'Ácidos carboxílicos e derivados: esterificação de Fischer')],
     },
     {
-      id: 'sintese-aas', nome: 'Síntese do ácido acetilsalicílico (acetilação do fenol)', categoria: 'acila', nivel: 'intermediário',
+      id: 'sintese-aas', sinonimos: ['aspirina', 'AAS'], nome: 'Síntese do ácido acetilsalicílico (acetilação do fenol)', categoria: 'acila', nivel: 'intermediário',
       reagentes: [p(E.acidoSalicilico), p(E.anidridoAcetico)], produtos: [p(E.aas), p(E.acidoAcetico)],
       condicoes: 'Gotas de H₂SO₄ ou H₃PO₄, aquecimento brando (cerca de 85 °C); recristalização.',
       etapas: [
@@ -221,7 +221,7 @@
       fontes: [fonte(LIVRO_ORG, 'Fenóis e reações de acilação')],
     },
     {
-      id: 'sintese-paracetamol', nome: 'Síntese do paracetamol (acetilação da amina)', categoria: 'acila', nivel: 'intermediário',
+      id: 'sintese-paracetamol', sinonimos: ['acetaminofeno'], nome: 'Síntese do paracetamol (acetilação da amina)', categoria: 'acila', nivel: 'intermediário',
       reagentes: [p(E.aminofenol), p(E.anidridoAcetico)], produtos: [p(E.paracetamol), p(E.acidoAcetico)],
       condicoes: 'Água ou meio aquoso morno; a amina reage antes do fenol.',
       etapas: [
@@ -258,7 +258,7 @@
       fontes: [fonte(LIVRO_ORG, 'Hidrólise de ésteres (saponificação)')],
     },
     {
-      id: 'hidrolise-aas', nome: 'Hidrólise do ácido acetilsalicílico (degradação)', categoria: 'hidrolise', nivel: 'intermediário',
+      id: 'hidrolise-aas', sinonimos: ['aspirina', 'AAS', 'degradação'], nome: 'Hidrólise do ácido acetilsalicílico (degradação)', categoria: 'hidrolise', nivel: 'intermediário',
       reagentes: [p(E.aas), p(E.agua)], produtos: [p(E.acidoSalicilico), p(E.acidoAcetico)],
       condicoes: 'Umidade e calor; acelera em meio ácido ou básico.',
       etapas: [
@@ -496,7 +496,7 @@
       fontes: [fonte(LIVRO_BIOQ, 'Carboidratos: monossacarídeos e formas cíclicas')],
     },
     {
-      id: 'ligacao-peptidica', nome: 'Formação da ligação peptídica (glicina + alanina)', categoria: 'bioquimica', nivel: 'intermediário',
+      id: 'ligacao-peptidica', sinonimos: ['proteína', 'peptídeo'], nome: 'Formação da ligação peptídica (glicina + alanina)', categoria: 'bioquimica', nivel: 'intermediário',
       reagentes: [p({ smiles: 'NCC(=O)O', nomePt: 'glicina (ácido aminoetanoico)', nomeEn: 'glycine' }), p({ smiles: 'C[C@H](N)C(=O)O', nomePt: 'L-alanina', nomeEn: 'L-alanine' })],
       produtos: [p({ smiles: 'C[C@H](NC(=O)CN)C(=O)O', nomePt: 'glicil-L-alanina (dipeptídeo)', nomeEn: 'glycyl-L-alanine' }), p(E.agua)],
       condicoes: 'No ribossomo, com aminoácidos ativados (aminoacil-tRNA); a reação direta não é favorável.',
@@ -509,7 +509,7 @@
       fontes: [fonte(LIVRO_BIOQ, 'Aminoácidos, peptídeos e síntese proteica')],
     },
     {
-      id: 'hidrolise-atp', nome: 'Hidrólise do ATP', categoria: 'bioquimica', nivel: 'intermediário',
+      id: 'hidrolise-atp', sinonimos: ['energia', 'ATP'], nome: 'Hidrólise do ATP', categoria: 'bioquimica', nivel: 'intermediário',
       reagentes: [p({ smiles: 'Nc1ncnc2c1ncn2[C@@H]1O[C@H](COP(=O)(O)OP(=O)(O)OP(=O)(O)O)[C@@H](O)[C@H]1O', nomePt: 'adenosina-5′-trifosfato (ATP)', nomeEn: "adenosine 5'-triphosphate" }), p(E.agua)],
       produtos: [p({ smiles: 'Nc1ncnc2c1ncn2[C@@H]1O[C@H](COP(=O)(O)OP(=O)(O)O)[C@@H](O)[C@H]1O', nomePt: 'adenosina-5′-difosfato (ADP)', nomeEn: "adenosine 5'-diphosphate" }), p({ smiles: 'OP(=O)(O)O', nomePt: 'ácido fosfórico (fosfato)', nomeEn: 'phosphoric acid' })],
       condicoes: 'Catalisada por ATPases; libera cerca de 30,5 kJ/mol em condições padrão.',
@@ -533,7 +533,7 @@
       fontes: [fonte(LIVRO_BIOQ, 'Glicólise e fermentação')],
     },
     {
-      id: 'respiracao-celular', nome: 'Respiração celular (equação global)', categoria: 'bioquimica', nivel: 'básico',
+      id: 'respiracao-celular', sinonimos: ['mitocôndria', 'Krebs'], nome: 'Respiração celular (equação global)', categoria: 'bioquimica', nivel: 'básico',
       reagentes: [p(E.glicose), p(E.o2, 6)], produtos: [p(E.co2, 6), p(E.agua, 6)],
       condicoes: 'No citoplasma (glicólise) e na mitocôndria (ciclo de Krebs e cadeia respiratória).',
       etapas: [
@@ -545,7 +545,7 @@
       fontes: [fonte(LIVRO_BIOQ, 'Ciclo do ácido cítrico e fosforilação oxidativa')],
     },
     {
-      id: 'saponificacao-triglicerideo', nome: 'Saponificação de triglicerídeo (sabão)', categoria: 'bioquimica', nivel: 'intermediário',
+      id: 'saponificacao-triglicerideo', sinonimos: ['sabão', 'gordura'], nome: 'Saponificação de triglicerídeo (sabão)', categoria: 'bioquimica', nivel: 'intermediário',
       reagentes: [p({ smiles: 'CCCCCCCCCCCCCCCC(=O)OCC(COC(=O)CCCCCCCCCCCCCCC)OC(=O)CCCCCCCCCCCCCCC', nomePt: 'propano-1,2,3-triil trihexadecanoato (tripalmitina)', nomeEn: 'tripalmitin' }), p(E.naoh, 3)],
       produtos: [p({ smiles: 'OCC(O)CO', nomePt: 'propano-1,2,3-triol (glicerol)', nomeEn: 'glycerol' }), p({ smiles: 'CCCCCCCCCCCCCCCC(=O)[O-].[Na+]', nomePt: 'hexadecanoato de sódio (palmitato de sódio)', nomeEn: 'sodium palmitate' }, 3)],
       condicoes: 'Gordura com NaOH a quente.',
@@ -558,8 +558,7 @@
     },
   ];
 
-  const REVISAO = Object.freeze({ status: 'rascunho', revisor: null, nota: 'Revisão do farmacêutico pendente (decisão do dono de 01/12/2026).' });
-  const REACOES = Object.freeze(R.map((r) => Object.freeze(Object.assign({ revisao: REVISAO }, r))));
+  const REACOES = Object.freeze(R.map((r) => Object.freeze(r)));
 
   const API = { CATEGORIAS, REACOES, ESPECIES: E };
   if (emNode) module.exports = API;

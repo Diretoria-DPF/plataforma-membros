@@ -102,6 +102,7 @@
         try { achados = JSON.parse(mol.get_substruct_matches(q) || '[]'); } catch (e) { achados = []; } finally { q.delete(); }
         if (!Array.isArray(achados)) achados = [];
         const ocorrencias = [];
+        const ligacoes = [];
         const vistos = new Set();
         for (const m of achados) {
           const atomos = (m.atoms || []).slice().sort((a, b) => a - b);
@@ -112,8 +113,9 @@
           if (!SO_CARBONO.has(g.id) && nucleo.some((i) => reivindicados.has(i))) continue;
           if (!SO_CARBONO.has(g.id)) nucleo.forEach((i) => reivindicados.add(i));
           ocorrencias.push(atomos);
+          ligacoes.push((m.bonds || []).slice());
         }
-        if (ocorrencias.length) grupos.push({ id: g.id, nome: g.nome, texto: g.texto, cor: g.cor, ocorrencias });
+        if (ocorrencias.length) grupos.push({ id: g.id, nome: g.nome, texto: g.texto, cor: g.cor, ocorrencias, ligacoes });
       }
       return { ok: true, grupos };
     } catch (e) {
@@ -123,21 +125,38 @@
     }
   }
 
-  /** Mapa átomo → cor (o primeiro grupo da lista vence) no formato do get_svg_with_highlights do RDKit. */
+  const rgb = (cor) => {
+    const hex = cor.replace('#', '');
+    return [parseInt(hex.slice(0, 2), 16) / 255, parseInt(hex.slice(2, 4), 16) / 255, parseInt(hex.slice(4, 6), 16) / 255];
+  };
+
+  /**
+   * Átomos e ligações de cada grupo com a cor dele (o primeiro grupo da lista vence), no formato do
+   * get_svg_with_highlights do RDKit; círculos pequenos para o desenho continuar legível.
+   */
   function destaques(resultado) {
     const cores = {};
+    const raios = {};
     const atomos = [];
+    const coresLig = {};
+    const ligs = [];
     for (const g of (resultado && resultado.grupos) || []) {
-      for (const oc of g.ocorrencias) {
+      const c = rgb(g.cor);
+      g.ocorrencias.forEach((oc, k) => {
         for (const i of oc) {
           if (cores[i]) continue;
-          const hex = g.cor.replace('#', '');
-          cores[i] = [parseInt(hex.slice(0, 2), 16) / 255, parseInt(hex.slice(2, 4), 16) / 255, parseInt(hex.slice(4, 6), 16) / 255];
+          cores[i] = c;
+          raios[i] = 0.3;
           atomos.push(i);
         }
-      }
+        for (const b of (g.ligacoes && g.ligacoes[k]) || []) {
+          if (coresLig[b]) continue;
+          coresLig[b] = c;
+          ligs.push(b);
+        }
+      });
     }
-    return { atoms: atomos, highlightAtomColors: cores };
+    return { atoms: atomos, highlightAtomColors: cores, highlightAtomRadii: raios, bonds: ligs, highlightBondColors: coresLig };
   }
 
   /** Grupos que somem e que aparecem entre duas listas de ids (ex.: reagente → produto). */

@@ -55,12 +55,13 @@ test('pelo menos 30 reações, ids únicos e todas as categorias existentes', ()
   for (const c of D.CATEGORIAS) assert.ok(D.REACOES.some((r) => r.categoria === c.id), `categoria sem reação: ${c.id}`);
 });
 
-test('cada reação tem nome, condições, etapas com título e texto, relevância, fonte e revisão em rascunho', () => {
+test('cada reação tem nome, condições, etapas com título e texto, relevância e fonte; e está no controle de revisão', () => {
+  const controle = require('node:fs').readFileSync(new URL('../../docs/laboratorio/REVISAO_REACOES.md', import.meta.url), 'utf8');
   for (const r of D.REACOES) {
     assert.ok(r.nome && r.condicoes && r.relevancia, r.id);
     assert.ok(r.etapas.length >= 1 && r.etapas.every((e) => e.titulo && e.texto), r.id);
     assert.ok(r.fontes.length >= 1, r.id);
-    assert.equal(r.revisao.status, 'rascunho', r.id);
+    assert.ok(controle.includes('`' + r.id + '`'), `${r.id} fora de docs/laboratorio/REVISAO_REACOES.md`);
     for (const p of r.reagentes.concat(r.produtos)) assert.ok(p.nomePt && p.nomeEn && p.smiles && Number.isInteger(p.coef) && p.coef > 0, `${r.id}: ${p.nomePt}`);
   }
 });
@@ -87,4 +88,16 @@ test('grupos funcionais mudam onde a química diz (amostras)', () => {
   assert.ok(ids(fischer.produtos[0].smiles).includes('ester'));
   const pep = D.REACOES.find((r) => r.id === 'ligacao-peptidica');
   assert.ok(ids(pep.produtos[0].smiles).includes('amida'));
+});
+
+test('desenhos prontos (reacoes/desenhos/*.json) estão atualizados com os dados: rode node tools/lab/gerar-desenhos-reacoes.mjs', async () => {
+  const fs = require('node:fs');
+  const { gerar } = await import('../../tools/lab/gerar-desenhos-reacoes.mjs');
+  const esperado = await gerar();
+  const dir = new URL('../modulos/laboratorio/reacoes/desenhos/', import.meta.url);
+  for (const [id, conteudo] of Object.entries(esperado)) {
+    assert.equal(fs.readFileSync(new URL(`${id}.json`, dir), 'utf8'), conteudo, `${id}.json desatualizado`);
+  }
+  const extras = fs.readdirSync(dir).filter((f) => !esperado[f.replace(/\.json$/, '')]);
+  assert.deepEqual(extras, []);
 });
