@@ -302,6 +302,7 @@ html[data-theme="light"] .mission-box .panel-section-header h3 { color: #065f46;
 /* Tema claro: textos pensados para o fundo escuro (neon, #cbd5e1) ficavam quase invisíveis sobre o painel claro. */
 html[data-theme="light"] #molIupac,
 html[data-theme="light"] #molThermic,
+html[data-theme="light"] #molDensity,
 html[data-theme="light"] .data-val-mono { color: var(--laift-text, #1f2937) !important; }
 html[data-theme="light"] #molFormula { color: #854d0e !important; }
 html[data-theme="light"] #molWeight { color: #065f46 !important; }

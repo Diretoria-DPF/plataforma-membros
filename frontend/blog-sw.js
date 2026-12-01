@@ -19,12 +19,12 @@
   'use strict';
 
   var CACHE_PREFIX = 'laift-blog-';
-  var CACHE_NAME = CACHE_PREFIX + 'v1';
+  var CACHE_NAME = CACHE_PREFIX + 'v2'; // v2: marca de 336 px no lugar do PNG de 285 KB (MOB-05)
   var PAGINA_OFFLINE = '/blog/404.html';
   // Itens que falharem no precache são ignorados; a instalação segue.
   var PRECACHE = [
     '/blog', '/blog.css', '/blog-campanha.css', '/publico.css', '/static-page.js',
-    '/modulos/shared/laift-tokens.css', '/modulos/cracha/laift-marca.png', '/modulos/cracha/laift-marca-80.png', '/blog/icones.svg',
+    '/modulos/shared/laift-tokens.css', '/modulos/cracha/laift-marca-336.png', '/modulos/cracha/laift-marca-80.png', '/blog/icones.svg',
     '/blog/feed.js', '/blog/welcome.js', '/blog/post.js', '/blog/contato.js', '/blog/campanha.js',
     '/blog/instalar.js', '/blog/index.json', '/blog/404.html', '/blog/manifest.webmanifest',
     '/icons/icon-192.png', '/icons/favicon-32.png',

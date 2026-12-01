@@ -34,7 +34,7 @@ binário no histórico do git). Ele é carregado sob demanda só no Estúdio
 ## Back-end (Worker)
 | Pacote | Versão | Licença |
 |---|---|---|
-| @neondatabase/serverless | 0.10.4 | MIT |
+| @neondatabase/serverless | 1.2.1 | MIT |
 | pacotes `pg-*` e `postgres-*` (transitivos) | — | MIT / ISC |
 
 ## Somente desenvolvimento (não distribuídas ao usuário final)

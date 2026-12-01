@@ -72,7 +72,8 @@ test('blog-sw.js: shouldStore só guarda resposta ok e basic', () => {
 
 test('blog-sw.js: isStaleCache só aponta caches laift-blog-* antigos', () => {
   assert.ok(Sw.CACHE_NAME.startsWith(Sw.CACHE_PREFIX));
-  assert.equal(Sw.CACHE_NAME, 'laift-blog-v1');
+  assert.equal(Sw.CACHE_NAME, 'laift-blog-v2');
+  assert.equal(Sw.isStaleCache('laift-blog-v1'), true, 'a v1 (com o PNG grande) sai na atualização');
   assert.equal(Sw.isStaleCache('laift-blog-v0'), true);
   assert.equal(Sw.isStaleCache(Sw.CACHE_NAME), false);
   assert.equal(Sw.isStaleCache('laift-shell-v3'), false, 'nunca apaga o shell da plataforma');
