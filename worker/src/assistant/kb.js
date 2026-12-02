@@ -149,10 +149,20 @@ export const INTENTS = [
     id: 'desempenho',
     titleOnlyOutline: true,
     title: 'Meu desempenho',
-    keywords: ['desempenho', 'meu progresso', 'progresso', 'minhas notas', 'nota', 'notas', 'pontuacao', 'conquistas', 'estatisticas', 'quiz do dia'],
-    reply: 'Seu desempenho aparece na aba Aprender: acertos e tentativas por módulo, nos modos estudo e prova, e suas conquistas. O quiz do dia fica em Início, com uma pergunta nova a cada dia.',
+    keywords: ['desempenho', 'meu desempenho', 'desempenho nos modulos', 'meu progresso', 'progresso', 'minhas notas', 'nota', 'notas', 'pontuacao', 'conquistas', 'estatisticas'],
+    reply: 'Seu desempenho aparece na aba Aprender: acertos e tentativas por módulo, nos modos estudo e prova, e suas conquistas.',
     actions: [nav('panel-learn'), nav('panel-home')],
     suggestions: ['Microscópio', 'Farmacologia Básica'],
+  },
+  {
+    id: 'quiz_dia',
+    titleOnlyOutline: true,
+    weight: 2, // "quiz do dia" vence o "quiz" genérico da Farmacologia
+    title: 'Quiz do dia',
+    keywords: ['quiz do dia', 'quiz diario', 'pergunta do dia'],
+    reply: 'O quiz do dia fica em Início: uma pergunta nova a cada dia para manter o estudo em dia. Seu desempenho nos módulos aparece na aba Aprender.',
+    actions: [nav('panel-home'), nav('panel-learn')],
+    suggestions: ['Meu desempenho'],
   },
   {
     id: 'seguranca',
@@ -206,7 +216,7 @@ export const INTENTS = [
   {
     id: 'mensagens',
     title: 'Mensagens entre membros',
-    keywords: ['mensagem', 'mensagens', 'chat', 'conversar', 'conversa', 'falar com'],
+    keywords: ['mensagem', 'mensagens', 'chat', 'conversar', 'conversa', 'falar com', 'mando mensagem', 'mandar mensagem', 'enviar mensagem', 'envio mensagem'],
     reply: 'Em Mensagens você troca conversas diretas com outras pessoas da liga. Cada conversa é cifrada de ponta a ponta: só você e a outra pessoa conseguem ler o conteúdo.',
     actions: [nav('panel-messages')],
     suggestions: ['Equipe'],

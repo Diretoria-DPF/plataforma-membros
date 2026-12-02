@@ -1,6 +1,6 @@
 # IA própria: menos Groq, sem assinatura nova
 
-Estudo de 02/12/2026, feito a pedido da Diretoria: "futuramente teremos uma redução no uso das chaves da Groq… qual a chance de deixar um modelo minificado para rodar no sistema pelas ferramentas que temos disponíveis agora?". Nada foi ligado; a IA segue funcionando como está.
+Estudo de 02/12/2026, feito a pedido da Diretoria: "futuramente teremos uma redução no uso das chaves da Groq… qual a chance de deixar um modelo minificado para rodar no sistema pelas ferramentas que temos disponíveis agora?". Nada foi ligado; a IA segue funcionando como está. **Decisões e andamento** estão no fim do documento.
 
 ## Como é hoje
 
@@ -75,3 +75,27 @@ Antes de trocar de modelo, montar um **conjunto de avaliação fixo**: 50 a 100 
 - tempo.
 
 Os textos de sistema ficam em `worker/src/ai/prompts.js` e as personas em `worker/agents/`. Com o conjunto pronto, os ajustes de prompt e de modelo passam a ser medidos, não no olho.
+
+## Decisões da Diretoria (02/12/2026) e andamento
+
+| Decisão | Andamento |
+|---|---|
+| **Workers AI como reserva** do Groq | **Feito.** Arquivo `worker/src/ai/providers/workersai.js`, ligado no orquestrador antes da NVIDIA. Modelo `@cf/google/gemma-4-26b-a4b-it`, o mesmo da Lia do visitante. Detalhes abaixo. |
+| **Recursos:** Guia, tutor e preceptor, casos clínicos, triagem | **Todos.** A reserva vale para qualquer recurso que passa pelo orquestrador. Nos recursos de JSON, o modelo recebe a instrução de responder só o objeto, e o objeto é recortado da resposta. |
+| **Cache ligado para todos** | `use_orchestrator` **já estava ligada para 100%** em produção (conferido no banco em 02/12). As respostas prontas da Guia foram ampliadas; detalhes abaixo. |
+| **Conjunto de avaliação:** eu monto, a Diretoria revisa | **Rascunho pronto:** 54 perguntas em `docs/ia/avaliacao-guia.json`, versão legível em `docs/ia/avaliacao-guia.md`. As 42 que não dependem de IA viram teste automático. |
+
+**Detalhes da reserva no Workers AI:**
+- Teto próprio de **4.000 neurons por dia** (escopo `reserva` do livro-caixa), ajustável sem deploy por `WORKERS_AI_FALLBACK_NEURON_CAP`.
+- Só entra com o total do dia **abaixo de 9.500**, para não tirar a prévia do visitante nem os embeddings da Biblioteca.
+- Flag `workersai_fallback` (`sql/060`), ligada ao nascer: desligar a flag é o rollback.
+
+**Respostas prontas novas:** Microscópio e Lâminas, Bulário, Saúde e Mapa, Cursos e certificados, Mentoria, Meu desempenho e Quiz do dia, além da resposta de Aprender com os 9 módulos.
+
+**Uso real até aqui** (`ai_metrics_daily`): 38 chamadas desde outubro. Ainda não há volume para tirar as perguntas mais frequentes; refazer essa conta quando houver uso.
+
+**Para ativar em produção:**
+1. Mesclar o pedido.
+2. Aplicar a `sql/060` (as migrações de produção são manuais, ver `docs/AMBIENTES.md`).
+
+Sem a 060, a flag não existe e a reserva fica desligada, sem quebrar nada.
