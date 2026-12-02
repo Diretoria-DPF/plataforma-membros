@@ -31,7 +31,7 @@ module.exports = async function laminasFotos() {
         await f.click('.mc-link-laminas');
         await f.waitForSelector('.la-quiz', { timeout: 15000 });
         const externas = app.calls.external.length;
-        // Avança até uma lâmina com foto (5 das 8 têm).
+        // As 8 lâminas têm foto; o laço só protege contra uma foto que não carregue.
         let achou = false;
         for (let i = 0; i < 6 && !achou; i++) {
           if (await f.locator('.la-quiz figure.lf-foto img').count()) { achou = true; break; }
@@ -49,9 +49,9 @@ module.exports = async function laminasFotos() {
             if (img.complete) fim(); else img.addEventListener('load', fim, { once: true });
           });
         });
-        check(info.w >= 1500, `${tag}: foto em alta resolução (${info.w} px)`);
+        check(info.w >= 580, `${tag}: foto em boa resolução (${info.w} px)`);
         check(/^fotos\/lamina-\d{2}\.webp$/.test(info.src), `${tag}: foto servida pelo próprio site (${info.src})`);
-        check(/Berkshire/.test(info.credito) && /CC0/.test(info.credito), `${tag}: crédito com autor e licença`);
+        check(/Foto: \S/.test(info.credito) && /Licença (CC0|CC BY)/.test(info.credito), `${tag}: crédito com autor e licença (${info.credito.slice(0, 80)})`);
         check(!info.links.some((u) => /commons\.wikimedia\.org\/wiki/.test(u)), `${tag}: antes da resposta o crédito não traz o link da página`);
         check(app.calls.external.length === externas, `${tag}: nenhuma chamada a outro domínio`);
         if (process.env.CAPTURAS) {

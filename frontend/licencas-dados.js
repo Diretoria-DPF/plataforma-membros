@@ -48,6 +48,24 @@
           credito: 'Na legenda da foto: autor, link da página do arquivo no Commons e licença.',
         },
         {
+          nome: 'Dr. S. Girod e Anton Becker (via Wikimedia Commons)', site: 'https://commons.wikimedia.org/wiki/File:Glanzstreifen.jpg',
+          licenca: 'CC BY 2.5', licencaUrl: 'https://creativecommons.org/licenses/by/2.5/', conferidaEm: 'API do Wikimedia Commons (02/12/2026)',
+          uso: 'Foto real do músculo estriado cardíaco (discos intercalares) no módulo Lâminas. Convertida para WebP pela LAIFT.',
+          credito: 'Na legenda da foto: autores, link da página do arquivo no Commons e licença.',
+        },
+        {
+          nome: 'Kilbad e Mikael Häggström (via Wikimedia Commons)', site: 'https://commons.wikimedia.org/wiki/File:Epidermis,_papillary_dermis_and_reticular_dermis.png',
+          licenca: 'CC0 1.0 (domínio público)', licencaUrl: CC0, conferidaEm: 'API do Wikimedia Commons (02/12/2026)',
+          uso: 'Foto real da pele (epitélio estratificado pavimentoso queratinizado, H&E) no módulo Lâminas. Recortada sem os rótulos e convertida para WebP pela LAIFT.',
+          credito: 'Na legenda da foto: autores, link da página do arquivo no Commons e licença.',
+        },
+        {
+          nome: 'Yale Rosen (via Wikimedia Commons)', site: 'https://commons.wikimedia.org/wiki/File:Normal_lung_Alveoli_(3678762542).jpg',
+          licenca: 'CC BY-SA 2.0', licencaUrl: 'https://creativecommons.org/licenses/by-sa/2.0/', conferidaEm: 'API do Wikimedia Commons (02/12/2026)',
+          uso: 'Foto real dos alvéolos pulmonares (epitélio simples pavimentoso) no módulo Lâminas. Convertida para WebP pela LAIFT; a versão convertida segue a mesma licença.',
+          credito: 'Na legenda da foto: autor, link da página do arquivo no Commons e licença.',
+        },
+        {
           nome: 'Z-Anatomy (Lluís Vinent)', site: 'https://github.com/Z-Anatomy/Models-of-human-anatomy',
           licenca: 'CC BY-SA 4.0', licencaUrl: CC_BY_SA_4, conferidaEm: 'declaração do projeto, registrada em models/LICENSES/ATTRIBUTION.md',
           uso: 'Modelos 3D dos sistemas do corpo no Atlas 3D. As versões adaptadas (mais leves) seguem a mesma licença.',
