@@ -37,6 +37,30 @@
     .catch(function () { FOTOS = null; }) : null;
   function fotosDe(tipo) { return FOTOS ? FOTOS.fotos.filter(function (f) { return f.tipo === tipo; }) : []; }
 
+  // Fotos reais das áreas M2 a M4 (fase de desafio; licença aberta conferida por arquivo; fotos/areas/fotos.json).
+  var FOTOS_AREAS = {};
+  var cargaFotosAreas = raiz.fetch ? raiz.fetch('fotos/areas/fotos.json', { credentials: 'same-origin' })
+    .then(function (r) { return r.ok ? r.json() : null; })
+    .then(function (j) { ((j && j.fotos) || []).forEach(function (f) { (FOTOS_AREAS[f.id] = FOTOS_AREAS[f.id] || []).push(f); }); })
+    .catch(function () { /* sem fotos: só os desenhos */ }) : null;
+
+  /** Crédito da foto de área; antes da resposta sem o link da página (o nome do arquivo entregaria a resposta). */
+  function creditoFotoArea(alvo, f, e, comPagina) {
+    M.limpar(alvo);
+    alvo.appendChild(doc.createTextNode('Foto real (' + e.tecnica + '): ' + f.autor + ' · '));
+    if (comPagina && f.pagina) {
+      var p = el('a', '', 'página do arquivo');
+      p.href = f.pagina; p.target = '_blank'; p.rel = 'noopener noreferrer';
+      alvo.appendChild(p);
+      alvo.appendChild(doc.createTextNode(' · '));
+    }
+    alvo.appendChild(doc.createTextNode('Licença '));
+    var l = el('a', '', f.licenca);
+    l.href = f.licencaUrl; l.target = '_blank'; l.rel = 'noopener noreferrer';
+    alvo.appendChild(l);
+    alvo.appendChild(doc.createTextNode(' · ' + f.alteracoes + '.'));
+  }
+
   var perfil = carregar();
   var estado = { tela: 'inicio', cronometrado: false, area: 'hematologia' };
   var guia = null;
@@ -672,15 +696,38 @@
     palco.appendChild(lado);
     sec.appendChild(palco);
 
-    function pergunta() {
+    var ferr = el('div', 'mc-ferramentas');
+    lado.insertBefore(ferr, opcoes);
+    function mostrar(respondida) {
       var certo = fila[r.i];
       var e = AR.ESTRUTURAS.filter(function (x) { return x.id === certo; })[0];
-      prog.textContent = 'Imagem ' + (r.i + 1) + ' de ' + fila.length + ' · ' + r.acertos + ' acertos';
+      var fotos = FOTOS_AREAS[certo] || [];
       M.limpar(ocular);
-      var sv = DA.retrato(certo, Math.floor(rnd() * 1e9), 320);
-      sv.setAttribute('aria-label', 'Imagem de microscopia para identificar: ' + e.tecnica);
-      ocular.appendChild(sv);
-      legendaArea(leg, e);
+      M.limpar(ferr);
+      if (fotos.length && !r.desenho) {
+        var f = r.fotoDaVez || (r.fotoDaVez = fotos[Math.floor(rnd() * fotos.length)]);
+        var im = el('img', 'mc-foto');
+        im.src = 'fotos/areas/' + f.arquivo;
+        im.alt = 'Foto real de microscopia para identificar: ' + e.tecnica;
+        ocular.appendChild(im);
+        creditoFotoArea(leg, f, e, respondida);
+      } else {
+        var sv = DA.retrato(certo, r.semente, 320);
+        sv.setAttribute('aria-label', 'Imagem de microscopia para identificar: ' + e.tecnica);
+        ocular.appendChild(sv);
+        legendaArea(leg, e);
+      }
+      if (fotos.length) {
+        var bd = M.botao(r.desenho ? '📷 Voltar à foto' : '✏️ Comparar com o desenho', 'lm-btn-sec', function () { r.desenho = !r.desenho; mostrar(r.respondida); });
+        bd.setAttribute('aria-pressed', String(!!r.desenho));
+        ferr.appendChild(bd);
+      }
+    }
+    function pergunta() {
+      var certo = fila[r.i];
+      prog.textContent = 'Imagem ' + (r.i + 1) + ' de ' + fila.length + ' · ' + r.acertos + ' acertos';
+      r.desenho = false; r.fotoDaVez = null; r.respondida = false; r.semente = Math.floor(rnd() * 1e9);
+      mostrar(false);
       var alts = embaralhar([certo].concat(embaralhar(tipos.filter(function (t) { return t !== certo; }), rnd).slice(0, 3)), rnd);
       M.limpar(opcoes);
       alts.forEach(function (t) {
@@ -698,6 +745,8 @@
       var res = J.registrar(perfil, certo, ok, { cronometrado: estado.cronometrado });
       if (ok) r.acertos++; else r.erros++;
       salvar();
+      r.respondida = true;
+      if (FOTOS_AREAS[certo] && !r.desenho) mostrar(true);
       var extra = notificarConquistas(res);
       falar((ok ? 'Isso! ' + e.nome + '. ' : 'Quase. Esta é: ' + e.nome + '. ') + e.pistas.join(' ') + (extra ? ' ' + extra : ''), ok ? 'acerto' : 'erro');
       var prox = M.botao(r.i + 1 >= fila.length ? 'Ver o resultado' : 'Próxima imagem', 'lm-btn mc-proxima', function () {
@@ -1133,6 +1182,6 @@
     var pedida = /(?:^|[#&])area=([a-z]+)/.exec(raiz.location.hash || '');
     if (pedida && (pedida[1] === 'hematologia' || (AR && AR.AREAS.some(function (a) { return a.id === pedida[1]; })))) estado.area = pedida[1];
   } catch (e) { /* sem hash: começa na hematologia */ }
-  if (cargaFotos) cargaFotos.then(function () { irPara('inicio'); }); else irPara('inicio');
+  Promise.all([cargaFotos, cargaFotosAreas]).then(function () { irPara('inicio'); });
   doc.title = 'Microscópio · LAIFT';
 })(typeof window !== 'undefined' ? window : globalThis);
