@@ -190,9 +190,10 @@
     [
       ['uma', 'Uma célula por vez', '10 células em fotos reais de microscópio digital. Escolha o nome certo; a Guia explica cada uma.'],
       ['campo', 'Campo do microscópio', 'Arraste a lâmina, troque a objetiva e marque cada leucócito do campo.'],
+      ['fotos', 'Campo com fotos reais', '8 leucócitos fotografados no microscópio digital, lado a lado. Toque em cada um e marque o tipo.'],
       ['contagem', 'Contagem diferencial', 'Conte 100 leucócitos com o contador e compare a fórmula com a referência.'],
       ['casos', 'Casos clínicos', 'Examine o sangue do paciente e ache o achado que explica o quadro.'],
-    ].forEach(function (m) {
+    ].filter(function (m) { return m[0] !== 'fotos' || !!FOTOS; }).forEach(function (m) {
       var c = el('article', 'mc-modo');
       c.appendChild(el('h3', '', m[1]));
       c.appendChild(el('p', 'lm-mini', m[2]));
@@ -586,6 +587,115 @@
     return sec;
   }
 
+  // ------------------------------------------------------------------ campo com fotos reais
+  /**
+   * Mosaico de 8 leucócitos em fotos reais (acervo PBC), sorteados pela composição normal: tocar numa foto e marcar o
+   * tipo. Cada foto aparece uma vez; o nome do arquivo é neutro, então o endereço não entrega a resposta.
+   */
+  function campoFotos() {
+    var rnd = J.sorteador(Date.now() & 0xffffffff);
+    var N = 8;
+    var usadas = {};
+    var celulas = [];
+    for (var t = 0; celulas.length < N && t < 200; t++) {
+      var tipo = J.sortearTipo(rnd);
+      var lista = fotosDe(tipo).filter(function (f) { return !usadas[f.arquivo]; });
+      if (!lista.length) continue;
+      var f = lista[Math.floor(rnd() * lista.length)];
+      usadas[f.arquivo] = true;
+      celulas.push({ n: celulas.length, tipo: tipo, foto: f, marca: null });
+    }
+    var r = { acertos: 0, erros: 0, sel: null };
+    var sec = el('section', 'mc-jogo');
+    var cab = el('div', 'mc-jogo-topo');
+    cab.appendChild(voltar());
+    var prog = el('span', 'mc-progresso');
+    var tempo = el('span', 'mc-tempo');
+    cab.appendChild(prog);
+    cab.appendChild(tempo);
+    sec.appendChild(cab);
+    var palco = el('div', 'mc-palco');
+    var quadro = el('figure', 'mc-quadro mc-quadro-fotos');
+    var grade = el('div', 'mc-mosaico');
+    grade.setAttribute('role', 'group');
+    grade.setAttribute('aria-label', 'Leucócitos do campo');
+    quadro.appendChild(grade);
+    var leg = el('figcaption', 'lm-mini');
+    creditoFoto(leg);
+    quadro.appendChild(leg);
+    palco.appendChild(quadro);
+    var lado = el('div', 'mc-lado');
+    lado.appendChild(painelGuia('Este campo tem ' + celulas.length + ' leucócitos em fotos reais, a 1000x. Toque em cada um e marque o tipo: olhe o núcleo, os grânulos e o tamanho perto das hemácias.'));
+    var opcoesBox = el('div', 'mc-opcoes');
+    opcoesBox.setAttribute('role', 'group');
+    opcoesBox.setAttribute('aria-label', 'Tipo do leucócito escolhido');
+    lado.appendChild(opcoesBox);
+    palco.appendChild(lado);
+    sec.appendChild(palco);
+
+    function marcados() { return celulas.filter(function (c) { return c.marca; }).length; }
+    function atualizar() { prog.textContent = marcados() + ' de ' + celulas.length + ' marcados · ' + r.acertos + ' acertos'; }
+    function desenhar() {
+      M.limpar(grade);
+      celulas.forEach(function (c) {
+        var b = el('button', 'mc-tile' + (c.marca ? (c.marca === c.tipo ? ' mc-certa' : ' mc-errada') : '') + (r.sel === c ? ' mc-sel' : ''));
+        b.type = 'button';
+        b.dataset.n = c.n;
+        b.setAttribute('aria-label', 'Leucócito ' + (c.n + 1) + (c.marca ? ': ' + NOMES[c.tipo] : ', sem marcação'));
+        if (r.sel === c) b.setAttribute('aria-pressed', 'true');
+        var img = el('img', 'mc-foto');
+        img.src = 'fotos/sangue/' + c.foto.arquivo;
+        img.alt = '';
+        img.width = 360;
+        img.height = 363;
+        img.decoding = 'async';
+        b.appendChild(img);
+        if (c.marca) b.appendChild(el('span', 'mc-tile-nome', NOMES[c.tipo]));
+        b.addEventListener('click', function () { escolher(c); });
+        grade.appendChild(b);
+      });
+    }
+    function escolher(c) {
+      if (c.marca) { falar('Este você já marcou: ' + NOMES[c.tipo] + '.', 'pensa'); return; }
+      r.sel = c;
+      desenhar();
+      falar('Que leucócito é o ' + (c.n + 1) + '?', 'pensa');
+      M.limpar(opcoesBox);
+      J.LEUCOCITOS.forEach(function (t) {
+        opcoesBox.appendChild(M.botao(NOMES[t], 'lm-btn-sec mc-alt', function () { marcar(t); }));
+      });
+      var primeiro = opcoesBox.querySelector('button');
+      if (primeiro) primeiro.focus();
+    }
+    function marcar(t) {
+      var c = r.sel;
+      if (!c) return;
+      var ok = t === c.tipo;
+      c.marca = t;
+      var res = J.registrar(perfil, c.tipo, ok, { cronometrado: estado.cronometrado });
+      if (ok) r.acertos++; else r.erros++;
+      salvar();
+      var extra = notificarConquistas(res);
+      falar((ok ? 'Certo: ' : 'Era ' + NOMES[c.tipo].toLowerCase() + ', não ' + NOMES[t].toLowerCase() + '. ') + pistas(c.tipo) + (extra ? ' ' + extra : ''), ok ? 'acerto' : 'erro');
+      r.sel = null;
+      M.limpar(opcoesBox);
+      desenhar();
+      atualizar();
+      if (marcados() >= celulas.length) opcoesBox.appendChild(M.botao('Ver o resultado', 'lm-btn mc-proxima', fim));
+    }
+    function fim() {
+      pararRelogio();
+      var total = r.acertos + r.erros;
+      registrarRodada(r.acertos, total, 'Campo com fotos reais');
+      var b = { xp: 0, conquistas: [], subiuNivel: false };
+      if (estado.cronometrado && r.erros === 0 && total === celulas.length) b = J.bonus(perfil, 'relampago', 30);
+      salvar();
+      resultado('Campo com fotos reais', r.acertos, total, notificarConquistas(b), 'fotos');
+    }
+    sec.iniciar = function () { desenhar(); atualizar(); iniciarRelogio(180, fim, tempo); };
+    return sec;
+  }
+
   // ------------------------------------------------------------------ contagem diferencial (e casos clínicos)
   function contagem(caso) {
     var alvo = caso ? 50 : 100;
@@ -788,6 +898,7 @@
     var corpo;
     if (tela === 'uma') corpo = umaPorVez();
     else if (tela === 'campo') corpo = campoDoMicroscopio();
+    else if (tela === 'fotos' && FOTOS) corpo = campoFotos();
     else if (tela === 'contagem') corpo = contagem(null);
     else if (tela === 'casos') corpo = casos();
     else if (tela === 'caso') corpo = contagem(D.CASOS.filter(function (c) { return c.id === arg; })[0] || D.CASOS[0]);

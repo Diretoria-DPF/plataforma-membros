@@ -31,7 +31,7 @@ const semRolagem = (f) => f.evaluate(() => document.documentElement.scrollWidth 
 
 module.exports = async function microscopio() {
   for (const viewport of [{ width: 375, height: 812 }, { width: 1280, height: 800 }]) {
-    const app = await startApp({ role: 'member', viewport, workerHandlers: { apiGetFeatureFlags: FLAGS } });
+    const app = await startApp({ role: 'member', viewport, theme: process.env.E2E_TEMA || undefined, workerHandlers: { apiGetFeatureFlags: FLAGS } });
     const tag = viewport.width + 'px';
     try {
       await app.login();
@@ -48,7 +48,7 @@ module.exports = async function microscopio() {
       }));
       check(ini.titulo === 'Microscópio', `${tag}: abre o Microscópio pela Início`);
       check(ini.guia, `${tag}: a Guia aparece como mentora`);
-      check(ini.modos === 4 && ini.missao, `${tag}: quatro modalidades e a missão da semana`);
+      check(ini.modos === 5 && ini.missao, `${tag}: cinco modalidades e a missão da semana`);
       check(ini.itens === 7 && ini.bloqueados === 3, `${tag}: inventário com 7 artefatos, 3 a desbloquear (${ini.itens}/${ini.bloqueados})`);
       check(ini.conquistas === 7, `${tag}: 7 conquistas`);
       check(await semRolagem(f), `${tag}: início sem rolagem horizontal`);
@@ -92,6 +92,27 @@ module.exports = async function microscopio() {
       check(((await f.textContent('.mc-progresso')) || '').startsWith('1 de'), `${tag}: leucócito marcado no campo`);
       check(await semRolagem(f), `${tag}: campo sem rolagem horizontal`);
       await axeGate(f, `${tag} microscópio campo`);
+      await f.click('.mc-voltar');
+
+      // campo com fotos reais
+      await f.waitForSelector('.mc-inicio');
+      await f.click('[data-modo="fotos"]');
+      await f.waitForSelector('.mc-mosaico .mc-tile img');
+      const mosaico = await f.evaluate(() => {
+        const imgs = Array.from(document.querySelectorAll('.mc-mosaico .mc-tile img'));
+        return { n: imgs.length, neutros: imgs.every((i) => /fotos\/sangue\/pbc-\d{3}\.webp$/.test(i.src)), unicos: new Set(imgs.map((i) => i.src)).size, credito: (document.querySelector('.mc-quadro-fotos figcaption') || {}).textContent || '' };
+      });
+      check(mosaico.n === 8 && mosaico.unicos === 8 && mosaico.neutros, `${tag}: campo com 8 fotos reais diferentes, de nome neutro (${JSON.stringify(mosaico)})`);
+      check(/CellaVision/.test(mosaico.credito) && /CC BY 4\.0/.test(mosaico.credito), `${tag}: o campo de fotos tem crédito e licença`);
+      await f.locator('.mc-tile').first().click();
+      await f.waitForSelector('.mc-opcoes .mc-alt');
+      check((await f.locator('.mc-opcoes .mc-alt').count()) === 5, `${tag}: tocar numa foto abre os 5 tipos`);
+      await f.locator('.mc-opcoes .mc-alt').first().click();
+      await f.waitForSelector('.mc-tile .mc-tile-nome');
+      check(((await f.textContent('.mc-progresso')) || '').startsWith('1 de 8'), `${tag}: foto marcada no campo, com o nome do tipo`);
+      check(await semRolagem(f), `${tag}: campo de fotos sem rolagem horizontal`);
+      await axeGate(f, `${tag} microscópio campo de fotos`);
+      if (process.env.CAPTURAS) await app.page.screenshot({ path: require('path').join(process.env.CAPTURAS, `micro-fotos-${viewport.width}-${process.env.E2E_TEMA || 'light'}.png`) });
       await f.click('.mc-voltar');
 
       // contagem diferencial
