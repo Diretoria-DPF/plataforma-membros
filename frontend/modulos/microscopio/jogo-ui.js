@@ -25,6 +25,14 @@
   // Fotos de imuno-histoquímica do HPA que já existem no Atlas (técnica desbloqueável na rodada de uma por vez).
   var IMUNO = { neutrofilo: 'neutrofilo', linfocito: 'linfocito_t', monocito: null, eosinofilo: null, basofilo: null };
 
+  // Fotos reais das células (acervo PBC: analisador digital CellaVision DM96, CC BY 4.0; fotos/sangue/fotos.json).
+  var FOTOS = null;
+  var cargaFotos = raiz.fetch ? raiz.fetch('fotos/sangue/fotos.json', { credentials: 'same-origin' })
+    .then(function (r) { return r.ok ? r.json() : null; })
+    .then(function (j) { FOTOS = j && j.fotos && j.fotos.length ? j : null; })
+    .catch(function () { FOTOS = null; }) : null;
+  function fotosDe(tipo) { return FOTOS ? FOTOS.fotos.filter(function (f) { return f.tipo === tipo; }) : []; }
+
   var perfil = carregar();
   var estado = { tela: 'inicio', cronometrado: false };
   var guia = null;
@@ -77,6 +85,24 @@
       else if (humor === 'pensa') l.think();
       else l.say();
     } catch (e) { /* arte indisponível: segue só com o texto */ }
+  }
+
+  /** Crédito das fotos reais (legenda da ocular): equipamento, coloração, autoria, licença e link do acervo. */
+  function creditoFoto(alvo) {
+    M.limpar(alvo);
+    alvo.appendChild(doc.createTextNode('Foto real: analisador digital CellaVision DM96, coloração ' + FOTOS.coloracao + ', 1000x. Acevedo et al., Hospital Clínic de Barcelona (Data in Brief, 2020) · '));
+    var a = el('a', '', 'acervo PBC');
+    a.href = FOTOS.conjunto;
+    a.target = '_blank';
+    a.rel = 'noopener noreferrer';
+    alvo.appendChild(a);
+    alvo.appendChild(doc.createTextNode(' · Licença '));
+    var l = el('a', '', FOTOS.licenca);
+    l.href = FOTOS.licencaUrl;
+    l.target = '_blank';
+    l.rel = 'noopener noreferrer';
+    alvo.appendChild(l);
+    alvo.appendChild(doc.createTextNode(' · ' + FOTOS.alteracoes + '.'));
   }
 
   // ------------------------------------------------------------------ peças comuns
@@ -162,7 +188,7 @@
     sec.appendChild(el('h2', '', 'Hematologia · esfregaço de sangue'));
     var modos = el('div', 'mc-modos');
     [
-      ['uma', 'Uma célula por vez', '10 células em sequência. Escolha o nome certo; a Guia explica cada uma.'],
+      ['uma', 'Uma célula por vez', '10 células em fotos reais de microscópio digital. Escolha o nome certo; a Guia explica cada uma.'],
       ['campo', 'Campo do microscópio', 'Arraste a lâmina, troque a objetiva e marque cada leucócito do campo.'],
       ['contagem', 'Contagem diferencial', 'Conte 100 leucócitos com o contador e compare a fórmula com a referência.'],
       ['casos', 'Casos clínicos', 'Examine o sangue do paciente e ache o achado que explica o quadro.'],
@@ -221,11 +247,13 @@
   // ------------------------------------------------------------------ uma célula por vez
   function umaPorVez() {
     var rnd = J.sorteador(Date.now() & 0xffffffff);
-    var tipos = J.LEUCOCITOS.concat(['hemacia', 'plaqueta']);
+    // Com as fotos reais, a rodada é dos tipos fotografados (a hemácia aparece no fundo de todas); sem elas, desenhos.
+    var comFoto = !!FOTOS;
+    var tipos = J.LEUCOCITOS.concat(comFoto ? ['plaqueta'] : ['hemacia', 'plaqueta']);
     var fila = [];
-    for (var i = 0; i < 10; i++) fila.push(i < 7 ? tipos[i] : J.sortearTipo(rnd));
+    for (var i = 0; i < 10; i++) fila.push(i < tipos.length ? tipos[i] : J.sortearTipo(rnd));
     fila = embaralhar(fila, rnd);
-    var r = { i: 0, acertos: 0, erros: 0, atlas: 3, imuno: false };
+    var r = { i: 0, acertos: 0, erros: 0, atlas: 3, imuno: false, desenho: false, usadas: {} };
     var sec = el('section', 'mc-jogo');
     var cab = el('div', 'mc-jogo-topo');
     cab.appendChild(voltar());
@@ -264,8 +292,13 @@
         ba.disabled = r.atlas <= 0;
         ferr.appendChild(ba);
       }
+      if (comFoto) {
+        var bd = M.botao(r.desenho ? '📷 Voltar à foto' : '✏️ Comparar com o desenho', 'lm-btn-sec', function () { r.desenho = !r.desenho; r.imuno = false; desenhar(); ferramentas(); });
+        bd.setAttribute('aria-pressed', String(r.desenho));
+        ferr.appendChild(bd);
+      }
       if (J.desbloqueado(perfil, 'imuno')) {
-        var bi = M.botao(r.imuno ? '💡 Voltar ao Giemsa' : '🧬 Imuno-histoquímica', 'lm-btn-sec', function () { r.imuno = !r.imuno; desenhar(); ferramentas(); });
+        var bi = M.botao(r.imuno ? '💡 Voltar ao Giemsa' : '🧬 Imuno-histoquímica', 'lm-btn-sec', function () { r.imuno = !r.imuno; r.desenho = false; desenhar(); ferramentas(); });
         bi.setAttribute('aria-pressed', String(r.imuno));
         ferr.appendChild(bi);
       }
@@ -280,6 +313,15 @@
         img.alt = 'Imuno-histoquímica: a proteína típica desta célula marcada em marrom';
         ocular.appendChild(img);
         leg.textContent = 'Imuno-histoquímica (foto real): Human Protein Atlas, CC BY 4.0.';
+      } else if (comFoto && !r.desenho && fotosDe(tipo).length) {
+        var f = fotoDaVez(tipo);
+        var im = el('img', 'mc-foto');
+        im.src = 'fotos/sangue/' + f.arquivo;
+        im.alt = 'Foto real de uma célula do sangue para identificar, cercada de hemácias';
+        im.width = 360;
+        im.height = 363;
+        ocular.appendChild(im);
+        creditoFoto(leg);
       } else {
         var sv = DS.retrato(tipo, Math.floor(rnd() * 1e9), 320);
         sv.setAttribute('aria-label', 'Célula para identificar, cercada de hemácias');
@@ -287,7 +329,16 @@
         leg.textContent = (r.imuno ? 'Sem foto de imuno-histoquímica para esta célula; ' : '') + 'Esfregaço corado (Giemsa), 1000x. Desenho científico em escala.';
       }
     }
+    // A mesma foto fica na tela enquanto a célula é a da vez (trocar de técnica e voltar não sorteia outra).
+    function fotoDaVez(tipo) {
+      if (r.usadas[r.i]) return r.usadas[r.i];
+      var lista = fotosDe(tipo);
+      var f = lista[Math.floor(rnd() * lista.length)];
+      r.usadas[r.i] = f;
+      return f;
+    }
     function pergunta() {
+      r.desenho = false;
       prog.textContent = 'Célula ' + (r.i + 1) + ' de ' + fila.length + ' · ' + r.acertos + ' acertos';
       var certo = fila[r.i];
       r.dica = false;
@@ -726,7 +777,7 @@
   }
 
   function cabecalho() {
-    return M.cabecalho('Microscópio', 'Identifique células no microscópio com a Guia: objetivas, régua, contador e casos clínicos.', 'Conteúdo educativo — desenhos científicos e fotos com crédito');
+    return M.cabecalho('Microscópio', 'Identifique células no microscópio com a Guia: fotos reais, objetivas, régua, contador e casos clínicos.', 'Conteúdo educativo — fotos reais e desenhos científicos, com crédito');
   }
 
   function irPara(tela, arg) {
@@ -747,6 +798,6 @@
   }
 
   raiz.MicroscopioJogo = { irPara: irPara, perfil: function () { return perfil; } };
-  irPara('inicio');
+  if (cargaFotos) cargaFotos.then(function () { irPara('inicio'); }); else irPara('inicio');
   doc.title = 'Microscópio · LAIFT';
 })(typeof window !== 'undefined' ? window : globalThis);

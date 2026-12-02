@@ -104,3 +104,22 @@ test('artefatos: inventário inicial com objetivas, régua, contador e campo cla
   for (const a of D.ARTEFATOS) assert.ok(a.nivel >= 1 && a.nivel <= D.NIVEIS.length, a.id);
   assert.deepEqual(D.OBJETIVAS.map((o) => o.identifica), [false, true, true]);
 });
+
+test('fotos reais (acervo PBC): 24 por tipo, arquivos presentes, nomes neutros, CC BY 4.0 com fonte e alterações', async () => {
+  const fs = await import('node:fs');
+  const path = await import('node:path');
+  const pasta = path.join(path.dirname(new URL(import.meta.url).pathname), '..', 'modulos', 'microscopio', 'fotos', 'sangue');
+  const j = JSON.parse(fs.readFileSync(path.join(pasta, 'fotos.json'), 'utf8'));
+  assert.equal(j.licenca, 'CC BY 4.0');
+  assert.match(j.licencaUrl, /creativecommons\.org\/licenses\/by\/4\.0/);
+  assert.match(j.fonte, /Acevedo/);
+  assert.ok(j.conjunto && j.alteracoes && j.coloracao && j.equipamento);
+  for (const tipo of ['neutrofilo', 'linfocito', 'monocito', 'eosinofilo', 'basofilo', 'plaqueta']) {
+    assert.equal(j.fotos.filter((f) => f.tipo === tipo).length, 24, tipo);
+    assert.ok(J.entidade(tipo), `${tipo} existe nos dados do jogo`);
+  }
+  for (const f of j.fotos) {
+    assert.match(f.arquivo, /^pbc-\d{3}\.webp$/, 'o nome do arquivo não entrega a resposta');
+    assert.ok(fs.statSync(path.join(pasta, f.arquivo)).size < 40000, `${f.arquivo} leve`);
+  }
+});

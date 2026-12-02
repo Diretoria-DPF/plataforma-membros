@@ -56,7 +56,16 @@ module.exports = async function microscopio() {
 
       // uma célula por vez
       await f.click('[data-modo="uma"]');
+      await f.waitForSelector('.mc-ocular img.mc-foto');
+      await f.waitForFunction(() => { const i = document.querySelector('.mc-ocular img.mc-foto'); return i && i.complete && i.naturalWidth > 0; }, null, { timeout: 15000 });
+      const foto = await f.evaluate(() => { const i = document.querySelector('.mc-ocular img.mc-foto'); return { ok: i.complete && i.naturalWidth >= 340, src: i.getAttribute('src'), credito: document.querySelector('.mc-quadro-uma figcaption').textContent }; });
+      check(foto.ok && /fotos\/sangue\/pbc-\d{3}\.webp$/.test(foto.src), `${tag}: a célula aparece em foto real (${foto.src})`);
+      check(/CellaVision/.test(foto.credito) && /CC BY 4\.0/.test(foto.credito), `${tag}: a foto tem crédito e licença na legenda`);
+      await f.click('.mc-ferramentas button[aria-pressed]');
       await f.waitForSelector('.mc-ocular svg.mc-retrato');
+      check(true, `${tag}: dá para comparar a foto com o desenho`);
+      await f.click('.mc-ferramentas button[aria-pressed="true"]');
+      await f.waitForSelector('.mc-ocular img.mc-foto');
       check((await f.locator('.mc-alt').count()) === 4, `${tag}: quatro alternativas`);
       await f.locator('.mc-alt').first().click();
       await f.waitForSelector('.mc-proxima');

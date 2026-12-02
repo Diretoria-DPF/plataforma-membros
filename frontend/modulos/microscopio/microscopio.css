@@ -75,3 +75,4 @@
 .mc-resultado .mc-guia { margin: 0 0 8px; }
 .mc-voltar { align-self: flex-start; }
 @media (prefers-reduced-motion: reduce) { .mc-campo { will-change: auto; } }
+.mc-quadro-uma .mc-ocular { max-width: 440px; }
