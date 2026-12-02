@@ -10,7 +10,6 @@ Mudanças relevantes da plataforma, da mais recente para a mais antiga. As datas
 ### Corrigido (02/12/2026)
 - **Voltar do Android depois de escolher um item do menu:** quando o menu fechava pela tela e o Voltar vinha antes da sincronização do próximo frame, o app tratava o Voltar como fechar o menu de novo e ficava em Mensagens. Agora, sem diálogo aberto, o Voltar é navegação (`panel-history.js`). O e2e `voltar` falhava 2 em 5 vezes e passou 8 de 8.
 - **Linha de base de geometria do `visual-qa`:** estava desde o #254, antes das mudanças intencionais da Início (módulos novos, Para hoje, auditorias). Regravada depois de conferir as capturas e estável em duas rodadas.
-- **Orçamento do shell:** 300 para 301 KB gzip. Já estava em 299,9 KB; entram os botões novos da Guia e a correção do Voltar.
 
 ### Adicionado (02/12/2026: as 8 lâminas com foto real)
 - **Fotos das 3 lâminas que faltavam** no módulo Lâminas: músculo cardíaco com o disco intercalar em detalhe (Girod e Becker, CC BY 2.5), pele em H&E (Kilbad e Häggström, CC0, recortada sem os rótulos) e alvéolos pulmonares (Yale Rosen, CC BY-SA 2.0). Agora as 8 lâminas abrem na foto real, com o esquema ao lado.

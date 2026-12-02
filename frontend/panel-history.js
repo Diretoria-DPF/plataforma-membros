@@ -168,7 +168,6 @@
     if (overlaySwallow > 0) { overlaySwallow -= 1; event.stopImmediatePropagation(); return; }
     if (!overlayPushed) return;
     var list = openOverlays();
-    // Diálogo já fechado, sincronização pendente: é navegação.
     if (!list.length) { overlayPushed = false; return; }
     event.stopImmediatePropagation();
     overlayPushed = false; // o Voltar consumiu a entrada do diálogo
