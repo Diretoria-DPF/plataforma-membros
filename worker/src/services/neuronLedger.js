@@ -6,8 +6,9 @@
 /**
  * neuronLedger.js
  * Livro-caixa APROXIMADO dos neurons do Workers AI (plano gratuito: 10.000 por dia). UMA chave por dia UTC no
- * KV HOT_CACHE (`neurons:AAAA-MM-DD`), valor JSON { total, visitor }: `total` é tudo que gastou neurons
- * (prévia de IA do visitante e resumos da Biblioteca) e `visitor` é só a prévia, para o teto dela.
+ * KV HOT_CACHE (`neurons:AAAA-MM-DD`), valor JSON { total, visitor, reserva }: `total` é tudo que gastou neurons
+ * (prévia de IA do visitante, resumos da Biblioteca e a reserva do Groq), `visitor` é só a prévia e `reserva` é só
+ * o Workers AI como reserva do Groq (ai/providers/workersai.js), cada um para o seu teto.
  *
  * O KV GRATUITO ACEITA SÓ 1.000 GRAVAÇÕES POR DIA e a plataforma já o usa (eventos, organograma, sync de
  * mensagens, séries da Home, cooldown das chaves de IA). Por isso:
@@ -52,7 +53,8 @@ export function dayKey(now = new Date()) {
 }
 
 const keyOf = (now) => 'neurons:' + dayKey(now);
-const empty = () => ({ total: 0, visitor: 0 });
+const SCOPES = ['visitor', 'reserva'];
+const empty = () => ({ total: 0, visitor: 0, reserva: 0 });
 
 // Estado do isolate. `kv` prende o estado ao KV em uso: outro KV (só em teste) começa do zero.
 let state = null;
@@ -76,7 +78,7 @@ export function __resetNeuronLedgerForTests() {
 function parse(raw) {
   try {
     const value = JSON.parse(raw);
-    return { total: Number(value.total) || 0, visitor: Number(value.visitor) || 0 };
+    return { total: Number(value.total) || 0, visitor: Number(value.visitor) || 0, reserva: Number(value.reserva) || 0 };
   } catch (err) {
     return null;
   }
@@ -93,7 +95,7 @@ async function flush(env, now) {
   try {
     const stored = await readStored(env, now);
     if (stored === null) return;
-    const merged = { total: stored.total + s.pending.total, visitor: stored.visitor + s.pending.visitor };
+    const merged = { total: stored.total + s.pending.total, visitor: stored.visitor + s.pending.visitor, reserva: stored.reserva + s.pending.reserva };
     await env.HOT_CACHE.put(keyOf(now), JSON.stringify(merged), { expirationTtl: TTL_SECONDS });
     s.pending = empty();
     s.lastWrite = now.getTime();
@@ -110,7 +112,7 @@ async function flush(env, now) {
 export async function recordNeurons(env, n, scope = null, now = new Date()) {
   if (typeof n !== 'number' || !Number.isFinite(n) || n <= 0 || !env || !env.HOT_CACHE) return;
   const s = stateFor(env, now);
-  s.pending = { total: s.pending.total + n, visitor: s.pending.visitor + (scope === 'visitor' ? n : 0) };
+  s.pending = { total: s.pending.total + n, visitor: s.pending.visitor + (scope === 'visitor' ? n : 0), reserva: s.pending.reserva + (scope === 'reserva' ? n : 0) };
   const dueByAmount = s.pending.total >= FLUSH_MIN_NEURONS;
   const dueByAge = now.getTime() - s.lastWrite >= FLUSH_MAX_AGE_MS;
   if (dueByAmount || dueByAge) await flush(env, now);
@@ -129,7 +131,7 @@ export async function neuronsToday(env, scope = null, now = new Date()) {
       if (stored === null) return null;
       s.memo = { at: now.getTime(), value: stored };
     }
-    const field = scope === 'visitor' ? 'visitor' : 'total';
+    const field = SCOPES.indexOf(scope) >= 0 ? scope : 'total';
     return s.memo.value[field] + s.pending[field];
   } catch (err) {
     return null;

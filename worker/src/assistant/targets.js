@@ -56,6 +56,10 @@ const TARGET_LIST = [
   ['open_module', 'clinica', 'Clínica Virtual', LOGGED],
   ['open_module', 'lab', 'Laboratório Virtual', LOGGED],
   ['open_module', 'anatomia', 'Atlas 3D', LOGGED],
+  ['open_module', 'laminas', 'Microscópio', LOGGED],
+  ['open_module', 'bulario', 'Bulário', LOGGED],
+  ['open_module', 'saude', 'Saúde', LOGGED],
+  ['open_module', 'mapa', 'Mapa de saúde', LOGGED],
   ['open_credential', 'credential', 'Meu crachá', LOGGED],
 ];
 

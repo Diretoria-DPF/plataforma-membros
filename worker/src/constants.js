@@ -488,6 +488,18 @@ export const LIA_VISITOR = {
   CTA_URL: '/#cadastro',
 };
 
+// ---- Workers AI como reserva do Groq (flag workersai_fallback; docs/planos/IA-PROPRIA.md) ----
+// Entra no orquestrador quando o Groq está fora ou o orçamento de tokens do dia acabou, antes da NVIDIA, para todos
+// os recursos (Guia, tutor, preceptor, casos, triagem). Teto PRÓPRIO de neurons por dia (escopo 'reserva' do
+// livro-caixa) e só com o total do dia abaixo de DAY_TOTAL_LIMIT, para não tirar a prévia do visitante nem os
+// embeddings da busca. Ajuste sem deploy: WORKERS_AI_FALLBACK_MODEL e WORKERS_AI_FALLBACK_NEURON_CAP.
+export const WORKERS_AI_FALLBACK = {
+  MODEL: '@cf/google/gemma-4-26b-a4b-it', // o mesmo da Lia do visitante, já validado em produção
+  NEURON_CAP: 4000,
+  DAY_TOTAL_LIMIT: 9500,
+  TIMEOUT_MS: 30000,
+};
+
 // Neurons por milhão de tokens (developers.cloudflare.com/workers-ai/platform/pricing, 2026-10-11).
 export const NEURON_RATES = {
   GEMMA_INPUT: 9091,

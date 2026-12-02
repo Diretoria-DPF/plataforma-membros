@@ -4,6 +4,11 @@ Mudanças relevantes da plataforma, da mais recente para a mais antiga. As datas
 
 ## [Não publicado]
 
+### Adicionado (02/12/2026: as 8 lâminas com foto real)
+- **Fotos das 3 lâminas que faltavam** no módulo Lâminas: músculo cardíaco com o disco intercalar em detalhe (Girod e Becker, CC BY 2.5), pele em H&E (Kilbad e Häggström, CC0, recortada sem os rótulos) e alvéolos pulmonares (Yale Rosen, CC BY-SA 2.0). Agora as 8 lâminas abrem na foto real, com o esquema ao lado.
+- **Dados das fotos conferidos no Commons** (consulta única em lote): músculo esquelético é 200x (não 400x); os músculos não têm a coloração informada, então ela sai da legenda; o esfregaço é H&E.
+- **wrangler 4.170.0** no Worker e nos deploys do front (era 4.86.0): de 7 avisos de segurança para 3, todos dentro do próprio wrangler e só em desenvolvimento. O e2e `laminas-fotos` passa a rodar no CI.
+
 ### Adicionado (02/12/2026: fotos reais nas Lâminas e auditoria do Microscópio)
 - **Fotos reais de microscopia no módulo Lâminas**: 5 fotos em alta resolução (até 1600 px) da Berkshire Community College Bioscience Image Library, CC0, via Wikimedia Commons: epitélio colunar com caliciformes, músculo liso, músculo esquelético, neurônio motor e esfregaço de sangue. Crédito na legenda e na página /licencas. As lâminas sem foto adequada (pavimentoso, estratificado e cardíaco) seguem com o esquema desenhado.
 - **Auditoria do Microscópio**: o caso de parasitose passa a ser de helmintos que atravessam os tecidos (oxiúros quase não dão eosinofilia); dicas do basófilo e da objetiva 40x mais precisas; sai "conferir no exemplar" da tela; bônus do cronometrado só com a rodada inteira sem erro; o visor remove o ouvinte de resize ao sair da tela.

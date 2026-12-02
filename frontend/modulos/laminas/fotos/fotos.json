@@ -21,7 +21,6 @@
    "arquivo": "File:Muscle Tissue Smooth (41894249891).jpg",
    "legenda": "Músculo liso: células fusiformes, sem estrias, cada uma com um núcleo alongado no centro.",
    "aumento": "400x",
-   "coloracao": "Hematoxilina-eosina",
    "arquivoLocal": "lamina-05.webp",
    "autor": "Berkshire Community College Bioscience Image Library",
    "licenca": "CC0",
@@ -34,8 +33,7 @@
    "id": "musculo-estriado-esqueletico",
    "arquivo": "File:Muscle Tissue Skeletal Muscle Fibers (41241952644).jpg",
    "legenda": "Músculo estriado esquelético em corte longitudinal: fibras longas e paralelas, com estrias transversais e núcleos na periferia.",
-   "aumento": "400x",
-   "coloracao": "Hematoxilina-eosina",
+   "aumento": "200x",
    "arquivoLocal": "lamina-04.webp",
    "autor": "Berkshire Community College Bioscience Image Library",
    "licenca": "CC0",
@@ -68,7 +66,45 @@
    "licencaUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
    "pagina": "https://commons.wikimedia.org/wiki/File:Connective_Tissue_Human_Blood_Leukocyte_Survey_%2826921278147%29.jpg",
    "fonte": "Wikimedia Commons",
-   "alteracoes": "reduzida e convertida para WebP pela LAIFT"
+   "alteracoes": "reduzida e convertida para WebP pela LAIFT",
+   "coloracao": "Hematoxilina-eosina"
+  },
+  {
+   "id": "musculo-estriado-cardiaco",
+   "arquivo": "File:Glanzstreifen.jpg",
+   "legenda": "Músculo estriado cardíaco em corte longitudinal: fibras ramificadas com estrias, núcleo central e, no detalhe ampliado, um disco intercalar (linha transversal) unindo duas células.",
+   "arquivoLocal": "lamina-06.webp",
+   "autor": "Dr. S. Girod, Anton Becker",
+   "licenca": "CC BY 2.5",
+   "licencaUrl": "https://creativecommons.org/licenses/by/2.5/",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Glanzstreifen.jpg",
+   "fonte": "Wikimedia Commons",
+   "alteracoes": "convertida para WebP pela LAIFT"
+  },
+  {
+   "id": "epitelio-estratificado",
+   "arquivo": "File:Epidermis, papillary dermis and reticular dermis.png",
+   "legenda": "Pele: epiderme de epitélio estratificado pavimentoso queratinizado, com camadas de células que se achatam em direção à superfície e a camada córnea (queratina) no topo, sobre a derme.",
+   "coloracao": "Hematoxilina-eosina",
+   "arquivoLocal": "lamina-07.webp",
+   "autor": "Kilbad; obra derivada de Mikael Häggström",
+   "licenca": "CC0",
+   "licencaUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Epidermis,_papillary_dermis_and_reticular_dermis.png",
+   "fonte": "Wikimedia Commons",
+   "alteracoes": "recortada (sem os rótulos), convertida para WebP pela LAIFT"
+  },
+  {
+   "id": "epitelio-simples-pavimentoso",
+   "arquivo": "File:Normal lung Alveoli (3678762542).jpg",
+   "legenda": "Pulmão: alvéolos separados por paredes muito finas, revestidas por epitélio simples pavimentoso (células achatadas, de núcleo alongado), por onde passam os gases.",
+   "arquivoLocal": "lamina-08.webp",
+   "autor": "Yale Rosen",
+   "licenca": "CC BY-SA 2.0",
+   "licencaUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Normal_lung_Alveoli_%283678762542%29.jpg",
+   "fonte": "Wikimedia Commons",
+   "alteracoes": "convertida para WebP pela LAIFT"
   }
  ]
 }

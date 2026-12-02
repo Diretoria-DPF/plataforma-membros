@@ -17,7 +17,9 @@ const j = JSON.parse(fs.readFileSync(new URL('fotos.json', pasta), 'utf8'));
 const ids = new Set(dados.laminas.laminas.map((l) => l.id));
 
 test('fotos das Lâminas: licença aceita, crédito completo, arquivo leve e lâmina existente', () => {
-  assert.ok(j.fotos.length >= 5);
+  assert.ok(j.fotos.length >= 8);
+  const comFoto = new Set(j.fotos.map((f) => f.id));
+  for (const id of ids) assert.ok(comFoto.has(id), `${id}: lâmina com foto real`);
   for (const f of j.fotos) {
     assert.ok(ids.has(f.id) || f.id.startsWith('sangue-'), `${f.id}: lâmina existe`);
     assert.match(f.licenca, /^(CC0|CC BY(-SA)? \d|Public domain)/, f.id);
