@@ -116,7 +116,11 @@ async function manage() {
     await app.page.waitForSelector('#panel-admin-highlights:not(.hidden)');
     await app.page.waitForSelector('#highlights-list .hl-row', { timeout: 8000 });
     check((await app.page.locator('#highlights-list .hl-row').count()) === 2, 'gestão: lista os dois destaques');
-    check(/2 de 8/.test(await app.page.textContent('#highlights-cap')), 'gestão: mostra o teto de 8 visíveis');
+    // O teto vale para o conjunto: os 2 manuais mais os automáticos da lista (a publicação do blog de até 14 dias entra
+    // conforme a data de hoje, por isso a conta usa o que a própria tela listou).
+    const autos = await app.page.locator('#highlights-auto-list li').count();
+    const cap = await app.page.textContent('#highlights-cap');
+    check(new RegExp(`Aparecendo agora: ${Math.min(8, 2 + autos)} de 8`).test(cap), `gestão: mostra o teto de 8 visíveis (${cap}; automáticos: ${autos})`);
 
     const sw = app.page.locator('#highlights-list .hl-row').first().locator('[role="switch"]');
     check((await sw.getAttribute('aria-checked')) === 'true', 'interruptor começa ligado (role=switch)');
