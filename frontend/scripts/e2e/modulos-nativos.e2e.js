@@ -87,6 +87,9 @@ async function interacoes(frame, id) {
     // O item abre o Microscópio; Lâminas e célula é submódulo dele.
     await frame.click('.mc-link-laminas');
     await frame.waitForSelector('.la-abas', { timeout: 15000 });
+    // A lâmina abre na foto real quando há uma (fotos/fotos.json); senão, no esquema desenhado.
+    check((await frame.locator('svg.lamina, .la-quiz figure.lf-foto img').count()) === 1, 'lâminas: lâmina em foto real ou desenhada em SVG');
+    await frame.click('.la-visoes button:has-text("Esquema (campo todo)")');
     check((await frame.locator('svg.lamina').count()) === 1, 'lâminas: lâmina desenhada em SVG');
     await frame.click('.la-visoes button:has-text("Esquema (detalhe)")');
     check(await frame.locator('svg.lamina-zoom').count() === 1, 'lâminas: visão zoom');

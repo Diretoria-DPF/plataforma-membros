@@ -4,6 +4,10 @@ Mudanças relevantes da plataforma, da mais recente para a mais antiga. As datas
 
 ## [Não publicado]
 
+### Adicionado (02/12/2026: fotos reais nas Lâminas e auditoria do Microscópio)
+- **Fotos reais de microscopia no módulo Lâminas**: 5 fotos em alta resolução (até 1600 px) da Berkshire Community College Bioscience Image Library, CC0, via Wikimedia Commons: epitélio colunar com caliciformes, músculo liso, músculo esquelético, neurônio motor e esfregaço de sangue. Crédito na legenda e na página /licencas. As lâminas sem foto adequada (pavimentoso, estratificado e cardíaco) seguem com o esquema desenhado.
+- **Auditoria do Microscópio**: o caso de parasitose passa a ser de helmintos que atravessam os tecidos (oxiúros quase não dão eosinofilia); dicas do basófilo e da objetiva 40x mais precisas; sai "conferir no exemplar" da tela; bônus do cronometrado só com a rodada inteira sem erro; o visor remove o ouvinte de resize ao sair da tela.
+
 ### Adicionado (02/12/2026: Microscópio, jogo de identificação com a Guia — etapas M0 e M1)
 - **Microscópio** (`modulos/microscopio/`) vira o módulo principal do item `laminas` do catálogo (mesmo id e mesma estatística `laminas` no desempenho, sem migração); **Lâminas e célula** passa a submódulo, aberto pelo link "Estudo" e com "← Microscópio" para voltar. Plano e decisões do dono em `docs/planos/MICROSCOPIO-JOGO.md`.
 - **A Guia mentora e protagonista**: fala na tela com dica, acerto e explicação no erro; nível, XP e 7 conquistas salvos só no aparelho (`laift_microscopio_perfil_v1`); placar da rodada no desempenho da conta (`apiLearnSubmitQuizAttempt`, módulo `laminas`, `estudo` sem tempo e `prova` cronometrado).

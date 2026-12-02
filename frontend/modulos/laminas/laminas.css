@@ -97,6 +97,7 @@
 .lf-foto figcaption { margin-top: 6px; max-width: 64ch; }
 .lf-legenda { margin: 0 0 4px; line-height: 1.45; }
 .lf-credito { margin: 0; line-height: 1.5; }
+.lf-credito a { color: var(--laift-primary); text-decoration: underline; }
 .lf-credito a { overflow-wrap: anywhere; }
 .sg-pesquisa { margin: 8px 0; }
 .sg-pesquisa summary { cursor: pointer; min-height: 44px; display: flex; align-items: center; font-weight: 600; }

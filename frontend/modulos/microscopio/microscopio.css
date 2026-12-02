@@ -76,3 +76,4 @@
 .mc-voltar { align-self: flex-start; }
 @media (prefers-reduced-motion: reduce) { .mc-campo { will-change: auto; } }
 .mc-quadro-uma .mc-ocular { max-width: 440px; }
+.mc-quadro figcaption a { color: var(--laift-primary); text-decoration: underline; overflow-wrap: anywhere; }

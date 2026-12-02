@@ -42,6 +42,12 @@
           credito: 'Na legenda da foto: equipamento, coloração, autores, link do acervo e licença. Citação: Acevedo A. et al. A dataset of microscopic peripheral blood cell images for development of automatic recognition systems. Data in Brief, 2020. DOI 10.1016/j.dib.2020.105474.',
         },
         {
+          nome: 'Berkshire Community College Bioscience Image Library (via Wikimedia Commons)', site: 'https://commons.wikimedia.org/wiki/Category:Berkshire_Community_College_Bioscience_Image_Library',
+          licenca: 'CC0 1.0 (domínio público)', licencaUrl: CC0, conferidaEm: 'API do Wikimedia Commons, arquivo por arquivo (02/12/2026)',
+          uso: 'Fotos reais de microscopia (epitélio colunar, músculo liso, músculo esquelético, neurônio motor e esfregaço de sangue) no módulo Lâminas. Reduzidas e convertidas para WebP pela LAIFT.',
+          credito: 'Na legenda da foto: autor, link da página do arquivo no Commons e licença.',
+        },
+        {
           nome: 'Z-Anatomy (Lluís Vinent)', site: 'https://github.com/Z-Anatomy/Models-of-human-anatomy',
           licenca: 'CC BY-SA 4.0', licencaUrl: CC_BY_SA_4, conferidaEm: 'declaração do projeto, registrada em models/LICENSES/ATTRIBUTION.md',
           uso: 'Modelos 3D dos sistemas do corpo no Atlas 3D. As versões adaptadas (mais leves) seguem a mesma licença.',
