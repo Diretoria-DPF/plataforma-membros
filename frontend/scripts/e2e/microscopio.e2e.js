@@ -50,7 +50,7 @@ module.exports = async function microscopio() {
       check(ini.guia, `${tag}: a Guia aparece como mentora`);
       check(ini.modos === 5 && ini.missao, `${tag}: cinco modalidades e a missão da semana`);
       check(ini.itens === 7 && ini.bloqueados === 3, `${tag}: inventário com 7 artefatos, 3 a desbloquear (${ini.itens}/${ini.bloqueados})`);
-      check(ini.conquistas === 7, `${tag}: 7 conquistas`);
+      check(ini.conquistas === 10, `${tag}: 10 conquistas (7 da hematologia e 1 por área nova)`);
       check(await semRolagem(f), `${tag}: início sem rolagem horizontal`);
       await axeGate(f, `${tag} microscópio início`);
 
@@ -130,6 +130,45 @@ module.exports = async function microscopio() {
       await f.waitForSelector('.mc-caso h2');
       check(((await f.textContent('.mc-progresso')) || '').includes('de 50'), `${tag}: o caso pede 50 leucócitos`);
       await f.click('.mc-voltar');
+
+      // áreas M2 a M4: seletor, uma estrutura por vez e caso clínico
+      for (const [area, nomeArea] of [['parasitologia', 'Parasitologia'], ['urinalise', 'Urinálise'], ['microbiologia', 'Microbiologia']]) {
+        await f.waitForSelector('.mc-areas');
+        await f.click(`.mc-area[data-area="${area}"]`);
+        await f.waitForSelector('[data-modo="area-uma"]');
+        check((await f.getAttribute(`.mc-area[data-area="${area}"]`, 'aria-pressed')) === 'true', `${tag}: ${nomeArea} selecionada (aria-pressed)`);
+        await f.click('[data-modo="area-uma"]');
+        await f.waitForSelector('.mc-ocular svg.mc-retrato');
+        const leg = (await f.textContent('.mc-quadro figcaption')) || '';
+        check(/escala/.test(leg) && /Referência:/.test(leg), `${tag}: ${nomeArea}: desenho em escala com a referência (${leg.slice(0, 60)})`);
+        check((await f.locator('.mc-opcoes .mc-alt').count()) === 4, `${tag}: ${nomeArea}: quatro alternativas`);
+        await f.locator('.mc-opcoes .mc-alt').first().click();
+        await f.waitForSelector('.mc-alt.mc-certa');
+        check(((await f.textContent('.mc-guia-fala')) || '').length > 60, `${tag}: ${nomeArea}: a Guia explica as pistas`);
+        check(await semRolagem(f), `${tag}: ${nomeArea}: sem rolagem horizontal`);
+        if (area === 'parasitologia') await axeGate(f, `${tag} microscópio ${area}`);
+        await f.click('.mc-voltar');
+        await f.waitForSelector('[data-modo="area-casos"]');
+        await f.click('[data-modo="area-casos"]');
+        await f.waitForSelector('[data-caso]');
+        check((await f.locator('[data-caso]').count()) === 3, `${tag}: ${nomeArea}: três casos clínicos`);
+        await f.locator('[data-caso]').first().click();
+        await f.waitForSelector('.mc-caso h2');
+        await f.locator('.mc-opcoes .mc-alt').first().click();
+        await f.waitForSelector('.mc-alt.mc-certa');
+        check(((await f.textContent('.mc-guia-fala')) || '').length > 60, `${tag}: ${nomeArea}: o caso traz a explicação`);
+        await f.click('.mc-voltar');
+        await f.waitForSelector('[data-caso]');
+        await f.click('.mc-voltar');
+      }
+      if (process.env.CAPTURAS) {
+        await f.click('.mc-area[data-area="parasitologia"]');
+        await f.click('[data-modo="area-uma"]');
+        await f.waitForSelector('.mc-ocular svg.mc-retrato');
+        await app.page.screenshot({ path: require('path').join(process.env.CAPTURAS, `micro-area-${viewport.width}-${process.env.E2E_TEMA || 'light'}.png`) });
+        await f.click('.mc-voltar');
+      }
+      await f.click('.mc-area[data-area="hematologia"]');
 
       // submódulo Lâminas e célula
       await f.waitForSelector('.mc-link-laminas');

@@ -54,9 +54,9 @@ uma personagem principal com inventário de artefatos que ajudam na operação, 
 |---|---|---|
 | M0 | Módulo Microscópio (casca, navegação), Lâminas como submódulo, motor do jogo (rodadas, XP, níveis, desbloqueios, conquistas, desempenho na conta), a Guia mentora. | Publicada (#269) |
 | M1 Hematologia | Desenhos científicos dos leucócitos, hemácia e plaquetas; campo gerado; uma célula por vez; campo com fotos marcadas; contador e fórmula leucocitária; objetivas e régua; 3 casos clínicos. | Publicada (#269); o campo com fotos reais (mosaico de 8 leucócitos do acervo PBC) entra em 02/12 |
-| M2 Parasitologia | Ovos e larvas (com régua), cistos e trofozoítos, hemoparasitos; lugol e campo claro. | A fazer |
-| M3 Urinálise | Cristais, cilindros e células do sedimento; contraste de fase e luz polarizada. | A fazer |
-| M4 Microbiologia e virologia | Gram (cocos, bacilos, arranjos), fungos e leveduras; vírus por efeito citopático e microscopia eletrônica. | A fazer |
+| M2 Parasitologia | Ovos e larvas (com régua), cistos e trofozoítos, hemoparasitos; lugol e campo claro. | Feita em 02/12: 12 estruturas desenhadas em escala (ovos, larva, cistos, trofozoítos, Plasmodium, Trypanosoma), rodada de uma estrutura por vez e 3 casos clínicos; fotos reais ficam para a fase de desafio |
+| M3 Urinálise | Cristais, cilindros e células do sedimento; contraste de fase e luz polarizada. | Feita em 02/12: 12 estruturas (células, cilindros, cristais, levedura, Trichomonas) e 3 casos clínicos |
+| M4 Microbiologia e virologia | Gram (cocos, bacilos, arranjos), fungos e leveduras; vírus por efeito citopático e microscopia eletrônica. | Feita em 02/12: 12 estruturas (Gram, BAAR, leveduras, hifas, Cryptococcus, efeito citopático, coronavírus na ME) e 3 casos clínicos |
 | Contínuo | Missões semanais (um caso por semana), novas fotos marcadas, automação e digital por área. | Missão semanal e automação na contagem prontas; o resto acompanha cada área |
 
 Cada etapa passa pelo portão visual (capturas aprovadas pelo dono) e pelo portão de testes antes de publicar.

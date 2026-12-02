@@ -87,3 +87,8 @@
 .mc-tile.mc-errada { border-color: var(--laift-danger) !important; background: #fff !important; }
 .mc-tile-nome { position: absolute; left: 0; right: 0; bottom: 0; padding: 3px 4px; font-size: 0.8rem; font-weight: 700; text-align: center; color: #fff; background: rgba(8, 30, 34, 0.78); }
 .mc-quadro-fotos figcaption a { color: var(--laift-primary); text-decoration: underline; overflow-wrap: anywhere; }
+/* Áreas (M1 a M4): botões de alternância que quebram linha no celular. */
+.mc-areas { display: flex; flex-wrap: wrap; gap: 8px; margin: 4px 0 12px; }
+.mc-area { min-height: 44px; }
+.mc-area[aria-pressed="true"] { border-color: var(--module-accent); background: color-mix(in srgb, var(--module-accent) 14%, var(--laift-surface)); font-weight: 700; }
+.mc-area-modos h2 { margin-top: 0; }

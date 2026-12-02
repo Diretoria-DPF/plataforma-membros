@@ -4,6 +4,14 @@ Mudanças relevantes da plataforma, da mais recente para a mais antiga. As datas
 
 ## [Não publicado]
 
+### Adicionado (02/12/2026: Microscópio M2 a M4)
+- **Três áreas novas no Microscópio**, com seletor de área na tela inicial:
+  - **Parasitologia (M2):** ovos de Ascaris, ancilostomídeo, Trichuris, Enterobius, Schistosoma e Taenia; cistos e trofozoíto de Giardia; cisto de Entamoeba; larva de Strongyloides; Plasmodium falciparum em anel; tripomastigota de T. cruzi.
+  - **Urinálise (M3):** hemácia, leucócito, célula escamosa; cilindros hialino, hemático e granuloso; cristais de oxalato, ácido úrico, fosfato triplo e cistina; levedura e Trichomonas.
+  - **Microbiologia e virologia (M4):** cocos em cachos e em cadeias, diplococos Gram-negativos intracelulares, bacilos Gram-negativos e Gram-positivos esporulados, BAAR (Ziehl-Neelsen), leveduras com pseudo-hifas, hifas septadas, Cryptococcus na tinta da China, efeito citopático (sincício e arredondamento) e coronavírus na microscopia eletrônica.
+- **Desenhos científicos próprios em escala**, com a barra de escala e o fundo de cada técnica (`jogo-desenho-areas.js`); dados, pistas e obra de referência em `jogo-dados-areas.js`. Obras novas em `fontes.json`: Neves (parasitologia), Strasinger (urinálise), Tortora (microbiologia) e Santos (virologia).
+- **Em cada área:** rodada de uma estrutura por vez (10 imagens) e 3 casos clínicos curtos (história, imagem do exame e o que ela mostra, sem conduta); uma conquista por área (8 ou mais acertos numa rodada).
+
 ### Adicionado (02/12/2026: fechamento da M1 do Microscópio e testes)
 - **Campo com fotos reais** no Microscópio, a quinta modalidade: mosaico de 8 leucócitos do acervo PBC (CellaVision DM96, CC BY 4.0), sorteados pela composição normal, sem repetir foto e com nome de arquivo neutro. Tocar numa foto abre os 5 tipos; a marcação mostra o nome e a cor de certo ou errado. Conta XP, conquistas e o desempenho da conta. Com isso a etapa M1 (hematologia) fica completa.
 
