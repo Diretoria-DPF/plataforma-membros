@@ -8,7 +8,7 @@
  * Fotos reais de microscopia (esfregaço de sangue e cortes histológicos) do Wikimedia Commons para o módulo Lâminas.
  * Para cada item da lista (arquivo JSON passado na linha de comando), lê na API do Commons a licença, o autor e o
  * endereço da imagem; RECUSA o que não for licença aberta (CC0, domínio público, CC BY, CC BY-SA); baixa a imagem
- * em até 1600 px, aplica o recorte opcional, grava em WebP e escreve os metadados de crédito ao lado.
+ * em 1920 px (tamanho padrão do servidor de miniaturas), reduz para até 1600 px, aplica o recorte opcional, grava em WebP e escreve os metadados de crédito ao lado.
  *
  *   NODE_USE_ENV_PROXY=1 node tools/atlas-content/baixar-fotos-commons.mjs <lista.json> <pasta-destino> <saida.json>
  *
@@ -40,7 +40,7 @@ async function api(params) {
 }
 
 async function info(arquivo) {
-  const j = await api({ action: 'query', titles: arquivo, prop: 'imageinfo', iiprop: 'url|size|extmetadata', iiurlwidth: '1600',
+  const j = await api({ action: 'query', titles: arquivo, prop: 'imageinfo', iiprop: 'url|size|extmetadata', iiurlwidth: '1920',
     iiextmetadatafilter: 'LicenseShortName|LicenseUrl|Artist|Credit|AttributionRequired|ImageDescription' });
   const p = Object.values(j.query.pages)[0];
   if (!p.imageinfo) throw new Error(`${arquivo}: não encontrado`);
@@ -67,11 +67,11 @@ for (const it of itens) {
   try {
     const i = await info(it.arquivo);
     if (!ACEITAS.test(i.licenca)) { console.log(`✘ ${it.id}: licença "${i.licenca}" fora das aceitas`); continue; }
-    await espera(30000);
+    await espera(90000);
     let r = null;
     for (let t = 0; t < 5 && !(r && r.ok); t++) {
       try { r = await fetch(i.url, { headers: UA }); } catch { r = null; }
-      if (!(r && r.ok)) await espera((t + 1) * 30000);
+      if (!(r && r.ok)) await espera((t + 1) * 120000);
     }
     if (!(r && r.ok)) { console.log(`✘ ${it.id}: imagem HTTP ${r ? r.status : 'sem resposta'}`); continue; }
     const bruto = path.join(tmp, it.id);
@@ -91,7 +91,7 @@ for (const it of itens) {
       pagina: i.pagina, fonte: 'Wikimedia Commons', alteracoes });
     console.log(`✔ ${it.id}: ${i.licenca} · ${i.autor.slice(0, 40)} · ${(fs.statSync(destino).size / 1024).toFixed(0)} KB`);
     if (i.descricao) console.log(`  descrição no Commons (conferir coloração e aumento): ${i.descricao}`);
-    await espera(30000);
+    await espera(90000);
   } catch (e) {
     console.log(`✘ ${it.id}: ${e.message}`);
   }
