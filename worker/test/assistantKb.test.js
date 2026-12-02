@@ -143,7 +143,8 @@ describe('integridade da base de conhecimento', () => {
 
   test('a base pode ser resumida para o prompt (curto, sem dados de ninguém)', () => {
     const outline = kbOutline();
-    expect(outline.length).toBeLessThan(2500);
+    // 2.700: cabem os módulos de hoje (Microscópio, Bulário, Saúde e Mapa, Cursos, Mentoria, Desempenho) com ~50 tokens a mais por chamada.
+    expect(outline.length).toBeLessThan(2700);
     expect(outline).toMatch(/laboratorio/i);
   });
 });
