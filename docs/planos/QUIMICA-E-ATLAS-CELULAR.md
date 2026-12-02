@@ -55,7 +55,7 @@ estado que o motor já calcula (`sys.especies`, `sys.temp`, relógio), sem mudar
 demais conteúdos.
 
 ## 4. Etapa C — Atlas celular (depois da Q)
-**C1. Mapa em níveis.** Corpo → sistema → órgão → tecido → tipo celular → organela → moléculas e processos. A espinha
+**C1. Mapa em níveis.** *(Feito em 02/12/2026: aba "Mapa do corpo" no módulo Lâminas e célula, com 8 sistemas, 14 órgãos, 16 tecidos e 26 tipos celulares, ligados às fotos das lâminas, à árvore das células do sangue, à célula interativa e às áreas do Microscópio; dados em `frontend/modulos/laminas/mapa-dados.js`, conferidos com Junqueira. Ligar ao Atlas 3D e às tabelas ASCT+B fica para uma próxima etapa.)* Corpo → sistema → órgão → tecido → tipo celular → organela → moléculas e processos. A espinha
 dorsal pode vir das tabelas **ASCT+B** do Human Reference Atlas (HuBMAP), que ligam cada órgão às suas estruturas e
 tipos celulares. Os objetos 3D do HRA são CC BY 4.0 segundo a
 [biblioteca CCF](https://hubmapconsortium.github.io/ccf/pages/ccf-3d-reference-library.html); o Atlas já usa

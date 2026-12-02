@@ -4,6 +4,16 @@ Mudanças relevantes da plataforma, da mais recente para a mais antiga. As datas
 
 ## [Não publicado]
 
+### Adicionado (02/12/2026: C1, mapa em níveis)
+- **Mapa do corpo**, aba nova do Lâminas e célula: o caminho vai do corpo humano ao sistema, ao órgão, ao tecido e ao tipo celular. Uma trilha clicável permite subir de nível a qualquer momento.
+- **O que entra:** 8 sistemas, 14 órgãos, 16 tecidos e 26 tipos celulares.
+- **Ligações com o resto da plataforma:**
+  - cada tecido com lâmina mostra a foto real, com crédito;
+  - as células do sangue abrem a ficha na árvore;
+  - cada tipo celular mostra as organelas que se destacam, que abrem já selecionadas na Célula interativa;
+  - os sistemas e tecidos ligados a uma área abrem o Microscópio direto nela (`#area=...`).
+- Textos próprios, conferidos com Junqueira. Testes: integridade da árvore e das ligações (`laminas-mapa.test.mjs`) e o e2e `laminas-mapa` (375 e 1280 px, axe, capturas).
+
 ### Adicionado (02/12/2026: Microscópio M2 a M4)
 - **Três áreas novas no Microscópio**, com seletor de área na tela inicial:
   - **Parasitologia (M2):** ovos de Ascaris, ancilostomídeo, Trichuris, Enterobius, Schistosoma e Taenia; cistos e trofozoíto de Giardia; cisto de Entamoeba; larva de Strongyloides; Plasmodium falciparum em anel; tripomastigota de T. cruzi.

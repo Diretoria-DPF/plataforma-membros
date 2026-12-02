@@ -1128,6 +1128,11 @@
   }
 
   raiz.MicroscopioJogo = { irPara: irPara, perfil: function () { return perfil; } };
+  // Link direto para uma área (ex.: o Mapa do corpo manda para #area=urinalise).
+  try {
+    var pedida = /(?:^|[#&])area=([a-z]+)/.exec(raiz.location.hash || '');
+    if (pedida && (pedida[1] === 'hematologia' || (AR && AR.AREAS.some(function (a) { return a.id === pedida[1]; })))) estado.area = pedida[1];
+  } catch (e) { /* sem hash: começa na hematologia */ }
   if (cargaFotos) cargaFotos.then(function () { irPara('inicio'); }); else irPara('inicio');
   doc.title = 'Microscópio · LAIFT';
 })(typeof window !== 'undefined' ? window : globalThis);

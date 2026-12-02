@@ -102,3 +102,24 @@
 .sg-pesquisa { margin: 8px 0; }
 .sg-pesquisa summary { cursor: pointer; min-height: 44px; display: flex; align-items: center; font-weight: 600; }
 .la-voltar-micro { display: inline-flex; margin: 0 0 10px; text-decoration: none; }
+/* C1: mapa em níveis */
+.mp-trilha ol { display: flex; flex-wrap: wrap; align-items: center; gap: 4px; margin: 0 0 10px; padding: 0; list-style: none; }
+.mp-trilha li { display: flex; align-items: center; gap: 4px; }
+.mp-trilha li + li::before { content: '›'; color: var(--laift-muted); }
+.mp-passo { min-height: 44px; padding: 6px 10px; border: 1px solid var(--laift-border); border-radius: var(--laift-radius-sm); background: var(--laift-surface); color: var(--laift-text); cursor: pointer; font: inherit; }
+.mp-atual { font-weight: 700; padding: 6px 4px; }
+.mp-cartao { padding: 14px; border: 1px solid var(--laift-border); border-radius: var(--laift-radius-md); background: var(--laift-surface-alt); }
+.mp-nivel { margin: 0; font-size: 0.78rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: var(--module-accent); }
+.mp-titulo { margin: 2px 0 6px; }
+.mp-titulo:focus { outline: none; }
+.mp-titulo:focus-visible { outline: 3px solid var(--laift-focus-color); outline-offset: 2px; }
+.mp-sub { margin: 14px 0 6px; font-size: 1rem; }
+.mp-chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.mp-chip { min-height: 44px; }
+.mp-acoes { margin-top: 10px; }
+.mp-lista { display: grid; grid-template-columns: minmax(0, 1fr); gap: 8px; margin: 0; padding: 0; list-style: none; }
+@media (min-width: 640px) { .mp-lista { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 1000px) { .mp-lista { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.mp-item { width: 100%; min-height: 48px; padding: 10px 12px; text-align: left; border: 1px solid var(--laift-border); border-radius: var(--laift-radius-sm); background: var(--laift-surface); color: var(--laift-text); font: inherit; font-weight: 600; cursor: pointer; }
+.mp-item:hover, .mp-passo:hover { border-color: var(--module-accent); }
+.mp-item:focus-visible, .mp-passo:focus-visible { outline: 3px solid var(--laift-focus-color); outline-offset: 2px; }
