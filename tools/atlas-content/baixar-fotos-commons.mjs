@@ -39,7 +39,7 @@ async function api(params) {
 
 async function info(arquivo) {
   const j = await api({ action: 'query', titles: arquivo, prop: 'imageinfo', iiprop: 'url|size|extmetadata', iiurlwidth: '1200',
-    iiextmetadatafilter: 'LicenseShortName|LicenseUrl|Artist|Credit|AttributionRequired' });
+    iiextmetadatafilter: 'LicenseShortName|LicenseUrl|Artist|Credit|AttributionRequired|ImageDescription' });
   const p = Object.values(j.query.pages)[0];
   if (!p.imageinfo) throw new Error(`${arquivo}: não encontrado`);
   const ii = p.imageinfo[0];
@@ -50,6 +50,7 @@ async function info(arquivo) {
     autor: semTags((m.Artist || {}).value) || semTags((m.Credit || {}).value) || 'Autor indicado na página do arquivo',
     pagina: ii.descriptionurl,
     url: ii.thumburl || ii.url,
+    descricao: semTags((m.ImageDescription || {}).value).slice(0, 300),
     largura: ii.width,
     altura: ii.height,
   };
@@ -83,6 +84,7 @@ for (const it of itens) {
       licencaUrl: i.licencaUrl || (i.licenca.startsWith('CC0') ? 'https://creativecommons.org/publicdomain/zero/1.0/' : null),
       pagina: i.pagina, fonte: 'Wikimedia Commons', alteracoes });
     console.log(`✔ ${it.id}: ${i.licenca} · ${i.autor.slice(0, 40)} · ${(fs.statSync(destino).size / 1024).toFixed(0)} KB`);
+    if (i.descricao) console.log(`  descrição no Commons (conferir coloração e aumento): ${i.descricao}`);
     await espera(8000);
   } catch (e) {
     console.log(`✘ ${it.id}: ${e.message}`);
