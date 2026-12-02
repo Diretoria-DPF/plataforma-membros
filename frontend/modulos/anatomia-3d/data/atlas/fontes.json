@@ -29,7 +29,11 @@
     { "id": "hoffbrand", "titulo": "Fundamentos em Hematologia de Hoffbrand (Essential Haematology)", "autores": "Hoffbrand AV, Moss PAH", "edicao": "7ª (Artmed, 2017)", "tipo": "textbook" },
     { "id": "zago", "titulo": "Tratado de Hematologia", "autores": "Zago MA, Falcão RP, Pasquini R", "edicao": "1ª (Atheneu, 2013) — conferir no exemplar", "tipo": "textbook" },
     { "id": "verrastro", "titulo": "Hematologia e Hemoterapia: fundamentos de morfologia, fisiologia, patologia e clínica", "autores": "Verrastro T, Lorenzi TF, Wendel Neto S", "edicao": "1ª (Atheneu, 2005) — conferir no exemplar", "tipo": "textbook" },
-    { "id": "lehninger", "titulo": "Princípios de Bioquímica de Lehninger", "autores": "Nelson DL, Cox MM", "edicao": "6ª (Artmed, 2014)", "tipo": "textbook" }
+    { "id": "lehninger", "titulo": "Princípios de Bioquímica de Lehninger", "autores": "Nelson DL, Cox MM", "edicao": "6ª (Artmed, 2014)", "tipo": "textbook" },
+    { "id": "neves", "titulo": "Parasitologia Humana", "autores": "Neves DP, Melo AL, Linardi PM, Vitor RWA", "edicao": "13ª (Atheneu, 2016) — conferir no exemplar", "tipo": "textbook" },
+    { "id": "strasinger", "titulo": "Urinálise e Fluidos Corporais (Urinalysis and Body Fluids)", "autores": "Strasinger SK, Di Lorenzo MS", "edicao": "conferir no exemplar", "tipo": "textbook" },
+    { "id": "tortoramicro", "titulo": "Microbiologia (Microbiology: An Introduction)", "autores": "Tortora GJ, Funke BR, Case CL", "edicao": "12ª (Artmed, 2017) — conferir no exemplar", "tipo": "textbook" },
+    { "id": "virologia", "titulo": "Virologia Humana (Introdução à Virologia Humana)", "autores": "Santos NSO, Romanos MTV, Wigg MD", "edicao": "3ª (Guanabara Koogan, 2015) — conferir no exemplar", "tipo": "textbook" }
   ],
   "excecoesPermitidas": true,
   "dominiosPermitidos": ["pt.wikipedia.org", "www.wikidata.org", "humanatlas.io", "www.ebi.ac.uk", "obolibrary.org"]

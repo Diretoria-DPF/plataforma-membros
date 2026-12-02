@@ -286,5 +286,5 @@
     return sec;
   }
 
-  root.LaiftLaminasSangue = { render: render, carregar: carregar };
+  root.LaiftLaminasSangue = { render: render, carregar: carregar, selecionar: function (id) { if (typeof id === 'string' && id) selecionada = id; } };
 })(typeof window !== 'undefined' ? window : globalThis);

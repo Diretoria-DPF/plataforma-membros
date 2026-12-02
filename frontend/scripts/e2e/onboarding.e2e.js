@@ -103,6 +103,8 @@ function alvosPequenos(min) {
 async function checaMobile(page, rotulo) {
   const overflow = await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);
   check(overflow <= 1, `${rotulo}: sem rolagem horizontal a 375 px (${overflow}px além da largura)`);
+  // O diálogo entra com animação (scale 0.97 -> 1): mede depois que ela termina, senão 44 px vira 43.
+  await page.waitForFunction(() => document.getAnimations().every((a) => a.playState !== 'running'), null, { timeout: 3000 }).catch(() => {});
   const small = await page.evaluate(alvosPequenos, TARGET_MIN_PX);
   const lista = small.map((t) => `"${t.label}" ${t.w}x${t.h}`).join('; ');
   check(small.length === 0, `${rotulo}: botões do diálogo abaixo de ${TARGET_MIN_PX}x${TARGET_MIN_PX}${lista ? ': ' + lista : ''}`);

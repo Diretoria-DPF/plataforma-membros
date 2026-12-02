@@ -260,6 +260,27 @@
     return sec;
   }
 
+  // Mapa do corpo (C1): leva à ficha da célula do sangue ou à organela na célula interativa, com a seleção pronta.
+  var navMapa = {
+    abrirSangue: function (id) {
+      if (root.LaiftLaminasSangue && root.LaiftLaminasSangue.selecionar) root.LaiftLaminasSangue.selecionar(id);
+      estado.aba = 'sangue';
+      atualizar();
+    },
+    abrirOrganela: function (id) {
+      estado.celulaSel = id;
+      estado.aba = 'celula';
+      atualizar();
+    },
+  };
+
+  function conteudoDaAba() {
+    if (estado.aba === 'quiz') return quiz();
+    if (estado.aba === 'sangue' && root.LaiftLaminasSangue) return root.LaiftLaminasSangue.render();
+    if (estado.aba === 'mapa' && root.LaiftLaminasMapa) return root.LaiftLaminasMapa.render(navMapa);
+    return celula();
+  }
+
   // ------------------------------------------------------------ página
   function atualizar(foco) {
     var abas = el('div', 'lm-grupo-botoes la-abas');
@@ -267,6 +288,7 @@
     abas.setAttribute('aria-label', 'Lâminas e célula');
     var abasDisp = [['quiz', 'Quiz de lâminas'], ['celula', 'Célula interativa']];
     if (root.LaiftLaminasSangue) abasDisp.push(['sangue', 'Células do sangue']);
+    if (root.LaiftLaminasMapa) abasDisp.push(['mapa', 'Mapa do corpo']);
     abasDisp.forEach(function (a) {
       var b = M.botao(a[1], 'lm-btn-sec', function () { estado.aba = a[0]; atualizar(); });
       b.setAttribute('aria-pressed', String(estado.aba === a[0]));
@@ -279,7 +301,7 @@
       voltar,
       M.cabecalho('Lâminas e célula', 'Treine a leitura de lâminas de tecidos com fotos reais de microscopia e esquemas, e explore uma célula com suas organelas.', 'Conteúdo educativo — fotos com crédito e licença aberta; esquemas desenhados aqui'),
       abas,
-      estado.aba === 'quiz' ? quiz() : (estado.aba === 'sangue' && root.LaiftLaminasSangue ? root.LaiftLaminasSangue.render() : celula()),
+      conteudoDaAba(),
     ]);
     var n;
     if (foco === 'visoes') { n = app.querySelector('.la-visoes [aria-pressed="true"]'); if (n) n.focus(); }

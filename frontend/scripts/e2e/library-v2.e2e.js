@@ -75,6 +75,9 @@ async function flagOnScenario(vp) {
     check((await page.locator('.lib2-selo, .lib2-nota').count()) === 0, 'sem selo nem nota de revisão na lista pública');
     check(!/revisad|gerado por ia|rascunho|\[NV\]/i.test(await page.locator('#library-root').innerText()), 'sem texto de revisão ou de IA na lista pública');
 
+    // O CSS da lista nova pode chegar depois do primeiro item: espera a grade assentar antes de contar as colunas.
+    const esperado = [Math.min(vp.cols, 2), vp.cols];
+    await page.waitForFunction((ok) => { const n = document.querySelector('.library-lista'); return !!n && ok.indexOf(getComputedStyle(n).gridTemplateColumns.split(' ').length) >= 0; }, esperado, { timeout: 5000 }).catch(() => {});
     const cols = await page.locator('.library-lista').evaluate((n) => getComputedStyle(n).gridTemplateColumns.split(' ').length);
     check(cols === Math.min(vp.cols, 2) || cols === vp.cols, vp.name + ': colunas da lista (' + cols + ')');
     const hero = await page.locator('.library-cabecalho').evaluate((n) => getComputedStyle(n).backgroundImage);
@@ -121,7 +124,9 @@ async function functionsScenario() {
 
     await page.locator('.library-titulo', { hasText: ITEM_A.title }).first().click();
     await page.waitForSelector('#library-root .library-ficha');
-    check((await page.locator('.library-ficha .library-citacao').count()) >= 1, 'ficha com Citar continua aparecendo');
+    // A ficha monta a casca antes do artigo chegar: espera o bloco Citar em vez de contar na hora.
+    const comCitar = await page.waitForSelector('.library-ficha .library-citacao', { timeout: 8000 }).then(() => true, () => false);
+    check(comCitar, 'ficha com Citar continua aparecendo');
     check(app.errors.length === 0, 'sem erros de JavaScript');
   } finally {
     await app.close();

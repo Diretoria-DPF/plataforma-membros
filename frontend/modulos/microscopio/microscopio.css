@@ -22,7 +22,7 @@
 .mc-missao h2 { margin-top: 0; }
 .mc-modos { display: grid; grid-template-columns: minmax(0, 1fr); gap: 10px; }
 @media (min-width: 640px) { .mc-modos { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-@media (min-width: 1100px) { .mc-modos { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+@media (min-width: 1100px) { .mc-modos { grid-template-columns: repeat(5, minmax(0, 1fr)); } }
 .mc-modo { display: flex; flex-direction: column; gap: 6px; padding: 14px; border: 1px solid var(--laift-border); border-radius: var(--laift-radius-md); background: var(--laift-surface); }
 .mc-modo h3 { margin: 0; font-size: 1rem; }
 .mc-modo p { flex: 1; margin: 0; }
@@ -77,3 +77,18 @@
 @media (prefers-reduced-motion: reduce) { .mc-campo { will-change: auto; } }
 .mc-quadro-uma .mc-ocular { max-width: 440px; }
 .mc-quadro figcaption a { color: var(--laift-primary); text-decoration: underline; overflow-wrap: anywhere; }
+/* Campo com fotos reais: mosaico de leucócitos (2 colunas no celular, 4 a partir de 640 px). */
+.mc-mosaico { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px; }
+@media (min-width: 640px) { .mc-mosaico { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+.mc-tile { position: relative; display: block; padding: 0; aspect-ratio: 1 / 1; overflow: hidden; border: 3px solid var(--laift-border); border-radius: var(--laift-radius-sm); background: #fff; cursor: pointer; min-height: 44px; }
+.mc-tile:focus-visible { outline: 3px solid var(--laift-focus-color); outline-offset: 2px; }
+.mc-tile.mc-sel { border-color: var(--module-accent); }
+.mc-tile.mc-certa { border-color: var(--laift-success) !important; background: #fff !important; }
+.mc-tile.mc-errada { border-color: var(--laift-danger) !important; background: #fff !important; }
+.mc-tile-nome { position: absolute; left: 0; right: 0; bottom: 0; padding: 3px 4px; font-size: 0.8rem; font-weight: 700; text-align: center; color: #fff; background: rgba(8, 30, 34, 0.78); }
+.mc-quadro-fotos figcaption a { color: var(--laift-primary); text-decoration: underline; overflow-wrap: anywhere; }
+/* Áreas (M1 a M4): botões de alternância que quebram linha no celular. */
+.mc-areas { display: flex; flex-wrap: wrap; gap: 8px; margin: 4px 0 12px; }
+.mc-area { min-height: 44px; }
+.mc-area[aria-pressed="true"] { border-color: var(--module-accent); background: color-mix(in srgb, var(--module-accent) 14%, var(--laift-surface)); font-weight: 700; }
+.mc-area-modos h2 { margin-top: 0; }

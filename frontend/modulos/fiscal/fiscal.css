@@ -52,6 +52,12 @@ body.fiscal-page { min-height: 0; }
 }
 .fiscal-card h2 { font-size: 1.05rem; margin: 0 0 10px; color: var(--text-main); }
 
+/* Celular: espaços menores para o "Ler QR Code" caber na primeira tela, acima da barra inferior (e2e qa-mobile-portao). */
+@media (max-width: 559px) {
+  .fiscal-area { gap: 8px; }
+  .fiscal-card { padding: 12px; }
+}
+
 .fiscal-row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
 .fiscal-grow { flex: 1 1 180px; min-width: 0; }
 .fiscal-label { display: block; font-size: 0.85rem; color: var(--text-muted); margin-bottom: 6px; }

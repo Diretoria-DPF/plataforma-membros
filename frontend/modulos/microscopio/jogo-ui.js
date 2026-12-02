@@ -16,12 +16,16 @@
   var D = raiz.MicroscopioDados;
   var J = raiz.MicroscopioMotor;
   var DS = raiz.MicroscopioDesenho;
+  var AR = raiz.MicroscopioAreas;
+  var DA = raiz.MicroscopioDesenhoAreas;
   if (!M || !D || !J || !DS) return;
+  var CONQUISTAS = D.CONQUISTAS.concat(AR ? AR.CONQUISTAS_AREAS : []);
   var el = M.el;
   var app = doc.getElementById('lm-app');
   var CHAVE = 'laift_microscopio_perfil_v1';
   var NOMES = {};
   D.ENTIDADES.forEach(function (e) { NOMES[e.id] = e.nome; });
+  if (AR) AR.ESTRUTURAS.forEach(function (e) { NOMES[e.id] = e.nome; });
   // Fotos de imuno-histoquímica do HPA que já existem no Atlas (técnica desbloqueável na rodada de uma por vez).
   var IMUNO = { neutrofilo: 'neutrofilo', linfocito: 'linfocito_t', monocito: null, eosinofilo: null, basofilo: null };
 
@@ -34,7 +38,7 @@
   function fotosDe(tipo) { return FOTOS ? FOTOS.fotos.filter(function (f) { return f.tipo === tipo; }) : []; }
 
   var perfil = carregar();
-  var estado = { tela: 'inicio', cronometrado: false };
+  var estado = { tela: 'inicio', cronometrado: false, area: 'hematologia' };
   var guia = null;
 
   // ------------------------------------------------------------------ persistência e desempenho
@@ -125,7 +129,7 @@
     var txt = [];
     if (res.subiuNivel) txt.push('Você subiu para o nível ' + J.nivelDe(perfil.xp) + '!');
     res.conquistas.forEach(function (id) {
-      var c = D.CONQUISTAS.filter(function (x) { return x.id === id; })[0];
+      var c = CONQUISTAS.filter(function (x) { return x.id === id; })[0];
       if (c) txt.push('Conquista: ' + c.nome + '.');
     });
     return txt.join(' ');
@@ -162,7 +166,7 @@
     topo.appendChild(painelGuia('Olá! Sou a Guia e hoje sou a analista do laboratório. Escolha como quer treinar: eu vou junto, com dicas e explicações.'));
     var status = el('div', 'mc-status');
     status.appendChild(barraNivel());
-    status.appendChild(el('p', 'lm-mini', perfil.acertos + ' acertos · melhor sequência ' + perfil.melhorSequencia + ' · ' + perfil.conquistas.length + ' de ' + D.CONQUISTAS.length + ' conquistas'));
+    status.appendChild(el('p', 'lm-mini', perfil.acertos + ' acertos · melhor sequência ' + perfil.melhorSequencia + ' · ' + perfil.conquistas.length + ' de ' + CONQUISTAS.length + ' conquistas'));
     var ritmo = el('fieldset', 'mc-ritmo');
     ritmo.appendChild(el('legend', '', 'Ritmo'));
     [['livre', 'Sem tempo (estudo)'], ['tempo', 'Cronometrado (mais XP)']].forEach(function (o) {
@@ -185,14 +189,17 @@
     missao.appendChild(M.botao('Aceitar a missão', 'lm-btn', function () { irPara('caso', caso.id); }));
     sec.appendChild(missao);
 
+    sec.appendChild(seletorArea());
+    if (estado.area !== 'hematologia' && AR) { sec.appendChild(modosArea(estado.area)); return fimInicio(sec); }
     sec.appendChild(el('h2', '', 'Hematologia · esfregaço de sangue'));
     var modos = el('div', 'mc-modos');
     [
       ['uma', 'Uma célula por vez', '10 células em fotos reais de microscópio digital. Escolha o nome certo; a Guia explica cada uma.'],
       ['campo', 'Campo do microscópio', 'Arraste a lâmina, troque a objetiva e marque cada leucócito do campo.'],
+      ['fotos', 'Campo com fotos reais', '8 leucócitos fotografados no microscópio digital, lado a lado. Toque em cada um e marque o tipo.'],
       ['contagem', 'Contagem diferencial', 'Conte 100 leucócitos com o contador e compare a fórmula com a referência.'],
       ['casos', 'Casos clínicos', 'Examine o sangue do paciente e ache o achado que explica o quadro.'],
-    ].forEach(function (m) {
+    ].filter(function (m) { return m[0] !== 'fotos' || !!FOTOS; }).forEach(function (m) {
       var c = el('article', 'mc-modo');
       c.appendChild(el('h3', '', m[1]));
       c.appendChild(el('p', 'lm-mini', m[2]));
@@ -202,7 +209,11 @@
       modos.appendChild(c);
     });
     sec.appendChild(modos);
+    return fimInicio(sec);
+  }
 
+  /** Inventário, conquistas e o link das Lâminas: o fim da tela inicial, igual em todas as áreas. */
+  function fimInicio(sec) {
     var inv = el('section', 'mc-inventario');
     inv.appendChild(el('h2', '', 'Inventário da Guia'));
     var ul = el('ul', 'mc-itens');
@@ -222,7 +233,7 @@
     var conq = el('section', 'mc-conquistas');
     conq.appendChild(el('h2', '', 'Conquistas'));
     var uc = el('ul', 'mc-itens');
-    D.CONQUISTAS.forEach(function (c) {
+    CONQUISTAS.forEach(function (c) {
       var tem = perfil.conquistas.indexOf(c.id) >= 0;
       var li = el('li', 'mc-item' + (tem ? ' mc-ganha' : ' mc-bloqueado'));
       li.appendChild(el('span', 'mc-item-icone', tem ? '🏅' : '○'));
@@ -586,6 +597,319 @@
     return sec;
   }
 
+  // ------------------------------------------------------------------ áreas M2 a M4
+  /** Escolha da área (etapas do plano): botões de alternância com aria-pressed. */
+  function seletorArea() {
+    var box = el('div', 'mc-areas');
+    box.setAttribute('role', 'group');
+    box.setAttribute('aria-label', 'Área do microscópio');
+    var lista = [{ id: 'hematologia', nome: 'Hematologia' }].concat(AR ? AR.AREAS : []);
+    lista.forEach(function (a) {
+      var b = M.botao(a.nome, 'lm-btn-sec mc-area', function () { estado.area = a.id; irPara('inicio'); });
+      b.dataset.area = a.id;
+      b.setAttribute('aria-pressed', String(estado.area === a.id));
+      box.appendChild(b);
+    });
+    return box;
+  }
+
+  function areaDe(id) { return AR.AREAS.filter(function (a) { return a.id === id; })[0]; }
+  function estruturasDe(areaId) { return AR.ESTRUTURAS.filter(function (e) { return e.area === areaId && (!DA || DA.temDesenho(e.id)); }); }
+
+  function modosArea(areaId) {
+    var a = areaDe(areaId);
+    var box = el('section', 'mc-area-modos');
+    box.appendChild(el('h2', '', a.nome + ' · ' + a.amostra));
+    box.appendChild(el('p', 'lm-mini', a.descricao + ' ' + estruturasDe(areaId).length + ' estruturas, desenhadas em escala, com a régua.'));
+    var modos = el('div', 'mc-modos');
+    [
+      ['area-uma', 'Uma estrutura por vez', '10 imagens desta área. Escolha o nome certo; a Guia explica as pistas de cada uma.'],
+      ['area-casos', 'Casos clínicos', 'A história do paciente e a imagem do exame: ache o que ela mostra.'],
+    ].forEach(function (m) {
+      var c = el('article', 'mc-modo');
+      c.appendChild(el('h3', '', m[1]));
+      c.appendChild(el('p', 'lm-mini', m[2]));
+      var b = M.botao(m[0] === 'area-casos' ? 'Ver os casos' : 'Jogar', 'lm-btn', function () { irPara(m[0], areaId); });
+      b.dataset.modo = m[0];
+      c.appendChild(b);
+      modos.appendChild(c);
+    });
+    box.appendChild(modos);
+    return box;
+  }
+
+  function legendaArea(alvo, e) {
+    alvo.textContent = e.tecnica + ' · Desenho científico em escala (barra de escala no canto). Referência: ' + AR.OBRAS[e.fontes[0].obraId] + ' (' + e.fontes[0].tema + ').';
+  }
+
+  function umaPorVezArea(areaId) {
+    var rnd = J.sorteador(Date.now() & 0xffffffff);
+    var tipos = estruturasDe(areaId).map(function (e) { return e.id; });
+    var fila = embaralhar(tipos, rnd).slice(0, Math.min(10, tipos.length));
+    var r = { i: 0, acertos: 0, erros: 0 };
+    var a = areaDe(areaId);
+    var sec = el('section', 'mc-jogo');
+    var cab = el('div', 'mc-jogo-topo');
+    cab.appendChild(voltar());
+    var prog = el('span', 'mc-progresso');
+    var tempo = el('span', 'mc-tempo');
+    cab.appendChild(prog);
+    cab.appendChild(tempo);
+    sec.appendChild(cab);
+    var palco = el('div', 'mc-palco');
+    var quadro = el('figure', 'mc-quadro mc-quadro-uma');
+    var ocular = el('div', 'mc-ocular');
+    quadro.appendChild(ocular);
+    var leg = el('figcaption', 'lm-mini');
+    quadro.appendChild(leg);
+    palco.appendChild(quadro);
+    var lado = el('div', 'mc-lado');
+    lado.appendChild(painelGuia(a.nome + ': o que é isto? Use a barra de escala para estimar o tamanho e olhe a forma, a casca ou a parede e o que há dentro.'));
+    var opcoes = el('div', 'mc-opcoes');
+    opcoes.setAttribute('role', 'group');
+    opcoes.setAttribute('aria-label', 'Alternativas');
+    lado.appendChild(opcoes);
+    palco.appendChild(lado);
+    sec.appendChild(palco);
+
+    function pergunta() {
+      var certo = fila[r.i];
+      var e = AR.ESTRUTURAS.filter(function (x) { return x.id === certo; })[0];
+      prog.textContent = 'Imagem ' + (r.i + 1) + ' de ' + fila.length + ' · ' + r.acertos + ' acertos';
+      M.limpar(ocular);
+      var sv = DA.retrato(certo, Math.floor(rnd() * 1e9), 320);
+      sv.setAttribute('aria-label', 'Imagem de microscopia para identificar: ' + e.tecnica);
+      ocular.appendChild(sv);
+      legendaArea(leg, e);
+      var alts = embaralhar([certo].concat(embaralhar(tipos.filter(function (t) { return t !== certo; }), rnd).slice(0, 3)), rnd);
+      M.limpar(opcoes);
+      alts.forEach(function (t) {
+        var b = M.botao(NOMES[t], 'lm-btn-sec mc-alt', function () { responder(t, b); });
+        b.dataset.tipo = t;
+        opcoes.appendChild(b);
+      });
+    }
+    function responder(t, botao) {
+      var certo = fila[r.i];
+      var e = AR.ESTRUTURAS.filter(function (x) { return x.id === certo; })[0];
+      var ok = t === certo;
+      Array.prototype.forEach.call(opcoes.querySelectorAll('button'), function (b) { b.disabled = true; if (b.dataset.tipo === certo) b.classList.add('mc-certa'); });
+      if (!ok) botao.classList.add('mc-errada');
+      var res = J.registrar(perfil, certo, ok, { cronometrado: estado.cronometrado });
+      if (ok) r.acertos++; else r.erros++;
+      salvar();
+      var extra = notificarConquistas(res);
+      falar((ok ? 'Isso! ' + e.nome + '. ' : 'Quase. Esta é: ' + e.nome + '. ') + e.pistas.join(' ') + (extra ? ' ' + extra : ''), ok ? 'acerto' : 'erro');
+      var prox = M.botao(r.i + 1 >= fila.length ? 'Ver o resultado' : 'Próxima imagem', 'lm-btn mc-proxima', function () {
+        r.i++;
+        if (r.i >= fila.length) fim(); else pergunta();
+      });
+      opcoes.appendChild(prox);
+      prox.focus();
+    }
+    function fim() {
+      pararRelogio();
+      var total = r.acertos + r.erros;
+      registrarRodadaArea(r.acertos, total, a.nome);
+      var b = { xp: 0, conquistas: [], subiuNivel: false };
+      if (r.acertos >= 8) b = J.bonus(perfil, 'area-' + areaId, 20);
+      if (estado.cronometrado && r.erros === 0 && total === fila.length) {
+        var b2 = J.bonus(perfil, 'relampago', 30);
+        b.conquistas = b.conquistas.concat(b2.conquistas); b.subiuNivel = b.subiuNivel || b2.subiuNivel;
+      }
+      salvar();
+      resultado(a.nome + ': uma estrutura por vez', r.acertos, total, notificarConquistas(b), 'area-uma', areaId);
+    }
+    sec.iniciar = function () { pergunta(); iniciarRelogio(180, function () { fila.length = r.i + 1; fim(); }, tempo); };
+    return sec;
+  }
+
+  function casosArea(areaId) {
+    var a = areaDe(areaId);
+    var sec = el('section', 'mc-casos');
+    sec.appendChild(voltar());
+    sec.appendChild(el('h2', '', 'Casos clínicos · ' + a.nome));
+    AR.CASOS_AREAS.filter(function (c) { return c.area === areaId; }).forEach(function (c) {
+      var art = el('article', 'mc-modo');
+      art.appendChild(el('h3', '', c.titulo));
+      art.appendChild(el('p', '', c.historia));
+      var b = M.botao('Examinar a amostra', 'lm-btn', function () { irPara('area-caso', c.id); });
+      b.dataset.caso = c.id;
+      art.appendChild(b);
+      sec.appendChild(art);
+    });
+    return sec;
+  }
+
+  function casoArea(casoId) {
+    var caso = AR.CASOS_AREAS.filter(function (c) { return c.id === casoId; })[0];
+    var e = AR.ESTRUTURAS.filter(function (x) { return x.id === caso.achado; })[0];
+    var rnd = J.sorteador(Date.now() & 0xffffffff);
+    var sec = el('section', 'mc-jogo');
+    var cab = el('div', 'mc-jogo-topo');
+    cab.appendChild(M.botao('← Casos de ' + areaDe(caso.area).nome.toLowerCase(), 'lm-btn-sec mc-voltar', function () { irPara('area-casos', caso.area); }));
+    sec.appendChild(cab);
+    var hist = el('article', 'mc-caso');
+    hist.appendChild(el('h2', '', caso.titulo));
+    hist.appendChild(el('p', '', caso.historia));
+    sec.appendChild(hist);
+    var palco = el('div', 'mc-palco');
+    var quadro = el('figure', 'mc-quadro mc-quadro-uma');
+    var ocular = el('div', 'mc-ocular');
+    var sv = DA.retrato(e.id, Math.floor(rnd() * 1e9), 320);
+    sv.setAttribute('aria-label', 'Imagem do exame do paciente: ' + e.tecnica);
+    ocular.appendChild(sv);
+    quadro.appendChild(ocular);
+    var leg = el('figcaption', 'lm-mini');
+    legendaArea(leg, e);
+    quadro.appendChild(leg);
+    palco.appendChild(quadro);
+    var lado = el('div', 'mc-lado');
+    lado.appendChild(painelGuia('Olhe a imagem do exame com a história em mente. O que ela mostra?'));
+    var ops = el('div', 'mc-opcoes');
+    ops.setAttribute('role', 'group');
+    ops.setAttribute('aria-label', 'Alternativas');
+    var outros = embaralhar(estruturasDe(caso.area).map(function (x) { return x.id; }).filter(function (id) { return id !== e.id; }), rnd).slice(0, 3);
+    embaralhar([e.id].concat(outros), rnd).forEach(function (t) {
+      var b = M.botao(NOMES[t], 'lm-btn-sec mc-alt', function () {
+        var ok = t === e.id;
+        Array.prototype.forEach.call(ops.querySelectorAll('button'), function (x) { x.disabled = true; if (x.dataset.tipo === e.id) x.classList.add('mc-certa'); });
+        if (!ok) b.classList.add('mc-errada');
+        var res = J.registrar(perfil, e.id, ok, { cronometrado: false });
+        var bb = ok ? J.bonus(perfil, 'caso', 50) : { xp: 0, conquistas: [], subiuNivel: false };
+        res.conquistas = res.conquistas.concat(bb.conquistas); res.subiuNivel = res.subiuNivel || bb.subiuNivel;
+        salvar();
+        registrarRodadaArea(ok ? 1 : 0, 1, areaDe(caso.area).nome);
+        var extra = notificarConquistas(res);
+        falar((ok ? 'Laudo certo! ' : 'Não é isso: é ' + e.nome.toLowerCase() + '. ') + caso.explicacao + (extra ? ' ' + extra : ''), ok ? 'acerto' : 'erro');
+        ops.appendChild(M.botao('Voltar aos casos', 'lm-btn mc-proxima', function () { irPara('area-casos', caso.area); }));
+      });
+      b.dataset.tipo = t;
+      ops.appendChild(b);
+    });
+    lado.appendChild(ops);
+    palco.appendChild(lado);
+    sec.appendChild(palco);
+    return sec;
+  }
+
+  function registrarRodadaArea(acertos, total, nomeArea) {
+    if (!total || !raiz.LaiftApi || typeof raiz.LaiftApi.call !== 'function') return;
+    var envio = { module: 'laminas', mode: estado.cronometrado ? 'prova' : 'estudo', correct: acertos, total: total, topics: [nomeArea] };
+    var k = novaChave();
+    if (k) envio.idempotencyKey = k;
+    raiz.LaiftApi.call('apiLearnSubmitQuizAttempt', envio);
+  }
+
+  // ------------------------------------------------------------------ campo com fotos reais
+  /**
+   * Mosaico de 8 leucócitos em fotos reais (acervo PBC), sorteados pela composição normal: tocar numa foto e marcar o
+   * tipo. Cada foto aparece uma vez; o nome do arquivo é neutro, então o endereço não entrega a resposta.
+   */
+  function campoFotos() {
+    var rnd = J.sorteador(Date.now() & 0xffffffff);
+    var N = 8;
+    var usadas = {};
+    var celulas = [];
+    for (var t = 0; celulas.length < N && t < 200; t++) {
+      var tipo = J.sortearTipo(rnd);
+      var lista = fotosDe(tipo).filter(function (f) { return !usadas[f.arquivo]; });
+      if (!lista.length) continue;
+      var f = lista[Math.floor(rnd() * lista.length)];
+      usadas[f.arquivo] = true;
+      celulas.push({ n: celulas.length, tipo: tipo, foto: f, marca: null });
+    }
+    var r = { acertos: 0, erros: 0, sel: null };
+    var sec = el('section', 'mc-jogo');
+    var cab = el('div', 'mc-jogo-topo');
+    cab.appendChild(voltar());
+    var prog = el('span', 'mc-progresso');
+    var tempo = el('span', 'mc-tempo');
+    cab.appendChild(prog);
+    cab.appendChild(tempo);
+    sec.appendChild(cab);
+    var palco = el('div', 'mc-palco');
+    var quadro = el('figure', 'mc-quadro mc-quadro-fotos');
+    var grade = el('div', 'mc-mosaico');
+    grade.setAttribute('role', 'group');
+    grade.setAttribute('aria-label', 'Leucócitos do campo');
+    quadro.appendChild(grade);
+    var leg = el('figcaption', 'lm-mini');
+    creditoFoto(leg);
+    quadro.appendChild(leg);
+    palco.appendChild(quadro);
+    var lado = el('div', 'mc-lado');
+    lado.appendChild(painelGuia('Este campo tem ' + celulas.length + ' leucócitos em fotos reais, a 1000x. Toque em cada um e marque o tipo: olhe o núcleo, os grânulos e o tamanho perto das hemácias.'));
+    var opcoesBox = el('div', 'mc-opcoes');
+    opcoesBox.setAttribute('role', 'group');
+    opcoesBox.setAttribute('aria-label', 'Tipo do leucócito escolhido');
+    lado.appendChild(opcoesBox);
+    palco.appendChild(lado);
+    sec.appendChild(palco);
+
+    function marcados() { return celulas.filter(function (c) { return c.marca; }).length; }
+    function atualizar() { prog.textContent = marcados() + ' de ' + celulas.length + ' marcados · ' + r.acertos + ' acertos'; }
+    function desenhar() {
+      M.limpar(grade);
+      celulas.forEach(function (c) {
+        var b = el('button', 'mc-tile' + (c.marca ? (c.marca === c.tipo ? ' mc-certa' : ' mc-errada') : '') + (r.sel === c ? ' mc-sel' : ''));
+        b.type = 'button';
+        b.dataset.n = c.n;
+        b.setAttribute('aria-label', 'Leucócito ' + (c.n + 1) + (c.marca ? ': ' + NOMES[c.tipo] : ', sem marcação'));
+        if (r.sel === c) b.setAttribute('aria-pressed', 'true');
+        var img = el('img', 'mc-foto');
+        img.src = 'fotos/sangue/' + c.foto.arquivo;
+        img.alt = '';
+        img.width = 360;
+        img.height = 363;
+        img.decoding = 'async';
+        b.appendChild(img);
+        if (c.marca) b.appendChild(el('span', 'mc-tile-nome', NOMES[c.tipo]));
+        b.addEventListener('click', function () { escolher(c); });
+        grade.appendChild(b);
+      });
+    }
+    function escolher(c) {
+      if (c.marca) { falar('Este você já marcou: ' + NOMES[c.tipo] + '.', 'pensa'); return; }
+      r.sel = c;
+      desenhar();
+      falar('Que leucócito é o ' + (c.n + 1) + '?', 'pensa');
+      M.limpar(opcoesBox);
+      J.LEUCOCITOS.forEach(function (t) {
+        opcoesBox.appendChild(M.botao(NOMES[t], 'lm-btn-sec mc-alt', function () { marcar(t); }));
+      });
+      var primeiro = opcoesBox.querySelector('button');
+      if (primeiro) primeiro.focus();
+    }
+    function marcar(t) {
+      var c = r.sel;
+      if (!c) return;
+      var ok = t === c.tipo;
+      c.marca = t;
+      var res = J.registrar(perfil, c.tipo, ok, { cronometrado: estado.cronometrado });
+      if (ok) r.acertos++; else r.erros++;
+      salvar();
+      var extra = notificarConquistas(res);
+      falar((ok ? 'Certo: ' : 'Era ' + NOMES[c.tipo].toLowerCase() + ', não ' + NOMES[t].toLowerCase() + '. ') + pistas(c.tipo) + (extra ? ' ' + extra : ''), ok ? 'acerto' : 'erro');
+      r.sel = null;
+      M.limpar(opcoesBox);
+      desenhar();
+      atualizar();
+      if (marcados() >= celulas.length) opcoesBox.appendChild(M.botao('Ver o resultado', 'lm-btn mc-proxima', fim));
+    }
+    function fim() {
+      pararRelogio();
+      var total = r.acertos + r.erros;
+      registrarRodada(r.acertos, total, 'Campo com fotos reais');
+      var b = { xp: 0, conquistas: [], subiuNivel: false };
+      if (estado.cronometrado && r.erros === 0 && total === celulas.length) b = J.bonus(perfil, 'relampago', 30);
+      salvar();
+      resultado('Campo com fotos reais', r.acertos, total, notificarConquistas(b), 'fotos');
+    }
+    sec.iniciar = function () { desenhar(); atualizar(); iniciarRelogio(180, fim, tempo); };
+    return sec;
+  }
+
   // ------------------------------------------------------------------ contagem diferencial (e casos clínicos)
   function contagem(caso) {
     var alvo = caso ? 50 : 100;
@@ -765,13 +1089,13 @@
     return sec;
   }
 
-  function resultado(modo, acertos, total, extra, refazer) {
+  function resultado(modo, acertos, total, extra, refazer, arg) {
     var sec = el('section', 'mc-resultado');
     sec.appendChild(painelGuia((acertos === total ? 'Perfeito! ' : 'Boa! ') + 'Você acertou ' + acertos + ' de ' + total + '. ' + (extra || '')));
     sec.appendChild(el('h2', '', modo + ': resultado'));
     sec.appendChild(barraNivel());
     var acoes = el('div', 'lm-grupo-botoes');
-    acoes.appendChild(M.botao('Jogar de novo', 'lm-btn', function () { irPara(refazer); }));
+    acoes.appendChild(M.botao('Jogar de novo', 'lm-btn', function () { irPara(refazer, arg); }));
     acoes.appendChild(voltar());
     sec.appendChild(acoes);
     M.substituir(app, [cabecalho(), sec]);
@@ -788,6 +1112,10 @@
     var corpo;
     if (tela === 'uma') corpo = umaPorVez();
     else if (tela === 'campo') corpo = campoDoMicroscopio();
+    else if (tela === 'fotos' && FOTOS) corpo = campoFotos();
+    else if (tela === 'area-uma' && AR && DA) corpo = umaPorVezArea(arg);
+    else if (tela === 'area-casos' && AR) corpo = casosArea(arg);
+    else if (tela === 'area-caso' && AR && DA) corpo = casoArea(arg);
     else if (tela === 'contagem') corpo = contagem(null);
     else if (tela === 'casos') corpo = casos();
     else if (tela === 'caso') corpo = contagem(D.CASOS.filter(function (c) { return c.id === arg; })[0] || D.CASOS[0]);
@@ -800,6 +1128,11 @@
   }
 
   raiz.MicroscopioJogo = { irPara: irPara, perfil: function () { return perfil; } };
+  // Link direto para uma área (ex.: o Mapa do corpo manda para #area=urinalise).
+  try {
+    var pedida = /(?:^|[#&])area=([a-z]+)/.exec(raiz.location.hash || '');
+    if (pedida && (pedida[1] === 'hematologia' || (AR && AR.AREAS.some(function (a) { return a.id === pedida[1]; })))) estado.area = pedida[1];
+  } catch (e) { /* sem hash: começa na hematologia */ }
   if (cargaFotos) cargaFotos.then(function () { irPara('inicio'); }); else irPara('inicio');
   doc.title = 'Microscópio · LAIFT';
 })(typeof window !== 'undefined' ? window : globalThis);

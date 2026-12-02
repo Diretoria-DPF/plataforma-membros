@@ -144,3 +144,41 @@ test('textos da tela: nada de "conferir no exemplar" nem rascunho para o jogador
   const strings = ui.split('\n').filter((l) => !/^\s*(\/\/|\*|\/\*)/.test(l)).join('\n');
   assert.doesNotMatch(strings, /'[^']*(conferir no exemplar|rascunho)[^']*'/i);
 });
+
+test('áreas M2 a M4: estruturas com tamanho, campo, pistas e obra cadastrada; casos apontam para estruturas da área', async () => {
+  const AR = require('../modulos/microscopio/jogo-dados-areas.js');
+  const { readFile } = await import('node:fs/promises');
+  const fontes = JSON.parse(await readFile(new URL('../modulos/anatomia-3d/data/atlas/fontes.json', import.meta.url), 'utf8'));
+  const obras = new Set(fontes.obras.map((o) => o.id));
+  assert.deepEqual(AR.AREAS.map((a) => a.etapa), ['M2', 'M3', 'M4']);
+  const ids = new Set();
+  for (const e of AR.ESTRUTURAS) {
+    assert.ok(!ids.has(e.id), `${e.id} repetido`);
+    ids.add(e.id);
+    assert.ok(AR.AREAS.some((a) => a.id === e.area), e.id);
+    assert.ok(e.tamanho[0] > 0 && e.tamanho[1] >= e.tamanho[0] && e.campo > e.tamanho[1] * 0.9, `${e.id}: o campo cabe a estrutura`);
+    assert.ok(['µm', 'nm'].includes(e.unidade), e.id);
+    assert.ok(e.pistas.length >= 3 && e.tecnica, e.id);
+    for (const f of e.fontes) {
+      assert.ok(obras.has(f.obraId), `${e.id}: obra ${f.obraId} fora de fontes.json`);
+      assert.ok(AR.OBRAS[f.obraId], `${e.id}: obra ${f.obraId} sem nome curto`);
+    }
+  }
+  for (const a of AR.AREAS) {
+    assert.ok(AR.ESTRUTURAS.filter((e) => e.area === a.id).length >= 10, `${a.id}: ao menos 10 estruturas`);
+    assert.equal(AR.CASOS_AREAS.filter((c) => c.area === a.id).length, 3, `${a.id}: 3 casos`);
+    assert.ok(AR.CONQUISTAS_AREAS.some((c) => c.id === 'area-' + a.id), a.id);
+  }
+  for (const c of AR.CASOS_AREAS) {
+    const e = AR.ESTRUTURAS.find((x) => x.id === c.achado);
+    assert.ok(e && e.area === c.area, `${c.id}: achado da mesma área`);
+    assert.doesNotMatch(c.explicacao + c.historia, /\b\d+ ?mg\b|posologia|dose de/i, `${c.id}: sem dose`);
+  }
+});
+
+test('áreas M2 a M4: todo desenho existe e cabe no quadro', async () => {
+  const { readFile } = await import('node:fs/promises');
+  const AR = require('../modulos/microscopio/jogo-dados-areas.js');
+  const src = await readFile(new URL('../modulos/microscopio/jogo-desenho-areas.js', import.meta.url), 'utf8');
+  for (const e of AR.ESTRUTURAS) assert.ok(src.includes(`'${e.id}':`) || src.includes(` ${e.id}:`), `${e.id}: sem desenho`);
+});

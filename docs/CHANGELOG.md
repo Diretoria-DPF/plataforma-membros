@@ -4,6 +4,31 @@ Mudanças relevantes da plataforma, da mais recente para a mais antiga. As datas
 
 ## [Não publicado]
 
+### Adicionado (02/12/2026: C1, mapa em níveis)
+- **Mapa do corpo**, aba nova do Lâminas e célula: o caminho vai do corpo humano ao sistema, ao órgão, ao tecido e ao tipo celular. Uma trilha clicável permite subir de nível a qualquer momento.
+- **O que entra:** 8 sistemas, 14 órgãos, 16 tecidos e 26 tipos celulares.
+- **Ligações com o resto da plataforma:**
+  - cada tecido com lâmina mostra a foto real, com crédito;
+  - as células do sangue abrem a ficha na árvore;
+  - cada tipo celular mostra as organelas que se destacam, que abrem já selecionadas na Célula interativa;
+  - os sistemas e tecidos ligados a uma área abrem o Microscópio direto nela (`#area=...`).
+- Textos próprios, conferidos com Junqueira. Testes: integridade da árvore e das ligações (`laminas-mapa.test.mjs`) e o e2e `laminas-mapa` (375 e 1280 px, axe, capturas).
+
+### Adicionado (02/12/2026: Microscópio M2 a M4)
+- **Três áreas novas no Microscópio**, com seletor de área na tela inicial:
+  - **Parasitologia (M2):** ovos de Ascaris, ancilostomídeo, Trichuris, Enterobius, Schistosoma e Taenia; cistos e trofozoíto de Giardia; cisto de Entamoeba; larva de Strongyloides; Plasmodium falciparum em anel; tripomastigota de T. cruzi.
+  - **Urinálise (M3):** hemácia, leucócito, célula escamosa; cilindros hialino, hemático e granuloso; cristais de oxalato, ácido úrico, fosfato triplo e cistina; levedura e Trichomonas.
+  - **Microbiologia e virologia (M4):** cocos em cachos e em cadeias, diplococos Gram-negativos intracelulares, bacilos Gram-negativos e Gram-positivos esporulados, BAAR (Ziehl-Neelsen), leveduras com pseudo-hifas, hifas septadas, Cryptococcus na tinta da China, efeito citopático (sincício e arredondamento) e coronavírus na microscopia eletrônica.
+- **Desenhos científicos próprios em escala**, com a barra de escala e o fundo de cada técnica (`jogo-desenho-areas.js`); dados, pistas e obra de referência em `jogo-dados-areas.js`. Obras novas em `fontes.json`: Neves (parasitologia), Strasinger (urinálise), Tortora (microbiologia) e Santos (virologia).
+- **Em cada área:** rodada de uma estrutura por vez (10 imagens) e 3 casos clínicos curtos (história, imagem do exame e o que ela mostra, sem conduta); uma conquista por área (8 ou mais acertos numa rodada).
+
+### Adicionado (02/12/2026: fechamento da M1 do Microscópio e testes)
+- **Campo com fotos reais** no Microscópio, a quinta modalidade: mosaico de 8 leucócitos do acervo PBC (CellaVision DM96, CC BY 4.0), sorteados pela composição normal, sem repetir foto e com nome de arquivo neutro. Tocar numa foto abre os 5 tipos; a marcação mostra o nome e a cor de certo ou errado. Conta XP, conquistas e o desempenho da conta. Com isso a etapa M1 (hematologia) fica completa.
+
+### Corrigido (02/12/2026)
+- **Voltar do Android depois de escolher um item do menu:** quando o menu fechava pela tela e o Voltar vinha antes da sincronização do próximo frame, o app tratava o Voltar como fechar o menu de novo e ficava em Mensagens. Agora, sem diálogo aberto, o Voltar é navegação (`panel-history.js`). O e2e `voltar` falhava 2 em 5 vezes e passou 8 de 8.
+- **Linha de base de geometria do `visual-qa`:** estava desde o #254, antes das mudanças intencionais da Início (módulos novos, Para hoje, auditorias). Regravada depois de conferir as capturas e estável em duas rodadas.
+
 ### Adicionado (02/12/2026: as 8 lâminas com foto real)
 - **Fotos das 3 lâminas que faltavam** no módulo Lâminas: músculo cardíaco com o disco intercalar em detalhe (Girod e Becker, CC BY 2.5), pele em H&E (Kilbad e Häggström, CC0, recortada sem os rótulos) e alvéolos pulmonares (Yale Rosen, CC BY-SA 2.0). Agora as 8 lâminas abrem na foto real, com o esquema ao lado.
 - **Dados das fotos conferidos no Commons** (consulta única em lote): músculo esquelético é 200x (não 400x); os músculos não têm a coloração informada, então ela sai da legenda; o esfregaço é H&E.
