@@ -4,6 +4,16 @@ Mudanças relevantes da plataforma, da mais recente para a mais antiga. As datas
 
 ## [Não publicado]
 
+### Adicionado (02/12/2026: Microscópio, jogo de identificação com a Guia — etapas M0 e M1)
+- **Microscópio** (`modulos/microscopio/`) vira o módulo principal do item `laminas` do catálogo (mesmo id e mesma estatística `laminas` no desempenho, sem migração); **Lâminas e célula** passa a submódulo, aberto pelo link "Estudo" e com "← Microscópio" para voltar. Plano e decisões do dono em `docs/planos/MICROSCOPIO-JOGO.md`.
+- **A Guia mentora e protagonista**: fala na tela com dica, acerto e explicação no erro; nível, XP e 7 conquistas salvos só no aparelho (`laift_microscopio_perfil_v1`); placar da rodada no desempenho da conta (`apiLearnSubmitQuizAttempt`, módulo `laminas`, `estudo` sem tempo e `prova` cronometrado).
+- **Quatro modalidades (hematologia)**: uma célula por vez (10 células, 4 alternativas); campo do microscópio (arrastar a lâmina, setas, objetivas 10x/40x/100x com o campo visível de cada uma, régua em µm, tocar ou Enter para marcar); contagem diferencial de 100 leucócitos com o contador, comparada com o que havia no campo e com a referência (Zago, a conferir); 3 casos clínicos com contagem de 50 e a pergunta do laudo; missão da semana (um caso por semana ISO).
+- **Inventário**: objetivas, régua, contador e campo claro desde o início; atlas de bolso (nível 2), imuno-histoquímica com as fotos do HPA (nível 3) e contador hematológico automático (nível 4).
+- **Desenhos científicos próprios em SVG** em escala real (diâmetros em µm do Hoffbrand), variando pela semente; sem imagem de terceiros nova.
+- **Casca**: o iframe do módulo aceita qualquer página de `modulos/` (submódulos); `_headers` com `frame-ancestors` para `/modulos/microscopio/*`.
+- **Testes**: `microscopio-motor.test.mjs` (campo, XP, níveis, desbloqueios, contagem, casos) e o E2E `microscopio` (375 e 1280 px, axe, sem domínio externo), incluído no portão do CI; `laminas-sangue` e `modulos-nativos` abrem Lâminas pelo Microscópio.
+- **Reversão:** reverter o commit e publicar.
+
 ### Alterado (29/11/2026: módulos integrados à LAIFT, sem cópia de outro app)
 - **Saiu a cópia estática do outro app** (`frontend/modulos/treino/`) e o módulo "Treino OSCE", que duplicava a Clínica Virtual. Nenhuma tela da LAIFT mostra outra marca.
 - **OSCE farmacêutico dentro da Clínica Virtual**: aba nova "Farmacoterapia (PW)" no caso (`clinic-farmacoterapia.js`, regras puras, e `clinic-farmacoterapia-ui.js`):

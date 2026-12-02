@@ -18,7 +18,7 @@ const FLAGS = () => ({ success: true, flags: { home_v2_enabled: true } });
 const NATIVOS = [
   { id: 'bulario', titulo: 'Bulário' },
   { id: 'saude', titulo: 'Saúde' },
-  { id: 'laminas', titulo: 'Lâminas e célula' },
+  { id: 'laminas', titulo: 'Microscópio', pasta: 'microscopio' },
   { id: 'mapa', titulo: 'Mapa de saúde' },
 ];
 const IGNORABLE = /\b(THREE|QRCode|\$3Dmol|SmilesDrawer|Chart|OCL|Html5QrcodeScanner|initRDKitModule)\b/;
@@ -30,7 +30,7 @@ async function abrirPelaInicio(app, id) {
   await page.waitForSelector('#panel-home[data-v3="1"] .v3-subject', { timeout: 15000 });
   const idx = await page.$$eval('.v3-subject', (nodes, name) => nodes.findIndex((n) => (n.textContent || '').includes(name)), NATIVOS.find((m) => m.id === id).titulo);
   await page.locator('.v3-subject').nth(idx).click();
-  const handle = await page.waitForSelector(`#learn-frames iframe[src*="modulos/${id}/"]:not(.hidden)`, { timeout: 15000 });
+  const handle = await page.waitForSelector(`#learn-frames iframe[src*="modulos/${NATIVOS.find((m) => m.id === id).pasta || id}/"]:not(.hidden)`, { timeout: 15000 });
   const frame = await handle.contentFrame();
   await frame.waitForLoadState('load').catch(() => {});
   await frame.waitForSelector('.lm-cabeca .lm-titulo', { timeout: 10000 });
@@ -84,8 +84,11 @@ async function interacoes(frame, id) {
     await frame.waitForFunction(() => !document.querySelector('.sa-lembrete'));
     check((await frame.evaluate(() => localStorage.getItem('laift_saude_agenda'))) === null, 'saúde: "Apagar toda a agenda" limpa o aparelho');
   } else if (id === 'laminas') {
+    // O item abre o Microscópio; Lâminas e célula é submódulo dele.
+    await frame.click('.mc-link-laminas');
+    await frame.waitForSelector('.la-abas', { timeout: 15000 });
     check((await frame.locator('svg.lamina').count()) === 1, 'lâminas: lâmina desenhada em SVG');
-    await frame.click('.la-visoes button:has-text("Zoom")');
+    await frame.click('.la-visoes button:has-text("Esquema (detalhe)")');
     check(await frame.locator('svg.lamina-zoom').count() === 1, 'lâminas: visão zoom');
     await frame.locator('.la-opcao input').first().check();
     await frame.click('.la-acao');

@@ -100,3 +100,4 @@
 .lf-credito a { overflow-wrap: anywhere; }
 .sg-pesquisa { margin: 8px 0; }
 .sg-pesquisa summary { cursor: pointer; min-height: 44px; display: flex; align-items: center; font-weight: 600; }
+.la-voltar-micro { display: inline-flex; margin: 0 0 10px; text-decoration: none; }

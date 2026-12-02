@@ -273,7 +273,10 @@
       b.dataset.aba = a[0];
       abas.appendChild(b);
     });
+    var voltar = el('a', 'lm-btn-sec la-voltar-micro', '← Microscópio');
+    voltar.href = '../microscopio/index.html';
     M.substituir(app, [
+      voltar,
       M.cabecalho('Lâminas e célula', 'Treine a leitura de lâminas de tecidos com fotos reais de microscopia e esquemas, e explore uma célula com suas organelas.', 'Conteúdo educativo — fotos com crédito e licença aberta; esquemas desenhados aqui'),
       abas,
       estado.aba === 'quiz' ? quiz() : (estado.aba === 'sangue' && root.LaiftLaminasSangue ? root.LaiftLaminasSangue.render() : celula()),

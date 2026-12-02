@@ -17,11 +17,14 @@ async function abrirLaminas(app) {
   const page = app.page;
   await page.evaluate(() => window.App.showPanel('panel-home'));
   await page.waitForSelector('#panel-home[data-v3="1"] .v3-subject', { timeout: 15000 });
-  const idx = await page.$$eval('.v3-subject', (n) => n.findIndex((x) => (x.textContent || '').includes('Lâminas')));
+  const idx = await page.$$eval('.v3-subject', (n) => n.findIndex((x) => (x.textContent || '').includes('Microscópio')));
   await page.locator('.v3-subject').nth(idx).click();
-  const h = await page.waitForSelector('#learn-frames iframe[src*="modulos/laminas/"]:not(.hidden)', { timeout: 15000 });
+  const h = await page.waitForSelector('#learn-frames iframe[src*="modulos/microscopio/"]:not(.hidden)', { timeout: 15000 });
   const f = await h.contentFrame();
-  await f.waitForSelector('.lm-cabeca .lm-titulo');
+  // Lâminas e célula é submódulo do Microscópio.
+  await f.waitForSelector('.mc-link-laminas', { timeout: 15000 });
+  await f.click('.mc-link-laminas');
+  await f.waitForSelector('.la-abas', { timeout: 15000 });
   return f;
 }
 

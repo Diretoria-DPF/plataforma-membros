@@ -21,6 +21,9 @@ const Sau = require('../modulos/saude/saude-core.js');
 const Lam = require('../modulos/laminas/laminas-core.js');
 const Map_ = require('../modulos/mapa/mapa-core.js');
 const IDS = ['bulario', 'saude', 'laminas', 'mapa'];
+// Pastas das páginas: o item 'laminas' do catálogo abre o Microscópio, e Lâminas e célula é submódulo dele.
+const PASTAS = ['bulario', 'saude', 'laminas', 'microscopio', 'mapa'];
+const PASTA_DO_ITEM = { laminas: 'microscopio' };
 
 // ------------------------------------------------------------ Bulário
 test('bulário: 18 fichas em ordem alfabética, cada uma com classe, parte do corpo, condições e "como funciona"', () => {
@@ -207,7 +210,7 @@ test('mapa: zoom por viewBox fica dentro do mundo, e os dados locais têm fonte,
 
 // ------------------------------------------------------------ páginas, catálogo e cabeçalhos
 test('páginas dos módulos nativos: CSP antes dos scripts, identidade primeiro, tokens e base comuns, sem outro produto', () => {
-  for (const id of IDS) {
+  for (const id of PASTAS) {
     const html = read(`modulos/${id}/index.html`);
     const csp = html.search(/<meta http-equiv="Content-Security-Policy"/);
     assert.ok(csp > 0 && csp < html.search(/<script\b/), `${id}: CSP antes do primeiro script`);
@@ -230,7 +233,7 @@ test('catálogo, artes, contexto da Guia e _headers: 9 módulos, os nativos com 
   assert.equal(C.byId('osce'), null);
   for (const id of IDS) {
     const m = C.byId(id);
-    assert.equal(m.path, `modulos/${id}/index.html`);
+    assert.equal(m.path, `modulos/${PASTA_DO_ITEM[id] || id}/index.html`);
     assert.ok(fs.existsSync(path.join(FRONT, m.path)), `${id}: a página existe`);
     assert.doesNotMatch(m.path, /#/);
   }
@@ -239,6 +242,6 @@ test('catálogo, artes, contexto da Guia e _headers: 9 módulos, os nativos com 
   // A mesma regra de frame-ancestors dos módulos que já existem (a da Clínica), repetida em cada pasta nova.
   const regra = /\/modulos\/clinica\/\*\n(  ! Content-Security-Policy\n  Content-Security-Policy: frame-ancestors [^\n]+)/.exec(headers);
   assert.ok(regra, 'regra da Clínica encontrada');
-  for (const id of IDS) assert.ok(headers.includes(`/modulos/${id}/*\n${regra[1]}\n`), `${id}: frame-ancestors como os outros módulos`);
+  for (const id of PASTAS) assert.ok(headers.includes(`/modulos/${id}/*\n${regra[1]}\n`), `${id}: frame-ancestors como os outros módulos`);
   for (const f of ['home-v3.js', 'learn-v2.js', 'assistant-hints.js']) assert.doesNotMatch(read(f), /\bosce\b|clipboard/, `${f}: sem a entrada antiga`);
 });

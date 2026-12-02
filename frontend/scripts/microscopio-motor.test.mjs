@@ -1,0 +1,106 @@
+/*
+ * Plataforma de Membros LAIFT
+ * © 2026 Daniel Pires Francisco. Todos os direitos reservados.
+ * Licença proprietária: ver LICENSE na raiz do repositório.
+ */
+// Microscópio (docs/planos/MICROSCOPIO-JOGO.md): dados e motor do jogo — campo gerado, XP, níveis, desbloqueios,
+// conquistas, contagem diferencial e missão da semana.
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import { createRequire } from 'node:module';
+
+const require = createRequire(import.meta.url);
+const D = require('../modulos/microscopio/jogo-dados.js');
+const J = require('../modulos/microscopio/jogo-motor.js');
+
+test('dados: cinco leucócitos com tamanho em µm, pistas e fonte; pesos coerentes com a referência', () => {
+  assert.deepEqual(J.LEUCOCITOS, ['neutrofilo', 'linfocito', 'monocito', 'eosinofilo', 'basofilo']);
+  for (const e of D.ENTIDADES) {
+    assert.ok(e.diametro[0] > 0 && e.diametro[1] >= e.diametro[0], e.id);
+    assert.ok(e.pistas.length >= 2 && e.fontes.length >= 1, e.id);
+  }
+  const total = J.LEUCOCITOS.reduce((s, id) => s + J.entidade(id).peso, 0);
+  for (const id of J.LEUCOCITOS) {
+    const pct = (100 * J.entidade(id).peso) / total;
+    const [a, b] = D.REFERENCIA_LEUCOCITARIA.faixas[id];
+    assert.ok(pct >= a && pct <= b, `${id}: ${pct.toFixed(1)}% dentro de ${a}–${b}`);
+  }
+  assert.ok(J.entidade('monocito').diametro[1] > J.entidade('neutrofilo').diametro[1], 'monócito é o maior');
+  assert.ok(J.entidade('plaqueta').diametro[1] < J.entidade('hemacia').diametro[0], 'plaqueta menor que a hemácia');
+});
+
+test('campo: reproduzível pela semente, dentro dos limites e leucócitos sem sobreposição', () => {
+  const a = J.gerarCampo(42, { largura: 150, altura: 110, leucocitos: 6 });
+  const b = J.gerarCampo(42, { largura: 150, altura: 110, leucocitos: 6 });
+  assert.deepEqual(a, b);
+  const leuco = a.celulas.filter((c) => J.entidade(c.tipo).leucocito);
+  assert.equal(leuco.length, 6);
+  assert.ok(a.celulas.filter((c) => c.tipo === 'hemacia').length > 100, 'muitas hemácias de fundo');
+  for (const c of a.celulas) assert.ok(c.x - c.d / 2 > 0 && c.x + c.d / 2 < 150 && c.y - c.d / 2 > 0 && c.y + c.d / 2 < 110, `${c.tipo} ${c.n} dentro do campo`);
+  for (let i = 0; i < leuco.length; i++) for (let j = i + 1; j < leuco.length; j++) {
+    const p = leuco[i]; const q = leuco[j];
+    assert.ok(Math.hypot(p.x - q.x, p.y - q.y) >= (p.d + q.d) / 2, 'leucócitos não se sobrepõem');
+  }
+  const caso = J.gerarCampo(7, { leucocitos: 10, composicao: { eosinofilo: 1 } });
+  assert.ok(caso.celulas.filter((c) => J.entidade(c.tipo).leucocito).every((c) => c.tipo === 'eosinofilo'), 'composição do caso respeitada');
+});
+
+test('progressão: XP por acerto, atlas custa XP, erro zera a sequência; níveis e desbloqueios', () => {
+  const p = J.perfilNovo();
+  assert.equal(J.nivelDe(0), 1);
+  assert.equal(J.desbloqueado(p, 'contador'), true);
+  assert.equal(J.desbloqueado(p, 'atlas'), false);
+  let r = J.registrar(p, 'neutrofilo', true, {});
+  assert.equal(r.xp, 10);
+  assert.deepEqual(r.conquistas, ['primeira']);
+  assert.equal(J.registrar(p, 'neutrofilo', true, { cronometrado: true }).xp, 15);
+  assert.equal(J.registrar(p, 'neutrofilo', true, { dica: true }).xp, 6);
+  assert.equal(p.sequencia, 3);
+  J.registrar(p, 'linfocito', false, {});
+  assert.equal(p.sequencia, 0);
+  assert.equal(p.melhorSequencia, 3);
+  assert.equal(p.xp, 31);
+  for (let i = 0; i < 10; i++) r = J.registrar(p, 'basofilo', true, {});
+  assert.ok(p.conquistas.includes('sequencia10') && p.conquistas.includes('basofilo'));
+  assert.equal(J.nivelDe(p.xp), 2);
+  assert.equal(J.desbloqueado(p, 'atlas'), true);
+  assert.deepEqual(J.progresso(100), { nivel: 2, atual: 0, falta: 150, proximo: 150 });
+  assert.equal(J.progresso(99999).proximo, null);
+  const b = J.bonus(p, 'caso', 50);
+  assert.deepEqual(b.conquistas, ['caso']);
+  assert.deepEqual(J.bonus(p, 'caso', 50).conquistas, [], 'conquista não se repete');
+});
+
+test('contagem diferencial: percentuais, faixa de referência e contagem exata (±3 pp)', () => {
+  const real = { neutrofilo: 60, linfocito: 30, monocito: 6, eosinofilo: 3, basofilo: 1 };
+  const av = J.avaliarDiferencial(real, real);
+  assert.equal(av.total, 100);
+  assert.equal(av.exata, true);
+  assert.ok(av.linhas.every((l) => l.dentroDaFaixa));
+  const errada = J.avaliarDiferencial({ neutrofilo: 50, linfocito: 40, monocito: 6, eosinofilo: 3, basofilo: 1 }, real);
+  assert.equal(errada.exata, false);
+  assert.equal(errada.linhas[0].diferenca, -10);
+  const eos = J.avaliarDiferencial({ neutrofilo: 45, linfocito: 30, monocito: 5, eosinofilo: 19, basofilo: 1 }, real);
+  assert.equal(eos.linhas.find((l) => l.tipo === 'eosinofilo').dentroDaFaixa, false, 'eosinofilia fora da faixa');
+});
+
+test('casos clínicos e missão da semana: a resposta correta é uma das opções e a composição aponta o achado', () => {
+  const achado = { eosinofilia: 'eosinofilo', neutrofilia: 'neutrofilo', linfocitose: 'linfocito' };
+  for (const c of D.CASOS) {
+    assert.ok(c.opcoes.some((o) => o[0] === c.correta), c.id);
+    const tipo = achado[c.correta];
+    const [, max] = D.REFERENCIA_LEUCOCITARIA.faixas[tipo];
+    const total = Object.values(c.composicao).reduce((s, x) => s + x, 0);
+    assert.ok((100 * c.composicao[tipo]) / total > max, `${c.id}: ${tipo} acima da referência`);
+  }
+  const s1 = J.casoDaSemana(new Date('2026-12-01T12:00:00Z'));
+  assert.equal(J.casoDaSemana(new Date('2026-12-03T12:00:00Z')).id, s1.id, 'mesma semana, mesmo caso');
+  assert.notEqual(J.casoDaSemana(new Date('2026-12-08T12:00:00Z')).id, s1.id, 'semana seguinte, outro caso');
+});
+
+test('artefatos: inventário inicial com objetivas, régua, contador e campo claro; níveis de desbloqueio crescentes', () => {
+  const inicio = D.ARTEFATOS.filter((a) => a.nivel === 1).map((a) => a.id);
+  assert.deepEqual(inicio, ['objetivas', 'regua', 'contador', 'campo-claro']);
+  for (const a of D.ARTEFATOS) assert.ok(a.nivel >= 1 && a.nivel <= D.NIVEIS.length, a.id);
+  assert.deepEqual(D.OBJETIVAS.map((o) => o.identifica), [false, true, true]);
+});
