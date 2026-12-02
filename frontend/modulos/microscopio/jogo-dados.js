@@ -42,7 +42,7 @@
     },
     {
       id: 'basofilo', area: 'hematologia', nome: 'Basófilo', leucocito: true, diametro: [10, 14], peso: 1,
-      pistas: ['Grânulos grandes roxo-escuros que cobrem e escondem o núcleo.', 'É o leucócito mais raro: menos de 1 em cada 100.'],
+      pistas: ['Grânulos grandes roxo-escuros que cobrem e escondem o núcleo.', 'É o leucócito mais raro: no máximo cerca de 1 em cada 100.'],
       fontes: [{ obraId: 'hoffbrand', tema: 'Granulócitos: basófilos' }],
     },
     {
@@ -67,7 +67,7 @@
   // segue a do microscópio) e se o aumento já deixa identificar o tipo.
   var OBJETIVAS = [
     { id: 'obj10', nome: '10x', aumentoTotal: '100x', campoVisivel: 160, identifica: false, dica: 'Com 10x você escolhe a área boa do esfregaço, onde as hemácias não se sobrepõem.' },
-    { id: 'obj40', nome: '40x', aumentoTotal: '400x', campoVisivel: 70, identifica: true, dica: 'Com 40x já dá para reconhecer o tipo de leucócito.' },
+    { id: 'obj40', nome: '40x', aumentoTotal: '400x', campoVisivel: 70, identifica: true, dica: 'Com 40x já dá para reconhecer a maioria dos leucócitos; na rotina, a contagem diferencial é feita na 100x com óleo.' },
     { id: 'obj100', nome: '100x (óleo)', aumentoTotal: '1000x', campoVisivel: 32, identifica: true, dica: 'Com 100x e óleo de imersão aparecem os grânulos e a cromatina.' },
   ];
 
@@ -97,13 +97,13 @@
   // Casos clínicos: composição do sangue do caso (pesos por tipo) e a pergunta final. Textos próprios.
   var CASOS = [
     {
-      id: 'parasitose', titulo: 'Coceira e dor abdominal', area: 'hematologia',
-      historia: 'Criança de 8 anos, de área rural, com coceira anal à noite, dor abdominal e emagrecimento. O médico pede um hemograma.',
+      id: 'parasitose', titulo: 'Dor de barriga, palidez e pés descalços', area: 'hematologia',
+      historia: 'Criança de 8 anos, de área rural, que costuma andar descalça, com dor abdominal, cansaço, palidez e emagrecimento. O médico pede um hemograma.',
       composicao: { neutrofilo: 45, linfocito: 30, monocito: 5, eosinofilo: 19, basofilo: 1 },
       pergunta: 'Qual achado do esfregaço chama a atenção?',
       opcoes: [['eosinofilia', 'Aumento de eosinófilos (eosinofilia)'], ['neutrofilia', 'Aumento de neutrófilos (neutrofilia)'], ['linfocitose', 'Aumento de linfócitos (linfocitose)']],
       correta: 'eosinofilia',
-      explicacao: 'Parasitoses por helmintos estimulam a produção de eosinófilos, que combatem larvas e vermes. O próximo passo é o exame parasitológico de fezes.',
+      explicacao: 'Helmintos cujas larvas atravessam os tecidos, como os ancilostomídeos (que entram pela pele dos pés), o Ascaris e o Strongyloides, estimulam a produção de eosinófilos, que combatem larvas e vermes. O próximo passo é o exame parasitológico de fezes.',
       fontes: [{ obraId: 'hoffbrand', tema: 'Eosinofilia: causas' }],
     },
     {

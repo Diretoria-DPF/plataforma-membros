@@ -123,3 +123,24 @@ test('fotos reais (acervo PBC): 24 por tipo, arquivos presentes, nomes neutros, 
     assert.ok(fs.statSync(path.join(pasta, f.arquivo)).size < 40000, `${f.arquivo} leve`);
   }
 });
+
+test('casos clínicos: composição soma 100, a opção certa existe e o achado aparece na composição', () => {
+  const alvo = { eosinofilia: 'eosinofilo', neutrofilia: 'neutrofilo', linfocitose: 'linfocito' };
+  for (const c of D.CASOS) {
+    const soma = J.LEUCOCITOS.reduce((s, id) => s + (c.composicao[id] || 0), 0);
+    assert.equal(soma, 100, c.id);
+    assert.ok(c.opcoes.some((o) => o[0] === c.correta), c.id);
+    const tipo = alvo[c.correta];
+    assert.ok(c.composicao[tipo] > D.REFERENCIA_LEUCOCITARIA.faixas[tipo][1], `${c.id}: ${tipo} acima da faixa`);
+  }
+  // Oxiúros (coceira anal noturna) quase não causam eosinofilia: o caso usa helmintos que passam pelos tecidos.
+  const p = D.CASOS.find((c) => c.id === 'parasitose');
+  assert.doesNotMatch(p.historia, /coceira anal/i);
+});
+
+test('textos da tela: nada de "conferir no exemplar" nem rascunho para o jogador', async () => {
+  const { readFile } = await import('node:fs/promises');
+  const ui = await readFile(new URL('../modulos/microscopio/jogo-ui.js', import.meta.url), 'utf8');
+  const strings = ui.split('\n').filter((l) => !/^\s*(\/\/|\*|\/\*)/.test(l)).join('\n');
+  assert.doesNotMatch(strings, /'[^']*(conferir no exemplar|rascunho)[^']*'/i);
+});

@@ -374,7 +374,7 @@
       var total = r.acertos + r.erros;
       registrarRodada(r.acertos, total, 'Uma célula por vez');
       var b = { xp: 0, conquistas: [], subiuNivel: false };
-      if (estado.cronometrado && r.erros === 0 && total) b = J.bonus(perfil, 'relampago', 30);
+      if (estado.cronometrado && r.erros === 0 && total === 10) b = J.bonus(perfil, 'relampago', 30);
       salvar();
       resultado('Uma célula por vez', r.acertos, total, notificarConquistas(b), 'uma');
     }
@@ -499,11 +499,13 @@
       if (c) tocar(c);
     });
     var largura = 0;
-    raiz.addEventListener('resize', function () {
-      if (!box.isConnected || ocular.clientWidth === largura) return;
+    function aoRedimensionar() {
+      if (!box.isConnected) { raiz.removeEventListener('resize', aoRedimensionar); return; }
+      if (ocular.clientWidth === largura) return;
       largura = ocular.clientWidth;
       desenhar();
-    });
+    }
+    raiz.addEventListener('resize', aoRedimensionar);
     v.redesenhar = desenhar;
     v.elemento = box;
     v.iniciar = function () { desenhar(); atualizarBarra(); };
@@ -745,7 +747,7 @@
     t.appendChild(tb);
     var box = el('div', 'mc-tabela-box');
     box.appendChild(t);
-    box.appendChild(el('p', 'lm-mini', 'Referência do adulto: Zago, Falcão e Pasquini — Tratado de Hematologia (conferir no exemplar).'));
+    box.appendChild(el('p', 'lm-mini', 'Referência do adulto: Zago, Falcão e Pasquini — Tratado de Hematologia.'));
     return box;
   }
 
