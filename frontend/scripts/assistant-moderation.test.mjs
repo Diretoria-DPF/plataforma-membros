@@ -206,7 +206,8 @@ test('relógio: com o painel aberto, a suspensão acaba no horário e o chat vol
   const m = Moderation.createModeration(ctx);
   try {
     m.suspend(Date.now() + 60, 0);
-    await tick(600); // folga larga: em CI carregado o timer de 60 ms chegava a passar de 150 ms
+    // Espera a condição (até 5 s) em vez de um tempo fixo: em CI carregado o timer de 60 ms já passou de 600 ms.
+    for (const fim = Date.now() + 5000; m.isSuspended() && Date.now() < fim;) await tick(20);
     assert.equal(m.isSuspended(), false);
     assert.deepEqual(calls.note, [BACK]);
   } finally {
