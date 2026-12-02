@@ -64,7 +64,10 @@
       "pai": "proeritroblasto", "local": "medula óssea e sangue", "madura": false,
       "resumo": "Hemácia jovem, já sem núcleo, com restos de ribossomos; a contagem mostra quanto a medula está produzindo.",
       "organelas": ["ribossomo", "hemoglobina", "membrana"],
-      "fontes": [{ "obraId": "hoffbrand", "tema": "Eritropoese" }]
+      "fontes": [{ "obraId": "hoffbrand", "tema": "Eritropoese" }],
+      "ausentes": ["nucleo", "nucleolo"],
+      "ausentesNota": "O reticulócito já expulsou o núcleo; ainda guarda ribossomos (RNA residual), que somem em 1 a 2 dias no sangue.",
+      "ausentesFonte": { "obraId": "hoffbrand", "tema": "Eritropoese e reticulócitos" }
     },
     {
       "id": "hemacia", "nome": "Hemácia (eritrócito)", "cl": "CL:0000232", "clRotulo": "erythrocyte",
@@ -72,7 +75,10 @@
       "resumo": "Disco bicôncavo, sem núcleo e sem mitocôndrias, cheio de hemoglobina: leva oxigênio dos pulmões aos tecidos e traz parte do gás carbônico.",
       "organelas": ["hemoglobina", "citoesqueleto", "membrana"],
       "funcoes": ["transporte de oxigênio", "transporte de parte do CO₂", "tamponamento do pH (hemoglobina)"],
-      "fontes": [{ "obraId": "hoffbrand", "tema": "Eritrócitos e hemoglobina" }, { "obraId": "guyton", "tema": "Hemácias, anemia e policitemia" }]
+      "fontes": [{ "obraId": "hoffbrand", "tema": "Eritrócitos e hemoglobina" }, { "obraId": "guyton", "tema": "Hemácias, anemia e policitemia" }],
+      "ausentes": ["nucleo", "nucleolo", "mitocondria", "ribossomo", "rer", "rel", "golgi", "lisossomo", "peroxissomo", "centrossomo", "vesicula"],
+      "ausentesNota": "A hemácia madura perde o núcleo e as organelas na maturação: é uma bolsa de hemoglobina com membrana e citoesqueleto.",
+      "ausentesFonte": { "obraId": "hoffbrand", "tema": "Eritrócitos e hemoglobina" }
     },
     {
       "id": "megacariocito", "nome": "Megacariócito", "cl": "CL:0000556", "clRotulo": "megakaryocyte",
@@ -87,7 +93,10 @@
       "resumo": "Fragmento de citoplasma sem núcleo que tampa a lesão do vaso e inicia a coagulação.",
       "organelas": ["mitocondria", "citoesqueleto", "membrana"],
       "funcoes": ["adesão e agregação no vaso lesado", "liberação de grânulos", "superfície para a coagulação"],
-      "fontes": [{ "obraId": "hoffbrand", "tema": "Plaquetas, coagulação e hemostasia" }, { "obraId": "guyton", "tema": "Hemostasia e coagulação" }]
+      "fontes": [{ "obraId": "hoffbrand", "tema": "Plaquetas, coagulação e hemostasia" }, { "obraId": "guyton", "tema": "Hemostasia e coagulação" }],
+      "ausentes": ["nucleo", "nucleolo"],
+      "ausentesNota": "A plaqueta é um fragmento do citoplasma do megacariócito: não tem núcleo, mas tem mitocôndrias, grânulos e citoesqueleto.",
+      "ausentesFonte": { "obraId": "hoffbrand", "tema": "Plaquetas e megacariócitos" }
     },
     {
       "id": "mieloblasto", "nome": "Mieloblasto", "cl": "CL:0000835", "clRotulo": "myeloblast",

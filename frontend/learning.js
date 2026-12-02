@@ -284,16 +284,17 @@
   var FRAME_TIMEOUT_MS = 12000;
   var frameStates = {};
 
-  /** Pasta do módulo (ex.: /modulos/quiz/): o iframe carregou "o módulo" se a página dele está nessa pasta. */
-  function moduleDir(mod) {
-    try { return new URL(mod.path, window.location.href).pathname.replace(/[^/]*$/, ''); } catch (e) { return ''; }
+  /** Pasta de um caminho (ex.: /modulos/quiz/): o iframe carregou "o módulo" se a página está em modulos/. */
+  function dirOf(path) {
+    try { return new URL(path, window.location.href).pathname.replace(/[^/]*$/, ''); } catch (e) { return ''; }
   }
 
   function frameShowsModule(frame, mod) {
     try {
       var loc = frame.contentWindow && frame.contentWindow.location;
       if (!loc || loc.protocol === 'chrome-error:') return false;
-      return loc.pathname.indexOf(moduleDir(mod)) === 0;
+      // Página do módulo ou de um submódulo (Microscópio > Lâminas): qualquer página de modulos/.
+      return loc.pathname.indexOf(dirOf('modulos/')) === 0;
     } catch (e) { return false; } // página de erro do navegador (outra origem) ou sem acesso
   }
 

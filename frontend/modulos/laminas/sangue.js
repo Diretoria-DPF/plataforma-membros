@@ -25,7 +25,8 @@
     function json(u) { return root.fetch(u, { credentials: 'same-origin' }).then(function (r) { if (!r.ok) throw new Error(u); return r.json(); }); }
     // As fotos são opcionais: se o arquivo faltar, a aba segue sem elas.
     var fotos = json(BASE + 'celulas/sangue-fotos.json').catch(function () { return { fotos: [] }; });
-    carga = Promise.all([json(BASE + 'celulas/sangue.json'), json(BASE + 'fontes.json'), fotos]).then(function (x) {
+    var reais = root.LaiftLaminasFotos ? root.LaiftLaminasFotos.carregar() : Promise.resolve();
+    carga = Promise.all([json(BASE + 'celulas/sangue.json'), json(BASE + 'fontes.json'), fotos, reais]).then(function (x) {
       var obras = {};
       x[1].obras.forEach(function (o) { obras[o.id] = o; });
       var porId = {};
@@ -88,6 +89,59 @@
     return a;
   }
 
+  // Organelas que o desenho da célula (celula-desenho.js) tem e que aparecem na lista de destaque do sangue.
+  var DESENHADAS = { nucleo: 1, mitocondria: 1, ribossomo: 1, rer: 1, golgi: 1, lisossomo: 1, citoesqueleto: 1, membrana: 1 };
+
+  /**
+   * "A célula por dentro" (plano C2): o desenho da célula do módulo com as organelas em destaque daquele tipo celular
+   * realçadas, as comuns mais apagadas e as ausentes (ex.: núcleo da hemácia madura) fora do desenho. Cada organela
+   * visível é um botão que mostra o perfil (estrutura e função, do Lâminas).
+   */
+  function porDentro(c) {
+    var L = root.LaiftLaminas;
+    var CD = root.LaiftCelulaDesenho;
+    if (!L || !CD) return null;
+    var aus = c.ausentes || [];
+    var dest = c.organelas.filter(function (id) { return DESENHADAS[id]; });
+    var nomes = { __geral: 'Esquema de ' + c.nome + ' por dentro; cada organela visível é um botão' };
+    L.ORGANELAS.forEach(function (o) { nomes[o.id] = o.nome; });
+    var d = CD.desenharCelula({ nomes: nomes });
+    var box = el('div', 'sg-por-dentro');
+    box.appendChild(el('h4', '', 'A célula por dentro'));
+    var perfil = el('div', 'sg-org-perfil');
+    perfil.setAttribute('aria-live', 'polite');
+    function mostrar(id) {
+      var o = L.organela(id);
+      if (!o) return;
+      Object.keys(d.grupos).forEach(function (k) { d.grupos[k].setAttribute('aria-pressed', String(k === id)); d.grupos[k].classList.toggle('la-selecionada', k === id); });
+      M.substituir(perfil, [el('h5', '', o.nome), el('p', 'lm-mini', dest.indexOf(id) >= 0 ? 'Em destaque nesta célula.' : 'Comum a toda célula.'), el('p', '', o.funcao)]);
+    }
+    Object.keys(d.grupos).forEach(function (id) {
+      var g = d.grupos[id];
+      if (aus.indexOf(id) >= 0) {
+        g.classList.add('la-oculta');
+        g.setAttribute('aria-hidden', 'true');
+        g.removeAttribute('tabindex');
+        return;
+      }
+      var emDest = dest.indexOf(id) >= 0;
+      g.classList.add(emDest ? 'sg-org-destaque' : 'sg-org-comum');
+      if (emDest) g.setAttribute('aria-label', nomes[id] + ', em destaque nesta célula');
+      g.addEventListener('click', function () { mostrar(id); });
+      g.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); mostrar(id); } });
+    });
+    var fig = el('figure', 'sg-por-dentro-fig');
+    fig.appendChild(d.raiz);
+    var leg = el('figcaption', 'lm-mini');
+    leg.textContent = 'Esquema fora de escala. Em cor forte, as organelas que marcam esta célula; mais claras, as comuns a toda célula.' +
+      (aus.length ? ' ' + c.ausentesNota : '') + ' Toque numa organela para ver a função.';
+    fig.appendChild(leg);
+    box.appendChild(fig);
+    perfil.appendChild(el('p', 'lm-mini', 'Toque numa organela do desenho.'));
+    box.appendChild(perfil);
+    return box;
+  }
+
   /**
    * Foto real com legenda e o crédito que o HPA pede (proteinatlas.org/about/licence): "image credit: Human Protein
    * Atlas", link direto para a imagem na versão do atlas, licença CC BY 4.0 com link e as alterações feitas.
@@ -124,7 +178,17 @@
     art.appendChild(el('span', 'lm-etiqueta', (c.madura ? 'Madura' : 'Em formação') + ' · ' + c.local));
     art.appendChild(el('p', 'sg-resumo', c.resumo));
     var foto = dados.fotoDe[c.id];
-    if (foto) art.appendChild(figura(foto));
+    var esfregaco = root.LaiftLaminasFotos ? root.LaiftLaminasFotos.foto('sangue-' + c.id) : null;
+    if (esfregaco) {
+      // Foto real do esfregaço (como no microscópio) em destaque; a imuno-histoquímica do HPA fica como complemento.
+      art.appendChild(root.LaiftLaminasFotos.figura(esfregaco, { alt: 'Foto de ' + c.nome + ' num esfregaço de sangue corado' }));
+      if (foto) {
+        var mais = el('details', 'sg-pesquisa');
+        mais.appendChild(el('summary', '', 'Na pesquisa: a proteína marcada (imuno-histoquímica)'));
+        mais.appendChild(figura(foto));
+        art.appendChild(mais);
+      }
+    } else if (foto) art.appendChild(figura(foto));
 
     var cadeia = linhagem(c);
     if (cadeia.length > 1) {
@@ -161,6 +225,8 @@
       uo.appendChild(li);
     });
     art.appendChild(uo);
+    var pd = porDentro(c);
+    if (pd) art.appendChild(pd);
 
     var ref = el('div', 'sg-referencias');
     ref.appendChild(el('h4', '', 'Referências'));
@@ -169,6 +235,10 @@
       var o = dados.obras[f.obraId];
       ur.appendChild(el('li', '', (o ? o.autores + ' — ' + o.titulo + (o.edicao ? ', ' + o.edicao : '') : f.obraId) + '. Tema: ' + f.tema + '.'));
     });
+    if (c.ausentesFonte) {
+      var oa = dados.obras[c.ausentesFonte.obraId];
+      ur.appendChild(el('li', '', (oa ? oa.autores + ' — ' + oa.titulo : c.ausentesFonte.obraId) + '. Tema: ' + c.ausentesFonte.tema + ' (organelas ausentes).'));
+    }
     ref.appendChild(ur);
     var termo = el('p', 'lm-mini');
     termo.appendChild(doc.createTextNode('Termo na Cell Ontology: '));
@@ -182,7 +252,7 @@
 
     var cred = el('footer', 'sg-creditos');
     cred.appendChild(el('h4', '', 'Créditos'));
-    cred.appendChild(el('p', 'lm-mini', 'Tipos celulares: Cell Ontology (CC BY 4.0). Organelas: Gene Ontology (CC BY 4.0). Termos consultados pela EBI (OLS).' + (foto ? ' Foto: Human Protein Atlas (CC BY 4.0), crédito na legenda; Uhlén M. et al., Science 2015, DOI 10.1126/science.1260419.' : '') + ' Textos e organização: LAIFT.'));
+    cred.appendChild(el('p', 'lm-mini', 'Tipos celulares: Cell Ontology (CC BY 4.0). Organelas: Gene Ontology (CC BY 4.0). Termos consultados pela EBI (OLS).' + (esfregaco ? ' Foto do esfregaço: Wikimedia Commons, autor e licença na legenda.' : '') + (foto ? ' Foto de imuno-histoquímica: Human Protein Atlas (CC BY 4.0), crédito na legenda; Uhlén M. et al., Science 2015, DOI 10.1126/science.1260419.' : '') + ' Textos e organização: LAIFT.'));
     if (root.LaiftReviewSeal) {
       cred.appendChild(M.botao('Reportar erro', 'lm-btn-sec lm-reportar', function () {
         root.LaiftReviewSeal.report({ kind: 'célula', module: 'laminas-sangue', id: c.id, topic: c.nome, excerpt: c.resumo });

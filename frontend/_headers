@@ -89,7 +89,11 @@ https://:version.:name.:subdomain.workers.dev/*
   ! Content-Security-Policy
   Content-Security-Policy: frame-ancestors 'self' https://dpflabs.com https://www.dpflabs.com
 
-# Lâminas e célula (módulo nativo; roda só no navegador)
+# Microscópio e o submódulo Lâminas e célula (módulos nativos; rodam só no navegador)
+/modulos/microscopio/*
+  ! Content-Security-Policy
+  Content-Security-Policy: frame-ancestors 'self' https://dpflabs.com https://www.dpflabs.com
+
 /modulos/laminas/*
   ! Content-Security-Policy
   Content-Security-Policy: frame-ancestors 'self' https://dpflabs.com https://www.dpflabs.com

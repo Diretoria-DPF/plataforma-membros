@@ -19,7 +19,11 @@
   if (!L || !M || !LD || !CD) return;
   var el = M.el;
   var app = doc.getElementById('lm-app');
-  var ROTULO_VISAO = { macro: 'Macro (órgão)', micro: 'Micro (campo todo)', zoom: 'Zoom (detalhe)' };
+  var ROTULO_VISAO = { foto: 'Foto real', macro: 'Macro (órgão)', micro: 'Esquema (campo todo)', zoom: 'Esquema (detalhe)' };
+  var F = root.LaiftLaminasFotos; // fotos reais de microscopia (opcional)
+  function fotoDe(l) { return F ? F.foto(l.id) : null; }
+  function visoesDe(l) { return (fotoDe(l) ? ['foto'] : []).concat(L.VISOES); }
+  function visaoAtual(l) { var v = estado.visao || (fotoDe(l) ? 'foto' : 'micro'); return visoesDe(l).indexOf(v) >= 0 ? v : 'micro'; }
 
   var estado = { aba: 'quiz', rodada: null, indice: 0, respostas: [], visao: 'micro', respondida: null, escolha: '', celulaSel: null, camadas: L.CAMADAS.slice() };
 
@@ -27,7 +31,7 @@
     estado.rodada = L.montarRodada(Date.now().toString(36), 6);
     estado.indice = 0;
     estado.respostas = [];
-    estado.visao = 'micro';
+    estado.visao = null;
     estado.respondida = null;
     estado.escolha = '';
     estado.chave = novaChave();
@@ -85,21 +89,28 @@
 
     var palco = el('div', 'la-palco');
     var quadro = el('figure', 'la-quadro');
-    var alt = estado.visao === 'macro' ? 'Silhueta desenhada do órgão de onde vem a lâmina, com a região marcada' : 'Lâmina histológica desenhada em esquema, vista ao microscópio';
-    quadro.appendChild(LD.desenharLamina(l, estado.visao, alt));
-    quadro.appendChild(el('figcaption', 'lm-mini', resp ? l.nome + ' · ' + l.orgao + ' · ' + l.coloracao + ', ' + l.aumento : l.coloracao + ' · ' + ROTULO_VISAO[estado.visao]));
+    var visao = visaoAtual(l);
+    if (visao === 'foto') {
+      // Foto real: antes da resposta o crédito não traz o link da página (o endereço entregaria o nome do tecido).
+      quadro = F.figura(fotoDe(l), { semPagina: !resp, legenda: !!resp, alt: 'Foto real de uma lâmina histológica vista ao microscópio' });
+      quadro.classList.add('la-quadro');
+    } else {
+      var alt = visao === 'macro' ? 'Silhueta desenhada do órgão de onde vem a lâmina, com a região marcada' : 'Lâmina histológica desenhada em esquema, vista ao microscópio';
+      quadro.appendChild(LD.desenharLamina(l, visao, alt));
+      quadro.appendChild(el('figcaption', 'lm-mini', resp ? l.nome + ' · ' + l.orgao + ' · ' + l.coloracao + ', ' + l.aumento : l.coloracao + ' · ' + ROTULO_VISAO[visao]));
+    }
     var visoes = el('div', 'lm-grupo-botoes la-visoes');
     visoes.setAttribute('role', 'group');
     visoes.setAttribute('aria-label', 'Nível de visão');
-    L.VISOES.forEach(function (v) {
+    visoesDe(l).forEach(function (v) {
       var b = M.botao(ROTULO_VISAO[v], 'lm-btn-sec', function () { estado.visao = v; atualizar('visoes'); });
-      b.setAttribute('aria-pressed', String(v === estado.visao));
+      b.setAttribute('aria-pressed', String(v === visao));
       visoes.appendChild(b);
     });
     var esquerda = el('div', 'la-coluna');
     esquerda.appendChild(quadro);
     esquerda.appendChild(visoes);
-    esquerda.appendChild(el('p', 'lm-mini', 'Dica: o nível Macro mostra de qual órgão vem a lâmina; o Zoom aproxima o detalhe.'));
+    esquerda.appendChild(el('p', 'lm-mini', fotoDe(l) ? 'Dica: a Foto real é a lâmina como no microscópio; o Esquema simplifica e destaca as estruturas; o Macro mostra de qual órgão ela vem.' : 'Dica: o nível Macro mostra de qual órgão vem a lâmina; o Zoom aproxima o detalhe.'));
 
     var direita = el('div', 'la-coluna');
     var campos = el('fieldset', 'la-opcoes');
@@ -149,7 +160,7 @@
         estado.respostas.push({ questao: q, escolha: estado.escolha });
         atualizar('saida');
       } else {
-        estado.indice += 1; estado.respondida = null; estado.escolha = ''; estado.visao = 'micro';
+        estado.indice += 1; estado.respondida = null; estado.escolha = ''; estado.visao = null;
         atualizar('titulo');
       }
     });
@@ -262,8 +273,11 @@
       b.dataset.aba = a[0];
       abas.appendChild(b);
     });
+    var voltar = el('a', 'lm-btn-sec la-voltar-micro', '← Microscópio');
+    voltar.href = '../microscopio/index.html';
     M.substituir(app, [
-      M.cabecalho('Lâminas e célula', 'Treine a leitura de lâminas de tecidos e explore uma célula com suas organelas. Todos os desenhos são esquemas feitos para este ambiente.', 'Conteúdo educativo — esquemas desenhados, sem imagens de terceiros'),
+      voltar,
+      M.cabecalho('Lâminas e célula', 'Treine a leitura de lâminas de tecidos com fotos reais de microscopia e esquemas, e explore uma célula com suas organelas.', 'Conteúdo educativo — fotos com crédito e licença aberta; esquemas desenhados aqui'),
       abas,
       estado.aba === 'quiz' ? quiz() : (estado.aba === 'sangue' && root.LaiftLaminasSangue ? root.LaiftLaminasSangue.render() : celula()),
     ]);
@@ -273,6 +287,6 @@
     else if (foco === 'titulo') { n = app.querySelector('#la-q-titulo'); if (n && n.scrollIntoView) n.scrollIntoView({ block: 'start' }); }
   }
 
-  atualizar();
+  if (F) F.carregar().then(function () { atualizar(); }); else atualizar();
   doc.title = 'Lâminas e célula · LAIFT';
 })(typeof window !== 'undefined' ? window : globalThis);

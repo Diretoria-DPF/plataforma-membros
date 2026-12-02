@@ -36,6 +36,12 @@
           credito: 'Na legenda de cada foto: "Crédito da imagem: Human Protein Atlas", anticorpo, link direto para a imagem na versão 26 do atlas e licença. Citação: Uhlén M. et al. Tissue-based map of the human proteome. Science, 2015. DOI 10.1126/science.1260419.',
         },
         {
+          nome: 'Acervo PBC de células do sangue (Acevedo et al., Hospital Clínic de Barcelona)', site: 'https://data.mendeley.com/datasets/snkd93bnjr/1',
+          licenca: 'CC BY 4.0', licencaUrl: CC_BY_4, conferidaEm: 'página do conjunto no Mendeley Data e artigo em Data in Brief (02/12/2026)',
+          uso: 'Fotos reais de células do sangue (analisador digital CellaVision DM96, coloração May Grünwald-Giemsa) no módulo Microscópio. 144 fotos selecionadas e convertidas para WebP pela LAIFT, sem outras mudanças.',
+          credito: 'Na legenda da foto: equipamento, coloração, autores, link do acervo e licença. Citação: Acevedo A. et al. A dataset of microscopic peripheral blood cell images for development of automatic recognition systems. Data in Brief, 2020. DOI 10.1016/j.dib.2020.105474.',
+        },
+        {
           nome: 'Z-Anatomy (Lluís Vinent)', site: 'https://github.com/Z-Anatomy/Models-of-human-anatomy',
           licenca: 'CC BY-SA 4.0', licencaUrl: CC_BY_SA_4, conferidaEm: 'declaração do projeto, registrada em models/LICENSES/ATTRIBUTION.md',
           uso: 'Modelos 3D dos sistemas do corpo no Atlas 3D. As versões adaptadas (mais leves) seguem a mesma licença.',

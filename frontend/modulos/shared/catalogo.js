@@ -30,8 +30,8 @@
       desc: 'Biblioteca de 18 fichas educativas, com busca e filtros por classe, parte do corpo e condição.', tags: ['Fichas', 'Filtros'] },
     { id: 'saude', stat: 'saude', icon: '🏥', name: 'Saúde', path: 'modulos/saude/index.html', subBase: 'Guias e atalhos oficiais', context: 'learn',
       desc: 'Atalhos oficiais (Meu SUS Digital, ANS, 136, 192, 188), guias da consulta e do exame e lembretes só no aparelho.', tags: ['Guias', 'Lembretes'] },
-    { id: 'laminas', stat: 'laminas', icon: '🔍', name: 'Lâminas e célula', path: 'modulos/laminas/index.html', subBase: 'Histologia e organelas', context: 'lab',
-      desc: 'Quiz de leitura de 8 lâminas desenhadas (macro, micro e zoom) e célula interativa com 13 organelas.', tags: ['Quiz de lâminas', 'Célula'] },
+    { id: 'laminas', stat: 'laminas', icon: '🔬', name: 'Microscópio', path: 'modulos/microscopio/index.html', subBase: 'Identificar células com a Guia', context: 'lab',
+      desc: 'Jogo de identificar células com a Guia (objetivas, régua, contador, casos clínicos) e Lâminas e célula.', tags: ['Jogo', 'Hematologia', 'Lâminas'] },
     { id: 'mapa', stat: 'mapa', icon: '🌍', name: 'Mapa de saúde', path: 'modulos/mapa/index.html', subBase: 'Dados abertos OMS e Banco Mundial', context: 'learn',
       desc: 'Mapa-múndi com expectativa de vida, gasto em saúde, malária, tuberculose, chuva e CO2, com a fonte de cada número.', tags: ['OMS', 'Banco Mundial'] },
   ];
