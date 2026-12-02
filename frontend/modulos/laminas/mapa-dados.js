@@ -7,7 +7,7 @@
 // organelas que se destacam em cada célula. Dados puros e textos próprios; a histologia confere com Junqueira
 // (Histologia Básica, id "junqueira" em anatomia-3d/data/atlas/fontes.json). Cada nó pode ligar ao que já existe:
 // `lamina` (id do quiz de lâminas, com foto real), `sangue` (id da árvore das células do sangue), `organelas` (ids da
-// célula interativa) e `micro` (área do Microscópio).
+// célula interativa), `micro` (área do Microscópio) e `atlas` (sid do Atlas 3D, aberto por #sid=).
 (function (root) {
   'use strict';
 
@@ -28,18 +28,18 @@
     'sis-tegumentar': { nivel: 'sistema', nome: 'Sistema tegumentar', texto: 'A pele protege contra atrito, perda de água e microrganismos, e ajuda a regular a temperatura.', filhos: ['org-pele'] },
 
     // ------------------------------------------------------------ órgãos
-    'org-medula': { nivel: 'orgao', nome: 'Medula óssea', texto: 'Tecido mole dentro dos ossos onde nascem todas as células do sangue, a partir de uma célula-tronco.', filhos: ['tec-hematopoetico'] },
+    'org-medula': { nivel: 'orgao', atlas: { sid: 'za:femur-r', rotulo: 'Fêmur (a medula óssea fica dentro dos ossos)' }, nome: 'Medula óssea', texto: 'Tecido mole dentro dos ossos onde nascem todas as células do sangue, a partir de uma célula-tronco.', filhos: ['tec-hematopoetico'] },
     'org-sangue': { nivel: 'orgao', nome: 'Sangue circulante', texto: 'Tecido líquido: plasma com hemácias, leucócitos e plaquetas. No laboratório, é visto no esfregaço corado.', filhos: ['tec-sangue'] },
-    'org-coracao': { nivel: 'orgao', nome: 'Coração', texto: 'Bomba muscular de quatro câmaras; a parede é quase toda de músculo cardíaco (miocárdio).', filhos: ['tec-cardiaco'] },
+    'org-coracao': { nivel: 'orgao', atlas: { sid: 'za:left-ventricle', rotulo: 'Ventrículo esquerdo' }, nome: 'Coração', texto: 'Bomba muscular de quatro câmaras; a parede é quase toda de músculo cardíaco (miocárdio).', filhos: ['tec-cardiaco'] },
     'org-vasos': { nivel: 'orgao', nome: 'Vasos sanguíneos', texto: 'Artérias, veias e capilares. Por dentro, revestidos por endotélio; na parede das artérias, músculo liso.', filhos: ['tec-endotelio', 'tec-liso-vaso'] },
-    'org-pulmao': { nivel: 'orgao', nome: 'Pulmão', texto: 'Milhões de alvéolos de parede fina, cercados de capilares, onde acontece a troca de gases.', filhos: ['tec-alveolo'] },
-    'org-intestino': { nivel: 'orgao', nome: 'Intestino delgado', texto: 'Tubo longo onde a maior parte dos nutrientes é absorvida, pela mucosa cheia de vilosidades.', filhos: ['tec-colunar', 'tec-liso-intestino'] },
-    'org-figado': { nivel: 'orgao', nome: 'Fígado', texto: 'Maior glândula do corpo: produz bile, guarda glicogênio, fabrica proteínas do sangue e metaboliza fármacos.', filhos: ['tec-hepatico'] },
-    'org-rim': { nivel: 'orgao', nome: 'Rim', texto: 'Formado por cerca de um milhão de néfrons: o glomérulo filtra o sangue e os túbulos ajustam o que vira urina. Os cilindros do sedimento urinário são moldes desses túbulos.', filhos: ['tec-nefron'] },
-    'org-bexiga': { nivel: 'orgao', nome: 'Bexiga urinária', texto: 'Bolsa que guarda a urina; a parede de músculo liso contrai para esvaziá-la.', filhos: ['tec-liso-bexiga'] },
-    'org-medula-espinhal': { nivel: 'orgao', nome: 'Medula espinhal', texto: 'Cordão de tecido nervoso dentro da coluna, que leva e traz sinais entre o encéfalo e o corpo.', filhos: ['tec-nervoso'] },
-    'org-musculo': { nivel: 'orgao', nome: 'Músculo esquelético', texto: 'Músculos como o bíceps, presos aos ossos por tendões, de contração voluntária e rápida.', filhos: ['tec-esqueletico'] },
-    'org-pele': { nivel: 'orgao', nome: 'Pele', texto: 'Epiderme por fora, derme por baixo. A epiderme se renova o tempo todo e descama na superfície.', filhos: ['tec-epiderme'] },
+    'org-pulmao': { nivel: 'orgao', atlas: { sid: 'za:superior-lobe-of-right-lung', rotulo: 'Lobo superior do pulmão direito' }, nome: 'Pulmão', texto: 'Milhões de alvéolos de parede fina, cercados de capilares, onde acontece a troca de gases.', filhos: ['tec-alveolo'] },
+    'org-intestino': { nivel: 'orgao', atlas: { sid: 'za:duodenum', rotulo: 'Duodeno (início do intestino delgado)' }, nome: 'Intestino delgado', texto: 'Tubo longo onde a maior parte dos nutrientes é absorvida, pela mucosa cheia de vilosidades.', filhos: ['tec-colunar', 'tec-liso-intestino'] },
+    'org-figado': { nivel: 'orgao', atlas: { sid: 'za:liver', rotulo: 'Fígado' }, nome: 'Fígado', texto: 'Maior glândula do corpo: produz bile, guarda glicogênio, fabrica proteínas do sangue e metaboliza fármacos.', filhos: ['tec-hepatico'] },
+    'org-rim': { nivel: 'orgao', atlas: { sid: 'za:kidney-r', rotulo: 'Rim direito' }, nome: 'Rim', texto: 'Formado por cerca de um milhão de néfrons: o glomérulo filtra o sangue e os túbulos ajustam o que vira urina. Os cilindros do sedimento urinário são moldes desses túbulos.', filhos: ['tec-nefron'] },
+    'org-bexiga': { nivel: 'orgao', atlas: { sid: 'za:urinary-bladder', rotulo: 'Bexiga urinária' }, nome: 'Bexiga urinária', texto: 'Bolsa que guarda a urina; a parede de músculo liso contrai para esvaziá-la.', filhos: ['tec-liso-bexiga'] },
+    'org-medula-espinhal': { nivel: 'orgao', atlas: { sid: 'za:white-matter-of-spinal-cord', rotulo: 'Medula espinal' }, nome: 'Medula espinhal', texto: 'Cordão de tecido nervoso dentro da coluna, que leva e traz sinais entre o encéfalo e o corpo.', filhos: ['tec-nervoso'] },
+    'org-musculo': { nivel: 'orgao', atlas: { sid: 'za:short-head-of-biceps-brachii-r', rotulo: 'Bíceps braquial' }, nome: 'Músculo esquelético', texto: 'Músculos como o bíceps, presos aos ossos por tendões, de contração voluntária e rápida.', filhos: ['tec-esqueletico'] },
+    'org-pele': { nivel: 'orgao', atlas: { sid: 'za:vh-f-skin', rotulo: 'Pele' }, nome: 'Pele', texto: 'Epiderme por fora, derme por baixo. A epiderme se renova o tempo todo e descama na superfície.', filhos: ['tec-epiderme'] },
 
     // ------------------------------------------------------------ tecidos
     'tec-hematopoetico': { nivel: 'tecido', nome: 'Tecido hematopoético', texto: 'Células em todas as fases de maturação, entre gordura e uma rede de sustentação, perto de vasos largos.', filhos: ['cel-tronco'] },

@@ -59,6 +59,11 @@
     }
     var acoes = el('div', 'lm-grupo-botoes mp-acoes');
     if (n.sangue && nav.abrirSangue) acoes.appendChild(M.botao('Ver a ficha em Células do sangue', 'lm-btn-sec', function () { nav.abrirSangue(n.sangue); }));
+    if (n.atlas) {
+      var at = el('a', 'lm-btn-sec mp-atlas', 'Ver no Atlas 3D: ' + n.atlas.rotulo);
+      at.href = '../anatomia-3d/index.html#sid=' + encodeURIComponent(n.atlas.sid);
+      acoes.appendChild(at);
+    }
     if (n.micro) {
       var a = el('a', 'lm-btn-sec', 'Treinar no Microscópio');
       a.href = '../microscopio/index.html#area=' + n.micro;
