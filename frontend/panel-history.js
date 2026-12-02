@@ -167,9 +167,11 @@
   function onOverlayPop(event) {
     if (overlaySwallow > 0) { overlaySwallow -= 1; event.stopImmediatePropagation(); return; }
     if (!overlayPushed) return;
+    var list = openOverlays();
+    // Diálogo já fechado, sincronização pendente: é navegação.
+    if (!list.length) { overlayPushed = false; return; }
     event.stopImmediatePropagation();
     overlayPushed = false; // o Voltar consumiu a entrada do diálogo
-    var list = openOverlays();
     var inside = list.filter(function (el) { return document.activeElement && el.contains(document.activeElement); });
     var top = inside.length ? inside[inside.length - 1] : list[list.length - 1];
     if (top) closeOverlay(top);
