@@ -8,7 +8,7 @@
  * Fotos reais de microscopia (esfregaço de sangue e cortes histológicos) do Wikimedia Commons para o módulo Lâminas.
  * Para cada item da lista (arquivo JSON passado na linha de comando), lê na API do Commons a licença, o autor e o
  * endereço da imagem; RECUSA o que não for licença aberta (CC0, domínio público, CC BY, CC BY-SA); baixa a imagem
- * em até 1200 px, aplica o recorte opcional, grava em WebP e escreve os metadados de crédito ao lado.
+ * em até 1600 px, aplica o recorte opcional, grava em WebP e escreve os metadados de crédito ao lado.
  *
  *   NODE_USE_ENV_PROXY=1 node tools/atlas-content/baixar-fotos-commons.mjs <lista.json> <pasta-destino> <saida.json>
  *
@@ -22,7 +22,7 @@ import path from 'node:path';
 import { execFileSync } from 'node:child_process';
 
 const API = 'https://commons.wikimedia.org/w/api.php';
-const UA = { 'User-Agent': 'laift-edu/1.0 (plataforma educativa; contato pela página do projeto)' };
+const UA = { 'User-Agent': 'LAIFT-plataforma-educativa/1.0 (https://laift.com.br/licencas)' };
 const ACEITAS = /^(CC0|Public domain|CC BY(-SA)? [0-9.]+)$/i;
 const espera = (ms) => new Promise((ok) => setTimeout(ok, ms));
 const semTags = (t) => String(t || '').replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim();
@@ -30,15 +30,17 @@ const semTags = (t) => String(t || '').replace(/<[^>]+>/g, '').replace(/\s+/g, '
 async function api(params) {
   const u = `${API}?format=json&${new URLSearchParams(params)}`;
   for (let i = 0; i < 6; i++) {
-    const r = await fetch(u, { headers: UA });
-    const txt = await r.text();
-    try { return JSON.parse(txt); } catch { await espera((i + 1) * 20000); }
+    try {
+      const r = await fetch(u, { headers: UA });
+      return JSON.parse(await r.text());
+    } catch { await espera((i + 1) * 30000); } // limite de ritmo (texto em vez de JSON) ou conexão recusada
+
   }
   throw new Error('Commons indisponível (limite de requisições)');
 }
 
 async function info(arquivo) {
-  const j = await api({ action: 'query', titles: arquivo, prop: 'imageinfo', iiprop: 'url|size|extmetadata', iiurlwidth: '1200',
+  const j = await api({ action: 'query', titles: arquivo, prop: 'imageinfo', iiprop: 'url|size|extmetadata', iiurlwidth: '1600',
     iiextmetadatafilter: 'LicenseShortName|LicenseUrl|Artist|Credit|AttributionRequired|ImageDescription' });
   const p = Object.values(j.query.pages)[0];
   if (!p.imageinfo) throw new Error(`${arquivo}: não encontrado`);
@@ -65,9 +67,13 @@ for (const it of itens) {
   try {
     const i = await info(it.arquivo);
     if (!ACEITAS.test(i.licenca)) { console.log(`✘ ${it.id}: licença "${i.licenca}" fora das aceitas`); continue; }
-    await espera(8000);
-    const r = await fetch(i.url, { headers: UA });
-    if (!r.ok) { console.log(`✘ ${it.id}: imagem HTTP ${r.status}`); continue; }
+    await espera(30000);
+    let r = null;
+    for (let t = 0; t < 5 && !(r && r.ok); t++) {
+      try { r = await fetch(i.url, { headers: UA }); } catch { r = null; }
+      if (!(r && r.ok)) await espera((t + 1) * 30000);
+    }
+    if (!(r && r.ok)) { console.log(`✘ ${it.id}: imagem HTTP ${r ? r.status : 'sem resposta'}`); continue; }
     const bruto = path.join(tmp, it.id);
     fs.writeFileSync(bruto, Buffer.from(await r.arrayBuffer()));
     const destino = path.join(pasta, `${it.id}.webp`);
@@ -77,7 +83,7 @@ for (const it of itens) {
       const [x, y, rw, rh] = it.recorte;
       args.push('-crop', `${Math.round(rw * w)}x${Math.round(rh * h)}+${Math.round(x * w)}+${Math.round(y * h)}`, '+repage');
     }
-    args.push('-strip', '-resize', '1000x1000>', '-quality', '72', destino);
+    args.push('-strip', '-resize', '1600x1600>', '-quality', '74', destino);
     execFileSync('convert', args);
     const alteracoes = (it.recorte ? 'recortada, ' : '') + 'reduzida e convertida para WebP pela LAIFT';
     fotos.push({ ...it, arquivoLocal: path.basename(destino), autor: i.autor, licenca: i.licenca,
@@ -85,7 +91,7 @@ for (const it of itens) {
       pagina: i.pagina, fonte: 'Wikimedia Commons', alteracoes });
     console.log(`✔ ${it.id}: ${i.licenca} · ${i.autor.slice(0, 40)} · ${(fs.statSync(destino).size / 1024).toFixed(0)} KB`);
     if (i.descricao) console.log(`  descrição no Commons (conferir coloração e aumento): ${i.descricao}`);
-    await espera(8000);
+    await espera(30000);
   } catch (e) {
     console.log(`✘ ${it.id}: ${e.message}`);
   }
