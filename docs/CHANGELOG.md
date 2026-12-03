@@ -4,6 +4,13 @@ Mudanças relevantes da plataforma, da mais recente para a mais antiga. As datas
 
 ## [Não publicado]
 
+### Adicionado (03/12/2026: fotos reais na microbiologia)
+- **Mais 9 fotos reais no Microscópio:**
+  - **Microbiologia:** estafilococos, estreptococos, gonococo intracelular, E. coli, BAAR no Ziehl-Neelsen, Candida com pseudo-hifas e efeito citopático (arredondamento).
+  - **Urinálise:** cristais de cistina e de fosfato triplo.
+  - Escolhidas entre 14 candidatas. Ficaram de fora a de Bacillus (Gram variável), a de coronavírus (pouco clara), a de Cryptococcus (sem tinta da China) e a de cisto de Giardia (pequena demais).
+  - Agora são 19 fotos nas três áreas.
+
 ### Adicionado (03/12/2026: fotos reais nas áreas novas e Mapa ligado ao Atlas 3D)
 - **Fotos reais na fase de desafio do Microscópio:** 10 fotos de licença aberta conferida no Commons.
   - **Parasitologia:** ovos de Ascaris, ancilostomídeo, Enterobius e Schistosoma mansoni, e Plasmodium falciparum em anel.
