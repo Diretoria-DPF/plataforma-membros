@@ -40,6 +40,13 @@ https://:name.:subdomain.workers.dev/*
 https://:version.:name.:subdomain.workers.dev/*
   X-Robots-Tag: noindex, nofollow
 
+# Tela de falha (servida pelo service worker; nunca é conteúdo para buscadores).
+/erro
+  X-Robots-Tag: noindex
+
+/erro.html
+  X-Robots-Tag: noindex
+
 /*
   Strict-Transport-Security: max-age=2592000
   Cross-Origin-Opener-Policy: same-origin-allow-popups
