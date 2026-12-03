@@ -3,6 +3,33 @@
 Arquivo-mestre para retomar o trabalho em **qualquer chat novo**, sem depender de memória de conversa. Atualize a seção 2 e a fila
 (seção 4) ao fim de cada sessão.
 
+## ★ Última sessão: 03/12/2026 (fechada no limite semanal; continua em outro chat)
+
+**Para retomar:** leia esta seção, depois `docs/CHANGELOG.md` ("[Não publicado]", 03/12) e `docs/AUDITORIA_2026-12-01.md`.
+`main` em `f31a7ce` (#281); **nenhuma PR aberta**; deploys verdes.
+
+**Feito nesta sessão (tudo mesclado e no ar):**
+- **Telas de erro com a identidade da LAIFT** (#278, #279, #280): 404 e tela de falha (servidor fora, 5xx, sem internet)
+  sem caixas, com o **emblema animado da naja** (cálice que se forma, folhas caindo, naja escura com anéis dourados subindo
+  pela haste e pingando o veneno na taça, moléculas ao fundo, aura dourada) e o selo nítido (`laift-marca-200.webp`).
+  O service worker serve a tela de falha sem rede (PRECACHE `'erro'`, URL limpa; 5xx nunca vai para o cache).
+- **SRI do `.wasm` do RDKit** (`studio-loader.js`, `LAIFT_RDKIT_OPCOES`): `.wasm` adulterado é recusado; e2e `rdkit` no CI.
+- **Páginas de erro do Cloudflare** geradas no build (`/cf-erro-500`, `/cf-erro-1000`, autossuficientes) e o workflow
+  `cloudflare-paginas-erro.yml` (só sob demanda, #281).
+- Monitor OPS-01 e onboarding no CI (#277).
+
+**Pendente / próximos passos:**
+1. **Usar o emblema animado nas telas de carregamento da plataforma** (pedido do dono em 03/12): splash/abertura do app,
+   carregamento de módulos pesados (Atlas, Laboratório/Estúdio) e espera da Guia. Reaproveitar o SVG de `frontend/erro.html`
+   (`.emb`) e o CSS de `frontend/erro.css` (seção "Emblema animado"); respeitar `prefers-reduced-motion` e o orçamento do shell
+   (`perf-budget.test.mjs`). O dono quer **melhorar o emblema futuramente** (mais detalhe); a naja ficou **sem capuz** por decisão dele.
+2. **Cloudflare 5xx/1xxx personalizadas exigem plano Pro** (a API respondeu 1219 no plano Free). Se a zona mudar de plano:
+   Actions → "Cloudflare - páginas de erro da LAIFT" → Run workflow. Um token com a permissão de Páginas personalizadas está
+   salvo no ambiente da nuvem (host `api.cloudflare.com`); revogar se não for usar.
+3. Tarefa sugerida (não feita): tela de falha também no SW do blog e um `GET /erro` no teste de fumaça do deploy.
+4. Teste e2e `reacoes` (375 px) falhou uma vez no CI e passou na nova execução e 3/3 localmente: observar; se repetir, investigar
+   o clique no cartão da síntese do AAS em celular.
+
 ## 0. Como retomar (copie e cole no chat novo)
 > Leia `docs/CONTINUIDADE.md` e continue pela fila da seção 4, na ordem. Opus 5.5 orquestra (escreve contrato e fichas, revisa) e
 > Haiku 5.5 executam; você dispara, integra, roda as suítes e comita. Não abra PR visual sem eu aprovar as capturas.
