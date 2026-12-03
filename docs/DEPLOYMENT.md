@@ -361,12 +361,37 @@ O site é um PWA: `frontend/manifest.webmanifest`, ícones em `frontend/icons/`
 - **Instalar:** Android/Chrome → menu → *Instalar app*. iPhone/Safari →
   *Compartilhar* → *Adicionar à Tela de Início*.
 - **O que o service worker faz:** só o shell estático do próprio site, com
-  *rede primeiro e cache de reserva*; abre a tela inicial mesmo offline. Nunca
-  intercepta a API (outra origem), `POST`, `Range`, o próprio `sw.js` nem o
-  Atlas 3D (que tem service worker próprio). Nada autenticado fica em cache.
+  *rede primeiro e cache de reserva*. Nunca intercepta a API (outra origem),
+  `POST`, `Range`, o próprio `sw.js` nem o Atlas 3D (que tem service worker
+  próprio). Nada autenticado fica em cache.
+- **Quando a página cai (tela de falha, `frontend/erro.html`):**
+  - Ordem, numa navegação sem rede, ou com 5xx do site:
+    1. a cópia da própria página, se estiver no cache;
+    2. para o Início (`/`, mesmo com `?query`), a casca do app, que funciona offline;
+    3. a tela de falha da LAIFT;
+    4. a casca do app.
+  - O 5xx **nunca** é gravado no cache. A troca acontece só na entrega.
+  - Um 503 de manutenção proposital passa como veio se trouxer o cabeçalho
+    `X-LAIFT-Manutencao`.
+  - A tela de falha muda o texto quando o aparelho está sem internet e
+    recarrega sozinha quando a conexão volta.
+  - Um 404 tem página própria (`404.html`) e passa direto.
+  - Quem nunca abriu o site (ainda sem service worker) vê a página de erro do
+    Cloudflare. Para cobrir esse caso, configure as páginas de erro
+    personalizadas no painel do Cloudflare.
+- **Cuidado com `.html` no PRECACHE:** o Cloudflare responde `/x.html` com 307
+  para `/x` (`html_handling` padrão). Uma resposta redirecionada entregue a uma
+  navegação vira erro de rede. Por isso:
+  - no PRECACHE, página entra pela URL limpa (`'erro'`, não `'erro.html'`);
+  - a instalação grava com `fetch` + `cache.put` sem o sinal de redirect
+    (`semRedirecao`).
+
+  O teste `scripts/erro-pagina.test.mjs` recusa `.html` no PRECACHE. O e2e
+  `paginas-erro` roda o `sw.js` de verdade com o 307 imitado.
 - **Atualizações:** quem está online recebe a versão nova no carregamento
   seguinte. Para descartar os caches antigos de todo mundo, suba a versão em
-  `frontend/sw.js` (`CACHE_NAME = CACHE_PREFIX + 'v2'`); na ativação os
+  `frontend/sw.js` (`CACHE_NAME = CACHE_PREFIX + 'vN'`) **e** em
+  `frontend/index.html` (`data-app-version="vN"`). Na ativação, os
   `laift-shell-*` antigos são apagados.
 - **Desligar em emergência:** publique um `frontend/sw.js` que se desregistra
   e apaga os caches. Os navegadores conferem o `sw.js` a cada navegação

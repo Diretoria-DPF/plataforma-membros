@@ -59,7 +59,9 @@ test('orçamento: o JavaScript do carregamento inicial cabe em 706 KB', () => {
 test('orçamento: o precache do service worker cabe em 968 KB (shell e tela de falha)', () => {
   const m = /var PRECACHE = \[([\s\S]*?)\n  \];/.exec(read('sw.js'));
   const items = [...m[1].matchAll(/'([^']+)'/g)].map((x) => x[1]).filter((x) => x !== './');
-  const total = items.reduce((sum, f) => sum + fs.statSync(path.join(frontend, f)).size, 0);
+  // URL limpa (ex.: 'erro'): o arquivo é erro.html.
+  const arquivo = (f) => (fs.existsSync(path.join(frontend, f)) ? f : f + '.html');
+  const total = items.reduce((sum, f) => sum + fs.statSync(path.join(frontend, arquivo(f))).size, 0);
   assert.ok(total <= BUDGET.precacheRawBytes, `precache com ${(total / 1024).toFixed(1)} KB; teto ${BUDGET.precacheRawBytes / 1024} KB`);
 });
 

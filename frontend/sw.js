@@ -17,7 +17,7 @@
   'use strict';
 
   var CACHE_PREFIX = 'laift-shell-';
-  var CACHE_NAME = CACHE_PREFIX + 'v61';
+  var CACHE_NAME = CACHE_PREFIX + 'v62';
   // SÓ o shell essencial entra no cache na instalação (MOB-07): o que o index.html carrega de
   // imediato, para a tela inicial abrir offline já na primeira visita. Os pacotes sob demanda
   // (admin e Guia, ver lazy-bundles.js) e os módulos pesados NÃO são pré-cacheados: entram no
@@ -34,11 +34,14 @@
     'voltar-app.css', 'entrada.js', 'resend-confirmation.js', 'app-menu.js', 'app-menu.css', 'panel-history.js', 'app-update.js', 'library-cite.js',
     'library-detail.js', 'library.js', 'library.css', 'selection.js', 'selection.css', 'selection-admin.css', 'privacy.js', 'privacy.css',
     'agents-tutor.js', 'agents-tutor.css', 'memory-core.js', 'memory.js', 'memory.css', 'session-view.js', 'modulos/cracha/laift-marca-80.png', 'orgchart-edit.js',
-    'roles-ui.js', 'roles.css', 'erro.html', 'erro.css', 'erro.js',
+    'roles-ui.js', 'roles.css', 'erro', 'erro.css', 'erro.js',
   ];
   // Tela de falha da LAIFT (erro.html): servida no lugar de uma navegação quando o servidor responde 5xx ou a rede cai
-  // e não há cópia da página no cache. Fica no PRECACHE para abrir sem rede.
-  var PAGINA_ERRO = 'erro.html';
+  // e não há cópia da página no cache. Fica no PRECACHE para abrir sem rede. Pela URL LIMPA (/erro): no Cloudflare,
+  // /erro.html responde 307 para /erro, e uma resposta redirecionada entregue a uma navegação vira erro de rede.
+  var PAGINA_ERRO = 'erro';
+  // 503 de manutenção de propósito: com este cabeçalho, a resposta passa como veio (não vira a tela de falha).
+  var CABECALHO_MANUTENCAO = 'X-LAIFT-Manutencao';
   var ATLAS_PATH = '/modulos/anatomia-3d/';
   // Tempo máximo esperando a rede quando já há resposta em cache (F-017): passado esse prazo,
   // serve o cache e deixa a rede terminar em segundo plano, atualizando o cache.
@@ -87,20 +90,47 @@
     return { response: response, done: done };
   }
 
-  // Navegação com resposta 5xx (servidor fora, Worker com erro): troca pela tela de falha da LAIFT, se ela estiver no
-  // cache. Qualquer outra resposta (inclusive 404, que já tem a própria página) passa como veio.
-  function trocarFalhaDeServidor(request, response, lerPaginaErro) {
-    if (!request || request.mode !== 'navigate' || !response || response.status < 500) return Promise.resolve(response);
-    return Promise.resolve().then(lerPaginaErro).then(function (pagina) { return pagina || response; }, function () { return response; });
+  // Resposta que veio de um redirecionamento não pode ser entregue a uma navegação (redirect: manual vira erro de
+  // rede): guarda-se e entrega-se uma cópia limpa, sem o sinal de redirect (mesmo cuidado do blog-sw.js).
+  function semRedirecao(response) {
+    if (!response || !response.redirected) return response;
+    return new Response(response.body, { status: response.status, statusText: response.statusText, headers: response.headers });
   }
 
-  // Sem rede: a cópia da própria página; numa navegação, a tela de falha; sem ela, a casca do Início; senão, erro.
-  function respostaSemRede(request, ler) {
-    return ler(request).then(function (hit) {
-      if (hit) return hit;
-      if (request.mode !== 'navigate') return null;
-      return ler(PAGINA_ERRO).then(function (pagina) { return pagina || ler('./'); });
+  function ehRaiz(request) {
+    try { var p = new URL(request.url).pathname; return p === '/' || p === '/index.html'; } catch (e) { return false; }
+  }
+
+  // O que entregar numa navegação que falhou (sem rede ou 5xx): a cópia da própria página; para o Início (mesmo com
+  // ?query), a casca do app, que funciona offline; senão, a tela de falha; sem ela, a casca. ler(alvo) lê do cache.
+  function paginaDeFalha(request, ler) {
+    function tentar(lista) {
+      if (!lista.length) return Promise.resolve(null);
+      return Promise.resolve().then(function () { return ler(lista[0]); }).then(function (r) { return r || tentar(lista.slice(1)); }, function () { return tentar(lista.slice(1)); });
+    }
+    if (request.mode !== 'navigate') return tentar([request]);
+    return tentar(ehRaiz(request) ? [request, './', PAGINA_ERRO] : [request, PAGINA_ERRO, './']);
+  }
+
+  // Navegação com 5xx (servidor fora, Worker com erro): troca pelo que paginaDeFalha achar. Roda DEPOIS da decisão de
+  // gravar no cache (o 5xx não é gravado), para a tela de falha nunca ocupar o lugar da página. 404 passa (tem página
+  // própria), e o 503 de manutenção marcado com X-LAIFT-Manutencao também.
+  function trocarFalhaDeServidor(request, response, ler) {
+    if (!request || request.mode !== 'navigate' || !response || response.status < 500) return Promise.resolve(response);
+    if (response.headers && response.headers.get && response.headers.get(CABECALHO_MANUTENCAO)) return Promise.resolve(response);
+    return paginaDeFalha(request, ler).then(function (pagina) { return pagina || response; }, function () { return response; });
+  }
+
+  // Composição do fetch: rede primeiro (grava só 200 da própria origem); se a rede cair, paginaDeFalha; se vier 5xx
+  // numa navegação, troca na entrega. deps: os de networkFirstWithTimeout + ler(alvo).
+  function atender(request, deps) {
+    var result = networkFirstWithTimeout({
+      fetchNetwork: deps.fetchNetwork,
+      readCache: function () { return deps.ler(request); },
+      fallback: function () { return paginaDeFalha(request, deps.ler).then(function (r) { return r || Response.error(); }); },
+      store: deps.store, timeoutMs: deps.timeoutMs, setTimer: deps.setTimer, clearTimer: deps.clearTimer,
     });
+    return { response: result.response.then(function (r) { return trocarFalhaDeServidor(request, r, deps.ler); }), done: result.done };
   }
 
   function isStaleCache(name) {
@@ -112,7 +142,8 @@
       CACHE_PREFIX: CACHE_PREFIX, CACHE_NAME: CACHE_NAME, shouldHandle: shouldHandle,
       shouldStore: shouldStore, isStaleCache: isStaleCache,
       networkFirstWithTimeout: networkFirstWithTimeout, NETWORK_TIMEOUT_MS: NETWORK_TIMEOUT_MS,
-      PRECACHE: PRECACHE, PAGINA_ERRO: PAGINA_ERRO, trocarFalhaDeServidor: trocarFalhaDeServidor, respostaSemRede: respostaSemRede,
+      PRECACHE: PRECACHE, PAGINA_ERRO: PAGINA_ERRO, CABECALHO_MANUTENCAO: CABECALHO_MANUTENCAO, semRedirecao: semRedirecao,
+      paginaDeFalha: paginaDeFalha, trocarFalhaDeServidor: trocarFalhaDeServidor, atender: atender,
     };
     return;
   }
@@ -121,7 +152,10 @@
     event.waitUntil(
       root.caches.open(CACHE_NAME).then(function (cache) {
         // Um item que falhe não pode abortar a instalação inteira.
-        return Promise.all(PRECACHE.map(function (url) { return cache.add(url).catch(function () { return null; }); }));
+        // fetch + put sem o sinal de redirect (cache.add guardaria o 307 do Cloudflare como resposta redirecionada).
+        return Promise.all(PRECACHE.map(function (url) {
+          return root.fetch(url).then(function (r) { return shouldStore(r) ? cache.put(url, semRedirecao(r)) : null; }).catch(function () { return null; });
+        }));
       }).then(function () { return root.skipWaiting(); })
     );
   });
@@ -137,16 +171,9 @@
   root.addEventListener('fetch', function (event) {
     var request = event.request;
     if (!shouldHandle(request, root.location.origin)) return;
-    var result = networkFirstWithTimeout({
-      fetchNetwork: function () {
-        return root.fetch(request).then(function (r) {
-          return trocarFalhaDeServidor(request, r, function () { return root.caches.match(PAGINA_ERRO); });
-        });
-      },
-      readCache: function () { return root.caches.match(request); },
-      fallback: function () {
-        return respostaSemRede(request, function (alvo) { return root.caches.match(alvo); }).then(function (r) { return r || Response.error(); });
-      },
+    var result = atender(request, {
+      fetchNetwork: function () { return root.fetch(request); },
+      ler: function (alvo) { return root.caches.match(alvo).then(semRedirecao); },
       store: function (copy) { return root.caches.open(CACHE_NAME).then(function (cache) { return cache.put(request, copy); }); },
       timeoutMs: NETWORK_TIMEOUT_MS,
       setTimer: function (fn, ms) { return root.setTimeout(fn, ms); },
