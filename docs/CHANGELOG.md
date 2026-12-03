@@ -4,6 +4,12 @@ Mudanças relevantes da plataforma, da mais recente para a mais antiga. As datas
 
 ## [Não publicado]
 
+### Adicionado (03/12/2026: catálogo do Laboratório, etapa E0)
+- **Teste da IA na Action** (`catalogo-lab-ia-teste.yml` e `tools/lab/catalogo/ia-teste.mjs`), primeira etapa do catálogo ampliado de substâncias (`docs/PLANO_CATALOGO_LAB.md`).
+  - Confere que o GitHub Actions lê o pool `GROQ_API_KEYS` e recebe uma resposta em JSON, e registra os limites que o Groq informa (1.000 req/dia e 8.000 tokens/min por modelo).
+  - Testa também a reserva Workers AI, sem reprovar. Hoje ela responde 401: falta um token com a permissão de Workers AI (segredo opcional `CLOUDFLARE_AI_TOKEN`).
+  - Nenhum valor de segredo vai para o log; o teste mostra só o número de chaves e os 4 últimos caracteres da chave usada.
+
 ### Adicionado (03/12/2026: identidade das telas de erro, Cloudflare e SRI do RDKit)
 - **Emblema animado da LAIFT nas telas de erro (404 e falha), com a naja coroada.**
   - O desenho tem o cálice de Hígia dourado, a naja enrolada na haste, a coroa de louros com bagas, moléculas em traço dourado ao fundo (paracetamol, uma xantina, um modelo de bolas e varetas, um indol e um anel aromático), o anel duplo com contas e o selo da LAIFT na base.

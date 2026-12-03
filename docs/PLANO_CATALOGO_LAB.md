@@ -76,7 +76,7 @@ service worker guarda em cache só os pacotes abertos (rede primeiro). O índice
 ## 5. Etapas
 | # | Etapa | Entrega | Aceite |
 |---|---|---|---|
-| E0 | Segredos e limites | `GROQ_API_KEY` (e, opcional, um token da Cloudflare com Workers AI) nos segredos do GitHub; conferir os limites do Groq | Action de teste lê a chave e devolve 1 resposta |
+| E0 ✅ | Segredos e limites | `GROQ_API_KEY` (e, opcional, um token da Cloudflare com Workers AI) nos segredos do GitHub; conferir os limites do Groq | Action de teste lê a chave e devolve 1 resposta |
 | E1 | Sementes | CSVs: RENAME, núcleo da EML da OMS, DCB, FDA IID, reagentes/solventes (~600), toxicologia (~400); de-duplicação por InChIKey | ≥ 5.000 nomes únicos resolvíveis; relatório dos não resolvidos |
 | E2 | Coleta e mapeamento | `tools/lab/catalogo/*.mjs` (resolver, coletar, mapear) com cache retomável, limite de 5 req/s e bloqueio CBRN | 5.000+ fichas com InChIKey; ≥ 90 % com 3D do PubChem; cada valor com fonte |
 | E3 | Textos por IA | Prompt só com os fatos coletados, JSON com esquema, temperatura baixa; marca `ia:true` e `status:em_revisao` | 100 % das fichas com texto; nenhum número no texto que não esteja nos dados |
@@ -88,6 +88,15 @@ service worker guarda em cache só os pacotes abertos (rede primeiro). O índice
 **Ordem e esforço:** E0–E2 numa sessão; E3–E4 numa sessão (a IA roda na Action, em segundo plano); E5 depende da Diretoria; E6
 em uma ou duas sessões. Como o lote é **um só**, a revisão (E5) é a etapa mais longa: a planilha deve vir agrupada por família e
 ordenada por importância (RENAME primeiro), para a Diretoria revisar por partes, mesmo sendo uma entrega só.
+
+## 5.1 Andamento
+- **E0 concluída em 03/12/2026 (PR #284).** O workflow `catalogo-lab-ia-teste.yml` (sob demanda e quando o teste muda numa PR)
+  lê o segredo `GROQ_API_KEYS` (o mesmo pool da Worker, **7 chaves**) e recebeu 1 resposta em JSON do `openai/gpt-oss-20b` (381 ms).
+  - Limites informados pelo Groq por organização e modelo: **1.000 req/dia e 8.000 tokens/min** (e 200 mil tokens/dia, ver
+    `docs/AI_KEYS.md`). Um texto de ficha gasta ~700–900 tokens, então 5.000 textos (~4 milhões de tokens) precisam de vários dias
+    num só modelo. A E3 roda em lotes diários, retomáveis, alternando modelos e respeitando o teto de cada chave.
+  - **Reserva Workers AI:** o `CLOUDFLARE_API_TOKEN` atual responde 401 (não tem a permissão "Workers AI"). Opcional: o dono cria um
+    token só com "Conta → Workers AI → Ler/Editar" e o salva como segredo `CLOUDFLARE_AI_TOKEN`; o teste já o usa se existir.
 
 ## 6. Riscos e cuidados
 - **Limite do Groq** (5.000 textos ≈ 2–3 milhões de tokens): o pipeline guarda cada texto pronto e retoma de onde parou; o Workers AI é a reserva.
