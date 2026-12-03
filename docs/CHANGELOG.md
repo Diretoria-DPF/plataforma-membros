@@ -8,8 +8,8 @@ Mudanças relevantes da plataforma, da mais recente para a mais antiga. As datas
 - **Emblema animado da LAIFT nas telas de erro (404 e falha).**
   - O desenho tem o cálice de Hígia dourado com o líquido roxo, a serpente enrolada na haste, a coroa de louros com bagas, o anel duplo com contas e o selo da LAIFT encaixado na base.
   - **Animação:**
-    - entrada: o anel e os louros se desenham, o cálice se enche e a serpente sobe;
-    - depois, em ciclo: a língua da serpente, uma gota que cai na taça, ondas e bolhas no líquido e um brilho no aro.
+    - entrada (~6 s): o anel e os louros se desenham; o cálice se forma (o pé cresce, a taça se desenha e acende); folhas caem em volta; a serpente sobe enrolada na haste, com a cabeça seguindo o corpo; ao chegar ao topo, pinga o próprio veneno na taça vazia, que enche;
+    - depois, em ciclo: folhas caindo devagar, a respiração e a língua da serpente, uma gota de veneno de tempos em tempos (com onda na superfície), bolhas e um brilho no aro.
   - Funciona nos temas claro e escuro. Com movimento reduzido, o emblema aparece parado e completo.
   - Leiaute novo, sem caixas: tipografia serifada, botão principal arredondado e links com ícones.
 - **Páginas de erro personalizadas do Cloudflare.**
@@ -18,7 +18,7 @@ Mudanças relevantes da plataforma, da mais recente para a mais antiga. As datas
 - **SRI do `.wasm` do RDKit.** O Estúdio busca o `.wasm` com `integrity` (sha384) antes de instanciar, e um `.wasm` adulterado é recusado.
   - Com isso fica fechada a última lacuna de integridade dos arquivos de terceiros.
   - O e2e `rdkit` entrou no CI.
-- Teto do precache: 984 KB (+16 KB, o emblema da tela de falha).
+- Teto do precache: 988 KB (+20 KB, o emblema animado da tela de falha).
 
 ### Corrigido (03/12/2026: tela de falha, revisão por 3 revisores)
 - **A tela de falha não aparecia em produção.**

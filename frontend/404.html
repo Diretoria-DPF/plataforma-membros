@@ -26,6 +26,7 @@
     <linearGradient id="emb-go" gradientUnits="userSpaceOnUse" x1="66" y1="0" x2="134" y2="0"><stop class="emb-s-oes" offset="0"/><stop class="emb-s-ocl" offset=".32"/><stop class="emb-s-ouro" offset=".62"/><stop class="emb-s-oes" offset="1"/></linearGradient>
     <linearGradient id="emb-gl" x1="0" y1="0" x2="0" y2="1"><stop class="emb-s-l1" offset="0"/><stop class="emb-s-l2" offset=".55"/></linearGradient>
     <clipPath id="emb-ct"><path d="M69 52C69 75 82 87.6 100 88.4C118 87.6 131 75 131 52Z"/></clipPath>
+    <clipPath id="emb-cd"><circle cx="100" cy="100" r="86"/></clipPath>
     <g id="emb-f"><path class="emb-fl" d="M0 0C3.5-3.9 10-4.2 14 0C10 4.2 3.5 3.9 0 0Z"/><path class="emb-fh" d="M0 0C3.5-3.9 10-4.2 14 0Z"/><path class="emb-fn" d="M1.2 0H11.5"/></g>
     <path id="emb-br" d="M0-3.2L.6-.6 3.2 0 .6.6 0 3.2-.6.6-3.2 0-.6-.6Z"/>
     <path id="emb-corpo" pathLength="1" d="M74 131C80 132.5 88 131.5 88 128C88 126.5 112 125 112 120.5C112 116 88 114.5 88 113C88 111.5 112 110 112 105.5C112 101 88 99.5 88 98C88 96.5 112 95 112 90.5C112 86 134 88 140 70C144 57 142 42 131 37.5C122 34 113.5 37 113 43"/>
@@ -67,37 +68,49 @@
   </g>
   <use href="#emb-ramo" transform="matrix(-1 0 0 1 200 0)"/>
   <path class="emb-topo" d="M100 16.4l2.2 3-2.2 3-2.2-3zM90.5 19.4h4.5M105 19.4h4.5"/>
+  <g class="emb-queda" clip-path="url(#emb-cd)">
+    <g transform="translate(46 0)"><g class="emb-q"><g class="emb-qb"><use href="#emb-f" class="emb-fa" transform="rotate(35) scale(.98) translate(-7 0)"/></g></g></g>
+    <g transform="translate(150 0)"><g class="emb-q"><g class="emb-qb"><use href="#emb-f" class="emb-fo" transform="rotate(-140) scale(.975) translate(-7 0)"/></g></g></g>
+    <g transform="translate(72 0)"><g class="emb-q"><g class="emb-qb"><use href="#emb-f" class="emb-fb" transform="rotate(-25) scale(.97) translate(-7 0)"/></g></g></g>
+    <g transform="translate(128 0)"><g class="emb-q"><g class="emb-qb"><use href="#emb-f" class="emb-fa" transform="rotate(160) scale(.985) translate(-7 0)"/></g></g></g>
+    <g transform="translate(36 0)"><g class="emb-q"><g class="emb-qb"><use href="#emb-f" class="emb-fo" transform="rotate(70) scale(.965) translate(-7 0)"/></g></g></g>
+    <g transform="translate(164 0)"><g class="emb-q"><g class="emb-qb"><use href="#emb-f" class="emb-fb" transform="rotate(-80) scale(.97) translate(-7 0)"/></g></g></g>
+    <g transform="translate(90 0)"><g class="emb-q"><g class="emb-qb"><use href="#emb-f" class="emb-fo" transform="rotate(20) scale(.96) translate(-7 0)"/></g></g></g>
+    <g transform="translate(112 0)"><g class="emb-q"><g class="emb-qb"><use href="#emb-f" class="emb-fa" transform="rotate(-160) scale(.97) translate(-7 0)"/></g></g></g>
+  </g>
   <g transform="translate(0 -5)">
    <g class="emb-calice">
     <path class="emb-vidro" d="M68 52C68 76 82 89 100 89.5C118 89 132 76 132 52Z"/>
+    <path class="emb-gota" d="M113 53.6q1.7 3.1 0 4.8q-1.7-1.7 0-4.8Z"/>
     <g clip-path="url(#emb-ct)">
       <g class="emb-liq">
         <path class="emb-onda2" d="M40 63q7.5 2.6 15 0t15 0 15 0 15 0 15 0 15 0 15 0 15 0V96H40Z"/>
         <path class="emb-onda" d="M40 62.4q7.5-2.6 15 0t15 0 15 0 15 0 15 0 15 0 15 0 15 0V96H40Z"/>
         <circle class="emb-bolha" cx="92" cy="82" r=".9"/><circle class="emb-bolha emb-bolha2" cx="106" cy="84" r=".7"/>
+        <path class="emb-ond" d="M106.5 62.8a6.5 1.6 0 1 0 13 0a6.5 1.6 0 1 0-13 0M110 62.8a3 .8 0 1 0 6 0a3 .8 0 1 0-6 0"/>
       </g>
-      <path class="emb-ond" d="M106.5 62.8a6.5 1.6 0 1 0 13 0a6.5 1.6 0 1 0-13 0M110 62.8a3 .8 0 1 0 6 0a3 .8 0 1 0-6 0"/>
     </g>
-    <path class="emb-gota" d="M113 53.6q1.7 3.1 0 4.8q-1.7-1.7 0-4.8Z"/>
     <path class="emb-faixa" d="M69.6 60.5Q100 71 130.4 60.5"/>
-    <path class="emb-taca" d="M68 52C68 76 82 89 100 89.5C118 89 132 76 132 52"/>
-    <path class="emb-ouro" d="M81.5 79.5q4.6 3.2 9.2 1.2 4.6 3.2 9.3 0 4.7 3.2 9.3 0 4.6 2 9.2-1.2Q113.5 89.4 100 90.2 86.5 89.4 81.5 79.5Z"/>
+    <path class="emb-taca" pathLength="1" d="M68 52C68 76 82 89 100 89.5C118 89 132 76 132 52"/>
+    <path class="emb-ouro emb-banda" d="M81.5 79.5q4.6 3.2 9.2 1.2 4.6 3.2 9.3 0 4.7 3.2 9.3 0 4.6 2 9.2-1.2Q113.5 89.4 100 90.2 86.5 89.4 81.5 79.5Z"/>
     <path class="emb-reflexo" d="M73.6 58.5C74.4 70 79.5 78.5 87 83.4"/>
-    <ellipse class="emb-borda" cx="100" cy="52" rx="32" ry="3.4"/>
-    <path class="emb-ouro" d="M97.2 92H102.8V122C103 126 112 128.6 123.6 131.4Q126.4 132.6 123.4 134H76.6Q73.6 132.6 76.4 131.4C88 128.6 97 126 97.2 122Z"/>
-    <ellipse class="emb-ouro" cx="100" cy="90.6" rx="7.6" ry="2.2"/>
-    <ellipse class="emb-ouro" cx="100" cy="94.4" rx="4.2" ry="1.8"/>
-    <path class="emb-pontos" d="M80 132.4H120"/>
+    <ellipse class="emb-borda" cx="100" cy="52" rx="32" ry="3.4" pathLength="1"/>
+    <g class="emb-pe">
+     <path class="emb-ouro" d="M97.2 92H102.8V122C103 126 112 128.6 123.6 131.4Q126.4 132.6 123.4 134H76.6Q73.6 132.6 76.4 131.4C88 128.6 97 126 97.2 122Z"/>
+     <ellipse class="emb-ouro" cx="100" cy="90.6" rx="7.6" ry="2.2"/>
+     <ellipse class="emb-ouro" cx="100" cy="94.4" rx="4.2" ry="1.8"/>
+     <path class="emb-pontos" d="M80 132.4H120"/>
+    </g>
    </g>
    <g class="emb-cobra">
     <path class="emb-cauda" d="M74.6 128.6Q69 128.4 65.5 128.8Q69 132.2 73.4 133.4Z"/>
     <use href="#emb-corpo" class="emb-c1"/><use href="#emb-corpo" class="emb-c2"/><use href="#emb-corpo" class="emb-c3"/>
-    <path class="emb-ouro" d="M97.2 112.2h5.6v6.8h-5.6zM97.2 97.2h5.6v6.8h-5.6z"/>
-    <g class="emb-cab"><g transform="translate(113 44.6) scale(1.22)">
+    <path class="emb-ouro emb-aneis" d="M97.2 112.2h5.6v6.8h-5.6zM97.2 97.2h5.6v6.8h-5.6z"/>
+    <g class="emb-cab" transform="translate(113 43)"><g class="emb-cab-r"><g transform="translate(0 1.6) scale(1.22)">
       <path class="emb-lingua" d="M0 6.6V9.6M0 9.6l-1.2 1.6M0 9.6l1.2 1.6"/>
       <path class="emb-cab-f" d="M-2.6-2.6C-1.5-3.3 1.5-3.3 2.6-2.6C4.1-1.4 4.1 2 2.8 4.4C2.2 5.8 1.2 6.9 0 6.9S-2.2 5.8-2.8 4.4C-4.1 2-4.1-1.4-2.6-2.6Z"/>
       <circle class="emb-olho" cx="-1.9" cy="1" r=".8"/><circle class="emb-olho" cx="1.9" cy="1" r=".8"/>
-    </g></g>
+    </g></g></g>
    </g>
   </g>
   <circle class="emb-medalha" cx="100" cy="166" r="29.2"/>

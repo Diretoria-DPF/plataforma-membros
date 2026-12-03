@@ -100,7 +100,7 @@ module.exports = async function paginasErro() {
           check(await nav, `${tag} erro.html: "Tentar novamente" recarrega a página`);
           await pg.waitForSelector('.err-cartao');
         }
-        if (process.env.CAPTURAS) await pg.waitForTimeout(6500); // a animação de entrada do emblema termina
+        if (process.env.CAPTURAS) await pg.waitForTimeout(10500); // a entrada do emblema termina (taça cheia de veneno)
         if (process.env.CAPTURAS) await pg.screenshot({ path: path.join(process.env.CAPTURAS, `erro-${arquivo.replace('.html', '')}-${viewport.width}-${tema}.png`) });
         check(erros.length === 0, `${tag} ${arquivo}: sem erro de script (${erros.join('; ')})`);
         await pg.close();
