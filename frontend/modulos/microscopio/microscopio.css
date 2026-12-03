@@ -92,3 +92,5 @@
 .mc-area { min-height: 44px; }
 .mc-area[aria-pressed="true"] { border-color: var(--module-accent); background: color-mix(in srgb, var(--module-accent) 14%, var(--laift-surface)); font-weight: 700; }
 .mc-area-modos h2 { margin-top: 0; }
+/* Fotos das áreas M2 a M4: a foto inteira na ocular (a estrutura pode estar fora do centro). */
+.mc-foto.mc-foto-inteira { object-fit: contain; background: #101214; }

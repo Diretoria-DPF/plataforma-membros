@@ -47,7 +47,7 @@
   /** Crédito da foto de área; antes da resposta sem o link da página (o nome do arquivo entregaria a resposta). */
   function creditoFotoArea(alvo, f, e, comPagina) {
     M.limpar(alvo);
-    alvo.appendChild(doc.createTextNode('Foto real (' + e.tecnica + '): ' + f.autor + ' · '));
+    alvo.appendChild(doc.createTextNode('Foto real (' + (f.tecnica || e.tecnica) + '): ' + f.autor + ' · '));
     if (comPagina && f.pagina) {
       var p = el('a', '', 'página do arquivo');
       p.href = f.pagina; p.target = '_blank'; p.rel = 'noopener noreferrer';
@@ -706,7 +706,7 @@
       M.limpar(ferr);
       if (fotos.length && !r.desenho) {
         var f = r.fotoDaVez || (r.fotoDaVez = fotos[Math.floor(rnd() * fotos.length)]);
-        var im = el('img', 'mc-foto');
+        var im = el('img', 'mc-foto mc-foto-inteira');
         im.src = 'fotos/areas/' + f.arquivo;
         im.alt = 'Foto real de microscopia para identificar: ' + e.tecnica;
         ocular.appendChild(im);

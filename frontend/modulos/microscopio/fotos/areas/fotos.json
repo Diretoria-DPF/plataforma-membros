@@ -1,0 +1,126 @@
+{
+ "versao": 1,
+ "fonte": "Wikimedia Commons (licença conferida na API do Commons por arquivo, 02-03/12/2026)",
+ "fotos": [
+  {
+   "id": "cilindro-hematico",
+   "arquivo": "area-01.webp",
+   "tecnica": "Sedimento urinário a fresco",
+   "autor": "Rian Kabir",
+   "licenca": "CC BY 2.0",
+   "licencaUrl": "https://creativecommons.org/licenses/by/2.0/",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Red_blood_cell_cast_in_urine_sediment.jpg",
+   "fonte": "Wikimedia Commons",
+   "alteracoes": "reduzida e convertida para WebP pela LAIFT",
+   "original": "File:Red blood cell cast in urine sediment.jpg"
+  },
+  {
+   "id": "ancilostomideo",
+   "arquivo": "area-02.webp",
+   "tecnica": "Fezes, exame direto, 400x",
+   "autor": "Joel Mills",
+   "licenca": "CC BY-SA 3.0",
+   "licencaUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Hookworm_egg_1.JPG",
+   "fonte": "Wikimedia Commons",
+   "alteracoes": "reduzida e convertida para WebP pela LAIFT",
+   "original": "File:Hookworm egg 1.JPG"
+  },
+  {
+   "id": "cilindro-hialino",
+   "arquivo": "area-03.webp",
+   "tecnica": "Sedimento urinário a fresco",
+   "autor": "Ajay Kumar Chaurasiya",
+   "licenca": "CC BY-SA 4.0",
+   "licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Hyaline_Cast_in_Urine_Microscopy.jpg",
+   "fonte": "Wikimedia Commons",
+   "alteracoes": "reduzida e convertida para WebP pela LAIFT",
+   "original": "File:Hyaline Cast in Urine Microscopy.jpg"
+  },
+  {
+   "id": "schistosoma",
+   "arquivo": "area-04.webp",
+   "tecnica": "Fezes, exame direto",
+   "autor": "CDC (Centers for Disease Control and Prevention), Public Health Image Library",
+   "licenca": "Public domain",
+   "licencaUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Schistosoma_mansoni_egg_4841_lores.jpg",
+   "fonte": "Wikimedia Commons",
+   "alteracoes": "reduzida e convertida para WebP pela LAIFT",
+   "original": "File:Schistosoma mansoni egg 4841 lores.jpg"
+  },
+  {
+   "id": "enterobius",
+   "arquivo": "area-05.webp",
+   "tecnica": "Sedimento urinário a fresco (achado de contaminação)",
+   "autor": "Ajay Kumar Chaurasiya",
+   "licenca": "CC BY 4.0",
+   "licencaUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Egg_of_Enterobius_vermicularis.jpg",
+   "fonte": "Wikimedia Commons",
+   "alteracoes": "reduzida e convertida para WebP pela LAIFT",
+   "original": "File:Egg of Enterobius vermicularis.jpg"
+  },
+  {
+   "id": "oxalato",
+   "arquivo": "area-06.webp",
+   "tecnica": "Sedimento urinário a fresco",
+   "autor": "Ajay Kumar Chaurasiya",
+   "licenca": "CC BY-SA 4.0",
+   "licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Calcium_oxalate_crystals_in_Urine_Microscopy.jpg",
+   "fonte": "Wikimedia Commons",
+   "alteracoes": "reduzida e convertida para WebP pela LAIFT",
+   "original": "File:Calcium oxalate crystals in Urine Microscopy.jpg"
+  },
+  {
+   "id": "plasmodium",
+   "arquivo": "area-07.webp",
+   "tecnica": "Esfregaço de sangue, Giemsa, 1000x",
+   "autor": "Dr Graham Beards",
+   "licenca": "CC BY-SA 4.0",
+   "licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Malaria_falciparum_ring_forms.jpg",
+   "fonte": "Wikimedia Commons",
+   "alteracoes": "reduzida e convertida para WebP pela LAIFT",
+   "original": "File:Malaria falciparum ring forms.jpg"
+  },
+  {
+   "id": "leucocito-urina",
+   "arquivo": "area-08.webp",
+   "tecnica": "Sedimento urinário a fresco (infecção urinária)",
+   "autor": "Ajay Kumar Chaurasiya",
+   "licenca": "CC BY-SA 4.0",
+   "licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Bacterial_UTI_picture_of_urine_microscopy_showing_plenty_of_pus_cells_and_bacteria.jpg",
+   "fonte": "Wikimedia Commons",
+   "alteracoes": "reduzida e convertida para WebP pela LAIFT",
+   "original": "File:Bacterial UTI picture of urine microscopy showing plenty of pus cells and bacteria.jpg"
+  },
+  {
+   "id": "ascaris",
+   "arquivo": "area-09.webp",
+   "tecnica": "Fezes, exame direto, 400x",
+   "autor": "Ajay Kumar Chaurasiya",
+   "licenca": "CC BY-SA 4.0",
+   "licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Egg_of_Ascaris_lumbricoides.jpg",
+   "fonte": "Wikimedia Commons",
+   "alteracoes": "reduzida e convertida para WebP pela LAIFT",
+   "original": "File:Egg of Ascaris lumbricoides.jpg"
+  },
+  {
+   "id": "cilindro-granuloso",
+   "arquivo": "area-10.webp",
+   "tecnica": "Sedimento urinário a fresco",
+   "autor": "Ajay Kumar Chaurasiya",
+   "licenca": "CC BY-SA 4.0",
+   "licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Granular_cast_found_during_urine_microscopy.jpg",
+   "fonte": "Wikimedia Commons",
+   "alteracoes": "reduzida e convertida para WebP pela LAIFT",
+   "original": "File:Granular cast found during urine microscopy.jpg"
+  }
+ ]
+}

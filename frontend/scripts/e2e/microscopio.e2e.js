@@ -138,9 +138,11 @@ module.exports = async function microscopio() {
         await f.waitForSelector('[data-modo="area-uma"]');
         check((await f.getAttribute(`.mc-area[data-area="${area}"]`, 'aria-pressed')) === 'true', `${tag}: ${nomeArea} selecionada (aria-pressed)`);
         await f.click('[data-modo="area-uma"]');
-        await f.waitForSelector('.mc-ocular svg.mc-retrato');
+        await f.waitForSelector('.mc-ocular svg.mc-retrato, .mc-ocular img.mc-foto');
         const leg = (await f.textContent('.mc-quadro figcaption')) || '';
-        check(/escala/.test(leg) && /Referência:/.test(leg), `${tag}: ${nomeArea}: desenho em escala com a referência (${leg.slice(0, 60)})`);
+        const foto = (await f.locator('.mc-ocular img.mc-foto').count()) > 0;
+        check(foto ? /Foto real/.test(leg) && /Licença/.test(leg) && !/commons\.wikimedia/.test(await f.innerHTML('.mc-quadro figcaption')) : /escala/.test(leg) && /Referência:/.test(leg),
+          `${tag}: ${nomeArea}: ${foto ? 'foto real com autor e licença, sem o link que entrega a resposta' : 'desenho em escala com a referência'} (${leg.slice(0, 60)})`);
         check((await f.locator('.mc-opcoes .mc-alt').count()) === 4, `${tag}: ${nomeArea}: quatro alternativas`);
         await f.locator('.mc-opcoes .mc-alt').first().click();
         await f.waitForSelector('.mc-alt.mc-certa');
@@ -164,8 +166,19 @@ module.exports = async function microscopio() {
       if (process.env.CAPTURAS) {
         await f.click('.mc-area[data-area="parasitologia"]');
         await f.click('[data-modo="area-uma"]');
-        await f.waitForSelector('.mc-ocular svg.mc-retrato');
+        await f.waitForSelector('.mc-ocular svg.mc-retrato, .mc-ocular img.mc-foto');
         await app.page.screenshot({ path: require('path').join(process.env.CAPTURAS, `micro-area-${viewport.width}-${process.env.E2E_TEMA || 'light'}.png`) });
+        // Procura uma imagem em foto real na rodada (as áreas têm fotos em parte das estruturas).
+        for (let i = 0; i < 10 && !(await f.locator('.mc-ocular img.mc-foto').count()); i++) {
+          await f.locator('.mc-opcoes .mc-alt').first().click();
+          await f.locator('.mc-proxima').click();
+          await f.waitForSelector('.mc-ocular svg.mc-retrato, .mc-ocular img.mc-foto');
+        }
+        if (await f.locator('.mc-ocular img.mc-foto').count()) {
+          await f.waitForFunction(() => { const i = document.querySelector('.mc-ocular img.mc-foto'); return i && i.complete && i.naturalWidth > 0; }, null, { timeout: 8000 }).catch(() => {});
+          await app.page.waitForTimeout(500);
+          await app.page.screenshot({ path: require('path').join(process.env.CAPTURAS, `micro-areafoto-${viewport.width}-${process.env.E2E_TEMA || 'light'}.png`) });
+        }
         await f.click('.mc-voltar');
       }
       await f.click('.mc-area[data-area="hematologia"]');
