@@ -217,4 +217,7 @@ const zlib = require('zlib');
   if (paginas) console.log(`[csp] ${paginas} página(s) com a connect-src enxuta para ${process.env.LAIFT_DEPLOY_ENV}.`);
 }
 
+// Páginas de erro personalizadas do Cloudflare (autossuficientes; ver scripts/build-cf-erro.js).
+console.log(`[cf-erro] ${require('./build-cf-erro.js').build({ raiz: ROOT, outDir: DIST }).join(', ')} gerada(s).`);
+
 console.log('Build gerado em frontend/dist/ (app.js minificado; demais páginas, módulos e vendor copiados).');

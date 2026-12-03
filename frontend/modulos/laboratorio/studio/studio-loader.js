@@ -7,8 +7,10 @@
  *     o RDKit segue no jsDelivr (o .wasm de 7,3 MB não entra no repositório) e só é carregado sob demanda (getter __rdkitReady);
  *   - integrity (SRI) + crossorigin nos <script> injetados: se o CDN servir
  *     outro conteúdo, o navegador recusa;
- *   - o .wasm do RDKit vem da MESMA versão do .js (window.LAIFT_RDKIT_DIST,
- *     usado pelo locateFile em studio.js).
+ *   - o .wasm do RDKit vem da MESMA versão do .js e TAMBÉM tem SRI: window.LAIFT_RDKIT_OPCOES() entrega ao
+ *     initRDKitModule um instantiateWasm que busca o .wasm com `integrity` (o navegador confere o sha384 e recusa
+ *     bytes diferentes) e só então instancia. O fetch interno do Emscripten não aceita integrity; este sim.
+ *     Ver docs/LAB_ESTUDIO_WASM_SRI.md.
  * Hashes calculados do tarball do npm — ver docs/FASE_4_QUALIDADE.md.
  * Arquivo externo (sem <script> inline) para a CSP da Onda 2.
  */
@@ -26,7 +28,42 @@
     integrity: 'sha384-SEkYzZCyQ/+sB/gjMg6MB1SeXeooxG/gvnDEnpVHmNr1OwbJGvmSUyxg12pxrAxQ'
   };
 
+  // sha384 do RDKit_minimal.wasm do tarball do npm @rdkit/rdkit@2026.3.6 (mesmo pacote do .js acima). Ao subir a
+  // versão, recalcule os DOIS hashes (docs/LAB_ESTUDIO_WASM_SRI.md).
+  var RDKIT_WASM = {
+    url: RDKIT_DIST + 'RDKit_minimal.wasm',
+    integrity: 'sha384-UwlT6bbJVkgcEHv3ae7KhxVKgEiIX1m0kSjDyPBzcrFzzgRb9yRRhtVgcTbjgqCl'
+  };
+
   global.LAIFT_RDKIT_DIST = RDKIT_DIST;
+
+  /**
+   * Opções para initRDKitModule: locateFile na mesma versão e instantiateWasm com SRI. Se o hash não bater (ou a rede
+   * falhar), o .wasm não é instanciado: o RDKit fica indisponível e o Estúdio usa o modo sem RDKit, com aviso.
+   * deps (testes): { fetch, WebAssembly, avisar }.
+   */
+  function opcoesRDKit(deps) {
+    deps = deps || {};
+    var buscar = deps.fetch || function (u, o) { return global.fetch(u, o); };
+    var WA = deps.WebAssembly || global.WebAssembly;
+    var avisar = deps.avisar || function (m) { console.warn(m); };
+    return {
+      locateFile: function (f) { return RDKIT_DIST + f; },
+      instantiateWasm: function (imports, receberInstancia) {
+        buscar(RDKIT_WASM.url, { integrity: RDKIT_WASM.integrity, mode: 'cors', credentials: 'omit' })
+          .then(function (r) {
+            if (!r.ok) throw new Error('HTTP ' + r.status);
+            return r.arrayBuffer();
+          })
+          .then(function (bytes) { return WA.instantiate(bytes, imports); })
+          .then(function (res) { receberInstancia(res.instance, res.module); })
+          .catch(function (err) { avisar('[RDKit] .wasm recusado (integridade ou rede): ' + (err && err.message)); });
+        return {};
+      }
+    };
+  }
+  global.LAIFT_RDKIT_OPCOES = opcoesRDKit;
+  global.LAIFT_RDKIT_WASM = RDKIT_WASM;
 
   /** Injeta um <script> com SRI e espera `ready()` virar verdadeiro. */
   function injetar(lib, ready, rotulo) {

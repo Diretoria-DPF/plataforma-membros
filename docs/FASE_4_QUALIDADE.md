@@ -127,7 +127,7 @@ Os hashes foram calculados sobre os arquivos do **tarball do npm** (`npm pack <p
 | html5-qrcode | 2.3.8 | fiscal (Equipe 2) | `html5-qrcode@2.3.8/html5-qrcode.min.js` | `sha384-c9d8RFSL+u3exBOJ4Yp3HUJXS4znl9f+z66d1y54ig+ea249SpqR+w1wyvXz/lk+` (pedido de integração §7) |
 
 **Observações:**
-- O `.wasm` do RDKit não tem SRI, porque o navegador não verifica integridade em `fetch` de WebAssembly. A versão fixa garante ao menos o par `.js`/`.wasm` coerente.
+- O `.wasm` do RDKit também tem SRI desde 03/12/2026: o `instantiateWasm` de `studio-loader.js` busca o arquivo com `integrity` antes de instanciar (ver `docs/LAB_ESTUDIO_WASM_SRI.md`).
 - **Decodificador Draco vendorizado (não jsDelivr).** `modulos/anatomia-3d/models/body.glb` é exportado com `KHR_draco_mesh_compression` (extensionsRequired) — sem decodificar, o GLTFLoader recusa o arquivo (826 malhas) inteiro. Antes, o `THREE.GLTFLoader` do módulo não tinha `setDRACOLoader`, então o GLB real nunca carregava e a página ficava sempre no manequim procedural. O DRACOLoader (jsDelivr, tabela acima) precisa de 3 arquivos que ele mesmo busca por `decoderPath` — copiados do **mesmo pacote npm** (`three@0.128.0`, `examples/js/libs/draco/`) para `frontend/modulos/anatomia-3d/vendor/draco/`, servidos como qualquer outro arquivo estático do módulo (não do jsDelivr, porque o Worker `blob:` que os usa lê via `FileLoader` same-origin, não por `<script src>`):
   - `draco_wasm_wrapper.js` (52,3 KiB) e `draco_decoder.wasm` (274,8 KiB) — o par que o DRACOLoader busca quando `WebAssembly` está disponível (sempre, em Chromium);
   - `draco_decoder.js` (736,7 KiB) — variante 100% JS, buscada só se `WebAssembly` não existir; vendorizada por completude, não exercida pelos testes.

@@ -3,27 +3,187 @@
  * © 2026 Daniel Pires Francisco. Todos os direitos reservados.
  * Licença proprietária: ver LICENSE na raiz do repositório.
  */
-/* Telas de erro da LAIFT (404.html e erro.html): marca, mensagem e saídas (tentar de novo, Início, blog, Instagram).
-   Leve de propósito: a tela de falha vive no cache do aparelho e precisa abrir sem rede. Claro e escuro pelos tokens. */
-.err-pagina { min-height: 100vh; min-height: 100dvh; display: grid; place-items: center; padding: 24px 16px; box-sizing: border-box; background: var(--laift-bg, #f6f4ef); color: var(--laift-text, #1c2333); font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
-.err-cartao { width: 100%; max-width: 460px; padding: 28px 22px; border: 1px solid var(--laift-border, #dcd8cf); border-radius: 18px; background: var(--laift-surface, #fff); box-shadow: 0 10px 30px rgba(15, 30, 40, 0.08); text-align: center; box-sizing: border-box; }
-.err-marca { display: block; width: 72px; height: 72px; margin: 0 auto 10px; border-radius: 18px; }
-.err-selo { display: inline-block; margin: 0 0 8px; padding: 3px 10px; border-radius: 999px; background: var(--laift-primary-soft, #e1f4f0); color: var(--laift-primary-strong, #0b5349); font-size: 0.8rem; font-weight: 700; letter-spacing: 0.04em; }
-.err-titulo { margin: 4px 0 8px; font-size: 1.5rem; line-height: 1.25; }
-.err-texto { margin: 0 0 20px; color: var(--laift-muted, #5b6478); line-height: 1.5; }
-.err-acoes { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
-.err-botao { display: flex; align-items: center; justify-content: center; gap: 8px; min-height: 48px; padding: 10px 12px; border: 1px solid var(--laift-border, #dcd8cf); border-radius: 12px; background: var(--laift-surface, #fff); color: var(--laift-text, #1c2333); font: inherit; font-weight: 600; text-decoration: none; cursor: pointer; box-sizing: border-box; }
-.err-botao:hover { border-color: var(--laift-primary, #0f6f62); }
-.err-botao:focus-visible { outline: 3px solid var(--laift-focus-color, #0f6f62); outline-offset: 2px; }
-.err-botao[hidden] { display: none; }
-.err-botao--principal { grid-column: 1 / -1; background: var(--laift-primary, #0f6f62); border-color: var(--laift-primary, #0f6f62); color: var(--laift-on-primary, #fff); }
-.err-botao--principal:hover { background: var(--laift-primary-strong, #0b5349); }
-.err-icone { width: 20px; height: 20px; flex: none; }
-.err-rodape { margin: 18px 0 0; font-size: 0.85rem; color: var(--laift-muted, #5b6478); }
-.err-rodape code { font-size: 0.85em; }
-/* Logo (selo escuro) legível no tema escuro: disco claro atrás. */
-@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .err-marca { background: #f4f3ef; padding: 4px; border-radius: 50%; box-sizing: border-box; } }
-:root[data-theme="dark"] .err-marca { background: #f4f3ef; padding: 4px; border-radius: 50%; box-sizing: border-box; }
-/* Voltar (último) sozinho ocupa a linha; :nth-child conta os ocultos: mudou a ordem, confira a tela sem rede. */
-.err-acoes > .err-botao:last-child:nth-child(even) { grid-column: 1 / -1; }
-@media (max-width: 340px) { .err-acoes { grid-template-columns: 1fr; } }
+/* Telas de erro da LAIFT (404.html, erro.html; cf-erro.html tem cópia embutida). Identidade do selo: roxo, oliva,
+   dourado e creme; emblema animado (cálice com serpente entre louros). Sem movimento com prefers-reduced-motion. */
+.err-pagina{--e-roxo:#4b2a5a;--e-oliva:#5f7a34;--e-oliva2:#47622a;--e-folha:#7f7c3a;--e-ouro:#a08a3c;--e-fundo:#f6f1e6;--e-disco:#fbf8f1;--e-texto:#2a1f30;--e-suave:#5d5163;--e-primario:#4b2a5a;--e-sobre:#fff;
+  min-height:100vh;min-height:100dvh;margin:0;display:grid;place-items:center;padding:32px 16px;box-sizing:border-box;color:var(--e-texto);
+  background:radial-gradient(circle at 50% 18%,rgba(160,138,60,.16),transparent 55%),radial-gradient(circle at 80% 100%,rgba(75,42,90,.10),transparent 50%),var(--e-fundo);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .err-pagina{--e-roxo:#cfa9e0;--e-oliva:#9fbf62;--e-oliva2:#7e9c4b;--e-folha:#b5ae5c;--e-ouro:#c9b065;--e-fundo:#17111b;--e-disco:#221a28;--e-texto:#f3ecf6;--e-suave:#c3b6c9;--e-primario:#cfa9e0;--e-sobre:#1b1020}}
+:root[data-theme="dark"] .err-pagina{--e-roxo:#cfa9e0;--e-oliva:#9fbf62;--e-oliva2:#7e9c4b;--e-folha:#b5ae5c;--e-ouro:#c9b065;--e-fundo:#17111b;--e-disco:#221a28;--e-texto:#f3ecf6;--e-suave:#c3b6c9;--e-primario:#cfa9e0;--e-sobre:#1b1020}
+.err-cartao{width:100%;max-width:520px;text-align:center}
+.err-emblema{position:relative;width:min(260px,70vw);margin:0 auto 18px}
+.err-emblema .err-marca{position:absolute;left:50%;bottom:4.5%;width:26%;height:auto;transform:translateX(-50%);border-radius:50%;box-shadow:0 0 0 2px var(--e-ouro),0 4px 12px rgba(40,20,50,.25);background:#fbf8f1}
+.err-selo{margin:0 0 6px;font-size:.78rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--e-ouro)}
+.err-titulo{margin:0 0 10px;font-family:Georgia,"Times New Roman",serif;font-weight:600;font-size:clamp(1.6rem,5.4vw,2.1rem);line-height:1.2;color:var(--e-roxo)}
+.err-texto{margin:0 auto 24px;max-width:42ch;color:var(--e-suave);line-height:1.55}
+.err-acoes{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:6px 4px}
+.err-botao{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:8px 14px;border:0;border-radius:999px;background:none;color:var(--e-roxo);font:inherit;font-weight:600;text-decoration:none;cursor:pointer}
+.err-botao:hover{text-decoration:underline;text-underline-offset:4px}
+.err-botao:focus-visible{outline:3px solid var(--e-ouro);outline-offset:2px}
+.err-botao--principal{flex-basis:100%;max-width:300px;margin:0 max(0px,calc(50% - 150px)) 8px;padding:12px 26px;background:var(--e-primario);color:var(--e-sobre);box-shadow:0 6px 18px rgba(75,42,90,.28)}
+.err-botao--principal:hover{text-decoration:none;filter:brightness(1.08)}
+.err-botao[hidden]{display:none}
+.err-icone{width:20px;height:20px;flex:none}
+.err-rodape{margin:28px 0 0;font-size:.82rem;letter-spacing:.02em;color:var(--e-suave)}
+.err-rodape::before{content:"";display:block;width:56px;height:1px;margin:0 auto 14px;background:var(--e-ouro)}
+@media (prefers-reduced-motion:no-preference){
+.err-emblema .err-marca{animation:emb-selo 5s 2.8s ease-in-out infinite}
+}
+@keyframes emb-selo{0%,100%{transform:translateX(-50%) scale(1)}50%{transform:translateX(-50%) scale(1.04)}}
+.err-detalhes{margin:20px auto 0;max-width:42ch;font-size:.8rem;color:var(--e-suave);text-align:left}
+.err-detalhes summary{cursor:pointer;text-align:center}
+/* Emblema animado (cálice com serpente entre louros). */
+/* Emblema animado das telas de erro */
+.err-pagina{--e-ocl:#d9c37c;--e-oes:#7a6628;--e-l1:#8d4ea3;--e-l2:#4b2a5a;--e-lingua:#a8384a;--e-luz:#fff}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .err-pagina{--e-ocl:#f0dc9a;--e-oes:#8f7a3c;--e-l1:#b072c8;--e-l2:#5a2e6e;--e-lingua:#e47c8a;--e-luz:#f6eefa}}
+:root[data-theme="dark"] .err-pagina{--e-ocl:#f0dc9a;--e-oes:#8f7a3c;--e-l1:#b072c8;--e-l2:#5a2e6e;--e-lingua:#e47c8a;--e-luz:#f6eefa}
+.emb-s-ouro{stop-color:var(--e-ouro)}
+.emb-s-ocl{stop-color:var(--e-ocl)}.emb-s-oes{stop-color:var(--e-oes)}.emb-s-l1{stop-color:var(--e-l1)}.emb-s-l2{stop-color:var(--e-l2)}
+.emb{display:block;width:100%;height:auto;overflow:visible;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.emb-disco{fill:var(--e-disco)}
+.emb-aro,.emb-aro2,.emb-contas,.emb-contas2,.emb-tic,.emb-borda,.emb-topo,.emb-baga,.emb-medalha{stroke:var(--e-ouro)}
+.emb-aro{stroke-width:1.6}
+.emb-brilho{stroke:var(--e-ocl);stroke-width:1.6;stroke-dasharray:.06 .94;opacity:0}
+.emb-contas{stroke-width:1.2;stroke-dasharray:0 2.44}
+.emb-contas2{stroke-width:1.1;stroke-dasharray:0 2.53}
+.emb-aro2{stroke-width:.6}
+.emb-tic{stroke-width:1.8;stroke-dasharray:.5 3.94;stroke-linecap:butt;opacity:.45}
+.emb-topo{fill:var(--e-ouro)}
+.emb-mols{opacity:.55}.emb-mb{stroke:var(--e-ouro);stroke-width:.75}.emb-anel{stroke:var(--e-ouro);stroke-width:.55}
+.emb-at{fill:var(--e-ouro)}.emb-bola{fill:var(--e-disco);stroke:var(--e-ouro);stroke-width:.6}.emb-at-o{fill:var(--e-l1)}.emb-at-n{fill:var(--e-oliva)}
+.emb-aura{opacity:.35}
+.emb-caps{opacity:.8}.emb-caps-a{fill:var(--e-l2)}.emb-caps-b{fill:var(--e-oliva)}
+.emb-caps-l,.emb-fn,.emb-reflexo,.emb-ond{stroke:var(--e-luz);stroke-width:.8;opacity:.5}
+.emb-haste{stroke:var(--e-folha);stroke-width:1.4}
+.emb-fl{fill:var(--lf,var(--e-oliva2))}.emb-fb{--lf:var(--e-folha)}
+.emb-fh{fill:var(--e-luz);opacity:.16}
+.emb-fn{stroke-width:.6;opacity:.35}
+.emb-baga{fill:var(--e-l2);stroke-width:.6}
+.emb-vidro{fill:var(--e-ouro);opacity:.1}
+.emb-onda{fill:url(#emb-gl);stroke:var(--e-luz);stroke-width:.7;stroke-opacity:.55}
+.emb-onda2,.emb-gota{fill:var(--e-l1);opacity:.5}
+.emb-bolha{fill:var(--e-luz);opacity:.6}
+.emb-ond{opacity:0}
+.emb-faixa,.emb-pontos{stroke:var(--e-ocl);stroke-width:1;stroke-dasharray:0 2.2;opacity:.85}
+.emb-taca{stroke:url(#emb-go);stroke-width:1.9}
+.emb-borda,.emb-reflexo{stroke-width:1.5}
+.emb-ouro{fill:url(#emb-go)}
+/* Serpente (naja coroada): camadas do corpo (contorno, base, volume, anéis dourados, brilho), cabeça com presas. Paleta em --s-*. */
+.emb-cobra{--s-aro:transparent;--s-cont:#11160a;--s-base:#2c3714;--s-mid:#46561f;--s-luz:#f0dc9a;--s-pad:var(--e-ouro);--s-pad2:transparent;--s-olho:#f0c64a;--s-pup:#120c05;--s-presa:#fffaf0}
+.emb-mk{stroke:#fff;stroke-width:12;stroke-linecap:butt}
+.emb-c0{stroke:var(--s-aro);stroke-width:7.4}
+.emb-c1{stroke:var(--s-cont);stroke-width:6.6}
+.emb-c2{stroke:var(--s-base);stroke-width:5.2}
+.emb-c3{stroke:var(--s-mid);stroke-width:2.9}
+.emb-cp{stroke:var(--s-pad);stroke-width:5.4;stroke-dasharray:.006 .02;stroke-linecap:butt;opacity:.95}
+.emb-cv{stroke:var(--s-luz);stroke-width:.8;stroke-dasharray:.009 .004;opacity:.5}
+.emb-cg{stroke:#fff;stroke-width:1.5;stroke-dasharray:0 1;opacity:0}
+.emb-cauda{fill:var(--s-base);stroke:var(--s-cont);stroke-width:.7}
+.emb-cab-f{fill:var(--s-base);stroke:var(--s-cont);stroke-width:.75}
+.emb-cab-h{fill:var(--s-mid);opacity:.9}
+.emb-cab-l{stroke:var(--s-cont);stroke-width:.4;opacity:.55}
+.emb-sobr{stroke:var(--s-cont);stroke-width:.75}
+.emb-olho{fill:var(--s-olho);stroke:var(--s-cont);stroke-width:.4}
+.emb-pupila{stroke:var(--s-pup);stroke-width:.65;stroke-linecap:round}
+.emb-olho-b{fill:#fff;opacity:.9}
+.emb-narina{fill:var(--s-cont)}
+.emb-presa{fill:var(--s-presa);stroke:var(--s-cont);stroke-width:.2}
+.emb-lingua{stroke:var(--e-lingua);stroke-width:.7}
+.emb-medalha{fill:var(--e-disco);stroke-width:1.2}
+.emb-gl{fill:var(--e-ocl);opacity:.7}
+.emb-fo{--lf:var(--e-ouro)}
+.emb-queda{display:none}
+.emb-cab-r{transform-box:view-box;transform-origin:0 0}
+/* Movimento (~6 s de entrada): o cálice se forma, folhas caem em volta, a naja sobe enrolada na haste e, ao chegar
+   ao topo, pinga o próprio veneno na taça, que enche. Depois fica viva e sutil. Sem movimento: estado final. */
+@media (prefers-reduced-motion:no-preference){
+.emb-disco{animation:emb-in .9s ease-out both}
+.emb-aro,.emb-haste,.emb-mk,.emb-taca,.emb-borda{stroke-dasharray:1 2;animation:emb-traco 1.6s .1s cubic-bezier(.6,0,.2,1) both}
+.emb-aro{transform:rotate(-90deg)}
+.emb-aura,.emb-disco,.emb-aro,.emb-contas,.emb-tic,.emb-baga,.emb-medalha,.emb-contas2,.emb-ond{transform-box:fill-box;transform-origin:center}
+.emb-lingua,.emb-gota{transform-box:fill-box;transform-origin:50% 0}
+.emb-contas{animation:emb-fade .8s .5s both,emb-gira 140s linear infinite}
+.emb-tic{animation:emb-fade .8s .7s both,emb-gira 200s linear infinite reverse}
+.emb-aro2,.emb-caps,.emb-topo{animation:emb-fade 1.2s .8s both}
+/* Moléculas ao fundo: as ligações se desenham e elas flutuam devagar */
+.emb-mb{stroke-dasharray:1 2;animation:emb-traco 1.8s .9s ease-in-out both}
+.emb-mols>:nth-child(2) .emb-mb{animation-delay:1.3s}.emb-mols>:nth-child(3) .emb-mb{animation-delay:1.7s}.emb-mols>:nth-child(4) .emb-mb{animation-delay:2.1s}.emb-mols>:nth-child(5) .emb-mb{animation-delay:2.5s}
+.emb-anel,.emb-at,.emb-bola{animation:emb-fade 1s 2.4s both}
+.emb-m{animation:emb-flutua 7s ease-in-out infinite alternate}.emb-mols>:nth-child(2n) .emb-m{animation-duration:9s;animation-direction:alternate-reverse}
+.emb-m-gira{transform-box:fill-box;transform-origin:center;animation:emb-flutua 8s ease-in-out infinite alternate,emb-gira 40s linear infinite}
+.emb-at-o,.emb-at-n{animation:emb-fade 1s 2.4s both,emb-pisca 4s 3.4s ease-in-out infinite}
+/* Aura dourada: acende quando a serpente chega e fica respirando */
+.emb-aura{opacity:0;animation:emb-clarao 2.4s 5.1s ease-out forwards,emb-aura 6s 7.5s ease-in-out infinite}
+.emb-brilho{animation:emb-brilho 9s 9.8s ease-in-out infinite}
+.emb-haste{animation-duration:1.4s;animation-delay:.4s}
+.emb-ramo use{transform-origin:0 0;animation:emb-brota .7s .5s cubic-bezier(.3,1.5,.5,1) both}
+.emb-ramo>:nth-child(n+9) use{animation-delay:.9s}.emb-ramo>:nth-child(n+17) use{animation-delay:1.3s}
+.emb-baga{animation:emb-brota .5s 1.7s both}
+.emb-medalha,.emb-contas2{animation:emb-in .8s .2s both}
+/* 1. O cálice se forma: o pé cresce de baixo, a taça se desenha, o vidro e o ouro acendem */
+.emb-pe{transform-box:fill-box;transform-origin:50% 100%;animation:emb-ergue .9s .5s cubic-bezier(.2,.8,.3,1) both}
+.emb-aneis{animation:emb-fade .5s 1.1s both}
+.emb-taca{animation-duration:1.1s;animation-delay:1s}
+.emb-borda{animation-duration:.8s;animation-delay:1.5s}
+.emb-vidro,.emb-faixa,.emb-reflexo,.emb-banda{animation:emb-fade .9s 1.7s both}
+/* 2. Folhas caem em volta, balançando, sem parar (devagar) */
+.emb-queda{display:inline}
+.emb-q{opacity:0;animation:emb-cai 10s 1.4s linear infinite}
+.emb-qb{transform-box:view-box;transform-origin:0 -22px;animation:emb-balanca 2.8s ease-in-out infinite alternate}
+.emb-queda>:nth-child(2) .emb-q{animation-duration:12s;animation-delay:2s}
+.emb-queda>:nth-child(3) .emb-q{animation-duration:11s;animation-delay:2.7s}
+.emb-queda>:nth-child(4) .emb-q{animation-duration:9.5s;animation-delay:3.3s}
+.emb-queda>:nth-child(5) .emb-q{animation-duration:13s;animation-delay:4.4s}
+.emb-queda>:nth-child(6) .emb-q{animation-duration:10.5s;animation-delay:5.2s}
+.emb-queda>:nth-child(7) .emb-q{animation-duration:12.5s;animation-delay:6.6s}
+.emb-queda>:nth-child(8) .emb-q{animation-duration:11.5s;animation-delay:7.8s}
+.emb-queda>:nth-child(2n) .emb-qb{animation-duration:3.4s;animation-direction:alternate-reverse}
+.emb-queda>:nth-child(3n) .emb-qb{animation-duration:2.3s}
+/* 3. A serpente sobe: o corpo se desenha da cauda à cabeça e a cabeça segue o mesmo caminho */
+.emb-cauda{animation:emb-fade .4s 2.2s both}
+.emb-mk{animation:emb-sobe-cobra 3s 2.3s cubic-bezier(.45,.05,.4,1) both}
+.emb-cp{animation:emb-desliza 4s 5.3s linear infinite}
+.emb-cg{animation:emb-reluz 4.5s 5.4s ease-in-out infinite}
+.emb-presa{transform-box:fill-box;transform-origin:50% 0;animation:emb-brota .4s 5.2s both}
+.emb-cab{animation:emb-brota .6s 5s cubic-bezier(.3,1.4,.5,1) both}
+.emb-cab-r{animation:emb-respira 6s 6s ease-in-out infinite}
+.emb-lingua{animation:emb-lingua 4.8s 3.2s ease-in-out infinite both}
+/* 4. Ao chegar, pinga o veneno: quatro gotas rápidas enchem a taça; depois uma gota de tempos em tempos */
+.emb-gota{opacity:0;animation:emb-goteja 1s 5.5s 4,emb-gota 4.8s 9.5s infinite}
+.emb-liq{animation:emb-enche 3.9s 5.75s cubic-bezier(.35,.1,.3,1) both}
+.emb-onda{animation:emb-onda 4s linear infinite}
+.emb-onda2{animation:emb-onda 6.5s linear infinite reverse}
+.emb-bolha{animation:emb-bolha 4.6s 9.8s ease-in infinite both}.emb-bolha2{animation-delay:11.6s}
+.emb-ond{animation:emb-ond 4.8s 9.5s ease-out infinite}
+.emb-gl{transform-origin:0 0;animation:emb-brilha 5s 9.6s ease-in-out infinite both}
+.emb-gl2{animation-delay:11.2s}.emb-gl3{animation-delay:12.8s}
+@supports (offset-path:path("M0 0")){
+.emb-cab{transform:none;offset-path:path("M74 131C80 132.5 88 131.5 88 128C88 126.5 112 125 112 120.5C112 116 88 114.5 88 113C88 111.5 112 110 112 105.5C112 101 88 99.5 88 98C88 96.5 112 95 112 90.5C112 86 134 88 140 70C144 57 142 42 131 37.5C122 34 113.5 37 113 43");offset-rotate:auto -90deg;offset-anchor:0 0;transform-box:view-box;transform-origin:0 0;animation:emb-fade .3s 2.3s both,emb-segue 3s 2.3s cubic-bezier(.45,.05,.4,1) both}
+}
+@keyframes emb-in{from{opacity:0;transform:scale(.92)}}
+@keyframes emb-fade{from{opacity:0}}
+@keyframes emb-traco{from{stroke-dashoffset:1.05}}
+@keyframes emb-sobe-cobra{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+@keyframes emb-segue{from{offset-distance:0%}to{offset-distance:100%}}
+@keyframes emb-ergue{from{opacity:0;transform:scaleY(.04)}30%{opacity:1}}
+@keyframes emb-gira{to{transform:rotate(1turn)}}
+@keyframes emb-brota{from{opacity:0;transform:scale(.1)}}
+@keyframes emb-cai{0%{opacity:0;transform:translateY(-6px)}10%{opacity:.9}82%{opacity:.75}to{opacity:0;transform:translateY(196px)}}
+@keyframes emb-balanca{from{transform:rotate(-30deg)}to{transform:rotate(30deg)}}
+@keyframes emb-enche{from{transform:translateY(31px)}}
+@keyframes emb-onda{to{transform:translateX(-15px)}}
+@keyframes emb-bolha{0%{opacity:0}20%{opacity:.7}to{opacity:0;transform:translateY(-17px)}}
+@keyframes emb-desliza{to{stroke-dashoffset:-.026}}
+@keyframes emb-reluz{0%{stroke-dasharray:.05 1.2;stroke-dashoffset:.05;opacity:0}10%{opacity:.75}60%{stroke-dashoffset:-1;opacity:.75}66%,to{stroke-dasharray:.05 1.2;stroke-dashoffset:-1;opacity:0}}
+@keyframes emb-flutua{from{translate:0 1.3px}to{translate:0 -1.3px}}
+@keyframes emb-pisca{50%{opacity:.35}}
+@keyframes emb-clarao{0%{opacity:0;transform:scale(.6)}30%{opacity:1;transform:scale(1.08)}to{opacity:.4;transform:none}}
+@keyframes emb-aura{0%,to{opacity:.4}50%{opacity:.22}}
+@keyframes emb-respira{50%{transform:rotate(-4deg) translateY(-.6px)}}
+@keyframes emb-lingua{0%,58%,74%,to{transform:scaleY(0)}62%,70%{transform:none}66%{transform:scaleY(.6)}}
+@keyframes emb-goteja{0%{opacity:0;transform:scale(.3)}25%{opacity:1;transform:none;animation-timing-function:cubic-bezier(.5,0,1,1)}88%{opacity:1;transform:translateY(36px)}89%,to{opacity:0;transform:translateY(36px)}}
+@keyframes emb-gota{0%,10%{opacity:0;transform:scale(.3)}20%{opacity:1;transform:none;animation-timing-function:cubic-bezier(.5,0,1,1)}40%{opacity:1;transform:translateY(36px)}41%,to{opacity:0;transform:translateY(36px)}}
+@keyframes emb-ond{0%,29%{opacity:0;transform:scale(.2)}32%{opacity:.9}62%,to{opacity:0;transform:scale(1.4)}}
+@keyframes emb-brilho{0%{opacity:0;stroke-dashoffset:.25}15%,40%{opacity:1}55%,to{opacity:0;stroke-dashoffset:-.45}}
+@keyframes emb-brilha{0%,to{opacity:0;transform:scale(.3)}50%{opacity:.95;transform:scale(1) rotate(45deg)}}
+}

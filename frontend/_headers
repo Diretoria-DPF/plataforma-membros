@@ -47,6 +47,9 @@ https://:version.:name.:subdomain.workers.dev/*
 /erro.html
   X-Robots-Tag: noindex
 
+/cf-erro-*
+  X-Robots-Tag: noindex
+
 /*
   Strict-Transport-Security: max-age=2592000
   Cross-Origin-Opener-Policy: same-origin-allow-popups
@@ -142,6 +145,9 @@ https://:version.:name.:subdomain.workers.dev/*
   Cache-Control: public, max-age=86400, stale-while-revalidate=604800
 
 /modulos/cracha/*.png
+  Cache-Control: public, max-age=86400, stale-while-revalidate=604800
+
+/modulos/cracha/*.webp
   Cache-Control: public, max-age=86400, stale-while-revalidate=604800
 
 # MOB-09: cache longo e imutável SÓ onde a versão está no próprio caminho (a pasta traz o número da

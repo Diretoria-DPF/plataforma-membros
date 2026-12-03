@@ -4,6 +4,24 @@ Mudanças relevantes da plataforma, da mais recente para a mais antiga. As datas
 
 ## [Não publicado]
 
+### Adicionado (03/12/2026: identidade das telas de erro, Cloudflare e SRI do RDKit)
+- **Emblema animado da LAIFT nas telas de erro (404 e falha), com a naja coroada.**
+  - O desenho tem o cálice de Hígia dourado, a naja enrolada na haste, a coroa de louros com bagas, moléculas em traço dourado ao fundo (paracetamol, uma xantina, um modelo de bolas e varetas, um indol e um anel aromático), o anel duplo com contas e o selo da LAIFT na base.
+  - **A naja:** corpo escuro em camadas (contorno, base, volume) com anéis dourados, cabeça de víbora com olhos de pupila em fenda, sobrancelhas, narinas, presas e língua bifurcada.
+  - **Animação:**
+    - entrada (~6 s): o anel, os louros e as moléculas se desenham; o cálice se forma (o pé cresce, a taça se desenha e acende); folhas caem em volta; a naja sobe enrolada na haste, com a cabeça seguindo o corpo; no topo, uma luz dourada acende atrás do cálice e ela pinga o próprio veneno na taça vazia, que enche;
+    - depois, em ciclo: folhas caindo devagar, moléculas flutuando, os anéis deslizando pelo corpo, um brilho que percorre a naja, a respiração e a língua, uma gota de veneno de tempos em tempos (com onda na superfície), bolhas e um brilho no aro.
+  - **Selo nítido:** a tela usava a imagem de 80 px esticada; agora usa uma de 200 px em WebP (~13 KB, fundo creme no lugar da transparência), que também vai embutida nas páginas do Cloudflare.
+  - Funciona nos temas claro e escuro. Com movimento reduzido, o emblema aparece parado e completo.
+  - Leiaute novo, sem caixas: tipografia serifada, botão principal arredondado e links com ícones.
+- **Páginas de erro personalizadas do Cloudflare.**
+  - O build gera `/cf-erro-500` e `/cf-erro-1000`, autossuficientes, e o workflow `cloudflare-paginas-erro.yml` as liga na zona depois de cada publicação.
+  - Assim, quem nunca abriu o site também vê a tela da LAIFT.
+- **SRI do `.wasm` do RDKit.** O Estúdio busca o `.wasm` com `integrity` (sha384) antes de instanciar, e um `.wasm` adulterado é recusado.
+  - Com isso fica fechada a última lacuna de integridade dos arquivos de terceiros.
+  - O e2e `rdkit` entrou no CI.
+- Teto do precache: 1006 KB (+38 KB: o emblema animado e o selo de 200 px da tela de falha).
+
 ### Corrigido (03/12/2026: tela de falha, revisão por 3 revisores)
 - **A tela de falha não aparecia em produção.**
   - **Causa:** o Cloudflare responde `/erro.html` com 307 para `/erro`. O service worker guardava a resposta redirecionada, e o navegador recusa entregá-la a uma navegação.

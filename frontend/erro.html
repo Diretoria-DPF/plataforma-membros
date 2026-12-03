@@ -5,7 +5,7 @@
   <!-- Content-Security-Policy (Fase 4, Onda 2 — docs/SECURITY.md). Sem 'unsafe-inline'/'unsafe-eval' em script-src; ajuste connect-src/img-src junto com a URL da Worker/R2. -->
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; worker-src 'none'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#0f6f62">
+  <meta name="theme-color" content="#4b2a5a">
   <link rel="icon" type="image/png" sizes="32x32" href="/icons/favicon-32.png">
   <link rel="icon" type="image/png" sizes="192x192" href="/icons/icon-192.png">
   <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
@@ -19,7 +19,122 @@
 </head>
 <body class="err-pagina" data-erro="falha">
   <main class="err-cartao" aria-labelledby="erro-titulo">
-    <img class="err-marca" src="/modulos/cracha/laift-marca-80.png" alt="LAIFT" width="72" height="72">
+    <div class="err-emblema">
+    <!-- emblema: cálice com serpente entre louros (gerado; igual em 404.html, erro.html e cf-erro.html) -->
+    <svg class="emb" viewBox="0 0 200 200" aria-hidden="true" focusable="false">
+  <defs>
+    <linearGradient id="emb-go" gradientUnits="userSpaceOnUse" x1="66" y1="0" x2="134" y2="0"><stop class="emb-s-oes" offset="0"/><stop class="emb-s-ocl" offset=".32"/><stop class="emb-s-ouro" offset=".62"/><stop class="emb-s-oes" offset="1"/></linearGradient>
+    <linearGradient id="emb-gl" x1="0" y1="0" x2="0" y2="1"><stop class="emb-s-l1" offset="0"/><stop class="emb-s-l2" offset=".55"/></linearGradient>
+    <clipPath id="emb-ct"><path d="M69 52C69 75 82 87.6 100 88.4C118 87.6 131 75 131 52Z"/></clipPath>
+    <clipPath id="emb-cd"><circle cx="100" cy="100" r="86"/></clipPath>
+    <g id="emb-f"><path class="emb-fl" d="M0 0C3.5-3.9 10-4.2 14 0C10 4.2 3.5 3.9 0 0Z"/><path class="emb-fh" d="M0 0C3.5-3.9 10-4.2 14 0Z"/><path class="emb-fn" d="M1.2 0H11.5"/></g>
+    <path id="emb-br" d="M0-3.2L.6-.6 3.2 0 .6.6 0 3.2-.6.6-3.2 0-.6-.6Z"/>
+    <path id="emb-corpo" pathLength="1" d="M74 131C80 132.5 88 131.5 88 128C88 126.5 112 125 112 120.5C112 116 88 114.5 88 113C88 111.5 112 110 112 105.5C112 101 88 99.5 88 98C88 96.5 112 95 112 90.5C112 86 134 88 140 70C144 57 142 42 131 37.5C122 34 113.5 37 113 43"/>
+    <radialGradient id="emb-gr"><stop class="emb-s-ocl" offset="0" stop-opacity=".75"/><stop class="emb-s-ouro" offset=".5" stop-opacity=".22"/><stop class="emb-s-ouro" offset="1" stop-opacity="0"/></radialGradient>
+    <mask id="emb-mk" maskUnits="userSpaceOnUse" x="0" y="0" width="200" height="200"><use href="#emb-corpo" class="emb-mk"/></mask>
+  </defs>
+  <circle class="emb-disco" cx="100" cy="100" r="96.5"/>
+  <g class="emb-mols">
+    <g transform="translate(52 47) scale(.8)"><g class="emb-m"><path class="emb-mb" pathLength="1" d="M0-5L4.33-2.5V2.5L0 5-4.33 2.5V-2.5ZM0-5V-9.5M0 5V9.5L4.33 12V16.5M4.33 12L8.66 9.5M4.88 12.95 9.21 10.45"/><circle class="emb-anel" r="2.7"/><circle class="emb-at emb-at-o" cy="-9.5" r="1"/><circle class="emb-at emb-at-n" cy="9.5" r="1"/><circle class="emb-at emb-at-o" cx="8.66" cy="9.5" r="1"/></g></g>
+    <g transform="translate(144 46) scale(.75) rotate(15)"><g class="emb-m"><path class="emb-mb" pathLength="1" d="M0-5L4.33-2.5V2.5L0 5-4.33 2.5V-2.5ZM4.33-2.5 9.08-4.04 12.02 0 9.08 4.04 4.33 2.5M0-5V-9.5M-4.33-2.5-8.66-5M-4.33 2.5-8.66 5M9.08-4.04 10.6-8.6M-3.3 1.9V-1.9M8.6 2.9 10.9.4"/><circle class="emb-at emb-at-o" cy="-9.5" r="1.1"/><circle class="emb-at emb-at-o" cx="-8.66" cy="-5" r="1.1"/><circle class="emb-at emb-at-n" cx="12.02" r="1.1"/><circle class="emb-at emb-at-n" cx="9.08" cy="4.04" r="1.1"/></g></g>
+    <g transform="translate(51 115)"><g class="emb-m emb-m-gira"><path class="emb-mb" pathLength="1" d="M0 0L6.5-4M0 0L6 5.2M0 0L-6.4-2.6M6.5-4 9.6-9"/><circle class="emb-bola" r="2.3"/><circle class="emb-bola emb-at-o" cx="6.5" cy="-4" r="1.7"/><circle class="emb-bola" cx="6" cy="5.2" r="1.5"/><circle class="emb-bola emb-at-n" cx="-6.4" cy="-2.6" r="1.5"/><circle class="emb-bola" cx="9.6" cy="-9" r="1.1"/></g></g>
+    <g transform="translate(149 123) scale(.7) rotate(-20)"><g class="emb-m"><path class="emb-mb" pathLength="1" d="M0-5L4.33-2.5V2.5L0 5-4.33 2.5V-2.5ZM4.33-2.5 9.08-4.04 12.02 0 9.08 4.04 4.33 2.5M9.08-4.04 10.6-8.6 15.4-9.4 18.4-13.4M-4.33-2.5-8.66-5"/><circle class="emb-anel" r="2.7"/><circle class="emb-at emb-at-n" cx="9.08" cy="4.04" r="1.1"/><circle class="emb-at emb-at-n" cx="18.4" cy="-13.4" r="1.1"/><circle class="emb-at emb-at-o" cx="-8.66" cy="-5" r="1.1"/></g></g>
+    <g transform="translate(58 86) scale(.68) rotate(10)"><g class="emb-m"><path class="emb-mb" pathLength="1" d="M0-5L4.33-2.5V2.5L0 5-4.33 2.5V-2.5ZM4.33-2.5 8.66-5 13-2.5V2"/><circle class="emb-anel" r="2.7"/><circle class="emb-at emb-at-o" cx="13" cy="2" r="1.1"/></g></g>
+  </g>
+  <g class="emb-caps" transform="translate(151 91) rotate(-35)"><path class="emb-caps-a" d="M0-3.2H-5.6A3.2 3.2 0 0 0-5.6 3.2H0Z"/><path class="emb-caps-b" d="M0-3.2H5.6A3.2 3.2 0 0 1 5.6 3.2H0Z"/><path class="emb-caps-l" d="M-6.4-1.6H-2"/></g>
+  <circle class="emb-aro" cx="100" cy="100" r="96.5" pathLength="1"/>
+  <circle class="emb-brilho" cx="100" cy="100" r="96.5" pathLength="1"/>
+  <circle class="emb-contas" cx="100" cy="100" r="93.2"/>
+  <circle class="emb-aro2" cx="100" cy="100" r="90.2"/>
+  <circle class="emb-tic" cx="100" cy="100" r="87.6"/>
+  <g id="emb-ramo" class="emb-ramo">
+    <path class="emb-haste" pathLength="1" d="M80 151C54 149 29 129 23 101C18 76 27 53 45 37"/>
+    <g transform="translate(71.9 149.8) rotate(-212)"><use href="#emb-f" class="emb-fa"/></g>
+    <g transform="translate(68.8 149.0) rotate(-121)"><use href="#emb-f" class="emb-fb"/></g>
+    <g transform="translate(59.9 145.8) rotate(-200) scale(.97)"><use href="#emb-f" class="emb-fa"/></g>
+    <g transform="translate(57.4 144.6) rotate(-110) scale(.97)"><use href="#emb-f" class="emb-fb"/></g>
+    <g transform="translate(49.1 139.7) rotate(-189) scale(.94)"><use href="#emb-f" class="emb-fa"/></g>
+    <g transform="translate(46.8 138.0) rotate(-99) scale(.94)"><use href="#emb-f" class="emb-fb"/></g>
+    <g transform="translate(39.6 131.6) rotate(-178) scale(.90)"><use href="#emb-f" class="emb-fa"/></g>
+    <g transform="translate(37.6 129.5) rotate(-88) scale(.90)"><use href="#emb-f" class="emb-fb"/></g>
+    <g transform="translate(31.7 121.7) rotate(-167) scale(.87)"><use href="#emb-f" class="emb-fa"/></g>
+    <g transform="translate(30.1 119.3) rotate(-77) scale(.87)"><use href="#emb-f" class="emb-fb"/></g>
+    <g transform="translate(25.9 110.7) rotate(-156) scale(.84)"><use href="#emb-f" class="emb-fa"/></g>
+    <g transform="translate(24.9 108.0) rotate(-65) scale(.84)"><use href="#emb-f" class="emb-fb"/></g>
+    <g transform="translate(22.6 98.8) rotate(-144) scale(.81)"><use href="#emb-f" class="emb-fa"/></g>
+    <g transform="translate(22.2 95.8) rotate(-53) scale(.81)"><use href="#emb-f" class="emb-fb"/></g>
+    <g transform="translate(21.6 86.3) rotate(-133) scale(.78)"><use href="#emb-f" class="emb-fa"/></g>
+    <g transform="translate(21.8 83.1) rotate(-42) scale(.78)"><use href="#emb-f" class="emb-fb"/></g>
+    <g transform="translate(23.1 73.6) rotate(-122) scale(.75)"><use href="#emb-f" class="emb-fa"/></g>
+    <g transform="translate(23.7 70.9) rotate(-31) scale(.75)"><use href="#emb-f" class="emb-fb"/></g>
+    <g transform="translate(26.9 61.8) rotate(-111) scale(.71)"><use href="#emb-f" class="emb-fa"/></g>
+    <g transform="translate(28.2 58.9) rotate(-20) scale(.71)"><use href="#emb-f" class="emb-fb"/></g>
+    <g transform="translate(32.9 50.8) rotate(-100) scale(.68)"><use href="#emb-f" class="emb-fa"/></g>
+    <g transform="translate(34.7 48.2) rotate(-10) scale(.68)"><use href="#emb-f" class="emb-fb"/></g>
+    <g transform="translate(45.0 37.0) rotate(-42) scale(.62)"><use href="#emb-f" class="emb-fa"/></g>
+    <circle class="emb-baga" cx="51.4" cy="135.8" r="1.7"/><circle class="emb-baga" cx="29.8" cy="108.3" r="1.5"/><circle class="emb-baga" cx="27.7" cy="73.6" r="1.4"/>
+  </g>
+  <use href="#emb-ramo" transform="matrix(-1 0 0 1 200 0)"/>
+  <path class="emb-topo" d="M100 16.4l2.2 3-2.2 3-2.2-3zM90.5 19.4h4.5M105 19.4h4.5"/>
+  <g class="emb-queda" clip-path="url(#emb-cd)">
+    <g transform="translate(46 0)"><g class="emb-q"><g class="emb-qb"><use href="#emb-f" class="emb-fa" transform="rotate(35) scale(.98) translate(-7 0)"/></g></g></g>
+    <g transform="translate(150 0)"><g class="emb-q"><g class="emb-qb"><use href="#emb-f" class="emb-fo" transform="rotate(-140) scale(.975) translate(-7 0)"/></g></g></g>
+    <g transform="translate(72 0)"><g class="emb-q"><g class="emb-qb"><use href="#emb-f" class="emb-fb" transform="rotate(-25) scale(.97) translate(-7 0)"/></g></g></g>
+    <g transform="translate(128 0)"><g class="emb-q"><g class="emb-qb"><use href="#emb-f" class="emb-fa" transform="rotate(160) scale(.985) translate(-7 0)"/></g></g></g>
+    <g transform="translate(36 0)"><g class="emb-q"><g class="emb-qb"><use href="#emb-f" class="emb-fo" transform="rotate(70) scale(.965) translate(-7 0)"/></g></g></g>
+    <g transform="translate(164 0)"><g class="emb-q"><g class="emb-qb"><use href="#emb-f" class="emb-fb" transform="rotate(-80) scale(.97) translate(-7 0)"/></g></g></g>
+    <g transform="translate(90 0)"><g class="emb-q"><g class="emb-qb"><use href="#emb-f" class="emb-fo" transform="rotate(20) scale(.96) translate(-7 0)"/></g></g></g>
+    <g transform="translate(112 0)"><g class="emb-q"><g class="emb-qb"><use href="#emb-f" class="emb-fa" transform="rotate(-160) scale(.97) translate(-7 0)"/></g></g></g>
+  </g>
+  <circle class="emb-aura" cx="100" cy="64" r="46" fill="url(#emb-gr)"/>
+  <g transform="translate(0 -5)">
+   <g class="emb-calice">
+    <path class="emb-vidro" d="M68 52C68 76 82 89 100 89.5C118 89 132 76 132 52Z"/>
+    <path class="emb-gota" d="M113 55.6q1.7 3.1 0 4.8q-1.7-1.7 0-4.8Z"/>
+    <g clip-path="url(#emb-ct)">
+      <g class="emb-liq">
+        <path class="emb-onda2" d="M40 63q7.5 2.6 15 0t15 0 15 0 15 0 15 0 15 0 15 0 15 0V96H40Z"/>
+        <path class="emb-onda" d="M40 62.4q7.5-2.6 15 0t15 0 15 0 15 0 15 0 15 0 15 0 15 0V96H40Z"/>
+        <circle class="emb-bolha" cx="92" cy="82" r=".9"/><circle class="emb-bolha emb-bolha2" cx="106" cy="84" r=".7"/>
+        <path class="emb-ond" d="M106.5 62.8a6.5 1.6 0 1 0 13 0a6.5 1.6 0 1 0-13 0M110 62.8a3 .8 0 1 0 6 0a3 .8 0 1 0-6 0"/>
+      </g>
+    </g>
+    <path class="emb-faixa" d="M69.6 60.5Q100 71 130.4 60.5"/>
+    <path class="emb-taca" pathLength="1" d="M68 52C68 76 82 89 100 89.5C118 89 132 76 132 52"/>
+    <path class="emb-ouro emb-banda" d="M81.5 79.5q4.6 3.2 9.2 1.2 4.6 3.2 9.3 0 4.7 3.2 9.3 0 4.6 2 9.2-1.2Q113.5 89.4 100 90.2 86.5 89.4 81.5 79.5Z"/>
+    <path class="emb-reflexo" d="M73.6 58.5C74.4 70 79.5 78.5 87 83.4"/>
+    <ellipse class="emb-borda" cx="100" cy="52" rx="32" ry="3.4" pathLength="1"/>
+    <g class="emb-pe">
+     <path class="emb-ouro" d="M97.2 92H102.8V122C103 126 112 128.6 123.6 131.4Q126.4 132.6 123.4 134H76.6Q73.6 132.6 76.4 131.4C88 128.6 97 126 97.2 122Z"/>
+     <ellipse class="emb-ouro" cx="100" cy="90.6" rx="7.6" ry="2.2"/>
+     <ellipse class="emb-ouro" cx="100" cy="94.4" rx="4.2" ry="1.8"/>
+     <path class="emb-pontos" d="M80 132.4H120"/>
+    </g>
+   </g>
+   <g class="emb-cobra">
+    <path class="emb-cauda" d="M74.6 128.4Q68.4 128 63.4 129.2Q68.6 132.6 73.6 133.6Z"/>
+    <g mask="url(#emb-mk)"><use href="#emb-corpo" class="emb-c0"/><use href="#emb-corpo" class="emb-c1"/><use href="#emb-corpo" class="emb-c2"/><use href="#emb-corpo" class="emb-c3"/><use href="#emb-corpo" class="emb-cp"/><use href="#emb-corpo" class="emb-cv"/><use href="#emb-corpo" class="emb-cg"/></g>
+    <path class="emb-ouro emb-aneis" d="M97.2 112.2h5.6v6.8h-5.6zM97.2 97.2h5.6v6.8h-5.6z"/>
+    <g class="emb-cab" transform="translate(113 43)"><g class="emb-cab-r"><g transform="translate(0 1.2) scale(1.25)">
+      <path class="emb-lingua" d="M0 8.2V11.4M0 11.4l-1.3 1.7M0 11.4l1.3 1.7"/>
+      <path class="emb-presa" d="M-1.25 7.4l.4 2.1.45-1.9ZM1.25 7.4l-.4 2.1-.45-1.9Z"/>
+      <path class="emb-cab-f" d="M-4.2-1.5C-3.6-3.6 3.6-3.6 4.2-1.5C5.4 1.6 4 5.2 2 7.4C1.2 8.4-1.2 8.4-2 7.4C-4 5.2-5.4 1.6-4.2-1.5Z"/>
+      <path class="emb-cab-h" d="M-2.6-2.4C-1-3.1 1-3.1 2.6-2.4C3.2-1 2.4 1 1.2 1.6C.4 2-.4 2-1.2 1.6C-2.4 1-3.2-1-2.6-2.4Z"/>
+      <path class="emb-cab-l" d="M0-2.2V6.2M-1.6 3.2 0 4.6 1.6 3.2M-1.3 5.2 0 6.3 1.3 5.2"/>
+      <path class="emb-sobr" d="M-4.1.3Q-2.8-1-1.3.2M4.1.3Q2.8-1 1.3.2"/>
+      <ellipse class="emb-olho" cx="-2.75" cy="1.5" rx="1.15" ry="1.3"/><ellipse class="emb-olho" cx="2.75" cy="1.5" rx="1.15" ry="1.3"/>
+      <path class="emb-pupila" d="M-2.75.6V2.4M2.75.6V2.4"/><circle class="emb-olho-b" cx="-3.1" cy="1" r=".32"/><circle class="emb-olho-b" cx="2.4" cy="1" r=".32"/>
+      <circle class="emb-narina" cx="-.85" cy="6.7" r=".32"/><circle class="emb-narina" cx=".85" cy="6.7" r=".32"/>
+    </g></g></g>
+   </g>
+  </g>
+  <circle class="emb-medalha" cx="100" cy="166" r="29.2"/>
+  <circle class="emb-contas2" cx="100" cy="166" r="31.6"/>
+  <g transform="translate(131.5 46.6)"><use class="emb-gl" href="#emb-br"/></g><g transform="translate(74 56)"><use class="emb-gl emb-gl2" href="#emb-br"/></g><g transform="translate(100 19.4)"><use class="emb-gl emb-gl3" href="#emb-br"/></g>
+</svg>
+    <!-- /emblema -->
+      <img class="err-marca" src="/modulos/cracha/laift-marca-200.webp" alt="LAIFT" width="68" height="68">
+    </div>
     <p class="err-selo" data-erro-selo>Instabilidade na plataforma</p>
     <h1 id="erro-titulo" class="err-titulo">Não foi possível carregar a plataforma</h1>
     <p class="err-texto" data-erro-texto aria-live="polite">O servidor não respondeu agora. Tente de novo em alguns instantes. Se o problema continuar, avise a Liga pelo Instagram.</p>
@@ -30,12 +145,11 @@
       <a class="err-botao" href="https://www.instagram.com/laift.liga" data-erro-online target="_blank" rel="noopener noreferrer" aria-label="Instagram da LAIFT, abre em nova aba"><svg class="err-icone" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M17.5 6.5h.01" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span>Instagram</span></a>
       <a class="err-botao" href="/" data-erro-voltar><span aria-hidden="true">←</span><span>Voltar</span></a>
     </div>
-    <p class="err-rodape">LAIFT · Plataforma de Membros</p>
+    <p class="err-rodape">LAIFT · Liga Acadêmica de Farmacologia e Toxicologia</p>
   </main>
 
   <!-- Marca d'água da autoria técnica (monograma, uma cor, decorativo). -->
   <svg class="marca-dagua" viewBox="0 0 34 20" width="40" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" focusable="false" aria-hidden="true"><path d="M8.4 10a3.2 3.2 0 1 0-6.4 0a3.2 3.2 0 1 0 6.4 0M8.4 2.5V13.2M22.4 10a3.2 3.2 0 1 0-6.4 0a3.2 3.2 0 1 0 6.4 0M16 6.8V18M29 14V5.5A2.5 2.5 0 0 1 31.5 3H32.5M26.5 7.5H31.5"/></svg>
-
   <script src="/erro.js" defer></script>
 </body>
 </html>
