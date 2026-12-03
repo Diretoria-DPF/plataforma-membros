@@ -1,0 +1,565 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Química Quantitativa — Estudo guiado em 2 horas</title>
+<style>
+:root{--bg:#f6f7f9;--card:#fff;--tx:#1d2330;--mut:#5b6475;--bd:#dde1e8;--ac:#2f5bd8;--acbg:#eaf0ff;--ok:#1a7f4b;--okbg:#e6f5ec;--no:#b42318;--nobg:#fdecea;--wa:#8a5a00;--wabg:#fff4dc}
+@media(prefers-color-scheme:dark){:root{--bg:#12151c;--card:#1b2030;--tx:#e8ebf2;--mut:#9aa3b5;--bd:#2c3347;--ac:#7a9bff;--acbg:#1e2742;--ok:#5fd09a;--okbg:#14291f;--no:#ff8f85;--nobg:#2f1a18;--wa:#f3c46b;--wabg:#2d2412}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+main{max-width:820px;margin:0 auto;padding:18px 16px 80px}
+h1{font-size:1.55rem;margin:.2em 0}
+h2{font-size:1.3rem;margin:0 0 4px}
+h3{font-size:1.02rem;margin:18px 0 6px}
+.sub{color:var(--mut);margin:0 0 14px}
+.mod{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:16px 18px;margin:22px 0;scroll-margin-top:70px}
+.tag{display:inline-block;font-size:.78rem;font-weight:600;color:var(--ac);background:var(--acbg);border-radius:999px;padding:2px 10px;margin-bottom:6px}
+.frase{font-size:1.05rem;font-weight:600;border-left:4px solid var(--ac);padding:6px 12px;background:var(--acbg);border-radius:4px}
+.ana{border-left:4px solid var(--wa);background:var(--wabg);padding:8px 12px;border-radius:4px}
+.extra{font-size:.85rem;color:var(--mut)}
+table{border-collapse:collapse;width:100%;margin:8px 0;font-size:.93rem}
+td,th{padding:6px 8px;border-bottom:1px solid var(--bd);text-align:left;vertical-align:top}
+th{background:var(--bg)}
+.tw{overflow-x:auto}
+code,.f{font-family:ui-monospace,Menlo,Consolas,monospace;background:var(--bg);padding:1px 5px;border-radius:4px;font-size:.92em}
+.f{display:block;padding:8px 10px;margin:6px 0;overflow-x:auto}
+details{border:1px solid var(--bd);border-radius:8px;padding:8px 12px;margin:8px 0}
+details summary{cursor:pointer;font-weight:600}
+details[open] summary{margin-bottom:6px}
+.ex{border:1px dashed var(--bd);border-radius:10px;padding:12px 14px;margin:12px 0}
+.ex>p:first-child{margin-top:0;font-weight:600}
+.ex ol{list-style:none;padding:0;margin:6px 0}
+.ex li{border:1px solid var(--bd);border-radius:8px;padding:7px 10px;margin:5px 0;cursor:pointer}
+.ex li:hover{border-color:var(--ac)}
+.ex li.sel{border-color:var(--ac);background:var(--acbg)}
+.ex li.right{border-color:var(--ok);background:var(--okbg)}
+.ex li.wrong{border-color:var(--no);background:var(--nobg)}
+.ex input[type=text]{font:inherit;padding:7px 10px;border:1px solid var(--bd);border-radius:8px;background:var(--bg);color:var(--tx);width:140px}
+.ex textarea{width:100%;min-height:80px;font:inherit;padding:8px;border:1px solid var(--bd);border-radius:8px;background:var(--bg);color:var(--tx)}
+.why{display:none;margin-top:8px;padding:8px 12px;border-radius:6px;background:var(--okbg);border-left:4px solid var(--ok);font-size:.94rem}
+.ex.bad .why{background:var(--nobg);border-color:var(--no)}
+.ex.show .why{display:block}
+.fb{font-weight:600;margin-left:8px}
+button{font:inherit;font-weight:600;border:0;border-radius:9px;padding:8px 14px;background:var(--ac);color:#fff;cursor:pointer}
+button.sec{background:transparent;color:var(--ac);border:1px solid var(--ac)}
+.done{display:flex;gap:8px;align-items:center;margin-top:14px;padding-top:10px;border-top:1px solid var(--bd);font-weight:600}
+.done input{width:20px;height:20px}
+nav{position:sticky;top:0;z-index:5;background:var(--card);border-bottom:1px solid var(--bd);padding:8px 12px}
+nav .in{max-width:820px;margin:0 auto;display:flex;gap:10px;align-items:center}
+nav select{font:inherit;flex:1;min-width:0;padding:6px;border-radius:8px;border:1px solid var(--bd);background:var(--bg);color:var(--tx)}
+.pbar{width:110px;height:8px;background:var(--bd);border-radius:99px;overflow:hidden}
+.pbar i{display:block;height:100%;background:var(--ok);width:0}
+.ptx{font-size:.82rem;color:var(--mut);white-space:nowrap}
+.plan td:first-child{white-space:nowrap;font-weight:600}
+.flow{counter-reset:s}
+.flow>div{counter-increment:s;border:1px solid var(--bd);border-radius:8px;padding:8px 12px 8px 44px;margin:6px 0;position:relative}
+.flow>div:before{content:counter(s);position:absolute;left:10px;top:8px;width:24px;height:24px;border-radius:50%;background:var(--ac);color:#fff;text-align:center;font-weight:700;line-height:24px;font-size:.85rem}
+svg{max-width:100%;height:auto}
+.score{font-size:1.6rem;font-weight:700}
+</style>
+</head>
+<body>
+<nav><div class="in">
+<select id="nav" aria-label="Ir para o módulo"></select>
+<div class="pbar"><i id="pb"></i></div><span class="ptx" id="pt">0/12</span>
+</div></nav>
+<main>
+<h1>Química Quantitativa — estudo guiado em 2 horas</h1>
+<p class="sub">Cromatografia, técnicas inorgânicas, parâmetros de pico, soluções, pH/pKa/tampão e estatística. Cada módulo tem: a ideia em uma frase, uma analogia, o fundamento (o porquê), exemplo resolvido, perguntas "e se…?" e prática. Marque "Concluí" ao fim de cada um; o progresso fica salvo neste navegador.</p>
+
+<section class="mod" id="m0" data-t="0. Plano das 2 horas">
+<span class="tag">Comece aqui · 2 min</span>
+<h2>0. Plano das 2 horas</h2>
+<p>Tempo dividido por igual: 10 minutos por módulo, mais integração e simulado. Use um cronômetro. Quando o tempo do módulo acabar, siga em frente, mesmo que falte algo: anote o ponto e volte no fim.</p>
+<div class="tw"><table class="plan">
+<tr><th>Tempo</th><th>Módulo</th><th>Saída obrigatória</th></tr>
+<tr><td>0:00</td><td>1. Fundamentos</td><td>Definir as duas fases e eluição sem olhar</td></tr>
+<tr><td>0:10</td><td>2. Técnicas inorgânicas</td><td>Dizer o que cada uma mede e quando usar</td></tr>
+<tr><td>0:20</td><td>3. Polaridade</td><td>Prever a ordem de saída em normal e reversa</td></tr>
+<tr><td>0:30</td><td>4. TLC e Rf</td><td>Calcular um Rf e explicar a posição das manchas</td></tr>
+<tr><td>0:40</td><td>5. HPLC/UHPLC</td><td>Escolher a coluna pela pressão e polaridade</td></tr>
+<tr><td>0:50</td><td>— pausa de 5 min, sem tela —</td><td></td></tr>
+<tr><td>0:55</td><td>6. CG e Elite-5</td><td>Ficha da coluna e o que vai para CG</td></tr>
+<tr><td>1:05</td><td>7. Parâmetros de pico</td><td>Calcular k, α, Rs e N</td></tr>
+<tr><td>1:15</td><td>8. Fase móvel e soluções</td><td>Calcular a massa de KH₂PO₄ e montar 30/70</td></tr>
+<tr><td>1:25</td><td>9. pH, pKa e tampão</td><td>pH de ácido forte, fraco e tampão; efeito na retenção</td></tr>
+<tr><td>1:35</td><td>10. Estatística</td><td>Média, mediana, moda, s, CV e teste Q</td></tr>
+<tr><td>1:45</td><td>11. Planejar uma análise</td><td>Resolver 2 casos do começo ao fim</td></tr>
+<tr><td>1:55</td><td>12. Simulado misto</td><td>Nota + lista dos erros para a revisão de amanhã cedo</td></tr>
+</table></div>
+<p><b>Amanhã cedo (15 min):</b> releia as frases azuis de cada módulo e refaça só o que errou no simulado.</p>
+<label class="done"><input type="checkbox"> Concluí</label>
+</section>
+
+<!-- ================= 1 ================= -->
+<section class="mod" id="m1" data-t="1. Fundamentos da cromatografia">
+<span class="tag">10 min</span>
+<h2>1. Fundamentos da cromatografia</h2>
+<p class="frase">Cromatografia separa os componentes de uma amostra porque cada um se distribui de forma diferente entre uma fase que fica parada (estacionária) e uma que se move (móvel).</p>
+<p class="ana"><b>Analogia:</b> imagine pessoas descendo uma rua de compras (a fase móvel é o fluxo de gente). As lojas são a fase estacionária. Quem adora entrar nas lojas demora a chegar ao fim da rua; quem não liga para lojas chega rápido. Todos saem do mesmo ponto, mas chegam em tempos diferentes. Isso é a separação.</p>
+<h3>O fundamento</h3>
+<ul>
+<li><b>Fase estacionária:</b> a parte fixa. Pode ser sólido (adsorvente, ex.: sílica), líquido retido sobre sólido ou gel.</li>
+<li><b>Fase móvel (eluente):</b> líquida ou gasosa. Desloca-se e carrega os analitos. Não pode reagir nem degradar a amostra: ela só interage.</li>
+<li><b>Eluição:</b> a corrida em si, o processo de a fase móvel arrastar os componentes pela fase estacionária.</li>
+<li><b>Por que separa?</b> Cada analito passa parte do tempo "preso" na estacionária e parte "viajando" na móvel. Quanto maior a afinidade pela estacionária, mais tempo preso, mais lento.</li>
+</ul>
+<h3>Orgânicos × inorgânicos</h3>
+<div class="tw"><table>
+<tr><th>Analito</th><th>Técnicas</th><th>Por quê</th></tr>
+<tr><td>Substâncias orgânicas (moléculas)</td><td>HPLC = CLAE (Cromatografia Líquida de Alta Eficiência) e GC = CG (Cromatografia a Gás)</td><td>Moléculas diferentes têm polaridades e volatilidades diferentes, então dá para separá-las entre duas fases.</td></tr>
+<tr><td>Substâncias inorgânicas (elementos)</td><td>ISE, AES/AAS, GFAAS, ICP-MS</td><td>Um elemento (ex.: chumbo) é identificado por propriedades do átomo ou íon, não da molécula. Ver módulo 2.</td></tr>
+</table></div>
+<h3>E se…?</h3>
+<details><summary>E se a fase móvel reagisse com a amostra?</summary>O analito seria destruído ou transformado: você mediria outra substância, ou nada. Por isso a fase móvel deve apenas interagir, nunca degradar.</details>
+<details><summary>E se dois componentes tivessem exatamente a mesma afinidade pelas duas fases?</summary>Andariam juntos e sairiam no mesmo tempo: não há separação. A solução é mudar uma das fases (outra coluna ou outra fase móvel) para criar uma diferença de afinidade.</details>
+<h3>Pratique</h3>
+<div class="ex mcq" data-ok="2"><p>A eluição corresponde a:</p><ol><li>aplicar a amostra na placa</li><li>filtrar o solvente</li><li>a corrida: a fase móvel arrastando os componentes pela fase estacionária</li><li>a revelação da placa</li></ol><div class="why">Eluição = a corrida cromatográfica propriamente dita.</div></div>
+<div class="ex mcq" data-ok="1"><p>Uma fase estacionária NÃO pode ser:</p><ol><li>um sólido adsorvente</li><li>um gás</li><li>um líquido retido sobre sólido</li><li>um gel</li></ol><div class="why">Gás só aparece como fase móvel (na CG). A estacionária é sólido, líquido sobre sólido ou gel.</div></div>
+<div class="ex disc"><p>Discursiva: explique com suas palavras por que a cromatografia consegue separar dois compostos.</p><textarea placeholder="Escreva antes de ver a resposta-modelo"></textarea><div class="why"><b>Modelo:</b> Os componentes se distribuem entre a fase estacionária e a fase móvel. Como cada um tem afinidade diferente pelas duas fases, cada um fica retido por um tempo diferente na estacionária e, portanto, percorre o sistema com velocidade diferente, saindo em tempos distintos.</div></div>
+<label class="done"><input type="checkbox"> Concluí</label>
+</section>
+
+<!-- ================= 2 ================= -->
+<section class="mod" id="m2" data-t="2. Técnicas para inorgânicos">
+<span class="tag">10 min</span>
+<h2>2. Técnicas para inorgânicos (elementos)</h2>
+<p class="frase">Para medir um elemento (Pb, Cd, Na, F⁻…), não se separa moléculas: mede-se uma propriedade do átomo ou do íon, como luz absorvida, luz emitida, potencial elétrico ou massa.</p>
+<p class="ana"><b>Analogia:</b> cada elemento tem uma "impressão digital". A AAS reconhece a impressão pela cor de luz que o átomo absorve; a AES, pela cor que ele emite; o ICP-MS, pela massa (como pesar cada átomo); o ISE, pela "voltagem" que um íon específico gera num eletrodo.</p>
+<div class="tw"><table>
+<tr><th>Técnica</th><th>Como funciona</th><th>Quando usar</th></tr>
+<tr><td><b>ISE</b> — eletrodo íon-seletivo</td><td>Uma membrana responde só a um íon; o potencial medido é proporcional ao log da concentração (equação de Nernst). O eletrodo de pH é um ISE para H⁺.</td><td>Um íon específico, simples e barato (ex.: F⁻ em água, Na⁺, K⁺).</td></tr>
+<tr><td><b>AAS</b> — absorção atômica</td><td>A amostra é atomizada (em geral numa chama). Átomos no estado fundamental absorvem a luz de comprimento de onda específico do elemento. Mais átomos = mais absorção.</td><td>Um elemento por vez, níveis de mg/L.</td></tr>
+<tr><td><b>AES</b> — emissão atômica</td><td>Átomos excitados (calor) voltam ao estado fundamental emitindo luz de comprimento de onda característico.</td><td>Metais alcalinos (Na, K) por fotometria de chama; vários elementos.</td></tr>
+<tr><td><b>GFAAS</b> — AAS com forno de grafite</td><td>Troca a chama por um forno de grafite aquecido eletricamente: toda a amostra é atomizada e fica mais tempo no caminho da luz.</td><td>Muito mais sensível (µg/L), pouco volume de amostra. Ex.: chumbo no sangue.</td></tr>
+<tr><td><b>ICP-MS</b> — plasma + espectrômetro de massa</td><td>Plasma de argônio (milhares de °C) ioniza os átomos; o espectrômetro separa os íons pela razão massa/carga.</td><td>Vários elementos ao mesmo tempo, sensibilidade extrema (ng/L).</td></tr>
+</table></div>
+<h3>E se…?</h3>
+<details><summary>E se eu precisasse medir chumbo em traço numa amostra de sangue muito pequena?</summary>GFAAS: o forno atomiza toda a amostra (poucos µL) e tem sensibilidade muito maior que a chama. ICP-MS também serviria, sendo ainda mais sensível e multielementar.</details>
+<details><summary>E se eu tentasse medir chumbo por HPLC com coluna C-18?</summary>Não faz sentido: a C-18 separa moléculas orgânicas por polaridade. O chumbo é um elemento; precisa de técnica atômica (AAS, GFAAS, ICP-MS).</details>
+<h3>Pratique</h3>
+<div class="ex mcq" data-ok="3"><p>Qual técnica analisa vários elementos ao mesmo tempo com a maior sensibilidade?</p><ol><li>ISE</li><li>AAS com chama</li><li>TLC</li><li>ICP-MS</li></ol><div class="why">ICP-MS: plasma ioniza tudo e o espectrômetro separa por massa; é multielementar e chega a ng/L.</div></div>
+<div class="ex mcq" data-ok="0"><p>A diferença essencial entre AAS e GFAAS é:</p><ol><li>o atomizador: chama na AAS, forno de grafite na GFAAS (mais sensível)</li><li>a GFAAS mede moléculas orgânicas</li><li>a AAS usa espectrômetro de massa</li><li>a GFAAS usa fase móvel líquida</li></ol><div class="why">Ambas medem absorção atômica; o forno de grafite atomiza com mais eficiência e aumenta a sensibilidade.</div></div>
+<div class="ex disc"><p>Discursiva: por que HPLC e CG são indicadas para orgânicos e AAS/ICP-MS para inorgânicos?</p><textarea></textarea><div class="why"><b>Modelo:</b> HPLC e CG separam moléculas pela diferença de interação com duas fases (polaridade, volatilidade). Elementos inorgânicos são identificados pelas propriedades do átomo (absorção ou emissão de luz em comprimento de onda característico, massa, potencial), que as técnicas atômicas e de massa medem diretamente.</div></div>
+<label class="done"><input type="checkbox"> Concluí</label>
+</section>
+
+<!-- ================= 3 ================= -->
+<section class="mod" id="m3" data-t="3. Polaridade: normal × reversa">
+<span class="tag">10 min · o módulo que mais cai</span>
+<h2>3. Polaridade: fase normal × fase reversa</h2>
+<p class="frase">Semelhante retém semelhante: a fase estacionária segura mais o componente de polaridade parecida com a dela.</p>
+<p class="ana"><b>Analogia:</b> óleo e água. Uma gota de óleo "gruda" em superfície oleosa e escorre fácil sobre superfície molhada. Na fase reversa, a coluna é "oleosa" (C-18) e a fase móvel é "aquosa": o composto oleoso (apolar) gruda; o "aquoso" (polar) escorre e sai primeiro.</p>
+<div class="tw"><table>
+<tr><th></th><th>Fase estacionária</th><th>Fase móvel</th><th>Fica mais retido (sai por último)</th><th>Sai primeiro</th></tr>
+<tr><td><b>Normal</b></td><td>Polar (sílica gel, alumina)</td><td>Apolar (ex.: hexano)</td><td>O mais polar</td><td>O mais apolar</td></tr>
+<tr><td><b>Reversa</b></td><td>Apolar (C-18, C-8)</td><td>Polar (água, metanol, tampão)</td><td>O mais apolar</td><td>O mais polar</td></tr>
+</table></div>
+<p><b>De onde vem o nome:</b> a cromatografia começou com sílica (polar), a "normal". Quando inverteram as polaridades, chamaram de "reversa". Lembrando a origem, não se inverte mais.</p>
+<h3>Como saber quem é mais polar?</h3>
+<ul>
+<li>Grupos polares: –OH, –COOH, –NH₂, C=O. Mais grupos desses = mais polar.</li>
+<li>Cadeia de carbono longa = mais apolar.</li>
+<li>Forma ionizada (com carga) é muito mais polar que a neutra (ver módulo 9).</li>
+<li>Exemplo de ordem crescente de polaridade: hexano &lt; tolueno &lt; acetato de etila &lt; acetona &lt; metanol &lt; água.</li>
+</ul>
+<h3>Exemplo resolvido</h3>
+<p>Mistura de tolueno (apolar) e fenol (tem –OH, mais polar) em coluna C-18 com metanol/água.</p>
+<p>1) C-18 = fase reversa (estacionária apolar). 2) O tolueno, apolar, interage mais com a C-18: fica retido. 3) O fenol, mais polar, prefere a fase móvel: sai primeiro. <b>Ordem: fenol, depois tolueno.</b> Em sílica com hexano (fase normal), a ordem se inverte.</p>
+<h3>E se…?</h3>
+<details><summary>E se, na fase reversa, eu aumentar a porcentagem de metanol (diminuir a de água)?</summary>A fase móvel fica menos polar, mais parecida com a C-18. Ela "compete" melhor pelos compostos apolares, que passam a sair mais rápido. Todos os tempos de retenção diminuem. É o jeito de acelerar uma corrida na fase reversa.</details>
+<details><summary>E se, na fase normal (sílica), eu usar um solvente mais polar?</summary>O solvente polar compete com os analitos pelos sítios polares da sílica e "empurra" todos para a frente: todos andam mais rápido (na TLC, todos os Rf aumentam).</details>
+<details><summary>E se eu trocar a C-18 por uma C-8 mantendo tudo igual?</summary>A C-8 é menos apolar (cadeia menor): retém menos os compostos apolares, que saem mais cedo. A ordem geralmente se mantém, mas a corrida fica mais curta.</details>
+<h3>Pratique</h3>
+<div class="ex mcq" data-ok="1"><p>Sílica gel e alumina são fases estacionárias:</p><ol><li>apolares, usadas em fase reversa</li><li>polares, usadas em fase normal</li><li>gasosas</li><li>sem polaridade</li></ol><div class="why">Armadilha clássica: sílica e alumina são POLARES.</div></div>
+<div class="ex mcq" data-ok="0"><p>Em fase reversa, qual sai primeiro: hexano ou etanol?</p><ol><li>Etanol</li><li>Hexano</li><li>Saem juntos</li><li>Nenhum sai</li></ol><div class="why">Fase reversa: o mais polar (etanol, tem –OH) prefere a fase móvel polar e sai primeiro.</div></div>
+<div class="ex mcq" data-ok="2"><p>Na fase normal, o componente mais retido é:</p><ol><li>o mais apolar</li><li>o mais volátil</li><li>o mais polar</li><li>o de menor massa</li></ol><div class="why">Estacionária polar retém o polar.</div></div>
+<div class="ex disc"><p>Discursiva: explique a diferença entre fase normal e reversa e diga quem fica retido em cada uma.</p><textarea></textarea><div class="why"><b>Modelo:</b> Na fase normal, a estacionária (sílica, alumina) é mais polar que a móvel; o componente mais polar interage mais com ela e fica mais retido. Na fase reversa, a estacionária (C-18, C-8) é mais apolar que a móvel; o componente mais apolar fica mais retido e o polar elui primeiro.</div></div>
+<label class="done"><input type="checkbox"> Concluí</label>
+</section>
+
+<!-- ================= 4 ================= -->
+<section class="mod" id="m4" data-t="4. TLC e cálculo de Rf">
+<span class="tag">10 min</span>
+<h2>4. TLC (cromatografia em camada delgada) e Rf</h2>
+<p class="frase">Na TLC, o solvente sobe pela placa de sílica por capilaridade; quem é menos retido pela sílica (menos polar) sobe mais.</p>
+<svg viewBox="0 0 360 230" role="img" aria-label="Esquema da placa de TLC dentro da cuba">
+<rect x="60" y="20" width="240" height="200" rx="8" fill="none" stroke="currentColor" opacity=".5"/>
+<rect x="61" y="185" width="238" height="34" fill="#7a9bff" opacity=".25"/>
+<text x="250" y="208" font-size="11" fill="currentColor">solvente 0,5–1 cm</text>
+<rect x="120" y="35" width="90" height="175" fill="none" stroke="currentColor"/>
+<line x1="120" y1="60" x2="210" y2="60" stroke="#1a7f4b" stroke-dasharray="4 3"/>
+<text x="215" y="63" font-size="11" fill="currentColor">frente do solvente</text>
+<line x1="120" y1="172" x2="210" y2="172" stroke="currentColor" stroke-dasharray="2 3" opacity=".6"/>
+<text x="215" y="175" font-size="11" fill="currentColor">origem (~1 cm)</text>
+<circle cx="165" cy="90" r="7" fill="#e07a2f"/><text x="12" y="94" font-size="11" fill="currentColor">menos polar</text>
+<circle cx="165" cy="140" r="7" fill="#2f5bd8"/><text x="12" y="144" font-size="11" fill="currentColor">mais polar</text>
+<line x1="100" y1="172" x2="100" y2="90" stroke="#e07a2f"/><text x="88" y="130" font-size="10" fill="#e07a2f" transform="rotate(-90 88 130)">d mancha</text>
+</svg>
+<h3>As 4 etapas e o porquê de cada uma</h3>
+<ol>
+<li><b>Aplicar a amostra a ~1 cm da base.</b> Precisa ficar acima do nível do solvente.</li>
+<li><b>Solvente no fundo da cuba, 0,5 a 1,0 cm, abaixo da mancha.</b> Se a mancha tocasse o líquido, a amostra se dissolveria no reservatório em vez de subir pela placa. Papel de filtro na parede da cuba satura a atmosfera com vapor do solvente (evita que o solvente evapore da placa durante a subida, o que distorce a corrida).</li>
+<li><b>Desenvolvimento:</b> o solvente sobe por capilaridade e arrasta os componentes.</li>
+<li><b>Revelação:</b> retira-se a placa, marca-se a frente do solvente e revelam-se as manchas (UV, iodo…).</li>
+</ol>
+<h3>Cálculo do Rf (fator de retenção)</h3>
+<span class="f">Rf = distância percorrida pela mancha ÷ distância percorrida pelo solvente (ambas medidas a partir da origem)</span>
+<p>Rf vai de 0 a 1. Rf perto de 0: muito retido (na sílica, muito polar). Rf perto de 1: quase não retido (apolar). Rf não tem unidade.</p>
+<p><b>Exemplo resolvido:</b> a frente do solvente subiu 8,0 cm a partir da origem; a mancha, 3,2 cm. Rf = 3,2 ÷ 8,0 = <b>0,40</b>.</p>
+<h3>E se…?</h3>
+<details><summary>E se eu colocar solvente acima da linha da amostra?</summary>A amostra se dissolve no solvente do fundo da cuba e não sobe pela placa: não há separação e a corrida é perdida.</details>
+<details><summary>E se eu esquecer de tampar e saturar a cuba?</summary>O solvente evapora da superfície da placa enquanto sobe; a frente fica irregular e os Rf ficam errados e pouco reprodutíveis.</details>
+<details><summary>E se todas as manchas ficarem perto da origem (Rf ≈ 0,05)?</summary>O solvente está apolar demais para arrastar os compostos da sílica. Use um eluente mais polar (ex.: aumentar acetato de etila numa mistura com hexano).</details>
+<h3>Pratique</h3>
+<div class="ex num" data-ans="0.40" data-tol="0.01"><p>Frente do solvente: 6,5 cm. Mancha: 2,6 cm (ambos a partir da origem). Calcule o Rf.</p><input type="text" inputmode="decimal" placeholder="ex.: 0,50"> <button>Verificar</button><span class="fb"></span><div class="why">Rf = 2,6 ÷ 6,5 = 0,40.</div></div>
+<div class="ex num" data-ans="5.4" data-tol="0.05"><p>Um composto tem Rf = 0,60 numa corrida em que o solvente percorreu 9,0 cm. Quantos cm a mancha percorreu?</p><input type="text" inputmode="decimal"> <button>Verificar</button><span class="fb"></span><div class="why">d = Rf × frente = 0,60 × 9,0 = 5,4 cm.</div></div>
+<div class="ex mcq" data-ok="1"><p>Numa placa de sílica, A tem Rf = 0,75 e B tem Rf = 0,20. Qual é mais polar?</p><ol><li>A</li><li>B</li><li>São iguais</li><li>Não dá para saber</li></ol><div class="why">Sílica é polar: o mais polar fica mais retido, perto da origem (Rf menor). B é mais polar.</div></div>
+<label class="done"><input type="checkbox"> Concluí</label>
+</section>
+
+<!-- ================= 5 ================= -->
+<section class="mod" id="m5" data-t="5. HPLC/UHPLC e colunas">
+<span class="tag">10 min</span>
+<h2>5. HPLC/UHPLC: colunas C-18, C-8 e Puroshell</h2>
+<p class="frase">Na HPLC, uma bomba empurra a fase móvel através de uma coluna cheia de partículas; partículas menores separam melhor e mais rápido, mas exigem pressão muito maior (UHPLC).</p>
+<p class="ana"><b>Analogia:</b> empurrar água por um cano cheio de brita é fácil; por um cano cheio de areia fina é muito mais difícil (precisa de mais pressão), mas a areia tem muito mais superfície de contato. Partícula de 5 µm = brita (~3.000 psi). Partícula de 2 µm = areia fina (&gt;10.000 psi).</p>
+<p class="ana"><b>Analogia 2:</b> a C-18 é um "tapete" de cabelos longos e oleosos (18 carbonos) preso na sílica; a C-8 é um tapete de cabelos curtos (8 carbonos). Cabelo longo segura mais os compostos apolares.</p>
+<h3>O fundamento</h3>
+<ul>
+<li><b>C-18 (octadecil):</b> cadeias de 18 C ligadas à sílica por pontes siloxano (Si–O–Si), com grupos trimetilsilil residuais. Superfície apolar → fase reversa.</li>
+<li><b>C-8 (octil):</b> cadeia menor → relativamente <b>mais polar</b> que a C-18 (retém menos os apolares).</li>
+</ul>
+<div class="tw"><table>
+<tr><th>Coluna</th><th>Dimensões</th><th>Partícula</th><th>Pressão</th><th>Uso</th></tr>
+<tr><td>Lichrospher RP-18 (C-18)</td><td>4 × 125 mm</td><td>5 µm</td><td>~3.000 psi (HPLC)</td><td>Orgânicos ácidos, neutros e básicos; alta versatilidade</td></tr>
+<tr><td>Puroshell C-8</td><td>4,6 × 150 mm</td><td>2 µm (faixa 2–3 µm)</td><td>&gt;10.000 psi (UHPLC)</td><td>Mesmos analitos, separação mais rápida; o perfil do cromatograma pode diferir</td></tr>
+</table></div>
+<p><b>Bioindicadores por HPLC (RP-18/C-8):</b> ácido hipúrico, ácido 3-metil-hipúrico, ácido trans,trans-mucônico e ácido mandélico.</p>
+<p class="extra">Além do roteiro (ajuda a raciocinar em caso clínico): são metabólitos urinários de exposição ocupacional. Hipúrico ← tolueno; metil-hipúrico ← xileno; t,t-mucônico ← benzeno; mandélico ← estireno.</p>
+<h3>E se…?</h3>
+<details><summary>E se eu colocar a Puroshell de 2 µm num HPLC que só chega a ~3.000 psi?</summary>O equipamento não gera pressão suficiente para empurrar a fase móvel na vazão adequada através de partículas tão finas: a vazão cai muito ou o sistema trava por sobrepressão. Partícula de 2 µm pede UHPLC.</details>
+<details><summary>E se eu quiser que um composto muito apolar saia mais cedo?</summary>Duas saídas: trocar C-18 por C-8 (retém menos) ou aumentar a proporção de solvente orgânico (metanol) na fase móvel.</details>
+<h3>Pratique</h3>
+<div class="ex mcq" data-ok="2"><p>Um laboratório tem UHPLC acima de 10.000 psi e quer separar rapidamente ácidos, neutros e básicos. Qual coluna?</p><ol><li>Lichrospher RP-18, 5 µm</li><li>Elite-5, 30 m</li><li>Puroshell C-8, 4,6 × 150 mm, 2 µm</li><li>Placa de sílica</li></ol><div class="why">Partícula de 2 µm + pressão &gt;10.000 psi = UHPLC → Puroshell C-8.</div></div>
+<div class="ex mcq" data-ok="0"><p>Em relação à C-18, a C-8 é:</p><ol><li>mais polar, porque tem cadeia menor</li><li>mais apolar, porque tem cadeia menor</li><li>de fase normal</li><li>igual em polaridade</li></ol><div class="why">Menos carbonos = menos apolar = relativamente mais polar.</div></div>
+<div class="ex disc"><p>Discursiva: por que colunas com partículas menores exigem pressão maior, e qual a vantagem?</p><textarea></textarea><div class="why"><b>Modelo:</b> Partículas menores deixam espaços menores entre si, aumentando a resistência à passagem da fase móvel; para manter a vazão é preciso muito mais pressão. Em troca, oferecem maior área de contato e caminhos de difusão mais curtos, o que dá picos mais estreitos (mais eficiência) e corridas mais rápidas.</div></div>
+<label class="done"><input type="checkbox"> Concluí</label>
+</section>
+
+<!-- ================= 6 ================= -->
+<section class="mod" id="m6" data-t="6. CG e coluna Elite-5">
+<span class="tag">10 min</span>
+<h2>6. Cromatografia a gás (CG) e a coluna Elite-5</h2>
+<p class="frase">Na CG a fase móvel é um gás inerte; o analito precisa virar vapor sem se decompor, e a separação depende da volatilidade e da interação com a fase estacionária dentro de uma coluna capilar longa.</p>
+<p class="ana"><b>Analogia:</b> é uma corrida dentro de um forno. O gás de arraste (He, N₂ ou H₂) é o vento. Quem evapora fácil (mais volátil) é levado logo; quem "gosta" de ficar condensado na parede da coluna demora.</p>
+<h3>O fundamento</h3>
+<ul>
+<li>Fase móvel: gás inerte (gás de arraste). Ele praticamente só transporta: quem decide a separação é a fase estacionária e a temperatura.</li>
+<li>Serve para compostos <b>voláteis ou semivoláteis e termicamente estáveis</b>. Compostos não voláteis ou que se decompõem com calor vão para HPLC.</li>
+<li>Aumentar a temperatura do forno faz tudo sair mais rápido.</li>
+</ul>
+<h3>Ficha da Elite-5</h3>
+<div class="tw"><table>
+<tr><td>Composição</td><td>5% difenil-polisiloxano / 95% dimetil-polisiloxano (baixa polaridade, uso geral)</td></tr>
+<tr><td>Comprimento</td><td>30 m (capilar)</td></tr>
+<tr><td>Diâmetro interno</td><td>250 µm</td></tr>
+<tr><td>Temperatura máxima</td><td>250 °C (valor do material de aula)</td></tr>
+<tr><td>Aplicação</td><td>Ácidos e básicos, polares e apolares, numa única análise</td></tr>
+<tr><td>Contaminantes</td><td>Poluentes semivoláteis, hidrocarbonetos aromáticos, pesticidas</td></tr>
+<tr><td>Bioindicadores</td><td>2,5-hexanodiona, fenol, ácido tricloroacético</td></tr>
+</table></div>
+<p><b>Truque para não trocar:</b> HPLC = os ácidos "de nome longo" (hipúrico, metil-hipúrico, mucônico, mandélico). CG = hexanodiona, fenol, tricloroacético.</p>
+<p class="extra">Além do roteiro: 2,5-hexanodiona ← n-hexano; fenol ← benzeno; ácido tricloroacético ← tricloroetileno/tetracloroetileno.</p>
+<h3>E se…?</h3>
+<details><summary>E se eu programar o forno acima de 250 °C?</summary>Ultrapassa o limite da fase estacionária: ela começa a se degradar e "sangrar" (soltar fragmentos), elevando a linha de base e encurtando a vida da coluna.</details>
+<details><summary>E se o analito for uma proteína ou um sal?</summary>Não é volátil e se decompõe ao aquecer: não serve CG. Para moléculas orgânicas não voláteis, HPLC; para elementos, técnicas atômicas.</details>
+<h3>Pratique</h3>
+<div class="ex mcq" data-ok="3"><p>Qual destes é determinado por CG na Elite-5?</p><ol><li>ácido hipúrico</li><li>ácido mandélico</li><li>ácido trans,trans-mucônico</li><li>2,5-hexanodiona</li></ol><div class="why">CG: 2,5-hexanodiona, fenol, ácido tricloroacético. Os outros três são de HPLC.</div></div>
+<div class="ex mcq" data-ok="1"><p>A composição da Elite-5 é:</p><ol><li>95% difenil / 5% dimetil-polisiloxano</li><li>5% difenil / 95% dimetil-polisiloxano</li><li>octadecilsilano em sílica</li><li>alumina</li></ol><div class="why">5% difenil, 95% dimetil. O "5" do nome lembra os 5% de difenil.</div></div>
+<div class="ex disc"><p>Discursiva: que condição o analito precisa ter para ser analisado por CG?</p><textarea></textarea><div class="why"><b>Modelo:</b> Precisa ser volátil (ou semivolátil) e termicamente estável, para ser vaporizado no injetor e percorrer a coluna como gás sem se decompor.</div></div>
+<label class="done"><input type="checkbox"> Concluí</label>
+</section>
+
+<!-- ================= 7 ================= -->
+<section class="mod" id="m7" data-t="7. Parâmetros de pico">
+<span class="tag">10 min · cálculo</span>
+<h2>7. Parâmetros de pico: tR, k, α, Rs e N</h2>
+<p class="frase">O cromatograma mostra cada composto como um pico; a posição diz quanto ele foi retido, a largura diz quão eficiente é a coluna, e a distância entre picos diz se a separação é suficiente.</p>
+<svg viewBox="0 0 380 170" role="img" aria-label="Cromatograma com pico do tempo morto e dois picos">
+<line x1="20" y1="140" x2="370" y2="140" stroke="currentColor"/>
+<text x="330" y="160" font-size="11" fill="currentColor">tempo</text>
+<path d="M60 140 Q66 110 72 140" fill="none" stroke="currentColor"/><text x="52" y="105" font-size="11" fill="currentColor">tM</text>
+<path d="M150 140 C165 140 170 40 180 40 C190 40 195 140 210 140" fill="none" stroke="#2f5bd8" stroke-width="2"/><text x="170" y="32" font-size="11" fill="currentColor">tR1</text>
+<path d="M225 140 C242 140 248 60 260 60 C272 60 278 140 295 140" fill="none" stroke="#e07a2f" stroke-width="2"/><text x="250" y="52" font-size="11" fill="currentColor">tR2</text>
+<line x1="157" y1="150" x2="203" y2="150" stroke="#2f5bd8"/><text x="170" y="164" font-size="10" fill="currentColor">w1</text>
+</svg>
+<div class="tw"><table>
+<tr><th>Parâmetro</th><th>Fórmula</th><th>O que significa</th></tr>
+<tr><td>Tempo de reten­ção (tR)</td><td>lido no gráfico</td><td>Tempo da injeção até o máximo do pico</td></tr>
+<tr><td>Tempo morto (tM ou t0)</td><td>lido no gráfico</td><td>Tempo de um composto que não é retido (só viaja na fase móvel)</td></tr>
+<tr><td>Fator de retenção (k)</td><td><code>k = (tR − tM) / tM</code></td><td>Quantas vezes mais tempo o composto passa na estacionária do que na móvel. Ideal: 1 a 10</td></tr>
+<tr><td>Seletividade (α)</td><td><code>α = k2 / k1</code> (k2 &gt; k1)</td><td>Quão diferente a coluna "enxerga" os dois. α = 1: não separa</td></tr>
+<tr><td>Resolução (Rs)</td><td><code>Rs = 2 (tR2 − tR1) / (w1 + w2)</code></td><td>Rs ≥ 1,5: separação completa (até a linha de base)</td></tr>
+<tr><td>Pratos teóricos (N)</td><td><code>N = 16 (tR / w)²</code> (w na base)<br><code>N = 5,54 (tR / w½)²</code> (largura a meia altura)</td><td>Eficiência: quanto maior N, mais estreitos os picos</td></tr>
+<tr><td>Altura do prato (H)</td><td><code>H = L / N</code></td><td>Quanto menor H, mais eficiente a coluna</td></tr>
+</table></div>
+<p class="ana"><b>Analogia:</b> k é "quanto tempo a pessoa passou nas lojas comparado ao tempo andando". Rs é "dá para tirar uma foto de cada um sem que se sobreponham?". N é "o grupo chega compacto ou espalhado?".</p>
+<h3>Exemplo resolvido</h3>
+<p>tM = 1,0 min; tR1 = 4,0 min; tR2 = 5,0 min; larguras na base w1 = 0,40 min e w2 = 0,50 min; coluna de 150 mm.</p>
+<ul>
+<li>k1 = (4,0 − 1,0)/1,0 = <b>3,0</b>; k2 = (5,0 − 1,0)/1,0 = <b>4,0</b></li>
+<li>α = 4,0/3,0 = <b>1,33</b></li>
+<li>Rs = 2(5,0 − 4,0)/(0,40 + 0,50) = 2,0/0,90 = <b>2,22</b> → separação completa</li>
+<li>N (pico 2) = 16 (5,0/0,50)² = 16 × 100 = <b>1.600 pratos</b></li>
+<li>H = 150 mm / 1.600 = <b>0,094 mm</b></li>
+</ul>
+<h3>E se…?</h3>
+<details><summary>E se os dois picos tiverem o mesmo k?</summary>α = 1: saem juntos, Rs = 0. Nenhuma eficiência resolve; é preciso mudar a química (outra coluna, outra fase móvel, outro pH) para mudar a seletividade.</details>
+<details><summary>E se eu dobrar o comprimento da coluna?</summary>N dobra (N = L/H). A resolução cresce com √N, então aumenta cerca de 1,4 vez, mas a corrida fica mais longa e a pressão aumenta.</details>
+<details><summary>E se Rs = 1,0?</summary>Os picos se sobrepõem um pouco (cerca de 2% de sobreposição): dá para ver dois picos, mas não chegam à linha de base. Para quantificar bem, busque Rs ≥ 1,5.</details>
+<h3>Pratique</h3>
+<div class="ex num" data-ans="3" data-tol="0.02"><p>tM = 1,5 min e tR = 6,0 min. Calcule k.</p><input type="text" inputmode="decimal"> <button>Verificar</button><span class="fb"></span><div class="why">k = (6,0 − 1,5)/1,5 = 4,5/1,5 = 3,0.</div></div>
+<div class="ex num" data-ans="1.33" data-tol="0.02"><p>tR1 = 8,2 min, tR2 = 9,0 min, w1 = w2 = 0,60 min. Calcule Rs.</p><input type="text" inputmode="decimal"> <button>Verificar</button><span class="fb"></span><div class="why">Rs = 2(9,0 − 8,2)/(0,60 + 0,60) = 1,6/1,2 = 1,33. Abaixo de 1,5: separação incompleta.</div></div>
+<div class="ex num" data-ans="2500" data-tol="5"><p>Pico com tR = 10,0 min e largura na base w = 0,80 min. Calcule N.</p><input type="text" inputmode="decimal"> <button>Verificar</button><span class="fb"></span><div class="why">N = 16 (10,0/0,80)² = 16 × 12,5² = 16 × 156,25 = 2.500 pratos.</div></div>
+<label class="done"><input type="checkbox"> Concluí</label>
+</section>
+
+<!-- ================= 8 ================= -->
+<section class="mod" id="m8" data-t="8. Fase móvel e soluções">
+<span class="tag">10 min · cálculo</span>
+<h2>8. Fase móvel: preparo, filtração e cálculos de solução</h2>
+<p class="frase">A fase móvel é uma mistura filtrada de solventes (polares e/ou apolares), podendo ser tamponada e conter sais; ela arrasta os analitos e controla a separação.</p>
+<h3>O fundamento</h3>
+<ul>
+<li><b>Por que filtrar?</b> Para remover partículas em suspensão que obstruiriam tubulações, injetor e o leito empacotado da coluna (partículas de 2–5 µm entopem fácil).</li>
+<li><b>Exemplo da aula:</b> metanol / KH₂PO₄ 0,01 M — 30% / 70%. Metanol = modificador orgânico (controla a "força" da fase móvel). KH₂PO₄ = sal inorgânico em meio aquoso que tampona, controlando o pH (ver módulo 9).</li>
+</ul>
+<h3>Fórmulas</h3>
+<span class="f">n (mol) = C (mol/L) × V (L)     m (g) = n × MM     C1·V1 = C2·V2</span>
+<p>Massa molar do KH₂PO₄: K 39,10 + H 1,01 + P 30,97 + O₄ 64,00 = <b>136,09 g/mol</b>.</p>
+<h3>Exemplo resolvido</h3>
+<p><b>a) Preparar 500 mL de KH₂PO₄ 0,01 M.</b> n = 0,01 × 0,500 = 0,005 mol. m = 0,005 × 136,09 = <b>0,680 g</b>. Dissolver em água e completar a 500 mL em balão volumétrico.</p>
+<p><b>b) Montar 1 L de fase móvel 30/70.</b> 300 mL de metanol + 700 mL da solução de KH₂PO₄ 0,01 M. Filtrar (membrana ~0,45 µm) e desgaseificar.</p>
+<p><b>c) Diluir um estoque.</b> Estoque de KH₂PO₄ 0,10 M; quero 1,0 L a 0,01 M. V1 = (0,01 × 1,0)/0,10 = <b>0,100 L = 100 mL</b> do estoque, completando a 1 L.</p>
+<p class="ana"><b>Analogia para diluição:</b> C1V1 = C2V2 é "a quantidade de soluto não muda, só a água". Se você dilui 10 vezes, a concentração cai 10 vezes.</p>
+<h3>E se…?</h3>
+<details><summary>E se eu não filtrar a fase móvel?</summary>Partículas se acumulam no filtro de entrada, no injetor e na cabeça da coluna: a pressão sobe, picos deformam e a coluna pode ser perdida.</details>
+<details><summary>E se eu inverter para 70% metanol / 30% tampão numa C-18?</summary>A fase móvel fica bem menos polar, mais "forte" na fase reversa: os compostos saem muito mais cedo, podendo sair juntos perto do tM (perda de resolução).</details>
+<h3>Pratique</h3>
+<div class="ex num" data-ans="0.340" data-tol="0.005"><p>Quantos gramas de KH₂PO₄ (136,09 g/mol) para 250 mL de solução 0,01 M?</p><input type="text" inputmode="decimal"> <button>Verificar</button><span class="fb"></span><div class="why">n = 0,01 × 0,250 = 0,0025 mol; m = 0,0025 × 136,09 = 0,340 g.</div></div>
+<div class="ex num" data-ans="150" data-tol="0.5"><p>Para 500 mL de fase móvel metanol/tampão 30/70, quantos mL de metanol?</p><input type="text" inputmode="decimal"> <button>Verificar</button><span class="fb"></span><div class="why">30% de 500 mL = 150 mL de metanol (e 350 mL de tampão).</div></div>
+<div class="ex num" data-ans="25" data-tol="0.2"><p>Estoque 0,20 M. Quantos mL para preparar 500 mL a 0,010 M?</p><input type="text" inputmode="decimal"> <button>Verificar</button><span class="fb"></span><div class="why">V1 = (0,010 × 500)/0,20 = 25 mL.</div></div>
+<label class="done"><input type="checkbox"> Concluí</label>
+</section>
+
+<!-- ================= 9 ================= -->
+<section class="mod" id="m9" data-t="9. pH, pKa, tampão e retenção">
+<span class="tag">10 min · cálculo</span>
+<h2>9. pH, Ka/pKa, tampão e o efeito do pH na cromatografia</h2>
+<p class="frase">O pH decide se um ácido está neutro ou ionizado; ionizado ele é muito mais polar e, na fase reversa, sai mais cedo. O tampão segura o pH para a corrida ser reprodutível.</p>
+<h3>Fórmulas essenciais</h3>
+<span class="f">pH = −log[H⁺]     pOH = −log[OH⁻]     pH + pOH = 14 (25 °C)</span>
+<span class="f">Ácido forte: [H⁺] = C     Base forte: [OH⁻] = C</span>
+<span class="f">Ácido fraco: Ka = [H⁺][A⁻]/[HA]   pKa = −log Ka   [H⁺] ≈ √(Ka·C)</span>
+<span class="f">Tampão (Henderson-Hasselbalch): pH = pKa + log([A⁻]/[HA])</span>
+<p><b>Ka e pKa:</b> Ka grande (pKa pequeno) = ácido mais forte. Cada unidade de pKa a menos = 10 vezes mais forte.</p>
+<h3>Exemplos resolvidos</h3>
+<ul>
+<li>HCl 0,01 M: [H⁺] = 10⁻² → <b>pH 2</b>.</li>
+<li>NaOH 0,001 M: [OH⁻] = 10⁻³ → pOH 3 → <b>pH 11</b>.</li>
+<li>[H⁺] = 3,2 × 10⁻⁴ M → pH = −log(3,2 × 10⁻⁴) = <b>3,49</b>.</li>
+<li>Ácido acético 0,10 M (Ka = 1,8 × 10⁻⁵): [H⁺] = √(1,8 × 10⁻⁶) = 1,34 × 10⁻³ → <b>pH 2,87</b>.</li>
+<li>Tampão acético: 0,10 M acetato + 0,05 M ácido acético (pKa 4,74): pH = 4,74 + log(0,10/0,05) = 4,74 + 0,30 = <b>5,04</b>.</li>
+</ul>
+<p class="ana"><b>Analogia do tampão:</b> é uma esponja de H⁺ com dois lados. Se chega ácido, a base conjugada (A⁻) absorve o H⁺; se chega base, o ácido (HA) solta H⁺ para neutralizar. Funciona melhor quando há quantidades parecidas dos dois: <b>pH ≈ pKa ± 1</b>.</p>
+<h3>O fosfato da fase móvel</h3>
+<p>O ácido fosfórico tem três pKa: <b>2,15; 7,20; 12,35</b>. O KH₂PO₄ fornece H₂PO₄⁻, que pode doar ou aceitar H⁺. Sozinho em água ele dá pH ≈ (2,15 + 7,20)/2 ≈ 4,7. Na prática, ajusta-se o pH (com H₃PO₄ ou base) para perto de um pKa, onde o tampão é mais eficiente.</p>
+<h3>pH na cromatografia (fase reversa)</h3>
+<ul>
+<li>Ácido neutro (HA): menos polar → <b>mais retido</b> na C-18, pico estreito.</li>
+<li>Ácido ionizado (A⁻): carga → muito polar → <b>sai cedo</b>, perto do tM.</li>
+<li>pH = pKa: 50% ionizado. pH = pKa − 2: 99% neutro. pH = pKa + 2: 99% ionizado.</li>
+<li>Fração ionizada de um ácido: <code>1 / (1 + 10^(pKa − pH))</code>.</li>
+<li>Por isso, para analisar ácidos como hipúrico (pKa ≈ 3,6) e mandélico (pKa ≈ 3,4) em C-18, usa-se fase móvel ácida e tamponada: eles ficam neutros, são retidos e dão picos reprodutíveis.</li>
+<li>Para bases, é o contrário: em pH baixo ficam protonadas (com carga) e saem cedo.</li>
+</ul>
+<p class="ana"><b>Analogia:</b> a carga é um "casaco de água". Vestido (ionizado), o ácido fica à vontade na fase móvel aquosa e passa direto pela C-18. Sem casaco (neutro), ele gruda na C-18.</p>
+<h3>E se…?</h3>
+<details><summary>E se o pH da fase móvel ficar exatamente no pKa do analito, sem tampão?</summary>O analito fica metade neutro e metade ionizado; pequenas variações de pH mudam muito essa proporção. Resultado: tempo de retenção instável e picos alargados ou deformados. Regra: trabalhar a ±2 unidades do pKa e tamponar.</details>
+<details><summary>E se eu subir o pH de 2,5 para 6,5 analisando ácido hipúrico em C-18?</summary>A pH 6,5 (3 unidades acima do pKa 3,6) ele fica ~99,9% ionizado: muito polar, sai quase no tM, sem retenção útil.</details>
+<h3>Pratique</h3>
+<div class="ex num" data-ans="12" data-tol="0.02"><p>pH de NaOH 0,010 M?</p><input type="text" inputmode="decimal"> <button>Verificar</button><span class="fb"></span><div class="why">[OH⁻] = 10⁻² → pOH = 2 → pH = 14 − 2 = 12.</div></div>
+<div class="ex num" data-ans="3.37" data-tol="0.03"><p>pH de ácido acético 0,010 M (Ka = 1,8 × 10⁻⁵)?</p><input type="text" inputmode="decimal"> <button>Verificar</button><span class="fb"></span><div class="why">[H⁺] = √(1,8 × 10⁻⁵ × 0,010) = √(1,8 × 10⁻⁷) = 4,24 × 10⁻⁴ → pH = 3,37.</div></div>
+<div class="ex num" data-ans="8.20" data-tol="0.02"><p>Tampão fosfato com [HPO₄²⁻]/[H₂PO₄⁻] = 10 (pKa2 = 7,20). Qual o pH?</p><input type="text" inputmode="decimal"> <button>Verificar</button><span class="fb"></span><div class="why">pH = 7,20 + log 10 = 7,20 + 1 = 8,20.</div></div>
+<div class="ex mcq" data-ok="1"><p>Ácido mandélico (pKa 3,4) em C-18 com fase móvel a pH 5,4. O que esperar?</p><ol><li>Muito retido, pois está neutro</li><li>~99% ionizado, pouco retido, sai cedo</li><li>50% ionizado</li><li>Não interage com a fase móvel</li></ol><div class="why">pH = pKa + 2 → ~99% ionizado → polar → pouco retido na fase reversa.</div></div>
+<label class="done"><input type="checkbox"> Concluí</label>
+</section>
+
+<!-- ================= 10 ================= -->
+<section class="mod" id="m10" data-t="10. Estatística analítica">
+<span class="tag">10 min · cálculo</span>
+<h2>10. Estatística: média, mediana, moda, desvio padrão, CV, exatidão × precisão e teste Q</h2>
+<p class="frase">Uma medida só vale com replicatas: a média diz onde os resultados estão, o desvio padrão diz quão espalhados estão, e a comparação com o valor verdadeiro diz se estão certos.</p>
+<p class="ana"><b>Analogia do alvo de dardos:</b> dardos juntos mas longe do centro = preciso, não exato (erro sistemático). Dardos espalhados em volta do centro = exato na média, mas impreciso (erro aleatório). Juntos e no centro = exato e preciso.</p>
+<div class="tw"><table>
+<tr><th>Medida</th><th>Como calcular</th></tr>
+<tr><td>Média (x̄)</td><td>soma ÷ n</td></tr>
+<tr><td>Mediana</td><td>valor do meio com os dados em ordem (n par: média dos dois centrais). Resiste a valores discrepantes</td></tr>
+<tr><td>Moda</td><td>valor que mais se repete</td></tr>
+<tr><td>Desvio padrão amostral (s)</td><td><code>s = √[ Σ(xi − x̄)² / (n − 1) ]</code></td></tr>
+<tr><td>CV (ou DPR)</td><td><code>CV% = (s / x̄) × 100</code> → precisão relativa</td></tr>
+<tr><td>Erro absoluto / relativo</td><td><code>E = x̄ − valor verdadeiro</code>; <code>Er% = E / verdadeiro × 100</code> → exatidão</td></tr>
+<tr><td>Teste Q (Dixon)</td><td><code>Q = |suspeito − vizinho mais próximo| / (máximo − mínimo)</code>. Se Q calc &gt; Q crit, descarta</td></tr>
+</table></div>
+<p><b>Q crítico (95%):</b> n=3: 0,970 · n=4: 0,829 · n=5: 0,710 · n=6: 0,625 · n=7: 0,568 · n=8: 0,526 · n=9: 0,493 · n=10: 0,466. <span class="extra">(Alguns professores usam 90%: n=3: 0,941 · 4: 0,765 · 5: 0,642 · 6: 0,560. Use a tabela que a prova der.)</span></p>
+<p><b>Erros:</b> sistemático (determinado) desloca todos os resultados para o mesmo lado: calibração errada, reagente impuro, método. Afeta a exatidão e não diminui repetindo. Aleatório (indeterminado) espalha os resultados para os dois lados; afeta a precisão e diminui com mais replicatas.</p>
+<h3>Exemplo resolvido</h3>
+<p>Replicatas de chumbo (mg/L): 10,2; 10,4; 10,3; 10,4; 10,9. Valor verdadeiro: 10,0.</p>
+<ol>
+<li>Em ordem: 10,2 · 10,3 · 10,4 · 10,4 · 10,9. Média = 52,2/5 = 10,44; mediana = 10,4; moda = 10,4.</li>
+<li>Teste Q do 10,9: Q = (10,9 − 10,4)/(10,9 − 10,2) = 0,5/0,7 = 0,714 &gt; 0,710 (n=5, 95%) → <b>descarta</b>.</li>
+<li>Com 10,2 · 10,3 · 10,4 · 10,4: média = 10,325; mediana = 10,35; moda = 10,4.</li>
+<li>Desvios: −0,125; −0,025; +0,075; +0,075. Quadrados somam 0,0275. s = √(0,0275/3) = <b>0,096</b>.</li>
+<li>CV = 0,096/10,325 × 100 = <b>0,93%</b> → muito preciso.</li>
+<li>Erro relativo = (10,325 − 10,0)/10,0 × 100 = <b>+3,25%</b> → todos acima do verdadeiro: preciso, mas com erro sistemático (pouco exato).</li>
+</ol>
+<p>Note que a mediana (10,4) mudou pouco com o valor discrepante; a média (10,44) foi puxada para cima.</p>
+<h3>E se…?</h3>
+<details><summary>E se eu fizer mais replicatas para corrigir um erro sistemático?</summary>Não resolve: todos os resultados continuam deslocados para o mesmo lado. Erro sistemático se corrige calibrando, usando padrão de referência ou mudando o método. Mais replicatas só reduzem o erro aleatório.</details>
+<details><summary>E se Q calc ficar abaixo do Q crit?</summary>O valor fica no conjunto, mesmo parecendo estranho. Só se descarta quando o teste autoriza (ou quando há erro conhecido, como um derramamento anotado).</details>
+<h3>Pratique</h3>
+<p>Dados (mg/L): 5,12; 5,08; 5,10; 5,30; 5,11. Use Q crit = 0,710.</p>
+<div class="ex num" data-ans="0.818" data-tol="0.005"><p>a) Q calculado para 5,30:</p><input type="text" inputmode="decimal"> <button>Verificar</button><span class="fb"></span><div class="why">Em ordem: 5,08 · 5,10 · 5,11 · 5,12 · 5,30. Q = (5,30 − 5,12)/(5,30 − 5,08) = 0,18/0,22 = 0,818 &gt; 0,710 → descarta.</div></div>
+<div class="ex num" data-ans="5.1025" data-tol="0.0006"><p>b) Média após o descarte:</p><input type="text" inputmode="decimal"> <button>Verificar</button><span class="fb"></span><div class="why">(5,08 + 5,10 + 5,11 + 5,12)/4 = 20,41/4 = 5,1025.</div></div>
+<div class="ex num" data-ans="5.105" data-tol="0.0006"><p>c) Mediana após o descarte:</p><input type="text" inputmode="decimal"> <button>Verificar</button><span class="fb"></span><div class="why">n par: média dos dois centrais = (5,10 + 5,11)/2 = 5,105.</div></div>
+<div class="ex num" data-ans="0.0171" data-tol="0.0006"><p>d) Desvio padrão amostral após o descarte:</p><input type="text" inputmode="decimal"> <button>Verificar</button><span class="fb"></span><div class="why">Desvios: −0,0225; −0,0025; +0,0075; +0,0175. Quadrados: 0,000506 + 0,000006 + 0,000056 + 0,000306 = 0,000875. s = √(0,000875/3) = 0,0171.</div></div>
+<div class="ex num" data-ans="0.335" data-tol="0.01"><p>e) CV% após o descarte:</p><input type="text" inputmode="decimal"> <button>Verificar</button><span class="fb"></span><div class="why">CV = 0,0171/5,1025 × 100 = 0,335%.</div></div>
+<label class="done"><input type="checkbox"> Concluí</label>
+</section>
+
+<!-- ================= 11 ================= -->
+<section class="mod" id="m11" data-t="11. Planejar uma análise">
+<span class="tag">10 min · integração</span>
+<h2>11. Planejar uma análise do começo ao fim</h2>
+<p class="frase">Todo o conteúdo vira uma sequência de decisões: o que é o analito, qual técnica, qual coluna, qual fase móvel e pH, como verificar se o resultado é confiável.</p>
+<div class="flow">
+<div><b>Elemento ou molécula?</b> Elemento (Pb, Cd, F⁻) → ISE, AAS/AES, GFAAS (traço, pouca amostra), ICP-MS (multielementar, ultratraço). Molécula orgânica → passo 2.</div>
+<div><b>Volátil e estável ao calor?</b> Sim → CG (Elite-5, até 250 °C). Não (ou é ácido polar não volátil) → HPLC.</div>
+<div><b>Qual fase?</b> Padrão para orgânicos: fase reversa (C-18). Retenção excessiva de apolares → C-8 ou mais metanol. Teste rápido/barato → TLC em sílica (fase normal).</div>
+<div><b>Qual equipamento e partícula?</b> HPLC ~3.000 psi → partícula 5 µm (RP-18). UHPLC &gt;10.000 psi → 2 µm (Puroshell C-8), corrida mais rápida.</div>
+<div><b>Fase móvel:</b> proporção orgânico/aquoso conforme a retenção desejada; analito ionizável → tamponar a pH ≈ pKa − 2 (ácidos); preparar com massa certa, filtrar e desgaseificar.</div>
+<div><b>Avaliar a separação:</b> k entre 1 e 10, Rs ≥ 1,5.</div>
+<div><b>Avaliar o resultado:</b> replicatas → teste Q → média, s, CV (precisão) → comparar com padrão (exatidão, erro relativo).</div>
+</div>
+<h3>Caso 1 — resolvido</h3>
+<p><b>Trabalhador exposto a tolueno. Medir ácido hipúrico na urina.</b></p>
+<ol>
+<li>Molécula orgânica, ácida, polar, não volátil → HPLC.</li>
+<li>Fase reversa: Lichrospher RP-18, 5 µm, HPLC ~3.000 psi (ou Puroshell C-8 2 µm se houver UHPLC).</li>
+<li>Fase móvel metanol / KH₂PO₄ 0,01 M (30/70), pH ácido (abaixo de ~2,6, pois pKa ≈ 3,6) para o hipúrico ficar neutro e ser retido.</li>
+<li>Preparar: 0,680 g de KH₂PO₄ em 500 mL; misturar 300 mL metanol + 700 mL tampão; filtrar.</li>
+<li>Checar Rs ≥ 1,5 entre hipúrico e interferentes; fazer triplicata, teste Q, média ± s, CV.</li>
+</ol>
+<h3>Caso 2 — sua vez</h3>
+<div class="ex disc"><p>Uma amostra de água de rio deve ser analisada para (a) pesticidas e (b) chumbo em nível de µg/L. Planeje: técnica, coluna/equipamento e o porquê de cada escolha.</p><textarea placeholder="Siga os 7 passos do fluxograma"></textarea><div class="why"><b>Modelo:</b> (a) Pesticidas são orgânicos semivoláteis → CG com coluna capilar Elite-5 (5% difenil/95% dimetil-polisiloxano, 30 m × 250 µm, até 250 °C), que analisa compostos polares e apolares numa corrida. (b) Chumbo é elemento inorgânico em traço → GFAAS (forno de grafite, alta sensibilidade, pouco volume) ou ICP-MS. Nos dois: replicatas, teste Q, média, desvio padrão e CV; comparar com padrão para avaliar exatidão.</div></div>
+<div class="ex disc"><p>Caso 3: um analista usa C-18 e o pico do ácido mandélico sai praticamente junto com o tM. Proponha duas correções e justifique.</p><textarea></textarea><div class="why"><b>Modelo:</b> (1) Baixar o pH da fase móvel (tampão a ~pH 2,5, abaixo do pKa ≈ 3,4): o ácido fica neutro, menos polar, e passa a ser retido na C-18. (2) Diminuir a proporção de metanol (fase móvel mais polar/aquosa): a fase móvel fica "mais fraca" na fase reversa e aumenta a retenção.</div></div>
+<label class="done"><input type="checkbox"> Concluí</label>
+</section>
+
+<!-- ================= 12 ================= -->
+<section class="mod" id="m12" data-t="12. Simulado misto">
+<span class="tag">10 min · sem consulta</span>
+<h2>12. Simulado misto</h2>
+<p>Responda tudo e só então toque em <b>Corrigir simulado</b>. Números: use vírgula ou ponto.</p>
+<div id="sim">
+<div class="ex mcq" data-ok="2"><p>1. Em fase reversa, qual elui primeiro: tolueno, fenol ou hexano?</p><ol><li>Hexano</li><li>Tolueno</li><li>Fenol</li><li>Saem juntos</li></ol><div class="why">Fase reversa: o mais polar sai primeiro. Fenol tem –OH.</div></div>
+<div class="ex mcq" data-ok="0"><p>2. O solvente da TLC deve ficar abaixo do ponto de aplicação porque:</p><ol><li>a amostra se dissolveria no reservatório</li><li>a placa quebraria</li><li>o Rf ficaria maior que 1</li><li>a sílica reagiria</li></ol><div class="why">Se tocasse a mancha, a amostra iria para o solvente da cuba.</div></div>
+<div class="ex num" data-ans="0.35" data-tol="0.01"><p>3. Frente do solvente 8,0 cm; mancha 2,8 cm. Rf?</p><input type="text" inputmode="decimal"><span class="fb"></span><div class="why">2,8/8,0 = 0,35.</div></div>
+<div class="ex mcq" data-ok="3"><p>4. Chumbo em sangue, nível de µg/L, pouco volume:</p><ol><li>HPLC C-18</li><li>CG Elite-5</li><li>TLC</li><li>GFAAS</li></ol><div class="why">Elemento em traço com pouca amostra: forno de grafite.</div></div>
+<div class="ex num" data-ans="4" data-tol="0.02"><p>5. tM = 2,0 min; tR = 10,0 min. k?</p><input type="text" inputmode="decimal"><span class="fb"></span><div class="why">(10,0 − 2,0)/2,0 = 4,0.</div></div>
+<div class="ex num" data-ans="2" data-tol="0.02"><p>6. tR1 = 6,0; tR2 = 7,0 min; w1 = 0,4; w2 = 0,6 min. Rs?</p><input type="text" inputmode="decimal"><span class="fb"></span><div class="why">2(1,0)/1,0 = 2,0 → separação completa.</div></div>
+<div class="ex mcq" data-ok="1"><p>7. Coluna para UHPLC acima de 10.000 psi:</p><ol><li>Lichrospher RP-18, 5 µm</li><li>Puroshell C-8, 2 µm</li><li>Elite-5</li><li>Alumina</li></ol><div class="why">Partícula de 2 µm, alta pressão.</div></div>
+<div class="ex num" data-ans="1.361" data-tol="0.005"><p>8. Massa (g) de KH₂PO₄ (136,09 g/mol) para 1,0 L a 0,01 M?</p><input type="text" inputmode="decimal"><span class="fb"></span><div class="why">0,01 mol × 136,09 = 1,361 g.</div></div>
+<div class="ex num" data-ans="3" data-tol="0.02"><p>9. pH de HCl 0,0010 M?</p><input type="text" inputmode="decimal"><span class="fb"></span><div class="why">[H⁺] = 10⁻³ → pH 3.</div></div>
+<div class="ex num" data-ans="5.04" data-tol="0.02"><p>10. Tampão: 0,20 M acetato + 0,10 M ácido acético (pKa 4,74). pH?</p><input type="text" inputmode="decimal"><span class="fb"></span><div class="why">4,74 + log 2 = 4,74 + 0,30 = 5,04.</div></div>
+<div class="ex mcq" data-ok="0"><p>11. Para reter melhor um ácido (pKa 4) em C-18, a fase móvel deve ter pH:</p><ol><li>≈ 2</li><li>≈ 4</li><li>≈ 6</li><li>≈ 10</li></ol><div class="why">pH = pKa − 2 → 99% neutro → mais retido.</div></div>
+<div class="ex num" data-ans="20.4" data-tol="0.05"><p>12. Média de 20,1; 20,5; 20,3; 20,7?</p><input type="text" inputmode="decimal"><span class="fb"></span><div class="why">81,6/4 = 20,4.</div></div>
+<div class="ex mcq" data-ok="2"><p>13. Resultados muito próximos entre si, mas todos 5% acima do valor verdadeiro, indicam:</p><ol><li>exatidão e precisão</li><li>erro aleatório alto</li><li>boa precisão e erro sistemático</li><li>baixa precisão</li></ol><div class="why">Juntos (precisos), deslocados para um lado (sistemático).</div></div>
+<div class="ex mcq" data-ok="1"><p>14. Composição da Elite-5:</p><ol><li>C-18 em sílica</li><li>5% difenil / 95% dimetil-polisiloxano</li><li>95% difenil / 5% dimetil</li><li>sílica gel</li></ol><div class="why">5% difenil, 95% dimetil-polisiloxano.</div></div>
+<div class="ex mcq" data-ok="3"><p>15. Associe: AAS → ?; RP-18 → ?; Elite-5 → ?; sílica em cuba saturada → ?</p><ol><li>CG; TLC; HPLC; elementos</li><li>TLC; CG; elementos; HPLC</li><li>HPLC; elementos; TLC; CG</li><li>elementos; HPLC (~3.000 psi, ác. hipúrico/mandélico); CG (pesticidas, aromáticos, fenol); TLC</li></ol><div class="why">Questão 40 do material: sequência 3-1-4-2, alternativa (A).</div></div>
+</div>
+<p><button id="corrSim">Corrigir simulado</button> <button class="sec" id="resetSim">Refazer</button></p>
+<div id="simRes"></div>
+<label class="done"><input type="checkbox"> Concluí</label>
+</section>
+
+<p class="sub">Critério de pronto: explicar sem olhar normal × reversa, a TLC, as colunas C-18/C-8/Elite-5, o papel e o preparo da fase móvel, e resolver k, Rs, pH, tampão, média, s, CV e teste Q.</p>
+</main>
+
+<script>
+const num=s=>parseFloat(String(s).replace(/\s/g,'').replace(',','.'));
+document.querySelectorAll('.mcq').forEach(ex=>{
+  const lis=[...ex.querySelectorAll('li')];
+  lis.forEach((li,i)=>li.onclick=()=>{
+    if(ex.classList.contains('locked'))return;
+    lis.forEach(l=>l.classList.remove('sel'));li.classList.add('sel');ex.dataset.sel=i;
+    if(!ex.closest('#sim'))checkMcq(ex);
+  });
+});
+function checkMcq(ex){
+  const ok=+ex.dataset.ok,sel=ex.dataset.sel===undefined?-1:+ex.dataset.sel;
+  ex.querySelectorAll('li').forEach((l,i)=>{l.classList.toggle('right',i===ok);l.classList.toggle('wrong',i===sel&&i!==ok)});
+  ex.classList.add('show','locked');ex.classList.toggle('bad',sel!==ok);return sel===ok;
+}
+function checkNum(ex){
+  const v=num(ex.querySelector('input').value),a=+ex.dataset.ans,t=+ex.dataset.tol;
+  const ok=!isNaN(v)&&Math.abs(v-a)<=t;
+  ex.querySelector('.fb').textContent=isNaN(v)?'✘ em branco':(ok?'✔ correto':'✘ incorreto');
+  ex.querySelector('.fb').style.color=ok?'var(--ok)':'var(--no)';
+  ex.classList.add('show');ex.classList.toggle('bad',!ok);return ok;
+}
+document.querySelectorAll('.num').forEach(ex=>{
+  const b=ex.querySelector('button');if(b)b.onclick=()=>checkNum(ex);
+  ex.querySelector('input').addEventListener('keydown',e=>{if(e.key==='Enter'&&!ex.closest('#sim'))checkNum(ex)});
+});
+document.querySelectorAll('.disc').forEach(ex=>{
+  const b=document.createElement('button');b.className='sec';b.textContent='Ver resposta-modelo';
+  b.onclick=()=>ex.classList.add('show');ex.insertBefore(b,ex.querySelector('.why'));
+});
+document.getElementById('corrSim').onclick=()=>{
+  const items=[...document.querySelectorAll('#sim .ex')];let a=0;const erros=[];
+  items.forEach((ex,i)=>{const ok=ex.classList.contains('mcq')?checkMcq(ex):checkNum(ex);if(ok)a++;else erros.push(i+1)});
+  const pct=Math.round(100*a/items.length);
+  const msg=pct<60?'Abaixo de 60%: revise os módulos 3, 7 e 9 e refaça.':pct<=80?'Entre 60% e 80%: refaça os módulos ligados às questões erradas.':'Acima de 80%: pronto. Amanhã cedo, revise só os erros.';
+  document.getElementById('simRes').innerHTML=`<p class="score">${a}/${items.length} (${pct}%)</p><p>${msg}</p>${erros.length?'<p>Questões erradas: '+erros.join(', ')+'</p>':''}`;
+};
+document.getElementById('resetSim').onclick=()=>{
+  document.querySelectorAll('#sim .ex').forEach(ex=>{
+    ex.classList.remove('show','bad','locked');delete ex.dataset.sel;
+    ex.querySelectorAll('li').forEach(l=>l.classList.remove('sel','right','wrong'));
+    const i=ex.querySelector('input');if(i){i.value='';ex.querySelector('.fb').textContent=''}
+  });
+  document.getElementById('simRes').innerHTML='';
+};
+// navegação e progresso
+const mods=[...document.querySelectorAll('.mod')],nav=document.getElementById('nav');
+mods.forEach(m=>{const o=document.createElement('option');o.value=m.id;o.textContent=m.dataset.t;nav.appendChild(o)});
+nav.onchange=()=>document.getElementById(nav.value).scrollIntoView({behavior:'smooth'});
+const KEY='qq-estudo-progresso';let saved={};
+try{saved=JSON.parse(localStorage.getItem(KEY)||'{}')}catch(e){}
+function prog(){
+  const n=mods.filter(m=>m.querySelector('.done input').checked).length;
+  document.getElementById('pt').textContent=n+'/'+mods.length;
+  document.getElementById('pb').style.width=(100*n/mods.length)+'%';
+}
+mods.forEach(m=>{const c=m.querySelector('.done input');c.checked=!!saved[m.id];
+  c.onchange=()=>{saved[m.id]=c.checked;try{localStorage.setItem(KEY,JSON.stringify(saved))}catch(e){}prog()}});
+prog();
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)nav.value=e.target.id}),{rootMargin:'-40% 0px -55% 0px'});
+mods.forEach(m=>io.observe(m));
+</script>
+</body>
+</html>
