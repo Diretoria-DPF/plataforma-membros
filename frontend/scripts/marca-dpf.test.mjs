@@ -26,6 +26,7 @@ const PERMITIDOS = new Set([
   'frontend/index.html', // Perfil > Sobre e <meta name="author">
   'frontend/creditos.js', // tela de créditos (easter egg)
   'frontend/404.html', // meta author (e marca d'água sem texto)
+  'frontend/erro.html', // tela de falha: meta author (e marca d'água sem texto), como o 404
   'frontend/humans.txt',
   'frontend/_headers', // frame-ancestors da /demo embutida no portfólio (cabeçalho, nunca texto visível)
   'frontend/scripts/marca-dpf.test.mjs',
