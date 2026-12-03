@@ -4,6 +4,15 @@ Mudanças relevantes da plataforma, da mais recente para a mais antiga. As datas
 
 ## [Não publicado]
 
+### Adicionado (03/12/2026: telas de erro da LAIFT)
+- **Tela de falha (`erro.html`)**: aparece quando o servidor responde com erro 5xx ou a rede cai e a página não está no aparelho.
+  - Tem a logo da LAIFT, "Tentar novamente", Página inicial, Blog, Instagram (@laift.liga) e Voltar.
+  - Volta sozinha quando a conexão retorna.
+  - O service worker guarda a tela no aparelho (cache v61), então ela abre sem rede.
+- **404 redesenhado** no mesmo padrão: logo, "Ir para a página inicial", Blog, Instagram e Voltar. Funciona no claro e no escuro.
+- **E2E `paginas-erro` no CI**: confere logo, links, alvos de 44 px, axe, rolagem e o "Tentar novamente" no celular e no desktop.
+- **Limitação:** quem nunca abriu o site (sem service worker) e pega o Cloudflare fora do ar vê a página padrão do Cloudflare. Para cobrir esse caso, configure as páginas de erro personalizadas no painel do Cloudflare.
+
 ### Adicionado (03/12/2026: operação)
 - **Monitor de produção (OPS-01)** em `.github/workflows/monitor.yml`: a cada 30 minutos roda `tools/ci/smoke.mjs` contra o site e a API, com 3 tentativas espaçadas.
   - Se falhar, abre (ou comenta) a issue "Monitor: produção fora do ar", e o GitHub avisa por e-mail quem acompanha o repositório.

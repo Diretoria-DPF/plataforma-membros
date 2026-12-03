@@ -147,9 +147,9 @@ test('build.js copia robots.txt, sitemap.xml e llms.txt para o dist', () => {
   }
 });
 
-// Páginas de primeiro nível geradas/tratadas fora do sitemap-fonte: index (é "/"), 404 (nunca indexável),
+// Páginas de primeiro nível geradas/tratadas fora do sitemap-fonte: index (é "/"), 404 e erro (telas de erro, nunca indexáveis),
 // blog e biblioteca (o build escreve /blog, os posts e /biblioteca entre marcadores no sitemap do dist).
-const FORA_DO_SITEMAP_FONTE = new Set(['index.html', '404.html', 'blog.html', 'biblioteca.html']);
+const FORA_DO_SITEMAP_FONTE = new Set(['index.html', '404.html', 'erro.html', 'blog.html', 'biblioteca.html']);
 
 test('sitemap.xml (fonte): toda página pública de primeiro nível está listada', () => {
   const sitemap = read('sitemap.xml');
