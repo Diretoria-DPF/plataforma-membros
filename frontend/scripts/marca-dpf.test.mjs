@@ -26,6 +26,7 @@ const PERMITIDOS = new Set([
   'frontend/index.html', // Perfil > Sobre e <meta name="author">
   'frontend/creditos.js', // tela de créditos (easter egg)
   'frontend/404.html', // meta author (e marca d'água sem texto)
+  'frontend/erro.html', // tela de falha: meta author (e marca d'água sem texto), como o 404
   'frontend/humans.txt',
   'frontend/_headers', // frame-ancestors da /demo embutida no portfólio (cabeçalho, nunca texto visível)
   'frontend/scripts/marca-dpf.test.mjs',
@@ -173,7 +174,7 @@ test('créditos no LICENSE e no README', () => {
   assert.match(fs.readFileSync(path.join(repo, 'README.md'), 'utf8'), /dpflabs\.com/);
 });
 
-test('cache sobe uma vez: v60 no sw.js e no index.html', () => {
-  assert.match(read('sw.js'), /CACHE_PREFIX \+ 'v60'/);
-  assert.match(read('index.html'), /data-app-version="v60"/);
+test('cache sobe uma vez: v61 no sw.js e no index.html', () => {
+  assert.match(read('sw.js'), /CACHE_PREFIX \+ 'v61'/);
+  assert.match(read('index.html'), /data-app-version="v61"/);
 });

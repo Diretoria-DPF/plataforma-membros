@@ -1,0 +1,28 @@
+/*
+ * Plataforma de Membros LAIFT
+ * © 2026 Daniel Pires Francisco. Todos os direitos reservados.
+ * Licença proprietária: ver LICENSE na raiz do repositório.
+ */
+/* Telas de erro da LAIFT (404.html e erro.html): marca, mensagem e saídas (tentar de novo, Início, blog, Instagram).
+   Leve de propósito: a tela de falha vive no cache do aparelho e precisa abrir sem rede. Claro e escuro pelos tokens. */
+.err-pagina { min-height: 100vh; min-height: 100dvh; display: grid; place-items: center; padding: 24px 16px; box-sizing: border-box; background: var(--laift-bg, #f6f4ef); color: var(--laift-text, #1c2333); font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+.err-cartao { width: 100%; max-width: 460px; padding: 28px 22px; border: 1px solid var(--laift-border, #dcd8cf); border-radius: 18px; background: var(--laift-surface, #fff); box-shadow: 0 10px 30px rgba(15, 30, 40, 0.08); text-align: center; box-sizing: border-box; }
+.err-marca { display: block; width: 72px; height: 72px; margin: 0 auto 10px; border-radius: 18px; }
+.err-selo { display: inline-block; margin: 0 0 8px; padding: 3px 10px; border-radius: 999px; background: var(--laift-primary-soft, #e1f4f0); color: var(--laift-primary-strong, #0b5349); font-size: 0.8rem; font-weight: 700; letter-spacing: 0.04em; }
+.err-titulo { margin: 4px 0 8px; font-size: 1.5rem; line-height: 1.25; }
+.err-texto { margin: 0 0 20px; color: var(--laift-muted, #5b6478); line-height: 1.5; }
+.err-acoes { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.err-botao { display: flex; align-items: center; justify-content: center; gap: 8px; min-height: 48px; padding: 10px 12px; border: 1px solid var(--laift-border, #dcd8cf); border-radius: 12px; background: var(--laift-surface, #fff); color: var(--laift-text, #1c2333); font: inherit; font-weight: 600; text-decoration: none; cursor: pointer; box-sizing: border-box; }
+.err-botao:hover { border-color: var(--laift-primary, #0f6f62); }
+.err-botao:focus-visible { outline: 3px solid var(--laift-focus-color, #0f6f62); outline-offset: 2px; }
+.err-botao--principal { grid-column: 1 / -1; background: var(--laift-primary, #0f6f62); border-color: var(--laift-primary, #0f6f62); color: #fff; }
+.err-botao--principal:hover { background: var(--laift-primary-strong, #0b5349); }
+.err-icone { width: 20px; height: 20px; flex: none; }
+.err-rodape { margin: 18px 0 0; font-size: 0.85rem; color: var(--laift-muted, #5b6478); }
+.err-rodape code { font-size: 0.85em; }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .err-botao--principal { color: #06201c; }
+}
+:root[data-theme="dark"] .err-botao--principal { color: #06201c; }
+.err-acoes > .err-botao:last-child:nth-child(even) { grid-column: 1 / -1; }
+@media (max-width: 340px) { .err-acoes { grid-template-columns: 1fr; } }
