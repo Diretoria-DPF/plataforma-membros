@@ -373,6 +373,9 @@ O site é um PWA: `frontend/manifest.webmanifest`, ícones em `frontend/icons/`
   - O 5xx **nunca** é gravado no cache. A troca acontece só na entrega.
   - Um 503 de manutenção proposital passa como veio se trouxer o cabeçalho
     `X-LAIFT-Manutencao`.
+    - Hoje nada envia esse cabeçalho; ele fica reservado.
+    - Para uma página de manutenção, envie-o pela regra de resposta do
+      Cloudflare ou pelo Worker de manutenção.
   - A tela de falha muda o texto quando o aparelho está sem internet e
     recarrega sozinha quando a conexão volta.
   - Um 404 tem página própria (`404.html`) e passa direto.
@@ -388,6 +391,10 @@ O site é um PWA: `frontend/manifest.webmanifest`, ícones em `frontend/icons/`
 
   O teste `scripts/erro-pagina.test.mjs` recusa `.html` no PRECACHE. O e2e
   `paginas-erro` roda o `sw.js` de verdade com o 307 imitado.
+
+  Num servidor local sem URL limpa (fora do harness e do `wrangler dev`), o
+  `/erro` dá 404 e o service worker cai na casca do Início. Em produção, o
+  `/erro` existe.
 - **Atualizações:** quem está online recebe a versão nova no carregamento
   seguinte. Para descartar os caches antigos de todo mundo, suba a versão em
   `frontend/sw.js` (`CACHE_NAME = CACHE_PREFIX + 'vN'`) **e** em

@@ -24,5 +24,6 @@
 /* Logo (selo escuro) legível no tema escuro: disco claro atrás. */
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .err-marca { background: #f4f3ef; padding: 4px; border-radius: 50%; box-sizing: border-box; } }
 :root[data-theme="dark"] .err-marca { background: #f4f3ef; padding: 4px; border-radius: 50%; box-sizing: border-box; }
+/* Voltar (último) sozinho ocupa a linha; :nth-child conta os ocultos: mudou a ordem, confira a tela sem rede. */
 .err-acoes > .err-botao:last-child:nth-child(even) { grid-column: 1 / -1; }
 @media (max-width: 340px) { .err-acoes { grid-template-columns: 1fr; } }

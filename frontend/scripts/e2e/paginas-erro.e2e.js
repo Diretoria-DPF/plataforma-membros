@@ -19,11 +19,12 @@ const FALHA = 'Não foi possível carregar a plataforma';
 
 async function comServiceWorker() {
   const { chromium } = loadPlaywright();
-  const server = await startStaticServer({ cf307: true, status: { '/__e2e/503': 503 } });
+  const server = await startStaticServer({ cf307: true, status: { '/__e2e/503': 503 }, host: 'localhost' });
   const base = `http://localhost:${server.address().port}/`;
   const browser = await chromium.launch();
+  let context;
   try {
-    const context = await browser.newContext({ viewport: { width: 375, height: 812 } });
+    context = await browser.newContext({ viewport: { width: 375, height: 812 } });
     const pg = await context.newPage();
     pg.setDefaultTimeout(15000);
     await pg.goto(base, { waitUntil: 'domcontentloaded' });
@@ -60,11 +61,12 @@ async function comServiceWorker() {
     check((await pg.textContent('[data-erro-selo]').catch(() => '')) === 'Sem conexão', 'SW: sem rede, o selo diz "Sem conexão"');
     check(await pg.locator('[data-erro-online]').evaluateAll((as) => as.every((a) => a.hidden)), 'SW: sem rede, blog e Instagram ficam ocultos');
     await pg.click('[data-erro-tentar]');
-    check(/Ainda sem conexão/.test(await pg.textContent('[data-erro-texto]')), 'SW: "Tentar novamente" sem rede avisa em vez de recarregar');
+    const avisou = await pg.waitForFunction(() => /Ainda sem conexão/.test(document.querySelector('[data-erro-texto]').textContent), null, { timeout: 5000 }).then(() => true, () => false);
+    check(avisou, 'SW: "Tentar novamente" sem rede avisa em vez de recarregar');
     await pg.goto(base + '?utm_source=e2e', { waitUntil: 'domcontentloaded' }).catch(() => {});
     check((await pg.locator('.err-cartao').count()) === 0 && /data-app-version/.test(await pg.content()), 'SW: sem rede, o Início (mesmo com ?query) abre a casca do app');
-    await context.setOffline(false);
   } finally {
+    if (context) await context.setOffline(false).catch(() => {});
     await browser.close();
     server.close();
   }

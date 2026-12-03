@@ -69,6 +69,7 @@ function loadPlaywright() {
  * @param {boolean} [opts.cf307]  imita o Cloudflare (html_handling auto-trailing-slash): /x.html responde 307 para /x
  *   (e /index.html para /). Pega service worker que guarda resposta redirecionada.
  * @param {Object<string, number>} [opts.status]  caminho → status (ex.: { '/__e2e/503': 503 }) com corpo HTML simples.
+ * @param {string} [opts.host]  endereço de escuta (padrão 127.0.0.1; 'localhost' para testes com service worker).
  */
 function startStaticServer(opts = {}) {
   if (!fs.existsSync(path.join(DIST, 'index.html'))) {
@@ -113,7 +114,7 @@ function startStaticServer(opts = {}) {
       res.end(responseBody);
     });
   });
-  return new Promise((resolve) => server.listen(0, '127.0.0.1', () => resolve(server)));
+  return new Promise((resolve) => server.listen(0, opts.host || '127.0.0.1', () => resolve(server)));
 }
 
 /**
