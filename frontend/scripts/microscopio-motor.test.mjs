@@ -182,3 +182,19 @@ test('áreas M2 a M4: todo desenho existe e cabe no quadro', async () => {
   const src = await readFile(new URL('../modulos/microscopio/jogo-desenho-areas.js', import.meta.url), 'utf8');
   for (const e of AR.ESTRUTURAS) assert.ok(src.includes(`'${e.id}':`) || src.includes(` ${e.id}:`), `${e.id}: sem desenho`);
 });
+
+test('fotos das áreas M2 a M4: licença aberta, crédito completo, estrutura existente e nome neutro', async () => {
+  const { readFile, stat } = await import('node:fs/promises');
+  const AR = require('../modulos/microscopio/jogo-dados-areas.js');
+  const j = JSON.parse(await readFile(new URL('../modulos/microscopio/fotos/areas/fotos.json', import.meta.url), 'utf8'));
+  assert.ok(j.fotos.length >= 8);
+  for (const f of j.fotos) {
+    assert.ok(AR.ESTRUTURAS.some((e) => e.id === f.id), `${f.id}: estrutura existe`);
+    assert.match(f.licenca, /^(CC BY(-SA)? [1-4]\.0|CC0|Public domain)$/, f.id);
+    assert.ok(f.autor && f.licencaUrl && f.alteracoes && f.tecnica, f.id);
+    assert.match(f.pagina, /^https:\/\/commons\.wikimedia\.org\/wiki\/File:/, f.id);
+    assert.match(f.arquivo, /^area-\d{2}\.webp$/, `${f.id}: nome neutro`);
+    const st = await stat(new URL('../modulos/microscopio/fotos/areas/' + f.arquivo, import.meta.url));
+    assert.ok(st.size > 5000 && st.size < 300000, f.arquivo);
+  }
+});

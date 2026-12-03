@@ -22,6 +22,7 @@ const laminas = new Set(LD.laminas.laminas.map((l) => l.id));
 const organelas = new Set(LD.celula.organelas.map((o) => o.id));
 const celulasSangue = new Set(sangue.celulas.map((c) => c.id));
 const areas = new Set(['hematologia'].concat(AR.AREAS.map((a) => a.id)));
+const sidsAtlas = new Set(JSON.parse(fs.readFileSync(new URL('../modulos/anatomia-3d/data/atlas/generated/structures.boot.json', import.meta.url), 'utf8')).map((e) => e.sid));
 
 test('mapa: a raiz é o corpo, cada filho existe e fica exatamente um nível abaixo', () => {
   assert.equal(MD.NOS[MD.RAIZ].nivel, 'corpo');
@@ -51,10 +52,12 @@ test('mapa: ligações apontam para lâmina, célula do sangue, organela e área
     if (n.sangue) assert.ok(celulasSangue.has(n.sangue), `${id}: célula ${n.sangue}`);
     for (const o of n.organelas || []) assert.ok(organelas.has(o), `${id}: organela ${o}`);
     if (n.micro) assert.ok(areas.has(n.micro), `${id}: área ${n.micro}`);
+    if (n.atlas) assert.ok(sidsAtlas.has(n.atlas.sid) && n.atlas.rotulo, `${id}: estrutura ${n.atlas.sid} no Atlas 3D`);
     if (n.nivel === 'celula') assert.ok((n.organelas || []).length >= 1, `${id}: ao menos uma organela`);
   }
   // As 8 lâminas do quiz aparecem no mapa.
   const usadas = new Set(Object.values(MD.NOS).map((n) => n.lamina).filter(Boolean));
   for (const l of laminas) assert.ok(usadas.has(l), `lâmina ${l} fora do mapa`);
   assert.ok(comLamina >= 8);
+  assert.ok(Object.values(MD.NOS).filter((n) => n.atlas).length >= 10, 'ao menos 10 órgãos ligados ao Atlas 3D');
 });

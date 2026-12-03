@@ -66,6 +66,12 @@
           credito: 'Na legenda da foto: autor, link da página do arquivo no Commons e licença.',
         },
         {
+          nome: 'Fotos de parasitologia e urinálise (via Wikimedia Commons)', site: 'https://commons.wikimedia.org/',
+          licenca: 'CC BY 4.0, CC BY-SA 4.0, CC BY-SA 3.0, CC BY 2.0 e domínio público, por arquivo', licencaUrl: CC_BY_SA_4, conferidaEm: 'API do Wikimedia Commons, arquivo por arquivo (03/12/2026)',
+          uso: 'Fotos reais no Microscópio (parasitologia e urinálise): Ajay Kumar Chaurasiya (ovos de Ascaris e Enterobius, cilindros, oxalato de cálcio e piócitos), Joel Mills (ovo de ancilostomídeo), Rian Kabir (cilindro hemático), Dr Graham Beards (P. falciparum em anel) e CDC/PHIL (ovo de Schistosoma mansoni, domínio público). Reduzidas e convertidas para WebP pela LAIFT; as versões convertidas das obras CC BY-SA seguem a mesma licença.',
+          credito: 'Na legenda da foto: autor e licença; o link da página do arquivo aparece depois da resposta.',
+        },
+        {
           nome: 'Z-Anatomy (Lluís Vinent)', site: 'https://github.com/Z-Anatomy/Models-of-human-anatomy',
           licenca: 'CC BY-SA 4.0', licencaUrl: CC_BY_SA_4, conferidaEm: 'declaração do projeto, registrada em models/LICENSES/ATTRIBUTION.md',
           uso: 'Modelos 3D dos sistemas do corpo no Atlas 3D. As versões adaptadas (mais leves) seguem a mesma licença.',

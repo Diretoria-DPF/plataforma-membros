@@ -46,6 +46,10 @@ module.exports = async function laminasMapa() {
       for (const [no, nivel] of [['sis-resp', 'Sistema'], ['org-pulmao', 'Órgão'], ['tec-alveolo', 'Tecido']]) {
         await f.click(`.mp-item[data-no="${no}"]`);
         await f.waitForFunction((n) => (document.querySelector('.mp-nivel') || {}).textContent === n, nivel);
+        if (no === 'org-pulmao') {
+          const atlas = await f.getAttribute('.mp-atlas', 'href');
+          check(/^\.\.\/anatomia-3d\/index\.html#sid=za%3Asuperior-lobe-of-right-lung$/.test(atlas || ''), `${tag}: o órgão abre no Atlas 3D (${atlas})`);
+        }
       }
       check((await f.locator('.mp-trilha li').count()) === 4, `${tag}: a trilha mostra corpo › sistema › órgão › tecido`);
       const foto = await f.evaluate(() => { const i = document.querySelector('.mp-cartao figure.lf-foto img'); return i ? { src: i.getAttribute('src'), credito: (document.querySelector('.mp-cartao .lf-credito') || {}).textContent || '' } : null; });

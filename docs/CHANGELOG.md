@@ -4,6 +4,15 @@ Mudanças relevantes da plataforma, da mais recente para a mais antiga. As datas
 
 ## [Não publicado]
 
+### Adicionado (03/12/2026: fotos reais nas áreas novas e Mapa ligado ao Atlas 3D)
+- **Fotos reais na fase de desafio do Microscópio:** 10 fotos de licença aberta conferida no Commons.
+  - **Parasitologia:** ovos de Ascaris, ancilostomídeo, Enterobius e Schistosoma mansoni, e Plasmodium falciparum em anel.
+  - **Urinálise:** cilindros granuloso, hemático e hialino, oxalato de cálcio e piócitos.
+  - A rodada mostra a foto inteira na ocular, com o botão "Comparar com o desenho".
+  - O crédito traz autor, técnica e licença; o link da página do arquivo só aparece depois da resposta.
+  - Escolhidas entre 31 candidatas. Microbiologia segue com os desenhos.
+- **Mapa do corpo → Atlas 3D:** 10 órgãos (coração, pulmão, duodeno, fígado, rim, bexiga, medula espinal, bíceps, pele e medula óssea no fêmur) abrem a estrutura no Atlas pelo link `#sid=`.
+
 ### Adicionado (02/12/2026: C1, mapa em níveis)
 - **Mapa do corpo**, aba nova do Lâminas e célula: o caminho vai do corpo humano ao sistema, ao órgão, ao tecido e ao tipo celular. Uma trilha clicável permite subir de nível a qualquer momento.
 - **O que entra:** 8 sistemas, 14 órgãos, 16 tecidos e 26 tipos celulares.
