@@ -229,6 +229,54 @@
    "fonte": "Wikimedia Commons",
    "alteracoes": "reduzida e convertida para WebP pela LAIFT",
    "original": "File:Neisseria gonorrhoeae bacteria (Gram stain).jpg"
+  },
+  {
+   "id": "coronavirus",
+   "arquivo": "area-20.webp",
+   "tecnica": "Microscopia eletrônica de transmissão (SARS-CoV-2; cores acrescentadas pelo autor)",
+   "autor": "National Institute of Allergy and Infectious Diseases (NIAID)",
+   "licenca": "CC BY 2.0",
+   "licencaUrl": "https://creativecommons.org/licenses/by/2.0/",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Novel_Coronavirus_SARS-CoV-2_(49597020648).jpg",
+   "fonte": "Wikimedia Commons",
+   "alteracoes": "reduzida e convertida para WebP pela LAIFT",
+   "original": "File:Novel Coronavirus SARS-CoV-2 (49597020648).jpg"
+  },
+  {
+   "id": "entamoeba-cisto",
+   "arquivo": "area-21.webp",
+   "tecnica": "Fezes, coloração tricrômica, 1000x",
+   "autor": "Stefan Walkowski",
+   "licenca": "CC BY-SA 4.0",
+   "licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Entamoeba_histolytica_binucleate_cyst.jpg",
+   "fonte": "Wikimedia Commons",
+   "alteracoes": "reduzida e convertida para WebP pela LAIFT",
+   "original": "File:Entamoeba histolytica binucleate cyst.jpg"
+  },
+  {
+   "id": "levedura-urina",
+   "arquivo": "area-22.webp",
+   "tecnica": "Sedimento urinário a fresco, 400x",
+   "autor": "Mediocreclementine",
+   "licenca": "CC0",
+   "licencaUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Lone_budding_yeast_in_a_wet_preparation_slide_of_urine_(400x.).jpg",
+   "fonte": "Wikimedia Commons",
+   "alteracoes": "reduzida e convertida para WebP pela LAIFT",
+   "original": "File:Lone budding yeast in a wet preparation slide of urine (400x.).jpg"
+  },
+  {
+   "id": "cryptococcus",
+   "arquivo": "area-23.webp",
+   "tecnica": "Cultura, tinta da China",
+   "autor": "Ajay Kumar Chaurasiya",
+   "licenca": "CC BY-SA 4.0",
+   "licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Cryptococcus_neoformans_in_India_Ink_from_culture_Microscopic_Footage.jpg",
+   "fonte": "Wikimedia Commons",
+   "alteracoes": "reduzida e convertida para WebP pela LAIFT",
+   "original": "File:Cryptococcus neoformans in India Ink from culture Microscopic Footage.jpg"
   }
  ]
 }

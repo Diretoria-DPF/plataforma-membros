@@ -4,6 +4,10 @@ Mudanças relevantes da plataforma, da mais recente para a mais antiga. As datas
 
 ## [Não publicado]
 
+### Adicionado (03/12/2026: mais 4 fotos no Microscópio)
+- **Cryptococcus na tinta da China, cisto de Entamoeba no tricrômico, levedura brotando na urina e SARS-CoV-2 na microscopia eletrônica**, com licença aberta conferida e a técnica de cada foto na legenda. Agora são 23 fotos em 23 estruturas das áreas M2 a M4.
+- **Ficaram com o desenho:** 13 estruturas sem foto adequada, recusadas por coloração diferente, por estar pequenas, borradas ou misturadas no campo, ou por só haver esquemas.
+
 ### Adicionado (03/12/2026: fotos reais na microbiologia)
 - **Mais 9 fotos reais no Microscópio:**
   - **Microbiologia:** estafilococos, estreptococos, gonococo intracelular, E. coli, BAAR no Ziehl-Neelsen, Candida com pseudo-hifas e efeito citopático (arredondamento).
