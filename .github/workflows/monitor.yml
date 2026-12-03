@@ -1,0 +1,66 @@
+name: Monitor de produção (site e API)
+
+# OPS-01 (docs/AUDITORIA_GERAL_2026-10-14.md): monitor de disponibilidade enquanto não há um serviço externo
+# (UptimeRobot/BetterStack). A cada 30 minutos roda tools/ci/smoke.mjs contra produção (site, CSP e /health da API),
+# com 3 tentativas espaçadas para não alarmar por uma oscilação de segundos.
+#   - Falhou: abre (ou comenta, se já existe) a issue "Monitor: produção fora do ar". O GitHub avisa por e-mail quem
+#     acompanha o repositório.
+#   - Voltou: comenta e fecha a issue aberta.
+# Repositório público: as execuções agendadas não consomem cota. Sem segredos: só lê URLs públicas.
+
+on:
+  schedule:
+    - cron: '7,37 * * * *'
+  workflow_dispatch: {}
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: monitor-producao
+  cancel-in-progress: false
+
+jobs:
+  monitor:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      SMOKE_SITE_URL: https://laift.com.br
+      SMOKE_API_URL: https://api.laift.com.br
+      TITULO: 'Monitor: produção fora do ar'
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          sparse-checkout: tools/ci
+
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with:
+          node-version: 22
+
+      - name: Confere site e API
+        id: smoke
+        continue-on-error: true
+        run: node tools/ci/smoke.mjs --retry 3 --delay 60 2>&1 | tee smoke.txt
+
+      - name: Abre ou atualiza o aviso (falhou)
+        if: steps.smoke.outcome == 'failure'
+        run: |
+          corpo="$(printf 'A verificação de %s falhou às %s (UTC).\n\n```\n%s\n```\n\nExecução: %s/%s/actions/runs/%s\n\nEsta issue fecha sozinha quando a verificação voltar a passar.' \
+            "$SMOKE_SITE_URL" "$(date -u '+%Y-%m-%d %H:%M')" "$(tail -n 20 smoke.txt)" "$GITHUB_SERVER_URL" "$GITHUB_REPOSITORY" "$GITHUB_RUN_ID")"
+          aberta="$(gh issue list --repo "$GITHUB_REPOSITORY" --state open --search "\"$TITULO\" in:title" --json number --jq '.[0].number // empty')"
+          if [ -n "$aberta" ]; then
+            gh issue comment "$aberta" --repo "$GITHUB_REPOSITORY" --body "$corpo"
+          else
+            gh issue create --repo "$GITHUB_REPOSITORY" --title "$TITULO" --body "$corpo"
+          fi
+          exit 1
+
+      - name: Fecha o aviso (voltou)
+        if: steps.smoke.outcome == 'success'
+        run: |
+          aberta="$(gh issue list --repo "$GITHUB_REPOSITORY" --state open --search "\"$TITULO\" in:title" --json number --jq '.[0].number // empty')"
+          if [ -n "$aberta" ]; then
+            gh issue close "$aberta" --repo "$GITHUB_REPOSITORY" --comment "Voltou: a verificação passou às $(date -u '+%Y-%m-%d %H:%M') (UTC)."
+          fi

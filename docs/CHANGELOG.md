@@ -4,6 +4,13 @@ Mudanças relevantes da plataforma, da mais recente para a mais antiga. As datas
 
 ## [Não publicado]
 
+### Adicionado (03/12/2026: operação)
+- **Monitor de produção (OPS-01)** em `.github/workflows/monitor.yml`: a cada 30 minutos roda `tools/ci/smoke.mjs` contra o site e a API, com 3 tentativas espaçadas.
+  - Se falhar, abre (ou comenta) a issue "Monitor: produção fora do ar", e o GitHub avisa por e-mail quem acompanha o repositório.
+  - Quando voltar, fecha a issue sozinho.
+  - O repositório é público, então as execuções não consomem cota.
+- **E2E `onboarding` no CI dos módulos.** Estava fora porque falhava; foi corrigido nesta rodada, porque media o botão no meio da animação de entrada.
+
 ### Adicionado (03/12/2026: mais 4 fotos no Microscópio)
 - **Cryptococcus na tinta da China, cisto de Entamoeba no tricrômico, levedura brotando na urina e SARS-CoV-2 na microscopia eletrônica**, com licença aberta conferida e a técnica de cada foto na legenda. Agora são 23 fotos em 23 estruturas das áreas M2 a M4.
 - **Ficaram com o desenho:** 13 estruturas sem foto adequada, recusadas por coloração diferente, por estar pequenas, borradas ou misturadas no campo, ou por só haver esquemas.
