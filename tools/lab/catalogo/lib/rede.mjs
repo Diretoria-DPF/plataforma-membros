@@ -17,11 +17,35 @@ import crypto from 'node:crypto';
 export const AGENTE = 'LAIFT-catalogo-laboratorio/1.0 (+https://laift.com.br)';
 const INTERVALO_MS = { 'pubchem.ncbi.nlm.nih.gov': 340, 'query.wikidata.org': 1000, 'www.ebi.ac.uk': 200 };
 const ultimo = new Map();
+/** Intervalo extra por host, ajustado pelo cabeçalho X-Throttling-Control do PubChem. */
+const extra = new Map();
+
+/**
+ * Lê "Request Count status: Yellow (62%), Request Time status: Green (10%), Service status: Green (5%)" e devolve
+ * o pior estado: 'green' | 'yellow' | 'red' | 'black' (null sem cabeçalho). Doc: PubChem "Dynamic Request Throttling".
+ */
+export function estadoThrottling(cab) {
+  if (!cab) return null;
+  const ordem = ['green', 'yellow', 'red', 'black'];
+  let pior = 0;
+  for (const m of String(cab).matchAll(/status:\s*(Green|Yellow|Red|Black)/gi)) pior = Math.max(pior, ordem.indexOf(m[1].toLowerCase()));
+  return ordem[pior];
+}
+
+/** Ajusta o ritmo do host pelo estado do PubChem: verde volta ao normal; amarelo dobra o intervalo; vermelho e preto pausam. */
+export function ajustarRitmo(host, estado) {
+  const base = INTERVALO_MS[host] ?? 100;
+  if (estado === 'green') extra.set(host, Math.max(0, (extra.get(host) || 0) - base));
+  else if (estado === 'yellow') extra.set(host, Math.min(4000, (extra.get(host) || 0) + base));
+  else if (estado === 'red') { extra.set(host, 4000); ultimo.set(host, Date.now() + 30000); }
+  else if (estado === 'black') { extra.set(host, 8000); ultimo.set(host, Date.now() + 120000); }
+  return extra.get(host) || 0;
+}
 
 const esperar = (ms) => new Promise((r) => setTimeout(r, ms));
 
 async function vez(host) {
-  const intervalo = INTERVALO_MS[host] ?? 100;
+  const intervalo = (INTERVALO_MS[host] ?? 100) + (extra.get(host) || 0);
   const agora = Date.now();
   const prox = Math.max(agora, (ultimo.get(host) || 0) + intervalo);
   ultimo.set(host, prox);
@@ -49,8 +73,8 @@ function chaveCache(url, corpo) {
  * Busca com cache. `transformar(v)` reduz a resposta antes de ir para o cache. `tipo`: 'json' | 'texto' | 'buffer'. Respostas 404 também vão para o cache (como null),
  * para a retomada não repetir nome que o PubChem não conhece.
  */
-export async function buscar(url, { tipo = 'json', cache, metodo = 'GET', corpo, cabecalhos = {}, tentativas = 8, transformar } = {}) {
-  const arq = cache ? path.join(cache, chaveCache(url, corpo) + (tipo === 'buffer' ? '.bin' : '.json')) : null;
+export async function buscar(url, { tipo = 'json', cache, metodo = 'GET', corpo, cabecalhos = {}, tentativas = 8, transformar, chaveExtra = '' } = {}) {
+  const arq = cache ? path.join(cache, chaveCache(url, (corpo || '') + chaveExtra) + (tipo === 'buffer' ? '.bin' : '.json')) : null;
   if (arq && fs.existsSync(arq)) {
     if (tipo === 'buffer') return fs.readFileSync(arq);
     try {
@@ -70,6 +94,8 @@ export async function buscar(url, { tipo = 'json', cache, metodo = 'GET', corpo,
         headers: { 'user-agent': AGENTE, ...cabecalhos },
         signal: AbortSignal.timeout(120000),
       });
+      const estado = estadoThrottling(r.headers.get('x-throttling-control'));
+      if (estado) ajustarRitmo(host, estado);
       if (r.status === 404 || (r.status === 400 && host === 'pubchem.ncbi.nlm.nih.gov')) {
         if (arq && tipo !== 'buffer') gravarAtomico(arq, JSON.stringify({ url, v: null }));
         return null;

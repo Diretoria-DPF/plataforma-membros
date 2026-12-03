@@ -10,7 +10,8 @@
  *
  *  - PubChem PUG REST: propriedades calculadas e sinônimos (lotes de 100), confôrmero 3D em SDF (lotes de 50);
  *  - PubChem PUG View, só valores de fonte aberta (lib/pubchem.mjs): propriedades experimentais, GHS,
- *    toxicologia (DL50, antídoto, resumo) e, para fármacos, farmacologia (mecanismo, classes FDA e MeSH);
+ *    toxicologia (DL50, antídoto, resumo) e, para fármacos, farmacologia (mecanismo, classes FDA e MeSH).
+ *    Em lote por seção (annotations/heading), filtrado pelos nossos CIDs: centenas de páginas, não ~20 mil chamadas;
  *  - Wikidata (CC0): usos (P366), em PT e EN;
  *  - ChEMBL (CC BY-SA 3.0, vai para pacote separado): fase máxima, 1ª aprovação e mecanismos, para fármacos.
  *
@@ -21,12 +22,13 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { lerCsv } from './lib/csv.mjs';
 import { buscar, sparql, dirCache, emParalelo } from './lib/rede.mjs';
-import { valoresAbertos, extrairGhs, classesMesh, lerSdf } from './lib/pubchem.mjs';
+import crypto from 'node:crypto';
+import { valoresAbertos, extrairGhs, classesMesh, lerSdf, filtrarAnotacoes, juntarAnotacao } from './lib/pubchem.mjs';
 
 const AQUI = path.dirname(fileURLToPath(import.meta.url));
 const RAIZ = path.resolve(AQUI, '..', '..', '..');
 const PUG = 'https://pubchem.ncbi.nlm.nih.gov/rest/pug';
-const VIEW = 'https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/compound';
+const ANOT = 'https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/annotations/heading/JSON';
 const CHEMBL = 'https://www.ebi.ac.uk/chembl/api/data';
 
 export const PROPRIEDADES = ['MolecularFormula', 'MolecularWeight', 'ExactMass', 'XLogP', 'TPSA', 'HBondDonorCount',
@@ -54,12 +56,6 @@ const extrair = (lista, record, fontes) => {
   }
   return o;
 };
-
-async function view(cid, heading, cache, fn) {
-  return buscar(`${VIEW}/${cid}/JSON?heading=${encodeURIComponent(heading)}`, {
-    cache, transformar: (j) => fn(j?.Record || null),
-  });
-}
 
 async function main() {
   const limite = Number((process.argv.find((a) => a.startsWith('--limite=')) || '').slice(9)) || Infinity;
@@ -135,41 +131,45 @@ async function main() {
   }
   console.log(`ChEMBL: ${chembl.size}/${farmacos.length} fármacos`);
 
-  // 5. PUG View por CID (só fonte aberta) e gravação da coleta
-  let feitos = 0;
-  await emParalelo(lista, 3, async (e) => {
-    const cid = Number(e.cid);
-    const fontes = {};
-    const exp = await view(cid, 'Experimental Properties', cache, (r) => (r ? { o: extrair(EXPERIMENTAIS, r, fontes), f: { ...fontes } } : null));
-    const ghs = await view(cid, 'GHS Classification', cache, (r) => {
-      const f = {};
-      const g = r ? extrairGhs(r, f) : null;
-      return g ? { o: g, f } : null;
-    });
-    const tox = await view(cid, 'Toxicological Information', cache, (r) => {
-      const f = {};
-      return r ? { o: extrair(TOXICOLOGIA, r, f), f } : null;
-    });
-    let farm = null;
-    if (e.familias.includes('farmaco')) {
-      farm = await view(cid, 'Pharmacology and Biochemistry', cache, (r) => {
-        const f = {};
-        if (!r) return null;
-        const o = extrair(FARMACOLOGIA, r, f);
-        const mesh = classesMesh(r, f);
-        if (mesh.length) o.classes_mesh = mesh;
-        return { o, f };
+  // 5. PUG View em lote: cada seção vem inteira (todas as substâncias do PubChem, 1.000 anotações por página) e só
+  //    ficam as dos nossos CIDs. São centenas de páginas no lugar de ~20 mil chamadas por CID (evita o bloqueio).
+  const conjunto = new Set(cids);
+  const chaveConjunto = crypto.createHash('sha256').update(cids.slice().sort((a, b) => a - b).join(',')).digest('hex').slice(0, 12);
+  const records = new Map();
+  const secoesLote = [...new Set([...EXPERIMENTAIS, ...TOXICOLOGIA, ...FARMACOLOGIA].map((x) => x[0]).concat(['GHS Classification', 'MeSH Pharmacological Classification']))];
+  for (const heading of secoesLote) {
+    let paginas = 1;
+    let n = 0;
+    for (let pg = 1; pg <= paginas; pg++) {
+      const r = await buscar(`${ANOT}?heading=${encodeURIComponent(heading)}&heading_type=Compound&page=${pg}`, {
+        cache, chaveExtra: chaveConjunto,
+        transformar: (j) => ({ total: j?.Annotations?.TotalPages || 0, itens: filtrarAnotacoes(j?.Annotations?.Annotation, conjunto) }),
       });
+      if (!r) break;
+      paginas = r.total || 1;
+      for (const a of r.itens) for (const cid of a.cids) { juntarAnotacao(records, cid, heading, a); n++; }
     }
+    console.log(`  ${heading}: ${paginas} página(s), ${n} anotação(ões) dos nossos CIDs`);
+  }
+
+  let feitos = 0;
+  for (const e of lista) {
+    const cid = Number(e.cid);
+    const rec = records.get(cid) || null;
+    const fontes = {};
+    const farmaco = e.familias.includes('farmaco');
+    const farm = farmaco && rec ? extrair(FARMACOLOGIA, rec, fontes) : {};
+    if (farmaco && rec) { const mesh = classesMesh(rec, fontes); if (mesh.length) farm.classes_mesh = mesh; }
     const col = {
       cid, inchikey: e.inchikey, propriedades: props.get(cid) || null, sinonimos: sins.get(cid) || [],
       tres_d: tres.get(cid) || null, usos: usos.get(e.qid) || [], chembl: chembl.get(e.inchikey) || null,
-      experimentais: exp?.o || {}, ghs: ghs?.o || null, toxicologia: tox?.o || {}, farmacologia: farm?.o || {},
-      fontes: { ...(exp?.f || {}), ...(ghs?.f || {}), ...(tox?.f || {}), ...(farm?.f || {}) },
+      experimentais: rec ? extrair(EXPERIMENTAIS, rec, fontes) : {}, ghs: rec ? extrairGhs(rec, fontes) : null,
+      toxicologia: rec ? extrair(TOXICOLOGIA, rec, fontes) : {}, farmacologia: farm, fontes,
     };
     fs.writeFileSync(path.join(dirColeta, `${cid}.json`), JSON.stringify(col));
-    if (++feitos % 250 === 0) console.log(`  PUG View: ${feitos}/${lista.length}`);
-  });
+    feitos++;
+  }
+  console.log(`fichas coletadas: ${feitos}`);
   console.log(`coleta gravada em ${dirColeta}`);
 }
 

@@ -191,3 +191,32 @@ export function lerSdf(texto) {
   }
   return out;
 }
+
+/**
+ * Página de anotações do PUG View (annotations/heading) → só as que citam algum CID do conjunto, reduzidas ao
+ * necessário para os extratores: {cids, fonte: {SourceName, LicenseURL, URL}, dados: [{Name, Value}]}.
+ */
+export function filtrarAnotacoes(anotacoes, conjunto) {
+  const out = [];
+  for (const a of anotacoes || []) {
+    const cids = (a.LinkedRecords?.CID || []).filter((c) => conjunto.has(c));
+    if (!cids.length) continue;
+    out.push({
+      cids,
+      fonte: { SourceName: a.SourceName, LicenseURL: a.LicenseURL || a.LicenseNote || '', URL: a.URL || '' },
+      dados: (a.Data || []).map((d) => ({ Name: d.Name, Value: d.Value })),
+    });
+  }
+  return out;
+}
+
+/** Acrescenta uma anotação ao "record" sintético do CID (mesmo formato do PUG View por composto). */
+export function juntarAnotacao(records, cid, heading, a) {
+  if (!records.has(cid)) records.set(cid, { Reference: [], Section: [] });
+  const rec = records.get(cid);
+  const num = rec.Reference.length + 1;
+  rec.Reference.push({ ReferenceNumber: num, ...a.fonte });
+  let sec = rec.Section.find((s) => s.TOCHeading === heading);
+  if (!sec) { sec = { TOCHeading: heading, Information: [] }; rec.Section.push(sec); }
+  for (const d of a.dados) sec.Information.push({ ReferenceNumber: num, ...(d.Name ? { Name: d.Name } : {}), Value: d.Value });
+}
