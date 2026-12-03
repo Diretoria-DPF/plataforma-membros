@@ -1,3 +1,8 @@
+/*
+ * Plataforma de Membros LAIFT
+ * © 2026 Daniel Pires Francisco. Todos os direitos reservados.
+ * Licença proprietária: ver LICENSE na raiz do repositório.
+ */
 // Telas de erro da LAIFT: 404.html (endereço inexistente) e erro.html (servidor fora ou sem rede), e a ligação no sw.js.
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
