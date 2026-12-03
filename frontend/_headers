@@ -147,6 +147,9 @@ https://:version.:name.:subdomain.workers.dev/*
 /modulos/cracha/*.png
   Cache-Control: public, max-age=86400, stale-while-revalidate=604800
 
+/modulos/cracha/*.webp
+  Cache-Control: public, max-age=86400, stale-while-revalidate=604800
+
 # MOB-09: cache longo e imutável SÓ onde a versão está no próprio caminho (a pasta traz o número da
 # versão e o <script> confere o hash por SRI): trocar de versão = trocar de URL. Nada do shell
 # (HTML, sw.js, JS/CSS próprios) entra aqui: esses nomes não têm hash e continuam revalidando a cada

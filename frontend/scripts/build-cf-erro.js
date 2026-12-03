@@ -20,10 +20,10 @@ const MARCADORES = { 500: '::CLOUDFLARE_ERROR_500S_BOX::', 1000: '::CLOUDFLARE_E
 function gerar(raiz, tipo) {
   let html = fs.readFileSync(path.join(raiz, 'erro.html'), 'utf8');
   const css = fs.readFileSync(path.join(raiz, 'erro.css'), 'utf8').replace(/\/\*[\s\S]*?\*\//g, '').replace(/\n{2,}/g, '\n');
-  const selo = 'data:image/png;base64,' + fs.readFileSync(path.join(raiz, 'modulos/cracha/laift-marca-336.png')).toString('base64');
+  const selo = 'data:image/webp;base64,' + fs.readFileSync(path.join(raiz, 'modulos/cracha/laift-marca-200.webp')).toString('base64');
   // Folhas de estilo externas viram um <style> só com a tela de erro (o site pode estar fora quando a página aparece).
   html = html.replace(/\s*<link rel="stylesheet"[^>]*>/g, '').replace('</head>', `  <style>${css}</style>\n</head>`);
-  html = html.replace('src="/modulos/cracha/laift-marca-80.png"', `src="${selo}"`);
+  html = html.replace('src="/modulos/cracha/laift-marca-200.webp"', `src="${selo}"`);
   // Sem JavaScript: "Tentar novamente" é um link para o próprio endereço; marca d'água (depende de styles.css) sai.
   html = html.replace(/<button class="err-botao err-botao--principal" type="button" data-erro-tentar>([\s\S]*?)<\/button>/, '<a class="err-botao err-botao--principal" href="">$1</a>');
   html = html.replace(/\s*<script[^>]*><\/script>/g, '').replace(/\s*<!-- Marca d[\s\S]*?<\/svg>/, '');

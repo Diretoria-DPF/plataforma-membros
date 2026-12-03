@@ -133,7 +133,7 @@ test('sw.js MOB-07: o precache é só o shell; nada de admin, Guia, Atlas 3D, WA
   const pre = precache();
   assert.ok(pre.includes('./') && pre.includes('app.js') && pre.includes('lazy-bundles.js'));
   for (const item of pre) {
-    assert.doesNotMatch(item, /^admin-|^assistant\.js$|lia-(art|anim|props|scenes|states|mood)\.js|anatomia-3d|\.wasm|\.glb|\.gz$|^modulos\/(?!shared\/|cracha\/laift-marca-80)/, `fora do shell: ${item}`);
+    assert.doesNotMatch(item, /^admin-|^assistant\.js$|lia-(art|anim|props|scenes|states|mood)\.js|anatomia-3d|\.wasm|\.glb|\.gz$|^modulos\/(?!shared\/|cracha\/laift-marca-(?:80\.png|200\.webp)$)/, `fora do shell: ${item}`);
     assert.doesNotMatch(item, /^(selection-admin|privacy-admin)\.js$/);
   }
   assert.ok(!pre.includes('modulos/cracha/laift-marca.png'), 'o PNG grande do crachá não é pré-cacheado');

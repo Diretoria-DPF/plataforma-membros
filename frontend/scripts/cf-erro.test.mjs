@@ -24,7 +24,7 @@ for (const tipo of [500, 1000]) {
     assert.doesNotMatch(html, /<link rel="stylesheet"/, 'sem CSS externo');
     assert.doesNotMatch(html, /src="\/(?!\/)/, 'sem imagem do próprio site (pode estar fora)');
     assert.match(html, /<style>[\s\S]*\.err-pagina[\s\S]*<\/style>/);
-    assert.match(html, /class="err-marca" src="data:image\/png;base64,/);
+    assert.match(html, /class="err-marca" src="data:image\/webp;base64,/);
     assert.match(html, /class="emb"/, 'emblema');
     assert.match(html, /<a class="err-botao err-botao--principal" href="">/, 'Tentar novamente sem JavaScript');
     assert.match(html, /http-equiv="Content-Security-Policy"/);

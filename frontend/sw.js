@@ -23,7 +23,7 @@
   // (admin e Guia, ver lazy-bundles.js) e os módulos pesados NÃO são pré-cacheados: entram no
   // cache quando forem usados, pelo próprio fetch abaixo (rede primeiro, grava a resposta 200).
   // O PNG grande do crachá (laift-marca.png, 285 KB) também fica de fora: só o crachá o usa; a interface usa as versões de 80 e
-  // 336 px (MOB-05; splash, Liga e blog).
+  // 336 px (MOB-05; splash, Liga e blog); a tela de falha usa a de 200 px em WebP (nítida em telas 3x, ~13 KB; fundo creme no lugar da transparência).
   // Nada de Atlas 3D/WASM aqui. Item ausente é ignorado.
   var PRECACHE = [
     './', 'client-errors.js', 'styles.css', 'ux.css', 'ux-glass.css', 'modulos/shared/charts.css', 'modulos/shared/charts-core.js', 'modulos/shared/charts.js',
@@ -34,7 +34,7 @@
     'voltar-app.css', 'entrada.js', 'resend-confirmation.js', 'app-menu.js', 'app-menu.css', 'panel-history.js', 'app-update.js', 'library-cite.js',
     'library-detail.js', 'library.js', 'library.css', 'selection.js', 'selection.css', 'selection-admin.css', 'privacy.js', 'privacy.css',
     'agents-tutor.js', 'agents-tutor.css', 'memory-core.js', 'memory.js', 'memory.css', 'session-view.js', 'modulos/cracha/laift-marca-80.png', 'orgchart-edit.js',
-    'roles-ui.js', 'roles.css', 'erro', 'erro.css', 'erro.js',
+    'roles-ui.js', 'roles.css', 'erro', 'erro.css', 'erro.js', 'modulos/cracha/laift-marca-200.webp',
   ];
   // Tela de falha da LAIFT (erro.html): servida no lugar de uma navegação quando o servidor responde 5xx ou a rede cai
   // e não há cópia da página no cache. Fica no PRECACHE para abrir sem rede. Pela URL LIMPA (/erro): no Cloudflare,

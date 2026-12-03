@@ -31,7 +31,7 @@ const read = (rel) => fs.readFileSync(path.join(frontend, rel), 'utf8');
 const BUDGET = {
   shellGzipBytes: 300 * 1024, // +1 KB (T2: ponto de entrada da jornada de preferências em memory.js; a jornada em si é lazy: memory-journey.js); antes +3 KB (Memória de estudo: texto final do consentimento, jornada guiada e passo do onboarding, ~1,5 KB gzip); antes: +1 KB (Cursos, Onda 1): item do menu, painel e o carregador do iframe; o módulo em si fica fora do shell
   eagerJsRawBytes: 718 * 1024, // +1 KB (MOB-08: atalhos do app instalado, #tela=<nome> no enterApp do app.js, ~0,4 KB); antes +1 KB (T2, mesma mudança: só o ponto de entrada fica no shell); antes +10 KB (mesma mudança: texto do consentimento e jornada guiada em memory-core.js, memory.js, onboarding.js)
-  precacheRawBytes: 988 * 1024, // +4 KB: cálice que se forma, folhas caindo, serpente subindo e veneno enchendo a taça (~2,5 KB); antes +16 KB: emblema animado da LAIFT na tela de falha (SVG + CSS, ~14 KB); antes +8 KB: a tela de falha (erro.html, erro.css, erro.js), que precisa abrir sem rede
+  precacheRawBytes: 1006 * 1024, // +18 KB: naja coroada (capuz, anéis, presas), moléculas ao fundo e o selo nítido de 200 px em WebP (~13 KB); antes +4 KB: cálice que se forma, folhas caindo, serpente subindo e veneno enchendo a taça; antes +16 KB: emblema animado da LAIFT na tela de falha (SVG + CSS, ~14 KB); antes +8 KB: a tela de falha (erro.html, erro.css, erro.js), que precisa abrir sem rede
   immutableMaxAgeSeconds: 31536000,
 };
 
@@ -56,7 +56,7 @@ test('orçamento: o JavaScript do carregamento inicial cabe em 706 KB', () => {
   assert.ok(total <= BUDGET.eagerJsRawBytes, `JS eager com ${(total / 1024).toFixed(1)} KB; teto ${BUDGET.eagerJsRawBytes / 1024} KB`);
 });
 
-test('orçamento: o precache do service worker cabe em 988 KB (shell e tela de falha)', () => {
+test('orçamento: o precache do service worker cabe em 1006 KB (shell e tela de falha)', () => {
   const m = /var PRECACHE = \[([\s\S]*?)\n  \];/.exec(read('sw.js'));
   const items = [...m[1].matchAll(/'([^']+)'/g)].map((x) => x[1]).filter((x) => x !== './');
   // URL limpa (ex.: 'erro'): o arquivo é erro.html.

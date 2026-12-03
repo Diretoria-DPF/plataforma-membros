@@ -21,7 +21,7 @@ for (const arquivo of ['404.html', 'erro.html']) {
     assert.match(html, /http-equiv="Content-Security-Policy"/);
     assert.doesNotMatch(html, /<script>(?!<\/script>)/);
     assert.doesNotMatch(html, /\son[a-z]+="/);
-    assert.match(html, /class="err-marca" src="\/modulos\/cracha\/laift-marca-80\.png" alt="LAIFT"/);
+    assert.match(html, /class="err-marca" src="\/modulos\/cracha\/laift-marca-200\.webp" alt="LAIFT"/);
     assert.match(html, /href="\/"/);
     assert.match(html, /href="\/blog"/);
     assert.match(html, /href="https:\/\/www\.instagram\.com\/laift\.liga"[^>]* target="_blank" rel="noopener noreferrer"/);
