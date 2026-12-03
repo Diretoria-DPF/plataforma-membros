@@ -68,8 +68,7 @@
 .emb-taca{stroke:url(#emb-go);stroke-width:1.9}
 .emb-borda,.emb-reflexo{stroke-width:1.5}
 .emb-ouro{fill:url(#emb-go)}
-/* Serpente (naja coroada): camadas do corpo (contorno, base, volume, anéis dourados, brilho), cabeça com presas e o capuz
-   que se abre ao chegar ao topo. Paleta em --s-*. */
+/* Serpente (naja coroada): camadas do corpo (contorno, base, volume, anéis dourados, brilho), cabeça com presas. Paleta em --s-*. */
 .emb-cobra{--s-aro:transparent;--s-cont:#11160a;--s-base:#2c3714;--s-mid:#46561f;--s-luz:#f0dc9a;--s-pad:var(--e-ouro);--s-pad2:transparent;--s-olho:#f0c64a;--s-pup:#120c05;--s-presa:#fffaf0}
 .emb-mk{stroke:#fff;stroke-width:12;stroke-linecap:butt}
 .emb-c0{stroke:var(--s-aro);stroke-width:7.4}
@@ -90,14 +89,13 @@
 .emb-narina{fill:var(--s-cont)}
 .emb-presa{fill:var(--s-presa);stroke:var(--s-cont);stroke-width:.2}
 .emb-lingua{stroke:var(--e-lingua);stroke-width:.7}
-.emb-capuz{fill:var(--s-base);stroke:var(--s-cont);stroke-width:.75}.emb-capuz-r{stroke:var(--s-mid);stroke-width:.5}.emb-capuz-m{stroke:var(--e-ouro);stroke-width:.8}
 .emb-medalha{fill:var(--e-disco);stroke-width:1.2}
 .emb-gl{fill:var(--e-ocl);opacity:.7}
 .emb-fo{--lf:var(--e-ouro)}
 .emb-queda{display:none}
 .emb-cab-r{transform-box:view-box;transform-origin:0 0}
 /* Movimento (~6 s de entrada): o cálice se forma, folhas caem em volta, a naja sobe enrolada na haste e, ao chegar
-   ao topo, abre o capuz e pinga o próprio veneno na taça, que enche. Depois fica viva e sutil. Sem movimento: estado final. */
+   ao topo, pinga o próprio veneno na taça, que enche. Depois fica viva e sutil. Sem movimento: estado final. */
 @media (prefers-reduced-motion:no-preference){
 .emb-disco{animation:emb-in .9s ease-out both}
 .emb-aro,.emb-haste,.emb-mk,.emb-taca,.emb-borda{stroke-dasharray:1 2;animation:emb-traco 1.6s .1s cubic-bezier(.6,0,.2,1) both}
@@ -145,7 +143,6 @@
 .emb-cauda{animation:emb-fade .4s 2.2s both}
 .emb-mk{animation:emb-sobe-cobra 3s 2.3s cubic-bezier(.45,.05,.4,1) both}
 .emb-cp{animation:emb-desliza 4s 5.3s linear infinite}
-.emb-capuz,.emb-capuz-r,.emb-capuz-m{transform-box:view-box;transform-origin:0 1px;animation:emb-capuz .9s 5.25s cubic-bezier(.3,1.6,.5,1) both}
 .emb-cg{animation:emb-reluz 4.5s 5.4s ease-in-out infinite}
 .emb-presa{transform-box:fill-box;transform-origin:50% 0;animation:emb-brota .4s 5.2s both}
 .emb-cab{animation:emb-brota .6s 5s cubic-bezier(.3,1.4,.5,1) both}
@@ -178,7 +175,6 @@
 @keyframes emb-bolha{0%{opacity:0}20%{opacity:.7}to{opacity:0;transform:translateY(-17px)}}
 @keyframes emb-desliza{to{stroke-dashoffset:-.026}}
 @keyframes emb-reluz{0%{stroke-dasharray:.05 1.2;stroke-dashoffset:.05;opacity:0}10%{opacity:.75}60%{stroke-dashoffset:-1;opacity:.75}66%,to{stroke-dasharray:.05 1.2;stroke-dashoffset:-1;opacity:0}}
-@keyframes emb-capuz{0%{opacity:0;transform:scale(.15,.4)}40%{opacity:1}}
 @keyframes emb-flutua{from{translate:0 1.3px}to{translate:0 -1.3px}}
 @keyframes emb-pisca{50%{opacity:.35}}
 @keyframes emb-clarao{0%{opacity:0;transform:scale(.6)}30%{opacity:1;transform:scale(1.08)}to{opacity:.4;transform:none}}

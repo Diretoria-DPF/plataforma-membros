@@ -9,7 +9,7 @@ Mudanças relevantes da plataforma, da mais recente para a mais antiga. As datas
   - O desenho tem o cálice de Hígia dourado, a naja enrolada na haste, a coroa de louros com bagas, moléculas em traço dourado ao fundo (paracetamol, uma xantina, um modelo de bolas e varetas, um indol e um anel aromático), o anel duplo com contas e o selo da LAIFT na base.
   - **A naja:** corpo escuro em camadas (contorno, base, volume) com anéis dourados, cabeça de víbora com olhos de pupila em fenda, sobrancelhas, narinas, presas e língua bifurcada.
   - **Animação:**
-    - entrada (~6 s): o anel, os louros e as moléculas se desenham; o cálice se forma (o pé cresce, a taça se desenha e acende); folhas caem em volta; a naja sobe enrolada na haste, com a cabeça seguindo o corpo; no topo, abre o capuz, uma luz dourada acende atrás do cálice e ela pinga o próprio veneno na taça vazia, que enche;
+    - entrada (~6 s): o anel, os louros e as moléculas se desenham; o cálice se forma (o pé cresce, a taça se desenha e acende); folhas caem em volta; a naja sobe enrolada na haste, com a cabeça seguindo o corpo; no topo, uma luz dourada acende atrás do cálice e ela pinga o próprio veneno na taça vazia, que enche;
     - depois, em ciclo: folhas caindo devagar, moléculas flutuando, os anéis deslizando pelo corpo, um brilho que percorre a naja, a respiração e a língua, uma gota de veneno de tempos em tempos (com onda na superfície), bolhas e um brilho no aro.
   - **Selo nítido:** a tela usava a imagem de 80 px esticada; agora usa uma de 200 px em WebP (~13 KB, fundo creme no lugar da transparência), que também vai embutida nas páginas do Cloudflare.
   - Funciona nos temas claro e escuro. Com movimento reduzido, o emblema aparece parado e completo.
