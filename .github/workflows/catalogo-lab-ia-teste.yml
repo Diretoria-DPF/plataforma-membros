@@ -1,0 +1,39 @@
+name: Catálogo do Laboratório - teste de IA (E0)
+
+# Etapa E0 de docs/PLANO_CATALOGO_LAB.md: confere que a Action lê a chave do Groq (segredo GROQ_API_KEYS, o mesmo
+# pool da Worker) e recebe 1 resposta em JSON, e registra os limites que o Groq informa. Testa também a reserva
+# (Workers AI) com CLOUDFLARE_API_TOKEN (ou CLOUDFLARE_AI_TOKEN, se existir) e CLOUDFLARE_ACCOUNT_ID, sem reprovar.
+# Roda sob demanda e quando este arquivo ou o script mudam numa PR. Nenhum valor de segredo vai para o log.
+
+on:
+  workflow_dispatch: {}
+  pull_request:
+    paths:
+      - .github/workflows/catalogo-lab-ia-teste.yml
+      - tools/lab/catalogo/ia-teste.mjs
+
+permissions:
+  contents: read
+
+concurrency:
+  group: catalogo-lab-ia-teste-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  teste-ia:
+    # PR de fork não recebe segredos: o teste só faz sentido no próprio repositório.
+    if: github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with:
+          node-version: 22
+      - name: Groq (e reserva Workers AI) respondem
+        env:
+          GROQ_API_KEYS: ${{ secrets.GROQ_API_KEYS }}
+          CLOUDFLARE_AI_TOKEN: ${{ secrets.CLOUDFLARE_AI_TOKEN }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: node tools/lab/catalogo/ia-teste.mjs
