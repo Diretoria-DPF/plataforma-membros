@@ -16,7 +16,7 @@ Mudanças relevantes da plataforma, da mais recente para a mais antiga. As datas
   - Leiaute novo, sem caixas: tipografia serifada, botão principal arredondado e links com ícones.
 - **Páginas de erro personalizadas do Cloudflare.**
   - O build gera `/cf-erro-500` e `/cf-erro-1000`, autossuficientes, e o workflow `cloudflare-paginas-erro.yml` as liga na zona depois de cada publicação.
-  - Assim, quem nunca abriu o site também vê a tela da LAIFT.
+  - Assim, quem nunca abriu o site também vê a tela da LAIFT, **quando a zona estiver num plano pago**: no plano Free a Cloudflare recusa (1219, "Please upgrade"). O workflow passou a rodar só sob demanda.
 - **SRI do `.wasm` do RDKit.** O Estúdio busca o `.wasm` com `integrity` (sha384) antes de instanciar, e um `.wasm` adulterado é recusado.
   - Com isso fica fechada a última lacuna de integridade dos arquivos de terceiros.
   - O e2e `rdkit` entrou no CI.

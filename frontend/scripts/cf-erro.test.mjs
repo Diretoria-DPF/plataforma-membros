@@ -38,6 +38,7 @@ test('build.js gera as páginas do Cloudflare; o workflow as liga e o _headers a
   assert.match(wf, /custom_pages\/\$id/);
   assert.match(wf, /500_errors:500/);
   assert.match(wf, /1000_errors:1000/);
+  assert.doesNotMatch(wf, /workflow_run:/, 'só sob demanda: no plano Free a API recusa (1219) e falharia a cada publicação');
   const headers = fs.readFileSync(path.join(DIR, '_headers'), 'utf8');
   assert.match(headers, /\/cf-erro-\*\n  X-Robots-Tag: noindex/);
 });

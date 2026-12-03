@@ -385,9 +385,13 @@ O site é um PWA: `frontend/manifest.webmanifest`, ícones em `frontend/icons/`
       `erro.html` e `erro.css` (`scripts/build-cf-erro.js`). As páginas são
       autossuficientes: CSS embutido, selo em data: URI e nenhum script. Cada uma
       leva o marcador `::CLOUDFLARE_ERROR_500S_BOX::` ou `::CLOUDFLARE_ERROR_1000S_BOX::`.
-    - O workflow `cloudflare-paginas-erro.yml` roda depois de cada publicação na
-      `main` (e sob demanda) e aponta `500_errors` e `1000_errors` da zona para
-      `/cf-erro-500` e `/cf-erro-1000`.
+    - O workflow `cloudflare-paginas-erro.yml` (só sob demanda) aponta
+      `500_errors` e `1000_errors` da zona para `/cf-erro-500` e `/cf-erro-1000`.
+    - **Exige plano pago.** No plano Free da zona `laift.com.br` a API responde
+      1219 ("Please upgrade"), conferido em 03/12/2026 com um token com a
+      permissão certa. Hoje as páginas ficam publicadas, mas o Cloudflare segue
+      com as telas dele nos erros que ele mesmo gera. Ao passar a zona para Pro
+      ou acima, rode o workflow uma vez (e de novo quando a tela de erro mudar).
     - O token precisa da permissão **Zona → Páginas personalizadas → Editar** na
       zona `laift.com.br`. Use o segredo `CLOUDFLARE_PAGES_TOKEN` ou acrescente a
       permissão ao `CLOUDFLARE_API_TOKEN`. Para achar a zona, o token também
