@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quiz — Cromatografia e Análise Instrumental</title>
+<style>
+:root{--bg:#f6f7f9;--card:#fff;--tx:#1d2330;--mut:#5b6475;--bd:#dde1e8;--ac:#2f5bd8;--ok:#1a7f4b;--okbg:#e6f5ec;--no:#b42318;--nobg:#fdecea}
+@media(prefers-color-scheme:dark){:root{--bg:#12151c;--card:#1b2030;--tx:#e8ebf2;--mut:#9aa3b5;--bd:#2c3347;--ac:#7a9bff;--ok:#5fd09a;--okbg:#14291f;--no:#ff8f85;--nobg:#2f1a18}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+main{max-width:760px;margin:0 auto;padding:20px 16px 90px}
+h1{font-size:1.5rem;margin:.2em 0}
+.sub{color:var(--mut);margin:0 0 18px}
+h2{font-size:1.1rem;margin:30px 0 10px;padding-bottom:6px;border-bottom:2px solid var(--ac)}
+.q{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:14px 16px;margin:12px 0}
+.q p{margin:0 0 8px;font-weight:600}
+.opt{display:flex;gap:10px;align-items:flex-start;padding:8px 10px;border:1px solid var(--bd);border-radius:8px;margin:6px 0;cursor:pointer}
+.opt:hover{border-color:var(--ac)}
+.opt input{margin-top:5px}
+.opt.sel{border-color:var(--ac)}
+.opt.right{background:var(--okbg);border-color:var(--ok)}
+.opt.wrong{background:var(--nobg);border-color:var(--no)}
+.exp{margin-top:8px;padding:8px 10px;border-left:4px solid var(--ok);background:var(--okbg);border-radius:4px;font-size:.93rem}
+.q.bad .exp{border-color:var(--no);background:var(--nobg)}
+button{font:inherit;font-weight:600;border:0;border-radius:10px;padding:12px 18px;background:var(--ac);color:#fff;cursor:pointer}
+button.sec{background:transparent;color:var(--ac);border:1px solid var(--ac)}
+.bar{position:fixed;left:0;right:0;bottom:0;background:var(--card);border-top:1px solid var(--bd);padding:10px 16px;display:flex;gap:10px;align-items:center;justify-content:center;flex-wrap:wrap}
+.prog{color:var(--mut);font-size:.9rem}
+.res{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:16px;margin:14px 0}
+.res .big{font-size:2rem;font-weight:700}
+table{border-collapse:collapse;width:100%;margin-top:8px}
+td,th{padding:6px 8px;border-bottom:1px solid var(--bd);text-align:left;font-size:.93rem}
+.hint{font-size:.9rem;color:var(--mut)}
+textarea{width:100%;min-height:110px;margin-top:8px;background:var(--bg);color:var(--tx);border:1px solid var(--bd);border-radius:8px;padding:8px;font:inherit;font-size:.85rem}
+</style>
+</head>
+<body>
+<main>
+<h1>Quiz — Cromatografia e Análise Instrumental</h1>
+<p class="sub">30 questões em 6 estações. Responda tudo, sem consultar o material, e só no fim toque em <b>Corrigir tudo</b>. As alternativas são embaralhadas a cada tentativa.</p>
+<div id="resultado"></div>
+<div id="quiz"></div>
+</main>
+<div class="bar">
+<span class="prog" id="prog">0/30 respondidas</span>
+<button id="btnCorrigir">Corrigir tudo</button>
+<button id="btnErros" class="sec" style="display:none">Refazer só os erros</button>
+<button id="btnNovo" class="sec" style="display:none">Novo quiz completo</button>
+</div>
+
+<script>
+const ST=["1. Fundamentos e métodos","2. Polaridade: fase normal × reversa","3. TLC (camada delgada)","4. HPLC/UHPLC: colunas","5. CG: coluna Elite-5","6. Fase móvel e síntese"];
+// cada questão: [estação, enunciado, [correta, errada, errada, errada], explicação]
+const Q=[
+[0,"A fase estacionária é aquela que:",["permanece fixa no sistema (sólido, líquido retido sobre sólido ou gel)","se desloca arrastando os analitos","é sempre um gás inerte","é o solvente filtrado e tamponado"],"A estacionária é a parte 'fixa'. Quem se desloca é a fase móvel."],
+[0,"Eluição é:",["a corrida cromatográfica: a fase móvel arrastando os componentes pela fase estacionária","a aplicação da amostra na placa","a filtragem do solvente","a revelação da placa"],"Eluição = o processo de arraste durante a corrida."],
+[0,"Quais são os dois principais métodos cromatográficos para substâncias orgânicas?",["HPLC (CLAE) e CG","ISE e ICP-MS","AAS e GFAAS","TLC e ISE"],"Orgânicos: HPLC/CLAE e GC/CG. ISE, AAS, GFAAS e ICP-MS são para elementos inorgânicos."],
+[0,"Qual técnica é indicada para determinar elementos inorgânicos?",["ICP-MS (plasma indutivamente acoplado a espectrômetro de massa)","HPLC com coluna C-18","CG com coluna Elite-5","TLC em sílica"],"As técnicas atômicas e de massa (ISE, AES/AAS, GFAAS, ICP-MS) medem elementos."],
+[0,"Sobre a fase móvel, é correto afirmar que:",["pode ser líquida ou gasosa e não deve degradar a amostra","é sempre sólida","reage com a amostra para separá-la","é a parte fixa do sistema"],"Líquida (HPLC, TLC) ou gasosa (CG). Ela interage com os componentes sem degradá-los."],
+
+[1,"Na fase normal:",["a fase estacionária é mais polar que a fase móvel","a fase estacionária é mais apolar que a fase móvel","as duas fases têm a mesma polaridade","a fase estacionária é sempre C-18"],"Normal: estacionária polar, móvel apolar."],
+[1,"Na fase reversa, fica mais retido o componente:",["mais apolar","mais polar","de maior massa, sempre","que não interage com a fase estacionária"],"Semelhante retém semelhante. Estacionária apolar retém o apolar."],
+[1,"Sílica gel e alumina são fases estacionárias:",["polares","apolares","neutras, sem polaridade","exclusivas de fase reversa"],"Armadilha clássica: sílica e alumina são POLARES (fase normal)."],
+[1,"Na fase normal, o componente mais retido é o:",["mais polar","mais apolar","mais volátil","menos denso"],"Estacionária polar prende o polar."],
+[1,"Na fase reversa, o componente mais polar:",["elui primeiro, pois interage pouco com a fase estacionária","elui por último","fica retido para sempre","não pode ser analisado"],"O polar prefere a fase móvel (polar) e sai rápido."],
+[1,"As colunas C-18 e C-8 são típicas de:",["fase reversa","fase normal","TLC","cromatografia a gás"],"São cadeias de hidrocarboneto (apolares) ligadas à sílica: fase reversa."],
+
+[2,"Na TLC, a mancha da amostra é aplicada a aproximadamente:",["1 cm da borda inferior da placa","a borda superior da placa","dentro do solvente, no fundo da cuba","5 cm da borda inferior"],"~1 cm da base, acima do nível do solvente."],
+[2,"A altura de solvente no fundo da cuba é de:",["0,5 a 1,0 cm, abaixo do ponto de aplicação","3 a 4 cm, cobrindo a mancha","exatamente a altura da mancha","a cuba fica seca"],"O solvente deve ficar abaixo da mancha."],
+[2,"Por que o solvente deve ficar abaixo da mancha?",["para a amostra não se dissolver no reservatório antes da corrida","para o solvente evaporar mais rápido","para a placa ficar seca","porque a sílica reage com o solvente"],"Se a mancha tocasse o líquido, a amostra se dissolveria no fundo da cuba."],
+[2,"Em placa de sílica gel (polar), os compostos que ficam mais próximos da frente do solvente são os:",["menos polares","mais polares","de maior ponto de fusão","sempre os coloridos"],"Sílica é polar: o apolar é pouco retido e sobe mais. O polar fica perto da origem."],
+[2,"O papel de filtro na cuba serve para:",["saturar a atmosfera interna com vapor do solvente","absorver a amostra","filtrar a fase móvel","revelar a placa"],"Atua como pavio, saturando a cuba com vapor."],
+
+[3,"A fase estacionária C-18 é formada por cadeias de:",["octadecil ligadas à sílica por pontes siloxano (Si–O–Si)","octil ligadas ao alumínio","metil ligadas ao carbono","polisiloxano em coluna capilar"],"C-18 = octadecil (18 carbonos), ligada à sílica por siloxano, com trimetilsilil residual."],
+[3,"Comparando C-8 e C-18, a coluna C-8:",["é mais polar que a C-18, pois tem cadeia menor","é mais apolar que a C-18","tem a mesma polaridade","é de fase normal"],"Menos carbonos = menos apolar = relativamente mais polar. C-8 = octil."],
+[3,"A coluna Lichrospher RP-18 (4 × 125 mm, 5 µm) opera a aproximadamente:",["3.000 psi","10.000 psi","100 psi","30.000 psi"],"RP-18 convencional: ~3.000 psi. Acima de 10.000 psi é UHPLC."],
+[3,"Para um UHPLC acima de 10.000 psi, a coluna indicada é:",["Puroshell C-8, 4,6 × 150 mm, 2 µm","Lichrospher RP-18, 5 µm","Elite-5, 30 m","placa de sílica gel"],"Partículas de 2 a 3 µm suportam altas pressões e permitem separação mais rápida."],
+[3,"Qual bioindicador é determinado por HPLC (RP-18 / C-8)?",["ácido hipúrico","fenol","2,5-hexanodiona","ácido tricloroacético"],"HPLC: ác. hipúrico, 3-metil-hipúrico, ác. trans,trans-mucônico, ác. mandélico. Os outros três são de CG."],
+
+[4,"A composição da coluna capilar Elite-5 é:",["5% difenil-polisiloxano e 95% dimetil-polisiloxano","95% difenil e 5% dimetil-polisiloxano","octadecilsilano sobre sílica","sílica gel pura"],"5% difenil, 95% dimetil-polisiloxano."],
+[4,"As dimensões da Elite-5 são:",["30 m de comprimento e 250 µm de diâmetro interno","4,6 × 150 mm","4 × 125 mm","1 m e 2 cm"],"Capilar: 30 m × 250 µm. As dimensões em mm são de colunas de HPLC."],
+[4,"A temperatura máxima da Elite-5 (segundo o material) é:",["250 °C","50 °C","100 °C","1.000 °C"],"250 °C. Use o valor do material de aula."],
+[4,"Qual bioindicador é analisado por CG na Elite-5?",["fenol","ácido mandélico","ácido hipúrico","ácido trans,trans-mucônico"],"CG: 2,5-hexanodiona, fenol e ácido tricloroacético."],
+[4,"A Elite-5 é aplicada na determinação de:",["pesticidas, hidrocarbonetos aromáticos e poluentes semivoláteis","apenas íons metálicos","apenas ácidos hipúrico e mandélico","elementos por absorção atômica"],"Contaminantes ambientais: semivoláteis, aromáticos, pesticidas. Analisa ácidos, bases, polares e apolares numa só análise."],
+
+[5,"Por que a fase móvel deve ser filtrada?",["para remover partículas que obstruiriam tubulações, injetor e coluna","para aumentar a polaridade","para adicionar sais","para aquecer o solvente"],"Partículas em suspensão entopem tubulações, injetor e o leito empacotado."],
+[5,"Qual é o exemplo de fase móvel tamponada estudado?",["metanol / KH₂PO₄ 0,01 M, 30% / 70%","hexano / acetona 90% / 10%","água pura 100%","metanol / KH₂PO₄ 0,01 M, 70% / 30%"],"Metanol 30% + KH₂PO₄ 0,01 M 70%."],
+[5,"No exemplo metanol / KH₂PO₄, o KH₂PO₄:",["é o sal inorgânico que forma o meio aquoso tamponado e ajuda a controlar o pH","é a fase estacionária","é o analito","é o modificador orgânico"],"O metanol é o modificador orgânico (30%). O fosfato tampona (70% aquoso)."],
+[5,"Associe: 1) Espectrofotometria de emissão/absorção atômica; 2) Lichrospher RP-18; 3) Elite-5; 4) placa de sílica em cuba saturada. Qual está correta?",["1 → elementos inorgânicos; 2 → HPLC a ~3.000 psi (ác. hipúrico e mandélico); 3 → CG de pesticidas, aromáticos e fenol; 4 → TLC","1 → CG; 2 → TLC; 3 → HPLC; 4 → elementos inorgânicos","1 → TLC; 2 → CG; 3 → elementos inorgânicos; 4 → HPLC","1 → HPLC; 2 → elementos inorgânicos; 3 → TLC; 4 → CG"],"Síntese final: absorção atômica = elementos; RP-18 = HPLC; Elite-5 = CG; placa + cuba = TLC."]
+];
+
+let cur=[]; // {id, opts:[{t,ok}], ans:null}
+let corrigido=false;
+const quiz=document.getElementById('quiz'), res=document.getElementById('resultado');
+const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+
+function montar(ids){
+  corrigido=false; res.innerHTML='';
+  cur=ids.map(id=>({id,opts:shuffle(Q[id][2].map((t,i)=>({t,ok:i===0}))),ans:null}));
+  desenhar();
+  btn('btnCorrigir',true);btn('btnErros',false);btn('btnNovo',false);
+  window.scrollTo(0,0);
+}
+const btn=(id,v)=>document.getElementById(id).style.display=v?'':'none';
+
+function desenhar(){
+  let h='',last=-1;
+  cur.forEach((c,n)=>{
+    const q=Q[c.id];
+    if(q[0]!==last){h+=`<h2>${ST[q[0]]}</h2>`;last=q[0]}
+    const certo=corrigido&&c.opts[c.ans]&&c.opts[c.ans].ok;
+    h+=`<div class="q ${corrigido&&!certo?'bad':''}" id="q${n}"><p>${n+1}. ${q[1]}</p>`;
+    c.opts.forEach((o,i)=>{
+      let cls='opt';
+      if(corrigido){if(o.ok)cls+=' right';else if(c.ans===i)cls+=' wrong'}
+      else if(c.ans===i)cls+=' sel';
+      h+=`<label class="${cls}"><input type="radio" name="q${n}" ${c.ans===i?'checked':''} ${corrigido?'disabled':''} onchange="resp(${n},${i})"><span>${o.t}</span></label>`;
+    });
+    if(corrigido)h+=`<div class="exp">${certo?'✔ Correto. ':(c.ans===null?'✘ Em branco. ':'✘ Errado. ')}${q[3]}</div>`;
+    h+='</div>';
+  });
+  quiz.innerHTML=h;atualizar();
+}
+function resp(n,i){cur[n].ans=i;const l=quiz.querySelectorAll('#q'+n+' .opt');l.forEach((e,k)=>e.classList.toggle('sel',k===i));atualizar()}
+function atualizar(){document.getElementById('prog').textContent=cur.filter(c=>c.ans!==null).length+'/'+cur.length+' respondidas'}
+
+function corrigir(){
+  const emb=cur.filter(c=>c.ans===null).length;
+  if(emb&&!confirm(emb+' questão(ões) sem resposta. Corrigir assim mesmo?'))return;
+  corrigido=true;
+  const porEst={};let acertos=0;const erros=[];
+  cur.forEach(c=>{
+    const q=Q[c.id],ok=c.ans!==null&&c.opts[c.ans].ok;
+    porEst[q[0]]=porEst[q[0]]||{a:0,t:0};porEst[q[0]].t++;
+    if(ok){acertos++;porEst[q[0]].a++}else erros.push(c);
+  });
+  const pct=Math.round(100*acertos/cur.length);
+  let msg=pct<60?'Abaixo de 60%: volte às estações 1 e 2 e refaça só os erros.':pct<=80?'Entre 60% e 80%: bom caminho. Refaça os erros e revise a estação mais fraca.':'Acima de 80%: ótimo. Foque nos erros restantes e na explicação em voz alta.';
+  let t='<table><tr><th>Estação</th><th>Acertos</th></tr>';
+  Object.keys(porEst).forEach(k=>{const e=porEst[k];t+=`<tr><td>${ST[k]}</td><td>${e.a}/${e.t}</td></tr>`});
+  t+='</table>';
+  let caderno='CADERNO DE ERROS\n';
+  erros.forEach(c=>{const q=Q[c.id];caderno+=`\n[${ST[q[0]]}] ${q[1]}\nResposta certa: ${q[2][0]}\nRegra: ${q[3]}\n`});
+  res.innerHTML=`<div class="res"><div class="big">${acertos}/${cur.length} (${pct}%)</div><p>${msg}</p>${t}${erros.length?`<p class="hint">Seu caderno de erros (copie e guarde para revisar em 24 h):</p><textarea readonly id="cad">${caderno}</textarea><p><button class="sec" onclick="copiar()">Copiar caderno de erros</button></p>`:'<p>Sem erros. Excelente!</p>'}</div>`;
+  desenhar();btn('btnCorrigir',false);btn('btnErros',erros.length>0);btn('btnNovo',true);
+  window.scrollTo(0,0);
+}
+function copiar(){const t=document.getElementById('cad');t.select();try{navigator.clipboard.writeText(t.value)}catch(e){}}
+
+document.getElementById('btnCorrigir').onclick=corrigir;
+document.getElementById('btnErros').onclick=()=>montar(cur.filter(c=>c.ans===null||!c.opts[c.ans].ok).map(c=>c.id));
+document.getElementById('btnNovo').onclick=()=>montar(Q.map((_,i)=>i));
+montar(Q.map((_,i)=>i));
+</script>
+</body>
+</html>
