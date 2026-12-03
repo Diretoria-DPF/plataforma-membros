@@ -165,7 +165,7 @@ jobs:
         working-directory: frontend
         run: npx --yes wrangler@4.170.0 deploy --env staging
 
-  # Teste de fumaça depois do deploy: site responde 200 com CSP e a API responde
+  # Teste de fumaça depois do deploy: site responde 200 com CSP, /erro (tela de falha) responde 200 e a API responde
   # apiGetFeatureFlags. Tenta por ~3 min porque, no push, o site de staging é
   # publicado em paralelo por deploy-frontend-cloudflare.yml.
   smoke:

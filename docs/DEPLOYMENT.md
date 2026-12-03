@@ -395,6 +395,20 @@ O site é um PWA: `frontend/manifest.webmanifest`, ícones em `frontend/icons/`
   Num servidor local sem URL limpa (fora do harness e do `wrangler dev`), o
   `/erro` dá 404 e o service worker cai na casca do Início. Em produção, o
   `/erro` existe.
+- **Blog instalável (`frontend/blog-sw.js`, escopo `/blog`, cache `laift-blog-*`):**
+  usa a mesma tela de falha. Numa navegação sem rede ou com 5xx do site:
+  1. a cópia da própria página (chave sem `.html`);
+  2. a tela de falha (`/erro`, no PRECACHE do blog com `erro.css`, `erro.js`
+     e a marca de 80 px);
+  3. o início do blog (`/blog`).
+
+  O 5xx nunca é gravado, o 503 com `X-LAIFT-Manutencao` passa e o 404 passa
+  com a página própria do blog (`/blog/404.html`, que deixou de ser a página
+  "sem rede"). Ao mudar o PRECACHE do blog, suba o `CACHE_NAME` em
+  `frontend/blog-sw.js` (o teste `scripts/blog-pwa.test.mjs` confere o nome).
+- **Teste de fumaça:** `tools/ci/smoke.mjs` pede `GET <site>/erro` e exige 200.
+  Assim, um build que esqueça de copiar `erro.html` falha no deploy e no
+  monitor de produção.
 - **Atualizações:** quem está online recebe a versão nova no carregamento
   seguinte. Para descartar os caches antigos de todo mundo, suba a versão em
   `frontend/sw.js` (`CACHE_NAME = CACHE_PREFIX + 'vN'`) **e** em

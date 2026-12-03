@@ -8,6 +8,8 @@
  * Teste de fumaça de um ambiente publicado (staging ou produção). Confere:
  *   site  — a página inicial responde 200;
  *   csp   — há Content-Security-Policy (cabeçalho HTTP ou <meta http-equiv>);
+ *   erro  — GET <site>/erro responde 200 (a tela de falha que os service workers
+ *           guardam; pega um build que esqueceu de copiar erro.html);
  *   api   — POST {action:'apiGetFeatureFlags', args:[]} devolve JSON com success:true
  *           (a action é pública e não toca em dado de ninguém).
  *
@@ -80,6 +82,23 @@ async function verificarSite(siteUrl, timeoutMs, fetchImpl) {
   }
 }
 
+/** URL da tela de falha a partir da URL do site (com ou sem barra final, com ou sem caminho). */
+export function urlDaPaginaDeErro(siteUrl) {
+  return new URL('erro', siteUrl.endsWith('/') ? siteUrl : siteUrl + '/').href;
+}
+
+async function verificarPaginaDeErro(siteUrl, timeoutMs, fetchImpl) {
+  try {
+    const res = await fetchImpl(urlDaPaginaDeErro(siteUrl), { signal: AbortSignal.timeout(timeoutMs), redirect: 'follow' });
+    await res.text();
+    return res.status === 200
+      ? { name: 'erro', ok: true, detail: '/erro HTTP 200' }
+      : { name: 'erro', ok: false, detail: `/erro HTTP ${res.status} (o build copiou erro.html?)` };
+  } catch (err) {
+    return { name: 'erro', ok: false, detail: mensagemDe(err) };
+  }
+}
+
 async function verificarApi(apiUrl, timeoutMs, fetchImpl) {
   try {
     const res = await fetchImpl(apiUrl, {
@@ -111,8 +130,9 @@ export async function runSmoke({ siteUrl, apiUrl, attempts = 1, delayMs = 5000, 
   let resultado = { ok: false, attempts: 0, checks: [] };
   for (let tentativa = 1; tentativa <= attempts; tentativa += 1) {
     const [site, csp] = await verificarSite(siteUrl, timeoutMs, fetchImpl);
+    const erro = await verificarPaginaDeErro(siteUrl, timeoutMs, fetchImpl);
     const api = await verificarApi(apiUrl, timeoutMs, fetchImpl);
-    const checks = [site, csp, api];
+    const checks = [site, csp, erro, api];
     resultado = { ok: checks.every((c) => c.ok), attempts: tentativa, checks };
     if (resultado.ok) return resultado;
     if (tentativa < attempts) await sleep(delayMs);

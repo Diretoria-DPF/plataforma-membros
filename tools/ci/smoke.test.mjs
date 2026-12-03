@@ -6,7 +6,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import http from 'node:http';
-import { runSmoke, parseArgs } from './smoke.mjs';
+import { runSmoke, parseArgs, urlDaPaginaDeErro } from './smoke.mjs';
 
 const HTML_COM_CSP = '<!doctype html><meta http-equiv="Content-Security-Policy" content="default-src \'self\'"><title>LAIFT</title>';
 const HTML_SEM_CSP = '<!doctype html><title>LAIFT</title>';
@@ -53,7 +53,7 @@ test('passa quando site, API e CSP estão corretos (CSP na meta)', async () => {
   await comServidores({ site: siteOk, api: apiOk() }, async (urls) => {
     const r = await runSmoke({ ...urls });
     assert.equal(r.ok, true);
-    assert.deepEqual(r.checks.map((c) => c.name), ['site', 'csp', 'api']);
+    assert.deepEqual(r.checks.map((c) => c.name), ['site', 'csp', 'erro', 'api']);
     assert.ok(r.checks.every((c) => c.ok));
   });
 });
@@ -88,6 +88,47 @@ test('falha quando o site responde 500', async () => {
     assert.match(porNome(r, 'site').detail, /500/);
     assert.equal(porNome(r, 'api').ok, true, 'a API continua sendo verificada');
   });
+});
+
+test('pede GET /erro ao site (tela de falha dos service workers)', async () => {
+  const pedidos = [];
+  const site = (req, res) => { pedidos.push([req.method, req.url]); res.end(HTML_COM_CSP); };
+  await comServidores({ site, api: apiOk() }, async (urls) => {
+    const r = await runSmoke({ ...urls });
+    assert.equal(porNome(r, 'erro').ok, true);
+  });
+  assert.deepEqual(pedidos, [['GET', '/'], ['GET', '/erro']]);
+});
+
+test('falha quando /erro não existe (build sem erro.html), com o resto passando', async () => {
+  const site = (req, res) => {
+    if (req.url === '/erro') { res.statusCode = 404; res.end('não achei'); return; }
+    res.end(HTML_COM_CSP);
+  };
+  await comServidores({ site, api: apiOk() }, async (urls) => {
+    const r = await runSmoke({ ...urls });
+    assert.equal(r.ok, false);
+    assert.equal(porNome(r, 'erro').ok, false);
+    assert.match(porNome(r, 'erro').detail, /404/);
+    for (const nome of ['site', 'csp', 'api']) assert.equal(porNome(r, nome).ok, true, nome);
+  });
+});
+
+test('/erro segue redirecionamento (/erro.html -> /erro) e aceita o 200 final', async () => {
+  const site = (req, res) => {
+    if (req.url === '/erro') { res.statusCode = 307; res.setHeader('location', '/erro-final'); res.end(); return; }
+    res.end(HTML_COM_CSP);
+  };
+  await comServidores({ site, api: apiOk() }, async (urls) => {
+    const r = await runSmoke({ ...urls });
+    assert.equal(porNome(r, 'erro').ok, true);
+  });
+});
+
+test('urlDaPaginaDeErro: com ou sem barra final, com ou sem caminho', () => {
+  assert.equal(urlDaPaginaDeErro('https://laift.com.br'), 'https://laift.com.br/erro');
+  assert.equal(urlDaPaginaDeErro('https://laift.com.br/'), 'https://laift.com.br/erro');
+  assert.equal(urlDaPaginaDeErro('https://x.dev/app'), 'https://x.dev/app/erro');
 });
 
 test('falha quando a API não devolve success:true', async () => {
@@ -135,7 +176,8 @@ test('falha por tempo esgotado quando o servidor não responde', async () => {
 
 test('repete até passar quando attempts > 1', async () => {
   let chamadas = 0;
-  const site = (_req, res) => {
+  const site = (req, res) => {
+    if (req.url === '/erro') { res.end(HTML_COM_CSP); return; }
     chamadas += 1;
     if (chamadas < 3) { res.statusCode = 503; res.end('subindo'); return; }
     res.end(HTML_COM_CSP);

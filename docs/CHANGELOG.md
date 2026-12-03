@@ -4,6 +4,14 @@ Mudanças relevantes da plataforma, da mais recente para a mais antiga. As datas
 
 ## [Não publicado]
 
+### Corrigido (03/12/2026: tela de falha no blog e no teste de fumaça)
+- **Blog instalável (`blog-sw.js`) com a tela de falha da LAIFT.**
+  - Antes, um 5xx passava cru e, sem rede, o blog mostrava a página "não encontrada" (`/blog/404.html`).
+  - Agora, numa navegação sem rede ou com 5xx: a cópia da página; senão, a tela de falha (`/erro`); senão, o início do blog.
+  - O 5xx nunca é gravado; o 503 com `X-LAIFT-Manutencao` e o 404 passam como vieram.
+  - A tela de falha entra no PRECACHE do blog pela URL limpa. **Cache do blog v3.**
+- **Teste de fumaça confere `/erro`** (`tools/ci/smoke.mjs`): o deploy e o monitor de produção acusam um build sem a tela de falha.
+
 ### Corrigido (03/12/2026: tela de falha, revisão por 3 revisores)
 - **A tela de falha não aparecia em produção.**
   - **Causa:** o Cloudflare responde `/erro.html` com 307 para `/erro`. O service worker guardava a resposta redirecionada, e o navegador recusa entregá-la a uma navegação.

@@ -1,7 +1,7 @@
 name: Monitor de produção (site e API)
 
 # OPS-01 (docs/AUDITORIA_GERAL_2026-10-14.md): monitor de disponibilidade enquanto não há um serviço externo
-# (UptimeRobot/BetterStack). A cada 30 minutos roda tools/ci/smoke.mjs contra produção (site, CSP e /health da API),
+# (UptimeRobot/BetterStack). A cada 30 minutos roda tools/ci/smoke.mjs contra produção (site, CSP, tela de falha /erro e /health da API),
 # com 3 tentativas espaçadas para não alarmar por uma oscilação de segundos.
 #   - Falhou: abre (ou comenta, se já existe) a issue "Monitor: produção fora do ar". O GitHub avisa por e-mail quem
 #     acompanha o repositório.
