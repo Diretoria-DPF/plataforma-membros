@@ -7,10 +7,70 @@
  * paginas-erro.e2e.js — telas de erro da LAIFT: 404.html (endereço inexistente) e erro.html (servidor fora ou sem
  * rede, servida pelo service worker). Marca, saídas (Início, blog, Instagram, voltar), "Tentar novamente" recarrega,
  * acessibilidade (axe), sem rolagem horizontal, no celular e no desktop. Com CAPTURAS=<pasta> e E2E_TEMA, grava as telas.
+ * Depois, com o service worker de verdade (localhost) e o servidor imitando o 307 do Cloudflare (/erro.html -> /erro):
+ * 503 numa navegação vira a tela de falha sem ir para o cache; sem rede, página fora do cache mostra a tela de falha
+ * ("Sem conexão") e o Início abre a casca do app.
  */
 const path = require('path');
-const { startApp, check } = require('./harness');
+const { startApp, check, startStaticServer, loadPlaywright } = require('./harness');
 const { axeGate } = require('./axe-gate');
+
+const FALHA = 'Não foi possível carregar a plataforma';
+
+async function comServiceWorker() {
+  const { chromium } = loadPlaywright();
+  const server = await startStaticServer({ cf307: true, status: { '/__e2e/503': 503 }, host: 'localhost' });
+  const base = `http://localhost:${server.address().port}/`;
+  const browser = await chromium.launch();
+  let context;
+  try {
+    context = await browser.newContext({ viewport: { width: 375, height: 812 } });
+    const pg = await context.newPage();
+    pg.setDefaultTimeout(15000);
+    await pg.goto(base, { waitUntil: 'domcontentloaded' });
+    // O pwa.js não registra sob automação (navigator.webdriver): registra aqui o mesmo sw.js, no mesmo escopo.
+    const pronto = await pg.evaluate(async () => {
+      if (!('serviceWorker' in navigator)) return false;
+      await navigator.serviceWorker.register('/sw.js', { scope: '/' });
+      await Promise.race([navigator.serviceWorker.ready, new Promise((r) => setTimeout(r, 10000))]);
+      for (let i = 0; i < 100 && !navigator.serviceWorker.controller; i++) await new Promise((r) => setTimeout(r, 100));
+      for (let i = 0; i < 100; i++) {
+        const nomes = (await caches.keys()).filter((n) => n.startsWith('laift-shell-'));
+        if (nomes.length) {
+          const chaves = (await (await caches.open(nomes[0])).keys()).map((r) => new URL(r.url).pathname);
+          if (chaves.includes('/erro') && chaves.includes('/erro.css')) return !!navigator.serviceWorker.controller;
+        }
+        await new Promise((r) => setTimeout(r, 100));
+      }
+      return false;
+    });
+    check(pronto, 'SW: registrado, no controle e com a tela de falha (/erro) no cache');
+
+    await pg.goto(base + '__e2e/503', { waitUntil: 'domcontentloaded' });
+    check((await pg.textContent('h1').catch(() => '')) === FALHA, 'SW: 503 numa navegação mostra a tela de falha (e não erro de rede)');
+    const contaminou = await pg.evaluate(async () => {
+      const em503 = await caches.match('/__e2e/503');
+      const casa = await caches.match('/');
+      return { em503: !!em503, casaComFalha: !!casa && (await casa.text()).includes('err-pagina') };
+    });
+    check(!contaminou.em503 && !contaminou.casaComFalha, `SW: o 503 não grava a tela de falha no cache (${JSON.stringify(contaminou)})`);
+
+    await context.setOffline(true);
+    await pg.goto(base + 'liga', { waitUntil: 'domcontentloaded' }).catch(() => {});
+    check((await pg.textContent('h1').catch(() => '')) === FALHA, 'SW: sem rede, página fora do cache mostra a tela de falha');
+    check((await pg.textContent('[data-erro-selo]').catch(() => '')) === 'Sem conexão', 'SW: sem rede, o selo diz "Sem conexão"');
+    check(await pg.locator('[data-erro-online]').evaluateAll((as) => as.every((a) => a.hidden)), 'SW: sem rede, blog e Instagram ficam ocultos');
+    await pg.click('[data-erro-tentar]');
+    const avisou = await pg.waitForFunction(() => /Ainda sem conexão/.test(document.querySelector('[data-erro-texto]').textContent), null, { timeout: 5000 }).then(() => true, () => false);
+    check(avisou, 'SW: "Tentar novamente" sem rede avisa em vez de recarregar');
+    await pg.goto(base + '?utm_source=e2e', { waitUntil: 'domcontentloaded' }).catch(() => {});
+    check((await pg.locator('.err-cartao').count()) === 0 && /data-app-version/.test(await pg.content()), 'SW: sem rede, o Início (mesmo com ?query) abre a casca do app');
+  } finally {
+    if (context) await context.setOffline(false).catch(() => {});
+    await browser.close();
+    server.close();
+  }
+}
 
 module.exports = async function paginasErro() {
   for (const viewport of [{ width: 375, height: 812 }, { width: 1280, height: 800 }]) {
@@ -48,4 +108,5 @@ module.exports = async function paginasErro() {
       await app.close();
     }
   }
+  await comServiceWorker();
 };

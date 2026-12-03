@@ -4,6 +4,24 @@ Mudanças relevantes da plataforma, da mais recente para a mais antiga. As datas
 
 ## [Não publicado]
 
+### Corrigido (03/12/2026: tela de falha, revisão por 3 revisores)
+- **A tela de falha não aparecia em produção.**
+  - **Causa:** o Cloudflare responde `/erro.html` com 307 para `/erro`. O service worker guardava a resposta redirecionada, e o navegador recusa entregá-la a uma navegação.
+  - **Correção:** a página agora entra no PRECACHE pela URL limpa (`/erro`) e é gravada e servida sem o sinal de redirect.
+- **Um 5xx podia gravar a tela de falha no cache no lugar da página**, inclusive da casca do Início. A troca agora acontece só na entrega, e o 5xx nunca é gravado.
+- **Nova ordem com o site fora do ar** (sem rede ou com 5xx):
+  1. a cópia da página;
+  2. para o Início, mesmo com `?query`, a casca do app;
+  3. a tela de falha.
+- **Manutenção:** um 503 proposital com `X-LAIFT-Manutencao` passa como veio.
+- **Textos honestos:** "Instabilidade na plataforma" (servidor) ou "Sem conexão" (aparelho).
+  - Saiu a promessa "Seus dados estão guardados".
+  - O botão passou a se chamar "Início".
+  - Sem rede, o blog e o Instagram ficam ocultos, e "Tentar novamente" avisa em vez de recarregar a mesma tela.
+  - O logo ficou legível no tema escuro.
+- **Cache v62**, para limpar as entradas v61 gravadas com o problema.
+- **E2E com service worker real** e o 307 do Cloudflare imitado.
+
 ### Adicionado (03/12/2026: telas de erro da LAIFT)
 - **Tela de falha (`erro.html`)**: aparece quando o servidor responde com erro 5xx ou a rede cai e a página não está no aparelho.
   - Tem a logo da LAIFT, "Tentar novamente", Página inicial, Blog, Instagram (@laift.liga) e Voltar.

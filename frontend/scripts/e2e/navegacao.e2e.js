@@ -44,6 +44,7 @@ const PAGINAS_COM_ICONE = [
   'termos.html',
   'privacidade.html',
   '404.html',
+  'erro.html',
 ];
 
 /** Resposta do Worker para apiGetFeatureFlags, com as flags do cenário. */
