@@ -948,9 +948,9 @@ console.log(
         // (a antiga cópia local em vendor/rdkit/ era uma página HTML salva
         // por engano, não a biblioteca — sempre falhava; foi removida)
         Promise.race([
-          // O .wasm precisa ser da MESMA versão do RDKit_minimal.js (pinado com
-          // SRI em studio-loader.js): mesma base window.LAIFT_RDKIT_DIST.
-          initFn({ locateFile: function (f) { return window.LAIFT_RDKIT_DIST + f; } }),
+          // O .wasm vem da MESMA versão do RDKit_minimal.js e com SRI próprio
+          // (window.LAIFT_RDKIT_OPCOES em studio-loader.js).
+          initFn(window.LAIFT_RDKIT_OPCOES()),
           timeoutCurto(15000)
         ])
           .then(function (mod) {
@@ -977,7 +977,7 @@ console.log(
 
             // ─── Segunda tentativa (mesma versão pinada) ──────────────
             Promise.race([
-              window.initRDKitModule({ locateFile: function (f) { return window.LAIFT_RDKIT_DIST + f; } }),
+              window.initRDKitModule(window.LAIFT_RDKIT_OPCOES()),
               timeoutCurto(15000)
             ])
               .then(function (mod) {

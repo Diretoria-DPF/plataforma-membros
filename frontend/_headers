@@ -47,6 +47,9 @@ https://:version.:name.:subdomain.workers.dev/*
 /erro.html
   X-Robots-Tag: noindex
 
+/cf-erro-*
+  X-Robots-Tag: noindex
+
 /*
   Strict-Transport-Security: max-age=2592000
   Cross-Origin-Opener-Policy: same-origin-allow-popups

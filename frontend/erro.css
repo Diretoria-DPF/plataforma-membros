@@ -3,27 +3,72 @@
  * © 2026 Daniel Pires Francisco. Todos os direitos reservados.
  * Licença proprietária: ver LICENSE na raiz do repositório.
  */
-/* Telas de erro da LAIFT (404.html e erro.html): marca, mensagem e saídas (tentar de novo, Início, blog, Instagram).
-   Leve de propósito: a tela de falha vive no cache do aparelho e precisa abrir sem rede. Claro e escuro pelos tokens. */
-.err-pagina { min-height: 100vh; min-height: 100dvh; display: grid; place-items: center; padding: 24px 16px; box-sizing: border-box; background: var(--laift-bg, #f6f4ef); color: var(--laift-text, #1c2333); font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
-.err-cartao { width: 100%; max-width: 460px; padding: 28px 22px; border: 1px solid var(--laift-border, #dcd8cf); border-radius: 18px; background: var(--laift-surface, #fff); box-shadow: 0 10px 30px rgba(15, 30, 40, 0.08); text-align: center; box-sizing: border-box; }
-.err-marca { display: block; width: 72px; height: 72px; margin: 0 auto 10px; border-radius: 18px; }
-.err-selo { display: inline-block; margin: 0 0 8px; padding: 3px 10px; border-radius: 999px; background: var(--laift-primary-soft, #e1f4f0); color: var(--laift-primary-strong, #0b5349); font-size: 0.8rem; font-weight: 700; letter-spacing: 0.04em; }
-.err-titulo { margin: 4px 0 8px; font-size: 1.5rem; line-height: 1.25; }
-.err-texto { margin: 0 0 20px; color: var(--laift-muted, #5b6478); line-height: 1.5; }
-.err-acoes { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
-.err-botao { display: flex; align-items: center; justify-content: center; gap: 8px; min-height: 48px; padding: 10px 12px; border: 1px solid var(--laift-border, #dcd8cf); border-radius: 12px; background: var(--laift-surface, #fff); color: var(--laift-text, #1c2333); font: inherit; font-weight: 600; text-decoration: none; cursor: pointer; box-sizing: border-box; }
-.err-botao:hover { border-color: var(--laift-primary, #0f6f62); }
-.err-botao:focus-visible { outline: 3px solid var(--laift-focus-color, #0f6f62); outline-offset: 2px; }
-.err-botao[hidden] { display: none; }
-.err-botao--principal { grid-column: 1 / -1; background: var(--laift-primary, #0f6f62); border-color: var(--laift-primary, #0f6f62); color: var(--laift-on-primary, #fff); }
-.err-botao--principal:hover { background: var(--laift-primary-strong, #0b5349); }
-.err-icone { width: 20px; height: 20px; flex: none; }
-.err-rodape { margin: 18px 0 0; font-size: 0.85rem; color: var(--laift-muted, #5b6478); }
-.err-rodape code { font-size: 0.85em; }
-/* Logo (selo escuro) legível no tema escuro: disco claro atrás. */
-@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .err-marca { background: #f4f3ef; padding: 4px; border-radius: 50%; box-sizing: border-box; } }
-:root[data-theme="dark"] .err-marca { background: #f4f3ef; padding: 4px; border-radius: 50%; box-sizing: border-box; }
-/* Voltar (último) sozinho ocupa a linha; :nth-child conta os ocultos: mudou a ordem, confira a tela sem rede. */
-.err-acoes > .err-botao:last-child:nth-child(even) { grid-column: 1 / -1; }
-@media (max-width: 340px) { .err-acoes { grid-template-columns: 1fr; } }
+/* Telas de erro da LAIFT (404.html, erro.html; cf-erro.html tem cópia embutida). Identidade do selo: roxo, oliva,
+   dourado e creme; emblema animado (cálice com serpente entre louros). Sem movimento com prefers-reduced-motion. */
+.err-pagina{--e-roxo:#4b2a5a;--e-oliva:#5f7a34;--e-oliva2:#47622a;--e-folha:#7f7c3a;--e-ouro:#a08a3c;--e-fundo:#f6f1e6;--e-disco:#fbf8f1;--e-texto:#2a1f30;--e-suave:#5d5163;--e-primario:#4b2a5a;--e-sobre:#fff;
+  min-height:100vh;min-height:100dvh;margin:0;display:grid;place-items:center;padding:32px 16px;box-sizing:border-box;color:var(--e-texto);
+  background:radial-gradient(circle at 50% 18%,rgba(160,138,60,.16),transparent 55%),radial-gradient(circle at 80% 100%,rgba(75,42,90,.10),transparent 50%),var(--e-fundo);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .err-pagina{--e-roxo:#cfa9e0;--e-oliva:#9fbf62;--e-oliva2:#7e9c4b;--e-folha:#b5ae5c;--e-ouro:#c9b065;--e-fundo:#17111b;--e-disco:#221a28;--e-texto:#f3ecf6;--e-suave:#c3b6c9;--e-primario:#cfa9e0;--e-sobre:#1b1020}}
+:root[data-theme="dark"] .err-pagina{--e-roxo:#cfa9e0;--e-oliva:#9fbf62;--e-oliva2:#7e9c4b;--e-folha:#b5ae5c;--e-ouro:#c9b065;--e-fundo:#17111b;--e-disco:#221a28;--e-texto:#f3ecf6;--e-suave:#c3b6c9;--e-primario:#cfa9e0;--e-sobre:#1b1020}
+.err-cartao{width:100%;max-width:520px;text-align:center}
+.err-emblema{position:relative;width:min(230px,62vw);margin:0 auto 18px}
+.emb{display:block;width:100%;height:auto;overflow:visible}
+.emb-disco{fill:var(--e-disco);stroke:var(--e-ouro);stroke-width:1.6}
+.emb-anel{fill:none;stroke:var(--e-ouro);stroke-width:.7;stroke-dasharray:1.5 3;transform-box:fill-box;transform-origin:center}
+.emb-haste{fill:none;stroke:var(--e-folha);stroke-width:1.3}
+.emb-ramo{fill:var(--e-folha)}
+.emb-calice{fill:none;stroke:var(--e-roxo);stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+.emb-taca{fill:var(--e-roxo);fill-opacity:.14}
+.emb-cobra{fill:none;stroke:var(--e-oliva);stroke-width:5;stroke-linecap:round;stroke-linejoin:round}
+.emb-cobra--tras{stroke:var(--e-oliva2)}
+.emb-lingua{fill:none;stroke:#b03a48;stroke-width:1.1;stroke-linecap:round}
+.emb-olho{fill:var(--e-disco)}
+.emb-gota{fill:#8a49a0}
+.err-emblema .err-marca{position:absolute;left:50%;bottom:4.5%;width:26%;height:auto;transform:translateX(-50%);border-radius:50%;box-shadow:0 0 0 2px var(--e-ouro),0 4px 12px rgba(40,20,50,.25);background:#fbf8f1}
+.err-selo{margin:0 0 6px;font-size:.78rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--e-ouro)}
+.err-titulo{margin:0 0 10px;font-family:Georgia,"Times New Roman",serif;font-weight:600;font-size:clamp(1.6rem,5.4vw,2.1rem);line-height:1.2;color:var(--e-roxo)}
+.err-texto{margin:0 auto 24px;max-width:42ch;color:var(--e-suave);line-height:1.55}
+.err-acoes{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:6px 4px}
+.err-botao{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:8px 14px;border:0;border-radius:999px;background:none;color:var(--e-roxo);font:inherit;font-weight:600;text-decoration:none;cursor:pointer}
+.err-botao:hover{text-decoration:underline;text-underline-offset:4px}
+.err-botao:focus-visible{outline:3px solid var(--e-ouro);outline-offset:2px}
+.err-botao--principal{flex-basis:100%;max-width:300px;margin:0 auto 8px;padding:12px 26px;background:var(--e-primario);color:var(--e-sobre);box-shadow:0 6px 18px rgba(75,42,90,.28)}
+.err-botao--principal:hover{text-decoration:none;filter:brightness(1.08)}
+.err-botao[hidden]{display:none}
+.err-icone{width:20px;height:20px;flex:none}
+.err-rodape{margin:28px 0 0;font-size:.82rem;letter-spacing:.02em;color:var(--e-suave)}
+.err-rodape::before{content:"";display:block;width:56px;height:1px;margin:0 auto 14px;background:var(--e-ouro)}
+/* Movimento: a serpente se desenha subindo o cálice, as folhas brotam, o anel gira devagar e a gota cai em ciclo. */
+@media (prefers-reduced-motion:no-preference){
+.emb-cobra{stroke-dasharray:1;stroke-dashoffset:1;animation:emb-desenha 2.2s .5s cubic-bezier(.6,0,.3,1) forwards}
+.emb-cobra--tras{animation-delay:.3s;animation-duration:.6s}
+.emb-lingua,.emb-olho{opacity:0;animation:emb-surge .4s 2.6s forwards,emb-lingua 2.4s 3s ease-in-out infinite}
+.emb-olho{animation:emb-surge .4s 2.6s forwards}
+.emb-ramo path{opacity:0;transform-box:fill-box;transform-origin:left center;animation:emb-brota .5s ease-out forwards}
+.emb-ramo path:nth-child(1){animation-delay:0.22s}
+.emb-ramo path:nth-child(2){animation-delay:0.22s}
+.emb-ramo path:nth-child(3){animation-delay:0.29s}
+.emb-ramo path:nth-child(4){animation-delay:0.29s}
+.emb-ramo path:nth-child(5){animation-delay:0.36s}
+.emb-ramo path:nth-child(6){animation-delay:0.36s}
+.emb-ramo path:nth-child(7){animation-delay:0.43s}
+.emb-ramo path:nth-child(8){animation-delay:0.43s}
+.emb-ramo path:nth-child(9){animation-delay:0.50s}
+.emb-ramo path:nth-child(10){animation-delay:0.50s}
+.emb-ramo path:nth-child(11){animation-delay:0.57s}
+.emb-ramo path:nth-child(12){animation-delay:0.57s}
+.emb-ramo path:nth-child(13){animation-delay:0.64s}
+.emb-ramo path:nth-child(14){animation-delay:0.64s}
+.emb-ramo path:nth-child(15){animation-delay:0.71s}
+.emb-ramo path:nth-child(16){animation-delay:0.71s}
+.emb-anel{animation:emb-gira 60s linear infinite}
+.emb-gota{opacity:0;transform-box:fill-box;transform-origin:center top;animation:emb-gota 3.2s 3s ease-in infinite}
+.err-emblema .err-marca{animation:emb-respira 5s 2.8s ease-in-out infinite}
+}
+@keyframes emb-desenha{to{stroke-dashoffset:0}}
+@keyframes emb-surge{to{opacity:1}}
+@keyframes emb-lingua{0%,70%,100%{transform:none}80%{transform:translate(-.8px,.6px)}90%{transform:none}}
+@keyframes emb-brota{from{opacity:0;transform:scale(.2)}to{opacity:1;transform:none}}
+@keyframes emb-gira{to{transform:rotate(360deg)}}
+@keyframes emb-gota{0%{opacity:0;transform:translateY(-6px) scale(.6)}15%{opacity:1;transform:none}55%{opacity:1;transform:translateY(16px)}70%,100%{opacity:0;transform:translateY(19px) scaleY(.4)}}
+@keyframes emb-respira{0%,100%{transform:translateX(-50%) scale(1)}50%{transform:translateX(-50%) scale(1.04)}}

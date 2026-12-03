@@ -379,9 +379,19 @@ O site é um PWA: `frontend/manifest.webmanifest`, ícones em `frontend/icons/`
   - A tela de falha muda o texto quando o aparelho está sem internet e
     recarrega sozinha quando a conexão volta.
   - Um 404 tem página própria (`404.html`) e passa direto.
-  - Quem nunca abriu o site (ainda sem service worker) vê a página de erro do
-    Cloudflare. Para cobrir esse caso, configure as páginas de erro
-    personalizadas no painel do Cloudflare.
+  - Quem nunca abriu o site (ainda sem service worker) vê as **páginas de erro
+    personalizadas do Cloudflare**, que mostram a mesma tela da LAIFT.
+    - O build gera `dist/cf-erro-500.html` e `dist/cf-erro-1000.html` a partir de
+      `erro.html` e `erro.css` (`scripts/build-cf-erro.js`). As páginas são
+      autossuficientes: CSS embutido, selo em data: URI e nenhum script. Cada uma
+      leva o marcador `::CLOUDFLARE_ERROR_500S_BOX::` ou `::CLOUDFLARE_ERROR_1000S_BOX::`.
+    - O workflow `cloudflare-paginas-erro.yml` roda depois de cada publicação na
+      `main` (e sob demanda) e aponta `500_errors` e `1000_errors` da zona para
+      `/cf-erro-500` e `/cf-erro-1000`.
+    - O token precisa da permissão **Zona → Páginas personalizadas → Editar** na
+      zona `laift.com.br`. Use o segredo `CLOUDFLARE_PAGES_TOKEN` ou acrescente a
+      permissão ao `CLOUDFLARE_API_TOKEN`. Para achar a zona, o token também
+      precisa de **Zona → Zona → Ler**; sem ela, crie o segredo `CLOUDFLARE_ZONE_ID`.
 - **Cuidado com `.html` no PRECACHE:** o Cloudflare responde `/x.html` com 307
   para `/x` (`html_handling` padrão). Uma resposta redirecionada entregue a uma
   navegação vira erro de rede. Por isso:
