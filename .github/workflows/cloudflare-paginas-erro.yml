@@ -4,16 +4,15 @@ name: Cloudflare - páginas de erro da LAIFT
 # (frontend/scripts/build-cf-erro.js → /cf-erro-500 e /cf-erro-1000). Cobre quem nunca abriu o site e por isso ainda
 # não tem o service worker com a tela de falha: erros 5xx e 1xxx que o próprio Cloudflare gera.
 #
-# Roda depois de cada publicação do front na main (o Cloudflare baixa de novo a página) e sob demanda.
+# SÓ SOB DEMANDA (Actions → este workflow → Run workflow). Páginas personalizadas de 5xx/1xxx exigem plano pago da
+# zona: no plano Free a API responde 1219 ("Please upgrade"), conferido em 03/12/2026. Por isso não roda mais depois de
+# cada publicação (falharia sempre). Ao mudar o plano para Pro ou acima, rode uma vez; o Cloudflare guarda uma cópia da
+# página, então rode de novo quando a tela de erro mudar.
 # Token: CLOUDFLARE_PAGES_TOKEN (se existir) ou CLOUDFLARE_API_TOKEN, com a permissão
 # "Zona → Páginas personalizadas (Custom Pages) → Editar" na zona laift.com.br. Opcional: CLOUDFLARE_ZONE_ID
 # (senão a zona é procurada pelo nome, o que pede "Zona → Zona → Ler"). Ver docs/DEPLOYMENT.md, "Páginas de erro".
 
 on:
-  workflow_run:
-    workflows: ['Publicar front-end na Cloudflare (Workers static assets)']
-    types: [completed]
-    branches: [main]
   workflow_dispatch: {}
 
 permissions:
@@ -25,7 +24,6 @@ concurrency:
 
 jobs:
   configurar:
-    if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-latest
     timeout-minutes: 10
     env:
@@ -78,6 +76,6 @@ jobs:
             fi
           done
           if [ "$falhou" = "1" ]; then
-            echo "::error::Se o erro for de autorização (10000/9109), dê ao token a permissão 'Zona → Páginas personalizadas → Editar' (ou crie CLOUDFLARE_PAGES_TOKEN). Se for de plano, a página personalizada de 5xx não está disponível no plano atual da zona."
+            echo "::error::Autorização (10000/9109): dê ao token a permissão 'Zona → Páginas personalizadas → Editar' (ou crie CLOUDFLARE_PAGES_TOKEN). Plano (1219, 'Please upgrade'): páginas de 5xx/1xxx exigem o plano Pro ou acima na zona."
             exit 1
           fi
