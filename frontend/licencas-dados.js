@@ -66,9 +66,9 @@
           credito: 'Na legenda da foto: autor, link da página do arquivo no Commons e licença.',
         },
         {
-          nome: 'Fotos de parasitologia e urinálise (via Wikimedia Commons)', site: 'https://commons.wikimedia.org/',
+          nome: 'Fotos de parasitologia, urinálise e microbiologia (via Wikimedia Commons)', site: 'https://commons.wikimedia.org/',
           licenca: 'CC BY 4.0, CC BY-SA 4.0, CC BY-SA 3.0, CC BY 2.0 e domínio público, por arquivo', licencaUrl: CC_BY_SA_4, conferidaEm: 'API do Wikimedia Commons, arquivo por arquivo (03/12/2026)',
-          uso: 'Fotos reais no Microscópio (parasitologia e urinálise): Ajay Kumar Chaurasiya (ovos de Ascaris e Enterobius, cilindros, oxalato de cálcio e piócitos), Joel Mills (ovo de ancilostomídeo), Rian Kabir (cilindro hemático), Dr Graham Beards (P. falciparum em anel) e CDC/PHIL (ovo de Schistosoma mansoni, domínio público). Reduzidas e convertidas para WebP pela LAIFT; as versões convertidas das obras CC BY-SA seguem a mesma licença.',
+          uso: 'Fotos reais no Microscópio (parasitologia, urinálise e microbiologia): Ajay Kumar Chaurasiya (ovos de Ascaris e Enterobius, cilindros, oxalato de cálcio e piócitos), Joel Mills (ovo de ancilostomídeo), Rian Kabir (cilindro hemático), Dr Graham Beards (P. falciparum em anel) CDC/PHIL (ovo de Schistosoma mansoni, domínio público), Dr Graham Beards (estafilococos, E. coli, gonococo e Candida no Gram), Ajay Kumar Chaurasiya (BAAR e estreptococos), Lance Wheeler (cristais de cistina), Doruk Salancı (fosfato triplo) e Y tambe (efeito citopático). Reduzidas e convertidas para WebP pela LAIFT; as versões convertidas das obras CC BY-SA seguem a mesma licença.',
           credito: 'Na legenda da foto: autor e licença; o link da página do arquivo aparece depois da resposta.',
         },
         {
