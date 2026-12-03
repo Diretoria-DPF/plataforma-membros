@@ -77,7 +77,7 @@ service worker guarda em cache só os pacotes abertos (rede primeiro). O índice
 | # | Etapa | Entrega | Aceite |
 |---|---|---|---|
 | E0 ✅ | Segredos e limites | `GROQ_API_KEY` (e, opcional, um token da Cloudflare com Workers AI) nos segredos do GitHub; conferir os limites do Groq | Action de teste lê a chave e devolve 1 resposta |
-| E1 | Sementes | CSVs: RENAME, núcleo da EML da OMS, DCB, FDA IID, reagentes/solventes (~600), toxicologia (~400); de-duplicação por InChIKey | ≥ 5.000 nomes únicos resolvíveis; relatório dos não resolvidos |
+| E1 ✅ | Sementes | CSVs: RENAME, núcleo da EML da OMS, DCB, FDA IID, reagentes/solventes (~600), toxicologia (~400); de-duplicação por InChIKey | ≥ 5.000 nomes únicos resolvíveis; relatório dos não resolvidos |
 | E2 | Coleta e mapeamento | `tools/lab/catalogo/*.mjs` (resolver, coletar, mapear) com cache retomável, limite de 5 req/s e bloqueio CBRN | 5.000+ fichas com InChIKey; ≥ 90 % com 3D do PubChem; cada valor com fonte |
 | E3 | Textos por IA | Prompt só com os fatos coletados, JSON com esquema, temperatura baixa; marca `ia:true` e `status:em_revisao` | 100 % das fichas com texto; nenhum número no texto que não esteja nos dados |
 | E4 | Compactação e validação | Pacotes, índice, 3D compacto; validador e testes de orçamento (`lab-catalogo.test.mjs`) | Índice ≤ 350 KB gzip; pacote ≤ 150 KB gzip; CI verde |
@@ -97,6 +97,18 @@ ordenada por importância (RENAME primeiro), para a Diretoria revisar por partes
     num só modelo. A E3 roda em lotes diários, retomáveis, alternando modelos e respeitando o teto de cada chave.
   - **Reserva Workers AI:** o `CLOUDFLARE_API_TOKEN` atual responde 401 (não tem a permissão "Workers AI"). Opcional: o dono cria um
     token só com "Conta → Workers AI → Ler/Editar" e o salva como segredo `CLOUDFLARE_AI_TOKEN`; o teste já o usa se existir.
+- **E1 concluída em 03/12/2026** (branch `feat/catalogo-lab-e1`; a PR única sai no fim). **5.299 substâncias únicas por
+  InChIKey** em `tools/lab/catalogo/sementes/consolidado.csv`; relatório em `tools/lab/catalogo/RELATORIO_E1.md`.
+  - `sementes.mjs` baixa as fontes e grava um CSV por fonte: RENAME 2024 (PDF no gov.br/Conitec, Apêndice A: 420 nomes DCB),
+    DCB consolidada (Anvisa, ago/2024: 10.463 IFA/INF/EXA com nº DCB e CAS), EML da OMS (só nomes), FDA IID (974 excipientes e
+    9.076 faixas por via), ChEBI (papéis de reagente e de toxicologia), PubChem/HSDB (3.766 com antídoto) e Wikidata (ATC, CC0).
+  - `resolver.mjs` resolve no PubChem (CAS, nome ou InChIKey → CID), de-duplica por InChIKey e ordena RENAME → EML → ATC →
+    excipiente → reagente → toxicologia. Famílias: fármacos 3.152, excipientes 647, reagentes 800 e toxicologia 700 (tetos;
+    ficam as mais citadas na Wikipédia). Nome PT: DCB em 3.153, Wikidata em 832 (vai para a revisão), sem nome em 1.314 (IA na E3).
+  - **Bloqueio CBRN no pipeline:** a lista do servidor (`AGENT_TERMS` agora exportada, identificadores) casada por termo
+    inteiro. A regra anti-burla do servidor (letras juntadas) derrubava falsos positivos como a anfotericina B ("ricin") e a
+    fusarina ("sarin"). 27 agentes reais retirados (`bloqueados.csv`); 942 sementes sem estrutura única (`nao-resolvidos.csv`).
+  - O ambiente da nuvem ganhou acesso a gov.br, bvsms.saude.gov.br, list.essentialmeds.org e fda.gov (para as sementes).
 
 ## 6. Riscos e cuidados
 - **Limite do Groq** (5.000 textos ≈ 2–3 milhões de tokens): o pipeline guarda cada texto pronto e retoma de onde parou; o Workers AI é a reserva.

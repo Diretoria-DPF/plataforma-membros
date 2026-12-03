@@ -110,6 +110,17 @@ test('bloqueio CBRN do servidor vale no pipeline (nome e identificador)', () => 
   assert.equal(res.bloqueado({ nomes: ['phosgene'] }), true);
   assert.equal(res.bloqueado({ nomes: ['x'], inchikey: 'DYAHQFWOVKZOOW-UHFFFAOYSA-N' }), true);
   assert.equal(res.bloqueado({ nomes: ['paracetamol'], cid: 1983 }), false);
+  for (const n of ['(R)-sarin', 'chlorosarin', 'A-232 nerve agent', 'VX', 'thiophosgene', 'hydrogen cyanide', 'lewisite']) {
+    assert.equal(res.bloqueado({ nomes: [n] }), true, n);
+  }
+  assert.equal(res.bloqueado({ nomes: ['bis(2-chloroethyl) sulfide'], inchikey: 'QKSKPIVNLNLAAV-UHFFFAOYSA-N' }), true);
+});
+
+test('bloqueio CBRN no pipeline casa o termo inteiro: sem falso positivo em nome de fonte', () => {
+  // A regra anti-burla do servidor (letras juntadas) acha "ricin" em anfotericina e "sarin" em fusarina.
+  for (const n of ['amphotericin B', 'anfotericina B', 'tricina', 'ricinoleic acid', 'fusarin c', 'hypericin', 'beauvericin', 'tyrothricin']) {
+    assert.equal(res.bloqueado({ nomes: [n] }), false, n);
+  }
 });
 
 // ---------- consolidado gravado no repositório (aceite da E1) ----------

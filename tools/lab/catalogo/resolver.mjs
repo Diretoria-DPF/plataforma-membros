@@ -30,7 +30,7 @@ const RAIZ = path.resolve(AQUI, '..', '..', '..');
 const SEM = path.join(AQUI, 'sementes');
 const PUG = 'https://pubchem.ncbi.nlm.nih.gov/rest/pug';
 
-const { checkSafety, isBlockedIdentifier } = await import(
+const { AGENT_TERMS, normalizeForSafety, isBlockedIdentifier } = await import(
   pathToFileURL(path.join(RAIZ, 'worker', 'src', 'ai', 'safetyBlocklist.js')).href
 );
 
@@ -42,10 +42,26 @@ export const TETO = { reagente: 800, toxicologia: 700 };
 
 export const RE_INCHIKEY = /^[A-Z]{14}-[A-Z]{10}-[A-Z]$/;
 
-/** Bloqueio CBRN do servidor aplicado no pipeline (por nome e por identificador). */
+/** Radicais dos agentes de guerra com variantes nomeadas por prefixo (clorossarin, ciclossarin, tiofosgênio...). */
+const RADICAL_AGENTE = /^(chloro|cyclo|thio|cloro|ciclo|tio)?(sarin|soman|tabun|phosgene|fosgenio|lewisite|lewisita|novichok)$/;
+const SIGLA_AGENTE = /^(vx|vr|bz|a 23\d|a 234)$/;
+
+/**
+ * Bloqueio CBRN no pipeline: a mesma lista do servidor (worker/src/ai/safetyBlocklist.js), por identificador e por
+ * termo inteiro. A regra anti-burla do servidor (letras juntadas, "s a r i n") é para texto de usuário; em nome de
+ * fonte ela derruba falsos positivos ("ricin" dentro de anfotericina, "sarin" dentro de fusarina), por isso aqui o
+ * termo precisa casar palavra por palavra. Variantes por prefixo e siglas dos agentes nervosos também bloqueiam.
+ */
 export function bloqueado({ nomes = [], cid, inchikey }) {
   if (isBlockedIdentifier({ cid, inchiKey: inchikey })) return true;
-  return nomes.some((n) => n && checkSafety({ term: n }).reason === 'cbrn');
+  return nomes.some((n) => {
+    const norm = normalizeForSafety(n);
+    if (!norm) return false;
+    const padded = ` ${norm} `;
+    if (AGENT_TERMS.some((t) => padded.includes(` ${t} `))) return true;
+    if (SIGLA_AGENTE.test(norm) || / nerve agent$/.test(` ${norm}`)) return true;
+    return norm.split(' ').some((w) => RADICAL_AGENTE.test(w));
+  });
 }
 
 /** Nome da EML sem forma ou associação: "amoxicillin + clavulanic acid" → ["amoxicillin", "clavulanic acid"]. */
@@ -92,6 +108,9 @@ async function wikidataPorInchikey(iks, cache) {
   return out;
 }
 
+/** Nome de fonte sem marcação HTML ("<i>N</i>-acetil" → "N-acetil"). */
+export const semMarcacao = (t) => String(t || '').replace(/<[^>]+>/g, '').replace(/&amp;/g, '&').trim();
+
 /** Junta todas as sementes numa lista de pedidos de resolução. */
 export function montarPedidos(s) {
   const p = [];
@@ -106,9 +125,10 @@ export function montarPedidos(s) {
   for (const r of s.iid) p.push({ origem: 'excipiente', nome: r.nome_en.toLowerCase(), nome_en: r.nome_en.toLowerCase(), cas: r.cas, unii: r.unii, consulta: r.cas || r.nome_en });
   for (const r of s.dcb.filter((d) => d.classe === 'EXA')) p.push({ origem: 'excipiente', nome: r.nome, nome_pt: r.nome, dcb: r.dcb, cas: r.cas, consulta: r.cas });
   for (const r of s.chebi) {
-    p.push({ origem: r.familia, nome: r.nome_en, nome_en: r.nome_en, chebi: r.chebi, papeis: r.papeis, inchikey: r.inchikey });
+    const nome = semMarcacao(r.nome_en);
+    p.push({ origem: r.familia, nome, nome_en: nome, chebi: r.chebi, papeis: r.papeis, inchikey: r.inchikey });
   }
-  for (const r of s.hsdb) p.push({ origem: 'toxicologia', nome: r.nome_en, nome_en: r.nome_en, cid: Number(r.cid), hsdb: r.hsdb });
+  for (const r of s.hsdb) p.push({ origem: 'toxicologia', nome: semMarcacao(r.nome_en), nome_en: semMarcacao(r.nome_en), cid: Number(r.cid), hsdb: r.hsdb });
   return p;
 }
 

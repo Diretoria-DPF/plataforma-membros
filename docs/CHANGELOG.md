@@ -4,6 +4,13 @@ Mudanças relevantes da plataforma, da mais recente para a mais antiga. As datas
 
 ## [Não publicado]
 
+### Adicionado (03/12/2026: catálogo do Laboratório, etapa E1, sementes)
+- **5.299 substâncias únicas** (por InChIKey) para o catálogo ampliado do Laboratório, em `tools/lab/catalogo/sementes/` (relatório em `RELATORIO_E1.md`).
+  - Fontes abertas: RENAME 2024, DCB da Anvisa (nome oficial em português e nº DCB), nomes da lista da OMS, FDA IID (excipientes e faixas de uso), ChEBI, PubChem/HSDB e Wikidata.
+  - Famílias: 3.152 fármacos (RENAME primeiro), 647 excipientes, 800 reagentes e solventes, 700 de toxicologia.
+  - A lista de bloqueio CBRN do servidor vale no pipeline (27 agentes de guerra retirados), casando o termo inteiro para não derrubar fármacos como a anfotericina B.
+  - Ferramentas: `sementes.mjs` (baixa e lê PDF, xlsx e zip sem dependências) e `resolver.mjs` (PubChem, cache retomável, 4 req/s).
+
 ### Adicionado (03/12/2026: catálogo do Laboratório, etapa E0)
 - **Teste da IA na Action** (`catalogo-lab-ia-teste.yml` e `tools/lab/catalogo/ia-teste.mjs`), primeira etapa do catálogo ampliado de substâncias (`docs/PLANO_CATALOGO_LAB.md`).
   - Confere que o GitHub Actions lê o pool `GROQ_API_KEYS` e recebe uma resposta em JSON, e registra os limites que o Groq informa (1.000 req/dia e 8.000 tokens/min por modelo).

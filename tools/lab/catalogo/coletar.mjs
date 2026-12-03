@@ -137,7 +137,7 @@ async function main() {
 
   // 5. PUG View por CID (só fonte aberta) e gravação da coleta
   let feitos = 0;
-  await emParalelo(lista, 4, async (e) => {
+  await emParalelo(lista, 3, async (e) => {
     const cid = Number(e.cid);
     const fontes = {};
     const exp = await view(cid, 'Experimental Properties', cache, (r) => (r ? { o: extrair(EXPERIMENTAIS, r, fontes), f: { ...fontes } } : null));

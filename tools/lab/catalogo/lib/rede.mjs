@@ -7,15 +7,15 @@
  * rede.mjs — busca HTTP do pipeline do catálogo: limite de vazão por host, novas tentativas com espera
  * e cache em disco retomável (.cache/catalogo/, guardado pela Action com actions/cache).
  *
- * PubChem pede no máximo 5 req/s e 400 req/min; o limitador usa 4 req/s para ter folga, e respeita o
- * 503 "server busy" esperando mais.
+ * PubChem pede no máximo 5 req/s e 400 req/min; o limitador usa ~3 req/s. No 503 "ServerBusy" (limite dinâmico
+ * do PubChem, cabeçalho X-Throttling-Control) espera de 30 s a 5 min e tenta de novo, até 8 vezes.
  */
 import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
 
 export const AGENTE = 'LAIFT-catalogo-laboratorio/1.0 (+https://laift.com.br)';
-const INTERVALO_MS = { 'pubchem.ncbi.nlm.nih.gov': 250, 'query.wikidata.org': 1000, 'www.ebi.ac.uk': 200 };
+const INTERVALO_MS = { 'pubchem.ncbi.nlm.nih.gov': 340, 'query.wikidata.org': 1000, 'www.ebi.ac.uk': 200 };
 const ultimo = new Map();
 
 const esperar = (ms) => new Promise((r) => setTimeout(r, ms));
@@ -49,7 +49,7 @@ function chaveCache(url, corpo) {
  * Busca com cache. `transformar(v)` reduz a resposta antes de ir para o cache. `tipo`: 'json' | 'texto' | 'buffer'. Respostas 404 também vão para o cache (como null),
  * para a retomada não repetir nome que o PubChem não conhece.
  */
-export async function buscar(url, { tipo = 'json', cache, metodo = 'GET', corpo, cabecalhos = {}, tentativas = 5, transformar } = {}) {
+export async function buscar(url, { tipo = 'json', cache, metodo = 'GET', corpo, cabecalhos = {}, tentativas = 8, transformar } = {}) {
   const arq = cache ? path.join(cache, chaveCache(url, corpo) + (tipo === 'buffer' ? '.bin' : '.json')) : null;
   if (arq && fs.existsSync(arq)) {
     if (tipo === 'buffer') return fs.readFileSync(arq);
@@ -76,7 +76,12 @@ export async function buscar(url, { tipo = 'json', cache, metodo = 'GET', corpo,
       }
       if (r.status === 429 || r.status === 503 || r.status >= 500) {
         erro = new Error(`HTTP ${r.status} em ${url}`);
-        await esperar(2000 * 2 ** t);
+        const ocupado = r.status === 503 || r.status === 429;
+        const ms = ocupado ? Math.min(300000, 30000 * 2 ** t) : 2000 * 2 ** t;
+        if (ocupado) console.log(`  ${host} ocupado (${r.headers.get('x-throttling-control') || r.status}); esperando ${ms / 1000} s`);
+        // Atrasa todo o host, não só esta chamada: as outras em paralelo também param.
+        ultimo.set(host, Date.now() + ms);
+        await esperar(ms);
         continue;
       }
       if (!r.ok) throw new Error(`HTTP ${r.status} em ${url}`);
@@ -99,8 +104,11 @@ export async function buscar(url, { tipo = 'json', cache, metodo = 'GET', corpo,
 
 /** Consulta SPARQL no Wikidata (CC0). */
 export async function sparql(consulta, cache) {
-  const url = 'https://query.wikidata.org/sparql?format=json&query=' + encodeURIComponent(consulta);
-  const j = await buscar(url, { cache, cabecalhos: { accept: 'application/sparql-results+json' } });
+  // POST: consultas com VALUES de 200 InChIKeys passam do limite de tamanho de URL (HTTP 431).
+  const j = await buscar('https://query.wikidata.org/sparql', {
+    cache, metodo: 'POST', corpo: new URLSearchParams({ query: consulta, format: 'json' }).toString(),
+    cabecalhos: { accept: 'application/sparql-results+json', 'content-type': 'application/x-www-form-urlencoded' },
+  });
   return (j?.results?.bindings || []).map((b) => Object.fromEntries(Object.entries(b).map(([k, v]) => [k, v.value])));
 }
 
