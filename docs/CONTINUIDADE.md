@@ -29,6 +29,8 @@ Arquivo-mestre para retomar o trabalho em **qualquer chat novo**, sem depender d
 3. Tarefa sugerida (não feita): tela de falha também no SW do blog e um `GET /erro` no teste de fumaça do deploy.
 4. Teste e2e `reacoes` (375 px) falhou uma vez no CI e passou na nova execução e 3/3 localmente: observar; se repetir, investigar
    o clique no cartão da síntese do AAS em celular.
+5. **Catálogo ampliado do Laboratório (5.000+ substâncias com 3D):** plano aprovado em `docs/PLANO_CATALOGO_LAB.md`
+   (3 rodadas de perguntas respondidas). Começar pela etapa E0.
 
 ## 0. Como retomar (copie e cole no chat novo)
 > Leia `docs/CONTINUIDADE.md` e continue pela fila da seção 4, na ordem. Opus 5.5 orquestra (escreve contrato e fichas, revisa) e
