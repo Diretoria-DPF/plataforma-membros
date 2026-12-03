@@ -1,0 +1,176 @@
+#!/usr/bin/env node
+/*
+ * Plataforma de Membros LAIFT
+ * © 2026 Daniel Pires Francisco. Todos os direitos reservados.
+ * Licença proprietária: ver LICENSE na raiz do repositório.
+ */
+/**
+ * coletar.mjs — etapa E2 do catálogo do Laboratório: para cada substância de sementes/consolidado.csv, coleta
+ * nas fontes abertas e grava o extraído em .cache/catalogo/coleta/<cid>.json (retomável).
+ *
+ *  - PubChem PUG REST: propriedades calculadas e sinônimos (lotes de 100), confôrmero 3D em SDF (lotes de 50);
+ *  - PubChem PUG View, só valores de fonte aberta (lib/pubchem.mjs): propriedades experimentais, GHS,
+ *    toxicologia (DL50, antídoto, resumo) e, para fármacos, farmacologia (mecanismo, classes FDA e MeSH);
+ *  - Wikidata (CC0): usos (P366), em PT e EN;
+ *  - ChEMBL (CC BY-SA 3.0, vai para pacote separado): fase máxima, 1ª aprovação e mecanismos, para fármacos.
+ *
+ * Uso: node tools/lab/catalogo/coletar.mjs [--limite=N]   (depois: mapear.mjs)
+ */
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { lerCsv } from './lib/csv.mjs';
+import { buscar, sparql, dirCache, emParalelo } from './lib/rede.mjs';
+import { valoresAbertos, extrairGhs, classesMesh, lerSdf } from './lib/pubchem.mjs';
+
+const AQUI = path.dirname(fileURLToPath(import.meta.url));
+const RAIZ = path.resolve(AQUI, '..', '..', '..');
+const PUG = 'https://pubchem.ncbi.nlm.nih.gov/rest/pug';
+const VIEW = 'https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/compound';
+const CHEMBL = 'https://www.ebi.ac.uk/chembl/api/data';
+
+export const PROPRIEDADES = ['MolecularFormula', 'MolecularWeight', 'ExactMass', 'XLogP', 'TPSA', 'HBondDonorCount',
+  'HBondAcceptorCount', 'RotatableBondCount', 'Charge', 'Complexity', 'HeavyAtomCount', 'IUPACName', 'SMILES'];
+
+/** [heading do PUG View, chave na ficha, máximo de valores, corte em caracteres]. */
+export const EXPERIMENTAIS = [
+  ['Physical Description', 'descricao', 1, 300], ['Color/Form', 'cor_forma', 1, 160], ['Odor', 'odor', 1, 120],
+  ['Melting Point', 'ponto_fusao', 3, 120], ['Boiling Point', 'ponto_ebulicao', 3, 120], ['Flash Point', 'ponto_fulgor', 2, 120],
+  ['Solubility', 'solubilidade', 3, 200], ['Density', 'densidade', 2, 120], ['Vapor Pressure', 'pressao_vapor', 2, 120],
+  ['LogP', 'logp', 2, 80], ['Dissociation Constants', 'pka', 2, 120], ['Refractive Index', 'indice_refracao', 1, 80],
+  ['Stability/Shelf Life', 'estabilidade', 1, 300],
+];
+export const TOXICOLOGIA = [
+  ['Non-Human Toxicity Values', 'dl50', 5, 200], ['Toxicity Summary', 'resumo', 1, 700],
+  ['Antidote and Emergency Treatment', 'antidoto', 2, 700], ['Human Toxicity Values', 'humana', 2, 200],
+];
+export const FARMACOLOGIA = [['Mechanism of Action', 'mecanismo', 2, 600], ['FDA Pharmacological Classification', 'classes_fda', 4, 200]];
+
+const extrair = (lista, record, fontes) => {
+  const o = {};
+  for (const [h, k, max, corte] of lista) {
+    const v = valoresAbertos(record, h, { max, corte, fontes });
+    if (v.length) o[k] = v;
+  }
+  return o;
+};
+
+async function view(cid, heading, cache, fn) {
+  return buscar(`${VIEW}/${cid}/JSON?heading=${encodeURIComponent(heading)}`, {
+    cache, transformar: (j) => fn(j?.Record || null),
+  });
+}
+
+async function main() {
+  const limite = Number((process.argv.find((a) => a.startsWith('--limite=')) || '').slice(9)) || Infinity;
+  const cache = dirCache(RAIZ);
+  const dirColeta = path.join(cache, 'coleta');
+  fs.mkdirSync(dirColeta, { recursive: true });
+  const lista = lerCsv(path.join(AQUI, 'sementes', 'consolidado.csv')).slice(0, limite);
+  const cids = lista.map((e) => Number(e.cid));
+  console.log(`substâncias: ${lista.length}`);
+
+  // 1. Propriedades calculadas e sinônimos (lotes de 100)
+  const props = new Map();
+  const sins = new Map();
+  for (let i = 0; i < cids.length; i += 100) {
+    const lote = cids.slice(i, i + 100).join(',');
+    const opt = { cache, metodo: 'POST', corpo: `cid=${lote}`, cabecalhos: { 'content-type': 'application/x-www-form-urlencoded' } };
+    const p = await buscar(`${PUG}/compound/cid/property/${PROPRIEDADES.join(',')}/JSON`, opt);
+    for (const r of p?.PropertyTable?.Properties || []) props.set(r.CID, r);
+    const s = await buscar(`${PUG}/compound/cid/synonyms/JSON`, {
+      ...opt,
+      transformar: (j) => ({ InformationList: { Information: (j?.InformationList?.Information || []).map((x) => ({ CID: x.CID, Synonym: (x.Synonym || []).slice(0, 40) })) } }),
+    });
+    for (const r of s?.InformationList?.Information || []) sins.set(r.CID, r.Synonym || []);
+  }
+  console.log(`propriedades: ${props.size}; sinônimos: ${sins.size}`);
+
+  // 2. Confôrmero 3D (lotes de 50; quem não tem 3D simplesmente não volta)
+  const tres = new Map();
+  for (let i = 0; i < cids.length; i += 50) {
+    const lote = cids.slice(i, i + 50);
+    let sdf = await buscar(`${PUG}/compound/cid/${lote.join(',')}/record/SDF?record_type=3d`, {
+      cache, tipo: 'texto', transformar: (t) => JSON.stringify([...lerSdf(t)]),
+    });
+    for (const [cid, m] of JSON.parse(sdf || '[]')) tres.set(cid, m);
+  }
+  console.log(`3D: ${tres.size}/${cids.length}`);
+
+  // 3. Usos no Wikidata (P366), em lotes de 200 QIDs
+  const usos = new Map();
+  const qids = [...new Set(lista.map((e) => e.qid).filter(Boolean))];
+  for (let i = 0; i < qids.length; i += 200) {
+    const vals = qids.slice(i, i + 200).map((q) => `wd:${q}`).join(' ');
+    const rows = await sparql(`SELECT ?i ?u ?pt ?en WHERE { VALUES ?i { ${vals} } ?i wdt:P366 ?u .
+      OPTIONAL { ?u rdfs:label ?pt FILTER(LANG(?pt)="pt") } OPTIONAL { ?u rdfs:label ?en FILTER(LANG(?en)="en") } }`, cache);
+    for (const r of rows) {
+      const q = r.i.split('/').pop();
+      if (!usos.has(q)) usos.set(q, []);
+      const u = { qid: r.u.split('/').pop(), pt: r.pt || '', en: r.en || '' };
+      if (!usos.get(q).some((x) => x.qid === u.qid)) usos.get(q).push(u);
+    }
+  }
+
+  // 4. ChEMBL (fármacos), em lotes de 50 InChIKeys
+  const chembl = new Map();
+  const farmacos = lista.filter((e) => e.familias.includes('farmaco'));
+  for (let i = 0; i < farmacos.length; i += 50) {
+    const iks = farmacos.slice(i, i + 50).map((e) => e.inchikey).join(',');
+    const m = await buscar(`${CHEMBL}/molecule.json?molecule_structures__standard_inchi_key__in=${iks}&only=molecule_chembl_id,max_phase,first_approval,pref_name,molecule_structures&limit=100`, {
+      cache, transformar: (j) => (j?.molecules || []).map((x) => ({ id: x.molecule_chembl_id, fase: x.max_phase, aprovacao: x.first_approval, nome: x.pref_name, ik: x.molecule_structures?.standard_inchi_key })),
+    });
+    for (const x of m || []) if (x.ik && !chembl.has(x.ik)) chembl.set(x.ik, { ...x, mecanismos: [] });
+  }
+  const porChembl = new Map([...chembl.values()].map((x) => [x.id, x]));
+  const ids = [...porChembl.keys()];
+  for (let i = 0; i < ids.length; i += 50) {
+    const r = await buscar(`${CHEMBL}/mechanism.json?molecule_chembl_id__in=${ids.slice(i, i + 50).join(',')}&only=molecule_chembl_id,mechanism_of_action,action_type,target_chembl_id&limit=1000`, {
+      cache, transformar: (j) => (j?.mechanisms || []).map((x) => ({ id: x.molecule_chembl_id, moa: x.mechanism_of_action, tipo: x.action_type, alvo: x.target_chembl_id })),
+    });
+    for (const x of r || []) {
+      const alvo = porChembl.get(x.id);
+      if (alvo && x.moa && !alvo.mecanismos.some((y) => y.moa === x.moa)) alvo.mecanismos.push({ moa: x.moa, tipo: x.tipo, alvo: x.alvo });
+    }
+  }
+  console.log(`ChEMBL: ${chembl.size}/${farmacos.length} fármacos`);
+
+  // 5. PUG View por CID (só fonte aberta) e gravação da coleta
+  let feitos = 0;
+  await emParalelo(lista, 4, async (e) => {
+    const cid = Number(e.cid);
+    const fontes = {};
+    const exp = await view(cid, 'Experimental Properties', cache, (r) => (r ? { o: extrair(EXPERIMENTAIS, r, fontes), f: { ...fontes } } : null));
+    const ghs = await view(cid, 'GHS Classification', cache, (r) => {
+      const f = {};
+      const g = r ? extrairGhs(r, f) : null;
+      return g ? { o: g, f } : null;
+    });
+    const tox = await view(cid, 'Toxicological Information', cache, (r) => {
+      const f = {};
+      return r ? { o: extrair(TOXICOLOGIA, r, f), f } : null;
+    });
+    let farm = null;
+    if (e.familias.includes('farmaco')) {
+      farm = await view(cid, 'Pharmacology and Biochemistry', cache, (r) => {
+        const f = {};
+        if (!r) return null;
+        const o = extrair(FARMACOLOGIA, r, f);
+        const mesh = classesMesh(r, f);
+        if (mesh.length) o.classes_mesh = mesh;
+        return { o, f };
+      });
+    }
+    const col = {
+      cid, inchikey: e.inchikey, propriedades: props.get(cid) || null, sinonimos: sins.get(cid) || [],
+      tres_d: tres.get(cid) || null, usos: usos.get(e.qid) || [], chembl: chembl.get(e.inchikey) || null,
+      experimentais: exp?.o || {}, ghs: ghs?.o || null, toxicologia: tox?.o || {}, farmacologia: farm?.o || {},
+      fontes: { ...(exp?.f || {}), ...(ghs?.f || {}), ...(tox?.f || {}), ...(farm?.f || {}) },
+    };
+    fs.writeFileSync(path.join(dirColeta, `${cid}.json`), JSON.stringify(col));
+    if (++feitos % 250 === 0) console.log(`  PUG View: ${feitos}/${lista.length}`);
+  });
+  console.log(`coleta gravada em ${dirColeta}`);
+}
+
+if (import.meta.url === `file://${process.argv[1]}`) await main();
