@@ -109,6 +109,29 @@ ordenada por importância (RENAME primeiro), para a Diretoria revisar por partes
     inteiro. A regra anti-burla do servidor (letras juntadas) derrubava falsos positivos como a anfotericina B ("ricin") e a
     fusarina ("sarin"). 27 agentes reais retirados (`bloqueados.csv`); 942 sementes sem estrutura única (`nao-resolvidos.csv`).
   - O ambiente da nuvem ganhou acesso a gov.br, bvsms.saude.gov.br, list.essentialmeds.org e fda.gov (para as sementes).
+- **E2–E7 construídas em 03–04/12/2026** (mesma branch; a PR única sai no fim, depois das capturas aprovadas):
+  - **Bloqueio do PubChem:** depois das ~6.000 consultas da E1, o IP de saída da nuvem passou a receber 503 "blacklisted"
+    (com todos os indicadores de limite verdes). Correções, sem burlar nenhum limite: (1) a coleta do PUG View passou a ser
+    **em lote por seção** (`annotations/heading`, 1.000 anotações por página, filtradas pelos nossos CIDs): centenas de
+    requisições no lugar de ~20 mil; (2) vazão adaptativa ao cabeçalho `X-Throttling-Control` (amarelo desacelera,
+    vermelho/preto pausa) e espera de 30 s a 5 min no 503; (3) a coleta roda na Action, com cache retomável.
+  - **E2** `coletar.mjs` + `mapear.mjs` (+ `lib/pubchem.mjs`): propriedades calculadas, sinônimos, 3D (SDF em lotes de 50),
+    experimentais, GHS, toxicologia e farmacologia **só de fontes abertas** (filtro de licença por fonte: DrugBank, HMDB e
+    Haz-Map ficam de fora), usos do Wikidata e ChEMBL em arquivo separado. Relatório em `RELATORIO_E2.md`.
+  - **E3** `textos.mjs`: Groq em rodízio de chaves (respeita 429 e limite diário; reserva Workers AI), JSON com esquema,
+    temperatura 0,2, só fatos de fonte; reprova número que não esteja nos fatos e menção a síntese; `ia:true`,
+    `status:'em_revisao'`; retomável por hash dos fatos (`tools/lab/catalogo/textos/ia.jsonl`).
+  - **E4** `compactar.mjs` + `validar.mjs`: `indice.json`, `p/NN.json`, `3d/NN.json` (coordenadas ×100 em delta),
+    `chembl/NN.json` (CC BY-SA, com atribuição), `fontes.json`, `revisao.json`; validador com orçamento gzip (índice ≤ 350 KB,
+    pacote ≤ 150 KB, 3D ≤ 200 KB), fonte em cada valor, CBRN e duplicatas; teste `lab-catalogo.test.mjs` no CI.
+  - **E5** `planilha.mjs` (planilha única agrupada por família, RENAME primeiro) e `aplicar-revisao.mjs` (APROVAR, CORRIGIR,
+    RECUSAR → `revisao.json` com o hash do texto aprovado; texto que muda volta a ficar oculto). Falta a Diretoria revisar.
+  - **E6** tela `modulos/laboratorio/substancias/` (busca no aparelho, ficha com a fonte de cada valor, selo "Texto conferido
+    pela Diretoria" só no texto aprovado, uso em formulação só com papel e faixa), Estúdio lendo o 3D do pacote local
+    (`?catalogo=<InChIKey>` e busca), atalho na bancada (flag `labCatalogo`), créditos no `NOTICE.md`; e2e `lab-catalogo`.
+    O selo diz "conferido" porque a regra F-005 proíbe a palavra "revisado" nos arquivos publicados do Laboratório.
+  - **E7** `.github/workflows/catalogo-lab.yml`: sob demanda e mensal (sementes → coleta → textos → pacotes → validação → PR
+    com o relatório) e por `tools/lab/catalogo/execucao.json` numa branch (comita o resultado na própria branch).
 
 ## 6. Riscos e cuidados
 - **Limite do Groq** (5.000 textos ≈ 2–3 milhões de tokens): o pipeline guarda cada texto pronto e retoma de onde parou; o Workers AI é a reserva.
