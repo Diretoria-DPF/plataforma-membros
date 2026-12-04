@@ -150,3 +150,23 @@ test('E4: nada do catálogo entra no PRECACHE do service worker', () => {
   const pre = sw.slice(sw.indexOf('var PRECACHE'), sw.indexOf('];', sw.indexOf('var PRECACHE')));
   assert.doesNotMatch(pre, /laboratorio\/catalogo/);
 });
+
+test('PoolGroq: pausa por minuto (429 curto) espera e segue; limite diário esgota e devolve null', async () => {
+  const original = globalThis.fetch;
+  const respostas = [];
+  globalThis.fetch = async () => respostas.shift();
+  const r429 = (ra) => ({ ok: false, status: 429, headers: { get: (h) => (h === 'retry-after' ? String(ra) : null) } });
+  const ok = { ok: true, status: 200, json: async () => ({ choices: [{ message: { content: '{}' } }], usage: { total_tokens: 7 } }) };
+  try {
+    const pool = new tx.PoolGroq(['k'.repeat(30), 'j'.repeat(30)], ['m1']);
+    pool.pausaMinMs = 1;
+    // Muitas pausas curtas seguidas não podem virar "esgotado" (era o defeito que parava a geração após 11 textos).
+    for (let i = 0; i < 60; i++) respostas.push(r429(0));
+    respostas.push(ok);
+    const r = await pool.chamar([{ role: 'user', content: 'x' }]);
+    assert.equal(r.tokens, 7);
+    respostas.push(r429(3600), r429(3600));
+    assert.equal(await pool.chamar([{ role: 'user', content: 'x' }]), null);
+    assert.ok(pool.vazio());
+  } finally { globalThis.fetch = original; }
+});

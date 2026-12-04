@@ -871,7 +871,7 @@ console.log(
       }).map(function (it) {
         return {
           id: 'cat_' + it.id, chaveOriginal: null, nome: C.nomeExibido(it), formula: it.formula || '', molarMass: '--',
-          smiles: null, categoria: 'catalogo', pubchemQuery: it.nomeEn || it.nomePt, catalogoId: it.id
+          smiles: null, categoria: 'catalogo', pubchemQuery: it.nomeEn || it.nomePt, catalogoId: it.id, inchiKey: it.id
         };
       });
       if (!extras.length) return;
@@ -2576,6 +2576,9 @@ console.log(
     resolverInChIKeyComposto(comp);
 
     const sdf = await resolverCoordenadas3D(comp.smiles, comp.pubchemQuery || comp.nome);
+    // Outro composto foi escolhido enquanto este 3D era gerado (ex.: o padrão ainda no OCL e o do catálogo já pronto):
+    // o resultado antigo não pode sobrescrever a cena nem o rótulo atual.
+    if (STATE.compostoSelecionado !== comp) return;
     STATE.sdfCacheLocal = sdf;
 
     if (sdf && validarConteudoSDF(sdf)) {
@@ -3409,7 +3412,7 @@ console.log(
     if (!it) return;
     const comp = {
       id: 'cat_' + id, chaveOriginal: null, nome: window.LabCatalogo.nomeExibido(it), formula: it.formula || '', molarMass: '--',
-      smiles: null, categoria: 'catalogo', pubchemQuery: it.nomeEn || it.nomePt, catalogoId: id
+      smiles: null, categoria: 'catalogo', pubchemQuery: it.nomeEn || it.nomePt, catalogoId: id, inchiKey: id
     };
     window.selecionarCompostoStudio(comp, null, true);
   }

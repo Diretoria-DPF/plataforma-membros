@@ -121,20 +121,27 @@ export class PoolGroq {
     this.chaves = chaves.map((k) => ({ k, livreEm: 0, modelosEsgotados: new Set() }));
     this.modelos = modelos;
     this.i = 0;
+    this.pausaMinMs = 5000; // pausa mínima após 429 sem Retry-After útil
   }
   vazio() {
     return this.chaves.every((c) => this.modelos.every((m) => c.modelosEsgotados.has(m)));
   }
-  async chamar(mensagens) {
-    for (let volta = 0; volta < this.chaves.length * this.modelos.length * 3; volta++) {
-      const c = this.chaves[this.i++ % this.chaves.length];
-      const modelo = this.modelos.find((m) => !c.modelosEsgotados.has(m));
-      if (!modelo) continue;
-      const espera = c.livreEm - Date.now();
-      if (espera > 0) {
-        if (this.chaves.every((x) => x.livreEm > Date.now())) await esperar(Math.min(espera, 60000));
-        else continue;
+  /**
+   * Uma resposta do próximo par chave/modelo livre. Pausa por minuto (429 curto) só espera; devolve null apenas quando
+   * todas as chaves esgotaram os modelos no dia (`vazio()`) ou o prazo `ate` acabou.
+   */
+  async chamar(mensagens, ate = Infinity) {
+    while (!this.vazio() && Date.now() < ate) {
+      const ativas = this.chaves.filter((x) => this.modelos.some((m) => !x.modelosEsgotados.has(m)));
+      const agora = Date.now();
+      const livres = ativas.filter((x) => x.livreEm <= agora);
+      if (!livres.length) {
+        const espera = Math.min(...ativas.map((x) => x.livreEm)) - agora;
+        await esperar(Math.min(Math.max(espera, 50), 60000, Math.max(0, ate - agora)));
+        continue;
       }
+      const c = livres[this.i++ % livres.length];
+      const modelo = this.modelos.find((m) => !c.modelosEsgotados.has(m));
       const r = await fetch(GROQ_URL, {
         method: 'POST',
         headers: { authorization: `Bearer ${c.k}`, 'content-type': 'application/json' },
@@ -149,7 +156,7 @@ export class PoolGroq {
       if (r.status === 429) {
         // Limite diário (retry-after longo) esgota o modelo nesta chave; o por minuto só pausa a chave.
         if (ra > 600) c.modelosEsgotados.add(modelo);
-        c.livreEm = Date.now() + Math.max(ra, 5) * 1000;
+        c.livreEm = Date.now() + Math.max(ra * 1000, this.pausaMinMs);
       } else if (r.status === 401 || r.status === 403) {
         this.modelos.forEach((m) => c.modelosEsgotados.add(m));
         console.log(`::warning::chave ${mascarar(c.k)} recusada (${r.status}); fora do pool nesta execução.`);
@@ -222,7 +229,7 @@ async function main() {
     let resultado = null;
     let motivo = '';
     for (let t = 0; t < 2 && !resultado; t++) {
-      const r = (pool.vazio() ? null : await pool.chamar(msgs)) || (await workersAi(msgs));
+      const r = (pool.vazio() ? null : await pool.chamar(msgs, ate)) || (await workersAi(msgs));
       if (!r) { motivo = 'provedores esgotados'; break; }
       tokens += r.tokens;
       const v = validarTexto(r.conteudo, fatos);
@@ -232,7 +239,7 @@ async function main() {
         msgs = [...msgs, { role: 'assistant', content: r.conteudo }, { role: 'user', content: `Resposta reprovada: ${v.motivo}. Refaça seguindo as regras.` }];
       }
     }
-    if (motivo === 'provedores esgotados' && !resultado) { console.log('provedores esgotados (limite diário): parando'); break; }
+    if (motivo === 'provedores esgotados' && !resultado) { console.log(pool.vazio() ? 'provedores esgotados (limite diário): parando' : 'tempo esgotado: o restante fica para a próxima execução'); break; }
     if (resultado) {
       const { modelo, ...texto } = resultado;
       feitos.set(f.id, { id: f.id, hash: hashFatos(fatos), ia: true, status: 'em_revisao', modelo, prompt: VERSAO_PROMPT, gerado_em: new Date().toISOString().slice(0, 10), ...texto });

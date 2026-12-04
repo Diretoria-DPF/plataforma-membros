@@ -27,11 +27,12 @@
     Object.keys(attrs || {}).forEach(function (k) {
       if (k === 'class') e.className = attrs[k]; else if (k === 'text') e.textContent = attrs[k]; else e.setAttribute(k, attrs[k]);
     });
-    for (var i = 2; i < arguments.length; i++) {
-      var f = arguments[i];
-      if (f == null || f === false) continue;
-      e.appendChild(typeof f === 'string' ? document.createTextNode(f) : f);
+    function anexar(f) {
+      if (f == null || f === false) return;
+      if (Array.isArray(f)) { f.forEach(anexar); return; }
+      e.appendChild(typeof f === 'string' || typeof f === 'number' ? document.createTextNode(String(f)) : f);
     }
+    for (var i = 2; i < arguments.length; i++) anexar(arguments[i]);
     return e;
   }
   function limpar(e) { while (e.firstChild) e.removeChild(e.firstChild); }
@@ -101,7 +102,18 @@
     ['estabilidade', 'Estabilidade']];
   var VIAS = { ORAL: 'Oral', TOPICAL: 'Tópica', INTRAVENOUS: 'Intravenosa', INTRAMUSCULAR: 'Intramuscular', SUBCUTANEOUS: 'Subcutânea',
     OPHTHALMIC: 'Oftálmica', NASAL: 'Nasal', RECTAL: 'Retal', VAGINAL: 'Vaginal', TRANSDERMAL: 'Transdérmica', BUCCAL: 'Bucal',
-    SUBLINGUAL: 'Sublingual', 'RESPIRATORY (INHALATION)': 'Inalatória', INHALATION: 'Inalatória', DENTAL: 'Odontológica', CUTANEOUS: 'Cutânea' };
+    SUBLINGUAL: 'Sublingual', 'RESPIRATORY (INHALATION)': 'Inalatória', INHALATION: 'Inalatória', DENTAL: 'Odontológica', CUTANEOUS: 'Cutânea',
+    'AURICULAR (OTIC)': 'Otológica', ENDOSINUSIAL: 'Endossinusal', ENDOTRACHEAL: 'Endotraqueal', ENTERAL: 'Enteral', EPIDURAL: 'Epidural',
+    EXTRACORPOREAL: 'Extracorpórea', INFILTRATION: 'Infiltração', INTERSTITIAL: 'Intersticial', 'INTRA-AMNIOTIC': 'Intra-amniótica',
+    'INTRA-ARTERIAL': 'Intra-arterial', 'INTRA-ARTICULAR': 'Intra-articular', INTRABURSAL: 'Intrabursal', INTRACARDIAC: 'Intracardíaca',
+    INTRACAUDAL: 'Intracaudal', INTRACAVERNOUS: 'Intracavernosa', INTRACAVITARY: 'Intracavitária', INTRADERMAL: 'Intradérmica',
+    INTRADISCAL: 'Intradiscal', INTRALESIONAL: 'Intralesional', INTRAOCULAR: 'Intraocular', INTRAPERITONEAL: 'Intraperitoneal',
+    INTRAPLEURAL: 'Intrapleural', INTRASPINAL: 'Intraespinhal', INTRASYNOVIAL: 'Intrassinovial', INTRATHECAL: 'Intratecal',
+    INTRATUMOR: 'Intratumoral', INTRATYMPANIC: 'Intratimpânica', INTRAUTERINE: 'Intrauterina', INTRAVASCULAR: 'Intravascular',
+    INTRAVESICAL: 'Intravesical', INTRAVITREAL: 'Intravítrea', IONTOPHORESIS: 'Iontoforese', IRRIGATION: 'Irrigação', PARENTERAL: 'Parenteral',
+    PERCUTANEOUS: 'Percutânea', PERIDURAL: 'Peridural', PERINEURAL: 'Perineural', PERIODONTAL: 'Periodontal', RETROBULBAR: 'Retrobulbar',
+    'SOFT TISSUE': 'Tecidos moles', SUBARACHNOID: 'Subaracnóidea', SUBCONJUNCTIVAL: 'Subconjuntival', SUBMUCOSAL: 'Submucosa',
+    TRANSMUCOSAL: 'Transmucosa', URETERAL: 'Ureteral', URETHRAL: 'Uretral' };
 
   function montarFicha(f, chembl) {
     var nome = f.nome.pt || (C.textoVisivel(f) && C.textoVisivel(f).nome_pt) || f.nome.en;
@@ -202,7 +214,8 @@
       renderResultados();
       try { history.replaceState(null, '', '?id=' + encodeURIComponent(id)); } catch (e) {}
       if (focar) painel.focus();
-    }).catch(function () {
+    }).catch(function (e) {
+      if (window.console) console.error('catalogo: ficha', e);
       status.textContent = 'Não foi possível abrir a ficha. Confira a conexão e tente de novo.';
     });
   }

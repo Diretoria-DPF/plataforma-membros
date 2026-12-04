@@ -78,12 +78,12 @@ service worker guarda em cache só os pacotes abertos (rede primeiro). O índice
 |---|---|---|---|
 | E0 ✅ | Segredos e limites | `GROQ_API_KEY` (e, opcional, um token da Cloudflare com Workers AI) nos segredos do GitHub; conferir os limites do Groq | Action de teste lê a chave e devolve 1 resposta |
 | E1 ✅ | Sementes | CSVs: RENAME, núcleo da EML da OMS, DCB, FDA IID, reagentes/solventes (~600), toxicologia (~400); de-duplicação por InChIKey | ≥ 5.000 nomes únicos resolvíveis; relatório dos não resolvidos |
-| E2 | Coleta e mapeamento | `tools/lab/catalogo/*.mjs` (resolver, coletar, mapear) com cache retomável, limite de 5 req/s e bloqueio CBRN | 5.000+ fichas com InChIKey; ≥ 90 % com 3D do PubChem; cada valor com fonte |
+| E2 ✅ | Coleta e mapeamento | `tools/lab/catalogo/*.mjs` (resolver, coletar, mapear) com cache retomável, limite de 5 req/s e bloqueio CBRN | 5.000+ fichas com InChIKey; ≥ 90 % com 3D do PubChem; cada valor com fonte |
 | E3 | Textos por IA | Prompt só com os fatos coletados, JSON com esquema, temperatura baixa; marca `ia:true` e `status:em_revisao` | 100 % das fichas com texto; nenhum número no texto que não esteja nos dados |
-| E4 | Compactação e validação | Pacotes, índice, 3D compacto; validador e testes de orçamento (`lab-catalogo.test.mjs`) | Índice ≤ 350 KB gzip; pacote ≤ 150 KB gzip; CI verde |
+| E4 ✅ | Compactação e validação | Pacotes, índice, 3D compacto; validador e testes de orçamento (`lab-catalogo.test.mjs`) | Índice ≤ 350 KB gzip; pacote ≤ 150 KB gzip; CI verde |
 | E5 | Revisão da Diretoria | Planilha única (CSV) com o nome PT, o texto e as fontes; volta como `revisao.json` | Diretoria devolve a planilha; textos aprovados viram `aprovado` |
 | E6 | Integração na plataforma | Estúdio lendo o 3D local, tela de catálogo com busca, formulações com papel definido, créditos (ChEBI, ChEMBL) | e2e: busca, 3D sem internet, formulação só com papel definido, CSP sem violações; capturas aprovadas pelo dono |
-| E7 | Action mensal | `catalogo-lab.yml` sob demanda e mensal; PR com o diff do lote e o relatório | Execução de ponta a ponta abre PR com o relatório |
+| E7 ✅ | Action mensal | `catalogo-lab.yml` sob demanda e mensal; PR com o diff do lote e o relatório | Execução de ponta a ponta abre PR com o relatório |
 
 **Ordem e esforço:** E0–E2 numa sessão; E3–E4 numa sessão (a IA roda na Action, em segundo plano); E5 depende da Diretoria; E6
 em uma ou duas sessões. Como o lote é **um só**, a revisão (E5) é a etapa mais longa: a planilha deve vir agrupada por família e
@@ -132,6 +132,20 @@ ordenada por importância (RENAME primeiro), para a Diretoria revisar por partes
     O selo diz "conferido" porque a regra F-005 proíbe a palavra "revisado" nos arquivos publicados do Laboratório.
   - **E7** `.github/workflows/catalogo-lab.yml`: sob demanda e mensal (sementes → coleta → textos → pacotes → validação → PR
     com o relatório) e por `tools/lab/catalogo/execucao.json` numa branch (comita o resultado na própria branch).
+
+- **Primeira execução completa do pipeline em 04/12/2026** (Action, ~3 h, resultado comitado na branch):
+  - **5.299 fichas**, todas com propriedades calculadas e sinônimos; **3D em 4.170 (79 %)**: 3.654 com confôrmero próprio e 516
+    com o do composto pai (sais e misturas). As 1.129 restantes não têm confôrmero 3D no PubChem (moléculas grandes ou muito
+    flexíveis, metais, polímeros, misturas): a meta de 90 % não é alcançável só com dado aberto do PubChem; a ficha mostra a
+    estrutura e o Estúdio gera o 3D pelo caminho de sempre (OCL/RDKit). **ChEMBL** em 2.752 dos 3.152 fármacos.
+  - Anotações em lote (seção a seção): de 110 (valores de toxicidade em humanos) a 7.662 (GHS) por seção.
+  - **Pacotes:** índice 263 KB gzip (teto 350), maior pacote 104 KB (teto 150), maior pacote 3D 30 KB (teto 200); 63 pacotes.
+  - **E3:** 11 textos gerados nesta execução. O pool do Groq parava cedo: tratava várias pausas por minuto (429 curto) seguidas
+    como "esgotado". Corrigido (espera a chave voltar; só para no limite diário de todas as chaves ou no prazo); o restante sai
+    nas próximas execuções (`execucao.json`), dentro da cota gratuita.
+  - **E6 conferida no e2e e nas capturas** (`docs/lab-catalogo/capturas/`). Corrigido no caminho: a ficha não abria (o
+    auxiliar de DOM não aceitava lista de filhos), o Estúdio deixava o 3D do composto padrão sobrescrever o do catálogo
+    (corrida), consultava o PubChem pelo InChIKey que o catálogo já tem, e as vias da FDA ganharam nome em português.
 
 ## 6. Riscos e cuidados
 - **Limite do Groq** (5.000 textos ≈ 2–3 milhões de tokens): o pipeline guarda cada texto pronto e retoma de onde parou; o Workers AI é a reserva.

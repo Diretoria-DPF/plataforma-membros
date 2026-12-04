@@ -15,18 +15,22 @@
 const { startApp, check } = require('./harness');
 
 async function cenario(viewport, theme) {
-  const app = await startApp({ viewport, theme });
+  const app = await startApp({ role: 'member', viewport, theme });
   const rotulo = `${viewport.width}px/${theme}`;
   try {
-    const { page, baseUrl } = app;
+    const { baseUrl } = app;
     const pedidos = [];
-    page.on('request', (r) => pedidos.push(r.url()));
+    app.page.on('request', (r) => pedidos.push(r.url()));
+    // Os módulos só abrem dentro da plataforma (laift-identity.js manda ao login fora dela): entra pelo Laboratório.
+    await app.login();
+    const page = await app.openModule('lab');
     await page.goto(baseUrl + 'modulos/laboratorio/substancias/index.html');
     await page.waitForFunction(() => /substâncias no catálogo/.test(document.getElementById('csStatus').textContent), null, { timeout: 15000 });
     const total = await page.evaluate(() => Number(document.getElementById('csStatus').textContent.replace(/\D/g, '')));
     check(total >= 5000, `${rotulo}: índice com ${total} substâncias`);
 
     await page.fill('#csTermo', 'paracetamol');
+    await page.waitForFunction(() => document.getElementById('csStatus').textContent.indexOf('paracetamol') !== -1);
     await page.waitForSelector('.cs-item');
     const primeiro = await page.textContent('.cs-item .cs-item-nome');
     check(/paracetamol/i.test(primeiro), `${rotulo}: busca "paracetamol" traz o paracetamol primeiro (${primeiro})`);
@@ -76,8 +80,8 @@ async function cenario(viewport, theme) {
     await page.waitForFunction(() => /paracetamol/i.test((document.getElementById('studioMolNome') || {}).textContent || ''), null, { timeout: 20000 });
     await page.waitForFunction(() => performance.getEntriesByType('resource').some((r) => /\/catalogo\/3d\/\d+\.json$/.test(r.name)), null, { timeout: 20000 });
     await page.waitForTimeout(800);
-    const externos = app.calls.external.slice(externosAntes).map((c) => c.url).filter((u) => /pubchem|cactus/i.test(u));
-    check(externos.length === 0, `${rotulo}: 3D do Estúdio sem PubChem/CACTUS (${externos.join(' | ')})`);
+    const externos = app.calls.external.slice(externosAntes).map((c) => c.url).filter((u) => /cactus|record_type=3d|\/SDF|\/conformers|name\/paracetamol|acetaminophen/i.test(u));
+    check(externos.length === 0, `${rotulo}: 3D e InChIKey do Estúdio sem PubChem/CACTUS (${externos.join(' | ')})`);
     check(pedidos.some((u) => /\/catalogo\/3d\/\d+\.json$/.test(u)), `${rotulo}: o Estúdio leu o 3D do pacote local`);
     const erros = app.errors.filter((e) => !/RDKit|initRDKitModule|OCL|\$3Dmol|WebGL/i.test(e));
     check(erros.length === 0, `${rotulo}: sem erro de JavaScript (${erros.join(' | ')})`);

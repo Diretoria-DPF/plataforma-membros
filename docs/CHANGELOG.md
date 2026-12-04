@@ -4,6 +4,15 @@ Mudanças relevantes da plataforma, da mais recente para a mais antiga. As datas
 
 ## [Não publicado]
 
+### Adicionado (04/12/2026: catálogo do Laboratório, etapas E2 a E7)
+- **Catálogo de substâncias no Laboratório** (`modulos/laboratorio/substancias/`): 5.299 fichas com busca no aparelho por nome, sinônimo ou fórmula e filtros por família (fármacos, excipientes, reagentes e solventes, toxicologia).
+  - Cada valor mostra a sua fonte (PubChem/NLM, HSDB, ECHA, DCB/Anvisa, FDA IID, Wikidata, ChEBI); só entram fontes de licença aberta.
+  - Propriedades físico-químicas, segurança (GHS), toxicologia, farmacologia e usos; "Uso em formulação" só quando o papel e a faixa estão documentados (FDA IID).
+  - Estrutura 3D do PubChem em 4.170 fichas, guardada em pacotes leves no próprio site: o Estúdio abre o 3D do catálogo sem internet depois do primeiro acesso ("Ver em 3D no Estúdio").
+  - Dados do ChEMBL (CC BY-SA) em pacote separado, com atribuição; nada do catálogo entra no pré-cache do aplicativo.
+- **Textos em português por IA, só depois da revisão da Diretoria:** gerados a partir dos fatos coletados (nenhum número fora deles) e publicados só com a aprovação na planilha de revisão (`tools/lab/catalogo/revisao/`).
+- **Pipeline na Action `catalogo-lab.yml`** (sob demanda e mensal): sementes, coleta em lote com vazão adaptativa, textos, pacotes, validação de orçamento e planilha.
+
 ### Adicionado (03/12/2026: catálogo do Laboratório, etapa E1, sementes)
 - **5.299 substâncias únicas** (por InChIKey) para o catálogo ampliado do Laboratório, em `tools/lab/catalogo/sementes/` (relatório em `RELATORIO_E1.md`).
   - Fontes abertas: RENAME 2024, DCB da Anvisa (nome oficial em português e nº DCB), nomes da lista da OMS, FDA IID (excipientes e faixas de uso), ChEBI, PubChem/HSDB e Wikidata.
