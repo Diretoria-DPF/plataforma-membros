@@ -11,9 +11,9 @@ Gerado por `tools/lab/catalogo/mapear.mjs` em 2026-12-04. Não edite à mão.
 | Nome PT (DCB) | 3153 | 59,5 % |
 | Nome PT (Wikidata, vai para a revisão) | 832 | 15,7 % |
 | Propriedades calculadas (PubChem) | 5299 | 100,0 % |
-| Propriedades experimentais (fonte aberta) | 2187 | 41,3 % |
-| Ponto de fusão | 1739 | 32,8 % |
-| Solubilidade | 1840 | 34,7 % |
+| Propriedades experimentais (fonte aberta) | 2222 | 41,9 % |
+| Ponto de fusão | 1775 | 33,5 % |
+| Solubilidade | 1847 | 34,9 % |
 | GHS | 3217 | 60,7 % |
 | DL50 e valores de toxicidade | 1244 | 23,5 % |
 | Antídoto e tratamento (HSDB) | 1795 | 33,9 % |
@@ -26,9 +26,9 @@ Gerado por `tools/lab/catalogo/mapear.mjs` em 2026-12-04. Não edite à mão.
 
 | Família | Fichas | Com 3D | Com GHS | Com experimentais |
 |---|---|---|---|---|
-| farmaco | 3152 | 2639 | 1850 | 993 |
-| excipiente | 647 | 402 | 356 | 357 |
-| reagente | 800 | 672 | 367 | 159 |
+| farmaco | 3152 | 2639 | 1850 | 1003 |
+| excipiente | 647 | 402 | 356 | 368 |
+| reagente | 800 | 672 | 367 | 173 |
 | toxicologia | 700 | 457 | 644 | 678 |
 
 ## Fontes usadas
@@ -39,16 +39,18 @@ Gerado por `tools/lab/catalogo/mapear.mjs` em 2026-12-04. Não edite à mão.
 | chebi | ChEBI (EMBL-EBI) | CC BY 4.0 |
 | chembl | ChEMBL (EMBL-EBI) | CC BY-SA 3.0 |
 | dcb | Denominação Comum Brasileira (Anvisa), lista consolidada | ato público |
+| doe-pac | PAC Chemical Database (Depto. de Energia, EUA) | domínio público |
 | echa | ECHA (C&L Inventory) | reuso com citação da fonte |
 | epa | EPA (EUA) | domínio público |
 | fda | FDA (EUA) | domínio público |
 | fda-iid | FDA Inactive Ingredient Database | domínio público |
 | hsdb | HSDB (NLM/PubChem) | domínio público |
+| nci | NCI (NIH, EUA) | domínio público |
 | niosh | NIOSH/OSHA (EUA) | domínio público |
 | pubchem | PubChem (NLM), propriedades calculadas e confôrmero 3D | domínio público |
 | rename | RENAME 2024 (Ministério da Saúde) | documento público |
 | wikidata | Wikidata | CC0 |
 
-Tamanho bruto: fichas 14,7 MB, 3D 5,1 MB, ChEMBL 0,6 MB (a compactação é a E4).
+Tamanho bruto: fichas 14,8 MB, 3D 5,1 MB, ChEMBL 0,6 MB (a compactação é a E4).
 
 Sem 3D no PubChem (sais, metais, polímeros e moléculas grandes): o Estúdio gera a geometria no navegador (RDKit/OpenChemLib).
