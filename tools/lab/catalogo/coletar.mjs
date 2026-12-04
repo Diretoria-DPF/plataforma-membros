@@ -91,7 +91,24 @@ async function main() {
     });
     for (const [cid, m] of JSON.parse(sdf || '[]')) tres.set(cid, m);
   }
-  console.log(`3D: ${tres.size}/${cids.length}`);
+  const proprio = tres.size;
+  // Sem confôrmero próprio (sal, mistura): o PubChem tem o do composto pai ("cloridrato de metformina" → metformina).
+  const pais = new Map();
+  await emParalelo(cids.filter((c) => !tres.has(c)), 3, async (cid) => {
+    const j = await buscar(`${PUG}/compound/cid/${cid}/cids/JSON?cids_type=parent`, { cache }).catch(() => null);
+    const pai = j?.IdentifierList?.CID?.[0];
+    if (pai && pai !== cid) pais.set(cid, pai);
+  });
+  const cidsPai = [...new Set(pais.values())];
+  const tresPai = new Map();
+  for (let i = 0; i < cidsPai.length; i += 50) {
+    const sdf = await buscar(`${PUG}/compound/cid/${cidsPai.slice(i, i + 50).join(',')}/record/SDF?record_type=3d`, {
+      cache, tipo: 'texto', transformar: (t) => JSON.stringify([...lerSdf(t)]),
+    });
+    for (const [cid, m] of JSON.parse(sdf || '[]')) tresPai.set(cid, m);
+  }
+  for (const [cid, pai] of pais) if (tresPai.has(pai)) tres.set(cid, { ...tresPai.get(pai), pai });
+  console.log(`3D: ${tres.size}/${cids.length} (próprio ${proprio}; do composto pai ${tres.size - proprio})`);
 
   // 3. Usos no Wikidata (P366), em lotes de 200 QIDs
   const usos = new Map();
@@ -108,27 +125,39 @@ async function main() {
     }
   }
 
-  // 4. ChEMBL (fármacos), em lotes de 50 InChIKeys
+  // 4. ChEMBL (fármacos), em lotes de 50. Complementar: um lote com erro é dividido ao meio até isolar o item
+  //    problemático, que fica sem ChEMBL (um 500 do ChEMBL não derruba a coleta).
   const chembl = new Map();
   const farmacos = lista.filter((e) => e.familias.includes('farmaco'));
+  let semChembl = 0;
+  async function emLotesTolerantes(itens, montarUrl, transformar, usar) {
+    const r = await buscar(montarUrl(itens), { cache, transformar, tentativas: 3 }).catch(() => undefined);
+    if (r !== undefined) { usar(r || []); return; }
+    if (itens.length === 1) { semChembl++; return; }
+    const meio = Math.ceil(itens.length / 2);
+    await emLotesTolerantes(itens.slice(0, meio), montarUrl, transformar, usar);
+    await emLotesTolerantes(itens.slice(meio), montarUrl, transformar, usar);
+  }
   for (let i = 0; i < farmacos.length; i += 50) {
-    const iks = farmacos.slice(i, i + 50).map((e) => e.inchikey).join(',');
-    const m = await buscar(`${CHEMBL}/molecule.json?molecule_structures__standard_inchi_key__in=${iks}&only=molecule_chembl_id,max_phase,first_approval,pref_name,molecule_structures&limit=100`, {
-      cache, transformar: (j) => (j?.molecules || []).map((x) => ({ id: x.molecule_chembl_id, fase: x.max_phase, aprovacao: x.first_approval, nome: x.pref_name, ik: x.molecule_structures?.standard_inchi_key })),
-    });
-    for (const x of m || []) if (x.ik && !chembl.has(x.ik)) chembl.set(x.ik, { ...x, mecanismos: [] });
+    await emLotesTolerantes(farmacos.slice(i, i + 50).map((e) => e.inchikey),
+      (iks) => `${CHEMBL}/molecule.json?molecule_structures__standard_inchi_key__in=${iks.join(',')}&only=molecule_chembl_id,max_phase,first_approval,pref_name,molecule_structures&limit=100`,
+      (j) => (j?.molecules || []).map((x) => ({ id: x.molecule_chembl_id, fase: x.max_phase, aprovacao: x.first_approval, nome: x.pref_name, ik: x.molecule_structures?.standard_inchi_key })),
+      (m) => { for (const x of m) if (x.ik && !chembl.has(x.ik)) chembl.set(x.ik, { ...x, mecanismos: [] }); });
   }
   const porChembl = new Map([...chembl.values()].map((x) => [x.id, x]));
   const ids = [...porChembl.keys()];
   for (let i = 0; i < ids.length; i += 50) {
-    const r = await buscar(`${CHEMBL}/mechanism.json?molecule_chembl_id__in=${ids.slice(i, i + 50).join(',')}&only=molecule_chembl_id,mechanism_of_action,action_type,target_chembl_id&limit=1000`, {
-      cache, transformar: (j) => (j?.mechanisms || []).map((x) => ({ id: x.molecule_chembl_id, moa: x.mechanism_of_action, tipo: x.action_type, alvo: x.target_chembl_id })),
-    });
-    for (const x of r || []) {
-      const alvo = porChembl.get(x.id);
-      if (alvo && x.moa && !alvo.mecanismos.some((y) => y.moa === x.moa)) alvo.mecanismos.push({ moa: x.moa, tipo: x.tipo, alvo: x.alvo });
-    }
+    await emLotesTolerantes(ids.slice(i, i + 50),
+      (l) => `${CHEMBL}/mechanism.json?molecule_chembl_id__in=${l.join(',')}&only=molecule_chembl_id,mechanism_of_action,action_type,target_chembl_id&limit=1000`,
+      (j) => (j?.mechanisms || []).map((x) => ({ id: x.molecule_chembl_id, moa: x.mechanism_of_action, tipo: x.action_type, alvo: x.target_chembl_id })),
+      (r) => {
+        for (const x of r) {
+          const alvo = porChembl.get(x.id);
+          if (alvo && x.moa && !alvo.mecanismos.some((y) => y.moa === x.moa)) alvo.mecanismos.push({ moa: x.moa, tipo: x.tipo, alvo: x.alvo });
+        }
+      });
   }
+  if (semChembl) console.log(`ChEMBL: ${semChembl} consulta(s) com erro no servidor (itens ficam sem ChEMBL)`);
   console.log(`ChEMBL: ${chembl.size}/${farmacos.length} fármacos`);
 
   // 5. PUG View em lote: cada seção vem inteira (todas as substâncias do PubChem, 1.000 anotações por página) e só

@@ -125,7 +125,11 @@ export function montarFicha(sem, col, { faixas = [], data }) {
       cas: sem.cas || null, unii: sem.unii || null, chebi: sem.chebi || null, wikidata: sem.qid || null,
       hsdb: sem.hsdb || null,
     },
-    estrutura: { formula: p.MolecularFormula || sem.formula || null, smiles: p.SMILES || null, tem_3d: Boolean(col?.tres_d), fonte: 'pubchem' },
+    estrutura: {
+      formula: p.MolecularFormula || sem.formula || null, smiles: p.SMILES || null, tem_3d: Boolean(col?.tres_d), fonte: 'pubchem',
+      // Sal ou mistura sem confôrmero próprio: o 3D é o do composto pai no PubChem (CID indicado).
+      ...(col?.tres_d?.pai ? { cid_3d: col.tres_d.pai } : {}),
+    },
     calculadas: Object.fromEntries(Object.entries({
       massa_molar: val(p.MolecularWeight, 'g/mol'), massa_exata: val(p.ExactMass, 'Da'), xlogp: val(p.XLogP),
       tpsa: val(p.TPSA, 'Å²'), doadores_h: val(p.HBondDonorCount), aceptores_h: val(p.HBondAcceptorCount),
@@ -173,7 +177,7 @@ async function main() {
     const ficha = montarFicha(sem, col, { faixas: faixasPorVia(faixasPorUnii.get(sem.unii)), data });
     fichas.push(ficha);
     fs.writeSync(fFichas, JSON.stringify(ficha) + '\n');
-    if (col.tres_d) { com3d++; fs.writeSync(f3d, JSON.stringify({ id: ficha.id, ...col.tres_d }) + '\n'); }
+    if (col.tres_d) { com3d++; const { pai, ...m } = col.tres_d; fs.writeSync(f3d, JSON.stringify({ id: ficha.id, ...m }) + '\n'); }
     if (col.chembl) {
       comChembl++;
       const c = col.chembl;
