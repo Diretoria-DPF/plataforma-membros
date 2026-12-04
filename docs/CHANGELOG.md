@@ -4,6 +4,12 @@ Mudanças relevantes da plataforma, da mais recente para a mais antiga. As datas
 
 ## [Não publicado]
 
+### Adicionado (04/12/2026: emblema nas esperas e textos do catálogo sem tirar a cota da Guia)
+- **Emblema animado da LAIFT nas telas de carregamento:** na abertura do app, no cartão "Carregando o módulo…" e ao lado de "Guia está digitando…".
+  - É o mesmo emblema das telas de erro (cálice, naja coroada, louros e moléculas), já formado e só com os ciclos sutis; com movimento reduzido fica parado.
+  - Componente sob demanda (`modulos/shared/emblema/`, pacote `emblema` do `lazy-bundles.js`): fora do carregamento inicial, sem `innerHTML`, decorativo para leitores de tela. O SVG e o CSS são gerados das telas de erro por `scripts/gerar-emblema.mjs`, e um teste falha se os dois se afastarem.
+- **Textos do catálogo sem esgotar a Guia:** o lote do Laboratório usa no máximo 60 mil tokens por modelo do Groq em cada execução (a cota é a mesma da Guia) e passa a usar o Google Gemini como provedor principal quando houver o segredo `GEMINI_API_KEYS`. `compactar.mjs --textos` junta textos novos sem precisar da coleta.
+
 ### Adicionado (04/12/2026: extrator de dados, etapa X1)
 - **Extrator de dados e bot de pesquisa** (`tools/extrator/`, plano em `docs/PLANO_EXTRATOR.md`), que roda na máquina da Diretoria e no GitHub Actions (`extrator.yml`: sob demanda, semanal e por pedido).
   - **Rodízio de chaves de IA:** Groq, OpenRouter (modelos `:free`), Google Gemini, Cloudflare Workers AI e qualquer provedor compatível com OpenAI (`provedores.json`); várias chaves por provedor, em rodízio igual. Respeita 429 e o limite diário; `python -m extrator modelos` lista os modelos gratuitos.

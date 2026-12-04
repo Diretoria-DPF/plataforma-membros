@@ -72,7 +72,8 @@ test('blog-sw.js: shouldStore só guarda resposta ok e basic', () => {
 
 test('blog-sw.js: isStaleCache só aponta caches laift-blog-* antigos', () => {
   assert.ok(Sw.CACHE_NAME.startsWith(Sw.CACHE_PREFIX));
-  assert.equal(Sw.CACHE_NAME, 'laift-blog-v2');
+  assert.equal(Sw.CACHE_NAME, 'laift-blog-v3');
+  assert.equal(Sw.isStaleCache('laift-blog-v2'), true, 'a v2 (sem a tela de falha) sai na atualização');
   assert.equal(Sw.isStaleCache('laift-blog-v1'), true, 'a v1 (com o PNG grande) sai na atualização');
   assert.equal(Sw.isStaleCache('laift-blog-v0'), true);
   assert.equal(Sw.isStaleCache(Sw.CACHE_NAME), false);
@@ -124,4 +125,28 @@ test('instalar.js deveRegistrar: falso sob webdriver e em http fora de localhost
 test('build.js publica o service worker do blog', () => {
   const build = read('frontend/scripts/build.js');
   assert.ok(build.includes("'blog-sw.js'"), "build.js não contém 'blog-sw.js'");
+});
+
+test('blog-sw.js: tela de falha da LAIFT (/erro) no precache e na falha de navegação', async () => {
+  for (const u of ['/erro', '/erro.css', '/erro.js', '/modulos/cracha/laift-marca-200.webp']) assert.ok(Sw.PRECACHE.includes(u), u);
+  const nav = (url) => ({ url: 'https://laift.com.br' + url, mode: 'navigate' });
+  const cache = new Map([['/erro', 'FALHA'], ['/blog/404', 'AVISO'], ['/blog/lido', 'POST']]);
+  const ler = async (k) => cache.get(k);
+  // Sem rede: a cópia do post; sem cópia, a tela de falha; sem ela, o aviso do blog.
+  assert.equal(await Sw.paginaDeFalha(nav('/blog/lido.html'), ler), 'POST');
+  assert.equal(await Sw.paginaDeFalha(nav('/blog/novo'), ler), 'FALHA');
+  cache.delete('/erro');
+  assert.equal(await Sw.paginaDeFalha(nav('/blog/novo'), ler), 'AVISO');
+  cache.set('/erro', 'FALHA');
+  // Recurso (não navegação): só a própria cópia, nunca uma página no lugar de um script ou imagem.
+  assert.equal(await Sw.paginaDeFalha({ url: 'https://laift.com.br/blog/feed.js', mode: 'no-cors' }, ler), null);
+  // 5xx numa navegação vira a tela de falha; 404, recurso e manutenção (503 marcado) passam como vieram.
+  const resp = (status, manut) => ({ status, headers: { get: (h) => (manut && h === 'X-LAIFT-Manutencao' ? '1' : null) } });
+  assert.equal(await Sw.trocarFalhaDeServidor(nav('/blog/novo'), resp(502), ler), 'FALHA');
+  const r404 = resp(404);
+  assert.equal(await Sw.trocarFalhaDeServidor(nav('/blog/novo'), r404, ler), r404);
+  const rManut = resp(503, true);
+  assert.equal(await Sw.trocarFalhaDeServidor(nav('/blog/novo'), rManut, ler), rManut);
+  const rRec = resp(500);
+  assert.equal(await Sw.trocarFalhaDeServidor({ url: 'https://laift.com.br/blog/feed.js', mode: 'no-cors' }, rRec, ler), rRec);
 });

@@ -72,6 +72,49 @@ async function comServiceWorker() {
   }
 }
 
+/** O mesmo com o service worker do blog (escopo /blog): 503 e falta de rede mostram a tela de falha da LAIFT. */
+async function comServiceWorkerDoBlog() {
+  const { chromium } = loadPlaywright();
+  const server = await startStaticServer({ cf307: true, status: { '/blog/__e2e/503': 503 }, host: 'localhost' });
+  const base = `http://localhost:${server.address().port}/`;
+  const browser = await chromium.launch();
+  let context;
+  try {
+    context = await browser.newContext({ viewport: { width: 375, height: 812 } });
+    const pg = await context.newPage();
+    pg.setDefaultTimeout(15000);
+    await pg.goto(base + 'blog', { waitUntil: 'domcontentloaded' });
+    const pronto = await pg.evaluate(async () => {
+      if (!('serviceWorker' in navigator)) return false;
+      await navigator.serviceWorker.register('/blog-sw.js', { scope: '/blog' });
+      await Promise.race([navigator.serviceWorker.ready, new Promise((r) => setTimeout(r, 10000))]);
+      for (let i = 0; i < 100 && !navigator.serviceWorker.controller; i++) await new Promise((r) => setTimeout(r, 100));
+      for (let i = 0; i < 100; i++) {
+        const nomes = (await caches.keys()).filter((n) => n.startsWith('laift-blog-'));
+        if (nomes.length) {
+          const chaves = (await (await caches.open(nomes[0])).keys()).map((r) => new URL(r.url, location.origin).pathname);
+          if (chaves.includes('/erro') && chaves.includes('/erro.css')) return !!navigator.serviceWorker.controller;
+        }
+        await new Promise((r) => setTimeout(r, 100));
+      }
+      return false;
+    });
+    check(pronto, 'SW do blog: registrado, no controle e com a tela de falha (/erro) no cache');
+    await pg.goto(base + 'blog/__e2e/503', { waitUntil: 'domcontentloaded' });
+    check((await pg.textContent('h1').catch(() => '')) === FALHA, 'SW do blog: 503 numa navegação mostra a tela de falha');
+    await context.setOffline(true);
+    await pg.goto(base + 'blog/post-que-nunca-abriu', { waitUntil: 'domcontentloaded' }).catch(() => {});
+    check((await pg.textContent('h1').catch(() => '')) === FALHA, 'SW do blog: sem rede, post fora do cache mostra a tela de falha');
+    check((await pg.textContent('[data-erro-selo]').catch(() => '')) === 'Sem conexão', 'SW do blog: sem rede, o selo diz "Sem conexão"');
+    await pg.goto(base + 'blog', { waitUntil: 'domcontentloaded' }).catch(() => {});
+    check((await pg.locator('.err-cartao').count()) === 0, 'SW do blog: sem rede, a página do blog já visitada abre da cópia');
+  } finally {
+    if (context) await context.setOffline(false).catch(() => {});
+    await browser.close();
+    server.close();
+  }
+}
+
 module.exports = async function paginasErro() {
   for (const viewport of [{ width: 375, height: 812 }, { width: 1280, height: 800 }]) {
     const app = await startApp({ role: 'member', viewport, theme: process.env.E2E_TEMA || undefined });
@@ -110,4 +153,5 @@ module.exports = async function paginasErro() {
     }
   }
   await comServiceWorker();
+  await comServiceWorkerDoBlog();
 };

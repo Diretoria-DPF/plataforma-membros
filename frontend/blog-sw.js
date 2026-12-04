@@ -7,7 +7,9 @@
 // plataforma (escopo /): cache próprio, prefixo próprio.
 //  - "rede primeiro": quando há conexão, o leitor recebe a versão nova;
 //  - sem conexão, abre os posts que já foram lidos e, para o resto, mostra
-//    a página de aviso /blog/404.html;
+//    a tela de falha da LAIFT (/erro, a mesma do app: "Sem conexão"); sem ela, a página de aviso /blog/404.html;
+//  - servidor com erro (5xx) numa navegação: a cópia da página ou a tela de falha, como no sw.js (o 503 de
+//    manutenção, marcado com X-LAIFT-Manutencao, passa);
 //  - nunca trata: outra origem, POST (ou qualquer não-GET), pedido com Range
 //    e o próprio /blog-sw.js;
 //  - só guarda resposta 200 "basic" (do próprio site);
@@ -19,8 +21,11 @@
   'use strict';
 
   var CACHE_PREFIX = 'laift-blog-';
-  var CACHE_NAME = CACHE_PREFIX + 'v2'; // v2: marca de 336 px no lugar do PNG de 285 KB (MOB-05)
+  var CACHE_NAME = CACHE_PREFIX + 'v3'; // v3: tela de falha (/erro) no precache; v2: marca de 336 px (MOB-05)
   var PAGINA_OFFLINE = '/blog/404.html';
+  // Tela de falha pela URL LIMPA (/erro): no Cloudflare, /erro.html responde 307 para /erro (ver sw.js).
+  var PAGINA_ERRO = '/erro';
+  var CABECALHO_MANUTENCAO = 'X-LAIFT-Manutencao';
   // Itens que falharem no precache são ignorados; a instalação segue.
   var PRECACHE = [
     '/blog', '/blog.css', '/blog-campanha.css', '/publico.css', '/static-page.js',
@@ -28,6 +33,7 @@
     '/blog/feed.js', '/blog/welcome.js', '/blog/post.js', '/blog/contato.js', '/blog/campanha.js',
     '/blog/instalar.js', '/blog/index.json', '/blog/404.html', '/blog/manifest.webmanifest',
     '/icons/icon-192.png', '/icons/favicon-32.png',
+    '/erro', '/erro.css', '/erro.js', '/modulos/cracha/laift-marca-200.webp',
   ];
   var BASE_CHAVE = 'https://blog.invalid';
 
@@ -53,11 +59,29 @@
     return name.indexOf(CACHE_PREFIX) === 0 && name !== CACHE_NAME;
   }
 
+  // O que entregar quando não há página nova (sem rede ou 5xx): a cópia da própria página; numa navegação, depois a
+  // tela de falha e, por último, o aviso do blog. ler(chave) lê do cache (promessa com a resposta ou undefined).
+  function paginaDeFalha(request, ler) {
+    var lista = request.mode === 'navigate' ? [chaveDe(request.url), PAGINA_ERRO, chaveDe(PAGINA_OFFLINE)] : [chaveDe(request.url)];
+    function tentar(i) {
+      if (i >= lista.length) return Promise.resolve(null);
+      return Promise.resolve().then(function () { return ler(lista[i]); }).then(function (r) { return r || tentar(i + 1); }, function () { return tentar(i + 1); });
+    }
+    return tentar(0);
+  }
+
+  // 5xx numa navegação vira a cópia ou a tela de falha (nunca é gravado no cache: shouldStore exige 200).
+  function trocarFalhaDeServidor(request, response, ler) {
+    if (!request || request.mode !== 'navigate' || !response || response.status < 500) return Promise.resolve(response);
+    if (response.headers && response.headers.get && response.headers.get(CABECALHO_MANUTENCAO)) return Promise.resolve(response);
+    return paginaDeFalha(request, ler).then(function (r) { return r || response; }, function () { return response; });
+  }
+
   if (typeof module !== 'undefined' && module.exports) {
     module.exports = {
-      CACHE_PREFIX: CACHE_PREFIX, CACHE_NAME: CACHE_NAME, PRECACHE: PRECACHE,
+      CACHE_PREFIX: CACHE_PREFIX, CACHE_NAME: CACHE_NAME, PRECACHE: PRECACHE, PAGINA_ERRO: PAGINA_ERRO,
       chaveDe: chaveDe, shouldHandle: shouldHandle, shouldStore: shouldStore,
-      isStaleCache: isStaleCache,
+      isStaleCache: isStaleCache, paginaDeFalha: paginaDeFalha, trocarFalhaDeServidor: trocarFalhaDeServidor,
     };
     return;
   }
@@ -80,13 +104,8 @@
     }).catch(function () { return null; });
   }
 
-  function semCopia(request) {
-    if (request.mode !== 'navigate') return Response.error();
-    return abrirCache().then(function (cache) {
-      return cache.match(chaveDe(PAGINA_OFFLINE));
-    }).then(function (pagina) {
-      return pagina || Response.error();
-    });
+  function ler(chave) {
+    return abrirCache().then(function (cache) { return cache.match(chave); });
   }
 
   root.addEventListener('install', function (event) {
@@ -115,13 +134,9 @@
           var copia = semRedirecao(response.clone());
           abrirCache().then(function (cache) { return cache.put(chave, copia); }).catch(function () {});
         }
-        return response;
+        return trocarFalhaDeServidor(request, response, ler);
       }).catch(function () {
-        return abrirCache().then(function (cache) {
-          return cache.match(chave);
-        }).then(function (hit) {
-          return hit || semCopia(request);
-        });
+        return paginaDeFalha(request, ler).then(function (r) { return r || Response.error(); });
       })
     );
   });
