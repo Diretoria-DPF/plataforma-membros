@@ -86,6 +86,26 @@ class TestChaves(unittest.TestCase):
         self.assertIn("m1", r.chaves[0].esgotados | r.chaves[1].esgotados)
         self.assertIn(out["modelo"], ("m1", "m2"))
 
+    def test_muitas_pausas_por_minuto_esperam_sem_desistir(self):
+        relogio = [0.0]
+        seq = [erro_http(429, retry=2)] * 40 + [resposta_chat(tokens=3)]
+
+        def abrir(req, timeout):
+            x = seq.pop(0)
+            if isinstance(x, Exception):
+                raise x
+            return x
+
+        def dormir(s):
+            relogio[0] += s
+
+        env = {"A_KEYS": "a1,a2"}
+        r = ch.Rodizio(ch.chaves_do_ambiente(PROV, env), PROV, env, abrir=abrir, agora=lambda: relogio[0], dormir=dormir)
+        self.assertEqual(r.chat([])["tokens"], 3)  # antes desistia após 8 tentativas ("nenhuma chave respondeu")
+        seq[:] = [erro_http(429, retry=2)] * 1000
+        with self.assertRaises(ch.LimiteEsgotado):
+            r.chat([], prazo=30)
+
     def test_chave_recusada_sai_e_sem_chaves_levanta(self):
         def abrir(req, timeout):
             raise erro_http(401)

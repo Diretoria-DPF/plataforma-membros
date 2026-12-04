@@ -109,17 +109,24 @@ class Rodizio:
     def ativas(self) -> list[Chave]:
         return [c for c in self.chaves if self._modelo(c)]
 
-    def chat(self, mensagens: list[dict], *, json_saida: bool = True, temperatura: float = 0.2, max_tokens: int = 1200) -> dict:
-        """Uma resposta do próximo provedor/chave do rodízio. Devolve {conteudo, modelo, chave, tokens}."""
-        tentativas = max(1, len(self.chaves)) * 4
-        for _ in range(tentativas):
+    def chat(self, mensagens: list[dict], *, json_saida: bool = True, temperatura: float = 0.2, max_tokens: int = 1200,
+             prazo: float = 900.0) -> dict:
+        """Uma resposta do próximo provedor/chave do rodízio. Devolve {conteudo, modelo, chave, tokens}.
+
+        Pausa por minuto (429 curto, 413, erro de rede) só espera a chave voltar; LimiteEsgotado sai quando todas as
+        chaves esgotaram os modelos no dia ou quando `prazo` segundos passam sem resposta.
+        """
+        fim = self._agora() + prazo
+        while True:
             ativas = self.ativas()
             if not ativas:
                 raise LimiteEsgotado("todas as chaves esgotaram os modelos")
             agora = self._agora()
+            if agora >= fim:
+                raise LimiteEsgotado("nenhuma chave respondeu no prazo")
             livres = [c for c in ativas if c.livre_em <= agora]
             if not livres:
-                self._dormir(min(60.0, min(c.livre_em for c in ativas) - agora))
+                self._dormir(max(0.05, min(60.0, min(c.livre_em for c in ativas) - agora, fim - agora)))
                 continue
             c = livres[self.i % len(livres)]
             self.i += 1
@@ -158,7 +165,6 @@ class Rodizio:
             except (urllib.error.URLError, TimeoutError, KeyError, json.JSONDecodeError):
                 c.erros += 1
                 c.livre_em = self._agora() + 10
-        raise LimiteEsgotado("nenhuma chave respondeu")
 
     def uso(self) -> list[dict]:
         return [{"chave": c.rotulo, "chamadas": c.chamadas, "tokens": c.tokens, "erros": c.erros, "esgotados": sorted(c.esgotados)} for c in self.chaves]
