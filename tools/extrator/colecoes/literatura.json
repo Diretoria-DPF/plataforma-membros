@@ -14,6 +14,6 @@
     {"nome": "conclusao", "descricao": "conclusão principal"}
   ],
   "fontes": [
-    {"nome": "pmc", "licenca": "conforme o artigo (filtrar CC BY/CC0 para publicar)", "urls": []}
+    {"nome": "europepmc", "licenca": "conforme o artigo (filtrar CC BY/CC0 para publicar)", "urls": []}
   ]
 }

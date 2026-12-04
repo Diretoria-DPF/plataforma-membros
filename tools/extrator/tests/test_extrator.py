@@ -223,7 +223,10 @@ class TestColetaPontaAPonta(unittest.TestCase):
         def baixar(url, cab, corpo):
             if url.endswith("/robots.txt"):
                 return 404, {}, b""
-            return 200, {"content-type": "text/html"}, b"<html><title>RENAME</title><body><main>RENAME 2024 lista oficial</main></body></html>"
+            if url.endswith("/verificacao"):
+                return 200, {"content-type": "text/html"}, b"<html><title>pmc</title><body><main>Preparing to download...</main></body></html>"
+            corpo = "RENAME 2024 lista oficial dos medicamentos essenciais do SUS. " * 6
+            return 200, {"content-type": "text/html"}, f"<html><title>RENAME</title><body><main>{corpo}</main></body></html>".encode()
 
         with tempfile.TemporaryDirectory() as d:
             os.environ["EXTRATOR_DADOS"] = str(Path(d) / "coletas")
@@ -235,6 +238,10 @@ class TestColetaPontaAPonta(unittest.TestCase):
                 self.assertEqual(st[0]["itens"], 1)
                 r2 = cli.coletar({"colecao": "normas", "urls": ["https://gov.test/rename"], "fonte": "gov-br"}, buscador=bus, rodizio=RodizioFalso(), saida=lambda *a: None)
                 self.assertEqual(r2["pulados"], 1)
+                # Página de verificação (conteúdo curto) não vira item.
+                r3 = cli.coletar({"colecao": "normas", "urls": ["https://gov.test/verificacao"], "fonte": "gov-br"}, buscador=bus, rodizio=RodizioFalso(), saida=lambda *a: None)
+                self.assertEqual((r3["ok"], r3["erros"]), (0, 1))
+                self.assertEqual(cli.status("normas")[0]["itens"], 1)
             finally:
                 del os.environ["EXTRATOR_DADOS"]
 

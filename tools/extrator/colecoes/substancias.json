@@ -11,6 +11,6 @@
     {"nome": "usos", "descricao": "usos citados no conteúdo"}
   ],
   "fontes": [
-    {"nome": "wikidata", "licenca": "CC0", "urls": ["https://www.wikidata.org/wiki/Special:EntityData/Q57055.json"]}
+    {"nome": "chebi", "licenca": "CC BY 4.0", "urls": ["https://www.ebi.ac.uk/chebi/backend/api/public/compound/CHEBI:46195/"]}
   ]
 }

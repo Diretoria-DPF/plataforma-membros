@@ -27,6 +27,7 @@ from .rede import Bloqueado, Buscador
 
 RAIZ = Path(__file__).resolve().parents[3]
 DIR_COLECOES = Path(__file__).resolve().parent.parent / "colecoes"
+MIN_TEXTO = 200  # menos que isso: página de verificação, vazia ou só menu
 
 
 def pastas() -> tuple[Path, Path]:
@@ -61,6 +62,11 @@ def coletar(pedido: dict, *, buscador: Buscador | None = None, rodizio=None, sai
                 saida(f"  HTTP {r.status}: {url}")
                 continue
             cont = de_resposta(url, r.tipo, r.corpo, col.get("seletores"), adaptativo=bool(col.get("seletores")))
+            if len(cont.texto) < MIN_TEXTO:
+                # Página de verificação, vazia ou só com menu: não vira item (a próxima execução tenta de novo).
+                resumo["erros"] += 1
+                saida(f"  conteúdo insuficiente ({len(cont.texto)} caracteres): {url}")
+                continue
             item = estruturar(rodizio, col, cont)
             chave_nat = next((str(v.get("valor")) for k, v in item["campos"].items() if k == col.get("chave_natural")), None)
             item.update({"id": id_estavel(url, chave_nat), "url": url, "licenca": licenca, "uso": "interno" if licenca == "uso interno" else "publicavel"})
