@@ -8,6 +8,8 @@ Mudanças relevantes da plataforma, da mais recente para a mais antiga. As datas
 - **Emblema animado da LAIFT nas telas de carregamento:** na abertura do app, no cartão "Carregando o módulo…" e ao lado de "Guia está digitando…".
   - É o mesmo emblema das telas de erro (cálice, naja coroada, louros e moléculas), já formado e só com os ciclos sutis; com movimento reduzido fica parado.
   - Componente sob demanda (`modulos/shared/emblema/`, pacote `emblema` do `lazy-bundles.js`): fora do carregamento inicial, sem `innerHTML`, decorativo para leitores de tela. O SVG e o CSS são gerados das telas de erro por `scripts/gerar-emblema.mjs`, e um teste falha se os dois se afastarem.
+- **Blog com a tela de falha da LAIFT:** o service worker do blog passa a mostrar a mesma tela do app quando o servidor falha (5xx) ou não há rede e a página não está guardada ("Sem conexão"); posts já lidos continuam abrindo da cópia. O 503 de manutenção passa como veio.
+- **HSTS de 1 ano** no site e na API (era 30 dias), ainda sem `includeSubDomains` e `preload` (SEC-06, último degrau antes deles).
 - **Textos do catálogo sem esgotar a Guia:** o lote do Laboratório usa no máximo 60 mil tokens por modelo do Groq em cada execução (a cota é a mesma da Guia) e passa a usar o Google Gemini como provedor principal quando houver o segredo `GEMINI_API_KEYS`. `compactar.mjs --textos` junta textos novos sem precisar da coleta.
 
 ### Adicionado (04/12/2026: extrator de dados, etapa X1)
