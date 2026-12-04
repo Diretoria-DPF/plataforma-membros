@@ -40,7 +40,7 @@
     // Guia (ver REQUIRES: quem depende dela a carrega antes do próprio pacote).
     revisao: ['modulos/shared/quiz-errors.js', 'modulos/shared/revisao-espacada.js', 'para-hoje.js'],
     admin: [
-      'admin-ai.js', 'admin-moderation.js', 'admin-usage.js', 'selection-admin.js', 'privacy-admin.js',
+      'admin-extrator.js', 'admin-ai.js', 'admin-moderation.js', 'admin-usage.js', 'selection-admin.js', 'privacy-admin.js',
       'admin-library-extras.js', 'admin-library-publicar.js', 'admin-library-lote.js', 'admin-library.js',
       'admin-roles.js',
     ],

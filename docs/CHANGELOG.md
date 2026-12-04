@@ -12,6 +12,12 @@ Mudanças relevantes da plataforma, da mais recente para a mais antiga. As datas
 - **HSTS de 1 ano** no site e na API (era 30 dias), ainda sem `includeSubDomains` e `preload` (SEC-06, último degrau antes deles).
 - **Textos do catálogo sem esgotar a Guia:** o lote do Laboratório usa no máximo 60 mil tokens por modelo do Groq em cada execução (a cota é a mesma da Guia) e passa a usar o Google Gemini como provedor principal quando houver o segredo `GEMINI_API_KEYS`. `compactar.mjs --textos` junta textos novos sem precisar da coleta.
 
+### Adicionado (04/12/2026: extrator de dados, etapa X3)
+- **Painel do extrator** no painel admin de IA: a Diretoria cadastra chaves de IA por provedor (Groq, OpenRouter, Gemini, Workers AI), liga, desliga e remove; vê os modelos gratuitos e o uso de cada chave; pede coletas (coleção, endereços e limite de páginas) e acompanha o status.
+  - A chave é cifrada no servidor (AES-256-GCM) e nunca volta para a tela; aparecem só os 4 últimos caracteres.
+  - O extrator no GitHub Actions confere a fila a cada 3 horas com um token próprio, roda os pedidos e devolve o resultado; com a fila vazia, termina em segundos.
+  - Nova migração `sql/061_extrator.sql` (chaves, fila e estado). Liga com os segredos `EXTRATOR_CHAVES_SEGREDO` e `EXTRATOR_TOKEN`.
+
 ### Adicionado (04/12/2026: extrator de dados, etapa X2)
 - **Cópia das coletas no Cloudflare R2 e no Google Drive** (`python -m extrator sincronizar | restaurar | limpar`): envia só o que mudou, restaura numa máquina vazia conferindo o hash e apaga lotes com mais de 12 meses. Uma pasta local vazia nunca apaga a nuvem. Roda no `extrator.yml` antes e depois da coleta; cada destino liga quando os segredos dele existem (roteiro em `tools/extrator/README.md`).
 - Lotes e índices gravados com gzip determinístico (mesmo conteúdo, mesmos bytes), para a sincronia não reenviar nada à toa.

@@ -41,6 +41,15 @@ pedido muda numa branch. Resultado no artefato da execução e no cache (retomad
 - No Actions, `extrator.yml` restaura antes da coleta e sincroniza depois (mesmo com falha); no primeiro agendamento do
   mês, limpa lotes com mais de 12 meses.
 
+## Painel admin (X3)
+- A Diretoria cadastra chaves de IA e pede coletas no painel de IA da plataforma (cartão "Extrator de dados"). As
+  chaves ficam cifradas no banco; o painel só mostra os 4 últimos caracteres e o uso.
+- `python -m extrator painel` (no Actions a cada 3 h) lê a fila e as chaves do painel com `EXTRATOR_TOKEN`, junta as
+  chaves às do ambiente no rodízio, roda os pedidos e devolve o status, o uso por chave e os modelos gratuitos.
+  `--contar` só diz quantos pedidos esperam (sem dependências: o Actions não instala nada com a fila vazia).
+- Segredos: `EXTRATOR_CHAVES_SEGREDO` e `EXTRATOR_TOKEN` no Worker (`wrangler secret put`), `EXTRATOR_TOKEN` também no
+  GitHub. Use valores longos e aleatórios (`openssl rand -hex 32`); não cole em chat nem em arquivo.
+
 ## Chaves e modelos
 - `provedores.json` lista os provedores (formato compatível com OpenAI). **Outro provedor** entra com uma entrada nova
   (`base`, `env`, `preferidos`); a chave vai na variável indicada em `env`, nunca no arquivo.

@@ -77,7 +77,7 @@ O dono pediu "fazer o que precisa sem ser bloqueado, adaptativo ao máximo". A f
 |---|---|---|---|
 | X1 ✅ | Núcleo | `tools/extrator/`: rodízio de chaves (provedores, listar modelos free, várias chaves), buscador adaptativo, Scrapling, estruturador por IA, JSONL compacto, CLI (`coletar`, `modelos`, `status`); roda local e no Actions (`extrator.yml`, sob demanda e agendado) | Coleta de teste em 3 fontes (API, gov.br, artigo) com nome, fonte e licença por item; testes no CI |
 | X2 ✅ | Armazenamento | Envio para R2 e Google Drive; índice por coleção; limpeza de lotes antigos | Coleta aparece no R2 e no Drive; retomada sem rebaixar |
-| X3 | Painel admin | Chaves por provedor (cifradas), lista de modelos free, fila de pedidos, status e resultado | Adicionar/remover chave e pedir coleta pelo painel; e2e |
+| X3 ✅ | Painel admin | Chaves por provedor (cifradas), lista de modelos free, fila de pedidos, status e resultado | Adicionar/remover chave e pedir coleta pelo painel; e2e |
 | X4 | Guia e Tutor | Pacotes por módulo (trechos com fonte e etiqueta) e reindexação da Guia; o Tutor busca no módulo em uso | A Guia responde com fonte vinda de uma coleta |
 | X5 | n8n e agente | Fluxos n8n (Docker) para agenda, avisos e pedidos; agente navegador (planeja e segue links) | Pedido no n8n vira coleta completa |
 
@@ -97,7 +97,15 @@ O dono pediu "fazer o que precisa sem ser bloqueado, adaptativo ao máximo". A f
   `GOOGLE_DRIVE_CLIENT_ID`, `GOOGLE_DRIVE_CLIENT_SECRET`, `GOOGLE_DRIVE_REFRESH_TOKEN`; roteiro no README do extrator).
   Sem eles, os destinos ficam desligados e o resto funciona como na X1.
 
-## 6. Riscos e cuidados
+- **X3 construída em 04/12/2026** (branch `feat/pendencias-plataforma`): cartão "Extrator de dados" no painel admin de
+  IA (`admin-extrator.js`, pacote `admin` sob demanda): chaves por provedor cifradas no banco (AES-256-GCM,
+  `worker/src/extrator/caixa.js`, sql/061; o painel só vê os 4 últimos caracteres e o uso), modelos gratuitos, fila de
+  coletas (pedir, acompanhar, cancelar). O Actions (`extrator.yml`, a cada 3 h; sai em segundos com a fila vazia) lê a
+  fila e as chaves com o token próprio `EXTRATOR_TOKEN`, roda os pedidos e devolve status, uso por chave e modelos
+  (`python -m extrator painel`). Testes: 9 no Worker (PGlite com as migrações), 5 unitários e e2e `admin-extrator`
+  (375/1280, CSP, 44 px). Capturas em `docs/extrator/capturas/`. **Para ligar:** os segredos `EXTRATOR_CHAVES_SEGREDO`
+  e `EXTRATOR_TOKEN` no Worker e `EXTRATOR_TOKEN` no GitHub (valores longos e aleatórios, ex.: `openssl rand -hex 32`).
+
 - **Termos de uso e LGPD:** coleta para uso interno; nada de dado pessoal; o que não tem licença aberta nunca vai para o site.
 - **Cotas gratuitas de IA:** rodízio entre provedores e chaves; o pipeline guarda cada resultado e retoma.
 - **Usar várias contas para multiplicar cota** pode violar os termos do provedor (ver `docs/AI_KEYS.md`): a capacidade não é
