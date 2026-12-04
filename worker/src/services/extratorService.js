@@ -32,9 +32,9 @@ function igualEmTempoConstante(a, b) {
   return d === 0;
 }
 
-/** Token do Actions: sem EXTRATOR_TOKEN configurado (ou curto), tudo recusa. */
-export function conferirToken(env, token) {
-  const certo = String((env && env.EXTRATOR_TOKEN) || '');
+/** Token do Actions (ou outro, por nome): sem o segredo configurado (ou curto), tudo recusa. */
+export function conferirToken(env, token, nome = 'EXTRATOR_TOKEN') {
+  const certo = String((env && env[nome]) || '');
   if (certo.length < EXTRATOR.TOKEN_MIN || !igualEmTempoConstante(certo, String(token || ''))) {
     throw new AuthError('Token do extrator inválido.');
   }
@@ -70,7 +70,7 @@ export function validarPedido(input) {
   if (urls.length > EXTRATOR.URLS_MAX) throw new ValidationError(`No máximo ${EXTRATOR.URLS_MAX} endereços por pedido.`);
   const limite = Math.floor(Number(input && input.limite) || EXTRATOR.LIMITE_PADRAO);
   if (!(limite >= 1 && limite <= EXTRATOR.LIMITE_MAX)) throw new ValidationError(`Limite entre 1 e ${EXTRATOR.LIMITE_MAX} páginas.`);
-  return { colecao, urls, limite };
+  return { colecao, urls, limite, agente: input && input.agente === true };
 }
 
 // ---------------------------------------------------------------------------------------------------------------------
@@ -82,7 +82,7 @@ export async function painel(sql, env, identity) {
     SELECT id, provedor, final, ativa, criada_em, chamadas, tokens, erros, ultimo_uso
     FROM extrator_chaves ORDER BY provedor, criada_em`;
   const pedidos = await sql`
-    SELECT id, colecao, urls, limite, status, criado_em, iniciado_em, concluido_em, resultado
+    SELECT id, colecao, urls, limite, agente, status, criado_em, iniciado_em, concluido_em, resultado
     FROM extrator_pedidos ORDER BY id DESC LIMIT ${EXTRATOR.PEDIDOS_LISTA}`;
   const estado = await sql`SELECT valor, atualizado_em FROM extrator_estado WHERE chave = 'modelos'`;
   return {
@@ -96,7 +96,7 @@ export async function painel(sql, env, identity) {
       chamadas: Number(c.chamadas), tokens: Number(c.tokens), erros: Number(c.erros), ultimoUso: c.ultimo_uso,
     })),
     pedidos: pedidos.map((p) => ({
-      id: Number(p.id), colecao: p.colecao, urls: p.urls || [], limite: p.limite, status: p.status,
+      id: Number(p.id), colecao: p.colecao, urls: p.urls || [], limite: p.limite, agente: p.agente === true, status: p.status,
       criadoEm: p.criado_em, iniciadoEm: p.iniciado_em, concluidoEm: p.concluido_em, resultado: p.resultado || null,
     })),
     modelos: estado[0] ? estado[0].valor : null,
@@ -135,12 +135,12 @@ export async function alterarChave(sql, identity, input) {
 export async function pedirColeta(sql, identity, input) {
   S.requireRole(identity, [ROLES.ADMIN]);
   await S.enforceRateLimit(sql, 'EXTRATOR_PEDIDO', identity.profileId, EXTRATOR.RATE_LIMIT.MAX_ATTEMPTS, EXTRATOR.RATE_LIMIT.WINDOW_SECONDS);
-  const { colecao, urls, limite } = validarPedido(input);
+  const { colecao, urls, limite, agente } = validarPedido(input);
   const naFila = await sql`SELECT count(*)::int AS n FROM extrator_pedidos WHERE status = 'na_fila'`;
   if (naFila[0].n >= EXTRATOR.FILA_MAX) throw new ValidationError('A fila está cheia; espere a próxima execução.');
   const r = await sql`
-    INSERT INTO extrator_pedidos (colecao, urls, limite, pedido_por)
-    VALUES (${colecao}, ${JSON.stringify(urls)}::jsonb, ${limite}, ${identity.profileId}) RETURNING id`;
+    INSERT INTO extrator_pedidos (colecao, urls, limite, agente, pedido_por)
+    VALUES (${colecao}, ${JSON.stringify(urls)}::jsonb, ${limite}, ${agente}, ${identity.profileId}) RETURNING id`;
   return { success: true, id: Number(r[0].id) };
 }
 
@@ -173,7 +173,7 @@ export async function fila(sql, env, token) {
   const pedidos = await sql`
     UPDATE extrator_pedidos SET status = 'rodando', iniciado_em = now()
     WHERE id IN (SELECT id FROM extrator_pedidos WHERE status = 'na_fila' ORDER BY id LIMIT ${EXTRATOR.POR_EXECUCAO})
-    RETURNING id, colecao, urls, limite`;
+    RETURNING id, colecao, urls, limite, agente`;
   const linhas = caixaConfigurada(env) ? await sql`SELECT id, provedor, cifra FROM extrator_chaves WHERE ativa ORDER BY criada_em` : [];
   const chaves = [];
   for (const l of linhas) {
@@ -181,7 +181,7 @@ export async function fila(sql, env, token) {
   }
   return {
     success: true,
-    pedidos: pedidos.sort((a, b) => Number(a.id) - Number(b.id)).map((p) => ({ id: Number(p.id), colecao: p.colecao, urls: p.urls || [], limite: p.limite })),
+    pedidos: pedidos.sort((a, b) => Number(a.id) - Number(b.id)).map((p) => ({ id: Number(p.id), colecao: p.colecao, urls: p.urls || [], limite: p.limite, agente: p.agente === true })),
     chaves,
   };
 }
@@ -258,4 +258,32 @@ export async function indexar(sql, env, token, input) {
   }
   const report = await Rag.reindex(sql, env, docs, { prefixo });
   return { success: true, pacote, recebidos: bruto.length, aceitos: docs.length, report };
+}
+
+// ---------------------------------------------------------------------------------------------------------------------
+// n8n (X5): token próprio EXTRATOR_N8N_TOKEN, mais restrito que o do Actions — só pede coleta e consulta o status; nunca
+// vê chave de IA nem a fila inteira.
+
+export async function n8nPedir(sql, env, token, input) {
+  conferirToken(env, token, 'EXTRATOR_N8N_TOKEN');
+  await S.enforceRateLimit(sql, 'EXTRATOR_N8N', 'n8n', EXTRATOR.RATE_LIMIT.MAX_ATTEMPTS, EXTRATOR.RATE_LIMIT.WINDOW_SECONDS);
+  const { colecao, urls, limite, agente } = validarPedido(input);
+  const naFila = await sql`SELECT count(*)::int AS n FROM extrator_pedidos WHERE status = 'na_fila'`;
+  if (naFila[0].n >= EXTRATOR.FILA_MAX) throw new ValidationError('A fila está cheia; espere a próxima execução.');
+  const r = await sql`
+    INSERT INTO extrator_pedidos (colecao, urls, limite, agente) VALUES (${colecao}, ${JSON.stringify(urls)}::jsonb, ${limite}, ${agente}) RETURNING id`;
+  return { success: true, id: Number(r[0].id), status: 'na_fila' };
+}
+
+export async function n8nStatus(sql, env, token, input) {
+  conferirToken(env, token, 'EXTRATOR_N8N_TOKEN');
+  const id = Math.floor(Number(input && input.id));
+  if (!(id > 0)) throw new ValidationError('Pedido inválido.');
+  const r = await sql`SELECT id, colecao, status, criado_em, iniciado_em, concluido_em, resultado FROM extrator_pedidos WHERE id = ${id}`;
+  if (!r.length) throw new NotFoundError('Pedido não encontrado.');
+  const p = r[0];
+  return {
+    success: true, id: Number(p.id), colecao: p.colecao, status: p.status, criadoEm: p.criado_em, iniciadoEm: p.iniciado_em,
+    concluidoEm: p.concluido_em, resultado: p.resultado || null, terminou: ['concluido', 'falhou', 'cancelado'].includes(p.status),
+  };
 }

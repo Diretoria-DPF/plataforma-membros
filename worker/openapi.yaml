@@ -135,6 +135,8 @@ paths:
                 - "$ref": "#/components/schemas/apiExtratorEstado"
                 - "$ref": "#/components/schemas/apiExtratorFila"
                 - "$ref": "#/components/schemas/apiExtratorIndexar"
+                - "$ref": "#/components/schemas/apiExtratorN8nPedir"
+                - "$ref": "#/components/schemas/apiExtratorN8nStatus"
                 - "$ref": "#/components/schemas/apiExtratorPendentes"
                 - "$ref": "#/components/schemas/apiExtratorResultado"
                 - "$ref": "#/components/schemas/apiGetFeatureFlags"
@@ -1939,6 +1941,38 @@ components:
       properties:
         action:
           const: "apiExtratorIndexar"
+        args:
+          type: "array"
+          prefixItems:
+            - description: "token"
+            - description: "input"
+          minItems: 0
+          maxItems: 2
+    apiExtratorN8nPedir:
+      type: "object"
+      required:
+        - "action"
+        - "args"
+      description: "Não exige sessão."
+      properties:
+        action:
+          const: "apiExtratorN8nPedir"
+        args:
+          type: "array"
+          prefixItems:
+            - description: "token"
+            - description: "input"
+          minItems: 0
+          maxItems: 2
+    apiExtratorN8nStatus:
+      type: "object"
+      required:
+        - "action"
+        - "args"
+      description: "Não exige sessão."
+      properties:
+        action:
+          const: "apiExtratorN8nStatus"
         args:
           type: "array"
           prefixItems:

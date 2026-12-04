@@ -79,7 +79,7 @@ O dono pediu "fazer o que precisa sem ser bloqueado, adaptativo ao máximo". A f
 | X2 ✅ | Armazenamento | Envio para R2 e Google Drive; índice por coleção; limpeza de lotes antigos | Coleta aparece no R2 e no Drive; retomada sem rebaixar |
 | X3 ✅ | Painel admin | Chaves por provedor (cifradas), lista de modelos free, fila de pedidos, status e resultado | Adicionar/remover chave e pedir coleta pelo painel; e2e |
 | X4 ✅ | Guia e Tutor | Pacotes por módulo (trechos com fonte e etiqueta) e reindexação da Guia; o Tutor busca no módulo em uso | A Guia responde com fonte vinda de uma coleta |
-| X5 | n8n e agente | Fluxos n8n (Docker) para agenda, avisos e pedidos; agente navegador (planeja e segue links) | Pedido no n8n vira coleta completa |
+| X5 ✅ | n8n e agente | Fluxos n8n (Docker) para agenda, avisos e pedidos; agente navegador (planeja e segue links) | Pedido no n8n vira coleta completa |
 
 ## 5.1 Andamento
 - **X1 concluída em 04/12/2026** (branch `feat/extrator-x1`). Coleta de aceite no Actions: RENAME (gov.br), ChEBI (API) e artigo
@@ -117,6 +117,13 @@ O dono pediu "fazer o que precisa sem ser bloqueado, adaptativo ao máximo". A f
   plataforma (`lab`, `farmaco`, `toxico`, `clinica`, `bulario`). **O Tutor** (agentes, ADR 0007) ainda não usa a busca
   da base: ligar a recuperação nele fica para depois do X5. Testes: Worker (busca por módulo, baldes, escopo da
   reindexação, citação), 30 do extrator, e2e `guia-coletas`.
+- **X5 construída em 04/12/2026** (branch `feat/pendencias-plataforma`): **agente navegador** (`extrator/agente.py`: a IA
+  escolhe os próximos links de cada página, só no mesmo domínio e só entre os oferecidos, até a profundidade e o
+  limite; opção "Seguir os links" no painel, no n8n e nos pedidos) e **n8n** (`tools/extrator/n8n/`: compose com a
+  versão fixa 2.49.1 só em localhost e os fluxos "Pedido de coleta" e "Agenda semanal"). O n8n tem token próprio
+  (`EXTRATOR_N8N_TOKEN`) que só pede coleta e consulta status (`apiExtratorN8nPedir`, `apiExtratorN8nStatus`) e pode
+  disparar o extrator na hora (`extrator.yml` com `apenas_fila`). **Aceite no ambiente real** depende dos segredos do
+  Worker e do GitHub (X3) e do n8n rodando na máquina do dono.
 
 ## 6. Riscos e cuidados
 - **Termos de uso e LGPD:** coleta para uso interno; nada de dado pessoal; o que não tem licença aberta nunca vai para o site.

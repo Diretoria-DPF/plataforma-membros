@@ -54,7 +54,7 @@ function servidor() {
     },
     apiAdminExtratorPedir: (args) => {
       const i = args[1] || {};
-      estado.pedidos.push({ id: prox++, colecao: i.colecao, urls: i.urls, limite: i.limite, status: 'na_fila', criadoEm: new Date().toISOString(), resultado: null });
+      estado.pedidos.push({ id: prox++, colecao: i.colecao, urls: i.urls, limite: i.limite, agente: i.agente, status: 'na_fila', criadoEm: new Date().toISOString(), resultado: null });
       return { success: true };
     },
     apiAdminExtratorCancelar: (args) => {
@@ -118,10 +118,11 @@ async function cenario(viewport, theme, capturar) {
     await page.selectOption('#extrator-colecao', 'substancias');
     await page.fill('#extrator-urls', 'https://www.ebi.ac.uk/chebi/a\nhttps://www.ebi.ac.uk/chebi/a');
     await page.fill('#extrator-limite', '20');
+    await page.click('label[for="extrator-agente"]');
     await page.click('#admin-extrator .extrator-secao:last-child .extrator-form button[type=submit]');
     await page.waitForFunction(() => /Coleta pedida/.test(document.getElementById('msg-admin-extrator').textContent));
     const novo = estado.pedidos[estado.pedidos.length - 1];
-    check(novo.colecao === 'substancias' && novo.urls.length === 1 && novo.limite === 20, `${rot}: pedido com a coleção, endereços sem repetição e limite (${JSON.stringify(novo)})`);
+    check(novo.colecao === 'substancias' && novo.urls.length === 1 && novo.limite === 20 && novo.agente === true, `${rot}: pedido com a coleção, endereços sem repetição e limite (${JSON.stringify(novo)})`);
 
     // Cancelar o pedido 13 (na fila).
     await page.click('button[aria-label="Cancelar o pedido 13"]');
@@ -129,7 +130,7 @@ async function cenario(viewport, theme, capturar) {
     check(/Cancelada/.test(await page.textContent('#admin-extrator')), `${rot}: o pedido cancelado aparece como Cancelada`);
 
     // Leiaute: alvos de 44 px, sem rolagem horizontal.
-    const pequenos = await page.$$eval('#admin-extrator-card button, #admin-extrator-card summary, #admin-extrator-card input, #admin-extrator-card select',
+    const pequenos = await page.$$eval('#admin-extrator-card button, #admin-extrator-card summary, #admin-extrator-card input:not([type=checkbox]), #admin-extrator-card select, #admin-extrator-card label.extrator-marcar',
       (els) => els.filter((e) => { const r = e.getBoundingClientRect(); return r.width > 0 && r.height < 44; }).map((e) => e.textContent || e.id));
     check(pequenos.length === 0, `${rot}: alvos de 44 px (${pequenos.join(', ')})`);
     const excesso = await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth);

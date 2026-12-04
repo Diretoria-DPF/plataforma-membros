@@ -95,6 +95,11 @@
     return l;
   }
 
+  function campoMarcar(rotulo, id, controle) {
+    controle.id = id;
+    return App().h('label', { for: id, className: 'extrator-marcar' }, [controle, ' ' + rotulo]);
+  }
+
   function botao(texto, classe, onclick, extra) {
     var attrs = { type: 'button', className: classe, onclick: onclick };
     Object.keys(extra || {}).forEach(function (k) { attrs[k] = extra[k]; });
@@ -166,12 +171,14 @@
     var sel = h('select', {}, (res.colecoes || []).map(function (c) { return h('option', { value: c }, [nomeColecao(c)]); }));
     var urls = h('textarea', { rows: '3', maxlength: '25000', placeholder: 'https://… (um por linha; vazio = fontes da coleção)' }, []);
     var limite = h('input', { type: 'number', min: '1', max: '500', step: '1', value: '50' }, []);
+    var agente = h('input', { type: 'checkbox' }, []);
     var corpo = [
       text('h3', 'Coletas'),
-      h('form', { className: 'extrator-form', novalidate: 'novalidate', onsubmit: function (e) { e.preventDefault(); pedir(sel.value, urls, limite); } }, [
+      h('form', { className: 'extrator-form', novalidate: 'novalidate', onsubmit: function (e) { e.preventDefault(); pedir(sel.value, urls, limite, agente); } }, [
         campo('Coleção', 'extrator-colecao', sel),
         campo('Endereços (opcional)', 'extrator-urls', urls),
         campo('Limite de páginas', 'extrator-limite', limite),
+        campoMarcar('Seguir os links das páginas (a IA escolhe os mais úteis, no mesmo site)', 'extrator-agente', agente),
         h('button', { type: 'submit', className: 'admin-btn' }, ['Pedir coleta']),
       ]),
       text('p', res.actionsLigado
@@ -184,6 +191,7 @@
         var info = [text('strong', '#' + p.id + ' · ' + nomeColecao(p.colecao)), text('span', ' ' + rotuloStatus(p.status) + ' · ' + App().formatDate(p.criadoEm), { className: 'muted' })];
         var resumo = resumoPedido(p);
         if (resumo) info.push(text('p', resumo, { className: 'muted extrator-resumo' }));
+        if (p.agente) info.push(text('p', 'Seguindo links (agente)', { className: 'muted extrator-resumo' }));
         if (p.urls && p.urls.length) info.push(text('p', plural(p.urls.length, 'endereço', 'endereços') + ' · até ' + plural(num(p.limite), 'página', 'páginas'), { className: 'muted extrator-resumo' }));
         var linha = [h('div', {}, info)];
         if (p.status === 'na_fila') linha.push(h('div', { className: 'extrator-acoes' }, [botao('Cancelar', 'secondary', function () { cancelar(p.id); }, { 'aria-label': 'Cancelar o pedido ' + p.id })]));
@@ -263,8 +271,8 @@
     });
   }
 
-  function pedir(colecao, campoUrls, campoLimite) {
-    acao('apiAdminExtratorPedir', { colecao: colecao, urls: lerUrls(campoUrls.value), limite: Number(campoLimite.value) || 50 }, 'Coleta pedida: entra na próxima execução do extrator.');
+  function pedir(colecao, campoUrls, campoLimite, campoAgente) {
+    acao('apiAdminExtratorPedir', { colecao: colecao, urls: lerUrls(campoUrls.value), limite: Number(campoLimite.value) || 50, agente: !!campoAgente.checked }, 'Coleta pedida: entra na próxima execução do extrator.');
   }
 
   function cancelar(id) {

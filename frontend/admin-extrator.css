@@ -18,6 +18,8 @@
 .extrator-resumo { margin: 4px 0 0; font-size: 0.9em; }
 .extrator-form { display: grid; gap: 10px; margin: 8px 0; max-width: 560px; }
 .extrator-form textarea { min-height: 88px; }
+.extrator-marcar { display: flex; align-items: center; gap: 10px; min-height: 44px; font-weight: normal; cursor: pointer; }
+.extrator-marcar input { width: 22px; height: 22px; flex: none; margin: 0; }
 .extrator-form button { justify-self: start; min-height: 44px; }
 .extrator-modelos { margin: 6px 0; }
 .extrator-modelos summary { min-height: 44px; display: flex; align-items: center; cursor: pointer; }

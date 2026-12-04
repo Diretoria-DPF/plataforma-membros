@@ -21,6 +21,9 @@ on:
       limite:
         description: Máximo de páginas nesta execução
         default: '50'
+      apenas_fila:
+        description: Só a fila do painel (o n8n dispara assim; sem coleta avulsa)
+        default: 'false'
   schedule:
     - cron: '43 7 * * 1'      # semanal: pedidos com "agenda": "semanal"
     - cron: '17 */3 * * *'    # a cada 3 h: fila do painel admin (X3); sai em segundos quando a fila está vazia
@@ -112,6 +115,8 @@ jobs:
         run: |
           if [ "${{ github.event.schedule }}" = "17 */3 * * *" ]; then
             echo "agendamento da fila do painel: sem pedidos de arquivo"
+          elif [ "${{ inputs.apenas_fila }}" = "true" ]; then
+            echo "disparo só da fila do painel (n8n)"
           elif [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
             python -c "import json,os,re; u=[x for x in re.split(r'[\s,]+', os.environ.get('URLS','')) if x]; json.dump({'colecao': os.environ['COLECAO'], **({'urls': u} if u else {}), 'limite': int(os.environ.get('LIMITE') or 50)}, open('pedido-avulso.json','w'))"
             python -m extrator coletar pedido-avulso.json

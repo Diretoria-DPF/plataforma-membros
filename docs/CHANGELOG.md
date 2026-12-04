@@ -12,6 +12,10 @@ Mudanças relevantes da plataforma, da mais recente para a mais antiga. As datas
 - **HSTS de 1 ano** no site e na API (era 30 dias), ainda sem `includeSubDomains` e `preload` (SEC-06, último degrau antes deles).
 - **Textos do catálogo sem esgotar a Guia:** o lote do Laboratório usa no máximo 60 mil tokens por modelo do Groq em cada execução (a cota é a mesma da Guia) e passa a usar o Google Gemini como provedor principal quando houver o segredo `GEMINI_API_KEYS`. `compactar.mjs --textos` junta textos novos sem precisar da coleta.
 
+### Adicionado (04/12/2026: extrator de dados, etapa X5)
+- **Agente navegador:** com "Seguir os links das páginas" (painel, n8n ou pedido), a IA escolhe os links mais úteis de cada página e o extrator segue até o limite, só no mesmo site e sempre respeitando o `robots.txt` e o ritmo de cada site.
+- **Fluxos do n8n** para a máquina da Diretoria (`tools/extrator/n8n/`): formulário de pedido de coleta que acompanha até o fim e agenda semanal. O n8n usa um token próprio que só pede coleta e consulta o status.
+
 ### Adicionado (04/12/2026: extrator de dados, etapa X4)
 - **A Guia passa a usar as coletas do extrator no módulo em uso**: dentro do Laboratório, da Farmacologia, da Toxicologia etc., ela busca também os trechos das coletas daquele módulo e cita a página de origem (link só para fontes de uma lista fixa: EBI/ChEBI, Europe PMC, gov.br, PubChem, DOI e PubMed).
   - Só entra conteúdo de licença aberta (CC0, CC BY, domínio público, documento público) e o resumo escrito pela IA só depois de aprovado pela Diretoria; o trecho leva as frases da própria fonte.

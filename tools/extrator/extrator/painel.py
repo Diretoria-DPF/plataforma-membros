@@ -85,6 +85,8 @@ def rodar(*, env=None, abrir=None, coletar=None, saida=print) -> dict:
         pedido = {"colecao": p["colecao"], "limite": p.get("limite") or 50}
         if p.get("urls"):
             pedido["urls"] = p["urls"]
+        if p.get("agente"):
+            pedido["agente"] = True
         try:
             r = coletar(pedido, rodizio=rodizio)
             status = "concluido" if r.get("ok", 0) > 0 or r.get("erros", 0) == 0 else "falhou"

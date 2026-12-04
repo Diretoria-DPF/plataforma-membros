@@ -38,6 +38,7 @@ CREATE TABLE IF NOT EXISTS extrator_pedidos (
   colecao       TEXT        NOT NULL,
   urls          JSONB       NOT NULL DEFAULT '[]'::jsonb,
   limite        INT         NOT NULL DEFAULT 50,
+  agente        BOOLEAN     NOT NULL DEFAULT FALSE,
   status        TEXT        NOT NULL DEFAULT 'na_fila',
   pedido_por    UUID        REFERENCES profiles(id) ON DELETE SET NULL,
   criado_em     TIMESTAMPTZ NOT NULL DEFAULT now(),

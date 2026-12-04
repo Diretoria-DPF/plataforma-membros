@@ -25,7 +25,8 @@ const CHAVE = 'gsk_' + 'a'.repeat(40) + 'WXYZ';
 
 let db;
 let sql;
-const env = Object.assign(makeEnv(), { EXTRATOR_CHAVES_SEGREDO: SEGREDO, EXTRATOR_TOKEN: TOKEN });
+const N8N = 'token-do-n8n-do-extrator-0123456789-abcdefgh';
+const env = Object.assign(makeEnv(), { EXTRATOR_CHAVES_SEGREDO: SEGREDO, EXTRATOR_TOKEN: TOKEN, EXTRATOR_N8N_TOKEN: N8N });
 const tokens = {};
 
 beforeAll(async () => {
@@ -73,7 +74,9 @@ describe('validação', () => {
     expect(() => validarChave({ provedor: 'groq', chave: 'curta' })).toThrow('formato');
     expect(() => validarChave({ provedor: 'groq', chave: CHAVE + ' x' })).toThrow('formato');
     expect(validarPedido({ colecao: 'normas', urls: 'https://www.gov.br/a, https://www.gov.br/a https://x.org/b', limite: '10' }))
-      .toEqual({ colecao: 'normas', urls: ['https://www.gov.br/a', 'https://x.org/b'], limite: 10 });
+      .toEqual({ colecao: 'normas', urls: ['https://www.gov.br/a', 'https://x.org/b'], limite: 10, agente: false });
+    expect(validarPedido({ colecao: 'normas', agente: true }).agente).toBe(true);
+    expect(validarPedido({ colecao: 'normas', agente: 'sim' }).agente).toBe(false);
     expect(() => validarPedido({ colecao: 'x' })).toThrow('Coleção');
     expect(() => validarPedido({ colecao: 'normas', urls: 'http://a.org' })).toThrow('https');
     expect(() => validarPedido({ colecao: 'normas', urls: 'https://u:p@a.org' })).toThrow('https');
@@ -144,7 +147,7 @@ describe('Actions (token próprio)', () => {
     expect((await actions('apiExtratorPendentes')).pendentes).toBe(1);
     expect((await actions('apiExtratorPendentes', undefined, 'errado')).success).toBe(false);
     const f = await actions('apiExtratorFila');
-    expect(f.pedidos).toEqual([{ id, colecao: 'normas', urls: [], limite: 50 }]);
+    expect(f.pedidos).toEqual([{ id, colecao: 'normas', urls: [], limite: 50, agente: false }]);
     expect(f.chaves).toEqual([{ id: a.id, provedor: 'groq', chave: CHAVE }]);
     expect((await actions('apiExtratorFila')).pedidos).toEqual([]); // já está rodando
     expect((await actions('apiExtratorResultado', { id, status: 'concluido', resultado: { ok: 3, erros: 1, mensagem: 'x'.repeat(900), lixo: 'y' } })).success).toBe(true);
@@ -208,5 +211,24 @@ describe('X4: trechos das coletas na base da Guia', () => {
     const { withCitations } = await import('../src/assistant/citations.js');
     const out = withCitations({ reply: 'É um analgésico [1].', source: 'ai' }, noModulo.chunks.filter((c) => c.source.startsWith('coleta/')));
     expect(out.sources).toEqual([{ source: 'coleta/substancias/chebi/0a/0a11aa22bb33cc44', section: 'Paracetamol (ChEBI)', url: 'https://www.ebi.ac.uk/chebi/CHEBI:46195' }]);
+  });
+});
+
+describe('X5: n8n (token próprio, só pedir e consultar)', () => {
+  test('o token do n8n pede e consulta; não abre a fila nem as chaves; o do Actions não serve no n8n', async () => {
+    await call('apiAdminExtratorAdicionarChave', 'admin', { provedor: 'groq', chave: CHAVE });
+    const p = await actions('apiExtratorN8nPedir', { colecao: 'normas', urls: ['https://www.gov.br/saude/x'], limite: 3 }, N8N);
+    expect(p).toMatchObject({ success: true, status: 'na_fila' });
+    expect((await actions('apiExtratorN8nPedir', { colecao: 'normas' }, TOKEN)).success).toBe(false);
+    expect((await actions('apiExtratorFila', undefined, N8N)).success).toBe(false);
+    const s1 = await actions('apiExtratorN8nStatus', { id: p.id }, N8N);
+    expect(s1).toMatchObject({ success: true, id: p.id, status: 'na_fila', terminou: false });
+    expect(JSON.stringify(s1)).not.toContain(CHAVE);
+    await actions('apiExtratorFila');
+    await actions('apiExtratorResultado', { id: p.id, status: 'concluido', resultado: { ok: 2 } });
+    expect(await actions('apiExtratorN8nStatus', { id: p.id }, N8N)).toMatchObject({ status: 'concluido', terminou: true, resultado: { ok: 2 } });
+    expect((await actions('apiExtratorN8nStatus', { id: 999999 }, N8N)).success).toBe(false);
+    const semN8n = Object.assign({}, env, { EXTRATOR_N8N_TOKEN: '' });
+    expect((await actions('apiExtratorN8nPedir', { colecao: 'normas' }, '', semN8n)).success).toBe(false);
   });
 });

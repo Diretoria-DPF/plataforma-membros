@@ -50,6 +50,27 @@ pedido muda numa branch. Resultado no artefato da execução e no cache (retomad
 - Segredos: `EXTRATOR_CHAVES_SEGREDO` e `EXTRATOR_TOKEN` no Worker (`wrangler secret put`), `EXTRATOR_TOKEN` também no
   GitHub. Use valores longos e aleatórios (`openssl rand -hex 32`); não cole em chat nem em arquivo.
 
+## Guia e Tutor (X4)
+- `python -m extrator promover` grava os pacotes por módulo (`coletas/pacotes/<módulo>.jsonl.gz`) e, com `EXTRATOR_TOKEN`,
+  manda os trechos para a base da Guia. Só item de licença aberta; resumo da IA só depois de aprovado.
+- O módulo de cada coleção vem de `modulos` em `colecoes/*.json` (ids da plataforma: `lab`, `farmaco`, `toxico`,
+  `clinica`, `bulario`…). Dentro de um módulo, a Guia busca também os trechos das coletas daquele módulo.
+
+## Agente navegador (X5)
+- No pedido, `"agente": true` (ou "Seguir os links" no painel e no n8n): depois de ler cada página, a IA escolhe os
+  links mais úteis para a coleção e o extrator segue até `"profundidade"` (padrão 2) e `"limite"` páginas.
+- Só links do mesmo domínio das páginas iniciais (ou dos `dominios` da coleção); a IA só escolhe entre os links
+  oferecidos; cada página passa pelo mesmo buscador (robots.txt, vazão por site, cache). Nada de login, busca ou
+  arquivo grande.
+
+## n8n (X5)
+- `tools/extrator/n8n/`: `docker-compose.yml` (n8n self-hosted, só em localhost) e dois fluxos para importar:
+  **Pedido de coleta** (formulário → fila da plataforma → opcionalmente dispara o extrator na hora → acompanha a cada
+  15 min → aviso no fim) e **Agenda semanal** (toda segunda, uma coleta por coleção).
+- `cp env.exemplo .env`, preencha e `docker compose up -d`; abra http://localhost:5678 e importe os `.json`.
+- O n8n usa o token próprio `EXTRATOR_N8N_TOKEN` (secret do Worker com o mesmo valor): só pede coleta e consulta o
+  status; nunca vê chave de IA. O aviso no fim é um nó vazio: ligue nele o e-mail ou o Telegram que preferir.
+
 ## Chaves e modelos
 - `provedores.json` lista os provedores (formato compatível com OpenAI). **Outro provedor** entra com uma entrada nova
   (`base`, `env`, `preferidos`); a chave vai na variável indicada em `env`, nunca no arquivo.

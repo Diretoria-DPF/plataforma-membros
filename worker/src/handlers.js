@@ -285,6 +285,8 @@ export const API_REGISTRY = {
   apiExtratorResultado: (sql, env, [token, input]) => run(sql, () => ExtratorService.resultado(sql, env, token, asInput(input))),
   apiExtratorEstado: (sql, env, [token, input]) => run(sql, () => ExtratorService.estado(sql, env, token, asInput(input))),
   apiExtratorIndexar: (sql, env, [token, input]) => run(sql, () => ExtratorService.indexar(sql, env, token, asInput(input))),
+  apiExtratorN8nPedir: (sql, env, [token, input]) => run(sql, () => ExtratorService.n8nPedir(sql, env, token, asInput(input))),
+  apiExtratorN8nStatus: (sql, env, [token, input]) => run(sql, () => ExtratorService.n8nStatus(sql, env, token, asInput(input))),
   apiAdminClientErrors: (sql, env, [sessionToken, input]) => runWithSession(sql, env, sessionToken, (identity) => ClientErrorService.adminList(sql, identity, asInput(input))),
   apiAdminUsageStats: (sql, env, [sessionToken]) => runWithSession(sql, env, sessionToken, (identity) => UsageStatsService.usageStats(sql, identity)),
   apiAdminListUsers: (sql, env, [sessionToken, input]) => runWithSession(sql, env, sessionToken, (identity) => AdminService.listUsers(sql, identity, input || {})),

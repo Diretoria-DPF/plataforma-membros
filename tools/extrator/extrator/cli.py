@@ -22,6 +22,7 @@ from pathlib import Path
 
 from . import chaves as ch
 from . import destinos as dst
+from .agente import Agenda, dominio
 from .armazenar import Base, id_estavel
 from .estruturar import estruturar
 from .extrair import de_resposta
@@ -54,8 +55,21 @@ def coletar(pedido: dict, *, buscador: Buscador | None = None, rodizio=None, sai
     resumo = {"ok": 0, "pulados": 0, "bloqueados": 0, "erros": 0}
     alvos = pedido.get("urls") or [u for f in col.get("fontes", []) for u in f.get("urls", [])]
     limite = int(pedido.get("limite") or len(alvos))
-    for url in alvos[:limite]:
-        fonte = pedido.get("fonte") or next((f["nome"] for f in col.get("fontes", []) if url in f.get("urls", [])), "web")
+    # Agente navegador (X5): a IA escolhe os próximos links de cada página, no mesmo domínio, até o limite de páginas.
+    agenda = Agenda(alvos, col, pedido.get("profundidade", 2), pedido.get("por_pagina", 5), limite) if pedido.get("agente") else None
+    fila = iter(alvos[:limite])
+    fonte_do_dominio = {dominio(u): f["nome"] for f in col.get("fontes", []) for u in f.get("urls", [])}
+    while True:
+        if agenda:
+            proxima = agenda.proxima()
+            if proxima is None:
+                break
+            url, prof = proxima
+        else:
+            url, prof = next(fila, None), 0
+            if url is None:
+                break
+        fonte = pedido.get("fonte") or next((f["nome"] for f in col.get("fontes", []) if url in f.get("urls", [])), None) or fonte_do_dominio.get(dominio(url), "web")
         licenca = next((f.get("licenca") for f in col.get("fontes", []) if f["nome"] == fonte), pedido.get("licenca", "uso interno"))
         try:
             r = buscador.buscar(url, render=bool(pedido.get("render")))
@@ -69,6 +83,10 @@ def coletar(pedido: dict, *, buscador: Buscador | None = None, rodizio=None, sai
                 resumo["erros"] += 1
                 saida(f"  conteúdo insuficiente ({len(cont.texto)} caracteres): {url}")
                 continue
+            if agenda:
+                novos = agenda.seguir(rodizio, col, cont, prof)
+                if novos:
+                    saida(f"  agente: +{len(novos)} link(s) a seguir a partir de {url}")
             hash_conteudo = hashlib.sha1(cont.texto.encode("utf-8")).hexdigest()[:16]
             if base.conteudo_igual(url, hash_conteudo):
                 resumo["pulados"] += 1  # mesma página, mesmo conteúdo: não gasta IA
