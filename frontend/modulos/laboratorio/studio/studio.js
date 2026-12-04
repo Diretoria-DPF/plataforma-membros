@@ -591,7 +591,7 @@ console.log(
           if (badge) badge.textContent = STATE.compostosIndexados.length + ' Espécies';
           renderizarListaCompostos(true);
           carregarPreferencias();
-          if (STATE.compostosIndexados.length > 0) {
+          if (STATE.compostosIndexados.length > 0 && !STATE.compostoSelecionado && !STATE.abrindoCatalogo) {
             const primeiroEl = document.querySelector('.compound-item');
             selecionarCompostoStudio(STATE.compostosIndexados[0], primeiroEl);
           }
@@ -733,7 +733,8 @@ console.log(
     if (badge) badge.textContent = STATE.compostosIndexados.length + ' Espécies';
     renderizarListaCompostos(true);
     carregarPreferencias();
-    if (STATE.compostosIndexados.length > 0) {
+    // O padrão (primeiro do acervo) só entra se nada foi aberto antes, por exemplo ?catalogo=<InChIKey>.
+    if (STATE.compostosIndexados.length > 0 && !STATE.compostoSelecionado && !STATE.abrindoCatalogo) {
       const primeiroEl = document.querySelector('.compound-item');
       selecionarCompostoStudio(STATE.compostosIndexados[0], primeiroEl);
     }
@@ -3408,8 +3409,15 @@ console.log(
     let id = null;
     try { id = new URLSearchParams(window.location.search).get('catalogo'); } catch (e) { return; }
     if (!id || !/^[A-Z]{14}-[A-Z]{10}-[A-Z]$/.test(id) || !window.LabCatalogo) return;
+    STATE.abrindoCatalogo = true; // segura a seleção automática do primeiro composto do acervo
     const it = await window.LabCatalogo.acharNoIndice(id).catch(function () { return null; });
-    if (!it) return;
+    STATE.abrindoCatalogo = false;
+    if (!it) {
+      if (!STATE.compostoSelecionado && STATE.compostosIndexados && STATE.compostosIndexados.length) {
+        selecionarCompostoStudio(STATE.compostosIndexados[0], document.querySelector('.compound-item'));
+      }
+      return;
+    }
     const comp = {
       id: 'cat_' + id, chaveOriginal: null, nome: window.LabCatalogo.nomeExibido(it), formula: it.formula || '', molarMass: '--',
       smiles: null, categoria: 'catalogo', pubchemQuery: it.nomeEn || it.nomePt, catalogoId: id, inchiKey: id
