@@ -26,6 +26,21 @@ Os dados ficam em `coletas/` (na raiz do repositório, fora do Git). Mude com `E
 pedido muda numa branch. Resultado no artefato da execução e no cache (retomada). Segredos: `GROQ_API_KEYS`,
 `OPENROUTER_API_KEYS`, `GEMINI_API_KEYS`, `CLOUDFLARE_AI_TOKEN` + `CLOUDFLARE_ACCOUNT_ID` (várias chaves por variável).
 
+## Cópia na nuvem: Cloudflare R2 e Google Drive (X2)
+- `python -m extrator sincronizar` envia só o que mudou (hash de cada lote; o gzip é determinístico) e grava o
+  `_manifesto.json` no destino. `restaurar` baixa o que falta localmente, conferindo o hash: o Actions começa vazio e a
+  coleta seguinte não chama a IA de novo para conteúdo que não mudou. `limpar --meses 12` apaga lotes antigos aqui e
+  nos destinos. Uma pasta local vazia **nunca** apaga nada na nuvem.
+- **R2:** no painel da Cloudflare, crie um balde (ex.: `laift-coletas`, privado) e um token da API do R2 com "leitura e
+  gravação de objetos" só nesse balde. Segredos: `R2_ACCESS_KEY_ID`, `R2_SECRET_ACCESS_KEY`, `R2_BUCKET` (a conta vem de
+  `CLOUDFLARE_ACCOUNT_ID`).
+- **Google Drive:** no Google Cloud, ative a API do Drive e crie um ID do cliente OAuth do tipo "App para computador".
+  Na sua máquina: `GOOGLE_DRIVE_CLIENT_ID=… GOOGLE_DRIVE_CLIENT_SECRET=… python -m extrator drive-autorizar` e aceite no
+  navegador. Segredos: `GOOGLE_DRIVE_CLIENT_ID`, `GOOGLE_DRIVE_CLIENT_SECRET`, `GOOGLE_DRIVE_REFRESH_TOKEN`. O escopo é
+  `drive.file` (o extrator só enxerga o que ele criou); as coletas ficam na pasta "LAIFT coletas".
+- No Actions, `extrator.yml` restaura antes da coleta e sincroniza depois (mesmo com falha); no primeiro agendamento do
+  mês, limpa lotes com mais de 12 meses.
+
 ## Chaves e modelos
 - `provedores.json` lista os provedores (formato compatível com OpenAI). **Outro provedor** entra com uma entrada nova
   (`base`, `env`, `preferidos`); a chave vai na variável indicada em `env`, nunca no arquivo.

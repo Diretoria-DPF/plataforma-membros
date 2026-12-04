@@ -47,13 +47,18 @@ def _ler_lote(arq: Path) -> list[dict]:
         return [json.loads(l) for l in f if l.strip()]
 
 
-def _gravar_lote(arq: Path, linhas: list[dict]) -> None:
+def gravar_gz(arq: Path, texto: str) -> None:
+    """gzip determinístico (sem data nem nome no cabeçalho): mesmo conteúdo, mesmos bytes. Assim a sincronia com o R2 e o
+    Drive compara pelo hash e não reenvia o que não mudou. Gravação atômica (arquivo temporário + rename)."""
     arq.parent.mkdir(parents=True, exist_ok=True)
     tmp = arq.with_suffix(".tmp")
-    with gzip.open(tmp, "wt", encoding="utf-8", compresslevel=9) as f:
-        for l in linhas:
-            f.write(_dump(l) + "\n")
+    with open(tmp, "wb") as bruto, gzip.GzipFile(filename="", mode="wb", fileobj=bruto, compresslevel=9, mtime=0) as f:
+        f.write(texto.encode("utf-8"))
     tmp.replace(arq)
+
+
+def _gravar_lote(arq: Path, linhas: list[dict]) -> None:
+    gravar_gz(arq, "".join(_dump(l) + "\n" for l in linhas))
 
 
 class Base:
@@ -109,11 +114,7 @@ class Base:
         return cont
 
     def _gravar_indice(self) -> None:
-        self.dir.mkdir(parents=True, exist_ok=True)
-        tmp = self.arq_indice.with_suffix(".tmp")
-        with gzip.open(tmp, "wt", encoding="utf-8", compresslevel=9) as f:
-            f.write(_dump({"v": 1, "colecao": self.colecao, "campos": ["id", "nome", "etiquetas", "fonte", "lote", "hash", "url", "hash_conteudo"], "itens": sorted(self.indice.values())}))
-        tmp.replace(self.arq_indice)
+        gravar_gz(self.arq_indice, _dump({"v": 1, "colecao": self.colecao, "campos": ["id", "nome", "etiquetas", "fonte", "lote", "hash", "url", "hash_conteudo"], "itens": sorted(self.indice.values())}))
 
     def itens(self):
         """Todos os itens da coleção (expandidos), lote a lote."""

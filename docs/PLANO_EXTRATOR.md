@@ -76,7 +76,7 @@ O dono pediu "fazer o que precisa sem ser bloqueado, adaptativo ao máximo". A f
 | # | Etapa | Entrega | Aceite |
 |---|---|---|---|
 | X1 ✅ | Núcleo | `tools/extrator/`: rodízio de chaves (provedores, listar modelos free, várias chaves), buscador adaptativo, Scrapling, estruturador por IA, JSONL compacto, CLI (`coletar`, `modelos`, `status`); roda local e no Actions (`extrator.yml`, sob demanda e agendado) | Coleta de teste em 3 fontes (API, gov.br, artigo) com nome, fonte e licença por item; testes no CI |
-| X2 | Armazenamento | Envio para R2 e Google Drive; índice por coleção; limpeza de lotes antigos | Coleta aparece no R2 e no Drive; retomada sem rebaixar |
+| X2 ✅ | Armazenamento | Envio para R2 e Google Drive; índice por coleção; limpeza de lotes antigos | Coleta aparece no R2 e no Drive; retomada sem rebaixar |
 | X3 | Painel admin | Chaves por provedor (cifradas), lista de modelos free, fila de pedidos, status e resultado | Adicionar/remover chave e pedir coleta pelo painel; e2e |
 | X4 | Guia e Tutor | Pacotes por módulo (trechos com fonte e etiqueta) e reindexação da Guia; o Tutor busca no módulo em uso | A Guia responde com fonte vinda de uma coleta |
 | X5 | n8n e agente | Fluxos n8n (Docker) para agenda, avisos e pedidos; agente navegador (planeja e segue links) | Pedido no n8n vira coleta completa |
@@ -87,6 +87,15 @@ O dono pediu "fazer o que precisa sem ser bloqueado, adaptativo ao máximo". A f
   proíbe `/sparql` e o do `www.wikidata.org` proíbe `Special:EntityData`; usar só fontes que ele permite); o PMC devolve página de
   verificação a robôs (usar a API da Europe PMC); JSON grande de API passa do limite por minuto do Groq (o conteúdo vai podado,
   ~10 mil caracteres).
+
+- **X2 construída em 04/12/2026** (branch `feat/pendencias-plataforma`): `extrator/destinos.py` com R2 (S3 com assinatura
+  SigV4 própria, conferida no exemplo oficial da AWS) e Google Drive (OAuth da conta do dono, escopo `drive.file`, pasta
+  "LAIFT coletas"); `sincronizar` (só o que mudou, por hash; gzip determinístico), `restaurar` (o Actions começa vazio e
+  retoma sem coletar de novo) e `limpar --meses 12`; `drive-autorizar` obtém o refresh token na máquina do dono.
+  `extrator.yml` restaura antes e sincroniza depois. 23 testes sem rede. **Aceite pendente do dono:** criar o balde R2 e o
+  token, o cliente OAuth do Drive e os segredos (`R2_ACCESS_KEY_ID`, `R2_SECRET_ACCESS_KEY`, `R2_BUCKET`,
+  `GOOGLE_DRIVE_CLIENT_ID`, `GOOGLE_DRIVE_CLIENT_SECRET`, `GOOGLE_DRIVE_REFRESH_TOKEN`; roteiro no README do extrator).
+  Sem eles, os destinos ficam desligados e o resto funciona como na X1.
 
 ## 6. Riscos e cuidados
 - **Termos de uso e LGPD:** coleta para uso interno; nada de dado pessoal; o que não tem licença aberta nunca vai para o site.

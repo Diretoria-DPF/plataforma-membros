@@ -12,6 +12,10 @@ Mudanças relevantes da plataforma, da mais recente para a mais antiga. As datas
 - **HSTS de 1 ano** no site e na API (era 30 dias), ainda sem `includeSubDomains` e `preload` (SEC-06, último degrau antes deles).
 - **Textos do catálogo sem esgotar a Guia:** o lote do Laboratório usa no máximo 60 mil tokens por modelo do Groq em cada execução (a cota é a mesma da Guia) e passa a usar o Google Gemini como provedor principal quando houver o segredo `GEMINI_API_KEYS`. `compactar.mjs --textos` junta textos novos sem precisar da coleta.
 
+### Adicionado (04/12/2026: extrator de dados, etapa X2)
+- **Cópia das coletas no Cloudflare R2 e no Google Drive** (`python -m extrator sincronizar | restaurar | limpar`): envia só o que mudou, restaura numa máquina vazia conferindo o hash e apaga lotes com mais de 12 meses. Uma pasta local vazia nunca apaga a nuvem. Roda no `extrator.yml` antes e depois da coleta; cada destino liga quando os segredos dele existem (roteiro em `tools/extrator/README.md`).
+- Lotes e índices gravados com gzip determinístico (mesmo conteúdo, mesmos bytes), para a sincronia não reenviar nada à toa.
+
 ### Adicionado (04/12/2026: extrator de dados, etapa X1)
 - **Extrator de dados e bot de pesquisa** (`tools/extrator/`, plano em `docs/PLANO_EXTRATOR.md`), que roda na máquina da Diretoria e no GitHub Actions (`extrator.yml`: sob demanda, semanal e por pedido).
   - **Rodízio de chaves de IA:** Groq, OpenRouter (modelos `:free`), Google Gemini, Cloudflare Workers AI e qualquer provedor compatível com OpenAI (`provedores.json`); várias chaves por provedor, em rodízio igual. Respeita 429 e o limite diário; `python -m extrator modelos` lista os modelos gratuitos.

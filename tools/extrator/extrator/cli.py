@@ -21,6 +21,7 @@ import sys
 from pathlib import Path
 
 from . import chaves as ch
+from . import destinos as dst
 from .armazenar import Base, id_estavel
 from .estruturar import estruturar
 from .extrair import de_resposta
@@ -110,7 +111,30 @@ def main(argv=None) -> int:
     c.add_argument("pedido")
     s = sub.add_parser("status")
     s.add_argument("colecao", nargs="?")
+    for nome, ajuda in (("sincronizar", "envia ao R2/Drive só o que mudou"), ("restaurar", "baixa do R2/Drive o que falta localmente")):
+        d = sub.add_parser(nome, help=ajuda)
+        d.add_argument("--destinos", default="", help="r2,drive (padrão: os configurados no ambiente)")
+    lp = sub.add_parser("limpar", help="apaga lotes antigos, local e nos destinos")
+    lp.add_argument("--meses", type=int, default=12)
+    lp.add_argument("--destinos", default="")
+    sub.add_parser("drive-autorizar", help="na máquina do dono: obtém o refresh token do Google Drive")
     a = ap.parse_args(argv)
+    if a.cmd in ("sincronizar", "restaurar", "limpar"):
+        dados, _ = pastas()
+        destinos = dst.destinos_do_ambiente(nomes=[x for x in a.destinos.split(",") if x])
+        if not destinos and a.cmd != "limpar":
+            print("nenhum destino configurado (R2_* ou GOOGLE_DRIVE_*): nada a fazer")
+            return 0
+        if a.cmd == "sincronizar":
+            dst.sincronizar(dados, destinos)
+        elif a.cmd == "restaurar":
+            dst.restaurar(dados, destinos)
+        else:
+            dst.limpar(dados, destinos, a.meses)
+        return 0
+    if a.cmd == "drive-autorizar":
+        from .drive_autorizar import autorizar
+        return autorizar()
     if a.cmd == "modelos":
         prov = ch.carregar_provedores()
         chaves = ch.chaves_do_ambiente(prov)
