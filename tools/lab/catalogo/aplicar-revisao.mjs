@@ -12,7 +12,7 @@
  * A aprovação só vale para o texto exato que foi revisado: se o texto mudar, o hash não bate e volta a 'em_revisao'.
  * Números em texto corrigido seguem a regra (só os dos fatos); linha que viola é recusada e listada.
  *
- * Uso: node tools/lab/catalogo/aplicar-revisao.mjs <planilha.csv>   (depois: compactar.mjs)
+ * Uso: node tools/lab/catalogo/aplicar-revisao.mjs <planilha.csv>   (depois: compactar.mjs --textos)
  */
 import fs from 'node:fs';
 import path from 'node:path';

@@ -1,7 +1,9 @@
 {
   "_leia": "Mudar este arquivo numa branch dispara .github/workflows/catalogo-lab.yml nela (coleta, textos por IA, pacotes) e o resultado volta comitado na mesma branch.",
-  "pedido": 2,
+  "pedido": 3,
   "sementes": false,
-  "etapas": ["coletar", "textos"],
-  "minutos_ia": 120
+  "etapas": [
+    "textos"
+  ],
+  "minutos_ia": 300
 }

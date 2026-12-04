@@ -170,3 +170,35 @@ test('PoolGroq: pausa por minuto (429 curto) espera e segue; limite diário esgo
     assert.ok(pool.vazio());
   } finally { globalThis.fetch = original; }
 });
+
+test('compactar --textos: troca só o texto nos pacotes publicados e marca o aprovado no índice', async () => {
+  const fs = await import('node:fs');
+  const os = await import('node:os');
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'cat-'));
+  const ficha = {
+    id: 'AAAAAAAAAAAAAA-BBBBBBBBBB-C', familia: 'excipiente', prioridade: 1, rename: false,
+    nome: { pt: '', en: 'test', sinonimos: [] }, estrutura: { formula: 'H2O', tem_3d: true }, texto: null, fontes: [],
+  };
+  fs.mkdirSync(path.join(dir, 'p'));
+  fs.writeFileSync(path.join(dir, 'p', '00.json'), JSON.stringify({ v: 1, pacote: 0, fichas: [ficha] }));
+  fs.writeFileSync(path.join(dir, 'indice.json'), JSON.stringify({ v: 1, itens: [cp.linhaIndice(ficha, 0, true)] }));
+  const t = { id: ficha.id, hash: tx.hashFatos(tx.fatosDaFicha(ficha)), modelo: 'm', gerado_em: '2026-12-04', nome_pt: 'teste', resumo: 'Resumo.' };
+  const textos = new Map([[ficha.id, t]]);
+  // Sem aprovação: texto entra como em revisão e o índice não ganha nome nem marca.
+  assert.deepEqual(cp.atualizarTextosNosPacotes({ dir, textos }), { fichas: 1, comTexto: 1 });
+  let p = JSON.parse(fs.readFileSync(path.join(dir, 'p', '00.json'), 'utf8')).fichas[0];
+  assert.equal(p.texto.status, 'em_revisao');
+  assert.deepEqual(Object.keys(p), Object.keys(ficha)); // mesma ordem de chaves
+  let ind = JSON.parse(fs.readFileSync(path.join(dir, 'indice.json'), 'utf8')).itens[0];
+  assert.equal(ind[1], '');
+  assert.equal(ind[7], '3q');
+  // Aprovado pela Diretoria (hash do texto em revisao.json): status aprovado, nome PT e marca x no índice.
+  fs.writeFileSync(path.join(dir, 'revisao.json'), JSON.stringify({ v: 1, aprovados: { [ficha.id]: cp.hashTexto(t) } }));
+  cp.atualizarTextosNosPacotes({ dir, textos });
+  p = JSON.parse(fs.readFileSync(path.join(dir, 'p', '00.json'), 'utf8')).fichas[0];
+  ind = JSON.parse(fs.readFileSync(path.join(dir, 'indice.json'), 'utf8')).itens[0];
+  assert.equal(p.texto.status, 'aprovado');
+  assert.equal(ind[1], 'teste');
+  assert.equal(ind[7], '3xq');
+  fs.rmSync(dir, { recursive: true, force: true });
+});

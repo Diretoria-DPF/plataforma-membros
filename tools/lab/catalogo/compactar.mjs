@@ -86,7 +86,44 @@ function limparDir(d) {
   for (const a of fs.readdirSync(d)) if (/^\d+\.json$/.test(a)) fs.rmSync(path.join(d, a));
 }
 
+/**
+ * Só os textos: refaz o campo `texto` de cada ficha nos pacotes já publicados (p/NN.json) e o nome PT e a marca de texto
+ * aprovado no índice. Não precisa do cache da coleta, então roda em qualquer branch (textos novos e revisão da Diretoria).
+ */
+export function atualizarTextosNosPacotes({ dir = DIR_CATALOGO, textos = lerTextos() } = {}) {
+  const arqRev = path.join(dir, 'revisao.json');
+  const revisao = fs.existsSync(arqRev) ? JSON.parse(fs.readFileSync(arqRev, 'utf8')).aprovados || {} : {};
+  const arqIndice = path.join(dir, 'indice.json');
+  const indice = JSON.parse(fs.readFileSync(arqIndice, 'utf8'));
+  const linhas = new Map(indice.itens.map((l, i) => [l[0], i]));
+  let comTexto = 0;
+  for (const a of fs.readdirSync(path.join(dir, 'p')).filter((x) => /^\d+\.json$/.test(x)).sort()) {
+    const arq = path.join(dir, 'p', a);
+    const pac = JSON.parse(fs.readFileSync(arq, 'utf8'));
+    pac.fichas = pac.fichas.map((f0) => {
+      const { texto: _antigo, ...f } = f0;
+      const texto = textoDaFicha(f, textos, revisao);
+      if (texto) comTexto++;
+      const i = linhas.get(f.id);
+      if (i !== undefined) {
+        const antes = indice.itens[i];
+        indice.itens[i] = linhaIndice({ ...f, texto }, antes[6], String(antes[7] || '').includes('q'));
+      }
+      return { ...f0, texto }; // mesma posição da chave: o diff mostra só o texto que mudou
+    });
+    fs.writeFileSync(arq, JSON.stringify(pac));
+  }
+  fs.writeFileSync(arqIndice, JSON.stringify(indice));
+  if (!fs.existsSync(arqRev)) fs.writeFileSync(arqRev, JSON.stringify({ v: VERSAO, aprovados: {} }) + '\n');
+  return { fichas: indice.itens.length, comTexto };
+}
+
 async function main() {
+  if (process.argv.includes('--textos')) {
+    const r = atualizarTextosNosPacotes();
+    console.log(`só textos: ${r.fichas} fichas; com texto: ${r.comTexto}`);
+    return;
+  }
   const arg = (n) => (process.argv.find((a) => a.startsWith(`--${n}=`)) || '').split('=').slice(1).join('=');
   const entrada = path.resolve(arg('entrada') || path.join(RAIZ, '.cache', 'catalogo', 'saida'));
   const porPacote = Number(arg('por-pacote')) || 85;

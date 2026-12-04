@@ -51,6 +51,7 @@ jobs:
       - name: Opções da execução
         id: op
         run: |
+          mkdir -p .cache/catalogo  # sem cache (branch nova): só os textos, a partir dos pacotes publicados
           if [ "${{ github.event_name }}" = "push" ]; then
             f=tools/lab/catalogo/execucao.json
             echo "sementes=$(node -p "Boolean(require('./$f').sementes)")" >> "$GITHUB_OUTPUT"
@@ -93,7 +94,7 @@ jobs:
 
       - name: Junta os textos e valida
         run: |
-          if [ -f .cache/catalogo/saida/fichas.jsonl ]; then node tools/lab/catalogo/compactar.mjs; fi
+          if [ -f .cache/catalogo/saida/fichas.jsonl ]; then node tools/lab/catalogo/compactar.mjs; else node tools/lab/catalogo/compactar.mjs --textos; fi
           node tools/lab/catalogo/validar.mjs
           node tools/lab/catalogo/planilha.mjs
 
