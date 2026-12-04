@@ -87,7 +87,8 @@
   function valoresDeFonte(lista) {
     if (!lista || !lista.length) return null;
     return h('ul', { class: 'cs-lista' }, lista.map(function (x) {
-      return h('li', null, x.texto, h('span', { class: 'cs-fonte', text: ' (' + nomeFonte(x.fonte) + ')' }));
+      // Conjuntos externos trazem a referência primária da medição: aparece junto da fonte.
+      return h('li', null, x.texto, h('span', { class: 'cs-fonte', text: ' (' + nomeFonte(x.fonte) + (x.ref ? '; referência: ' + x.ref : '') + ')' }));
     }));
   }
   function secao(titulo) {
@@ -195,7 +196,12 @@
 
     var fontes = secao('Fontes desta ficha', h('ul', { class: 'cs-lista' }, (f.fontes || []).map(function (k) {
       var fo = estado.fontes[k] || {};
-      return h('li', { text: (fo.nome || k) + (fo.licenca ? ' — ' + fo.licenca : '') });
+      // Cada fonte com o endereço oficial (abre fora da plataforma) e, nos conjuntos externos, a citação pedida pelos autores.
+      var url = /^https:\/\//.test(fo.url || '') ? fo.url : null;
+      return h('li', null,
+        url ? h('a', { class: 'cs-link-fonte', href: url, target: '_blank', rel: 'noopener noreferrer', text: fo.nome || k }) : (fo.nome || k),
+        fo.licenca ? ' — ' + fo.licenca : '',
+        fo.citacao ? h('span', { class: 'cs-fonte', text: ' Citação: ' + fo.citacao }) : null);
     })), h('p', { class: 'cs-fonte', text: 'Coletado em ' + String(f.coletado_em || '').split('-').reverse().join('/') + '.' }));
 
     var acoes = h('div', { class: 'cs-acoes' },

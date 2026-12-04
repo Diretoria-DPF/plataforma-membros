@@ -157,7 +157,8 @@ export function valorDe(ficha, chave) {
   }
   const lista = ficha.experimentais?.[ORIGEM[chave] || chave] || [];
   for (const e of lista) {
-    const v = LEITORES[chave](e);
+    // Valor já normalizado (conjuntos externos, externas.mjs) vale como está; temperaturas usam `c`, como as do PubChem.
+    const v = typeof e.c !== 'number' && typeof e.v === 'number' && Number.isFinite(e.v) ? e.v : LEITORES[chave](e);
     if (v != null) return { v, fonte: e.fonte };
   }
   return null;
