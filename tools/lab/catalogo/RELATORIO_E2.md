@@ -11,7 +11,7 @@ Gerado por `tools/lab/catalogo/mapear.mjs` em 2026-12-04. Não edite à mão.
 | Nome PT (DCB) | 3153 | 59,5 % |
 | Nome PT (Wikidata, vai para a revisão) | 832 | 15,7 % |
 | Propriedades calculadas (PubChem) | 5299 | 100,0 % |
-| Propriedades experimentais (fonte aberta) | 2175 | 41,0 % |
+| Propriedades experimentais (fonte aberta) | 2187 | 41,3 % |
 | Ponto de fusão | 1739 | 32,8 % |
 | Solubilidade | 1840 | 34,7 % |
 | GHS | 3217 | 60,7 % |
@@ -26,8 +26,8 @@ Gerado por `tools/lab/catalogo/mapear.mjs` em 2026-12-04. Não edite à mão.
 
 | Família | Fichas | Com 3D | Com GHS | Com experimentais |
 |---|---|---|---|---|
-| farmaco | 3152 | 2639 | 1850 | 982 |
-| excipiente | 647 | 402 | 356 | 356 |
+| farmaco | 3152 | 2639 | 1850 | 993 |
+| excipiente | 647 | 402 | 356 | 357 |
 | reagente | 800 | 672 | 367 | 159 |
 | toxicologia | 700 | 457 | 644 | 678 |
 
@@ -49,6 +49,6 @@ Gerado por `tools/lab/catalogo/mapear.mjs` em 2026-12-04. Não edite à mão.
 | rename | RENAME 2024 (Ministério da Saúde) | documento público |
 | wikidata | Wikidata | CC0 |
 
-Tamanho bruto: fichas 14,3 MB, 3D 5,1 MB, ChEMBL 0,6 MB (a compactação é a E4).
+Tamanho bruto: fichas 14,7 MB, 3D 5,1 MB, ChEMBL 0,6 MB (a compactação é a E4).
 
 Sem 3D no PubChem (sais, metais, polímeros e moléculas grandes): o Estúdio gera a geometria no navegador (RDKit/OpenChemLib).
