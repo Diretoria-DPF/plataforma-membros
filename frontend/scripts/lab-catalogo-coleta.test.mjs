@@ -20,6 +20,14 @@ const info = (n, s, Name) => ({ ReferenceNumber: n, ...(Name ? { Name } : {}), V
 test('licença: aceita domínio público e CC BY; recusa NC, BY-SA, "todos os direitos" e fonte sem licença', () => {
   assert.equal(pc.fonteAberta(ref(1, 'Hazardous Substances Data Bank (HSDB)')).chave, 'hsdb');
   assert.equal(pc.fonteAberta(ref(1, 'CAMEO Chemicals')).licenca, 'domínio público');
+  // 04/12/2026: NIOSH com "The" no nome, PAC (Depto. de Energia), NDC (FDA) e NCI entram; DrugBank, HMDB, ICSC, IUPAC (NC) e Haz-Map não.
+  assert.equal(pc.fonteAberta(ref(1, 'The National Institute for Occupational Safety and Health (NIOSH)', 'https://www.cdc.gov/Other/disclaimer.html')).chave, 'niosh');
+  assert.equal(pc.fonteAberta(ref(1, 'PAC Chemical Database, U.S. Department of Energy')).chave, 'doe-pac');
+  assert.equal(pc.fonteAberta(ref(1, 'National Drug Code (NDC) Directory')).chave, 'fda');
+  assert.equal(pc.fonteAberta(ref(1, 'NCI Investigational Drugs')).licenca, 'domínio público');
+  for (const nome of ['DrugBank', 'Human Metabolome Database (HMDB)', 'ILO-WHO International Chemical Safety Cards (ICSCs)', 'IUPAC Digitized pKa Dataset', 'Haz-Map, Information on Hazardous Chemicals and Occupational Diseases', 'SangsterLogP']) {
+    assert.equal(pc.fonteAberta(ref(1, nome)), null, nome);
+  }
   assert.equal(pc.fonteAberta(ref(1, 'Baker Lab', 'https://creativecommons.org/licenses/by/4.0/')).licenca, 'CC BY');
   assert.equal(pc.fonteAberta(ref(1, 'DrugBank', 'https://www.drugbank.ca/legal/terms_of_use')), null);
   assert.equal(pc.fonteAberta(ref(1, 'Algum', 'https://creativecommons.org/licenses/by-nc/4.0/')), null);

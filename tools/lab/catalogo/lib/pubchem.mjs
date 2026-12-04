@@ -18,7 +18,12 @@ export const FONTES_ABERTAS = [
   [/^CAMEO Chemicals/i, 'cameo', 'CAMEO Chemicals (NOAA)', 'domínio público'],
   [/^ChemIDplus/i, 'chemidplus', 'ChemIDplus (NLM)', 'domínio público'],
   [/^(EPA |U\.?S\.? Environmental Protection Agency|Environmental Protection Agency)/i, 'epa', 'EPA (EUA)', 'domínio público'],
-  [/^(NIOSH|Occupational Safety and Health Administration|National Institute for Occupational Safety)/i, 'niosh', 'NIOSH/OSHA (EUA)', 'domínio público'],
+  // "The National Institute…" (com "The") ficava de fora por engano até 04/12/2026.
+  [/^(The )?(NIOSH|Occupational Safety and Health Administration|National Institute for Occupational Safety)/i, 'niosh', 'NIOSH/OSHA (EUA)', 'domínio público'],
+  // Órgãos federais dos EUA: obra do governo federal, domínio público (17 U.S.C. §105), como EPA, FDA e NIOSH.
+  [/^PAC Chemical Database/i, 'doe-pac', 'PAC Chemical Database (Depto. de Energia, EUA)', 'domínio público'],
+  [/^National Drug Code \(NDC\) Directory/i, 'fda', 'FDA (EUA)', 'domínio público'],
+  [/^NCI Investigational Drugs/i, 'nci', 'NCI (NIH, EUA)', 'domínio público'],
   [/^LiverTox/i, 'livertox', 'LiverTox (NIH)', 'domínio público'],
   [/^(DailyMed|FDA Pharm Classes|Food and Drug Administration|FDA )/i, 'fda', 'FDA (EUA)', 'domínio público'],
   [/^(Medical Subject Headings|MeSH)/i, 'mesh', 'MeSH (NLM)', 'domínio público'],
