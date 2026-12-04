@@ -35,10 +35,28 @@ def numeros_fora(texto: str, fonte: str) -> list[str]:
     return sorted({n for n in _NUM.findall(texto or "") if str(float(n.replace(",", "."))) not in base})
 
 
+MAX_PARA_IA = 10000  # ~3 mil tokens: cabe no limite por minuto dos planos gratuitos (Groq: 8 mil tokens/min)
+
+
+def texto_para_ia(conteudo) -> str:
+    """Conteúdo enviado à IA: JSON de API compactado (sem listas longas) e tudo cortado em MAX_PARA_IA caracteres."""
+    if conteudo.dados is not None:
+        def podar(o, nivel=0):
+            if isinstance(o, dict):
+                return {k: podar(v, nivel + 1) for k, v in o.items() if v not in (None, "", [], {})}
+            if isinstance(o, list):
+                return [podar(v, nivel + 1) for v in o[:8]]
+            return o[:600] if isinstance(o, str) else o
+        txt = json.dumps(podar(conteudo.dados), ensure_ascii=False, separators=(",", ":"))
+    else:
+        txt = conteudo.texto
+    return txt[:MAX_PARA_IA]
+
+
 def montar_pedido(colecao: dict, conteudo) -> list[dict]:
     campos = "\n".join(f"- {c['nome']}: {c.get('descricao', '')}" for c in colecao.get("campos", []))
     corpo = (f"Coleção: {colecao['nome']} — {colecao.get('descricao', '')}\nCampos pedidos:\n{campos}\n\n"
-             f"URL: {conteudo.url}\nTítulo: {conteudo.titulo}\n\nConteúdo:\n{conteudo.texto[:24000]}")
+             f"URL: {conteudo.url}\nTítulo: {conteudo.titulo}\n\nConteúdo:\n{texto_para_ia(conteudo)}")
     if conteudo.campos:
         corpo += "\n\nValores já localizados por seletor:\n" + json.dumps(conteudo.campos, ensure_ascii=False)[:4000]
     return [{"role": "system", "content": SISTEMA}, {"role": "user", "content": corpo}]

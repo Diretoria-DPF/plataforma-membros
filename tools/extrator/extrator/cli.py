@@ -14,6 +14,7 @@ Pastas: EXTRATOR_DADOS (padrão: coletas/ na raiz do repositório, fora do site 
 from __future__ import annotations
 
 import argparse
+import hashlib
 import json
 import os
 import sys
@@ -67,9 +68,13 @@ def coletar(pedido: dict, *, buscador: Buscador | None = None, rodizio=None, sai
                 resumo["erros"] += 1
                 saida(f"  conteúdo insuficiente ({len(cont.texto)} caracteres): {url}")
                 continue
+            hash_conteudo = hashlib.sha1(cont.texto.encode("utf-8")).hexdigest()[:16]
+            if base.conteudo_igual(url, hash_conteudo):
+                resumo["pulados"] += 1  # mesma página, mesmo conteúdo: não gasta IA
+                continue
             item = estruturar(rodizio, col, cont)
             chave_nat = next((str(v.get("valor")) for k, v in item["campos"].items() if k == col.get("chave_natural")), None)
-            item.update({"id": id_estavel(url, chave_nat), "url": url, "licenca": licenca, "uso": "interno" if licenca == "uso interno" else "publicavel"})
+            item.update({"id": id_estavel(url, chave_nat), "url": url, "hash_conteudo": hash_conteudo, "licenca": licenca, "uso": "interno" if licenca == "uso interno" else "publicavel"})
             c = base.guardar([item], fonte)
             resumo["ok"] += c["novos"] + c["atualizados"]
             resumo["pulados"] += c["iguais"]

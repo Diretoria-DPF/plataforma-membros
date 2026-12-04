@@ -73,6 +73,10 @@ class Base:
     def tem(self, id_: str) -> bool:
         return id_ in self.indice
 
+    def conteudo_igual(self, url: str, hash_conteudo: str) -> bool:
+        """A URL já foi estruturada com este mesmo conteúdo (não precisa gastar IA de novo)."""
+        return any(len(r) > 7 and r[6] == url and r[7] == hash_conteudo for r in self.indice.values())
+
     def guardar(self, itens: list[dict], fonte: str, hoje: date | None = None) -> dict:
         """Grava itens novos ou mudados no lote do mês; devolve {novos, atualizados, iguais}."""
         hoje = hoje or date.today()
@@ -86,7 +90,7 @@ class Base:
         pos = {l["i"]: k for k, l in enumerate(linhas)}
         cont = {"novos": 0, "atualizados": 0, "iguais": 0}
         for it in itens:
-            c = compactar({**it, "fonte": fonte, "data": it.get("data") or hoje.isoformat()})
+            c = compactar({**{k: v for k, v in it.items() if k != "hash_conteudo"}, "fonte": fonte, "data": it.get("data") or hoje.isoformat()})
             antigo = self.indice.get(c["i"])
             if antigo and antigo[5] == _hash(c):
                 cont["iguais"] += 1
@@ -98,7 +102,7 @@ class Base:
                 linhas.append(c)
             cont["atualizados" if antigo else "novos"] += 1
             rel = str(atual.relative_to(self.dir))
-            self.indice[c["i"]] = [c["i"], c.get("n", ""), c.get("e", []), fonte, rel, _hash(c)]
+            self.indice[c["i"]] = [c["i"], c.get("n", ""), c.get("e", []), fonte, rel, _hash(c), c.get("u", ""), it.get("hash_conteudo", "")]
         if cont["novos"] or cont["atualizados"]:
             _gravar_lote(atual, linhas)
             self._gravar_indice()
@@ -108,7 +112,7 @@ class Base:
         self.dir.mkdir(parents=True, exist_ok=True)
         tmp = self.arq_indice.with_suffix(".tmp")
         with gzip.open(tmp, "wt", encoding="utf-8", compresslevel=9) as f:
-            f.write(_dump({"v": 1, "colecao": self.colecao, "campos": ["id", "nome", "etiquetas", "fonte", "lote", "hash"], "itens": sorted(self.indice.values())}))
+            f.write(_dump({"v": 1, "colecao": self.colecao, "campos": ["id", "nome", "etiquetas", "fonte", "lote", "hash", "url", "hash_conteudo"], "itens": sorted(self.indice.values())}))
         tmp.replace(self.arq_indice)
 
     def itens(self):

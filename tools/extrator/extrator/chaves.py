@@ -149,6 +149,8 @@ class Rodizio:
                     c.livre_em = self._agora() + max(ra, 5)
                 elif e.code in (401, 403):
                     c.esgotados.update(self.provedores[c.provedor].get("preferidos", []))
+                elif e.code == 413:  # pedido grande demais para o limite por minuto: espera, sem esgotar o modelo
+                    c.livre_em = self._agora() + max(ra, 20)
                 elif e.code in (400, 404):
                     c.esgotados.add(modelo)  # modelo retirado ou sem suporte a JSON
                 else:

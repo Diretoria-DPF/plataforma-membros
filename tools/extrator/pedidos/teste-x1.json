@@ -1,6 +1,6 @@
 {
   "_leia": "Pedido de aceite da X1: uma página do governo (gov.br), uma API aberta (ChEBI) e um artigo de acesso aberto (API da Europe PMC). Mudar um pedido numa branch roda .github/workflows/extrator.yml.",
-  "pedido": 2,
+  "pedido": 3,
   "colecao": "normas",
   "fonte": "gov-br",
   "urls": [

@@ -164,6 +164,15 @@ class TestExtrair(unittest.TestCase):
         self.assertEqual(c.tabelas[0][1], ["A", "5 mg"])
         self.assertEqual(c.campos["numero"], ["RDC nº 1"])
 
+    def test_json_de_api_vai_podado_para_a_ia(self):
+        from extrator.estruturar import MAX_PARA_IA, texto_para_ia
+
+        c = de_resposta("https://api.test/x", "application/json", json.dumps({"a": list(range(100)), "b": "x" * 5000, "c": None}).encode())
+        t = texto_para_ia(c)
+        self.assertLessEqual(len(t), MAX_PARA_IA)
+        self.assertEqual(json.loads(t)["a"], list(range(8)))
+        self.assertNotIn('"c"', t)
+
     def test_json_de_api(self):
         c = de_resposta("https://api.test/x", "application/json", b'{"a": 1}')
         self.assertEqual(c.tipo, "json")
@@ -213,8 +222,11 @@ class TestColetaPontaAPonta(unittest.TestCase):
     def test_pedido_completo_com_ia_e_site_simulados(self):
         from extrator import cli
 
+        chamadas_ia = [0]
+
         class RodizioFalso:
             def chat(self, msgs, **k):
+                chamadas_ia[0] += 1
                 return {"conteudo": json.dumps({"nome": "Relação Nacional de Medicamentos 2024", "etiquetas": ["rename"], "campos": {"titulo": {"valor": "RENAME 2024", "trecho": "RENAME 2024"}}, "resumo": "Lista oficial."}), "modelo": "m", "chave": "a…1"}
 
             def uso(self):
@@ -238,6 +250,7 @@ class TestColetaPontaAPonta(unittest.TestCase):
                 self.assertEqual(st[0]["itens"], 1)
                 r2 = cli.coletar({"colecao": "normas", "urls": ["https://gov.test/rename"], "fonte": "gov-br"}, buscador=bus, rodizio=RodizioFalso(), saida=lambda *a: None)
                 self.assertEqual(r2["pulados"], 1)
+                self.assertEqual(chamadas_ia[0], 1)  # conteúdo igual: a IA não foi chamada de novo
                 # Página de verificação (conteúdo curto) não vira item.
                 r3 = cli.coletar({"colecao": "normas", "urls": ["https://gov.test/verificacao"], "fonte": "gov-br"}, buscador=bus, rodizio=RodizioFalso(), saida=lambda *a: None)
                 self.assertEqual((r3["ok"], r3["erros"]), (0, 1))
