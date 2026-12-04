@@ -71,14 +71,22 @@ export function secoes(record, heading) {
  * Valores de um heading do PUG View, só de fontes abertas, com a fonte de cada um.
  * @returns {{texto:string, fonte:string}[]} (no máximo `max`, sem textos repetidos, cada um com até `corte` caracteres)
  */
-export function valoresAbertos(record, heading, { max = 3, corte = 300, fontes } = {}) {
+export function valoresAbertos(record, heading, { max = 3, corte = 300, fontes, recusadas } = {}) {
   const refs = new Map((record?.Reference || []).map((r) => [r.ReferenceNumber, r]));
   const out = [];
   const vistos = new Set();
   for (const s of secoes(record, heading)) {
     for (const info of s.Information || []) {
-      const f = fonteAberta(refs.get(info.ReferenceNumber));
-      if (!f) continue;
+      const ref = refs.get(info.ReferenceNumber);
+      const f = fonteAberta(ref);
+      if (!f) {
+        // Relatório das fontes recusadas (nome + licença declarada), para a Diretoria avaliar fontes novas.
+        if (recusadas && ref) {
+          const k = heading + '\t' + String(ref.SourceName || '?') + '\t' + String(ref.LicenseURL || ref.LicenseNote || '').slice(0, 120);
+          recusadas.set(k, (recusadas.get(k) || 0) + 1);
+        }
+        continue;
+      }
       let t = textoDe(info);
       if (!t || vistos.has(t.toLowerCase())) continue;
       vistos.add(t.toLowerCase());

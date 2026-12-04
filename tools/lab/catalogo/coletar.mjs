@@ -41,7 +41,14 @@ export const EXPERIMENTAIS = [
   ['Solubility', 'solubilidade', 3, 200], ['Density', 'densidade', 2, 120], ['Vapor Pressure', 'pressao_vapor', 2, 120],
   ['LogP', 'logp', 2, 80], ['Dissociation Constants', 'pka', 2, 120], ['Refractive Index', 'indice_refracao', 1, 80],
   ['Stability/Shelf Life', 'estabilidade', 1, 300],
+  // Ampliação (04/12/2026): mais propriedades físico-químicas do PubChem, mesmas regras de licença.
+  ['Viscosity', 'viscosidade', 2, 160], ['Surface Tension', 'tensao_superficial', 1, 160],
+  ['Heat of Vaporization', 'calor_vaporizacao', 1, 160], ['Heat of Combustion', 'calor_combustao', 1, 160],
+  ['Autoignition Temperature', 'autoignicao', 1, 120], ['Decomposition', 'decomposicao', 1, 240],
+  ['pH', 'ph', 1, 160], ["Henry's Law Constant", 'henry', 1, 160], ['Optical Rotation', 'rotacao_optica', 1, 160],
 ];
+/** Fontes recusadas pela licença, por seção: alimenta RELATORIO_FONTES_RECUSADAS.md. */
+const RECUSADAS = new Map();
 export const TOXICOLOGIA = [
   ['Non-Human Toxicity Values', 'dl50', 5, 200], ['Toxicity Summary', 'resumo', 1, 700],
   ['Antidote and Emergency Treatment', 'antidoto', 2, 700], ['Human Toxicity Values', 'humana', 2, 200],
@@ -51,7 +58,7 @@ export const FARMACOLOGIA = [['Mechanism of Action', 'mecanismo', 2, 600], ['FDA
 const extrair = (lista, record, fontes) => {
   const o = {};
   for (const [h, k, max, corte] of lista) {
-    const v = valoresAbertos(record, h, { max, corte, fontes });
+    const v = valoresAbertos(record, h, { max, corte, fontes, recusadas: RECUSADAS });
     if (v.length) o[k] = v;
   }
   return o;
@@ -199,6 +206,14 @@ async function main() {
     feitos++;
   }
   console.log(`fichas coletadas: ${feitos}`);
+  const linhasRec = [...RECUSADAS.entries()].sort((a, b) => b[1] - a[1]).slice(0, 80)
+    .map(([k, n]) => { const [h, nome, lic] = k.split('\t'); return `| ${h} | ${nome.replace(/\|/g, '/')} | ${(lic || '(sem licença declarada)').replace(/\|/g, '/')} | ${n} |`; });
+  fs.writeFileSync(path.join(AQUI, 'RELATORIO_FONTES_RECUSADAS.md'), [
+    '# Fontes recusadas pela licença (coleta do catálogo)', '',
+    'Valores do PubChem que ficaram de fora porque a fonte não está na lista aberta (`lib/pubchem.mjs`, FONTES_ABERTAS) nem',
+    'declara licença CC BY/CC0. Uma fonte só entra depois de a Diretoria conferir a licença dela.', '',
+    '| Seção | Fonte | Licença declarada | Valores |', '|---|---|---|---|', ...linhasRec, '',
+  ].join('\n'));
   console.log(`coleta gravada em ${dirColeta}`);
 }
 

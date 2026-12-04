@@ -21,7 +21,7 @@ import { fileURLToPath } from 'node:url';
 import { bloqueado, RE_INCHIKEY } from './resolver.mjs';
 import { DIR_CATALOGO, FAMILIA_COD, expandir3d, hashTexto } from './compactar.mjs';
 
-export const ORCAMENTO_GZIP = { indice: 350 * 1024, pacote: 150 * 1024, tres_d: 200 * 1024 };
+export const ORCAMENTO_GZIP = { indice: 350 * 1024, pacote: 150 * 1024, tres_d: 200 * 1024, fisicoquimica: 200 * 1024 };
 const FAMILIAS = new Set(Object.keys(FAMILIA_COD));
 const gz = (buf) => zlib.gzipSync(buf, { level: 9 }).length;
 
@@ -101,6 +101,21 @@ export function validarCatalogo(dir = DIR_CATALOGO) {
     }
   }
   if (fichas !== indice.total) erros.push(`pacotes com ${fichas} fichas; índice com ${indice.total}`);
+  // Banco físico-químico (fisicoquimica.mjs): mesmo conjunto de ids do índice, fonte cadastrada em cada valor, no teto.
+  if (fs.existsSync(path.join(dir, 'fisicoquimica.json'))) {
+    const fq = ler('fisicoquimica.json');
+    tam.fisicoquimica = gz(fs.readFileSync(path.join(dir, 'fisicoquimica.json')));
+    if (tam.fisicoquimica > ORCAMENTO_GZIP.fisicoquimica) erros.push(`físico-química com ${Math.round(tam.fisicoquimica / 1024)} KB gzip (teto ${ORCAMENTO_GZIP.fisicoquimica / 1024})`);
+    if (fq.itens.length !== indice.itens.length || fq.fontes.length !== fq.itens.length) erros.push('físico-química: número de linhas diferente do índice');
+    const noIndice = new Set(indice.itens.map((l) => l[0]));
+    fq.itens.forEach((l, i) => {
+      if (!noIndice.has(l[0])) erros.push(`físico-química: ${l[0]} fora do índice`);
+      l.slice(1).forEach((v, j) => {
+        const cod = fq.fontes[i][j];
+        if (v != null && (cod < 0 || !fontes[fq.listaFontes[cod]])) erros.push(`físico-química: ${l[0]}.${fq.colunas[j].chave} sem fonte cadastrada`);
+      });
+    });
+  }
   return { erros, fichas, com3d, tam };
 }
 

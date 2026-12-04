@@ -99,7 +99,9 @@
   var EXPERIMENTAIS = [['descricao', 'Descrição'], ['cor_forma', 'Cor e forma'], ['odor', 'Odor'], ['ponto_fusao', 'Ponto de fusão'],
     ['ponto_ebulicao', 'Ponto de ebulição'], ['ponto_fulgor', 'Ponto de fulgor'], ['solubilidade', 'Solubilidade'], ['densidade', 'Densidade'],
     ['pressao_vapor', 'Pressão de vapor'], ['logp', 'log P (experimental)'], ['pka', 'pKa'], ['indice_refracao', 'Índice de refração'],
-    ['estabilidade', 'Estabilidade']];
+    ['estabilidade', 'Estabilidade'], ['viscosidade', 'Viscosidade'], ['tensao_superficial', 'Tensão superficial'],
+    ['calor_vaporizacao', 'Calor de vaporização'], ['calor_combustao', 'Calor de combustão'], ['autoignicao', 'Temperatura de autoignição'],
+    ['decomposicao', 'Decomposição'], ['ph', 'pH'], ['henry', 'Constante da lei de Henry'], ['rotacao_optica', 'Rotação óptica']];
   var VIAS = { ORAL: 'Oral', TOPICAL: 'Tópica', INTRAVENOUS: 'Intravenosa', INTRAMUSCULAR: 'Intramuscular', SUBCUTANEOUS: 'Subcutânea',
     OPHTHALMIC: 'Oftálmica', NASAL: 'Nasal', RECTAL: 'Retal', VAGINAL: 'Vaginal', TRANSDERMAL: 'Transdérmica', BUCCAL: 'Bucal',
     SUBLINGUAL: 'Sublingual', 'RESPIRATORY (INHALATION)': 'Inalatória', INHALATION: 'Inalatória', DENTAL: 'Odontológica', CUTANEOUS: 'Cutânea',

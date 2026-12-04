@@ -96,6 +96,7 @@ jobs:
       - name: Junta os textos e valida
         run: |
           if [ -f .cache/catalogo/saida/fichas.jsonl ]; then node tools/lab/catalogo/compactar.mjs; else node tools/lab/catalogo/compactar.mjs --textos; fi
+          node tools/lab/catalogo/fisicoquimica.mjs
           node tools/lab/catalogo/validar.mjs
           node tools/lab/catalogo/planilha.mjs
 
