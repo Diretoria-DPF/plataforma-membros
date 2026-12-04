@@ -78,3 +78,15 @@ test('exclusões registradas: por fonte, InChIKey e referência; ficha de polím
   const mapa = X.indexar([{ fonte: { chave: 'aqsoldb' }, registros: [{ ...g2, propriedade: 'solubilidade_agua', valor: 11170, texto: '11.170 mg/L' }] }], ex);
   assert.equal(mapa.size, 0);
 });
+
+test('a guarda de licença recusa NC/ND e aceita texto que libera uso comercial e não comercial', () => {
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'ext-'));
+  const fonte = (licenca, chave) => ({ fonte: { chave, nome: chave, url: 'https://x', licenca }, registros: [] });
+  fs.writeFileSync(path.join(dir, 'a.json'), JSON.stringify(fonte('CC BY-NC-SA 4.0', 'a')));
+  fs.writeFileSync(path.join(dir, 'b.json'), JSON.stringify(fonte('CC BY-ND 4.0', 'b')));
+  fs.writeFileSync(path.join(dir, 'c.json'), JSON.stringify(fonte('free of all copyright restrictions, and fully and freely available for both non-commercial and commercial use', 'c')));
+  fs.writeFileSync(path.join(dir, 'd.json'), JSON.stringify(fonte('CC0 1.0', 'd')));
+  const { conjuntos, erros } = X.lerConjuntos(dir);
+  assert.deepEqual(conjuntos.map((c) => c.fonte.chave), ['c', 'd']);
+  assert.equal(erros.length, 2);
+});

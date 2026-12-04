@@ -226,7 +226,22 @@
    "tamanho": 10373,
    "sha256": "79140b6885eb00f481a527eaf3a00a1f67a82c8daac4e3c07387544eb9818878",
    "enviado": "2026-12-04T15:59:58.398Z"
+  },
+  "brutos/comptox/ExperimentalRecords.zip": {
+   "tamanho": 140543340,
+   "sha256": "02cf175c5cdad5f380f34fcf85ce2c709b3957a3e0ceab67e8d97d929e2e3174",
+   "enviado": "2026-12-04T16:08:57.507Z"
+  },
+  "brutos/figshare/api-artigo-1031637.json": {
+   "tamanho": 2969,
+   "sha256": "89eb7a57fc9e2fd1a7b0d44bb16acdbedf2b66b8486886e9fb7eac9bdf558fa6",
+   "enviado": "2026-12-04T16:08:58.432Z"
+  },
+  "brutos/figshare/api-artigo-93086.json": {
+   "tamanho": 3719,
+   "sha256": "f114c40aaa1cdc1afd5f5fb0b026b9a54134b913c46152ee89ad1fb1ea47f003",
+   "enviado": "2026-12-04T16:08:59.577Z"
   }
  },
- "atualizado": "2026-12-04T15:59:58.398Z"
+ "atualizado": "2026-12-04T16:08:59.577Z"
 }

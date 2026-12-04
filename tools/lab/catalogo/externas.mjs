@@ -36,7 +36,9 @@ export const PROPRIEDADES = {
   indice_refracao: { chave: 'indice_refracao', min: 1, max: 3.5 },
 };
 const POR_FONTE = 3; // no máximo 3 valores da mesma fonte por propriedade (medições repetidas incham o pacote)
-const LICENCA_FECHADA = /\b(NC|ND|non-?commercial|no ?deriv)/i;
+// Cláusulas que fecham a licença: NC/ND das Creative Commons e "somente uso não comercial". Frases que LIBERAM os dois usos
+// ("commercial and non-commercial use") não contam.
+const LICENCA_FECHADA = /\b(BY-NC|BY-ND|NC-SA|NC-ND|non-?commercial use only|no ?derivatives?|apenas uso não comercial)\b/i;
 
 /** Lê e confere os conjuntos; devolve { conjuntos, erros }. */
 export function lerConjuntos(dir = DIR_DADOS) {

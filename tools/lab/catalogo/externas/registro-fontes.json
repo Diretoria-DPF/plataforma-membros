@@ -80,24 +80,36 @@
    "chave": "comptox",
    "nome": "EPA CompTox Chemicals Dashboard (dados experimentais)",
    "pais": "EUA",
-   "status": "em_ingestao",
+   "status": "publicada",
    "licenca": "dados abertos, sem restrição de copyright, uso comercial e não comercial",
    "evidencia": "https://www.epa.gov/comptox-tools/downloadable-computational-toxicology-data (texto literal: \"free of all copyright restrictions, and fully and freely available for both non-commercial and commercial use\")",
    "url": "https://comptox.epa.gov/dashboard",
-   "acervo": "brutos/comptox/pagina-epa-dados-abertos.html"
+   "acervo": "brutos/comptox/ExperimentalRecords.zip",
+   "propriedades": [
+    "ponto_fusao",
+    "ponto_ebulicao",
+    "logp",
+    "pressao_vapor",
+    "densidade",
+    "solubilidade_agua",
+    "ponto_fulgor",
+    "pka"
+   ],
+   "observacao": "arquivo ExperimentalRecords (clowder da EPA, 2021-09-29); só fontes rastreáveis (OPERA/PHYSPROP, ICF, PubChem sem DrugBank/HMDB); LookChem, OChem, ChemicalBook, eChemPortal/ECHA, OFMPub, QSARDB e 3M ficam fora e só no acervo; grupos com medições discordantes descartados"
   },
   {
    "chave": "bradley",
    "nome": "Jean-Claude Bradley Open Melting Point Dataset",
    "pais": "EUA",
    "status": "aguardando_licenca",
-   "licenca": "a conferir na API do figshare (resumos dizem CC0)",
+   "licenca": "não declarada: a API do figshare devolve license = null (artigos 1031637 e 93086)",
    "evidencia": "https://api.figshare.com/v2/articles/1031637",
    "url": "https://doi.org/10.6084/m9.figshare.1031637",
    "propriedades": [
     "ponto_fusao"
    ],
-   "acervo": "brutos/bradley/1031637_v1.zip"
+   "acervo": "brutos/bradley/1031637_v1.zip",
+   "observacao": "não publicado; material integral no acervo; reabre se os autores ou o figshare declararem CC0"
   },
   {
    "chave": "insst",
@@ -215,6 +227,16 @@
    "status": "restrita",
    "licenca": "CC BY-NC (não comercial: fora pela regra do projeto)",
    "evidencia": "repositório do conjunto"
+  },
+  {
+   "chave": "lookchem-ochem-chemicalbook",
+   "nome": "LookChem, OChem, ChemicalBook, OFMPub, QSARDB e 3M (dentro do arquivo da EPA)",
+   "pais": "vários",
+   "status": "restrita",
+   "licenca": "não declarada para reuso ou de terceiros comerciais",
+   "evidencia": "campo de fonte do ExperimentalRecords da EPA",
+   "observacao": "linhas guardadas no acervo (arquivo integral); não publicadas",
+   "acervo": "brutos/comptox/ExperimentalRecords.zip"
   }
  ]
 }
