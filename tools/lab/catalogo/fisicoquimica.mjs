@@ -139,7 +139,9 @@ export function indiceRefracao(texto) {
   return v != null && v >= 1.2 && v <= 2.0 ? v : null;
 }
 
-const temperatura = (e) => (typeof e.c === 'number' && Number.isFinite(e.c) && e.c > -273.2 && e.c < 4000 ? e.c : null);
+// Temperatura da fonte (`c`, já em °C pela coleta), menos quando o texto é desigualdade ou aproximação (">500 °C" não é 500).
+const INEXATO = /[<>≥≤]|\b(greater|less|more) than\b|\babove\b|\bbelow\b|\bapprox|\babout\b|\bca\.|\bover\b|\bunder\b/i;
+const temperatura = (e) => (typeof e.c === 'number' && Number.isFinite(e.c) && e.c > -273.2 && e.c < 4000 && !INEXATO.test(e.texto || '') ? e.c : null);
 
 const LEITORES = {
   ponto_fusao: temperatura, ponto_ebulicao: temperatura, ponto_fulgor: temperatura,
@@ -162,6 +164,26 @@ export function valorDe(ficha, chave) {
     if (v != null) return { v, fonte: e.fonte };
   }
   return null;
+}
+
+/**
+ * Grava em cada valor experimental da ficha o número normalizado (`v`, na unidade da coluna) quando a regra consegue ler o
+ * texto da fonte; assim a ficha mostra no "Essencial" o mesmo número do banco. Valores externos já chegam com `v`.
+ * Devolve quantos valores ganharam `v`.
+ */
+export function anotarValores(ficha) {
+  let n = 0;
+  for (const c of COLUNAS) {
+    const ler = LEITORES[c.chave];
+    const lista = ler && ficha.experimentais?.[ORIGEM[c.chave] || c.chave];
+    if (!lista) continue;
+    for (const e of lista) {
+      if (typeof e.v === 'number' && typeof e.c !== 'number') continue; // externo
+      const v = ler(e);
+      if (v == null) delete e.v; else { e.v = v; n++; }
+    }
+  }
+  return n;
 }
 
 /**
@@ -193,9 +215,15 @@ export function cobertura(itens) {
 
 function main() {
   const fichas = [];
+  let anotados = 0;
   for (const a of fs.readdirSync(path.join(DIR, 'p')).filter((x) => /^\d+\.json$/.test(x)).sort()) {
-    fichas.push(...JSON.parse(fs.readFileSync(path.join(DIR, 'p', a), 'utf8')).fichas);
+    const arq = path.join(DIR, 'p', a);
+    const pac = JSON.parse(fs.readFileSync(arq, 'utf8'));
+    for (const f of pac.fichas) anotados += anotarValores(f);
+    fs.writeFileSync(arq, JSON.stringify(pac));
+    fichas.push(...pac.fichas);
   }
+  console.log(`valores com número normalizado na ficha: ${anotados}`);
   const { itens, fontes, listaFontes } = linhas(fichas);
   const gerado = fichas[0]?.coletado_em || new Date().toISOString().slice(0, 10);
   fs.writeFileSync(path.join(DIR, 'fisicoquimica.json'), JSON.stringify({ v: 1, gerado, colunas: COLUNAS, listaFontes, itens, fontes }));

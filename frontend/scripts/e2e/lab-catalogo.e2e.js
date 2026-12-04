@@ -21,6 +21,11 @@ const SAIDA = path.join(__dirname, '..', '..', '..', 'docs', 'lab-catalogo', 'ca
 async function cenario(viewport, theme, capturar) {
   const app = await startApp({ role: 'member', viewport, theme });
   const rotulo = `${viewport.width}px/${theme}`;
+  const csp = [];
+  await app.context.exposeBinding('__e2eCspCatalogo', (src, v) => { csp.push(v); });
+  await app.context.addInitScript(() => {
+    document.addEventListener('securitypolicyviolation', (e) => { try { window.__e2eCspCatalogo(e.effectiveDirective + ' ' + e.blockedURI); } catch (err) { /* sem binding */ } });
+  });
   try {
     const { baseUrl } = app;
     const pedidos = [];
@@ -61,6 +66,27 @@ async function cenario(viewport, theme, capturar) {
     }, href.split('catalogo=')[1]);
     check(selos === (aprovado ? 1 : 0), `${rotulo}: selo da Diretoria só com texto aprovado (selos ${selos}, aprovado ${aprovado})`);
 
+    // Catálogo ilustrado: cartões com o 2D desenhado; ficha com 2D e 3D no topo, só o essencial aberto.
+    await page.$eval('#csResultados', (el) => el.scrollIntoView()); // desenha ao entrar na tela
+    await page.waitForSelector('.cs-item-2d[data-desenhado]', { timeout: 10000 }).catch(() => {});
+    const desenhados = await page.$$eval('.cs-item-2d[data-desenhado]', (cs) => cs.filter((c) => {
+      if (c.classList.contains('cs-sem-desenho') || !c.width) return false;
+      const d = c.getContext('2d').getImageData(0, 0, c.width, c.height).data;
+      for (let i = 3; i < d.length; i += 4) if (d[i] > 0) return true;
+      return false;
+    }).length);
+    check(desenhados >= 1, `${rotulo}: cartões com a estrutura 2D desenhada (${desenhados})`);
+    await page.waitForSelector('#csFig3d:not([hidden]) canvas.cs-3d');
+    const antes = await page.$eval('canvas.cs-3d', (c) => c.toDataURL());
+    await page.focus('canvas.cs-3d');
+    await app.page.keyboard.press('ArrowRight');
+    const depois = await page.$eval('canvas.cs-3d', (c) => c.toDataURL());
+    check(antes !== depois, `${rotulo}: o modelo 3D gira com as setas do teclado`);
+    const fechados = await page.$$eval('#csFicha details.cs-mais', (ds) => ds.map((d) => d.open));
+    check(fechados.length === 2 && fechados.every((o) => !o), `${rotulo}: "Todos os dados" e "Créditos" começam fechados`);
+    check(/Essencial/.test(await page.textContent('#csFicha h3')), `${rotulo}: a primeira seção é a do essencial`);
+    await page.$$eval('#csFicha details.cs-mais', (ds) => ds.forEach((d) => { d.open = true; }));
+
     // Conjuntos externos abertos: valor com a fonte e a referência da medição; cada fonte com link oficial e citação.
     const fisico = await page.textContent('#csFicha');
     check(/SangsterLogP.{0,80}; referência: DOI/.test(fisico), `${rotulo}: logP externo com fonte e referência`);
@@ -69,9 +95,17 @@ async function cenario(viewport, theme, capturar) {
     check(links.every((l) => l.alt >= 44), `${rotulo}: links das fontes com 44 px`);
     check(/Citação: Cirino T/.test(fisico), `${rotulo}: citação pedida pelos autores do conjunto`);
     check(!/planejad|proposta|pendente/i.test(fisico), `${rotulo}: nenhum termo de bastidor na ficha`);
+    check(csp.length === 0, `${rotulo}: sem violação de CSP (${csp.join(' | ')})`);
     if (capturar) {
       fs.mkdirSync(SAIDA, { recursive: true });
-      await page.locator('#csFicha').screenshot({ path: path.join(SAIDA, `ficha-fontes-${viewport.width}-${theme === 'dark' ? 'escuro' : 'claro'}.png`) });
+      const tema = theme === 'dark' ? 'escuro' : 'claro';
+      await page.locator('#csFicha').screenshot({ path: path.join(SAIDA, `ficha-fontes-${viewport.width}-${tema}.png`) });
+      await page.$$eval('#csFicha details.cs-mais', (ds) => ds.forEach((d) => { d.open = false; }));
+      await page.locator('#csFicha').screenshot({ path: path.join(SAIDA, `ficha-ilustrada-${viewport.width}-${tema}.png`) });
+      await page.fill('#csTermo', 'ácido');
+      await page.waitForFunction(() => document.getElementById('csStatus').textContent.indexOf('ácido') !== -1);
+      await page.waitForTimeout(400);
+      await page.locator('.cs-busca').screenshot({ path: path.join(SAIDA, `cartoes-${viewport.width}-${tema}.png`) });
     }
 
     // Formulação: a seção aparece se e somente se a ficha tem papel e faixa.
@@ -107,10 +141,12 @@ async function cenario(viewport, theme, capturar) {
 
 module.exports = async function () {
   const capturar = process.env.CAPTURAS === '1';
-  await cenario({ width: 375, height: 740 }, 'dark', capturar);
-  await cenario({ width: 1280, height: 900 }, 'light', capturar);
+  // Nas capturas a janela é alta: o módulo roda num quadro da altura da tela e a moldura fixa cortaria a ficha.
+  const alt = (h) => (capturar ? 2600 : h);
+  await cenario({ width: 375, height: alt(740) }, 'dark', capturar);
+  await cenario({ width: 1280, height: alt(900) }, 'light', capturar);
   if (capturar) {
-    await cenario({ width: 375, height: 740 }, 'light', true);
-    await cenario({ width: 1280, height: 900 }, 'dark', true);
+    await cenario({ width: 375, height: alt(740) }, 'light', true);
+    await cenario({ width: 1280, height: alt(900) }, 'dark', true);
   }
 };

@@ -5,8 +5,9 @@
  */
 /**
  * substancias.js — tela do catálogo de substâncias do Laboratório (E6 de docs/PLANO_CATALOGO_LAB.md).
- * Busca no índice (no aparelho), abre a ficha do pacote sob demanda e mostra cada valor com a fonte.
- * Texto da IA só com o selo da Diretoria. Todo texto entra por textContent.
+ * Catálogo ilustrado: cartões com o desenho 2D (desenho2d.js, coordenadas do pipeline) e ícone da família; a ficha abre com a
+ * estrutura 2D, o modelo 3D (visor3d.js, pacote local) e só o essencial. Todos os valores com fonte e referência e os
+ * créditos ficam em seções próprias, abertas sob demanda. Texto da IA só com o selo da Diretoria. Texto por textContent.
  * ?id=<InChIKey> abre direto uma ficha; ?q=<termo> preenche a busca.
  */
 (function () {
@@ -20,7 +21,7 @@
   if (!C || !termo || !lista || !painel) return;
   window.LAB_CATALOGO_BASE = window.LAB_CATALOGO_BASE || '../catalogo/';
 
-  var estado = { itens: [], familia: '', atual: null, fontes: {} };
+  var estado = { itens: [], porId: {}, familia: '', atual: null, fontes: {}, visor: null };
 
   function h(tag, attrs) {
     var e = document.createElement(tag);
@@ -42,6 +43,43 @@
     return n.toLocaleString('pt-BR', { maximumFractionDigits: casas === undefined ? 2 : casas });
   }
   function nomeFonte(k) { return (estado.fontes[k] && estado.fontes[k].nome) || k; }
+
+  // ---------- ilustração ----------
+  var SVG = 'http://www.w3.org/2000/svg';
+  // Ícones próprios (traço simples) por família: fármaco = cápsula, excipiente = pote, reagente = frasco, toxicologia = alerta.
+  var ICONES = {
+    farmaco: ['M7 17 17 7a3.5 3.5 0 0 0-5-5L2 12a3.5 3.5 0 0 0 5 5Z', 'M6.5 7.5l5 5'],
+    excipiente: ['M5 7h14v12a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2Z', 'M4 4h16v3H4Z', 'M9 12h6'],
+    reagente: ['M9 3h6', 'M10 3v6L4.5 18.5A1.7 1.7 0 0 0 6 21h12a1.7 1.7 0 0 0 1.5-2.5L14 9V3', 'M7 15h10'],
+    toxicologia: ['M12 3 2 20h20Z', 'M12 10v4', 'M12 17h.01'],
+  };
+  function icone(familia) {
+    var svg = document.createElementNS(SVG, 'svg');
+    svg.setAttribute('viewBox', '0 0 24 24');
+    svg.setAttribute('class', 'cs-icone');
+    svg.setAttribute('aria-hidden', 'true');
+    (ICONES[familia] || ICONES.reagente).forEach(function (d) {
+      var p = document.createElementNS(SVG, 'path');
+      p.setAttribute('d', d);
+      svg.appendChild(p);
+    });
+    return svg;
+  }
+  // Os cartões desenham o 2D quando entram na tela (lista longa sem travar a busca).
+  var observador = 'IntersectionObserver' in window ? new IntersectionObserver(function (ents) {
+    ents.forEach(function (en) {
+      if (!en.isIntersecting) return;
+      observador.unobserve(en.target);
+      desenharCartao(en.target);
+    });
+  }, { rootMargin: '200px' }) : null;
+  function desenharCartao(canvas) {
+    var it = estado.porId[canvas.getAttribute('data-id')];
+    C.obterMol2d(it).then(function (m) {
+      if (!m || !window.LabDesenho2d.desenhar(canvas, m)) canvas.classList.add('cs-sem-desenho');
+      else canvas.setAttribute('data-desenhado', '1');
+    }).catch(function () { canvas.classList.add('cs-sem-desenho'); });
+  }
   function rotuloFonte(k) { return 'Fonte: ' + nomeFonte(k); }
 
   // ---------- resultados ----------
@@ -49,14 +87,18 @@
     var achados = C.buscar(estado.itens, termo.value, { familia: estado.familia || undefined, limite: 30 });
     limpar(lista);
     achados.forEach(function (it) {
+      var tela = h('canvas', { class: 'cs-item-2d', 'data-id': it.id, 'aria-hidden': 'true' });
       var btn = h('button', { type: 'button', class: 'cs-item', 'data-id': it.id },
-        h('span', { class: 'cs-item-nome', text: C.nomeExibido(it) }),
-        h('span', { class: 'cs-etiqueta', text: C.ROTULO_FAMILIA[it.familia] }),
-        it.rename ? h('span', { class: 'cs-etiqueta', text: 'RENAME' }) : null,
-        h('span', { class: 'cs-item-meta', text: [it.formula, it.nomePt && it.nomeEn ? it.nomeEn : ''].filter(Boolean).join(' · ') }));
+        h('span', { class: 'cs-item-figura' }, tela, h('span', { class: 'cs-item-formula', text: it.formula || '' })),
+        h('span', { class: 'cs-item-texto' },
+          h('span', { class: 'cs-item-nome', text: C.nomeExibido(it) }),
+          h('span', { class: 'cs-item-tags' }, h('span', { class: 'cs-etiqueta' }, icone(it.familia), C.ROTULO_FAMILIA[it.familia]),
+            it.rename ? h('span', { class: 'cs-etiqueta', text: 'RENAME' }) : null),
+          h('span', { class: 'cs-item-meta', text: [it.formula, it.nomePt && it.nomeEn ? it.nomeEn : ''].filter(Boolean).join(' · ') })));
       if (estado.atual === it.id) btn.setAttribute('aria-current', 'true');
       btn.addEventListener('click', function () { abrir(it.id, true); });
       lista.appendChild(h('li', null, btn));
+      if (observador) observador.observe(tela); else desenharCartao(tela);
     });
     var q = termo.value.trim();
     status.textContent = q
@@ -80,8 +122,29 @@
     return h('tr', null, h('th', { scope: 'row', text: rotulo }),
       h('td', null, String(valor), fonte ? h('span', { class: 'cs-fonte', text: ' (' + nomeFonte(fonte) + ')' }) : null));
   }
+  function linhaSimples(rotulo, valor) {
+    if (valor == null || valor === '') return null;
+    return h('tr', null, h('th', { scope: 'row', text: rotulo }), h('td', { text: String(valor) }));
+  }
+  var ESSENCIAIS = [['ponto_fusao', 'Ponto de fusão', '°C'], ['ponto_ebulicao', 'Ponto de ebulição', '°C'], ['solubilidade', 'Solubilidade em água', 'mg/L'],
+    ['logp', 'log P', ''], ['pka', 'pKa', ''], ['densidade', 'Densidade', 'g/cm³']];
+  /**
+   * Primeiro valor numérico normalizado (`v`, gravado pelo pipeline com as mesmas regras do banco físico-químico) na
+   * unidade da coluna. Sem número confiável (desigualdade, texto qualitativo), a linha não aparece no Essencial; o texto
+   * da fonte continua em "Todos os dados".
+   */
+  function primeiroValor(lista, unidade) {
+    for (var i = 0; lista && i < lista.length; i++) {
+      var v = lista[i].v;
+      if (typeof v === 'number' && isFinite(v)) {
+        var casas = Math.abs(v) >= 1000 ? 0 : Math.abs(v) >= 1 ? 2 : 4;
+        return num(v, casas) + (unidade ? ' ' + unidade : '');
+      }
+    }
+    return null;
+  }
   function tabela(linhas) {
-    var l = linhas.filter(Boolean);
+    var l = [].concat.apply([], linhas).filter(Boolean);
     return l.length ? h('table', { class: 'cs-tabela' }, h('tbody', null, l)) : null;
   }
   function valoresDeFonte(lista) {
@@ -205,10 +268,46 @@
     })), h('p', { class: 'cs-fonte', text: 'Coletado em ' + String(f.coletado_em || '').split('-').reverse().join('/') + '.' }));
 
     var acoes = h('div', { class: 'cs-acoes' },
-      h('a', { class: 'cs-btn cs-principal', id: 'csVer3d', href: '../studio/index.html?catalogo=' + encodeURIComponent(f.id), text: 'Ver em 3D no Estúdio' }));
+      h('a', { class: 'cs-btn cs-principal', id: 'csVer3d', href: '../studio/index.html?catalogo=' + encodeURIComponent(f.id), text: 'Abrir no Estúdio 3D' }));
 
+    // Topo ilustrado: estrutura 2D e modelo 3D lado a lado (empilhados no celular).
+    var tela2d = h('canvas', { class: 'cs-2d', role: 'img', 'aria-label': 'Estrutura 2D de ' + nome });
+    var tela3d = h('canvas', { class: 'cs-3d', tabindex: '0', role: 'img', 'aria-label': 'Modelo 3D de ' + nome + '. Arraste ou use as setas para girar.' });
+    var botaoGiro = h('button', { type: 'button', class: 'cs-btn', id: 'csGirar', 'aria-pressed': 'false', text: 'Girar sozinho' });
+    var fig3d = h('figure', { class: 'cs-fig', id: 'csFig3d', hidden: '' }, tela3d,
+      h('figcaption', null, 'Modelo 3D: arraste para girar. ', botaoGiro));
+    var visual = h('section', { class: 'cs-visual', 'aria-label': 'Estrutura' },
+      h('figure', { class: 'cs-fig' }, tela2d, h('figcaption', { text: 'Estrutura 2D · ' + (f.estrutura.formula || '') })), fig3d);
+
+    // Essencial: o que se estuda primeiro. Um valor por propriedade, sem a lista de fontes (essa fica em "Todos os dados").
+    var essencial = secao('Essencial', tabela([
+      linhaSimples('Fórmula molecular', f.estrutura.formula),
+      calc.massa_molar ? linhaSimples('Massa molar', num(calc.massa_molar.v) + ' g/mol') : null,
+      ESSENCIAIS.map(function (p) { return linhaSimples(p[1], primeiroValor(exp[p[0]], p[2])); }),
+      ghs && ghs.palavra ? linhaSimples('Advertência (GHS)', ghs.palavra) : null,
+      ghs && ghs.pictogramas.length ? linhaSimples('Perigos (GHS)', ghs.pictogramas.map(function (p) { return C.PICTOGRAMAS[p] || p; }).join('; ')) : null]));
+
+    var todos = h('details', { class: 'cs-mais', id: 'csTodos' }, h('summary', { text: 'Todos os dados, com fonte e referência' }),
+      ident, fisico, seguranca, farmaco);
+    var creditos = h('details', { class: 'cs-mais', id: 'csCreditos' }, h('summary', { text: 'Créditos e fontes desta ficha' }),
+      fontes,
+      h('section', null, h('h3', { text: 'Ilustrações' }), h('ul', { class: 'cs-lista' },
+        h('li', { text: 'Estrutura 2D: coordenadas calculadas com o OpenChemLib (licença BSD-3) a partir do SMILES do PubChem (domínio público) e desenhadas pelo Laboratório.' }),
+        h('li', { text: 'Modelo 3D: confôrmero do PubChem (domínio público), desenhado pelo visor do Laboratório.' }))));
+
+    if (estado.visor) { estado.visor.destruir(); estado.visor = null; }
     limpar(painel);
-    [cabeca, blocoTexto, acoes, ident, fisico, seguranca, farmaco, formulacao, usos, fontes].forEach(function (b) { if (b) painel.appendChild(b); });
+    [cabeca, visual, blocoTexto, essencial, acoes, formulacao, usos, todos, creditos].forEach(function (b) { if (b) painel.appendChild(b); });
+    C.obterMol2d(estado.porId[f.id]).then(function (m) {
+      if (!m || !window.LabDesenho2d.desenhar(tela2d, m, { grande: true })) tela2d.classList.add('cs-sem-desenho');
+    }).catch(function () { tela2d.classList.add('cs-sem-desenho'); });
+    C.obterMol3d(f.id).then(function (mol) {
+      if (!mol || estado.atual !== f.id) return;
+      fig3d.hidden = false;
+      estado.visor = window.LabVisor3d.criar(tela3d, mol, { aoMudar: function (ligado) { botaoGiro.setAttribute('aria-pressed', String(ligado)); } });
+      botaoGiro.addEventListener('click', function () { botaoGiro.setAttribute('aria-pressed', String(estado.visor.alternarGiro())); });
+      if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) botaoGiro.hidden = true;
+    }).catch(function () { /* sem 3D local: fica o link do Estúdio */ });
     painel.setAttribute('aria-labelledby', 'csFichaTitulo');
     painel.hidden = false;
   }
@@ -230,6 +329,7 @@
 
   Promise.all([C.carregarIndice(), C.carregarFontes()]).then(function (r) {
     estado.itens = r[0].itens.map(C.item);
+    estado.itens.forEach(function (it) { estado.porId[it.id] = it; });
     estado.fontes = r[1];
     var p = new URLSearchParams(location.search);
     if (p.get('q')) termo.value = p.get('q');

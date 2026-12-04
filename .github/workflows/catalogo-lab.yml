@@ -101,6 +101,7 @@ jobs:
         run: |
           if [ -f .cache/catalogo/saida/fichas.jsonl ]; then node tools/lab/catalogo/compactar.mjs; else node tools/lab/catalogo/compactar.mjs --textos; fi
           node tools/lab/catalogo/externas.mjs
+          node tools/lab/catalogo/estruturas.mjs
           node tools/lab/catalogo/fisicoquimica.mjs
           node tools/lab/catalogo/validar.mjs
           node tools/lab/catalogo/planilha.mjs

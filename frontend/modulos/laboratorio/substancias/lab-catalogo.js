@@ -166,6 +166,18 @@
       });
     });
   }
+  /** Coordenadas 2D (pacote 2d/NN.json, calculadas no pipeline) de um item do índice, ou null. */
+  function obterMol2d(it) {
+    if (!it) return Promise.resolve(null);
+    return obterJson('2d/' + nn(it.pacote) + '.json').then(function (p) { return p.mol[it.id] || null; });
+  }
+  /** Molécula 3D expandida ({e, x, b}) do pacote local, ou null; é o que o visor da ficha desenha. */
+  function obterMol3d(id) {
+    return acharNoIndice(id).then(function (it) {
+      if (!it || !it.tem3d) return null;
+      return obterJson('3d/' + nn(it.pacote) + '.json').then(function (p) { return p.mol[id] ? expandir3d(p.mol[id]) : null; });
+    });
+  }
   /** SDF 3D do PubChem guardado no catálogo, ou null (sem 3D: o Estúdio gera no aparelho). */
   function obterSdf3d(id, nome) {
     return acharNoIndice(id).then(function (it) {
@@ -182,6 +194,6 @@
     normalizar: normalizar, item: item, nomeExibido: nomeExibido, buscar: buscar, expandir3d: expandir3d, paraSdf: paraSdf,
     textoVisivel: textoVisivel, ingredienteFormulacao: ingredienteFormulacao, faixasPorVia: faixasPorVia,
     carregarIndice: carregarIndice, carregarFontes: carregarFontes, obterFicha: obterFicha, obterChembl: obterChembl,
-    obterSdf3d: obterSdf3d, acharNoIndice: acharNoIndice,
+    obterSdf3d: obterSdf3d, acharNoIndice: acharNoIndice, obterMol2d: obterMol2d, obterMol3d: obterMol3d,
   };
 });

@@ -79,3 +79,19 @@ test('linhas: o primeiro valor legível na ordem das fontes, com a fonte; calcul
   assert.equal(itens[0][col('pka') + 1], null);
   assert.equal(fontes[0][col('pka')], -1);
 });
+
+test('temperatura com desigualdade ou aproximação não vira valor exato; anotação grava o número normalizado', () => {
+  const f = { experimentais: {
+    ponto_ebulicao: [{ texto: '>500 °C', fonte: 'icsc', c: 500 }, { texto: 'approx 480 °C', fonte: 'hsdb', c: 480 }],
+    ponto_fusao: [{ texto: '168 °C', fonte: 'hsdb', c: 168 }],
+    solubilidade: [{ texto: 'In water, 14,000 mg/L at 25 °C', fonte: 'hsdb' }, { texto: 'Soluble in ethanol', fonte: 'hsdb' }],
+  } };
+  assert.equal(F.valorDe(f, 'ponto_ebulicao'), null);
+  F.anotarValores(f);
+  assert.equal(f.experimentais.ponto_ebulicao[0].v, undefined);
+  assert.equal(f.experimentais.ponto_fusao[0].v, 168);
+  assert.equal(f.experimentais.solubilidade[0].v, 14000);
+  assert.equal(f.experimentais.solubilidade[1].v, undefined);
+  F.anotarValores(f); // de novo: mesmo resultado
+  assert.equal(f.experimentais.solubilidade[0].v, 14000);
+});
