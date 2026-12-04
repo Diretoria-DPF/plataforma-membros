@@ -20,6 +20,7 @@ Mudanças relevantes da plataforma, da mais recente para a mais antiga. As datas
 - **A Guia passa a usar as coletas do extrator no módulo em uso**: dentro do Laboratório, da Farmacologia, da Toxicologia etc., ela busca também os trechos das coletas daquele módulo e cita a página de origem (link só para fontes de uma lista fixa: EBI/ChEBI, Europe PMC, gov.br, PubChem, DOI e PubMed).
   - Só entra conteúdo de licença aberta (CC0, CC BY, domínio público, documento público) e o resumo escrito pela IA só depois de aprovado pela Diretoria; o trecho leva as frases da própria fonte.
   - Pacotes por módulo em `coletas/pacotes/`; a reindexação da base da Guia não apaga os trechos das coletas. Nova migração `sql/062_kb_coletas.sql`.
+  - O Tutor também usa os trechos do módulo de estudo em uso como fontes citáveis, ao lado dos artigos da Biblioteca.
 
 ### Adicionado (04/12/2026: extrator de dados, etapa X3)
 - **Painel do extrator** no painel admin de IA: a Diretoria cadastra chaves de IA por provedor (Groq, OpenRouter, Gemini, Workers AI), liga, desliga e remove; vê os modelos gratuitos e o uso de cada chave; pede coletas (coleção, endereços e limite de páginas) e acompanha o status.

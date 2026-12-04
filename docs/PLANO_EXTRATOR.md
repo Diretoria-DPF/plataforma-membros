@@ -114,8 +114,9 @@ O dono pediu "fazer o que precisa sem ser bloqueado, adaptativo ao máximo". A f
   usa o módulo em uso (`context.module`, que o app já mandava): documentação sempre, coleta só no módulo dela; a
   reindexação da plataforma não toca nos trechos das coletas. A citação leva à página de origem, só para hosts de
   uma lista fixa (EBI, Europe PMC, gov.br, PubChem, DOI, PubMed). Módulos das coleções alinhados aos ids da
-  plataforma (`lab`, `farmaco`, `toxico`, `clinica`, `bulario`). **O Tutor** (agentes, ADR 0007) ainda não usa a busca
-  da base: ligar a recuperação nele fica para depois do X5. Testes: Worker (busca por módulo, baldes, escopo da
+  plataforma (`lab`, `farmaco`, `toxico`, `clinica`, `bulario`). **O Tutor** (agentes, ADR 0007) também usa: no módulo
+  de estudo em uso, até 2 trechos das coletas entram como fontes citáveis (o texto vai ao prompt como dado; a resposta
+  leva título e endereço). Testes: Worker (busca por módulo, baldes, escopo da
   reindexação, citação), 30 do extrator, e2e `guia-coletas`.
 - **X5 construída em 04/12/2026** (branch `feat/pendencias-plataforma`): **agente navegador** (`extrator/agente.py`: a IA
   escolhe os próximos links de cada página, só no mesmo domínio e só entre os oferecidos, até a profundidade e o

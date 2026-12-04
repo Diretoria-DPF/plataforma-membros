@@ -33,7 +33,7 @@ function dataBlock(label, value) {
 
 function sourcesBlock(sources) {
   if (!sources.length) return NO_SOURCES;
-  const list = sources.map((s, i) => ({ ref: i + 1, titulo: s.title, autores: s.authors, periodico: s.journal, ano: s.year }));
+  const list = sources.map((s, i) => Object.assign({ ref: i + 1, titulo: s.title, autores: s.authors, periodico: s.journal, ano: s.year }, s.trecho ? { trecho: s.trecho } : {}));
   return dataBlock('FONTES PERMITIDAS (cite só pelo número entre colchetes, como [1])', list);
 }
 

@@ -622,7 +622,9 @@ export const AGENTS = {
   TRACE_RETENTION_DAYS: 90,   // agent_traces (sql/035; limpeza em maintenance.js)
   MODULE_MAX: 40,             // módulo e tema do contexto: texto curto saneado
   TOPIC_MAX: 120,
-  SOURCES_MAX: 3,             // artigos publicados da Biblioteca, lista permitida de citações
+  SOURCES_MAX: 3,
+  COLETA_MAX: 2,              // X4: trechos das coletas do módulo em uso, além dos artigos da Biblioteca
+  TRECHO_MAX: 800,            // caracteres do trecho da coleta que vão ao prompt (como dado, não instrução)             // artigos publicados da Biblioteca, lista permitida de citações
   MEMORY_CONTEXT: false,      // reservado (a memória é controlada por MEMORY e por memory_enabled; ver memory/service.js)
 };
 

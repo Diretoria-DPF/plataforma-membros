@@ -30,6 +30,7 @@ import { cleanText, sanitizeHistory } from '../ai/validators.js';
 import { isEnabled } from './featureFlagService.js';
 import { asObject, consumeQuota, refundQuota, quotaEntries, quotaLimit } from './aiService.js';
 import { searchForLia } from './libraryService.js';
+import * as Rag from './ragService.js';
 import * as ModerationService from './moderationService.js';
 import { cleanLibraryQuery, studyQuery, toReferences, referenceView } from '../assistant/libraryRefs.js';
 import { LIBRARY_FLAGS } from '../library/limits.js';
@@ -207,6 +208,27 @@ async function librarySources(ctx, turn) {
   }
 }
 
+// X4: módulo de estudo do Tutor → id do módulo dos trechos das coletas na base (os mesmos da Guia).
+const MODULO_DAS_COLETAS = { farmacologia: 'farmaco', toxicologia: 'toxico', laboratorio: 'lab', clinica: 'clinica', anatomia: 'anatomia', laminas: 'laminas' };
+
+/**
+ * Trechos das coletas do extrator do módulo em uso (licença aberta; texto da IA só aprovado, filtrado na promoção).
+ * Só com módulo de estudo e com Biblioteca ligada no agente; nunca lança (sem trechos, o Tutor segue com a Biblioteca).
+ */
+async function coletaSources(ctx, turn) {
+  const { sql, env, agent } = ctx;
+  const modulo = MODULO_DAS_COLETAS[turn.context.module] || '';
+  if (!modulo || !agent.context.library) return [];
+  try {
+    const found = await Rag.retrieve(sql, env, studyQuery(turn.message), { modulo, limit: 6 });
+    return found.chunks.filter((c) => String(c.source).startsWith(Rag.PREFIXO_COLETA)).slice(0, C.AGENTS.COLETA_MAX)
+      .map((c) => ({ id: c.source, title: c.section, authors: '', journal: 'Coleta do extrator', year: '', url: c.url || '', trecho: String(c.content).slice(0, C.AGENTS.TRECHO_MAX) }));
+  } catch (err) {
+    await Logging.logError(sql, ctx.correlationId, 'AGENT_COLETA_FAILED', 'Falha ao buscar trechos das coletas.', { feature: agent.feature });
+    return [];
+  }
+}
+
 async function takeQuota(ctx) {
   try {
     await consumeQuota(ctx.sql, ctx.identity, ctx.agent.feature);
@@ -255,7 +277,8 @@ function usageOf(out, messages) {
 /** Fontes de fato citadas na resposta final, com o número [n] que o estudante vê. */
 function citedSources(reply, sources) {
   const refs = new Set([...reply.matchAll(/\[(\d{1,3})\]/g)].map((m) => Number(m[1])));
-  return sources.map((s, i) => Object.assign({ ref: i + 1 }, s)).filter((s) => refs.has(s.ref));
+  // O trecho da coleta (X4) só alimenta o prompt; a resposta leva título, origem e endereço.
+  return sources.map((s, i) => Object.assign({ ref: i + 1 }, s)).filter((s) => refs.has(s.ref)).map(({ trecho, ...resto }) => resto);
 }
 
 const OUTCOME_OF = { allow: 'answered', rewrite: 'rewritten', replace: 'replaced' };
@@ -304,7 +327,7 @@ async function conclude(ctx, turn, out, messages, sources, memory, deps) {
 }
 
 async function respond(ctx, turn, deps) {
-  const sources = await librarySources(ctx, turn);
+  const sources = (await librarySources(ctx, turn)).concat(await coletaSources(ctx, turn));
   const memory = await (deps.memoryProvider || readMemory)({ sql: ctx.sql, env: ctx.env, identity: ctx.identity, agent: ctx.agent });
   const messages = buildAgentMessages({ agent: ctx.agent, message: turn.message, history: turn.history, context: turn.context, sources, memory });
   // Pergunta genérica (sem histórico, tema nem fontes) pode vir do cache semântico: não chama a IA nem gasta cota.
