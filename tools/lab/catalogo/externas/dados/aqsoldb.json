@@ -4865,6 +4865,222 @@
    "casamento": "inchikey"
   },
   {
+   "inchikey": "SNRUBQQJIBEYMU-UHFFFAOYSA-N",
+   "propriedade": "solubilidade_agua",
+   "valor": 0.06627,
+   "texto": "0,06627 mg/L (de LogS -6,410 mol/L e massa molar 170,34 g/mol)",
+   "referencia": "AqSolDB D-11; origem D; grupo G2",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "BGHCVCJVXZWKCC-UHFFFAOYSA-N",
+   "propriedade": "solubilidade_agua",
+   "valor": 0.006943,
+   "texto": "0,006943 mg/L (de LogS -7,456 mol/L e massa molar 198,39 g/mol)",
+   "referencia": "AqSolDB D-16; origem D; grupo G3",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "OEBRKCOSUFCWJD-UHFFFAOYSA-N",
+   "propriedade": "solubilidade_agua",
+   "valor": 10010,
+   "texto": "10.010 mg/L (de LogS -1,344 mol/L e massa molar 220,98 g/mol)",
+   "referencia": "AqSolDB D-147; origem D; grupo G3",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "GETTZEONDQJALK-UHFFFAOYSA-N",
+   "propriedade": "solubilidade_agua",
+   "valor": 450.5,
+   "texto": "450,5 mg/L (de LogS -2,511 mol/L e massa molar 146,11 g/mol)",
+   "referencia": "AqSolDB D-508; origem D; grupo G3",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "ROSDSFDQCJNGOL-UHFFFAOYSA-N",
+   "propriedade": "solubilidade_agua",
+   "valor": 1629000,
+   "texto": "1.629.000 mg/L (de LogS 1,558 mol/L e massa molar 45,085 g/mol)",
+   "referencia": "AqSolDB D-549; origem D; grupo G2",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "YNJBWRMUSHSURL-UHFFFAOYSA-N",
+   "propriedade": "solubilidade_agua",
+   "valor": 539800,
+   "texto": "539.800 mg/L (de LogS 0,5190 mol/L e massa molar 163,39 g/mol)",
+   "referencia": "AqSolDB D-652; origem D; grupo G4",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "CULUWZNBISUWAS-UHFFFAOYSA-N",
+   "propriedade": "solubilidade_agua",
+   "valor": 400.3,
+   "texto": "400,3 mg/L (de LogS -2,813 mol/L e massa molar 260,25 g/mol)",
+   "referencia": "AqSolDB D-1074; origem D; grupo G1",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "XPCTZQVDEJYUGT-UHFFFAOYSA-N",
+   "propriedade": "solubilidade_agua",
+   "valor": 10910,
+   "texto": "10.910 mg/L (de LogS -1,063 mol/L e massa molar 126,11 g/mol)",
+   "referencia": "AqSolDB D-1325; origem D; grupo G1",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "STECJAGHUSJQJN-MKXJHAPZSA-N",
+   "propriedade": "solubilidade_agua",
+   "valor": 95050,
+   "texto": "95.050 mg/L (de LogS -0,5040 mol/L e massa molar 303,36 g/mol)",
+   "referencia": "AqSolDB D-1331; origem D; grupo G5",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "BZHJMEDXRYGGRV-UHFFFAOYSA-N",
+   "propriedade": "solubilidade_agua",
+   "valor": 2728,
+   "texto": "2.728 mg/L (de LogS -1,360 mol/L e massa molar 62,499 g/mol)",
+   "referencia": "AqSolDB D-1365; origem D; grupo G5",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "XUCNUKMRBVNAPB-UHFFFAOYSA-N",
+   "propriedade": "solubilidade_agua",
+   "valor": 24390,
+   "texto": "24.390 mg/L (de LogS -0,2760 mol/L e massa molar 46,044 g/mol)",
+   "referencia": "AqSolDB D-1366; origem D; grupo G3",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "RFCAUADVODFSLZ-UHFFFAOYSA-N",
+   "propriedade": "solubilidade_agua",
+   "valor": 59.96,
+   "texto": "59,96 mg/L (de LogS -3,411 mol/L e massa molar 154,47 g/mol)",
+   "referencia": "AqSolDB D-1378; origem D; grupo G3",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "QWTDNUCVQCZILF-UHFFFAOYSA-N",
+   "propriedade": "solubilidade_agua",
+   "valor": 49.57,
+   "texto": "49,57 mg/L (de LogS -3,163 mol/L e massa molar 72,151 g/mol)",
+   "referencia": "AqSolDB D-1393; origem D; grupo G3",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "FGLBSLMDCBOPQK-UHFFFAOYSA-N",
+   "propriedade": "solubilidade_agua",
+   "valor": 21620,
+   "texto": "21.620 mg/L (de LogS -0,6150 mol/L e massa molar 89,094 g/mol)",
+   "referencia": "AqSolDB D-1401; origem D; grupo G3",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "NFDFQCUYFHCNBW-SCGPFSFSSA-N",
+   "propriedade": "solubilidade_agua",
+   "valor": 3.002,
+   "texto": "3,002 mg/L (de LogS -4,948 mol/L e massa molar 266,34 g/mol)",
+   "referencia": "AqSolDB D-1415; origem D; grupo G1",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "KLCDQSGLLRINHY-UHFFFAOYSA-N",
+   "propriedade": "solubilidade_agua",
+   "valor": 0.3001,
+   "texto": "0,3001 mg/L (de LogS -5,916 mol/L e massa molar 247,30 g/mol)",
+   "referencia": "AqSolDB D-1420; origem D; grupo G1",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "CDAISMWEOUEBRE-UHFFFAOYSA-N",
+   "propriedade": "solubilidade_agua",
+   "valor": 143100,
+   "texto": "143.100 mg/L (de LogS -0,1000 mol/L e massa molar 180,16 g/mol)",
+   "referencia": "AqSolDB D-1428; origem D; grupo G4",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "DEWLEGDTCGBNGU-UHFFFAOYSA-N",
+   "propriedade": "solubilidade_agua",
+   "valor": 98980,
+   "texto": "98.980 mg/L (de LogS -0,1150 mol/L e massa molar 128,99 g/mol)",
+   "referencia": "AqSolDB D-1451; origem D; grupo G1",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "XEMRAKSQROQPBR-UHFFFAOYSA-N",
+   "propriedade": "solubilidade_agua",
+   "valor": 52.98,
+   "texto": "52,98 mg/L (de LogS -3,567 mol/L e massa molar 195,48 g/mol)",
+   "referencia": "AqSolDB D-1458; origem D; grupo G1",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "AFABGHUZZDYHJO-UHFFFAOYSA-N",
+   "propriedade": "solubilidade_agua",
+   "valor": 15.68,
+   "texto": "15,68 mg/L (de LogS -3,740 mol/L e massa molar 86,178 g/mol)",
+   "referencia": "AqSolDB D-1502; origem D; grupo G3",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "QYKIQEUNHZKYBP-UHFFFAOYSA-N",
+   "propriedade": "solubilidade_agua",
+   "valor": 3843,
+   "texto": "3.843 mg/L (de LogS -1,261 mol/L e massa molar 70,091 g/mol)",
+   "referencia": "AqSolDB D-1523; origem D; grupo G3",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "VILCJCGEZXAXTO-UHFFFAOYSA-N",
+   "propriedade": "solubilidade_agua",
+   "valor": 1000000,
+   "texto": "1.000.000 mg/L (de LogS 0,8350 mol/L e massa molar 146,24 g/mol)",
+   "referencia": "AqSolDB D-1540; origem D; grupo G3",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "FAGUFWYHJQFNRV-UHFFFAOYSA-N",
+   "propriedade": "solubilidade_agua",
+   "valor": 1000000,
+   "texto": "1.000.000 mg/L (de LogS 0,7230 mol/L e massa molar 189,31 g/mol)",
+   "referencia": "AqSolDB D-1542; origem D; grupo G3",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "CFNJLPHOBMVMNS-UHFFFAOYSA-N",
+   "propriedade": "solubilidade_agua",
+   "valor": 539.9,
+   "texto": "539,9 mg/L (de LogS -2,467 mol/L e massa molar 158,24 g/mol)",
+   "referencia": "AqSolDB D-1712; origem D; grupo G3",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "ROSXARVHJNYYDO-UHFFFAOYSA-N",
+   "propriedade": "solubilidade_agua",
+   "valor": 140.1,
+   "texto": "140,1 mg/L (de LogS -3,504 mol/L e massa molar 447,01 g/mol)",
+   "referencia": "AqSolDB D-1756; origem D; grupo G1",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "RQZAXGRLVPAYTJ-GQFGMJRRSA-N",
+   "propriedade": "solubilidade_agua",
+   "valor": 1.999,
+   "texto": "1,999 mg/L (de LogS -5,284 mol/L e massa molar 384,52 g/mol)",
+   "referencia": "AqSolDB D-1776; origem D; grupo G1",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "MLKXDPUZXIRXEP-MFOYZWKCSA-N",
+   "propriedade": "solubilidade_agua",
+   "valor": 9.999,
+   "texto": "9,999 mg/L (de LogS -4,552 mol/L e massa molar 356,42 g/mol)",
+   "referencia": "AqSolDB D-2063; origem D; grupo G3",
+   "casamento": "inchikey"
+  },
+  {
    "inchikey": "RGSFGYAAUTVSQA-UHFFFAOYSA-N",
    "propriedade": "solubilidade_agua",
    "valor": 160.7,

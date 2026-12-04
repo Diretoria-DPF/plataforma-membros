@@ -64,7 +64,7 @@
    "propriedades": [
     "solubilidade_agua"
    ],
-   "observacao": "publicamos sem as linhas de prefixo A (eChemPortal) e D, por cautela; o arquivo integral fica no acervo",
+   "observacao": "publicamos sem as linhas de prefixo A (eChemPortal/OCDE: termos de reuso não confirmados); o prefixo D (EPI Suite Data da EPA, segundo o artigo) foi reaberto em 04/12/2026; o arquivo integral fica no acervo",
    "acervo": "brutos/aqsoldb/curated-solubility-dataset.tab"
   },
   {
@@ -109,7 +109,7 @@
     "ponto_fusao"
    ],
    "acervo": "brutos/bradley/1031637_v1.zip",
-   "observacao": "não publicado; material integral no acervo; reabre se os autores ou o figshare declararem CC0"
+   "observacao": "a API do figshare dá licença nula nos artigos 1031637, 1031638 (versão curada) e 93086; resumos de busca dizem CC0 na página web, que o proxy não abre; reabre se a Diretoria confirmar o selo CC0 no navegador"
   },
   {
    "chave": "insst",
@@ -190,7 +190,7 @@
    "status": "bloqueada",
    "licenca": "não lida (termos carregados por JavaScript)",
    "evidencia": "https://www.echemportal.org/",
-   "observacao": "as linhas do AqSolDB vindas do eChemPortal ficam só no acervo",
+   "observacao": "termos não lidos (SPA e WAF); a OCDE diz que os dados continuam de cada proprietário; as linhas do AqSolDB vindas do eChemPortal e do arquivo da EPA ficam só no acervo",
    "acervo": "evidencias/levantamento/r_www.echemportal.org.txt"
   },
   {
@@ -236,6 +236,16 @@
    "licenca": "não declarada para reuso ou de terceiros comerciais",
    "evidencia": "campo de fonte do ExperimentalRecords da EPA",
    "observacao": "linhas guardadas no acervo (arquivo integral); não publicadas",
+   "acervo": "brutos/comptox/ExperimentalRecords.zip"
+  },
+  {
+   "chave": "qsardb",
+   "nome": "QsarDB (dentro do arquivo da EPA)",
+   "pais": "Estônia/UE",
+   "status": "aguardando_licenca",
+   "licenca": "por registro (CC BY, CC BY-SA ou CC0, segundo a política do repositório; não lida no original)",
+   "evidencia": "https://qsardb.org/about/policies (bloqueado pelo proxy)",
+   "observacao": "reabre registro a registro quando a licença de cada handle for lida",
    "acervo": "brutos/comptox/ExperimentalRecords.zip"
   }
  ]

@@ -19,7 +19,9 @@ if (!entrada || !catalogoPath) {
   console.error('Uso: node aqsoldb.mjs <curated-solubility-dataset.tab> <catalogo.jsonl> [saida.json]');
   process.exit(1);
 }
-const EXCLUIR = new Set(['A', 'D']);
+// A = eChemPortal (OCDE; termos de reuso não confirmados) fica de fora. D = EPI Suite Data da EPA (Sorkun et al. 2019,
+// "Dataset D was downloaded from EPI Suite Data website"): dado público do governo dos EUA, reaberto em 04/12/2026.
+const EXCLUIR = new Set(['A']);
 
 const catalogo = new Map();
 for (const l of readFileSync(catalogoPath, 'utf8').split('\n')) {
