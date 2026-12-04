@@ -63,3 +63,18 @@ test('rodar de novo não duplica; o banco numérico usa o valor normalizado', ()
   assert.equal(ficha.experimentais.logp, undefined);
   assert.deepEqual(ficha.fontes, []);
 });
+
+test('exclusões registradas: por fonte, InChIKey e referência; ficha de polímero não recebe medição de monômero', () => {
+  const ex = X.lerExclusoes();
+  assert.ok(ex.itens.length >= 3 && ex.itens.every((x) => x.motivo));
+  const g2 = { inchikey: 'VGGSQFUCUMXWEO-UHFFFAOYSA-N', referencia: 'AqSolDB G-668; origem G; grupo G2' };
+  assert.equal(X.excluido(g2, 'aqsoldb', ex), true);
+  assert.equal(X.excluido({ ...g2, referencia: 'AqSolDB B-5; origem B; grupo G1' }, 'aqsoldb', ex), false);
+  assert.equal(X.excluido({ inchikey: 'QCTBMLYLENLHLA-UHFFFAOYSA-N' }, 'zenodo-14333718', ex), true);
+  assert.equal(X.excluido({ inchikey: 'QCTBMLYLENLHLA-UHFFFAOYSA-N' }, 'zenodo-19387552', ex), false);
+  assert.equal(X.fichaDePolimero({ nome: { pt: 'macrogol', en: 'polyethylene glycol 200' } }, ex), true);
+  assert.equal(X.fichaDePolimero({ nome: { pt: 'N-vinilpirrolidona', en: 'crospovidone' } }, ex), true);
+  assert.equal(X.fichaDePolimero({ nome: { pt: 'paracetamol', en: 'acetaminophen' } }, ex), false);
+  const mapa = X.indexar([{ fonte: { chave: 'aqsoldb' }, registros: [{ ...g2, propriedade: 'solubilidade_agua', valor: 11170, texto: '11.170 mg/L' }] }], ex);
+  assert.equal(mapa.size, 0);
+});

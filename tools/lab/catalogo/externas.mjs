@@ -20,6 +20,7 @@ import { fileURLToPath } from 'node:url';
 
 const AQUI = path.dirname(fileURLToPath(import.meta.url));
 const DIR_DADOS = path.join(AQUI, 'externas', 'dados');
+const ARQ_EXCLUSOES = path.join(AQUI, 'externas', 'exclusoes.json');
 const DIR_CATALOGO = path.resolve(AQUI, '..', '..', '..', 'frontend', 'modulos', 'laboratorio', 'catalogo');
 
 /** Propriedade externa → chave em ficha.experimentais e faixa plausível (fora dela o valor é descartado). */
@@ -52,14 +53,37 @@ export function lerConjuntos(dir = DIR_DADOS) {
   return { conjuntos, erros };
 }
 
+/** Lê externas/exclusoes.json: { regra_polimero, itens: [{ fonte?, inchikey?, ref? (expressão), motivo }] }. */
+export function lerExclusoes(arq = ARQ_EXCLUSOES) {
+  if (!fs.existsSync(arq)) return { polimero: null, itens: [] };
+  const d = JSON.parse(fs.readFileSync(arq, 'utf8'));
+  return {
+    polimero: d.regra_polimero ? new RegExp(d.regra_polimero, 'i') : null,
+    itens: (d.itens || []).map((x) => ({ ...x, re: x.ref ? new RegExp(x.ref) : null })),
+  };
+}
+
+/** O registro cai em alguma exclusão? (todas as condições do item precisam valer) */
+export function excluido(r, chaveFonte, exclusoes) {
+  return exclusoes.itens.some((x) => (!x.fonte || x.fonte === chaveFonte) && (!x.inchikey || x.inchikey === r.inchikey)
+    && (!x.re || x.re.test(r.referencia || '')));
+}
+
+/** Ficha de polímero guardada com a estrutura do monômero: não recebe medição de molécula pequena. */
+export function fichaDePolimero(ficha, exclusoes) {
+  const n = ficha.nome || {};
+  return Boolean(exclusoes.polimero && [n.en, n.pt].some((t) => t && exclusoes.polimero.test(t)));
+}
+
 /** Índice inchikey → [{ chave, entrada }] com os valores válidos. */
-export function indexar(conjuntos) {
+export function indexar(conjuntos, exclusoes = { itens: [] }) {
   const mapa = new Map();
   for (const { fonte, registros } of conjuntos) {
     for (const r of registros || []) {
       const p = PROPRIEDADES[r.propriedade];
       const v = Number(r.valor);
       if (!p || !r.inchikey || !Number.isFinite(v) || v < p.min || v > p.max || !r.texto) continue;
+      if (excluido(r, fonte.chave, exclusoes)) continue;
       const e = { texto: String(r.texto).slice(0, 200), fonte: fonte.chave, v: Number(v.toPrecision(6)) };
       if (p.temp) e.c = Math.round(v * 10) / 10;
       if (r.referencia) e.ref = String(r.referencia).slice(0, 200);
@@ -102,14 +126,15 @@ function main() {
     chavesExternas.add(fonte.chave);
     fontes[fonte.chave] = { nome: fonte.nome, licenca: fonte.licenca, url: fonte.url, citacao: fonte.citacao || '', externa: true };
   }
-  const mapa = indexar(conjuntos);
+  const exclusoes = lerExclusoes();
+  const mapa = indexar(conjuntos, exclusoes);
   let total = 0;
   let fichasCom = 0;
   for (const a of fs.readdirSync(path.join(dir, 'p')).filter((x) => /^\d+\.json$/.test(x)).sort()) {
     const arq = path.join(dir, 'p', a);
     const pac = JSON.parse(fs.readFileSync(arq, 'utf8'));
     for (const f of pac.fichas) {
-      const n = juntar(f, mapa.get(f.id), chavesExternas);
+      const n = juntar(f, fichaDePolimero(f, exclusoes) ? [] : mapa.get(f.id), chavesExternas);
       total += n;
       if (n) fichasCom++;
     }

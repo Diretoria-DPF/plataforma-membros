@@ -180,7 +180,7 @@ const FONTES = {
   },
   '14333718': {
     nome: 'Octanol/water partition coefficient (logP) dataset curated with Enalos tools (EPI Suite)',
-    citacao: 'NovaMechanics (Cyprus). Octanol/water partition coefficient (logP) dataset curated and enriched using the Enalos tools and Enalos KNIME nodes for machine learning analysis. Zenodo, 2024. doi:10.5281/zenodo.14333718 (origem: US EPA EPI Suite, filtrado segundo Zang et al. 2017, doi:10.1021/acs.jcim.6b00625)',
+    citacao: 'NovaMechanics (Cyprus). Octanol/water partition coefficient (logP) dataset curated and enriched using the Enalos tools and Enalos KNIME nodes for machine learning analysis. Zenodo, 2024. doi:10.5281/zenodo.14333718 (origem: US EPA EPI Suite, filtrado segundo Zang et al. 2017, doi:10.1021/acs.jcim.6b00625; conjunto documentado em doi:10.1007/s11030-025-11196-5)',
     versao: '2024-12-09',
   },
 };
@@ -224,7 +224,9 @@ async function bertsch(arq, cat, st, out) {
       st.experimentais++;
       const refs = g(refc), met = metc ? g(metc) : '';
       cands.push({ smiles: g('SMILES'), prop, texto: t,
-        ref: refs ? `ref. nº ${refs} da lista do conjunto (Bertsch et al. 2024, ChemPhysChem)${met ? `; método: ${met}` : ''}` : undefined });
+        // O CSV traz só o número da referência; a lista está no artigo. "pubChem" no lugar do número = valor tirado do PubChem.
+        ref: !refs ? undefined : (/^pubchem$/i.test(refs) ? `${prop === 'pka' ? 'pKa' : 'logP'}: PubChem (segundo o conjunto)`
+          : `ref. nº ${refs} da lista de referências do artigo (Bertsch et al., ChemPhysChem, doi:10.1002/cphc.202300548)`) + (met ? `; método: ${met}` : '') });
     }
   });
   const cacheIk = new Map();

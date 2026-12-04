@@ -54,7 +54,8 @@ for (const l of linhas.slice(1)) {
     inchikey: ik,
     propriedade: 'solubilidade_agua',
     valor,
-    texto: `LogS ${logS.toPrecision(4)} (mol/L); MolWt ${mw.toPrecision(6)} g/mol; ${f[col.Name]}`,
+    // Valor já em mg/L (o que a ficha mostra); a origem (LogS e massa molar do próprio AqSolDB) vem entre parênteses.
+    texto: `${valor.toLocaleString('pt-BR', { maximumSignificantDigits: 4 })} mg/L (de LogS ${logS.toPrecision(4).replace('.', ',')} mol/L e massa molar ${mw.toPrecision(5).replace('.', ',')} g/mol)`,
     referencia: `AqSolDB ${id}; origem ${origem}; grupo ${f[col.Group]}`,
     casamento: 'inchikey',
   });

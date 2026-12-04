@@ -4,7 +4,7 @@
   "nome": "Octanol/water partition coefficient (logP) dataset curated with Enalos tools (EPI Suite)",
   "url": "https://doi.org/10.5281/zenodo.14333718",
   "licenca": "CC BY 4.0",
-  "citacao": "NovaMechanics (Cyprus). Octanol/water partition coefficient (logP) dataset curated and enriched using the Enalos tools and Enalos KNIME nodes for machine learning analysis. Zenodo, 2024. doi:10.5281/zenodo.14333718 (origem: US EPA EPI Suite, filtrado segundo Zang et al. 2017, doi:10.1021/acs.jcim.6b00625)",
+  "citacao": "NovaMechanics (Cyprus). Octanol/water partition coefficient (logP) dataset curated and enriched using the Enalos tools and Enalos KNIME nodes for machine learning analysis. Zenodo, 2024. doi:10.5281/zenodo.14333718 (origem: US EPA EPI Suite, filtrado segundo Zang et al. 2017, doi:10.1021/acs.jcim.6b00625; conjunto documentado em doi:10.1007/s11030-025-11196-5)",
   "versao": "2024-12-09"
  },
  "registros": [
