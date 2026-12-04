@@ -4,6 +4,14 @@ Mudanças relevantes da plataforma, da mais recente para a mais antiga. As datas
 
 ## [Não publicado]
 
+### Adicionado (04/12/2026: extrator de dados, etapa X1)
+- **Extrator de dados e bot de pesquisa** (`tools/extrator/`, plano em `docs/PLANO_EXTRATOR.md`), que roda na máquina da Diretoria e no GitHub Actions (`extrator.yml`: sob demanda, semanal e por pedido).
+  - **Rodízio de chaves de IA:** Groq, OpenRouter (modelos `:free`), Google Gemini, Cloudflare Workers AI e qualquer provedor compatível com OpenAI (`provedores.json`); várias chaves por provedor, em rodízio igual. Respeita 429 e o limite diário; `python -m extrator modelos` lista os modelos gratuitos.
+  - **Busca adaptativa:** Scrapling, vazão que aprende com cada site (`Retry-After`, cabeçalhos de limite), `robots.txt`, cache e retomada, navegador só para páginas com JavaScript. Não contorna CAPTCHA, login ou paywall.
+  - **IA estrutura cada item:** JSON no esquema da coleção (nome, etiquetas, campos com o trecho de origem, resumo em PT marcado como texto de IA). Número que não está na fonte reprova.
+  - **Base compacta:** `coletas/<coleção>/<fonte>/<AAAA-MM>/lote-NN.jsonl.gz`, com id estável, índice e sem duplicatas. Conteúdo que não mudou não gasta IA de novo; página de verificação ou vazia não vira item.
+  - **Aceite:** coleta real no Actions na página da RENAME (gov.br), na API do ChEBI e em artigo da Europe PMC, sem erros. 18 testes sem rede no CI (`extrator-testes.yml`).
+
 ### Adicionado (04/12/2026: catálogo do Laboratório, etapas E2 a E7)
 - **Catálogo de substâncias no Laboratório** (`modulos/laboratorio/substancias/`): 5.299 fichas com busca no aparelho por nome, sinônimo ou fórmula e filtros por família (fármacos, excipientes, reagentes e solventes, toxicologia).
   - Cada valor mostra a sua fonte (PubChem/NLM, HSDB, ECHA, DCB/Anvisa, FDA IID, Wikidata, ChEBI); só entram fontes de licença aberta.

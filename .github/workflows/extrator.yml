@@ -1,0 +1,107 @@
+name: Extrator de dados (coletas)
+
+# Extrator e bot de pesquisa da plataforma (docs/PLANO_EXTRATOR.md, X1). Roda os pedidos de coleta (tools/extrator/pedidos/
+# *.json) com o rodízio de chaves de IA e guarda o resultado compacto (coletas/<coleção>/<fonte>/<AAAA-MM>/*.jsonl.gz).
+# Gatilhos: sob demanda (um pedido avulso), semanal (todos os pedidos com "agenda": "semanal") e push numa branch que muda
+# um pedido. A pasta coletas/ não entra no Git: vai para o cache (retomada) e para o artefato da execução (R2/Drive na X2).
+# Chaves: GROQ_API_KEYS, OPENROUTER_API_KEYS, GEMINI_API_KEYS, CLOUDFLARE_AI_TOKEN + CLOUDFLARE_ACCOUNT_ID (várias por
+# variável). Nunca vão para o log.
+
+on:
+  workflow_dispatch:
+    inputs:
+      colecao:
+        description: Coleção (tools/extrator/colecoes/<nome>.json)
+        default: normas
+      urls:
+        description: URLs separadas por vírgula ou espaço (vazio = fontes da coleção)
+        default: ''
+      limite:
+        description: Máximo de páginas nesta execução
+        default: '50'
+  schedule:
+    - cron: '43 7 * * 1'
+  push:
+    branches-ignore: [main]
+    paths: [tools/extrator/pedidos/**]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: extrator-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  coletar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    env:
+      EXTRATOR_DADOS: ${{ github.workspace }}/coletas
+      EXTRATOR_CACHE: ${{ github.workspace }}/.cache/extrator
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.12'
+      - name: Dependências (Scrapling, Playwright, pdftotext)
+        working-directory: tools/extrator
+        run: |
+          pip install -q -r requirements.txt
+          sudo apt-get install -y -qq poppler-utils >/dev/null
+      - name: Restaura cache e coletas anteriores
+        uses: actions/cache/restore@5a3ec84eff668545956fd18022155c47e93e2684 # v4
+        with:
+          path: |
+            .cache/extrator
+            coletas
+          key: extrator-v2-${{ github.run_id }}
+          restore-keys: extrator-v2-
+      - name: Modelos gratuitos disponíveis (rodízio de chaves)
+        working-directory: tools/extrator
+        env:
+          GROQ_API_KEYS: ${{ secrets.GROQ_API_KEYS }}
+          OPENROUTER_API_KEYS: ${{ secrets.OPENROUTER_API_KEYS }}
+          GEMINI_API_KEYS: ${{ secrets.GEMINI_API_KEYS }}
+          CLOUDFLARE_AI_TOKEN: ${{ secrets.CLOUDFLARE_AI_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: python -m extrator modelos | tee modelos.json
+      - name: Coleta
+        working-directory: tools/extrator
+        env:
+          GROQ_API_KEYS: ${{ secrets.GROQ_API_KEYS }}
+          OPENROUTER_API_KEYS: ${{ secrets.OPENROUTER_API_KEYS }}
+          GEMINI_API_KEYS: ${{ secrets.GEMINI_API_KEYS }}
+          CLOUDFLARE_AI_TOKEN: ${{ secrets.CLOUDFLARE_AI_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          COLECAO: ${{ inputs.colecao }}
+          URLS: ${{ inputs.urls }}
+          LIMITE: ${{ inputs.limite }}
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            python -c "import json,os,re; u=[x for x in re.split(r'[\s,]+', os.environ.get('URLS','')) if x]; json.dump({'colecao': os.environ['COLECAO'], **({'urls': u} if u else {}), 'limite': int(os.environ.get('LIMITE') or 50)}, open('pedido-avulso.json','w'))"
+            python -m extrator coletar pedido-avulso.json
+          else
+            for p in pedidos/*.json; do
+              if [ "${{ github.event_name }}" = "schedule" ] && ! grep -q '"agenda": *"semanal"' "$p"; then continue; fi
+              echo "::group::$p"; python -m extrator coletar "$p" || echo "::warning::pedido $p com falhas"; echo "::endgroup::"
+            done
+          fi
+          python -m extrator status | tee status.json
+          { echo '## Extrator: coleções'; echo; echo '```json'; cat status.json; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+      - name: Salva cache e coletas (mesmo com falha)
+        if: always()
+        uses: actions/cache/save@5a3ec84eff668545956fd18022155c47e93e2684 # v4
+        with:
+          path: |
+            .cache/extrator
+            coletas
+          key: extrator-v2-${{ github.run_id }}
+      - name: Coletas como artefato da execução
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: coletas-${{ github.run_id }}
+          path: coletas
+          retention-days: 30
+          if-no-files-found: ignore

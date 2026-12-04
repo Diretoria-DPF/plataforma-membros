@@ -1,0 +1,19 @@
+{
+  "nome": "literatura",
+  "descricao": "Artigos científicos de acesso aberto (metadados e resumo) para a Biblioteca, a Guia e o Tutor.",
+  "chave_natural": "doi",
+  "modulos": ["biblioteca", "guia"],
+  "campos": [
+    {"nome": "titulo", "descricao": "título do artigo", "obrigatorio": true},
+    {"nome": "doi", "descricao": "DOI do artigo (10.xxxx/...)"},
+    {"nome": "autores", "descricao": "lista dos autores"},
+    {"nome": "periodico", "descricao": "nome da revista"},
+    {"nome": "ano", "descricao": "ano de publicação"},
+    {"nome": "licenca_artigo", "descricao": "licença declarada no artigo (ex.: CC BY 4.0)"},
+    {"nome": "objetivo", "descricao": "objetivo do estudo"},
+    {"nome": "conclusao", "descricao": "conclusão principal"}
+  ],
+  "fontes": [
+    {"nome": "europepmc", "licenca": "conforme o artigo (filtrar CC BY/CC0 para publicar)", "urls": []}
+  ]
+}

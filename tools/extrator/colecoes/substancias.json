@@ -1,0 +1,16 @@
+{
+  "nome": "substancias",
+  "descricao": "Fichas de substâncias a partir de APIs e páginas abertas (complementa o catálogo do Laboratório).",
+  "chave_natural": "inchikey",
+  "modulos": ["laboratorio", "farmaco", "toxico", "guia"],
+  "campos": [
+    {"nome": "nome", "descricao": "nome da substância", "obrigatorio": true},
+    {"nome": "inchikey", "descricao": "InChIKey (27 caracteres)"},
+    {"nome": "formula", "descricao": "fórmula molecular"},
+    {"nome": "classe", "descricao": "classe química ou farmacológica"},
+    {"nome": "usos", "descricao": "usos citados no conteúdo"}
+  ],
+  "fontes": [
+    {"nome": "chebi", "licenca": "CC BY 4.0", "urls": ["https://www.ebi.ac.uk/chebi/backend/api/public/compound/CHEBI:46195/"]}
+  ]
+}

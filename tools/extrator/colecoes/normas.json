@@ -1,0 +1,20 @@
+{
+  "nome": "normas",
+  "descricao": "Normas e publicações oficiais de saúde (Anvisa, Ministério da Saúde) para o Laboratório, a Regulação e a Guia.",
+  "chave_natural": "numero",
+  "modulos": ["laboratorio", "regulacao", "guia"],
+  "campos": [
+    {"nome": "titulo", "descricao": "título ou ementa da norma/publicação", "obrigatorio": true},
+    {"nome": "orgao", "descricao": "órgão que publicou (Anvisa, Ministério da Saúde...)"},
+    {"nome": "tipo", "descricao": "RDC, portaria, lista, manual, relação..."},
+    {"nome": "numero", "descricao": "número/identificação oficial da norma"},
+    {"nome": "data", "descricao": "data de publicação"},
+    {"nome": "tema", "descricao": "assunto principal"}
+  ],
+  "fontes": [
+    {"nome": "gov-br", "licenca": "documento público", "urls": [
+      "https://www.gov.br/saude/pt-br/composicao/sectics/rename",
+      "https://www.gov.br/anvisa/pt-br/assuntos/farmacopeia/dcb"
+    ]}
+  ]
+}
