@@ -26,6 +26,17 @@
       ]
     },
     {
+      "parameters": {},
+      "id": "c60c8398-3d22-5116-a3e1-0b7845d1ee03",
+      "name": "Rodar agora",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        200
+      ]
+    },
+    {
       "parameters": {
         "jsCode": "return ['literatura', 'normas', 'substancias'].map((colecao) => ({ json: { colecao } }));"
       },
@@ -105,6 +116,17 @@
         [
           {
             "node": "Pedidos na fila",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Rodar agora": {
+      "main": [
+        [
+          {
+            "node": "Coleções",
             "type": "main",
             "index": 0
           }

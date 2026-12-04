@@ -122,8 +122,10 @@ O dono pediu "fazer o que precisa sem ser bloqueado, adaptativo ao máximo". A f
   limite; opção "Seguir os links" no painel, no n8n e nos pedidos) e **n8n** (`tools/extrator/n8n/`: compose com a
   versão fixa 2.49.1 só em localhost e os fluxos "Pedido de coleta" e "Agenda semanal"). O n8n tem token próprio
   (`EXTRATOR_N8N_TOKEN`) que só pede coleta e consulta status (`apiExtratorN8nPedir`, `apiExtratorN8nStatus`) e pode
-  disparar o extrator na hora (`extrator.yml` com `apenas_fila`). **Aceite no ambiente real** depende dos segredos do
-  Worker e do GitHub (X3) e do n8n rodando na máquina do dono.
+  disparar o extrator na hora (`extrator.yml` com `apenas_fila`). Conferido no n8n 2.49.1 de verdade (Node 24): os dois
+  fluxos importam e rodam contra uma API simulada (a agenda pede as 3 coleções; o pedido manda coleção, endereços,
+  limite e "seguir links", consulta o status até terminar). **Aceite no ambiente real** depende dos segredos do Worker
+  e do GitHub (X3) e do n8n rodando na máquina do dono.
 
 ## 6. Riscos e cuidados
 - **Termos de uso e LGPD:** coleta para uso interno; nada de dado pessoal; o que não tem licença aberta nunca vai para o site.
