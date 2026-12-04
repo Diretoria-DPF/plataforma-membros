@@ -1,0 +1,30 @@
+name: Extrator - testes
+
+# Testes do extrator de dados (tools/extrator), sem rede: rodízio de chaves, buscador adaptativo, extração, IA e
+# armazenamento compacto, com provedores e sites simulados (docs/PLANO_EXTRATOR.md, X1).
+
+on:
+  pull_request:
+    paths: [tools/extrator/**, .github/workflows/extrator*.yml]
+  push:
+    branches: [main]
+    paths: [tools/extrator/**]
+
+permissions:
+  contents: read
+
+jobs:
+  testes:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.12'
+      - name: Dependências
+        working-directory: tools/extrator
+        run: pip install -q -r requirements.txt
+      - name: Testes
+        working-directory: tools/extrator
+        run: python -m unittest discover -s tests -t . -v

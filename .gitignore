@@ -32,3 +32,8 @@ tools/atlas-content/test/fixtures/.tmp/
 frontend/scripts/e2e/.shots/
 # Biblioteca: instantâneo buscado na CI (fetch-biblioteca.mjs); a reserva versionada é reserva.json
 frontend/biblioteca/conteudo/recente.json
+
+# Extrator de dados: pasta exclusiva das coletas e cache (docs/PLANO_EXTRATOR.md)
+coletas/
+.cache/
+__pycache__/
