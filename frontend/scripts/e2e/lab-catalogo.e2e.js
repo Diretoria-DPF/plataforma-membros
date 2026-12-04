@@ -12,9 +12,13 @@
  *  - Estúdio com ?catalogo=<InChIKey>: o 3D vem do pacote local; nenhuma chamada ao PubChem/CACTUS (o harness
  *    aborta qualquer host externo, como sem internet).
  */
+const fs = require('fs');
+const path = require('path');
 const { startApp, check } = require('./harness');
 
-async function cenario(viewport, theme) {
+const SAIDA = path.join(__dirname, '..', '..', '..', 'docs', 'lab-catalogo', 'capturas');
+
+async function cenario(viewport, theme, capturar) {
   const app = await startApp({ role: 'member', viewport, theme });
   const rotulo = `${viewport.width}px/${theme}`;
   try {
@@ -57,6 +61,19 @@ async function cenario(viewport, theme) {
     }, href.split('catalogo=')[1]);
     check(selos === (aprovado ? 1 : 0), `${rotulo}: selo da Diretoria só com texto aprovado (selos ${selos}, aprovado ${aprovado})`);
 
+    // Conjuntos externos abertos: valor com a fonte e a referência da medição; cada fonte com link oficial e citação.
+    const fisico = await page.textContent('#csFicha');
+    check(/SangsterLogP.{0,80}; referência: DOI/.test(fisico), `${rotulo}: logP externo com fonte e referência`);
+    const links = await page.$$eval('#csFicha a.cs-link-fonte', (as) => as.map((a) => ({ href: a.href, alvo: a.target, rel: a.rel, alt: a.getBoundingClientRect().height })));
+    check(links.length >= 2 && links.every((l) => /^https:\/\//.test(l.href) && l.alvo === '_blank' && /noopener/.test(l.rel)), `${rotulo}: fontes com link oficial em nova aba (${links.length})`);
+    check(links.every((l) => l.alt >= 44), `${rotulo}: links das fontes com 44 px`);
+    check(/Citação: Cirino T/.test(fisico), `${rotulo}: citação pedida pelos autores do conjunto`);
+    check(!/planejad|proposta|pendente/i.test(fisico), `${rotulo}: nenhum termo de bastidor na ficha`);
+    if (capturar) {
+      fs.mkdirSync(SAIDA, { recursive: true });
+      await page.locator('#csFicha').screenshot({ path: path.join(SAIDA, `ficha-fontes-${viewport.width}-${theme === 'dark' ? 'escuro' : 'claro'}.png`) });
+    }
+
     // Formulação: a seção aparece se e somente se a ficha tem papel e faixa.
     for (const termo of ['lactose', 'estearato de magnésio', 'acetona', 'benzeno']) {
       await page.fill('#csTermo', termo);
@@ -89,6 +106,11 @@ async function cenario(viewport, theme) {
 }
 
 module.exports = async function () {
-  await cenario({ width: 375, height: 740 }, 'dark');
-  await cenario({ width: 1280, height: 900 }, 'light');
+  const capturar = process.env.CAPTURAS === '1';
+  await cenario({ width: 375, height: 740 }, 'dark', capturar);
+  await cenario({ width: 1280, height: 900 }, 'light', capturar);
+  if (capturar) {
+    await cenario({ width: 375, height: 740 }, 'light', true);
+    await cenario({ width: 1280, height: 900 }, 'dark', true);
+  }
 };
