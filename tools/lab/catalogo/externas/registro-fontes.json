@@ -1,0 +1,220 @@
+{
+ "v": 1,
+ "atualizado": "2026-12-04",
+ "legenda": {
+  "status": {
+   "publicada": "licença aberta conferida; valores publicados no catálogo, com fonte e referência",
+   "em_ingestao": "licença aberta conferida; conversão em andamento",
+   "aguardando_licenca": "material guardado no acervo privado; a licença literal ainda não foi lida na fonte",
+   "restrita": "direitos reservados ou reuso não autorizado: nada é publicado; só o registro e a evidência",
+   "bloqueada": "o site recusa acesso automático (WAF, robots.txt ou proxy); não contornamos",
+   "sem_dados": "fonte aberta, mas sem propriedades físico-químicas experimentais"
+  },
+  "acervo": "chave no bucket privado R2 'laift-acervo-fontes' (sem acesso público; consulta restrita da Diretoria)"
+ },
+ "fontes": [
+  {
+   "chave": "zenodo-19387552",
+   "nome": "SangsterLogP (Cirino, Sangster, Charochkina, Tetko)",
+   "pais": "internacional",
+   "status": "publicada",
+   "licenca": "CC BY 4.0",
+   "evidencia": "https://zenodo.org/api/records/19387552 → metadata.license.id = cc-by-4.0",
+   "url": "https://doi.org/10.5281/zenodo.19387552",
+   "propriedades": [
+    "logp"
+   ],
+   "acervo": "brutos/zenodo-19387552/Datasets.xlsx"
+  },
+  {
+   "chave": "zenodo-13208946",
+   "nome": "Bertsch, Suñer, Pinheiro e Zamora: logP/logD/pKa experimentais",
+   "pais": "internacional",
+   "status": "publicada",
+   "licenca": "CC BY 4.0",
+   "evidencia": "https://zenodo.org/api/records/13208946 → metadata.license.id = cc-by-4.0",
+   "url": "https://doi.org/10.5281/zenodo.13208946",
+   "propriedades": [
+    "logp",
+    "pka"
+   ],
+   "acervo": "brutos/zenodo-13208946/LOGD_DATABASE_AUG24.csv"
+  },
+  {
+   "chave": "zenodo-14333718",
+   "nome": "logP do EPI Suite (EPA), curado por NovaMechanics",
+   "pais": "EUA/Chipre",
+   "status": "publicada",
+   "licenca": "CC BY 4.0",
+   "evidencia": "https://zenodo.org/api/records/14333718 → metadata.license.id = cc-by-4.0",
+   "url": "https://doi.org/10.5281/zenodo.14333718",
+   "propriedades": [
+    "logp"
+   ],
+   "acervo": "brutos/zenodo-14333718/logP.csv"
+  },
+  {
+   "chave": "aqsoldb",
+   "nome": "AqSolDB (Sorkun, Khetan e Er, Sci Data 2019)",
+   "pais": "internacional",
+   "status": "publicada",
+   "licenca": "CC0 1.0",
+   "evidencia": "https://dataverse.harvard.edu/api/datasets/:persistentId/?persistentId=doi:10.7910/DVN/OVHAW8 → license.name = CC0 1.0",
+   "url": "https://doi.org/10.7910/DVN/OVHAW8",
+   "propriedades": [
+    "solubilidade_agua"
+   ],
+   "observacao": "publicamos sem as linhas de prefixo A (eChemPortal) e D, por cautela; o arquivo integral fica no acervo",
+   "acervo": "brutos/aqsoldb/curated-solubility-dataset.tab"
+  },
+  {
+   "chave": "icsc",
+   "nome": "Fichas Internacionais de Segurança Química (ICSC), OIT/OMS, via PubChem",
+   "pais": "internacional",
+   "status": "publicada",
+   "licenca": "uso autorizado pela Diretoria em 04/12/2026, com citação da OIT/OMS",
+   "evidencia": "decisão da Diretoria; NOTICE.md",
+   "url": "https://www.ilo.org/"
+  },
+  {
+   "chave": "comptox",
+   "nome": "EPA CompTox Chemicals Dashboard (dados experimentais)",
+   "pais": "EUA",
+   "status": "em_ingestao",
+   "licenca": "dados abertos, sem restrição de copyright, uso comercial e não comercial",
+   "evidencia": "https://www.epa.gov/comptox-tools/downloadable-computational-toxicology-data (texto literal: \"free of all copyright restrictions, and fully and freely available for both non-commercial and commercial use\")",
+   "url": "https://comptox.epa.gov/dashboard",
+   "acervo": "brutos/comptox/pagina-epa-dados-abertos.html"
+  },
+  {
+   "chave": "bradley",
+   "nome": "Jean-Claude Bradley Open Melting Point Dataset",
+   "pais": "EUA",
+   "status": "aguardando_licenca",
+   "licenca": "a conferir na API do figshare (resumos dizem CC0)",
+   "evidencia": "https://api.figshare.com/v2/articles/1031637",
+   "url": "https://doi.org/10.6084/m9.figshare.1031637",
+   "propriedades": [
+    "ponto_fusao"
+   ],
+   "acervo": "brutos/bradley/1031637_v1.zip"
+  },
+  {
+   "chave": "insst",
+   "nome": "INSST (Espanha): FISQ, DLEP, INFOCARQUIM",
+   "pais": "Espanha",
+   "status": "restrita",
+   "licenca": "reuso comercial permitido com citação, salvo condições particulares; as FISQ são tradução das ICSC (titularidade OIT/OMS)",
+   "evidencia": "https://www.insst.es/informacion-general/aviso-legal",
+   "observacao": "o conteúdo das ICSC já entra pela OIT/OMS; não duplicamos",
+   "acervo": "evidencias/europa/insst.html"
+  },
+  {
+   "chave": "inchem",
+   "nome": "IPCS INCHEM (OMS)",
+   "pais": "internacional",
+   "status": "restrita",
+   "licenca": "© World Health Organization. All rights reserved.",
+   "evidencia": "https://www.inchem.org/pages/disclaim.html",
+   "acervo": "evidencias/levantamento/r_www.inchem.org.txt"
+  },
+  {
+   "chave": "inrs",
+   "nome": "INRS (França): fichas toxicológicas",
+   "pais": "França",
+   "status": "restrita",
+   "licenca": "protegido por direito de autor; reprodução proibida exceto uso privado; links permitidos",
+   "evidencia": "https://www.inrs.fr/footer/mentions-legales.html"
+  },
+  {
+   "chave": "nist-webbook",
+   "nome": "NIST Chemistry WebBook",
+   "pais": "EUA",
+   "status": "restrita",
+   "licenca": "dados de referência padrão; robots.txt com ai-train=no",
+   "evidencia": "https://webbook.nist.gov/robots.txt",
+   "acervo": "evidencias/levantamento/r_webbook.nist.gov.txt"
+  },
+  {
+   "chave": "ccohs",
+   "nome": "CCOHS (Canadá)",
+   "pais": "Canadá",
+   "status": "restrita",
+   "licenca": "direitos reservados",
+   "evidencia": "https://www.ccohs.ca/",
+   "acervo": "evidencias/levantamento/r_www.ccohs.ca.txt"
+  },
+  {
+   "chave": "farmacopeia-br",
+   "nome": "Farmacopeia Brasileira",
+   "pais": "Brasil",
+   "status": "restrita",
+   "licenca": "reprodução restrita (RDC 298/2019, art. 4º)",
+   "evidencia": "RDC 298/2019"
+  },
+  {
+   "chave": "hcis",
+   "nome": "HCIS, Safe Work Australia",
+   "pais": "Austrália",
+   "status": "bloqueada",
+   "licenca": "© Safe Work Australia. All rights reserved.",
+   "evidencia": "https://hcis.safeworkaustralia.gov.au/robots.txt → Disallow: /",
+   "observacao": "só classificação GHS e limites de exposição",
+   "acervo": "evidencias/levantamento/https___hcis.safeworkaustralia.gov.au_robots.txt"
+  },
+  {
+   "chave": "echa",
+   "nome": "ECHA (dossiês REACH, ECHA CHEM)",
+   "pais": "União Europeia",
+   "status": "bloqueada",
+   "licenca": "não lida (o site responde 403 com desafio do WAF)",
+   "evidencia": "https://echa.europa.eu/legal-notice",
+   "observacao": "a classificação GHS do C&L Inventory já entra via PubChem com reuso autorizado"
+  },
+  {
+   "chave": "echemportal",
+   "nome": "eChemPortal (OCDE)",
+   "pais": "internacional",
+   "status": "bloqueada",
+   "licenca": "não lida (termos carregados por JavaScript)",
+   "evidencia": "https://www.echemportal.org/",
+   "observacao": "as linhas do AqSolDB vindas do eChemPortal ficam só no acervo",
+   "acervo": "evidencias/levantamento/r_www.echemportal.org.txt"
+  },
+  {
+   "chave": "gestis",
+   "nome": "GESTIS (IFA/DGUV, Alemanha)",
+   "pais": "Alemanha",
+   "status": "bloqueada",
+   "licenca": "não lida (termos carregados pela API do site)",
+   "evidencia": "https://gestis.dguv.de/",
+   "observacao": "a API exige chave do site; não usamos"
+  },
+  {
+   "chave": "nite-chrip",
+   "nome": "NITE-CHRIP (Japão)",
+   "pais": "Japão",
+   "status": "sem_dados",
+   "licenca": "reuso livre, inclusive comercial, com citação (CAS RN não redistribuível)",
+   "evidencia": "https://www.chem-info.nite.go.jp/chem/chrip/chrip_search/html/condUse.html",
+   "observacao": "a FAQ 5-2 diz que não publica propriedades físico-químicas",
+   "acervo": "evidencias/levantamento/condUse.html"
+  },
+  {
+   "chave": "kosha",
+   "nome": "KOSHA MSDS (Coreia)",
+   "pais": "Coreia do Sul",
+   "status": "restrita",
+   "licenca": "não encontrada; portal de dados indica uso restrito",
+   "evidencia": "https://msds.kosha.or.kr/"
+  },
+  {
+   "chave": "iupac-pka",
+   "nome": "IUPAC Digitized pKa Dataset",
+   "pais": "internacional",
+   "status": "restrita",
+   "licenca": "CC BY-NC (não comercial: fora pela regra do projeto)",
+   "evidencia": "repositório do conjunto"
+  }
+ ]
+}

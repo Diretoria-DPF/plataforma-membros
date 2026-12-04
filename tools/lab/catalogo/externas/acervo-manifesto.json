@@ -1,0 +1,232 @@
+{
+ "bucket": "laift-acervo-fontes",
+ "privado": true,
+ "arquivos": {
+  "brutos/zenodo-19387552/Datasets.xlsx": {
+   "tamanho": 2657854,
+   "sha256": "a5f998a690ff48d820afe11b23d2522e95ff11764f6d13c773749750f3ea8d42",
+   "enviado": "2026-12-04T15:59:16.597Z"
+  },
+  "brutos/zenodo-13208946/LOGD_DATABASE_AUG24.csv": {
+   "tamanho": 38074,
+   "sha256": "59a59269a4c4fd525525bbe2b8026e6d61abad894fcb6ed1b581e98189c2d0b7",
+   "enviado": "2026-12-04T15:59:17.452Z"
+  },
+  "brutos/zenodo-14333718/logP.csv": {
+   "tamanho": 63835208,
+   "sha256": "685dac4b3e4a4e115d086f714fc648fcc3bf8316d83fb3ea4493c3d9f9527ab9",
+   "enviado": "2026-12-04T15:59:23.119Z"
+  },
+  "brutos/aqsoldb/curated-solubility-dataset.tab": {
+   "tamanho": 3844092,
+   "sha256": "5370aa67615adb2f11806ed1aaed37c2bf91e634d36ebaf40509c16d5cede8a0",
+   "enviado": "2026-12-04T15:59:24.545Z"
+  },
+  "brutos/aqsoldb/dataverse-metadados.json": {
+   "tamanho": 8978,
+   "sha256": "67f973980907efbdf7ee35b3a58e37d7951540d50c9154d533a367636c113da4",
+   "enviado": "2026-12-04T15:59:25.403Z"
+  },
+  "brutos/bradley/1031637_v1.zip": {
+   "tamanho": 2225463,
+   "sha256": "c1b18248acce037912a611d2d09b9b28d713aab5e3a0cf4fc6bf146056269dfc",
+   "enviado": "2026-12-04T15:59:26.901Z"
+  },
+  "brutos/comptox/pagina-epa-dados-abertos.html": {
+   "tamanho": 80979,
+   "sha256": "dcf86c872b30344f134332d0446c508d4be6cef41df7a66c960e2f8a22db5f14",
+   "enviado": "2026-12-04T15:59:27.740Z"
+  },
+  "evidencias/europa/ech.html": {
+   "tamanho": 869,
+   "sha256": "41c56e0f0eed0017ca514192b09b117d71b66b8aed2ef70d4f856f1a98dbe319",
+   "enviado": "2026-12-04T15:59:28.504Z"
+  },
+  "evidencias/europa/f.html": {
+   "tamanho": 265596,
+   "sha256": "511917bafc86979dc8e9c2854071dc3ec1bc842cd6b5cdc3e3de3167d29ad948",
+   "enviado": "2026-12-04T15:59:29.343Z"
+  },
+  "evidencias/europa/gestis.js": {
+   "tamanho": 452008,
+   "sha256": "038eef0bae84a55da6a7dac733dc501e552ed28730998855389cb8cdcf0dd1bd",
+   "enviado": "2026-12-04T15:59:30.282Z"
+  },
+  "evidencias/europa/i.html": {
+   "tamanho": 121616,
+   "sha256": "df19a7762edaaff4abf6f6401bbadcd1acf22d741bf1c8dd0d7c7718044bd70d",
+   "enviado": "2026-12-04T15:59:31.099Z"
+  },
+  "evidencias/europa/ilo.html": {
+   "tamanho": 86570,
+   "sha256": "8fad83782372d7c7589841d736660dde52a83f6e4b89359bc0b8bb3c3f1a2274",
+   "enviado": "2026-12-04T15:59:31.896Z"
+  },
+  "evidencias/europa/insst.html": {
+   "tamanho": 346463,
+   "sha256": "0e999e9ab0397f759f494153b1de66138a7ce24980f2a81639463fbfa3500ee9",
+   "enviado": "2026-12-04T15:59:32.690Z"
+  },
+  "evidencias/europa/t.html": {
+   "tamanho": 276879,
+   "sha256": "b0a6fb167f06fa30e79b8cd21eabc883363b13a756b4e259654a4075cb489707",
+   "enviado": "2026-12-04T15:59:33.481Z"
+  },
+  "evidencias/europa/t2.html": {
+   "tamanho": 45666,
+   "sha256": "434f6c3d8388ce949b8a299697575ce754d6d2d9bc4d13558598ec115da6ece7",
+   "enviado": "2026-12-04T15:59:34.255Z"
+  },
+  "evidencias/levantamento/FAQ.html": {
+   "tamanho": 66131,
+   "sha256": "3bb58d610884ae59e205b40160ed1f06ed63a1c455ae12e9e53ad2cc2ee457bb",
+   "enviado": "2026-12-04T15:59:35.329Z"
+  },
+  "evidencias/levantamento/condUse.html": {
+   "tamanho": 11268,
+   "sha256": "6c5c41c3916797d4f779d3a3bef59ed95641426717bbfc68a8378ca100774ec8",
+   "enviado": "2026-12-04T15:59:36.081Z"
+  },
+  "evidencias/levantamento/d1.html": {
+   "tamanho": 159442,
+   "sha256": "d0f2f42f968202dce199ecf65e5e848e25bccd82222600d5dc3a0befdcb8d1f4",
+   "enviado": "2026-12-04T15:59:36.834Z"
+  },
+  "evidencias/levantamento/d2.html": {
+   "tamanho": 6518,
+   "sha256": "199b876d0191032a3361571d3ee1dcf9ff966d7e67f0d3dee13de3bc01fd6e75",
+   "enviado": "2026-12-04T15:59:37.722Z"
+  },
+  "evidencias/levantamento/d3.html": {
+   "tamanho": 43117,
+   "sha256": "343ccdcc034b73f9aca85f36cab033faf8af9661cfe002cb2e4994be8569d926",
+   "enviado": "2026-12-04T15:59:38.411Z"
+  },
+  "evidencias/levantamento/d4.html": {
+   "tamanho": 15068,
+   "sha256": "76ea88630177f01a909c2fb03df722f040fa39f09a00f5886764b8bbf742840e",
+   "enviado": "2026-12-04T15:59:39.125Z"
+  },
+  "evidencias/levantamento/d5.html": {
+   "tamanho": 101033,
+   "sha256": "a8a7bd2c51302d20fdfca0f44ec935f7927826ed178467c35404fcd5b0f62dd1",
+   "enviado": "2026-12-04T15:59:40.003Z"
+  },
+  "evidencias/levantamento/e1.html": {
+   "tamanho": 80979,
+   "sha256": "dcf86c872b30344f134332d0446c508d4be6cef41df7a66c960e2f8a22db5f14",
+   "enviado": "2026-12-04T15:59:40.794Z"
+  },
+  "evidencias/levantamento/e3.html": {
+   "tamanho": 79646,
+   "sha256": "f7cba0cca1c48196242dc1c694787e321d3b0f18c85ccdafa3578b2980d813c0",
+   "enviado": "2026-12-04T15:59:41.535Z"
+  },
+  "evidencias/levantamento/et1.html": {
+   "tamanho": 5314,
+   "sha256": "ff22e73695b00b395cde3f90ad657a5b8128a1a27b3a1ab591fb6d32e3561b55",
+   "enviado": "2026-12-04T15:59:42.361Z"
+  },
+  "evidencias/levantamento/hazardHelp.html": {
+   "tamanho": 440638,
+   "sha256": "93cf08d9aebabc0c18ca93356517baad108f5785e73b1d257be94594393647d9",
+   "enviado": "2026-12-04T15:59:43.219Z"
+  },
+  "evidencias/levantamento/hc.html": {
+   "tamanho": 30946,
+   "sha256": "02e0a6571041d286f4d002ff8e02223eb860bc87da0e0f4f8908c99581dcfa9b",
+   "enviado": "2026-12-04T15:59:43.978Z"
+  },
+  "evidencias/levantamento/hcis.html": {
+   "tamanho": 74931,
+   "sha256": "5a2c5e5a082eb2b9277e354fba0875e6beee5d88896c2edd6a3ef11bc97f77ac",
+   "enviado": "2026-12-04T15:59:44.834Z"
+  },
+  "evidencias/levantamento/hcisT.html": {
+   "tamanho": 30942,
+   "sha256": "4a59782678bea705e1233b44cfb45b336952bba779c133653d05e6c06079851a",
+   "enviado": "2026-12-04T15:59:45.623Z"
+  },
+  "evidencias/levantamento/hd.html": {
+   "tamanho": 30954,
+   "sha256": "1d1a6b6555dc260eebf94dafe5a27c905d0e51e7b6196cec5e2b2a5af26a8f81",
+   "enviado": "2026-12-04T15:59:46.350Z"
+  },
+  "evidencias/levantamento/https___hcis.safeworkaustralia.gov.au_robots.txt": {
+   "tamanho": 26,
+   "sha256": "133e4db054e73a10017a1f429c80c35cd5bfa9c3a1aba581b364ecc459c48a4b",
+   "enviado": "2026-12-04T15:59:47.143Z"
+  },
+  "evidencias/levantamento/https___msds.kosha.or.kr_robots.txt": {
+   "tamanho": 2544,
+   "sha256": "0db84f4b0eca4a00f7a9983751b936300ffbff0ba3276b1b815c31dd53fb2758",
+   "enviado": "2026-12-04T15:59:48.069Z"
+  },
+  "evidencias/levantamento/https___www.chem-info.nite.go.jp_robots.txt": {
+   "tamanho": 25,
+   "sha256": "79ad93ad31250d3e1f178209431635b539d2e0fea8ed75d8b78c3ac97df617e4",
+   "enviado": "2026-12-04T15:59:48.784Z"
+  },
+  "evidencias/levantamento/https___www.nite.go.jp_en_chem_chrip_chrip_search_html_condUse.html": {
+   "tamanho": 3727,
+   "sha256": "fdc3e7cc38d02482fdc3f7fe2b0173d3542de7febe3c36329cc14c74d07cac63",
+   "enviado": "2026-12-04T15:59:49.830Z"
+  },
+  "evidencias/levantamento/https___www.nite.go.jp_robots.txt": {
+   "tamanho": 3727,
+   "sha256": "fdc3e7cc38d02482fdc3f7fe2b0173d3542de7febe3c36329cc14c74d07cac63",
+   "enviado": "2026-12-04T15:59:50.718Z"
+  },
+  "evidencias/levantamento/kosha.html": {
+   "tamanho": 90221,
+   "sha256": "637b9e3d3d6465b932e06e7d5783c7a56c9225bef24f5e911f02c9e780db10dd",
+   "enviado": "2026-12-04T15:59:51.774Z"
+  },
+  "evidencias/levantamento/r_comptox.epa.gov.txt": {
+   "tamanho": 31,
+   "sha256": "5c843d13be18a8703d86c42c79f91e0db61003033ad97468982b4e483aca9bdb",
+   "enviado": "2026-12-04T15:59:52.538Z"
+  },
+  "evidencias/levantamento/r_webbook.nist.gov.txt": {
+   "tamanho": 155,
+   "sha256": "166e7265eba2ca6b4c7b26820d42084d1bb3ad31b4ae013d770d173c40afb051",
+   "enviado": "2026-12-04T15:59:53.306Z"
+  },
+  "evidencias/levantamento/r_www.canada.ca.txt": {
+   "tamanho": 2730,
+   "sha256": "5e6c293b04d4b15808595bf89bb179003f0e74ead9ca5219ec25944a25d78826",
+   "enviado": "2026-12-04T15:59:53.922Z"
+  },
+  "evidencias/levantamento/r_www.ccohs.ca.txt": {
+   "tamanho": 137,
+   "sha256": "a8eb2a98e2de9e10b11cd452fa5dd5cd663ebfcda04c672fd9650da186533ae9",
+   "enviado": "2026-12-04T15:59:54.643Z"
+  },
+  "evidencias/levantamento/r_www.echemportal.org.txt": {
+   "tamanho": 869,
+   "sha256": "41c56e0f0eed0017ca514192b09b117d71b66b8aed2ef70d4f856f1a98dbe319",
+   "enviado": "2026-12-04T15:59:55.322Z"
+  },
+  "evidencias/levantamento/r_www.epa.gov.txt": {
+   "tamanho": 2035,
+   "sha256": "48c441ffe97205c15534e9827d603504d44aeef04ab57e0f6772fdbd9bf49db5",
+   "enviado": "2026-12-04T15:59:55.983Z"
+  },
+  "evidencias/levantamento/r_www.ilo.org.txt": {
+   "tamanho": 2987,
+   "sha256": "7b3366a38b51ccd03706a0e2be961a22d51069f784bc8429f4cf51cc3a387c7a",
+   "enviado": "2026-12-04T15:59:56.831Z"
+  },
+  "evidencias/levantamento/r_www.inchem.org.txt": {
+   "tamanho": 44,
+   "sha256": "afeccacda2819678d7f4fa2d52a87c78e389f0fab793d7fbd9843b5bf9783bf7",
+   "enviado": "2026-12-04T15:59:57.655Z"
+  },
+  "evidencias/levantamento/top.html": {
+   "tamanho": 10373,
+   "sha256": "79140b6885eb00f481a527eaf3a00a1f67a82c8daac4e3c07387544eb9818878",
+   "enviado": "2026-12-04T15:59:58.398Z"
+  }
+ },
+ "atualizado": "2026-12-04T15:59:58.398Z"
+}
