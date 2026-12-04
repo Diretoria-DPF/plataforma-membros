@@ -805,3 +805,24 @@ export const COURSES = Object.freeze({
   ADMIN_RATE_LIMIT: Object.freeze({ MAX_ATTEMPTS: 60, WINDOW_SECONDS: 3600 }),
   VERIFY_IP_RATE_LIMIT: Object.freeze({ MAX_ATTEMPTS: 30, WINDOW_SECONDS: 600 }),
 });
+
+// Extrator de dados, X3 — painel (chaves cifradas, fila de coletas) e Actions com token próprio
+// (extratorService.js; extrator/caixa.js; sql/061_extrator.sql; docs/PLANO_EXTRATOR.md).
+// PROVEDORES e COLECOES espelham tools/extrator/provedores.json e tools/extrator/colecoes/*.json.
+export const EXTRATOR = Object.freeze({
+  PROVEDORES: Object.freeze(['groq', 'openrouter', 'gemini', 'workers-ai']),
+  COLECOES: Object.freeze(['literatura', 'normas', 'substancias']),
+  CHAVE_MIN: 16,
+  CHAVE_MAX: 400,
+  CHAVES_POR_PROVEDOR: 20,
+  URL_MAX: 500,
+  URLS_MAX: 50,
+  LIMITE_PADRAO: 50,
+  LIMITE_MAX: 500,
+  FILA_MAX: 20,
+  POR_EXECUCAO: 5,
+  PEDIDOS_LISTA: 30,
+  RODANDO_MAX_HORAS: 6,
+  TOKEN_MIN: 32,
+  RATE_LIMIT: Object.freeze({ MAX_ATTEMPTS: 30, WINDOW_SECONDS: 3600 }),
+});

@@ -51,6 +51,11 @@ paths:
                 - "$ref": "#/components/schemas/apiAdminCreateTask"
                 - "$ref": "#/components/schemas/apiAdminDashboard"
                 - "$ref": "#/components/schemas/apiAdminDeleteHighlight"
+                - "$ref": "#/components/schemas/apiAdminExtratorAdicionarChave"
+                - "$ref": "#/components/schemas/apiAdminExtratorAlterarChave"
+                - "$ref": "#/components/schemas/apiAdminExtratorCancelar"
+                - "$ref": "#/components/schemas/apiAdminExtratorPainel"
+                - "$ref": "#/components/schemas/apiAdminExtratorPedir"
                 - "$ref": "#/components/schemas/apiAdminGrantRole"
                 - "$ref": "#/components/schemas/apiAdminLearnAtlasTelemetry"
                 - "$ref": "#/components/schemas/apiAdminLearnCertificateRevoke"
@@ -127,6 +132,10 @@ paths:
                 - "$ref": "#/components/schemas/apiConfirmEmail"
                 - "$ref": "#/components/schemas/apiConfirmPasswordReset"
                 - "$ref": "#/components/schemas/apiDeleteMessage"
+                - "$ref": "#/components/schemas/apiExtratorEstado"
+                - "$ref": "#/components/schemas/apiExtratorFila"
+                - "$ref": "#/components/schemas/apiExtratorPendentes"
+                - "$ref": "#/components/schemas/apiExtratorResultado"
                 - "$ref": "#/components/schemas/apiGetFeatureFlags"
                 - "$ref": "#/components/schemas/apiGetHomeSummary"
                 - "$ref": "#/components/schemas/apiGetMemberProfile"
@@ -590,6 +599,85 @@ components:
       properties:
         action:
           const: "apiAdminDeleteHighlight"
+        args:
+          type: "array"
+          prefixItems:
+            - description: "sessionToken"
+            - description: "input"
+          minItems: 0
+          maxItems: 2
+    apiAdminExtratorAdicionarChave:
+      type: "object"
+      required:
+        - "action"
+        - "args"
+      description: "Exige sessão (primeiro argumento: token). Somente administrador."
+      properties:
+        action:
+          const: "apiAdminExtratorAdicionarChave"
+        args:
+          type: "array"
+          prefixItems:
+            - description: "sessionToken"
+            - description: "input"
+          minItems: 0
+          maxItems: 2
+    apiAdminExtratorAlterarChave:
+      type: "object"
+      required:
+        - "action"
+        - "args"
+      description: "Exige sessão (primeiro argumento: token). Somente administrador."
+      properties:
+        action:
+          const: "apiAdminExtratorAlterarChave"
+        args:
+          type: "array"
+          prefixItems:
+            - description: "sessionToken"
+            - description: "input"
+          minItems: 0
+          maxItems: 2
+    apiAdminExtratorCancelar:
+      type: "object"
+      required:
+        - "action"
+        - "args"
+      description: "Exige sessão (primeiro argumento: token). Somente administrador."
+      properties:
+        action:
+          const: "apiAdminExtratorCancelar"
+        args:
+          type: "array"
+          prefixItems:
+            - description: "sessionToken"
+            - description: "input"
+          minItems: 0
+          maxItems: 2
+    apiAdminExtratorPainel:
+      type: "object"
+      required:
+        - "action"
+        - "args"
+      description: "Exige sessão (primeiro argumento: token). Somente administrador."
+      properties:
+        action:
+          const: "apiAdminExtratorPainel"
+        args:
+          type: "array"
+          prefixItems:
+            - description: "sessionToken"
+          minItems: 0
+          maxItems: 1
+    apiAdminExtratorPedir:
+      type: "object"
+      required:
+        - "action"
+        - "args"
+      description: "Exige sessão (primeiro argumento: token). Somente administrador."
+      properties:
+        action:
+          const: "apiAdminExtratorPedir"
         args:
           type: "array"
           prefixItems:
@@ -1810,6 +1898,68 @@ components:
             - description: "messageId"
           minItems: 0
           maxItems: 3
+    apiExtratorEstado:
+      type: "object"
+      required:
+        - "action"
+        - "args"
+      description: "Não exige sessão."
+      properties:
+        action:
+          const: "apiExtratorEstado"
+        args:
+          type: "array"
+          prefixItems:
+            - description: "token"
+            - description: "input"
+          minItems: 0
+          maxItems: 2
+    apiExtratorFila:
+      type: "object"
+      required:
+        - "action"
+        - "args"
+      description: "Não exige sessão."
+      properties:
+        action:
+          const: "apiExtratorFila"
+        args:
+          type: "array"
+          prefixItems:
+            - description: "token"
+          minItems: 0
+          maxItems: 1
+    apiExtratorPendentes:
+      type: "object"
+      required:
+        - "action"
+        - "args"
+      description: "Não exige sessão."
+      properties:
+        action:
+          const: "apiExtratorPendentes"
+        args:
+          type: "array"
+          prefixItems:
+            - description: "token"
+          minItems: 0
+          maxItems: 1
+    apiExtratorResultado:
+      type: "object"
+      required:
+        - "action"
+        - "args"
+      description: "Não exige sessão."
+      properties:
+        action:
+          const: "apiExtratorResultado"
+        args:
+          type: "array"
+          prefixItems:
+            - description: "token"
+            - description: "input"
+          minItems: 0
+          maxItems: 2
     apiGetFeatureFlags:
       type: "object"
       required:

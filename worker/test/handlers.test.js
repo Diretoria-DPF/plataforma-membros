@@ -99,6 +99,8 @@ describe('handlers.js — API_REGISTRY (allowlist)', () => {
     );
     // Destaques da Liga (highlightsService.js; sql/048)
     expected.push('apiListHighlights', 'apiAdminListHighlights', 'apiAdminSaveHighlight', 'apiAdminSetHighlightActive', 'apiAdminReorderHighlights', 'apiAdminDeleteHighlight');
+    // Extrator de dados, X3 (extratorService.js; sql/061): painel do admin e ações do Actions com token próprio
+    expected.push('apiAdminExtratorPainel', 'apiAdminExtratorAdicionarChave', 'apiAdminExtratorAlterarChave', 'apiAdminExtratorPedir', 'apiAdminExtratorCancelar', 'apiExtratorPendentes', 'apiExtratorFila', 'apiExtratorResultado', 'apiExtratorEstado');
     // Mentoria entre membros (mentoringService.js; sql/039)
     expected.push('apiMentoringOverview', 'apiMentoringListMentors', 'apiMentoringSetAvailability', 'apiMentoringRequest', 'apiMentoringRespond', 'apiMentoringEnd', 'apiMentoringSetShare', 'apiMentoringGetMenteeProgress');
     // Agentes de IA (ADR 0007; alfa)

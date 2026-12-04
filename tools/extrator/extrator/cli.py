@@ -118,6 +118,8 @@ def main(argv=None) -> int:
     lp.add_argument("--meses", type=int, default=12)
     lp.add_argument("--destinos", default="")
     sub.add_parser("drive-autorizar", help="na máquina do dono: obtém o refresh token do Google Drive")
+    pn = sub.add_parser("painel", help="roda a fila de pedidos do painel admin (EXTRATOR_TOKEN)")
+    pn.add_argument("--contar", action="store_true", help="só imprime quantos pedidos esperam (sem dependências)")
     a = ap.parse_args(argv)
     if a.cmd in ("sincronizar", "restaurar", "limpar"):
         dados, _ = pastas()
@@ -132,6 +134,13 @@ def main(argv=None) -> int:
         else:
             dst.limpar(dados, destinos, a.meses)
         return 0
+    if a.cmd == "painel":
+        from .painel import pendentes, rodar
+        if a.contar:
+            print(pendentes())
+            return 0
+        r = rodar()
+        return 0 if r["falhas"] == 0 else 1
     if a.cmd == "drive-autorizar":
         from .drive_autorizar import autorizar
         return autorizar()

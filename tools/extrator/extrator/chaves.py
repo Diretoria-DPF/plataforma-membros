@@ -49,6 +49,7 @@ class Chave:
     chamadas: int = 0
     tokens: int = 0
     erros: int = 0
+    ref: str | None = None  # id da chave no painel admin (X3), para devolver o uso
 
     @property
     def rotulo(self) -> str:
