@@ -102,12 +102,15 @@ async function comServiceWorkerDoBlog() {
     check(pronto, 'SW do blog: registrado, no controle e com a tela de falha (/erro) no cache');
     await pg.goto(base + 'blog/__e2e/503', { waitUntil: 'domcontentloaded' });
     check((await pg.textContent('h1').catch(() => '')) === FALHA, 'SW do blog: 503 numa navegação mostra a tela de falha');
+    // Um post lido com rede (o SW guarda a cópia); o servidor local não serve /blog como o Cloudflare (pasta blog/).
+    await pg.goto(base + 'blog/bem-vindo-a-laift', { waitUntil: 'load' });
+    await pg.waitForTimeout(500);
     await context.setOffline(true);
     await pg.goto(base + 'blog/post-que-nunca-abriu', { waitUntil: 'domcontentloaded' }).catch(() => {});
     check((await pg.textContent('h1').catch(() => '')) === FALHA, 'SW do blog: sem rede, post fora do cache mostra a tela de falha');
     check((await pg.textContent('[data-erro-selo]').catch(() => '')) === 'Sem conexão', 'SW do blog: sem rede, o selo diz "Sem conexão"');
-    await pg.goto(base + 'blog', { waitUntil: 'domcontentloaded' }).catch(() => {});
-    check((await pg.locator('.err-cartao').count()) === 0, 'SW do blog: sem rede, a página do blog já visitada abre da cópia');
+    await pg.goto(base + 'blog/bem-vindo-a-laift', { waitUntil: 'domcontentloaded' }).catch(() => {});
+    check((await pg.locator('.err-cartao').count()) === 0 && (await pg.locator('h1').count()) > 0, 'SW do blog: sem rede, o post já lido abre da cópia');
   } finally {
     if (context) await context.setOffline(false).catch(() => {});
     await browser.close();
