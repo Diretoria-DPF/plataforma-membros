@@ -29,6 +29,10 @@ originais do titular. Os itens abaixo seguem as licenças de seus autores.
 | Catálogo de substâncias: PubChem e HSDB (NLM), FDA Inactive Ingredient Database, CAMEO Chemicals (NOAA), NIOSH/OSHA, EPA, PAC Chemical Database (Depto. de Energia), NCI (EUA) | idem | Domínio público | Citar a fonte de cada valor (feito na ficha) |
 | Catálogo de substâncias: Fichas Internacionais de Segurança Química (ICSC), OIT/OMS | ILO/WHO | Uso autorizado pela Diretoria em 04/12/2026 | Citar "ICSC, OIT/OMS" em cada valor (feito na ficha) |
 | Catálogo de substâncias: Wikidata | idem | CC0 | Nenhuma |
+| Catálogo de substâncias: logP experimental, SangsterLogP (Cirino, Sangster, Charochkina, Tetko; doi:10.5281/zenodo.19387552) | `tools/lab/catalogo/externas/dados/` e fichas | CC BY 4.0 | Atribuição (citação na lista de fontes da ficha) |
+| Catálogo de substâncias: logP e pKa experimentais, Bertsch, Suñer, Pinheiro e Zamora (doi:10.5281/zenodo.13208946) | idem | CC BY 4.0 | Atribuição (idem) |
+| Catálogo de substâncias: logP experimental do EPI Suite (EPA), curado por NovaMechanics (doi:10.5281/zenodo.14333718) | idem | CC BY 4.0 | Atribuição (idem) |
+| Catálogo de substâncias: solubilidade aquosa, AqSolDB (Sorkun, Khetan e Er, Sci Data 2019; doi:10.7910/DVN/OVHAW8), sem as linhas vindas de eChemPortal/ECHA | idem | CC0 1.0 | Nenhuma (citamos mesmo assim) |
 | Catálogo de substâncias: classificação GHS do ECHA (C&L Inventory, via PubChem) | idem | Reuso autorizado com citação da fonte | Citar a fonte (feito na ficha) |
 | Catálogo de substâncias: DCB (Anvisa) e RENAME 2024 (Ministério da Saúde) | `tools/lab/catalogo/sementes/` | Atos e documentos públicos | Só nomes, nº DCB e código ATC |
 | Catálogo de substâncias: lista de medicamentos essenciais da OMS | `tools/lab/catalogo/sementes/eml-oms.csv` | CC BY-NC-SA 3.0 IGO | **Só os nomes**, como lista-semente; nenhum texto da OMS é copiado nem publicado |

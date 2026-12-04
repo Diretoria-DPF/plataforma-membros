@@ -20,7 +20,7 @@ import { fileURLToPath } from 'node:url';
 
 const AQUI = path.dirname(fileURLToPath(import.meta.url));
 const DIR_DADOS = path.join(AQUI, 'externas', 'dados');
-const DIR_CATALOGO = path.resolve(AQUI, '..', '..', 'frontend', 'modulos', 'laboratorio', 'catalogo');
+const DIR_CATALOGO = path.resolve(AQUI, '..', '..', '..', 'frontend', 'modulos', 'laboratorio', 'catalogo');
 
 /** Propriedade externa → chave em ficha.experimentais e faixa plausível (fora dela o valor é descartado). */
 export const PROPRIEDADES = {

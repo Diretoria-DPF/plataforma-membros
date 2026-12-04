@@ -1,0 +1,1155 @@
+{
+ "fonte": {
+  "chave": "zenodo-13208946",
+  "nome": "Experimental n-octanol/water Partition/Distribution Coefficients Database for Small Molecules",
+  "url": "https://doi.org/10.5281/zenodo.13208946",
+  "licenca": "CC BY 4.0",
+  "citacao": "Bertsch E, Suñer S, Pinheiro S, Zamora WJ. Experimental n-octanol/water Partition/Distribution Coefficients Database for Small Molecules. Zenodo, 2024. doi:10.5281/zenodo.13208946 (ChemPhysChem, doi:10.1002/cphc.202300548)",
+  "versao": "LOGD_DATABASE_AUG24 (2024-08-04)"
+ },
+ "registros": [
+  {
+   "inchikey": "OVSKIKFHRZPJSS-UHFFFAOYSA-N",
+   "propriedade": "logp",
+   "valor": 2.78,
+   "texto": "2.78",
+   "referencia": "ref. nº 1,24 da lista do conjunto (Bertsch et al. 2024, ChemPhysChem); método: Potentiometric",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "OVSKIKFHRZPJSS-UHFFFAOYSA-N",
+   "propriedade": "pka",
+   "valor": 2.73,
+   "texto": "2.73",
+   "referencia": "ref. nº 1 da lista do conjunto (Bertsch et al. 2024, ChemPhysChem)",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "GOEMGAFJFRBGGG-UHFFFAOYSA-N",
+   "propriedade": "logp",
+   "valor": 1.82,
+   "texto": "1.82",
+   "referencia": "ref. nº 31 da lista do conjunto (Bertsch et al. 2024, ChemPhysChem); método: Counter-current chromatography",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "GOEMGAFJFRBGGG-UHFFFAOYSA-N",
+   "propriedade": "pka",
+   "valor": 9.52,
+   "texto": "9.52",
+   "referencia": "ref. nº 1,6 da lista do conjunto (Bertsch et al. 2024, ChemPhysChem)",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "PAZJSJFMUHDSTF-UHFFFAOYSA-N",
+   "propriedade": "logp",
+   "valor": 3.14,
+   "texto": "3.14",
+   "referencia": "ref. nº 31 da lista do conjunto (Bertsch et al. 2024, ChemPhysChem); método: Counter-current chromatography",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "PAZJSJFMUHDSTF-UHFFFAOYSA-N",
+   "propriedade": "pka",
+   "valor": 9.62,
+   "texto": "9.62",
+   "referencia": "ref. nº 1,6 da lista do conjunto (Bertsch et al. 2024, ChemPhysChem)",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "IYIKLHRQXLHMJQ-UHFFFAOYSA-N",
+   "propriedade": "logp",
+   "valor": 7.8,
+   "texto": "7.8",
+   "referencia": "ref. nº 1,26 da lista do conjunto (Bertsch et al. 2024, ChemPhysChem); método: Potentiometric",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "IYIKLHRQXLHMJQ-UHFFFAOYSA-N",
+   "propriedade": "pka",
+   "valor": 9.06,
+   "texto": "9.06",
+   "referencia": "ref. nº 1 da lista do conjunto (Bertsch et al. 2024, ChemPhysChem)",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "KRMDCWKBEZIMAB-UHFFFAOYSA-N",
+   "propriedade": "logp",
+   "valor": 4.62,
+   "texto": "4.62",
+   "referencia": "ref. nº 1 da lista do conjunto (Bertsch et al. 2024, ChemPhysChem); método: Potentiometric",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "KRMDCWKBEZIMAB-UHFFFAOYSA-N",
+   "propriedade": "pka",
+   "valor": 9.4,
+   "texto": "9.4",
+   "referencia": "ref. nº 1 da lista do conjunto (Bertsch et al. 2024, ChemPhysChem)",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "HTIQEAQVCYTUBX-UHFFFAOYSA-N",
+   "propriedade": "logp",
+   "valor": 3.74,
+   "texto": "3.74",
+   "referencia": "ref. nº 1 da lista do conjunto (Bertsch et al. 2024, ChemPhysChem); método: Potentiometric",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "HTIQEAQVCYTUBX-UHFFFAOYSA-N",
+   "propriedade": "pka",
+   "valor": 9.4,
+   "texto": "9.4",
+   "referencia": "ref. nº 1,17 da lista do conjunto (Bertsch et al. 2024, ChemPhysChem)",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "OGHNVEJMJSYVRP-UHFFFAOYSA-N",
+   "propriedade": "logp",
+   "valor": 4.14,
+   "texto": "4.14",
+   "referencia": "ref. nº 1,26 da lista do conjunto (Bertsch et al. 2024, ChemPhysChem); método: Potentiometric",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "OGHNVEJMJSYVRP-UHFFFAOYSA-N",
+   "propriedade": "pka",
+   "valor": 7.8,
+   "texto": "7.8",
+   "referencia": "ref. nº 1,11 da lista do conjunto (Bertsch et al. 2024, ChemPhysChem)",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "ZPEIMTDSQAKGNT-UHFFFAOYSA-N",
+   "propriedade": "logp",
+   "valor": 5.4,
+   "texto": "5.4",
+   "referencia": "ref. nº 1,24 da lista do conjunto (Bertsch et al. 2024, ChemPhysChem); método: Potentiometric",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "ZPEIMTDSQAKGNT-UHFFFAOYSA-N",
+   "propriedade": "pka",
+   "valor": 9.3,
+   "texto": "9.3",
+   "referencia": "ref. nº 1,17 da lista do conjunto (Bertsch et al. 2024, ChemPhysChem)",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "MYSWGUAQZAJSOK-UHFFFAOYSA-N",
+   "propriedade": "logp",
+   "valor": -1.08,
+   "texto": "-1.08",
+   "referencia": "ref. nº 1 da lista do conjunto (Bertsch et al. 2024, ChemPhysChem); método: Potentiometric",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "MYSWGUAQZAJSOK-UHFFFAOYSA-N",
+   "propriedade": "pka",
+   "valor": 6.09,
+   "texto": "6.09",
+   "referencia": "ref. nº 1,7 da lista do conjunto (Bertsch et al. 2024, ChemPhysChem)",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "JWPGJSVJDAJRLW-UHFFFAOYSA-N",
+   "propriedade": "logp",
+   "valor": 0.85,
+   "texto": "0.85",
+   "referencia": "ref. nº 1,24 da lista do conjunto (Bertsch et al. 2024, ChemPhysChem); método: Potentiometric",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "JWPGJSVJDAJRLW-UHFFFAOYSA-N",
+   "propriedade": "pka",
+   "valor": 11.9,
+   "texto": "11.9",
+   "referencia": "ref. nº 1 da lista do conjunto (Bertsch et al. 2024, ChemPhysChem)",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "MEZLKOACVSPNER-UHFFFAOYSA-N",
+   "propriedade": "logp",
+   "valor": 2.9,
+   "texto": "2.9",
+   "referencia": "ref. nº 1,26 da lista do conjunto (Bertsch et al. 2024, ChemPhysChem); método: Potentiometric",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "MEZLKOACVSPNER-UHFFFAOYSA-N",
+   "propriedade": "pka",
+   "valor": 7.47,
+   "texto": "7.47",
+   "referencia": "ref. nº 1,6 da lista do conjunto (Bertsch et al. 2024, ChemPhysChem)",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "HCYAFALTSJYZDH-UHFFFAOYSA-N",
+   "propriedade": "logp",
+   "valor": 3.79,
+   "texto": "3.79",
+   "referencia": "ref. nº 1,27 da lista do conjunto (Bertsch et al. 2024, ChemPhysChem); método: RP-HPLC",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "HCYAFALTSJYZDH-UHFFFAOYSA-N",
+   "propriedade": "pka",
+   "valor": 10.42,
+   "texto": "10.42",
+   "referencia": "ref. nº 1,6 da lista do conjunto (Bertsch et al. 2024, ChemPhysChem)",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "DCOPUUMXTXDBNB-UHFFFAOYSA-N",
+   "propriedade": "logp",
+   "valor": 4.51,
+   "texto": "4.51",
+   "referencia": "ref. nº 1,2,18,16 da lista do conjunto (Bertsch et al. 2024, ChemPhysChem); método: Shake flask",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "DCOPUUMXTXDBNB-UHFFFAOYSA-N",
+   "propriedade": "pka",
+   "valor": 4.15,
+   "texto": "4.15",
+   "referencia": "ref. nº 1,18,19 da lista do conjunto (Bertsch et al. 2024, ChemPhysChem)",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "ZZVUWRFHKOJYTH-UHFFFAOYSA-N",
+   "propriedade": "logp",
+   "valor": 3.18,
+   "texto": "3.18",
+   "referencia": "ref. nº 1,27 da lista do conjunto (Bertsch et al. 2024, ChemPhysChem); método: RP-HPLC",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "ZZVUWRFHKOJYTH-UHFFFAOYSA-N",
+   "propriedade": "pka",
+   "valor": 8.98,
+   "texto": "8.98",
+   "referencia": "ref. nº 1,6 da lista do conjunto (Bertsch et al. 2024, ChemPhysChem)",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "XUFQPHANEAPEMJ-UHFFFAOYSA-N",
+   "propriedade": "logp",
+   "valor": -0.81,
+   "texto": "-0.81",
+   "referencia": "ref. nº 1 da lista do conjunto (Bertsch et al. 2024, ChemPhysChem); método: Potentiometric",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "XUFQPHANEAPEMJ-UHFFFAOYSA-N",
+   "propriedade": "pka",
+   "valor": 6.76,
+   "texto": "6.76",
+   "referencia": "ref. nº 1,9,12 da lista do conjunto (Bertsch et al. 2024, ChemPhysChem)",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "LPEPZBJOKDYZAD-UHFFFAOYSA-N",
+   "propriedade": "logp",
+   "valor": 5.25,
+   "texto": "5.25",
+   "referencia": "ref. nº 2 da lista do conjunto (Bertsch et al. 2024, ChemPhysChem); método: Shake flask",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "LPEPZBJOKDYZAD-UHFFFAOYSA-N",
+   "propriedade": "pka",
+   "valor": 3.97,
+   "texto": "3.97",
+   "referencia": "ref. nº 1,6,14 da lista do conjunto (Bertsch et al. 2024, ChemPhysChem)",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "LNEPOXFFQSENCJ-UHFFFAOYSA-N",
+   "propriedade": "logp",
+   "valor": 3.67,
+   "texto": "3.67",
+   "referencia": "ref. nº 1,27 da lista do conjunto (Bertsch et al. 2024, ChemPhysChem); método: RP-HPLC",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "LNEPOXFFQSENCJ-UHFFFAOYSA-N",
+   "propriedade": "pka",
+   "valor": 8.66,
+   "texto": "8.66",
+   "referencia": "ref. nº 1 da lista do conjunto (Bertsch et al. 2024, ChemPhysChem)",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "JZUFKLXOESDKRF-UHFFFAOYSA-N",
+   "propriedade": "logp",
+   "valor": -0.03,
+   "texto": "-0.03",
+   "referencia": "ref. nº 1 da lista do conjunto (Bertsch et al. 2024, ChemPhysChem); método: Potentiometric",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "JZUFKLXOESDKRF-UHFFFAOYSA-N",
+   "propriedade": "pka",
+   "valor": 7.9,
+   "texto": "7.9",
+   "referencia": "ref. nº 1 da lista do conjunto (Bertsch et al. 2024, ChemPhysChem)",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "HEFNNWSXXWATRW-UHFFFAOYSA-N",
+   "propriedade": "logp",
+   "valor": 4.13,
+   "texto": "4.13",
+   "referencia": "ref. nº 1,16 da lista do conjunto (Bertsch et al. 2024, ChemPhysChem); método: Potentiometric",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "HEFNNWSXXWATRW-UHFFFAOYSA-N",
+   "propriedade": "pka",
+   "valor": 4.91,
+   "texto": "4.91",
+   "referencia": "ref. nº 1,6,16 da lista do conjunto (Bertsch et al. 2024, ChemPhysChem)",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "BCGWQEUPMDMJNV-UHFFFAOYSA-N",
+   "propriedade": "logp",
+   "valor": 4.39,
+   "texto": "4.39",
+   "referencia": "ref. nº 1,27 da lista do conjunto (Bertsch et al. 2024, ChemPhysChem); método: RP-HPLC",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "BCGWQEUPMDMJNV-UHFFFAOYSA-N",
+   "propriedade": "pka",
+   "valor": 9.4,
+   "texto": "9.4",
+   "referencia": "ref. nº 1,6 da lista do conjunto (Bertsch et al. 2024, ChemPhysChem)",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "CGIGDMFJXJATDK-UHFFFAOYSA-N",
+   "propriedade": "logp",
+   "valor": 4.27,
+   "texto": "4.27",
+   "referencia": "ref. nº 2 da lista do conjunto (Bertsch et al. 2024, ChemPhysChem); método: Shake flask",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "CGIGDMFJXJATDK-UHFFFAOYSA-N",
+   "propriedade": "pka",
+   "valor": 4.5,
+   "texto": "4.5",
+   "referencia": "ref. nº 1,6 da lista do conjunto (Bertsch et al. 2024, ChemPhysChem)",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "DKYWVDODHFEZIM-UHFFFAOYSA-N",
+   "propriedade": "logp",
+   "valor": 3.12,
+   "texto": "3.12",
+   "referencia": "ref. nº 2 da lista do conjunto (Bertsch et al. 2024, ChemPhysChem); método: Shake flask",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "DKYWVDODHFEZIM-UHFFFAOYSA-N",
+   "propriedade": "pka",
+   "valor": 4.45,
+   "texto": "4.45",
+   "referencia": "ref. nº 1 da lista do conjunto (Bertsch et al. 2024, ChemPhysChem)",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "NNJVILVZKWQKPM-UHFFFAOYSA-N",
+   "propriedade": "logp",
+   "valor": 2.44,
+   "texto": "2.44",
+   "referencia": "ref. nº 1,18,23 da lista do conjunto (Bertsch et al. 2024, ChemPhysChem); método: Ultrasonic agitation",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "NNJVILVZKWQKPM-UHFFFAOYSA-N",
+   "propriedade": "pka",
+   "valor": 7.96,
+   "texto": "7.96",
+   "referencia": "ref. nº 1,4,6,18 da lista do conjunto (Bertsch et al. 2024, ChemPhysChem)",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "ZRVUJXDFFKFLMG-UHFFFAOYSA-N",
+   "propriedade": "logp",
+   "valor": 3.01,
+   "texto": "3.01",
+   "referencia": "ref. nº 29 da lista do conjunto (Bertsch et al. 2024, ChemPhysChem); método: Potentiometric",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "ZRVUJXDFFKFLMG-UHFFFAOYSA-N",
+   "propriedade": "pka",
+   "valor": 4.08,
+   "texto": "4.08",
+   "referencia": "ref. nº 1,26 da lista do conjunto (Bertsch et al. 2024, ChemPhysChem)",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "BQIPXWYNLPYNHW-UHFFFAOYSA-N",
+   "propriedade": "logp",
+   "valor": 2.59,
+   "texto": "2.59",
+   "referencia": "ref. nº 31 da lista do conjunto (Bertsch et al. 2024, ChemPhysChem); método: Counter-current chromatography",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "BQIPXWYNLPYNHW-UHFFFAOYSA-N",
+   "propriedade": "pka",
+   "valor": 9.18,
+   "texto": "9.18",
+   "referencia": "ref. nº 1 da lista do conjunto (Bertsch et al. 2024, ChemPhysChem)",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "IUBSYMUCCVWXPE-UHFFFAOYSA-N",
+   "propriedade": "logp",
+   "valor": 1.88,
+   "texto": "1.88",
+   "referencia": "ref. nº 31 da lista do conjunto (Bertsch et al. 2024, ChemPhysChem); método: Counter-current chromatography",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "IUBSYMUCCVWXPE-UHFFFAOYSA-N",
+   "propriedade": "pka",
+   "valor": 9.67,
+   "texto": "9.67",
+   "referencia": "ref. nº 1,6 da lista do conjunto (Bertsch et al. 2024, ChemPhysChem)",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "PHVGLTMQBUFIQQ-UHFFFAOYSA-N",
+   "propriedade": "logp",
+   "valor": 4.39,
+   "texto": "4.39",
+   "referencia": "ref. nº 1 da lista do conjunto (Bertsch et al. 2024, ChemPhysChem); método: Potentiometric",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "PHVGLTMQBUFIQQ-UHFFFAOYSA-N",
+   "propriedade": "pka",
+   "valor": 9.7,
+   "texto": "9.7",
+   "referencia": "ref. nº 1 da lista do conjunto (Bertsch et al. 2024, ChemPhysChem)",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "GSDSWSVVBLHKDQ-UHFFFAOYSA-N",
+   "propriedade": "logp",
+   "valor": -0.39,
+   "texto": "-0.39",
+   "referencia": "ref. nº 30 da lista do conjunto (Bertsch et al. 2024, ChemPhysChem); método: Shake flask",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "GSDSWSVVBLHKDQ-UHFFFAOYSA-N",
+   "propriedade": "pka",
+   "valor": 6.05,
+   "texto": "6.05",
+   "referencia": "ref. nº 1 da lista do conjunto (Bertsch et al. 2024, ChemPhysChem)",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "CEMAWMOMDPGJMB-UHFFFAOYSA-N",
+   "propriedade": "logp",
+   "valor": 2.3,
+   "texto": "2.3",
+   "referencia": "ref. nº 31 da lista do conjunto (Bertsch et al. 2024, ChemPhysChem); método: Counter-current chromatography",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "CEMAWMOMDPGJMB-UHFFFAOYSA-N",
+   "propriedade": "pka",
+   "valor": 9.58,
+   "texto": "9.58",
+   "referencia": "ref. nº 1,21 da lista do conjunto (Bertsch et al. 2024, ChemPhysChem)",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "XQYZDYMELSJDRZ-UHFFFAOYSA-N",
+   "propriedade": "logp",
+   "valor": 2.95,
+   "texto": "2.95",
+   "referencia": "ref. nº 1,26 da lista do conjunto (Bertsch et al. 2024, ChemPhysChem); método: Potentiometric",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "XQYZDYMELSJDRZ-UHFFFAOYSA-N",
+   "propriedade": "pka",
+   "valor": 8.07,
+   "texto": "8.07",
+   "referencia": "ref. nº 1,3,6 da lista do conjunto (Bertsch et al. 2024, ChemPhysChem)",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "QPFYXYFORQJZEC-UHFFFAOYSA-N",
+   "propriedade": "logp",
+   "valor": 3.31,
+   "texto": "3.31",
+   "referencia": "ref. nº 1 da lista do conjunto (Bertsch et al. 2024, ChemPhysChem); método: Potentiometric",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "QPFYXYFORQJZEC-UHFFFAOYSA-N",
+   "propriedade": "pka",
+   "valor": 5.05,
+   "texto": "5.05",
+   "referencia": "ref. nº 1 da lista do conjunto (Bertsch et al. 2024, ChemPhysChem)",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "JZQKKSLKJUAGIC-UHFFFAOYSA-N",
+   "propriedade": "logp",
+   "valor": 1.89,
+   "texto": "1.89",
+   "referencia": "ref. nº 31 da lista do conjunto (Bertsch et al. 2024, ChemPhysChem); método: Counter-current chromatography",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "JZQKKSLKJUAGIC-UHFFFAOYSA-N",
+   "propriedade": "pka",
+   "valor": 9.25,
+   "texto": "9.25",
+   "referencia": "ref. nº 1,6 da lista do conjunto (Bertsch et al. 2024, ChemPhysChem)",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "INDBQLZJXZLFIT-UHFFFAOYSA-N",
+   "propriedade": "logp",
+   "valor": 3,
+   "texto": "3",
+   "referencia": "ref. nº 1 da lista do conjunto (Bertsch et al. 2024, ChemPhysChem); método: Potentiometric",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "INDBQLZJXZLFIT-UHFFFAOYSA-N",
+   "propriedade": "pka",
+   "valor": 10.03,
+   "texto": "10.03",
+   "referencia": "ref. nº 1 da lista do conjunto (Bertsch et al. 2024, ChemPhysChem)",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "DBABZHXKTCFAPX-UHFFFAOYSA-N",
+   "propriedade": "logp",
+   "valor": 3.7,
+   "texto": "3.7",
+   "referencia": "ref. nº 1 da lista do conjunto (Bertsch et al. 2024, ChemPhysChem); método: Potentiometric",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "DBABZHXKTCFAPX-UHFFFAOYSA-N",
+   "propriedade": "pka",
+   "valor": 3.4,
+   "texto": "3.4",
+   "referencia": "ref. nº 1 da lista do conjunto (Bertsch et al. 2024, ChemPhysChem)",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "MFDFERRIHVXMIY-UHFFFAOYSA-N",
+   "propriedade": "logp",
+   "valor": 2.14,
+   "texto": "2.14",
+   "referencia": "ref. nº 1,16 da lista do conjunto (Bertsch et al. 2024, ChemPhysChem); método: Potentiometric",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "MFDFERRIHVXMIY-UHFFFAOYSA-N",
+   "propriedade": "pka",
+   "valor": 8.05,
+   "texto": "8.05",
+   "referencia": "ref. nº 1,6,16 da lista do conjunto (Bertsch et al. 2024, ChemPhysChem)",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "AQHHHDLHHXJYJD-UHFFFAOYSA-N",
+   "propriedade": "logp",
+   "valor": 3.41,
+   "texto": "3.41",
+   "referencia": "ref. nº 31 da lista do conjunto (Bertsch et al. 2024, ChemPhysChem); método: Counter-current chromatography",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "AQHHHDLHHXJYJD-UHFFFAOYSA-N",
+   "propriedade": "pka",
+   "valor": 9.42,
+   "texto": "9.42",
+   "referencia": "ref. nº 1,3,6,13,19 da lista do conjunto (Bertsch et al. 2024, ChemPhysChem)",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "LXNHXLLTXMVWPM-UHFFFAOYSA-N",
+   "propriedade": "logp",
+   "valor": -0.5,
+   "texto": "-0.5",
+   "referencia": "ref. nº 1,24 da lista do conjunto (Bertsch et al. 2024, ChemPhysChem); método: Potentiometric",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "LXNHXLLTXMVWPM-UHFFFAOYSA-N",
+   "propriedade": "pka",
+   "valor": 5.1,
+   "texto": "5.1",
+   "referencia": "ref. nº 1,8 da lista do conjunto (Bertsch et al. 2024, ChemPhysChem)",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "ZBMZVLHSJCTVON-UHFFFAOYSA-N",
+   "propriedade": "logp",
+   "valor": -0.77,
+   "texto": "-0.77",
+   "referencia": "ref. nº 31 da lista do conjunto (Bertsch et al. 2024, ChemPhysChem); método: Counter-current chromatography",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "ZBMZVLHSJCTVON-UHFFFAOYSA-N",
+   "propriedade": "pka",
+   "valor": 8.29,
+   "texto": "8.29",
+   "referencia": "ref. nº 1,6,19 da lista do conjunto (Bertsch et al. 2024, ChemPhysChem)",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "NCEXYHBECQHGNR-UHFFFAOYSA-N",
+   "propriedade": "logp",
+   "valor": 3.61,
+   "texto": "3.61",
+   "referencia": "ref. nº 1 da lista do conjunto (Bertsch et al. 2024, ChemPhysChem); método: Potentiometric",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "NCEXYHBECQHGNR-UHFFFAOYSA-N",
+   "propriedade": "pka",
+   "valor": 2.53,
+   "texto": "2.53",
+   "referencia": "ref. nº 1,6 da lista do conjunto (Bertsch et al. 2024, ChemPhysChem)",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "GUGOEEXESWIERI-UHFFFAOYSA-N",
+   "propriedade": "logp",
+   "valor": 5.52,
+   "texto": "5.52",
+   "referencia": "ref. nº 1 da lista do conjunto (Bertsch et al. 2024, ChemPhysChem); método: Potentiometric",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "GUGOEEXESWIERI-UHFFFAOYSA-N",
+   "propriedade": "pka",
+   "valor": 8.91,
+   "texto": "8.91",
+   "referencia": "ref. nº 1 da lista do conjunto (Bertsch et al. 2024, ChemPhysChem)",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "IEDVJHCEMCRBQM-UHFFFAOYSA-N",
+   "propriedade": "logp",
+   "valor": 0.83,
+   "texto": "0.83",
+   "referencia": "ref. nº 1 da lista do conjunto (Bertsch et al. 2024, ChemPhysChem); método: Potentiometric",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "IEDVJHCEMCRBQM-UHFFFAOYSA-N",
+   "propriedade": "pka",
+   "valor": 7.12,
+   "texto": "7.12",
+   "referencia": "ref. nº 1,6,7,14 da lista do conjunto (Bertsch et al. 2024, ChemPhysChem)",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "SGTNSNPWRIOYBX-UHFFFAOYSA-N",
+   "propriedade": "logp",
+   "valor": 4.33,
+   "texto": "4.33",
+   "referencia": "ref. nº 1 da lista do conjunto (Bertsch et al. 2024, ChemPhysChem); método: Potentiometric",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "SGTNSNPWRIOYBX-UHFFFAOYSA-N",
+   "propriedade": "pka",
+   "valor": 8.81,
+   "texto": "8.81",
+   "referencia": "ref. nº 1,15 da lista do conjunto (Bertsch et al. 2024, ChemPhysChem)",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "PJVWKTKQMONHTI-UHFFFAOYSA-N",
+   "propriedade": "logp",
+   "valor": 3.54,
+   "texto": "3.54",
+   "referencia": "ref. nº 1,16 da lista do conjunto (Bertsch et al. 2024, ChemPhysChem); método: Potentiometric",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "PJVWKTKQMONHTI-UHFFFAOYSA-N",
+   "propriedade": "pka",
+   "valor": 4.94,
+   "texto": "4.94",
+   "referencia": "ref. nº 1,16 da lista do conjunto (Bertsch et al. 2024, ChemPhysChem)",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "IEDVJHCEMCRBQM-UHFFFAOYSA-N",
+   "propriedade": "logp",
+   "valor": 0.91,
+   "texto": "0.91",
+   "referencia": "ref. nº 2 da lista do conjunto (Bertsch et al. 2024, ChemPhysChem); método: Shake flask",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "IEDVJHCEMCRBQM-UHFFFAOYSA-N",
+   "propriedade": "pka",
+   "valor": 7.12,
+   "texto": "7.12",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "YGSDEFSMJLZEOE-UHFFFAOYSA-N",
+   "propriedade": "logp",
+   "valor": 2.26,
+   "texto": "2.26",
+   "referencia": "ref. nº 2 da lista do conjunto (Bertsch et al. 2024, ChemPhysChem); método: Shake flask",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "YGSDEFSMJLZEOE-UHFFFAOYSA-N",
+   "propriedade": "pka",
+   "valor": 2.97,
+   "texto": "2.97",
+   "referencia": "ref. nº 6 da lista do conjunto (Bertsch et al. 2024, ChemPhysChem)",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "HUPFGZXOMWLGNK-UHFFFAOYSA-N",
+   "propriedade": "logp",
+   "valor": 4.44,
+   "texto": "4.44",
+   "referencia": "ref. nº 2 da lista do conjunto (Bertsch et al. 2024, ChemPhysChem); método: Shake flask",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "HUPFGZXOMWLGNK-UHFFFAOYSA-N",
+   "propriedade": "pka",
+   "valor": 3.3,
+   "texto": "3.3",
+   "referencia": "ref. nº pubChem da lista do conjunto (Bertsch et al. 2024, ChemPhysChem)",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "UPSPUYADGBWSHF-UHFFFAOYSA-N",
+   "propriedade": "logp",
+   "valor": 2.79,
+   "texto": "2.79",
+   "referencia": "ref. nº 2 da lista do conjunto (Bertsch et al. 2024, ChemPhysChem); método: Shake flask",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "UPSPUYADGBWSHF-UHFFFAOYSA-N",
+   "propriedade": "pka",
+   "valor": 3.5,
+   "texto": "3.5",
+   "referencia": "ref. nº pubChem da lista do conjunto (Bertsch et al. 2024, ChemPhysChem)",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "HYYBABOKPJLUIN-UHFFFAOYSA-N",
+   "propriedade": "logp",
+   "valor": 5.12,
+   "texto": "5.12",
+   "referencia": "ref. nº 2 da lista do conjunto (Bertsch et al. 2024, ChemPhysChem); método: Shake flask",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "HYYBABOKPJLUIN-UHFFFAOYSA-N",
+   "propriedade": "pka",
+   "valor": 4.2,
+   "texto": "4.2",
+   "referencia": "ref. nº pubChem da lista do conjunto (Bertsch et al. 2024, ChemPhysChem)",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "DCOPUUMXTXDBNB-UHFFFAOYSA-N",
+   "propriedade": "logp",
+   "valor": 4.51,
+   "texto": "4.51",
+   "referencia": "ref. nº 2 da lista do conjunto (Bertsch et al. 2024, ChemPhysChem); método: Shake flask",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "DCOPUUMXTXDBNB-UHFFFAOYSA-N",
+   "propriedade": "pka",
+   "valor": 4.15,
+   "texto": "4.15",
+   "referencia": "ref. nº 19 da lista do conjunto (Bertsch et al. 2024, ChemPhysChem)",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "HEFNNWSXXWATRW-UHFFFAOYSA-N",
+   "propriedade": "logp",
+   "valor": 3.97,
+   "texto": "3.97",
+   "referencia": "ref. nº 2,16 da lista do conjunto (Bertsch et al. 2024, ChemPhysChem); método: Shake flask",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "HEFNNWSXXWATRW-UHFFFAOYSA-N",
+   "propriedade": "pka",
+   "valor": 5.2,
+   "texto": "5.2",
+   "referencia": "ref. nº 1,6,16 da lista do conjunto (Bertsch et al. 2024, ChemPhysChem)",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "RJMIEHBSYVWVIN-UHFFFAOYSA-N",
+   "propriedade": "logp",
+   "valor": 2.77,
+   "texto": "2.77",
+   "referencia": "ref. nº 2 da lista do conjunto (Bertsch et al. 2024, ChemPhysChem); método: Shake flask",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "RJMIEHBSYVWVIN-UHFFFAOYSA-N",
+   "propriedade": "pka",
+   "valor": 4.6,
+   "texto": "4.6",
+   "referencia": "ref. nº 20 da lista do conjunto (Bertsch et al. 2024, ChemPhysChem)",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "DKYWVDODHFEZIM-UHFFFAOYSA-N",
+   "propriedade": "pka",
+   "valor": 3.98,
+   "texto": "3.98",
+   "referencia": "ref. nº 20 da lista do conjunto (Bertsch et al. 2024, ChemPhysChem)",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "JOATXPAWOHTVSZ-UHFFFAOYSA-N",
+   "propriedade": "logp",
+   "valor": 1.92,
+   "texto": "1.92",
+   "referencia": "ref. nº 2 da lista do conjunto (Bertsch et al. 2024, ChemPhysChem); método: Shake flask",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "JOATXPAWOHTVSZ-UHFFFAOYSA-N",
+   "propriedade": "pka",
+   "valor": 9.66,
+   "texto": "9.66",
+   "referencia": "ref. nº pubChem da lista do conjunto (Bertsch et al. 2024, ChemPhysChem)",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "PWWVAXIEGOYWEE-UHFFFAOYSA-N",
+   "propriedade": "logp",
+   "valor": 4.75,
+   "texto": "4.75",
+   "referencia": "ref. nº 4 da lista do conjunto (Bertsch et al. 2024, ChemPhysChem); método: Shake flask",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "PWWVAXIEGOYWEE-UHFFFAOYSA-N",
+   "propriedade": "pka",
+   "valor": 9.11,
+   "texto": "9.11",
+   "referencia": "ref. nº 4,16 da lista do conjunto (Bertsch et al. 2024, ChemPhysChem)",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "NZLBHDRPUJLHCE-UHFFFAOYSA-N",
+   "propriedade": "logp",
+   "valor": 4.86,
+   "texto": "4.86",
+   "referencia": "ref. nº 2 da lista do conjunto (Bertsch et al. 2024, ChemPhysChem); método: Shake flask",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "NZLBHDRPUJLHCE-UHFFFAOYSA-N",
+   "propriedade": "pka",
+   "valor": 9.95,
+   "texto": "9.95",
+   "referencia": "ref. nº 10 da lista do conjunto (Bertsch et al. 2024, ChemPhysChem)",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "DJBNUMBKLMJRSA-UHFFFAOYSA-N",
+   "propriedade": "logp",
+   "valor": 3.78,
+   "texto": "3.78",
+   "referencia": "ref. nº 2 da lista do conjunto (Bertsch et al. 2024, ChemPhysChem); método: Shake flask",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "DJBNUMBKLMJRSA-UHFFFAOYSA-N",
+   "propriedade": "pka",
+   "valor": 9.53,
+   "texto": "9.53",
+   "referencia": "ref. nº 10 da lista do conjunto (Bertsch et al. 2024, ChemPhysChem)",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "JWHAUXFOSRPERK-UHFFFAOYSA-N",
+   "propriedade": "logp",
+   "valor": 4.63,
+   "texto": "4.63",
+   "referencia": "ref. nº 4 da lista do conjunto (Bertsch et al. 2024, ChemPhysChem); método: Shake flask",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "JWHAUXFOSRPERK-UHFFFAOYSA-N",
+   "propriedade": "pka",
+   "valor": 9.62,
+   "texto": "9.62",
+   "referencia": "ref. nº 4,10 da lista do conjunto (Bertsch et al. 2024, ChemPhysChem)",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "UVTNFZQICZKOEM-UHFFFAOYSA-N",
+   "propriedade": "logp",
+   "valor": 2.58,
+   "texto": "2.58",
+   "referencia": "ref. nº 2 da lista do conjunto (Bertsch et al. 2024, ChemPhysChem); método: Shake flask",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "UVTNFZQICZKOEM-UHFFFAOYSA-N",
+   "propriedade": "pka",
+   "valor": 10.66,
+   "texto": "10.66",
+   "referencia": "ref. nº 4,10 da lista do conjunto (Bertsch et al. 2024, ChemPhysChem)",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "VLPIATFUUWWMKC-UHFFFAOYSA-N",
+   "propriedade": "logp",
+   "valor": 2.15,
+   "texto": "2.15",
+   "referencia": "ref. nº 2 da lista do conjunto (Bertsch et al. 2024, ChemPhysChem); método: Shake flask",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "VLPIATFUUWWMKC-UHFFFAOYSA-N",
+   "propriedade": "pka",
+   "valor": 9.19,
+   "texto": "9.19",
+   "referencia": "ref. nº 4,10 da lista do conjunto (Bertsch et al. 2024, ChemPhysChem)",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "METKIMKYRPQLGS-UHFFFAOYSA-N",
+   "propriedade": "logp",
+   "valor": 0.78,
+   "texto": "0.78",
+   "referencia": "ref. nº 2 da lista do conjunto (Bertsch et al. 2024, ChemPhysChem); método: Shake flask",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "METKIMKYRPQLGS-UHFFFAOYSA-N",
+   "propriedade": "pka",
+   "valor": 9.6,
+   "texto": "9.6",
+   "referencia": "ref. nº 6,10,19 da lista do conjunto (Bertsch et al. 2024, ChemPhysChem)",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "KLBQZWRITKRQQV-UHFFFAOYSA-N",
+   "propriedade": "logp",
+   "valor": 5.99,
+   "texto": "5.99",
+   "referencia": "ref. nº 2 da lista do conjunto (Bertsch et al. 2024, ChemPhysChem); método: Shake flask",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "KLBQZWRITKRQQV-UHFFFAOYSA-N",
+   "propriedade": "pka",
+   "valor": 9.59,
+   "texto": "9.59",
+   "referencia": "ref. nº 16,10,18 da lista do conjunto (Bertsch et al. 2024, ChemPhysChem)",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "XCTYLCDETUVOIP-UHFFFAOYSA-N",
+   "propriedade": "logp",
+   "valor": 5.18,
+   "texto": "5.18",
+   "referencia": "ref. nº 2 da lista do conjunto (Bertsch et al. 2024, ChemPhysChem); método: Shake flask",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "XCTYLCDETUVOIP-UHFFFAOYSA-N",
+   "propriedade": "pka",
+   "valor": 8.12,
+   "texto": "8.12",
+   "referencia": "ref. nº 10,16 da lista do conjunto (Bertsch et al. 2024, ChemPhysChem)",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "ZZHLYYDVIOPZBE-UHFFFAOYSA-N",
+   "propriedade": "logp",
+   "valor": 4.81,
+   "texto": "4.81",
+   "referencia": "ref. nº 2 da lista do conjunto (Bertsch et al. 2024, ChemPhysChem); método: Shake flask",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "ZZHLYYDVIOPZBE-UHFFFAOYSA-N",
+   "propriedade": "pka",
+   "valor": 9.11,
+   "texto": "9.11",
+   "referencia": "ref. nº 10 da lista do conjunto (Bertsch et al. 2024, ChemPhysChem)",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "PLDUPXSUYLZYBN-UHFFFAOYSA-N",
+   "propriedade": "logp",
+   "valor": 4.79,
+   "texto": "4.79",
+   "referencia": "ref. nº 2 da lista do conjunto (Bertsch et al. 2024, ChemPhysChem); método: Shake flask",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "PLDUPXSUYLZYBN-UHFFFAOYSA-N",
+   "propriedade": "pka",
+   "valor": 8.1,
+   "texto": "8.1",
+   "referencia": "ref. nº 10 da lista do conjunto (Bertsch et al. 2024, ChemPhysChem)",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "QTBSBXVTEAMEQO-UHFFFAOYSA-N",
+   "propriedade": "logp",
+   "valor": -0.26,
+   "texto": "-0.26",
+   "referencia": "ref. nº 32 da lista do conjunto (Bertsch et al. 2024, ChemPhysChem); método: Shake flask",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "QTBSBXVTEAMEQO-UHFFFAOYSA-N",
+   "propriedade": "pka",
+   "valor": 4.76,
+   "texto": "4.76",
+   "referencia": "ref. nº 32 da lista do conjunto (Bertsch et al. 2024, ChemPhysChem)",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "WPYMKLBDIGXBTP-UHFFFAOYSA-N",
+   "propriedade": "logp",
+   "valor": 1.95,
+   "texto": "1.95",
+   "referencia": "ref. nº 32 da lista do conjunto (Bertsch et al. 2024, ChemPhysChem); método: Shake flask",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "WPYMKLBDIGXBTP-UHFFFAOYSA-N",
+   "propriedade": "pka",
+   "valor": 4.2,
+   "texto": "4.2",
+   "referencia": "ref. nº 32 da lista do conjunto (Bertsch et al. 2024, ChemPhysChem)",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "RAXXELZNTBOGNW-UHFFFAOYSA-N",
+   "propriedade": "logp",
+   "valor": -0.1,
+   "texto": "-0.1",
+   "referencia": "ref. nº 32 da lista do conjunto (Bertsch et al. 2024, ChemPhysChem); método: Shake flask",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "RAXXELZNTBOGNW-UHFFFAOYSA-N",
+   "propriedade": "pka",
+   "valor": 6.97,
+   "texto": "6.97",
+   "referencia": "ref. nº 32 da lista do conjunto (Bertsch et al. 2024, ChemPhysChem)",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "QQVIHTHCMHWDBS-UHFFFAOYSA-N",
+   "propriedade": "logp",
+   "valor": 1.69,
+   "texto": "1.69",
+   "referencia": "ref. nº 32 da lista do conjunto (Bertsch et al. 2024, ChemPhysChem); método: Shake flask",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "QQVIHTHCMHWDBS-UHFFFAOYSA-N",
+   "propriedade": "pka",
+   "valor": 3.54,
+   "texto": "3.54",
+   "referencia": "ref. nº 32 da lista do conjunto (Bertsch et al. 2024, ChemPhysChem)",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "XNGIFLGASWRNHJ-UHFFFAOYSA-N",
+   "propriedade": "logp",
+   "valor": 0.52,
+   "texto": "0.52",
+   "referencia": "ref. nº 32 da lista do conjunto (Bertsch et al. 2024, ChemPhysChem); método: Shake flask",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "XNGIFLGASWRNHJ-UHFFFAOYSA-N",
+   "propriedade": "pka",
+   "valor": 2.93,
+   "texto": "2.93",
+   "referencia": "ref. nº 32 da lista do conjunto (Bertsch et al. 2024, ChemPhysChem)",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "MUBZPKHOEPUJKR-UHFFFAOYSA-N",
+   "propriedade": "logp",
+   "valor": -0.59,
+   "texto": "-0.59",
+   "referencia": "ref. nº 32 da lista do conjunto (Bertsch et al. 2024, ChemPhysChem); método: Shake flask",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "MUBZPKHOEPUJKR-UHFFFAOYSA-N",
+   "propriedade": "pka",
+   "valor": 1.27,
+   "texto": "1.27",
+   "referencia": "ref. nº 32 da lista do conjunto (Bertsch et al. 2024, ChemPhysChem)",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "YGSDEFSMJLZEOE-UHFFFAOYSA-N",
+   "propriedade": "logp",
+   "valor": 2.21,
+   "texto": "2.21",
+   "referencia": "ref. nº 32 da lista do conjunto (Bertsch et al. 2024, ChemPhysChem); método: Shake flask",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "YGSDEFSMJLZEOE-UHFFFAOYSA-N",
+   "propriedade": "pka",
+   "valor": 2.98,
+   "texto": "2.98",
+   "referencia": "ref. nº 32 da lista do conjunto (Bertsch et al. 2024, ChemPhysChem)",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "ZFXYFBGIUFBOJW-UHFFFAOYSA-N",
+   "propriedade": "logp",
+   "valor": 0.01,
+   "texto": "0.01",
+   "referencia": "ref. nº 32 da lista do conjunto (Bertsch et al. 2024, ChemPhysChem); método: Shake flask",
+   "casamento": "inchikey"
+  },
+  {
+   "inchikey": "ZFXYFBGIUFBOJW-UHFFFAOYSA-N",
+   "propriedade": "pka",
+   "valor": 8.8,
+   "texto": "8.8",
+   "referencia": "ref. nº 32 da lista do conjunto (Bertsch et al. 2024, ChemPhysChem)",
+   "casamento": "inchikey"
+  }
+ ]
+}
