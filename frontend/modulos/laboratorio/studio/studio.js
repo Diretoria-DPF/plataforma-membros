@@ -591,7 +591,7 @@ console.log(
           if (badge) badge.textContent = STATE.compostosIndexados.length + ' Espécies';
           renderizarListaCompostos(true);
           carregarPreferencias();
-          if (STATE.compostosIndexados.length > 0) {
+          if (STATE.compostosIndexados.length > 0 && !STATE.compostoSelecionado && !STATE.abrindoCatalogo) {
             const primeiroEl = document.querySelector('.compound-item');
             selecionarCompostoStudio(STATE.compostosIndexados[0], primeiroEl);
           }
@@ -733,7 +733,8 @@ console.log(
     if (badge) badge.textContent = STATE.compostosIndexados.length + ' Espécies';
     renderizarListaCompostos(true);
     carregarPreferencias();
-    if (STATE.compostosIndexados.length > 0) {
+    // O padrão (primeiro do acervo) só entra se nada foi aberto antes, por exemplo ?catalogo=<InChIKey>.
+    if (STATE.compostosIndexados.length > 0 && !STATE.compostoSelecionado && !STATE.abrindoCatalogo) {
       const primeiroEl = document.querySelector('.compound-item');
       selecionarCompostoStudio(STATE.compostosIndexados[0], primeiroEl);
     }
@@ -851,8 +852,49 @@ console.log(
       });
 
       renderizarListaCompostos(true);
+      acrescentarDoCatalogo(q, cat);
     }, 120);
   };
+
+  /**
+   * Catálogo ampliado (substancias/lab-catalogo.js): acrescenta à lista até 20 substâncias do índice local que casam com a busca
+   * e ainda não estão no acervo do Estúdio. Selecionar uma delas busca a ficha (SMILES) e o 3D do pacote local.
+   */
+  function acrescentarDoCatalogo(q, cat) {
+    const C = window.LabCatalogo;
+    if (!C || !q || q.length < 2 || (cat && cat !== 'todas' && cat !== 'catalogo')) return;
+    C.carregarIndice().then(function (ind) {
+      const input = document.getElementById('studioSearchInput');
+      if (input && input.value.trim().toLowerCase() !== q) return; // a busca mudou enquanto o índice carregava
+      const nomes = new Set(STATE.compostosFiltrados.map(function (c) { return C.normalizar(c.nome); }));
+      const extras = C.buscar(ind.itens, q, { limite: 20 }).filter(function (it) {
+        return !nomes.has(C.normalizar(C.nomeExibido(it)));
+      }).map(function (it) {
+        return {
+          id: 'cat_' + it.id, chaveOriginal: null, nome: C.nomeExibido(it), formula: it.formula || '', molarMass: '--',
+          smiles: null, categoria: 'catalogo', pubchemQuery: it.nomeEn || it.nomePt, catalogoId: it.id, inchiKey: it.id
+        };
+      });
+      if (!extras.length) return;
+      STATE.compostosFiltrados = STATE.compostosFiltrados.concat(extras);
+      renderizarListaCompostos(true);
+    }).catch(function () { /* sem índice (sem rede na 1ª visita): a lista local continua */ });
+  }
+
+  /** Completa um composto do catálogo com a ficha (SMILES, fórmula, massa) antes de abrir. */
+  async function completarDoCatalogo(comp) {
+    if (!comp || !comp.catalogoId || comp.smiles || !window.LabCatalogo) return comp;
+    try {
+      const f = await window.LabCatalogo.obterFicha(comp.catalogoId);
+      if (f) {
+        comp.smiles = f.estrutura.smiles || '';
+        comp.formula = f.estrutura.formula || comp.formula;
+        if (f.calculadas && f.calculadas.massa_molar) comp.molarMass = f.calculadas.massa_molar.v;
+        comp.nome = f.nome.pt || comp.nome;
+      }
+    } catch (e) { /* sem rede: segue com o que o índice tem */ }
+    return comp;
+  }
 
   window.filtrarCategoriaStudio = function (cat) {
     document.querySelectorAll('.category-pill').forEach(function (b) {
@@ -2371,6 +2413,15 @@ console.log(
       return STATE.compostoSelecionado.sdfModificado;
     }
 
+    // Catálogo ampliado: confôrmero 3D do PubChem guardado no pacote local (funciona sem internet depois de aberto).
+    const idCatalogo = STATE.compostoSelecionado && STATE.compostoSelecionado.catalogoId;
+    if (idCatalogo && window.LabCatalogo) {
+      try {
+        const sdfCat = await window.LabCatalogo.obterSdf3d(idCatalogo, STATE.compostoSelecionado.nome);
+        if (sdfCat && validarConteudoSDF(sdfCat)) return sdfCat;
+      } catch (e) { /* sem o pacote: segue a cadeia OCL → RDKit → PubChem */ }
+    }
+
     if (!smiles && !termoBusca) return null;
 
     if (smiles && smiles.charAt(0) === '[' && smiles.charAt(smiles.length - 1) === ']' && smiles.length <= 6) {
@@ -2526,6 +2577,9 @@ console.log(
     resolverInChIKeyComposto(comp);
 
     const sdf = await resolverCoordenadas3D(comp.smiles, comp.pubchemQuery || comp.nome);
+    // Outro composto foi escolhido enquanto este 3D era gerado (ex.: o padrão ainda no OCL e o do catálogo já pronto):
+    // o resultado antigo não pode sobrescrever a cena nem o rótulo atual.
+    if (STATE.compostoSelecionado !== comp) return;
     STATE.sdfCacheLocal = sdf;
 
     if (sdf && validarConteudoSDF(sdf)) {
@@ -3240,9 +3294,10 @@ console.log(
   // ═══════════════════════════════════════════════════════════════════════════
   // ▓▓▓ L2.8 — SELEÇÃO E TRANSFERÊNCIA ▓▓▓
   // ═══════════════════════════════════════════════════════════════════════════
-  window.selecionarCompostoStudio = function (comp, el, addToHist) {
+  window.selecionarCompostoStudio = async function (comp, el, addToHist) {
     if (addToHist === undefined) addToHist = true;
     if (!comp) return;
+    if (comp.catalogoId && !comp.smiles) await completarDoCatalogo(comp);
 
     STATE.compostoSelecionado = comp;
     document.querySelectorAll('.compound-item').forEach(function (i) { i.classList.remove('selected'); });
@@ -3346,6 +3401,28 @@ console.log(
     // Isso economiza 2-5s de boot e ~5MB de memória.
 
     atualizarBotoesUndoRedo();
+    abrirDoCatalogoPelaUrl();
+  }
+
+  /** ?catalogo=<InChIKey> (vindo da tela Catálogo de substâncias): abre a substância com o 3D do pacote local. */
+  async function abrirDoCatalogoPelaUrl() {
+    let id = null;
+    try { id = new URLSearchParams(window.location.search).get('catalogo'); } catch (e) { return; }
+    if (!id || !/^[A-Z]{14}-[A-Z]{10}-[A-Z]$/.test(id) || !window.LabCatalogo) return;
+    STATE.abrindoCatalogo = true; // segura a seleção automática do primeiro composto do acervo
+    const it = await window.LabCatalogo.acharNoIndice(id).catch(function () { return null; });
+    STATE.abrindoCatalogo = false;
+    if (!it) {
+      if (!STATE.compostoSelecionado && STATE.compostosIndexados && STATE.compostosIndexados.length) {
+        selecionarCompostoStudio(STATE.compostosIndexados[0], document.querySelector('.compound-item'));
+      }
+      return;
+    }
+    const comp = {
+      id: 'cat_' + id, chaveOriginal: null, nome: window.LabCatalogo.nomeExibido(it), formula: it.formula || '', molarMass: '--',
+      smiles: null, categoria: 'catalogo', pubchemQuery: it.nomeEn || it.nomePt, catalogoId: id, inchiKey: id
+    };
+    window.selecionarCompostoStudio(comp, null, true);
   }
 
   window.addEventListener('resize', function () {

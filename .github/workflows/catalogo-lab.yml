@@ -1,0 +1,142 @@
+name: Catálogo do Laboratório - pipeline
+
+# Pipeline do catálogo ampliado do Laboratório (docs/PLANO_CATALOGO_LAB.md, E2–E4 e E7):
+#   sementes (opcional) → resolver (opcional) → coletar (PubChem, ChEMBL, Wikidata) → mapear → compactar →
+#   textos por IA (Groq; reserva Workers AI) → compactar → validar → grava o resultado.
+#
+# Gatilhos:
+#   - push numa branch que muda tools/lab/catalogo/execucao.json: roda e comita o resultado NA MESMA branch
+#     (usado para construir o catálogo antes da PR; o push do GITHUB_TOKEN não dispara outro workflow);
+#   - workflow_dispatch e mensal (dia 5): atualiza as sementes, roda tudo e abre uma PR com o relatório (E7).
+# A coleta é retomável: o cache (.cache/catalogo) é restaurado no início e salvo mesmo se o job falhar.
+# Segredos: GROQ_API_KEYS (textos), CLOUDFLARE_AI_TOKEN + CLOUDFLARE_ACCOUNT_ID (reserva, opcional). Nunca vão para o log.
+
+on:
+  push:
+    branches-ignore: [main]
+    paths: [tools/lab/catalogo/execucao.json]
+  workflow_dispatch:
+    inputs:
+      sementes:
+        description: Baixar de novo as sementes e resolver (RENAME, DCB, OMS, FDA IID, ChEBI, HSDB, Wikidata)
+        type: boolean
+        default: true
+      minutos_ia:
+        description: Tempo máximo para os textos por IA (minutos)
+        default: '240'
+  schedule:
+    - cron: '17 6 5 * *'
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: catalogo-lab-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  pipeline:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    env:
+      CATALOGO_CACHE: ${{ github.workspace }}/.cache/catalogo
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          ref: ${{ github.ref_name }}
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with: { node-version: 22 }
+
+      - name: Opções da execução
+        id: op
+        run: |
+          if [ "${{ github.event_name }}" = "push" ]; then
+            f=tools/lab/catalogo/execucao.json
+            echo "sementes=$(node -p "Boolean(require('./$f').sementes)")" >> "$GITHUB_OUTPUT"
+            echo "minutos=$(node -p "require('./$f').minutos_ia ?? 240")" >> "$GITHUB_OUTPUT"
+            echo "etapas=$(node -p "(require('./$f').etapas || ['coletar','textos']).join(',')")" >> "$GITHUB_OUTPUT"
+          else
+            echo "sementes=${{ github.event_name == 'schedule' || inputs.sementes }}" >> "$GITHUB_OUTPUT"
+            echo "minutos=${{ inputs.minutos_ia || '240' }}" >> "$GITHUB_OUTPUT"
+            echo "etapas=coletar,textos" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Restaura o cache da coleta
+        uses: actions/cache/restore@5a3ec84eff668545956fd18022155c47e93e2684 # v4
+        with:
+          path: .cache/catalogo
+          key: catalogo-lab-${{ github.run_id }}
+          restore-keys: catalogo-lab-
+
+      - name: Sementes e resolução
+        if: steps.op.outputs.sementes == 'true'
+        run: |
+          sudo apt-get install -y -qq poppler-utils >/dev/null
+          node tools/lab/catalogo/sementes.mjs
+          node tools/lab/catalogo/resolver.mjs
+
+      - name: Coleta (PubChem, ChEMBL, Wikidata) e mapeamento
+        if: contains(steps.op.outputs.etapas, 'coletar')
+        run: |
+          node tools/lab/catalogo/coletar.mjs
+          node tools/lab/catalogo/mapear.mjs
+          node tools/lab/catalogo/compactar.mjs
+
+      - name: Textos por IA (só português; números só dos fatos)
+        if: contains(steps.op.outputs.etapas, 'textos')
+        env:
+          GROQ_API_KEYS: ${{ secrets.GROQ_API_KEYS }}
+          CLOUDFLARE_AI_TOKEN: ${{ secrets.CLOUDFLARE_AI_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: node tools/lab/catalogo/textos.mjs --minutos=${{ steps.op.outputs.minutos }}
+
+      - name: Junta os textos e valida
+        run: |
+          if [ -f .cache/catalogo/saida/fichas.jsonl ]; then node tools/lab/catalogo/compactar.mjs; fi
+          node tools/lab/catalogo/validar.mjs
+          node tools/lab/catalogo/planilha.mjs
+
+      - name: Salva o cache da coleta (mesmo com falha)
+        if: always()
+        uses: actions/cache/save@5a3ec84eff668545956fd18022155c47e93e2684 # v4
+        with:
+          path: .cache/catalogo
+          key: catalogo-lab-${{ github.run_id }}
+
+      - name: Grava o resultado na branch
+        if: github.event_name == 'push'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898699+github-actions[bot]@users.noreply.github.com"
+          git add tools/lab/catalogo frontend/modulos/laboratorio/catalogo
+          if git diff --cached --quiet; then echo "Nada mudou."; exit 0; fi
+          git commit -q -m "Catálogo do Laboratório: resultado do pipeline (execução ${{ github.run_id }})"
+          # A branch pode ter recebido commits durante a execução: integra antes de enviar (sem forçar).
+          for t in 1 2 3; do
+            git pull -q --rebase origin ${{ github.ref_name }} && git push -q origin HEAD:${{ github.ref_name }} && exit 0
+            sleep 10
+          done
+          exit 1
+
+      - name: Abre a PR mensal com o relatório
+        if: github.event_name != 'push'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898699+github-actions[bot]@users.noreply.github.com"
+          ramo="catalogo-lab/atualizacao-$(date -u +%Y-%m-%d)-${{ github.run_id }}"
+          git checkout -q -b "$ramo"
+          git add tools/lab/catalogo frontend/modulos/laboratorio/catalogo
+          if git diff --cached --quiet; then echo "Nada mudou."; exit 0; fi
+          git commit -q -m "Catálogo do Laboratório: atualização mensal"
+          git push -q origin "$ramo"
+          {
+            echo "Atualização automática do catálogo do Laboratório (\`catalogo-lab.yml\`)."
+            echo
+            git diff --stat HEAD~1 -- frontend/modulos/laboratorio/catalogo | tail -1
+            echo
+            cat tools/lab/catalogo/RELATORIO_E2.md 2>/dev/null | head -40
+          } > corpo.md
+          gh pr create --base main --head "$ramo" --title "Catálogo do Laboratório: atualização mensal ($(date -u +%d/%m/%Y))" --body-file corpo.md

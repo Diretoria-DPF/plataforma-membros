@@ -3,6 +3,17 @@
 Arquivo-mestre para retomar o trabalho em **qualquer chat novo**, sem depender de memória de conversa. Atualize a seção 2 e a fila
 (seção 4) ao fim de cada sessão.
 
+## ★ Sessão de 03–04/12/2026: catálogo do Laboratório e extrator
+
+**Ordem combinada com o dono em 04/12 (rodada de perguntas):**
+1. **Catálogo do Laboratório** (`docs/PLANO_CATALOGO_LAB.md`) e **extrator** (`docs/PLANO_EXTRATOR.md`, etapa X1) **em paralelo**:
+   o pipeline do catálogo roda na Action (`catalogo-lab.yml`) enquanto o núcleo do extrator é feito na branch `feat/extrator-x1`.
+2. **Catálogo vai ao ar já**, com os textos da IA ocultos até a Diretoria aprovar a planilha (E5).
+3. **Uma PR grande** com E0–E7 (branch `feat/catalogo-lab-e1`); a PR #284 (só a E0) foi fechada sem mesclar.
+   A mescla é do dono (o classificador do assistente bloqueia a mescla).
+4. Depois do catálogo e do X1: **pendências da plataforma** (emblema animado nas telas de carregamento, tela de falha no SW do
+   blog, e2e `reacoes`, auditoria Fase 1: HSTS, OPS-06, OPS-08); depois extrator X2–X5.
+
 ## ★ Última sessão: 03/12/2026 (fechada no limite semanal; continua em outro chat)
 
 **Para retomar:** leia esta seção, depois `docs/CHANGELOG.md` ("[Não publicado]", 03/12) e `docs/AUDITORIA_2026-12-01.md`.

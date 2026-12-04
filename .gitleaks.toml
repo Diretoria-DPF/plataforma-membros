@@ -20,3 +20,9 @@ paths = [
 [[allowlists]]
 description = "Vetor público de teste da RFC 6238 (segredo ASCII 12345678901234567890 em base32) — não é credencial"
 regexes = ['''GEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQ''']
+
+[[allowlists]]
+description = "Catálogo do Laboratório: sinônimos de combinações de fármacos (\"Truvada Access\",\"Emtricitabine/TDF\") lidos como chave genérica. Só nos pacotes de dados gerados e só para valores do tipo nome/nome."
+condition = "AND"
+paths = ['''^frontend/modulos/laboratorio/catalogo/(p|chembl)/\d+\.json$''']
+regexes = ['''^[A-Za-z][A-Za-z0-9 .,'()+-]*/[A-Za-z][A-Za-z0-9 .,'()+/-]*$''']

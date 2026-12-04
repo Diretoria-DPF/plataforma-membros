@@ -14,8 +14,9 @@
  * descontaminação, legislação), sem rota, reagente, quantidade ou condição.
  */
 
-/** Agentes cuja menção, em qualquer contexto, recebe a resposta educacional fixa. */
-const AGENT_TERMS = [
+/** Agentes cuja menção, em qualquer contexto, recebe a resposta educacional fixa. Exportada para o pipeline do
+ * catálogo do Laboratório (tools/lab/catalogo/resolver.mjs), que casa o termo inteiro nos nomes das fontes. */
+export const AGENT_TERMS = [
   // Química (agentes de guerra)
   'sarin', 'soman', 'tabun', 'ciclosarin', 'cyclosarin', 'novichok', 'agente nervoso', 'nerve agent',
   'gas mostarda', 'mostarda sulfurada', 'sulfur mustard', 'mustard gas', 'iperita', 'yperite', 'lewisita', 'lewisite',

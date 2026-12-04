@@ -6,10 +6,8 @@
 /**
  * LAIFT — porta de entrada do motor de processos (O3) na bancada.
  *
- * Arquivo pequeno, carregado com a página. O motor (~110 KB) e o painel só são baixados quando a
- * pessoa toca em "Processo guiado" (scripts do mesmo domínio, na ordem certa: CSP script-src 'self').
- * O4: "Trilha de missões" baixa motor + tutor e a trilha (data/trilha), e joga a Missão 1 no motor.
- * Atrás da chave local `labMotor` (ligada por padrão; ?flags=-labMotor desliga).
+ * Carregado com a página. Motor (~110 KB) e painel só baixam ao tocar em "Processo guiado" (CSP 'self').
+ * O4: "Trilha de missões" baixa motor, tutor e trilha e abre a Missão 1. Chave `labMotor` (?flags=-labMotor).
  */
 (function (raiz) {
   'use strict';
@@ -118,11 +116,12 @@
   }
 
   const ATALHOS = [
+    { flag: 'labCatalogo', id: 'lnkCatalogo', texto: 'Catálogo de substâncias', href: 'substancias/index.html' },
     { flag: 'labProdutos', id: 'lnkProdutos', texto: 'Produtos e controle de qualidade', href: 'produtos/index.html' },
     { flag: 'labRegulacao', id: 'lnkRegulacao', texto: 'Regulação (controlados)', href: 'regulacao/index.html' }
   ];
 
-  /** Atalhos para as páginas de Produtos e de Regulação (cada uma na sua chave), logo abaixo do cabeçalho de Missões. */
+  /** Atalhos (Catálogo, Produtos, Regulação), cada um na sua chave, abaixo do cabeçalho de Missões. */
   function iniciarAtalhos(janela) {
     const doc = janela.document;
     const G = janela.LabGuia;

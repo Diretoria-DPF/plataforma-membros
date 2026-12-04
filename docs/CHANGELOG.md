@@ -4,6 +4,28 @@ Mudanças relevantes da plataforma, da mais recente para a mais antiga. As datas
 
 ## [Não publicado]
 
+### Adicionado (04/12/2026: catálogo do Laboratório, etapas E2 a E7)
+- **Catálogo de substâncias no Laboratório** (`modulos/laboratorio/substancias/`): 5.299 fichas com busca no aparelho por nome, sinônimo ou fórmula e filtros por família (fármacos, excipientes, reagentes e solventes, toxicologia).
+  - Cada valor mostra a sua fonte (PubChem/NLM, HSDB, ECHA, DCB/Anvisa, FDA IID, Wikidata, ChEBI); só entram fontes de licença aberta.
+  - Propriedades físico-químicas, segurança (GHS), toxicologia, farmacologia e usos; "Uso em formulação" só quando o papel e a faixa estão documentados (FDA IID).
+  - Estrutura 3D do PubChem em 4.170 fichas, guardada em pacotes leves no próprio site: o Estúdio abre o 3D do catálogo sem internet depois do primeiro acesso ("Ver em 3D no Estúdio").
+  - Dados do ChEMBL (CC BY-SA) em pacote separado, com atribuição; nada do catálogo entra no pré-cache do aplicativo.
+- **Textos em português por IA, só depois da revisão da Diretoria:** gerados a partir dos fatos coletados (nenhum número fora deles) e publicados só com a aprovação na planilha de revisão (`tools/lab/catalogo/revisao/`).
+- **Pipeline na Action `catalogo-lab.yml`** (sob demanda e mensal): sementes, coleta em lote com vazão adaptativa, textos, pacotes, validação de orçamento e planilha.
+
+### Adicionado (03/12/2026: catálogo do Laboratório, etapa E1, sementes)
+- **5.299 substâncias únicas** (por InChIKey) para o catálogo ampliado do Laboratório, em `tools/lab/catalogo/sementes/` (relatório em `RELATORIO_E1.md`).
+  - Fontes abertas: RENAME 2024, DCB da Anvisa (nome oficial em português e nº DCB), nomes da lista da OMS, FDA IID (excipientes e faixas de uso), ChEBI, PubChem/HSDB e Wikidata.
+  - Famílias: 3.152 fármacos (RENAME primeiro), 647 excipientes, 800 reagentes e solventes, 700 de toxicologia.
+  - A lista de bloqueio CBRN do servidor vale no pipeline (27 agentes de guerra retirados), casando o termo inteiro para não derrubar fármacos como a anfotericina B.
+  - Ferramentas: `sementes.mjs` (baixa e lê PDF, xlsx e zip sem dependências) e `resolver.mjs` (PubChem, cache retomável, 4 req/s).
+
+### Adicionado (03/12/2026: catálogo do Laboratório, etapa E0)
+- **Teste da IA na Action** (`catalogo-lab-ia-teste.yml` e `tools/lab/catalogo/ia-teste.mjs`), primeira etapa do catálogo ampliado de substâncias (`docs/PLANO_CATALOGO_LAB.md`).
+  - Confere que o GitHub Actions lê o pool `GROQ_API_KEYS` e recebe uma resposta em JSON, e registra os limites que o Groq informa (1.000 req/dia e 8.000 tokens/min por modelo).
+  - Testa também a reserva Workers AI, sem reprovar. Hoje ela responde 401: falta um token com a permissão de Workers AI (segredo opcional `CLOUDFLARE_AI_TOKEN`).
+  - Nenhum valor de segredo vai para o log; o teste mostra só o número de chaves e os 4 últimos caracteres da chave usada.
+
 ### Adicionado (03/12/2026: identidade das telas de erro, Cloudflare e SRI do RDKit)
 - **Emblema animado da LAIFT nas telas de erro (404 e falha), com a naja coroada.**
   - O desenho tem o cálice de Hígia dourado, a naja enrolada na haste, a coroa de louros com bagas, moléculas em traço dourado ao fundo (paracetamol, uma xantina, um modelo de bolas e varetas, um indol e um anel aromático), o anel duplo com contas e o selo da LAIFT na base.
