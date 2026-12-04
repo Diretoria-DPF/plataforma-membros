@@ -75,11 +75,18 @@ O dono pediu "fazer o que precisa sem ser bloqueado, adaptativo ao máximo". A f
 ## 5. Etapas
 | # | Etapa | Entrega | Aceite |
 |---|---|---|---|
-| X1 | Núcleo | `tools/extrator/`: rodízio de chaves (provedores, listar modelos free, várias chaves), buscador adaptativo, Scrapling, estruturador por IA, JSONL compacto, CLI (`coletar`, `modelos`, `status`); roda local e no Actions (`extrator.yml`, sob demanda e agendado) | Coleta de teste em 3 fontes (API, gov.br, artigo) com nome, fonte e licença por item; testes no CI |
+| X1 ✅ | Núcleo | `tools/extrator/`: rodízio de chaves (provedores, listar modelos free, várias chaves), buscador adaptativo, Scrapling, estruturador por IA, JSONL compacto, CLI (`coletar`, `modelos`, `status`); roda local e no Actions (`extrator.yml`, sob demanda e agendado) | Coleta de teste em 3 fontes (API, gov.br, artigo) com nome, fonte e licença por item; testes no CI |
 | X2 | Armazenamento | Envio para R2 e Google Drive; índice por coleção; limpeza de lotes antigos | Coleta aparece no R2 e no Drive; retomada sem rebaixar |
 | X3 | Painel admin | Chaves por provedor (cifradas), lista de modelos free, fila de pedidos, status e resultado | Adicionar/remover chave e pedir coleta pelo painel; e2e |
 | X4 | Guia e Tutor | Pacotes por módulo (trechos com fonte e etiqueta) e reindexação da Guia; o Tutor busca no módulo em uso | A Guia responde com fonte vinda de uma coleta |
 | X5 | n8n e agente | Fluxos n8n (Docker) para agenda, avisos e pedidos; agente navegador (planeja e segue links) | Pedido no n8n vira coleta completa |
+
+## 5.1 Andamento
+- **X1 concluída em 04/12/2026** (branch `feat/extrator-x1`). Coleta de aceite no Actions: RENAME (gov.br), ChEBI (API) e artigo
+  da Europe PMC (API), sem erros; 17 testes sem rede no CI. Aprendizados: o `robots.txt` vale para tudo (o do `query.wikidata.org`
+  proíbe `/sparql` e o do `www.wikidata.org` proíbe `Special:EntityData`; usar só fontes que ele permite); o PMC devolve página de
+  verificação a robôs (usar a API da Europe PMC); JSON grande de API passa do limite por minuto do Groq (o conteúdo vai podado,
+  ~10 mil caracteres).
 
 ## 6. Riscos e cuidados
 - **Termos de uso e LGPD:** coleta para uso interno; nada de dado pessoal; o que não tem licença aberta nunca vai para o site.
