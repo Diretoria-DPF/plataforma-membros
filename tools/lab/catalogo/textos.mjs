@@ -35,6 +35,12 @@ export const VERSAO_PROMPT = 'e3-v1';
 
 const GROQ_URL = 'https://api.groq.com/openai/v1/chat/completions';
 export const MODELOS_GROQ = ['openai/gpt-oss-120b', 'openai/gpt-oss-20b', 'llama-3.3-70b-versatile'];
+// Gemini (endpoint compatível com OpenAI): cota gratuita própria, separada da do Groq; é o provedor principal do lote.
+const GEMINI_URL = 'https://generativelanguage.googleapis.com/v1beta/openai/chat/completions';
+export const MODELOS_GEMINI = ['gemini-2.5-flash', 'gemini-2.0-flash'];
+// A cota do Groq é por organização e é a mesma da Guia em produção (docs/AI_KEYS.md: 200 mil tokens/dia por modelo).
+// O lote do catálogo usa no máximo este tanto por modelo em cada execução; o resto fica para a Guia.
+export const TETO_GROQ_TOKENS_PADRAO = 60000;
 const WORKERS_AI_MODELO = '@cf/meta/llama-3.3-70b-instruct-fp8-fast';
 
 const corta = (t, n) => (t && t.length > n ? t.slice(0, n - 1) + '…' : t);
@@ -117,11 +123,21 @@ const esperar = (ms) => new Promise((r) => setTimeout(r, ms));
 
 /** Pool de chaves do Groq com rodízio e pausa por chave (Retry-After). */
 export class PoolGroq {
-  constructor(chaves, modelos = MODELOS_GROQ) {
+  /** opts: url (padrão Groq), nome (rótulo no log), tetoTokens (por modelo, nesta execução; padrão sem teto). */
+  constructor(chaves, modelos = MODELOS_GROQ, opts = {}) {
     this.chaves = chaves.map((k) => ({ k, livreEm: 0, modelosEsgotados: new Set() }));
     this.modelos = modelos;
     this.i = 0;
     this.pausaMinMs = 5000; // pausa mínima após 429 sem Retry-After útil
+    this.url = opts.url || GROQ_URL;
+    this.nome = opts.nome || 'groq';
+    this.tetoTokens = opts.tetoTokens || Infinity;
+    this.tokensPorModelo = {};
+  }
+  /** Modelo que passou do teto desta execução sai de todas as chaves (a cota é da organização, não da chave). */
+  contarTokens(modelo, tokens) {
+    this.tokensPorModelo[modelo] = (this.tokensPorModelo[modelo] || 0) + tokens;
+    if (this.tokensPorModelo[modelo] >= this.tetoTokens) this.chaves.forEach((c) => c.modelosEsgotados.add(modelo));
   }
   vazio() {
     return this.chaves.every((c) => this.modelos.every((m) => c.modelosEsgotados.has(m)));
@@ -142,7 +158,7 @@ export class PoolGroq {
       }
       const c = livres[this.i++ % livres.length];
       const modelo = this.modelos.find((m) => !c.modelosEsgotados.has(m));
-      const r = await fetch(GROQ_URL, {
+      const r = await fetch(this.url, {
         method: 'POST',
         headers: { authorization: `Bearer ${c.k}`, 'content-type': 'application/json' },
         body: JSON.stringify({ model: modelo, messages: mensagens, temperature: 0.2, max_tokens: 900, response_format: { type: 'json_object' } }),
@@ -150,7 +166,9 @@ export class PoolGroq {
       }).catch((e) => ({ ok: false, status: 0, erro: e }));
       if (r.ok) {
         const j = await r.json();
-        return { conteudo: j?.choices?.[0]?.message?.content || '', modelo, chave: mascarar(c.k), tokens: j?.usage?.total_tokens || 0 };
+        const tokens = j?.usage?.total_tokens || 0;
+        this.contarTokens(modelo, tokens);
+        return { conteudo: j?.choices?.[0]?.message?.content || '', modelo, chave: mascarar(c.k), tokens };
       }
       const ra = Number(r.headers?.get?.('retry-after')) || 0;
       if (r.status === 429) {
@@ -214,10 +232,21 @@ async function main() {
   const limite = Number(arg('limite')) || Infinity;
   const fichas = lerFichas({ fichas: arg('fichas') || undefined }).sort((a, b) => a.prioridade - b.prioridade);
   const feitos = lerTextos();
-  const pool = new PoolGroq(separarChaves(process.env.GROQ_API_KEYS || process.env.GROQ_API_KEY));
-  if (!pool.chaves.length && !process.env.CLOUDFLARE_AI_TOKEN) throw new Error('Sem GROQ_API_KEYS nem CLOUDFLARE_AI_TOKEN.');
+  // Ordem: Gemini (cota própria) → Groq com teto (a Guia usa a mesma cota) → Workers AI (reserva).
+  const pools = [
+    new PoolGroq(separarChaves(process.env.GEMINI_API_KEYS), MODELOS_GEMINI, { url: GEMINI_URL, nome: 'gemini' }),
+    new PoolGroq(separarChaves(process.env.GROQ_API_KEYS || process.env.GROQ_API_KEY), MODELOS_GROQ, {
+      tetoTokens: Number(arg('teto-groq') || process.env.CATALOGO_TETO_GROQ) || TETO_GROQ_TOKENS_PADRAO,
+    }),
+  ].filter((p) => p.chaves.length);
+  const pool = {
+    chaves: pools.flatMap((p) => p.chaves),
+    vazio: () => pools.every((p) => p.vazio()),
+    chamar: async (m, limite) => { for (const p of pools) { if (p.vazio()) continue; const r = await p.chamar(m, limite); if (r) return r; } return null; },
+  };
+  if (!pool.chaves.length && !process.env.CLOUDFLARE_AI_TOKEN) throw new Error('Sem GEMINI_API_KEYS, GROQ_API_KEYS nem CLOUDFLARE_AI_TOKEN.');
   const pendentes = fichas.filter((f) => feitos.get(f.id)?.hash !== hashFatos(fatosDaFicha(f))).slice(0, limite);
-  console.log(`fichas: ${fichas.length}; já com texto atual: ${fichas.length - pendentes.length}; a gerar: ${pendentes.length}; chaves: ${pool.chaves.length}`);
+  console.log(`fichas: ${fichas.length}; já com texto atual: ${fichas.length - pendentes.length}; a gerar: ${pendentes.length}; chaves: ${pools.map((p) => `${p.nome} ${p.chaves.length}`).join(', ') || 'nenhuma'}`);
   let ok = 0;
   let falhas = 0;
   let tokens = 0;
@@ -239,7 +268,7 @@ async function main() {
         msgs = [...msgs, { role: 'assistant', content: r.conteudo }, { role: 'user', content: `Resposta reprovada: ${v.motivo}. Refaça seguindo as regras.` }];
       }
     }
-    if (motivo === 'provedores esgotados' && !resultado) { console.log(pool.vazio() ? 'provedores esgotados (limite diário): parando' : 'tempo esgotado: o restante fica para a próxima execução'); break; }
+    if (motivo === 'provedores esgotados' && !resultado) { console.log(pool.vazio() ? 'provedores esgotados (limite diário ou teto do Groq, que guarda a cota da Guia): parando' : 'tempo esgotado: o restante fica para a próxima execução'); break; }
     if (resultado) {
       const { modelo, ...texto } = resultado;
       feitos.set(f.id, { id: f.id, hash: hashFatos(fatos), ia: true, status: 'em_revisao', modelo, prompt: VERSAO_PROMPT, gerado_em: new Date().toISOString().slice(0, 10), ...texto });
@@ -255,6 +284,7 @@ async function main() {
   }
   gravarTextos(feitos);
   const total = fichas.filter((f) => feitos.get(f.id)?.hash === hashFatos(fatosDaFicha(f))).length;
+  pools.forEach((p) => console.log(`${p.nome}: tokens por modelo nesta execução ${JSON.stringify(p.tokensPorModelo)}`));
   const resumo = `textos gerados: ${ok}; reprovados: ${falhas}; tokens: ${tokens}; fichas com texto atual: ${total}/${fichas.length}`;
   console.log(resumo);
   if (reprovadas.length) console.log('reprovados:\n' + reprovadas.slice(0, 50).join('\n'));

@@ -146,6 +146,12 @@ ordenada por importância (RENAME primeiro), para a Diretoria revisar por partes
   - **E6 conferida no e2e e nas capturas** (`docs/lab-catalogo/capturas/`). Corrigido no caminho: a ficha não abria (o
     auxiliar de DOM não aceitava lista de filhos), o Estúdio deixava o 3D do composto padrão sobrescrever o do catálogo
     (corrida), consultava o PubChem pelo InChIKey que o catálogo já tem, e as vias da FDA ganharam nome em português.
+- **Cota de IA e a Guia (04/12/2026):** a cota do Groq é por organização e é a mesma da Guia em produção (~200 mil
+  tokens/dia por modelo, `docs/AI_KEYS.md`). A segunda execução (só textos) achou a cota do dia já esgotada (0 textos). Para
+  não tirar a Guia do ar: o lote usa no máximo 60 mil tokens por modelo do Groq em cada execução (`--teto-groq` /
+  `CATALOGO_TETO_GROQ`) e passa a usar o **Google Gemini** como provedor principal quando existir o segredo `GEMINI_API_KEYS`
+  (cota gratuita própria). Textos sem o cache da coleta: `compactar.mjs --textos` troca só o texto nos pacotes publicados,
+  então qualquer branch roda a E3 (`execucao.json` com `"etapas": ["textos"]`).
 
 ## 6. Riscos e cuidados
 - **Limite do Groq** (5.000 textos ≈ 2–3 milhões de tokens): o pipeline guarda cada texto pronto e retoma de onde parou; o Workers AI é a reserva.

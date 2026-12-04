@@ -202,3 +202,16 @@ test('compactar --textos: troca só o texto nos pacotes publicados e marca o apr
   assert.equal(ind[7], '3xq');
   fs.rmSync(dir, { recursive: true, force: true });
 });
+
+test('PoolGroq: teto de tokens por modelo guarda a cota da Guia (o modelo sai de todas as chaves)', async () => {
+  const original = globalThis.fetch;
+  globalThis.fetch = async () => ({ ok: true, status: 200, json: async () => ({ choices: [{ message: { content: '{}' } }], usage: { total_tokens: 600 } }) });
+  try {
+    const pool = new tx.PoolGroq(['k'.repeat(30), 'j'.repeat(30)], ['m1', 'm2'], { tetoTokens: 1000 });
+    const usados = [];
+    for (let i = 0; i < 4; i++) usados.push((await pool.chamar([{ role: 'user', content: 'x' }])).modelo);
+    assert.deepEqual(usados, ['m1', 'm1', 'm2', 'm2']); // 2 × 600 passa de 1.000: m1 sai e o rodízio segue no m2
+    assert.ok(pool.vazio());
+    assert.equal(await pool.chamar([{ role: 'user', content: 'x' }]), null);
+  } finally { globalThis.fetch = original; }
+});
