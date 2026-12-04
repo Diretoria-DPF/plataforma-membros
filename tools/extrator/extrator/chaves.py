@@ -80,7 +80,7 @@ def chaves_do_ambiente(provedores: dict, env: dict | None = None) -> list[Chave]
     for nome, prov in provedores.items():
         if base_url(prov, env) is None:
             continue
-        for k in separar_chaves(env.get(prov["env"])):
+        for k in separar_chaves(env.get(prov["env"]) or env.get(prov.get("env_alt", ""), "")):
             out.append(Chave(nome, k))
     return out
 
@@ -133,7 +133,7 @@ class Rodizio:
             self.i += 1
             modelo = self._modelo(c)
             corpo = {"model": modelo, "messages": mensagens, "temperature": temperatura, "max_tokens": max_tokens}
-            if json_saida:
+            if json_saida and self.provedores[c.provedor].get("json", True):  # NVIDIA: JSON pela instrução
                 corpo["response_format"] = {"type": "json_object"}
             req = urllib.request.Request(
                 base_url(self.provedores[c.provedor], self.env) + "/chat/completions",

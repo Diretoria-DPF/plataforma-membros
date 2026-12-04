@@ -88,6 +88,10 @@ jobs:
         if: contains(steps.op.outputs.etapas, 'textos')
         env:
           GEMINI_API_KEYS: ${{ secrets.GEMINI_API_KEYS }}
+          NVIDIA_API_KEYS: ${{ secrets.NVIDIA_API_KEYS }}
+          NVIDIA_API_KEY: ${{ secrets.NVIDIA_API_KEY }}
+          NVIDIA_MODEL_SMART: ${{ vars.NVIDIA_MODEL_SMART }}
+          NVIDIA_MODEL_FAST: ${{ vars.NVIDIA_MODEL_FAST }}
           GROQ_API_KEYS: ${{ secrets.GROQ_API_KEYS }}
           CLOUDFLARE_AI_TOKEN: ${{ secrets.CLOUDFLARE_AI_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}

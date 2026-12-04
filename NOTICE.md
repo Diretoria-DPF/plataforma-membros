@@ -27,6 +27,7 @@ originais do titular. Os itens abaixo seguem as licenças de seus autores.
 | Catálogo de substâncias do Laboratório: campos do ChEMBL (EMBL-EBI) | `frontend/modulos/laboratorio/catalogo/chembl/` | CC BY-SA 3.0 | Atribuição (vai em cada arquivo e na ficha) e mesma licença; **pacote separado** |
 | Catálogo de substâncias: papéis e identificadores do ChEBI (EMBL-EBI) | `frontend/modulos/laboratorio/catalogo/`, `tools/lab/catalogo/sementes/` | CC BY 4.0 | Atribuição (página do catálogo) |
 | Catálogo de substâncias: PubChem e HSDB (NLM), FDA Inactive Ingredient Database, CAMEO Chemicals (NOAA), NIOSH/OSHA, EPA, PAC Chemical Database (Depto. de Energia), NCI (EUA) | idem | Domínio público | Citar a fonte de cada valor (feito na ficha) |
+| Catálogo de substâncias: Fichas Internacionais de Segurança Química (ICSC), OIT/OMS | ILO/WHO | Uso autorizado pela Diretoria em 04/12/2026 | Citar "ICSC, OIT/OMS" em cada valor (feito na ficha) |
 | Catálogo de substâncias: Wikidata | idem | CC0 | Nenhuma |
 | Catálogo de substâncias: classificação GHS do ECHA (C&L Inventory, via PubChem) | idem | Reuso autorizado com citação da fonte | Citar a fonte (feito na ficha) |
 | Catálogo de substâncias: DCB (Anvisa) e RENAME 2024 (Ministério da Saúde) | `tools/lab/catalogo/sementes/` | Atos e documentos públicos | Só nomes, nº DCB e código ATC |

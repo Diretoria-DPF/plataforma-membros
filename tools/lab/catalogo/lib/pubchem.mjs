@@ -21,6 +21,8 @@ export const FONTES_ABERTAS = [
   // "The National Institute…" (com "The") ficava de fora por engano até 04/12/2026.
   [/^(The )?(NIOSH|Occupational Safety and Health Administration|National Institute for Occupational Safety)/i, 'niosh', 'NIOSH/OSHA (EUA)', 'domínio público'],
   // Órgãos federais dos EUA: obra do governo federal, domínio público (17 U.S.C. §105), como EPA, FDA e NIOSH.
+  // Fichas Internacionais de Segurança Química (OIT/OMS): uso autorizado pela Diretoria em 04/12/2026, citando a fonte.
+  [/^ILO-WHO International Chemical Safety Cards/i, 'icsc', 'Fichas de Segurança Química ICSC (OIT/OMS)', 'uso autorizado pela Diretoria, com citação da OIT/OMS'],
   [/^PAC Chemical Database/i, 'doe-pac', 'PAC Chemical Database (Depto. de Energia, EUA)', 'domínio público'],
   [/^National Drug Code \(NDC\) Directory/i, 'fda', 'FDA (EUA)', 'domínio público'],
   [/^NCI Investigational Drugs/i, 'nci', 'NCI (NIH, EUA)', 'domínio público'],

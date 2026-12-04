@@ -38,6 +38,11 @@ export const MODELOS_GROQ = ['openai/gpt-oss-120b', 'openai/gpt-oss-20b', 'llama
 // Gemini (endpoint compatível com OpenAI): cota gratuita própria, separada da do Groq; é o provedor principal do lote.
 const GEMINI_URL = 'https://generativelanguage.googleapis.com/v1beta/openai/chat/completions';
 export const MODELOS_GEMINI = ['gemini-2.5-flash', 'gemini-2.0-flash'];
+// NVIDIA NIM (build.nvidia.com), compatível com OpenAI: chaves da plataforma (NVIDIA_API_KEYS ou NVIDIA_API_KEY). Os
+// modelos vêm de NVIDIA_MODEL_SMART/NVIDIA_MODEL_FAST quando definidos; senão, esta lista (modelo que não existir na
+// conta responde 404 e sai do rodízio).
+const NVIDIA_URL = 'https://integrate.api.nvidia.com/v1/chat/completions';
+export const MODELOS_NVIDIA = ['meta/llama-3.3-70b-instruct', 'meta/llama-3.1-70b-instruct', 'mistralai/mixtral-8x22b-instruct-v0.1'];
 // A cota do Groq é por organização e é a mesma da Guia em produção (docs/AI_KEYS.md: 200 mil tokens/dia por modelo).
 // O lote do catálogo usa no máximo este tanto por modelo em cada execução; o resto fica para a Guia.
 export const TETO_GROQ_TOKENS_PADRAO = 60000;
@@ -132,6 +137,7 @@ export class PoolGroq {
     this.url = opts.url || GROQ_URL;
     this.nome = opts.nome || 'groq';
     this.tetoTokens = opts.tetoTokens || Infinity;
+    this.json = opts.json !== false; // response_format json_object (a NVIDIA nem sempre aceita: lá o JSON vem pela instrução)
     this.tokensPorModelo = {};
   }
   /** Modelo que passou do teto desta execução sai de todas as chaves (a cota é da organização, não da chave). */
@@ -161,7 +167,7 @@ export class PoolGroq {
       const r = await fetch(this.url, {
         method: 'POST',
         headers: { authorization: `Bearer ${c.k}`, 'content-type': 'application/json' },
-        body: JSON.stringify({ model: modelo, messages: mensagens, temperature: 0.2, max_tokens: 900, response_format: { type: 'json_object' } }),
+        body: JSON.stringify(Object.assign({ model: modelo, messages: mensagens, temperature: 0.2, max_tokens: 900 }, this.json ? { response_format: { type: 'json_object' } } : {})),
         signal: AbortSignal.timeout(90000),
       }).catch((e) => ({ ok: false, status: 0, erro: e }));
       if (r.ok) {
@@ -235,6 +241,9 @@ async function main() {
   // Ordem: Gemini (cota própria) → Groq com teto (a Guia usa a mesma cota) → Workers AI (reserva).
   const pools = [
     new PoolGroq(separarChaves(process.env.GEMINI_API_KEYS), MODELOS_GEMINI, { url: GEMINI_URL, nome: 'gemini' }),
+    new PoolGroq(separarChaves(process.env.NVIDIA_API_KEYS || process.env.NVIDIA_API_KEY),
+      [process.env.NVIDIA_MODEL_SMART, process.env.NVIDIA_MODEL_FAST].filter(Boolean).concat(MODELOS_NVIDIA).filter((m, i, a) => a.indexOf(m) === i),
+      { url: NVIDIA_URL, nome: 'nvidia', json: false }),
     new PoolGroq(separarChaves(process.env.GROQ_API_KEYS || process.env.GROQ_API_KEY), MODELOS_GROQ, {
       tetoTokens: Number(arg('teto-groq') || process.env.CATALOGO_TETO_GROQ) || TETO_GROQ_TOKENS_PADRAO,
     }),
@@ -244,7 +253,7 @@ async function main() {
     vazio: () => pools.every((p) => p.vazio()),
     chamar: async (m, limite) => { for (const p of pools) { if (p.vazio()) continue; const r = await p.chamar(m, limite); if (r) return r; } return null; },
   };
-  if (!pool.chaves.length && !process.env.CLOUDFLARE_AI_TOKEN) throw new Error('Sem GEMINI_API_KEYS, GROQ_API_KEYS nem CLOUDFLARE_AI_TOKEN.');
+  if (!pool.chaves.length && !process.env.CLOUDFLARE_AI_TOKEN) throw new Error('Sem GEMINI_API_KEYS, NVIDIA_API_KEY(S), GROQ_API_KEYS nem CLOUDFLARE_AI_TOKEN.');
   const pendentes = fichas.filter((f) => feitos.get(f.id)?.hash !== hashFatos(fatosDaFicha(f))).slice(0, limite);
   console.log(`fichas: ${fichas.length}; já com texto atual: ${fichas.length - pendentes.length}; a gerar: ${pendentes.length}; chaves: ${pools.map((p) => `${p.nome} ${p.chaves.length}`).join(', ') || 'nenhuma'}`);
   let ok = 0;
