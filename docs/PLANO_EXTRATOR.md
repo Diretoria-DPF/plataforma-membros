@@ -78,7 +78,7 @@ O dono pediu "fazer o que precisa sem ser bloqueado, adaptativo ao máximo". A f
 | X1 ✅ | Núcleo | `tools/extrator/`: rodízio de chaves (provedores, listar modelos free, várias chaves), buscador adaptativo, Scrapling, estruturador por IA, JSONL compacto, CLI (`coletar`, `modelos`, `status`); roda local e no Actions (`extrator.yml`, sob demanda e agendado) | Coleta de teste em 3 fontes (API, gov.br, artigo) com nome, fonte e licença por item; testes no CI |
 | X2 ✅ | Armazenamento | Envio para R2 e Google Drive; índice por coleção; limpeza de lotes antigos | Coleta aparece no R2 e no Drive; retomada sem rebaixar |
 | X3 ✅ | Painel admin | Chaves por provedor (cifradas), lista de modelos free, fila de pedidos, status e resultado | Adicionar/remover chave e pedir coleta pelo painel; e2e |
-| X4 | Guia e Tutor | Pacotes por módulo (trechos com fonte e etiqueta) e reindexação da Guia; o Tutor busca no módulo em uso | A Guia responde com fonte vinda de uma coleta |
+| X4 ✅ | Guia e Tutor | Pacotes por módulo (trechos com fonte e etiqueta) e reindexação da Guia; o Tutor busca no módulo em uso | A Guia responde com fonte vinda de uma coleta |
 | X5 | n8n e agente | Fluxos n8n (Docker) para agenda, avisos e pedidos; agente navegador (planeja e segue links) | Pedido no n8n vira coleta completa |
 
 ## 5.1 Andamento

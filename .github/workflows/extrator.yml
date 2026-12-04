@@ -134,6 +134,12 @@ jobs:
           CLOUDFLARE_AI_TOKEN: ${{ secrets.CLOUDFLARE_AI_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
         run: python -m extrator painel
+      - name: Leva as coletas para a Guia (pacotes por módulo; só licença aberta e texto de IA aprovado)
+        if: steps.fila.outputs.seguir == 'true'
+        working-directory: tools/extrator
+        env:
+          EXTRATOR_TOKEN: ${{ secrets.EXTRATOR_TOKEN }}
+        run: python -m extrator promover
       - name: Envia ao R2/Drive só o que mudou (e limpa lotes antigos no 1º agendamento do mês)
         if: always() && steps.fila.outputs.seguir == 'true'
         working-directory: tools/extrator

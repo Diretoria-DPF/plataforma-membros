@@ -2,7 +2,7 @@
   "nome": "substancias",
   "descricao": "Fichas de substâncias a partir de APIs e páginas abertas (complementa o catálogo do Laboratório).",
   "chave_natural": "inchikey",
-  "modulos": ["laboratorio", "farmaco", "toxico", "guia"],
+  "modulos": ["lab", "farmaco", "toxico"],
   "campos": [
     {"nome": "nome", "descricao": "nome da substância", "obrigatorio": true},
     {"nome": "inchikey", "descricao": "InChIKey (27 caracteres)"},

@@ -2,7 +2,7 @@
   "nome": "normas",
   "descricao": "Normas e publicações oficiais de saúde (Anvisa, Ministério da Saúde) para o Laboratório, a Regulação e a Guia.",
   "chave_natural": "numero",
-  "modulos": ["laboratorio", "regulacao", "guia"],
+  "modulos": ["lab", "bulario"],
   "campos": [
     {"nome": "titulo", "descricao": "título ou ementa da norma/publicação", "obrigatorio": true},
     {"nome": "orgao", "descricao": "órgão que publicou (Anvisa, Ministério da Saúde...)"},

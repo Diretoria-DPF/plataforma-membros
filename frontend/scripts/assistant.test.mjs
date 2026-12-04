@@ -102,8 +102,8 @@ test('o front não abre URL nem navega por endereço vindo da resposta', () => {
   assert.doesNotMatch(src, /window\.open|location\.href|location\.assign|\.setAttribute\('href'/);
   // Os únicos href saem de listas fixas (PUBLIC_PATHS, CTA_PATHS e REFERENCE_HOSTS de assistant-sources.js), nunca do texto da resposta.
   const hrefs = read('frontend/assistant-sources.js').match(/\.setAttribute\('href',[^\r\n]*\)/g) || [];
-  assert.equal(hrefs.length, 3);
-  hrefs.forEach((h) => assert.match(h, /(PUBLIC_PATHS|CTA_PATHS)\[(PUBLIC_PATHS|CTA_PATHS)\.indexOf\(|REFERENCE_HOSTS\[REFERENCE_HOSTS\.indexOf\(/));
+  assert.equal(hrefs.length, 4);
+  hrefs.forEach((h) => assert.match(h, /(PUBLIC_PATHS|CTA_PATHS)\[(PUBLIC_PATHS|CTA_PATHS)\.indexOf\(|REFERENCE_HOSTS\[REFERENCE_HOSTS\.indexOf\(|COLETA_HOSTS\[COLETA_HOSTS\.indexOf\(/));
 });
 
 test('assistant.js está no pacote da Guia (sob demanda) e na lista do build; fora do index e do precache', () => {
@@ -134,7 +134,7 @@ test('fontes e avisos da Guia são texto (só fonte com url da allowlist vira li
   const src = read('frontend/assistant.js');
   assert.doesNotMatch(src, /node\(doc, 'a'|el\(doc, 'a'|\.href\s*=/);
   const sources = read('frontend/assistant-sources.js');
-  assert.equal((sources.match(/node\(doc, 'a'/g) || []).length, 3); // a fonte com url, o convite e o artigo da Biblioteca, nada mais
+  assert.equal((sources.match(/node\(doc, 'a'/g) || []).length, 4); // a fonte com url, a fonte de coleta (host da lista), o convite e o artigo da Biblioteca, nada mais
   assert.doesNotMatch(sources, /\.href\s*=|innerHTML/);
   // sem o módulo carregado, a Guia segue funcionando (sem card)
   assert.match(src, /root\.LaiftAssistantFeedback \|\| null/);
@@ -486,4 +486,18 @@ test('assistant-suggestions.js: só texto (sem innerHTML), no pacote da Guia ant
   const cacheVersion = Number((read('frontend/sw.js').match(/CACHE_NAME = CACHE_PREFIX \+ 'v(\d+)'/) || [])[1]);
   assert.ok(cacheVersion >= 9, 'cache do SW em v9 ou mais (achado: ' + cacheVersion + ')');
   assert.doesNotMatch(read('frontend/assistant-suggestions.js'), /innerHTML|document\./);
+});
+
+test('fonte de coleta (X4): link só para host da lista, href montado com o host da lista; rótulo "Fonte externa"', () => {
+  const Src = require('../assistant-sources.js');
+  const out = Src.sanitizeSources([
+    { source: 'coleta/substancias/chebi/0a/0a11', section: 'Paracetamol (chebi)', url: 'https://www.ebi.ac.uk/chebi/CHEBI:46195' },
+    { source: 'coleta/normas/gov-br/1b/1b22', section: 'RENAME', url: 'https://evil.example/x' },
+    { source: 'coleta/literatura/europepmc/2c/2c33', section: 'Artigo', url: 'javascript:alert(1)' },
+    { source: 'faq', section: 'X', url: 'https://www.ebi.ac.uk/chebi/x' },
+  ]);
+  assert.equal(out[0].url, 'https://www.ebi.ac.uk/chebi/CHEBI:46195');
+  assert.equal(out[1].url, undefined);
+  assert.equal(out[2].url, undefined);
+  assert.equal(out[3].url, undefined); // fonte que não é de coleta segue só com os caminhos públicos
 });

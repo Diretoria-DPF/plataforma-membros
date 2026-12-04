@@ -21,6 +21,7 @@ import * as S from '../security.js';
 import { ROLES, EXTRATOR } from '../constants.js';
 import { ValidationError, NotFoundError, AuthError } from '../errors.js';
 import { caixaConfigurada, cifrar, decifrar } from '../extrator/caixa.js';
+import * as Rag from './ragService.js';
 
 const UUID_RE = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/;
 
@@ -225,4 +226,36 @@ export async function estado(sql, env, token, input) {
       WHERE id = ${id}`;
   }
   return { success: true };
+}
+
+/**
+ * X4: um pacote de coleta (coleção + fonte) vira trechos da base da Guia, marcados com os módulos em que valem e o
+ * endereço de origem. O extrator só manda o que tem licença aberta (e texto da IA só aprovado); aqui o formato é
+ * conferido e o pacote substitui o anterior inteiro (trecho que saiu do pacote sai da base).
+ */
+export async function indexar(sql, env, token, input) {
+  conferirToken(env, token);
+  const pacote = texto(input && input.pacote, 80).toLowerCase();
+  // Balde = 2 hex do id do item: cada chamada substitui um balde inteiro, pequeno o bastante para o Worker.
+  if (!/^[a-z0-9_-]{2,40}\/[a-z0-9_-]{2,30}\/[0-9a-f]{2}$/.test(pacote)) throw new ValidationError('Pacote inválido (coleção/fonte/balde).');
+  const bruto = Array.isArray(input && input.trechos) ? input.trechos : null;
+  if (!bruto || bruto.length > EXTRATOR.TRECHOS_POR_PACOTE) throw new ValidationError('Trechos inválidos.');
+  const prefixo = Rag.PREFIXO_COLETA + pacote + '/';
+  const vistos = new Set();
+  const docs = [];
+  for (const t of bruto) {
+    const secao = texto(t && t.secao, EXTRATOR.SECAO_MAX);
+    const conteudo = texto(t && t.conteudo, EXTRATOR.TRECHO_MAX);
+    const id = texto(t && t.id, 40).toLowerCase();
+    const modulos = (Array.isArray(t && t.modulos) ? t.modulos : []).map((m) => String(m).toLowerCase()).filter((m) => EXTRATOR.MODULOS.includes(m));
+    let url = null;
+    try { url = t && t.url ? new URL(String(t.url)).href : null; } catch (e) { url = null; }
+    if (!secao || conteudo.length < 40 || !/^[a-z0-9]{6,40}$/.test(id) || !modulos.length) continue;
+    if (url && (!url.startsWith('https://') || url.length > 500)) url = null;
+    if (vistos.has(id)) continue;
+    vistos.add(id);
+    docs.push({ source: (prefixo + id).slice(0, 100), section: secao, content: conteudo, modulos: Array.from(new Set(modulos)), url });
+  }
+  const report = await Rag.reindex(sql, env, docs, { prefixo });
+  return { success: true, pacote, recebidos: bruto.length, aceitos: docs.length, report };
 }

@@ -164,3 +164,49 @@ describe('Actions (token próprio)', () => {
     expect((await actions('apiExtratorFila')).pedidos.map((p) => p.id)).toEqual([id]);
   });
 });
+
+describe('X4: trechos das coletas na base da Guia', () => {
+  const trecho = (id, extra = {}) => ({ id, secao: 'Paracetamol (ChEBI)', conteudo: 'Paracetamol é um analgésico e antipirético; fonte ChEBI, licença CC BY 4.0. ' + id, modulos: ['farmaco', 'lab'], url: 'https://www.ebi.ac.uk/chebi/CHEBI:46195', ...extra });
+  beforeEach(async () => { await db.query("DELETE FROM kb_chunks WHERE source LIKE 'coleta/%'"); });
+
+  test('só com token; pacote no formato coleção/fonte/balde; trecho sem módulo conhecido ou curto fica de fora', async () => {
+    expect((await actions('apiExtratorIndexar', { pacote: 'substancias/chebi/0a', trechos: [] }, 'errado')).success).toBe(false);
+    expect((await actions('apiExtratorIndexar', { pacote: 'substancias/chebi', trechos: [] })).success).toBe(false);
+    const r = await actions('apiExtratorIndexar', { pacote: 'substancias/chebi/0a', trechos: [trecho('0a11aa22bb33cc44'), trecho('0a22', { modulos: ['nada'] }), trecho('0a33cc', { conteudo: 'curto' }), trecho('0a44dd55', { url: 'http://inseguro.org' })] });
+    expect(r).toMatchObject({ success: true, recebidos: 4, aceitos: 2 });
+    const linhas = (await db.query("SELECT source, modulos, url FROM kb_chunks WHERE source LIKE 'coleta/%' ORDER BY source")).rows;
+    expect(linhas).toEqual([
+      { source: 'coleta/substancias/chebi/0a/0a11aa22bb33cc44', modulos: ['farmaco', 'lab'], url: 'https://www.ebi.ac.uk/chebi/CHEBI:46195' },
+      { source: 'coleta/substancias/chebi/0a/0a44dd55', modulos: ['farmaco', 'lab'], url: null },
+    ]);
+  });
+
+  test('o balde substitui o anterior; a reindexação da plataforma não apaga trechos das coletas', async () => {
+    await actions('apiExtratorIndexar', { pacote: 'substancias/chebi/0a', trechos: [trecho('0a11aa22bb33cc44'), trecho('0a55ee66ff77aa88')] });
+    await actions('apiExtratorIndexar', { pacote: 'substancias/chebi/0b', trechos: [trecho('0b11aa22bb33cc44')] });
+    const r = await actions('apiExtratorIndexar', { pacote: 'substancias/chebi/0a', trechos: [trecho('0a55ee66ff77aa88')] });
+    expect(r.report.removed).toBe(1);
+    const Rag = await import('../src/services/ragService.js');
+    await Rag.reindex(sql, env, [{ source: 'faq', section: 'Teste', content: 'Documento de teste da plataforma.' }]);
+    const fontes = (await db.query("SELECT source FROM kb_chunks WHERE source LIKE 'coleta/%' ORDER BY source")).rows.map((x) => x.source);
+    expect(fontes).toEqual(['coleta/substancias/chebi/0a/0a55ee66ff77aa88', 'coleta/substancias/chebi/0b/0b11aa22bb33cc44']);
+    await expect(Rag.reindex(sql, env, [{ source: 'coleta/x/y/00/1', section: 's', content: 'c' }])).rejects.toThrow();
+  });
+
+  test('a busca só vê o trecho da coleta no módulo dele e a citação leva ao endereço de origem', async () => {
+    await actions('apiExtratorIndexar', { pacote: 'substancias/chebi/0a', trechos: [trecho('0a11aa22bb33cc44')] });
+    const Rag = await import('../src/services/ragService.js');
+    const semAi = Object.assign({}, env, { AI: undefined });
+    const pergunta = 'paracetamol analgésico antipirético';
+    const noModulo = await Rag.retrieve(sql, semAi, pergunta, { modulo: 'farmaco' });
+    expect(noModulo.chunks.map((c) => c.source)).toContain('coleta/substancias/chebi/0a/0a11aa22bb33cc44');
+    expect(noModulo.chunks.find((c) => c.source.startsWith('coleta/')).url).toBe('https://www.ebi.ac.uk/chebi/CHEBI:46195');
+    for (const fora of [undefined, 'toxico', "x' OR 1=1 --"]) {
+      const r = await Rag.retrieve(sql, semAi, pergunta, { modulo: fora });
+      expect(r.chunks.some((c) => c.source.startsWith('coleta/'))).toBe(false);
+    }
+    const { withCitations } = await import('../src/assistant/citations.js');
+    const out = withCitations({ reply: 'É um analgésico [1].', source: 'ai' }, noModulo.chunks.filter((c) => c.source.startsWith('coleta/')));
+    expect(out.sources).toEqual([{ source: 'coleta/substancias/chebi/0a/0a11aa22bb33cc44', section: 'Paracetamol (ChEBI)', url: 'https://www.ebi.ac.uk/chebi/CHEBI:46195' }]);
+  });
+});

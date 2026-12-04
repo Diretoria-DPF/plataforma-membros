@@ -729,6 +729,7 @@ export const HARDENING_BODY_LIMITS = Object.freeze({
     apiRegister: 3 * 1024 * 1024,
     apiUpdateMyAvatar: 3 * 1024 * 1024,
     apiAdminUploadEventImage: 7 * 1024 * 1024,
+    apiExtratorIndexar: 1024 * 1024, // X4: até 150 trechos de 3,5 mil caracteres por balde
   }),
 });
 
@@ -825,4 +826,9 @@ export const EXTRATOR = Object.freeze({
   RODANDO_MAX_HORAS: 6,
   TOKEN_MIN: 32,
   RATE_LIMIT: Object.freeze({ MAX_ATTEMPTS: 30, WINDOW_SECONDS: 3600 }),
+  // X4: trechos das coletas na base da Guia, por módulo da plataforma (ids de modulos/shared/catalogo.js).
+  MODULOS: Object.freeze(['farmaco', 'toxico', 'lab', 'clinica', 'bulario', 'saude', 'anatomia', 'laminas', 'mapa']),
+  TRECHOS_POR_PACOTE: 150, // por balde (coleção/fonte/xx): cabe no corpo e no teto de subrequisições do Worker
+  TRECHO_MAX: 3500,
+  SECAO_MAX: 200,
 });

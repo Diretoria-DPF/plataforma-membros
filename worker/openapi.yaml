@@ -134,6 +134,7 @@ paths:
                 - "$ref": "#/components/schemas/apiDeleteMessage"
                 - "$ref": "#/components/schemas/apiExtratorEstado"
                 - "$ref": "#/components/schemas/apiExtratorFila"
+                - "$ref": "#/components/schemas/apiExtratorIndexar"
                 - "$ref": "#/components/schemas/apiExtratorPendentes"
                 - "$ref": "#/components/schemas/apiExtratorResultado"
                 - "$ref": "#/components/schemas/apiGetFeatureFlags"
@@ -1929,6 +1930,22 @@ components:
             - description: "token"
           minItems: 0
           maxItems: 1
+    apiExtratorIndexar:
+      type: "object"
+      required:
+        - "action"
+        - "args"
+      description: "Não exige sessão."
+      properties:
+        action:
+          const: "apiExtratorIndexar"
+        args:
+          type: "array"
+          prefixItems:
+            - description: "token"
+            - description: "input"
+          minItems: 0
+          maxItems: 2
     apiExtratorPendentes:
       type: "object"
       required:
