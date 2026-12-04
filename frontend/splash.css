@@ -46,6 +46,10 @@
   box-shadow: var(--elev-3);
   animation: splash-pop var(--dur-slow) var(--ease-spring) both;
 }
+.splash-emblema {
+  width: min(200px, 56vw);
+  animation: splash-pop var(--dur-slow) var(--ease-spring) both;
+}
 .splash-brand {
   margin: 0;
   font-size: 28px;

@@ -401,7 +401,7 @@
     ui.log.setAttribute('aria-busy', busy ? 'true' : 'false');
     var typing = ui.log.querySelector('.lia-typing');
     if (busy && !typing) {
-      ui.log.appendChild(el(ui.doc, 'p', 'lia-typing', label || 'Guia está digitando…'));
+      ui.log.appendChild(((typingLib() && typingLib().aviso) || el)(ui.doc, 'p', 'lia-typing', label || 'Guia está digitando…'));
       scrollToEnd();
     } else if (!busy && typing) {
       typing.remove();
