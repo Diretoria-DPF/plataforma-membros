@@ -21,7 +21,7 @@
   if (!C || !termo || !lista || !painel) return;
   window.LAB_CATALOGO_BASE = window.LAB_CATALOGO_BASE || '../catalogo/';
 
-  var estado = { itens: [], porId: {}, familia: '', atual: null, fontes: {}, visor: null };
+  var estado = { itens: [], porId: {}, familia: '', atual: null, fontes: {}, visor: null, fotos: {} };
 
   function h(tag, attrs) {
     var e = document.createElement(tag);
@@ -87,9 +87,13 @@
     var achados = C.buscar(estado.itens, termo.value, { familia: estado.familia || undefined, limite: 30 });
     limpar(lista);
     achados.forEach(function (it) {
-      var tela = h('canvas', { class: 'cs-item-2d', 'data-id': it.id, 'aria-hidden': 'true' });
+      var foto = estado.fotos[it.id];
+      var tela = foto ? null : h('canvas', { class: 'cs-item-2d', 'data-id': it.id, 'aria-hidden': 'true' });
+      var figura = foto
+        ? h('span', { class: 'cs-item-figura' }, h('img', { class: 'cs-item-foto', src: C.urlCatalogo(foto.arquivo), alt: '', loading: 'lazy', decoding: 'async' }))
+        : h('span', { class: 'cs-item-figura' }, tela, h('span', { class: 'cs-item-formula', text: it.formula || '' }));
       var btn = h('button', { type: 'button', class: 'cs-item', 'data-id': it.id },
-        h('span', { class: 'cs-item-figura' }, tela, h('span', { class: 'cs-item-formula', text: it.formula || '' })),
+        figura,
         h('span', { class: 'cs-item-texto' },
           h('span', { class: 'cs-item-nome', text: C.nomeExibido(it) }),
           h('span', { class: 'cs-item-tags' }, h('span', { class: 'cs-etiqueta' }, icone(it.familia), C.ROTULO_FAMILIA[it.familia]),
@@ -98,7 +102,7 @@
       if (estado.atual === it.id) btn.setAttribute('aria-current', 'true');
       btn.addEventListener('click', function () { abrir(it.id, true); });
       lista.appendChild(h('li', null, btn));
-      if (observador) observador.observe(tela); else desenharCartao(tela);
+      if (tela) { if (observador) observador.observe(tela); else desenharCartao(tela); }
     });
     var q = termo.value.trim();
     status.textContent = q
@@ -276,8 +280,14 @@
     var botaoGiro = h('button', { type: 'button', class: 'cs-btn', id: 'csGirar', 'aria-pressed': 'false', text: 'Girar sozinho' });
     var fig3d = h('figure', { class: 'cs-fig', id: 'csFig3d', hidden: '' }, tela3d,
       h('figcaption', null, 'Modelo 3D: arraste para girar. ', botaoGiro));
-    var visual = h('section', { class: 'cs-visual', 'aria-label': 'Estrutura' },
-      h('figure', { class: 'cs-fig' }, tela2d, h('figcaption', { text: 'Estrutura 2D · ' + (f.estrutura.formula || '') })), fig3d);
+    // Foto aberta do produto (Wikimedia Commons), com o crédito curto junto da imagem, como a licença pede.
+    var foto = estado.fotos[f.id];
+    var figFoto = foto ? h('figure', { class: 'cs-fig cs-fig-foto', id: 'csFoto' },
+      h('img', { class: 'cs-foto', src: C.urlCatalogo(foto.arquivo), alt: 'Foto de uma amostra de ' + nome, decoding: 'async' }),
+      h('figcaption', null, 'Foto: ' + (foto.autor || 'autor no Commons') + ' · ' + foto.licenca + ' · ',
+        h('a', { class: 'cs-link-fonte', href: foto.pagina, target: '_blank', rel: 'noopener noreferrer', text: 'Wikimedia Commons' }))) : null;
+    var visual = h('section', { class: 'cs-visual' + (foto ? ' cs-visual-3' : ''), 'aria-label': 'Estrutura e imagem' },
+      figFoto, h('figure', { class: 'cs-fig' }, tela2d, h('figcaption', { text: 'Estrutura 2D · ' + (f.estrutura.formula || '') })), fig3d);
 
     // Essencial: o que se estuda primeiro. Um valor por propriedade, sem a lista de fontes (essa fica em "Todos os dados").
     var essencial = secao('Essencial', tabela([
@@ -293,7 +303,11 @@
       fontes,
       h('section', null, h('h3', { text: 'Ilustrações' }), h('ul', { class: 'cs-lista' },
         h('li', { text: 'Estrutura 2D: coordenadas calculadas com o OpenChemLib (licença BSD-3) a partir do SMILES do PubChem (domínio público) e desenhadas pelo Laboratório.' }),
-        h('li', { text: 'Modelo 3D: confôrmero do PubChem (domínio público), desenhado pelo visor do Laboratório.' }))));
+        h('li', { text: 'Modelo 3D: confôrmero do PubChem (domínio público), desenhado pelo visor do Laboratório.' }),
+        foto ? h('li', null, 'Foto: ' + (foto.titulo || '').replace(/^File:/, '') + ', de ' + (foto.autor || 'autor indicado no Commons') + ', ' + foto.licenca +
+          (foto.atribuicao ? ' (' + foto.atribuicao + ')' : '') + (foto.bysa ? '; reutilização pela mesma licença' : '') + '. ',
+          h('a', { class: 'cs-link-fonte', href: foto.pagina, target: '_blank', rel: 'noopener noreferrer', text: 'Página do arquivo' }),
+          foto.licenca_url ? ' · ' : '', foto.licenca_url ? h('a', { class: 'cs-link-fonte', href: foto.licenca_url, target: '_blank', rel: 'noopener noreferrer', text: 'Licença' }) : null) : null)));
 
     if (estado.visor) { estado.visor.destruir(); estado.visor = null; }
     limpar(painel);
@@ -327,7 +341,8 @@
     });
   }
 
-  Promise.all([C.carregarIndice(), C.carregarFontes()]).then(function (r) {
+  Promise.all([C.carregarIndice(), C.carregarFontes(), C.carregarFotos()]).then(function (r) {
+    estado.fotos = r[2] || {};
     estado.itens = r[0].itens.map(C.item);
     estado.itens.forEach(function (it) { estado.porId[it.id] = it; });
     estado.fontes = r[1];

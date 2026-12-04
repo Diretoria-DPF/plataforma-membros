@@ -166,6 +166,12 @@
       });
     });
   }
+  /** Fotos abertas (fotos.json: Wikimedia Commons, licença e autor por foto); sem o arquivo, nenhuma foto. */
+  function carregarFotos() {
+    return obterJson('fotos.json').then(function (d) { return d.itens || {}; }).catch(function () { return {}; });
+  }
+  /** Endereço de um arquivo do catálogo (fotos/...), relativo à base. */
+  function urlCatalogo(rel) { return base() + rel; }
   /** Coordenadas 2D (pacote 2d/NN.json, calculadas no pipeline) de um item do índice, ou null. */
   function obterMol2d(it) {
     if (!it) return Promise.resolve(null);
@@ -194,6 +200,6 @@
     normalizar: normalizar, item: item, nomeExibido: nomeExibido, buscar: buscar, expandir3d: expandir3d, paraSdf: paraSdf,
     textoVisivel: textoVisivel, ingredienteFormulacao: ingredienteFormulacao, faixasPorVia: faixasPorVia,
     carregarIndice: carregarIndice, carregarFontes: carregarFontes, obterFicha: obterFicha, obterChembl: obterChembl,
-    obterSdf3d: obterSdf3d, acharNoIndice: acharNoIndice, obterMol2d: obterMol2d, obterMol3d: obterMol3d,
+    obterSdf3d: obterSdf3d, acharNoIndice: acharNoIndice, obterMol2d: obterMol2d, obterMol3d: obterMol3d, carregarFotos: carregarFotos, urlCatalogo: urlCatalogo,
   };
 });

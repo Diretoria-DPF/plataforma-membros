@@ -26,6 +26,9 @@ body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, san
 .cs-item { width: 100%; height: 100%; min-height: 96px; text-align: left; padding: 8px; border: 1px solid var(--cs-borda); border-radius: 12px; background: var(--cs-card); color: var(--cs-texto); font: inherit; cursor: pointer; display: flex; gap: 10px; align-items: center; }
 .cs-item-figura { flex: 0 0 84px; height: 84px; border-radius: 10px; background: var(--cs-fundo); display: grid; place-items: center; overflow: hidden; position: relative; }
 .cs-item-2d { width: 84px; height: 84px; display: block; }
+.cs-item-foto { width: 84px; height: 84px; object-fit: cover; display: block; }
+.cs-foto { width: 100%; height: 280px; object-fit: contain; display: block; border-radius: 8px; }
+@media (min-width: 960px) { .cs-visual-3 { grid-template-columns: 1fr 1fr 1fr; } }
 .cs-item-formula { position: absolute; inset: 0; display: none; place-items: center; font-size: 0.8rem; color: var(--cs-suave); padding: 4px; text-align: center; overflow-wrap: anywhere; }
 .cs-item-2d.cs-sem-desenho { display: none; }
 .cs-item-2d.cs-sem-desenho + .cs-item-formula { display: grid; }
