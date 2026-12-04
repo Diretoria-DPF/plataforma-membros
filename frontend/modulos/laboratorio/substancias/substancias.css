@@ -1,0 +1,43 @@
+/*
+ * Plataforma de Membros LAIFT
+ * © 2026 Daniel Pires Francisco. Todos os direitos reservados.
+ * Licença proprietária: ver LICENSE na raiz do repositório.
+ */
+:root { --cs-fundo: #f8fafc; --cs-texto: #0f172a; --cs-suave: #475569; --cs-borda: #cbd5e1; --cs-card: #ffffff; --cs-acento: #1d4ed8; --cs-selo: #166534; --cs-selo-fundo: #dcfce7; --cs-alerta: #92400e; --cs-alerta-fundo: #fef3c7; }
+@media (prefers-color-scheme: dark) {
+  :root { --cs-fundo: #0b1220; --cs-texto: #e2e8f0; --cs-suave: #94a3b8; --cs-borda: #334155; --cs-card: #111827; --cs-acento: #93c5fd; --cs-selo: #86efac; --cs-selo-fundo: #14532d; --cs-alerta: #fcd34d; --cs-alerta-fundo: #451a03; }
+}
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background: var(--cs-fundo); color: var(--cs-texto); line-height: 1.5; }
+.cs-topo, .cs-main { max-width: 960px; margin: 0 auto; padding: 16px; }
+.cs-topo h1 { margin: 8px 0 4px; font-size: 1.5rem; }
+.cs-sub, .cs-status, .cs-fonte, .cs-creditos p { color: var(--cs-suave); font-size: 0.9rem; margin: 4px 0; }
+.cs-voltar { color: var(--cs-acento); display: inline-block; min-height: 44px; line-height: 44px; }
+.cs-rotulo { display: block; font-weight: 600; margin: 0 0 6px; }
+.cs-entrada { width: 100%; min-height: 48px; padding: 8px 12px; border: 1px solid var(--cs-borda); border-radius: 10px; background: var(--cs-card); color: var(--cs-texto); font: inherit; font-size: 1rem; }
+.cs-filtros { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0 4px; }
+.cs-filtro, .cs-btn { min-height: 44px; padding: 8px 14px; border: 1px solid var(--cs-borda); border-radius: 999px; background: var(--cs-card); color: var(--cs-texto); font: inherit; cursor: pointer; }
+.cs-filtro[aria-pressed="true"], .cs-btn.cs-principal { background: var(--cs-acento); color: var(--cs-fundo); border-color: var(--cs-acento); }
+.cs-btn { border-radius: 10px; text-decoration: none; display: inline-flex; align-items: center; }
+.cs-filtro:focus-visible, .cs-btn:focus-visible, .cs-item:focus-visible, .cs-entrada:focus-visible, .cs-ficha:focus-visible { outline: 3px solid var(--cs-acento); outline-offset: 2px; }
+.cs-resultados { list-style: none; padding: 0; margin: 8px 0 16px; display: grid; gap: 6px; }
+.cs-item { width: 100%; min-height: 48px; text-align: left; padding: 8px 12px; border: 1px solid var(--cs-borda); border-radius: 10px; background: var(--cs-card); color: var(--cs-texto); font: inherit; cursor: pointer; display: flex; flex-wrap: wrap; gap: 4px 10px; align-items: baseline; }
+.cs-item[aria-current="true"] { border-color: var(--cs-acento); box-shadow: inset 0 0 0 1px var(--cs-acento); }
+.cs-item-nome { font-weight: 600; overflow-wrap: anywhere; }
+.cs-item-meta { color: var(--cs-suave); font-size: 0.85rem; overflow-wrap: anywhere; }
+.cs-etiqueta { display: inline-block; font-size: 0.75rem; padding: 1px 8px; border-radius: 999px; border: 1px solid var(--cs-borda); color: var(--cs-suave); }
+.cs-ficha { background: var(--cs-card); border: 1px solid var(--cs-borda); border-radius: 14px; padding: 14px 16px; margin: 0 0 16px; }
+.cs-ficha h2 { margin: 0 0 2px; font-size: 1.35rem; overflow-wrap: anywhere; }
+.cs-ficha h3 { margin: 18px 0 6px; font-size: 1.05rem; }
+.cs-selo { display: inline-block; margin: 8px 0; padding: 4px 10px; border-radius: 8px; background: var(--cs-selo-fundo); color: var(--cs-selo); font-size: 0.85rem; font-weight: 600; }
+.cs-aviso { padding: 8px 12px; border-radius: 10px; background: var(--cs-alerta-fundo); color: var(--cs-alerta); font-size: 0.9rem; }
+.cs-tabela { width: 100%; border-collapse: collapse; font-size: 0.92rem; }
+.cs-tabela th, .cs-tabela td { border-bottom: 1px solid var(--cs-borda); padding: 6px 8px; text-align: left; vertical-align: top; overflow-wrap: anywhere; }
+.cs-tabela th { width: 34%; font-weight: 600; }
+.cs-lista { margin: 4px 0 8px; padding-left: 20px; }
+.cs-lista li { margin: 2px 0; overflow-wrap: anywhere; }
+.cs-acoes { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0 0; }
+.cs-creditos { border-top: 1px solid var(--cs-borda); margin-top: 24px; padding-top: 8px; }
+.cs-creditos h2 { font-size: 1rem; margin: 8px 0 4px; }
+@media (max-width: 480px) { .cs-tabela th { width: 42%; } }
+@media (prefers-reduced-motion: no-preference) { .cs-filtro, .cs-item, .cs-btn { transition: background-color 0.15s, border-color 0.15s; } }

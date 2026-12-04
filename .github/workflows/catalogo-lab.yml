@@ -112,7 +112,12 @@ jobs:
           git add tools/lab/catalogo frontend/modulos/laboratorio/catalogo
           if git diff --cached --quiet; then echo "Nada mudou."; exit 0; fi
           git commit -q -m "Catálogo do Laboratório: resultado do pipeline (execução ${{ github.run_id }})"
-          git push origin HEAD:${{ github.ref_name }}
+          # A branch pode ter recebido commits durante a execução: integra antes de enviar (sem forçar).
+          for t in 1 2 3; do
+            git pull -q --rebase origin ${{ github.ref_name }} && git push -q origin HEAD:${{ github.ref_name }} && exit 0
+            sleep 10
+          done
+          exit 1
 
       - name: Abre a PR mensal com o relatório
         if: github.event_name != 'push'

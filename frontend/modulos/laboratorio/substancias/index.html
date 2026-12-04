@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <!-- CSP do módulo: tudo do próprio domínio, sem script nem estilo inline, sem rede externa. -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; worker-src 'none'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta name="robots" content="noindex">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script src="../../shared/laift-identity.js"></script>
+  <title>Catálogo de substâncias — Laboratório LAIFT</title>
+  <link rel="stylesheet" href="substancias.css">
+</head>
+<body>
+  <header class="cs-topo">
+    <a class="cs-voltar" href="../index.html">Voltar ao Laboratório</a>
+    <h1>Catálogo de substâncias</h1>
+    <p class="cs-sub" id="csSub">Fármacos, excipientes, reagentes e substâncias de interesse toxicológico, com estrutura 3D, propriedades, segurança e uso em formulação. Cada valor traz a sua fonte.</p>
+  </header>
+  <main class="cs-main">
+    <section class="cs-busca" aria-label="Busca no catálogo">
+      <label for="csTermo" class="cs-rotulo">Buscar por nome, sinônimo ou fórmula</label>
+      <input id="csTermo" class="cs-entrada" type="search" autocomplete="off" spellcheck="false" placeholder="Ex.: paracetamol, lactose, C8H9NO2">
+      <div class="cs-filtros" role="group" aria-label="Família">
+        <button type="button" class="cs-filtro" data-familia="" aria-pressed="true">Todas</button>
+        <button type="button" class="cs-filtro" data-familia="farmaco" aria-pressed="false">Fármacos</button>
+        <button type="button" class="cs-filtro" data-familia="excipiente" aria-pressed="false">Excipientes</button>
+        <button type="button" class="cs-filtro" data-familia="reagente" aria-pressed="false">Reagentes e solventes</button>
+        <button type="button" class="cs-filtro" data-familia="toxicologia" aria-pressed="false">Toxicologia</button>
+      </div>
+      <p id="csStatus" class="cs-status" role="status" aria-live="polite">Carregando o catálogo...</p>
+      <ul id="csResultados" class="cs-resultados"></ul>
+    </section>
+    <article id="csFicha" class="cs-ficha" tabindex="-1" hidden></article>
+    <footer class="cs-creditos">
+      <h2>Fontes e licenças</h2>
+      <p>Dados de fontes abertas: PubChem e HSDB (NLM, domínio público), FDA Inactive Ingredient Database (domínio público), Denominação Comum Brasileira (Anvisa), RENAME (Ministério da Saúde), Wikidata (CC0), ChEBI (EMBL-EBI, CC BY 4.0), CAMEO Chemicals (NOAA) e classificação GHS do ECHA (C&amp;L Inventory). Dados do ChEMBL (EMBL-EBI) sob licença CC BY-SA 3.0, exibidos à parte em cada ficha.</p>
+      <p>Uso didático. Não substitui a bula, a monografia oficial nem a ficha de segurança do fabricante.</p>
+    </footer>
+  </main>
+  <script src="lab-catalogo.js"></script>
+  <script src="substancias.js"></script>
+</body>
+</html>

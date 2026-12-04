@@ -109,7 +109,7 @@ test('painel e carregador: sem innerHTML, sem handler inline, sem eval; carregad
   assert.ok(!/lab-motor-(estado|processo|painel)\.js/.test(html), 'o motor não é carregado com a página');
 });
 
-test('atalhos: Produtos e Regulação entram abaixo do cabeçalho de Missões, cada um na sua chave; ?flags=-nome tira', () => {
+test('atalhos: Catálogo, Produtos e Regulação entram abaixo do cabeçalho de Missões, cada um na sua chave; ?flags=-nome tira', () => {
   function criar() {
     const nos = [];
     const elemento = () => ({ attrs: {}, filhos: [], setAttribute(k, v) { this.attrs[k] = v; }, appendChild(n) { this.filhos.push(n); } });
@@ -121,9 +121,10 @@ test('atalhos: Produtos e Regulação entram abaixo do cabeçalho de Missões, c
   const padrao = rodar('', null);
   assert.equal(padrao.ok, true);
   assert.equal(padrao.nav.attrs['aria-label'], 'Outras áreas do Laboratório');
-  assert.deepEqual(padrao.nav.filhos.map((l) => [l.id, l.href]), [['lnkProdutos', 'produtos/index.html'], ['lnkRegulacao', 'regulacao/index.html']]);
-  assert.deepEqual(rodar('?flags=-labProdutos', null).nav.filhos.map((l) => l.id), ['lnkRegulacao']);
-  assert.deepEqual(rodar('', { labRegulacao: false }).nav.filhos.map((l) => l.id), ['lnkProdutos']);
-  assert.equal(rodar('?flags=-labProdutos,-labRegulacao', null).ok, false);
+  assert.deepEqual(padrao.nav.filhos.map((l) => [l.id, l.href]), [['lnkCatalogo', 'substancias/index.html'], ['lnkProdutos', 'produtos/index.html'], ['lnkRegulacao', 'regulacao/index.html']]);
+  assert.deepEqual(rodar('?flags=-labProdutos', null).nav.filhos.map((l) => l.id), ['lnkCatalogo', 'lnkRegulacao']);
+  assert.deepEqual(rodar('', { labRegulacao: false }).nav.filhos.map((l) => l.id), ['lnkCatalogo', 'lnkProdutos']);
+  assert.deepEqual(rodar('?flags=-labCatalogo', null).nav.filhos.map((l) => l.id), ['lnkProdutos', 'lnkRegulacao']);
+  assert.equal(rodar('?flags=-labCatalogo,-labProdutos,-labRegulacao', null).ok, false);
   assert.equal(Car.iniciarAtalhos({ document: criar().doc }), false);
 });

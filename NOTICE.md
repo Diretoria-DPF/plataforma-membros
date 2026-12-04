@@ -24,6 +24,13 @@ originais do titular. Os itens abaixo seguem as licenças de seus autores.
 | Human Reference Atlas / HuBMAP (17 arquivos GLB) | `frontend/modulos/anatomia-3d/models/hra/` | CC BY 4.0 | Atribuição |
 | Textos derivados da Wikipédia PT (fichas do Atlas) | `frontend/modulos/anatomia-3d/data/atlas/content/` | CC BY-SA 4.0 | Atribuição e mesma licença |
 | Dados da Wikidata | idem | CC0 | Nenhuma |
+| Catálogo de substâncias do Laboratório: campos do ChEMBL (EMBL-EBI) | `frontend/modulos/laboratorio/catalogo/chembl/` | CC BY-SA 3.0 | Atribuição (vai em cada arquivo e na ficha) e mesma licença; **pacote separado** |
+| Catálogo de substâncias: papéis e identificadores do ChEBI (EMBL-EBI) | `frontend/modulos/laboratorio/catalogo/`, `tools/lab/catalogo/sementes/` | CC BY 4.0 | Atribuição (página do catálogo) |
+| Catálogo de substâncias: PubChem e HSDB (NLM), FDA Inactive Ingredient Database, CAMEO Chemicals (NOAA) | idem | Domínio público | Citar a fonte de cada valor (feito na ficha) |
+| Catálogo de substâncias: Wikidata | idem | CC0 | Nenhuma |
+| Catálogo de substâncias: classificação GHS do ECHA (C&L Inventory, via PubChem) | idem | Reuso autorizado com citação da fonte | Citar a fonte (feito na ficha) |
+| Catálogo de substâncias: DCB (Anvisa) e RENAME 2024 (Ministério da Saúde) | `tools/lab/catalogo/sementes/` | Atos e documentos públicos | Só nomes, nº DCB e código ATC |
+| Catálogo de substâncias: lista de medicamentos essenciais da OMS | `tools/lab/catalogo/sementes/eml-oms.csv` | CC BY-NC-SA 3.0 IGO | **Só os nomes**, como lista-semente; nenhum texto da OMS é copiado nem publicado |
 
 Textos das licenças e a atribuição detalhada de cada arquivo estão em
 `frontend/modulos/anatomia-3d/models/LICENSES/` (`ATTRIBUTION.md`,
