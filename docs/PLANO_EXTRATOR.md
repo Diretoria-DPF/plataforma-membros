@@ -106,6 +106,19 @@ O dono pediu "fazer o que precisa sem ser bloqueado, adaptativo ao máximo". A f
   (375/1280, CSP, 44 px). Capturas em `docs/extrator/capturas/`. **Para ligar:** os segredos `EXTRATOR_CHAVES_SEGREDO`
   e `EXTRATOR_TOKEN` no Worker e `EXTRATOR_TOKEN` no GitHub (valores longos e aleatórios, ex.: `openssl rand -hex 32`).
 
+- **X4 construída em 04/12/2026** (branch `feat/pendencias-plataforma`): `python -m extrator promover` monta os pacotes
+  por módulo (`coletas/pacotes/<módulo>.jsonl.gz`) só com item de **licença aberta** (CC0, CC BY, domínio público,
+  documento público; NC, SA e ND ficam de fora) e resumo da IA **só aprovado**; o trecho leva as frases literais da
+  fonte, a licença e o endereço (DOI quando há). Os trechos vão para a base da Guia por `apiExtratorIndexar` (token
+  próprio), em baldes de até 150 itens (só o que mudou). Migração 062: `kb_chunks.modulos` e `url`; a busca da Guia
+  usa o módulo em uso (`context.module`, que o app já mandava): documentação sempre, coleta só no módulo dela; a
+  reindexação da plataforma não toca nos trechos das coletas. A citação leva à página de origem, só para hosts de
+  uma lista fixa (EBI, Europe PMC, gov.br, PubChem, DOI, PubMed). Módulos das coleções alinhados aos ids da
+  plataforma (`lab`, `farmaco`, `toxico`, `clinica`, `bulario`). **O Tutor** (agentes, ADR 0007) ainda não usa a busca
+  da base: ligar a recuperação nele fica para depois do X5. Testes: Worker (busca por módulo, baldes, escopo da
+  reindexação, citação), 30 do extrator, e2e `guia-coletas`.
+
+## 6. Riscos e cuidados
 - **Termos de uso e LGPD:** coleta para uso interno; nada de dado pessoal; o que não tem licença aberta nunca vai para o site.
 - **Cotas gratuitas de IA:** rodízio entre provedores e chaves; o pipeline guarda cada resultado e retoma.
 - **Usar várias contas para multiplicar cota** pode violar os termos do provedor (ver `docs/AI_KEYS.md`): a capacidade não é

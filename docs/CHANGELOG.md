@@ -12,6 +12,11 @@ Mudanças relevantes da plataforma, da mais recente para a mais antiga. As datas
 - **HSTS de 1 ano** no site e na API (era 30 dias), ainda sem `includeSubDomains` e `preload` (SEC-06, último degrau antes deles).
 - **Textos do catálogo sem esgotar a Guia:** o lote do Laboratório usa no máximo 60 mil tokens por modelo do Groq em cada execução (a cota é a mesma da Guia) e passa a usar o Google Gemini como provedor principal quando houver o segredo `GEMINI_API_KEYS`. `compactar.mjs --textos` junta textos novos sem precisar da coleta.
 
+### Adicionado (04/12/2026: extrator de dados, etapa X4)
+- **A Guia passa a usar as coletas do extrator no módulo em uso**: dentro do Laboratório, da Farmacologia, da Toxicologia etc., ela busca também os trechos das coletas daquele módulo e cita a página de origem (link só para fontes de uma lista fixa: EBI/ChEBI, Europe PMC, gov.br, PubChem, DOI e PubMed).
+  - Só entra conteúdo de licença aberta (CC0, CC BY, domínio público, documento público) e o resumo escrito pela IA só depois de aprovado pela Diretoria; o trecho leva as frases da própria fonte.
+  - Pacotes por módulo em `coletas/pacotes/`; a reindexação da base da Guia não apaga os trechos das coletas. Nova migração `sql/062_kb_coletas.sql`.
+
 ### Adicionado (04/12/2026: extrator de dados, etapa X3)
 - **Painel do extrator** no painel admin de IA: a Diretoria cadastra chaves de IA por provedor (Groq, OpenRouter, Gemini, Workers AI), liga, desliga e remove; vê os modelos gratuitos e o uso de cada chave; pede coletas (coleção, endereços e limite de páginas) e acompanha o status.
   - A chave é cifrada no servidor (AES-256-GCM) e nunca volta para a tela; aparecem só os 4 últimos caracteres.
