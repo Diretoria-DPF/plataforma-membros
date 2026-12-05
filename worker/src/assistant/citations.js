@@ -41,7 +41,8 @@ export function withCitations(result, chunks, opts = {}) {
   const numbers = citedNumbers(result.reply, chunks.length);
   const used = numbers.length ? numbers.map((n) => chunks[n - 1]) : chunks.slice(0, 1);
   const sections = Array.from(new Set(used.map((c) => c.section)));
-  const entry = (c) => (opts.withUrl ? sourceEntry(c.source, c.section) : { source: c.source, section: c.section });
+  // Trecho de coleta (X4) traz o endereço de origem: a citação leva até ele, com ou sem a Guia híbrida.
+  const entry = (c) => (c.url ? { source: c.source, section: c.section, url: c.url } : opts.withUrl ? sourceEntry(c.source, c.section) : { source: c.source, section: c.section });
   const sources = Array.from(new Map(used.map((c) => [c.source + '|' + c.section, entry(c)])).values());
   const label = sections.length > 1 ? 'Fontes' : 'Fonte';
   const note = '(' + label + ': ' + sections.map((s) => 'seção ' + s).join('; ') + ')';

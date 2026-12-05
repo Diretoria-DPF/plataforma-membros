@@ -313,6 +313,7 @@
       st.overlay.setAttribute('aria-busy', 'true');
       st.overlay.appendChild(A.text('p', 'Carregando o módulo…', { className: 'learn-frame-state-text' }));
       if (window.LaiftStates) st.overlay.appendChild(window.LaiftStates.createSkeleton(document, 3));
+      mostrarEmblema(st);
     } else if (status === 'error') {
       st.overlay.removeAttribute('aria-busy');
       st.overlay.appendChild(A.text('p', message, { className: 'learn-frame-state-text' }));
@@ -321,6 +322,19 @@
       st.overlay.removeAttribute('aria-busy');
     }
     syncFrameStates();
+  }
+
+  /** Emblema animado da LAIFT no carregamento (pacote "emblema", sob demanda): entra no lugar do esqueleto. */
+  function mostrarEmblema(st) {
+    if (!window.LaiftLazy) return;
+    window.LaiftLazy.load('emblema').then(function () {
+      return window.LaiftEmblema ? window.LaiftEmblema.preparar(document) : null;
+    }).then(function (svg) {
+      if (!svg || st.status !== 'loading' || st.overlay.querySelector('.learn-frame-emblema')) return;
+      var esqueleto = st.overlay.querySelector('.skeleton');
+      if (esqueleto) esqueleto.parentNode.removeChild(esqueleto);
+      st.overlay.insertBefore(window.LaiftEmblema.criar(document, { classe: 'learn-frame-emblema' }), st.overlay.firstChild);
+    }).catch(function () { /* sem rede: fica o esqueleto */ });
   }
 
   function frameErrorMessage() {

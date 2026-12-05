@@ -3,6 +3,25 @@
 Arquivo-mestre para retomar o trabalho em **qualquer chat novo**, sem depender de memória de conversa. Atualize a seção 2 e a fila
 (seção 4) ao fim de cada sessão.
 
+## ★ Estado em 04/12/2026 (tarde): catálogo no ar; pendências e extrator X2–X5 na branch `feat/pendencias-plataforma`
+
+**Para retomar:** leia esta seção, `docs/CHANGELOG.md` ("[Não publicado]") e `docs/PLANO_EXTRATOR.md` §5.1.
+- **Catálogo do Laboratório (#286) mesclado e publicado** (5.299 fichas; 3D em 4.170). Textos da IA: 11 de 5.299 — a cota
+  do Groq é a mesma da Guia em produção; o lote agora usa no máximo 60 mil tokens por modelo do Groq por execução e passa
+  a usar o **Gemini** quando existir o segredo `GEMINI_API_KEYS`. Rodar mais textos: mudar `pedido` em
+  `tools/lab/catalogo/execucao.json` numa branch (etapas `["textos"]`). A Diretoria ainda revisa a planilha (E5).
+- **Branch `feat/pendencias-plataforma` (PR grande, ainda não aberta; esperando o dono aprovar as capturas):**
+  emblema animado nas esperas (abertura, módulo abrindo, Guia), tela de falha no SW do blog, HSTS de 1 ano, auditoria em
+  dia (OPS-06/OPS-08 já estavam corrigidos), extrator X1–X5 (núcleo, R2/Drive, painel admin, Guia/Tutor por módulo,
+  agente navegador e n8n), modo só textos do catálogo e o Gemini no lote. Capturas: `docs/emblema/capturas/` e
+  `docs/extrator/capturas/`. Migrações novas: 061 (extrator) e 062 (kb_chunks por módulo).
+- **Segredos que o dono cria para ligar o que já está pronto** (valores longos e aleatórios; nunca em chat):
+  Worker: `EXTRATOR_CHAVES_SEGREDO`, `EXTRATOR_TOKEN`, `EXTRATOR_N8N_TOKEN`. GitHub: `EXTRATOR_TOKEN`, `GEMINI_API_KEYS`,
+  `R2_ACCESS_KEY_ID`, `R2_SECRET_ACCESS_KEY`, `R2_BUCKET`, `GOOGLE_DRIVE_CLIENT_ID`, `GOOGLE_DRIVE_CLIENT_SECRET`,
+  `GOOGLE_DRIVE_REFRESH_TOKEN` (roteiros em `tools/extrator/README.md`). n8n: `.env` de `tools/extrator/n8n/env.exemplo`.
+- **Observar:** e2e `reacoes` (passou em todas as execuções desta sessão; se falhar de novo, investigar o clique no cartão
+  da síntese do AAS em 375 px).
+
 ## ★ Sessão de 03–04/12/2026: catálogo do Laboratório e extrator
 
 **Ordem combinada com o dono em 04/12 (rodada de perguntas):**

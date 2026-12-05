@@ -1,0 +1,143 @@
+{
+  "name": "LAIFT · Agenda semanal de coletas",
+  "nodes": [
+    {
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "weeks",
+              "triggerAtDay": [
+                1
+              ],
+              "triggerAtHour": 6,
+              "triggerAtMinute": 23
+            }
+          ]
+        }
+      },
+      "id": "e195a3e7-0613-50b6-be43-35e825ddb9c8",
+      "name": "Toda segunda às 6h23",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [
+        0,
+        0
+      ]
+    },
+    {
+      "parameters": {},
+      "id": "c60c8398-3d22-5116-a3e1-0b7845d1ee03",
+      "name": "Rodar agora",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        200
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "return ['literatura', 'normas', 'substancias'].map((colecao) => ({ json: { colecao } }));"
+      },
+      "id": "b1bd1a11-5dc0-5f97-85c9-61e4a23ef51f",
+      "name": "Coleções",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        240,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "={{ $env.EXTRATOR_API }}",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify({ action: 'apiExtratorN8nPedir', args: [$env.EXTRATOR_N8N_TOKEN, { colecao: $json.colecao, limite: 50 }] }) }}",
+        "options": {
+          "timeout": 60000,
+          "response": {
+            "response": {
+              "neverError": true
+            }
+          }
+        }
+      },
+      "id": "e5782421-0479-54f5-8a36-4e2d914c65f7",
+      "name": "Pede a coleta da semana",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        480,
+        0
+      ]
+    },
+    {
+      "parameters": {},
+      "id": "f3c2dab9-339a-5fec-93e5-e8511ead51ee",
+      "name": "Pedidos na fila",
+      "type": "n8n-nodes-base.noOp",
+      "typeVersion": 1,
+      "position": [
+        720,
+        0
+      ],
+      "notes": "Cada coleção entra na fila do painel; o extrator roda no próximo agendamento (a cada 3 h).",
+      "notesInFlow": true
+    }
+  ],
+  "connections": {
+    "Toda segunda às 6h23": {
+      "main": [
+        [
+          {
+            "node": "Coleções",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Coleções": {
+      "main": [
+        [
+          {
+            "node": "Pede a coleta da semana",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Pede a coleta da semana": {
+      "main": [
+        [
+          {
+            "node": "Pedidos na fila",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Rodar agora": {
+      "main": [
+        [
+          {
+            "node": "Coleções",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "pinData": {},
+  "active": false,
+  "tags": []
+}

@@ -4,6 +4,42 @@ Mudanças relevantes da plataforma, da mais recente para a mais antiga. As datas
 
 ## [Não publicado]
 
+### Adicionado (04/12/2026: emblema nas esperas e textos do catálogo sem tirar a cota da Guia)
+- **Emblema animado da LAIFT nas telas de carregamento:** na abertura do app, no cartão "Carregando o módulo…" e ao lado de "Guia está digitando…".
+  - É o mesmo emblema das telas de erro (cálice, naja coroada, louros e moléculas), já formado e só com os ciclos sutis; com movimento reduzido fica parado.
+  - Componente sob demanda (`modulos/shared/emblema/`, pacote `emblema` do `lazy-bundles.js`): fora do carregamento inicial, sem `innerHTML`, decorativo para leitores de tela. O SVG e o CSS são gerados das telas de erro por `scripts/gerar-emblema.mjs`, e um teste falha se os dois se afastarem.
+- **Blog com a tela de falha da LAIFT:** o service worker do blog passa a mostrar a mesma tela do app quando o servidor falha (5xx) ou não há rede e a página não está guardada ("Sem conexão"); posts já lidos continuam abrindo da cópia. O 503 de manutenção passa como veio.
+- **HSTS de 1 ano** no site e na API (era 30 dias), ainda sem `includeSubDomains` e `preload` (SEC-06, último degrau antes deles).
+- **Textos do catálogo sem esgotar a Guia:** o lote do Laboratório usa no máximo 60 mil tokens por modelo do Groq em cada execução (a cota é a mesma da Guia) e passa a usar o Google Gemini como provedor principal quando houver o segredo `GEMINI_API_KEYS`. `compactar.mjs --textos` junta textos novos sem precisar da coleta.
+
+### Adicionado (04/12/2026: extrator de dados, etapa X5)
+- **Agente navegador:** com "Seguir os links das páginas" (painel, n8n ou pedido), a IA escolhe os links mais úteis de cada página e o extrator segue até o limite, só no mesmo site e sempre respeitando o `robots.txt` e o ritmo de cada site.
+- **Fluxos do n8n** para a máquina da Diretoria (`tools/extrator/n8n/`): formulário de pedido de coleta que acompanha até o fim e agenda semanal. O n8n usa um token próprio que só pede coleta e consulta o status.
+
+### Adicionado (04/12/2026: extrator de dados, etapa X4)
+- **A Guia passa a usar as coletas do extrator no módulo em uso**: dentro do Laboratório, da Farmacologia, da Toxicologia etc., ela busca também os trechos das coletas daquele módulo e cita a página de origem (link só para fontes de uma lista fixa: EBI/ChEBI, Europe PMC, gov.br, PubChem, DOI e PubMed).
+  - Só entra conteúdo de licença aberta (CC0, CC BY, domínio público, documento público) e o resumo escrito pela IA só depois de aprovado pela Diretoria; o trecho leva as frases da própria fonte.
+  - Pacotes por módulo em `coletas/pacotes/`; a reindexação da base da Guia não apaga os trechos das coletas. Nova migração `sql/062_kb_coletas.sql`.
+  - O Tutor também usa os trechos do módulo de estudo em uso como fontes citáveis, ao lado dos artigos da Biblioteca.
+
+### Adicionado (04/12/2026: extrator de dados, etapa X3)
+- **Painel do extrator** no painel admin de IA: a Diretoria cadastra chaves de IA por provedor (Groq, OpenRouter, Gemini, Workers AI), liga, desliga e remove; vê os modelos gratuitos e o uso de cada chave; pede coletas (coleção, endereços e limite de páginas) e acompanha o status.
+  - A chave é cifrada no servidor (AES-256-GCM) e nunca volta para a tela; aparecem só os 4 últimos caracteres.
+  - O extrator no GitHub Actions confere a fila a cada 3 horas com um token próprio, roda os pedidos e devolve o resultado; com a fila vazia, termina em segundos.
+  - Nova migração `sql/061_extrator.sql` (chaves, fila e estado). Liga com os segredos `EXTRATOR_CHAVES_SEGREDO` e `EXTRATOR_TOKEN`.
+
+### Adicionado (04/12/2026: extrator de dados, etapa X2)
+- **Cópia das coletas no Cloudflare R2 e no Google Drive** (`python -m extrator sincronizar | restaurar | limpar`): envia só o que mudou, restaura numa máquina vazia conferindo o hash e apaga lotes com mais de 12 meses. Uma pasta local vazia nunca apaga a nuvem. Roda no `extrator.yml` antes e depois da coleta; cada destino liga quando os segredos dele existem (roteiro em `tools/extrator/README.md`).
+- Lotes e índices gravados com gzip determinístico (mesmo conteúdo, mesmos bytes), para a sincronia não reenviar nada à toa.
+
+### Adicionado (04/12/2026: extrator de dados, etapa X1)
+- **Extrator de dados e bot de pesquisa** (`tools/extrator/`, plano em `docs/PLANO_EXTRATOR.md`), que roda na máquina da Diretoria e no GitHub Actions (`extrator.yml`: sob demanda, semanal e por pedido).
+  - **Rodízio de chaves de IA:** Groq, OpenRouter (modelos `:free`), Google Gemini, Cloudflare Workers AI e qualquer provedor compatível com OpenAI (`provedores.json`); várias chaves por provedor, em rodízio igual. Respeita 429 e o limite diário; `python -m extrator modelos` lista os modelos gratuitos.
+  - **Busca adaptativa:** Scrapling, vazão que aprende com cada site (`Retry-After`, cabeçalhos de limite), `robots.txt`, cache e retomada, navegador só para páginas com JavaScript. Não contorna CAPTCHA, login ou paywall.
+  - **IA estrutura cada item:** JSON no esquema da coleção (nome, etiquetas, campos com o trecho de origem, resumo em PT marcado como texto de IA). Número que não está na fonte reprova.
+  - **Base compacta:** `coletas/<coleção>/<fonte>/<AAAA-MM>/lote-NN.jsonl.gz`, com id estável, índice e sem duplicatas. Conteúdo que não mudou não gasta IA de novo; página de verificação ou vazia não vira item.
+  - **Aceite:** coleta real no Actions na página da RENAME (gov.br), na API do ChEBI e em artigo da Europe PMC, sem erros. 18 testes sem rede no CI (`extrator-testes.yml`).
+
 ### Adicionado (04/12/2026: catálogo do Laboratório, etapas E2 a E7)
 - **Catálogo de substâncias no Laboratório** (`modulos/laboratorio/substancias/`): 5.299 fichas com busca no aparelho por nome, sinônimo ou fórmula e filtros por família (fármacos, excipientes, reagentes e solventes, toxicologia).
   - Cada valor mostra a sua fonte (PubChem/NLM, HSDB, ECHA, DCB/Anvisa, FDA IID, Wikidata, ChEBI); só entram fontes de licença aberta.

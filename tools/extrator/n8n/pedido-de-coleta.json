@@ -1,0 +1,426 @@
+{
+  "name": "LAIFT · Pedido de coleta",
+  "nodes": [
+    {
+      "parameters": {
+        "formTitle": "Pedido de coleta do extrator",
+        "formDescription": "A coleta entra na fila da plataforma; o extrator respeita os limites de cada site e só publica o que tem licença aberta.",
+        "formFields": {
+          "values": [
+            {
+              "fieldLabel": "Coleção",
+              "fieldType": "dropdown",
+              "fieldOptions": {
+                "values": [
+                  {
+                    "option": "literatura"
+                  },
+                  {
+                    "option": "normas"
+                  },
+                  {
+                    "option": "substancias"
+                  }
+                ]
+              },
+              "requiredField": true
+            },
+            {
+              "fieldLabel": "Endereços",
+              "fieldType": "textarea",
+              "placeholder": "https://… (um por linha; vazio = fontes da coleção)"
+            },
+            {
+              "fieldLabel": "Limite de páginas",
+              "fieldType": "number",
+              "placeholder": "50"
+            },
+            {
+              "fieldLabel": "Seguir links",
+              "fieldType": "dropdown",
+              "fieldOptions": {
+                "values": [
+                  {
+                    "option": "Não"
+                  },
+                  {
+                    "option": "Sim"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "options": {
+          "respondWithOptions": {
+            "values": {
+              "formSubmittedText": "Pedido recebido. O n8n acompanha a coleta e avisa quando terminar."
+            }
+          }
+        }
+      },
+      "id": "4dbb5071-3dc9-5fbe-92c9-d25f6a0b358b",
+      "name": "Formulário do pedido",
+      "type": "n8n-nodes-base.formTrigger",
+      "typeVersion": 2.2,
+      "position": [
+        0,
+        0
+      ],
+      "webhookId": "1cdda14b-9962-5095-8a8a-4cddee63bfc9"
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "={{ $env.EXTRATOR_API }}",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify({ action: 'apiExtratorN8nPedir', args: [$env.EXTRATOR_N8N_TOKEN, { colecao: $json['Coleção'], urls: String($json['Endereços'] || '').split(/[\\s,]+/).filter(Boolean), limite: Number($json['Limite de páginas']) || 50, agente: $json['Seguir links'] === 'Sim' }] }) }}",
+        "options": {
+          "timeout": 60000,
+          "response": {
+            "response": {
+              "neverError": true
+            }
+          }
+        }
+      },
+      "id": "5837bfb8-16bc-50c3-8057-0d98c0bcedd2",
+      "name": "Pede a coleta",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        240,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "loose",
+            "version": 2
+          },
+          "conditions": [
+            {
+              "id": "71dea04d-3e2f-524a-a2a4-5ade43f57dac",
+              "leftValue": "={{ $json.success === true }}",
+              "rightValue": true,
+              "operator": {
+                "type": "boolean",
+                "operation": "true",
+                "singleValue": true
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "id": "38cf39db-e2c5-5d60-9415-d414a6c20342",
+      "name": "Pedido aceito?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "position": [
+        480,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "loose",
+            "version": 2
+          },
+          "conditions": [
+            {
+              "id": "5d287355-c59b-51f2-b65e-5b1b7406ad7e",
+              "leftValue": "={{ !!$env.GITHUB_TOKEN }}",
+              "rightValue": true,
+              "operator": {
+                "type": "boolean",
+                "operation": "true",
+                "singleValue": true
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "id": "1ce2d3c7-ab1d-5cd9-bcc4-df78baf354e7",
+      "name": "Tem token do GitHub?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "position": [
+        720,
+        -120
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "={{ 'https://api.github.com/repos/' + $env.GITHUB_REPO + '/actions/workflows/extrator.yml/dispatches' }}",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify({ ref: 'main', inputs: { apenas_fila: 'true' } }) }}",
+        "options": {
+          "timeout": 60000,
+          "response": {
+            "response": {
+              "neverError": true
+            }
+          }
+        },
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Authorization",
+              "value": "={{ 'Bearer ' + $env.GITHUB_TOKEN }}"
+            },
+            {
+              "name": "Accept",
+              "value": "application/vnd.github+json"
+            },
+            {
+              "name": "X-GitHub-Api-Version",
+              "value": "2022-11-28"
+            }
+          ]
+        }
+      },
+      "id": "2727151a-4c53-5de3-9024-52a851151938",
+      "name": "Dispara o extrator agora",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        960,
+        -200
+      ]
+    },
+    {
+      "parameters": {
+        "amount": 15,
+        "unit": "minutes"
+      },
+      "id": "0ab513c2-b1a0-5e31-b611-0ae832c51dd0",
+      "name": "Espera 15 min",
+      "type": "n8n-nodes-base.wait",
+      "typeVersion": 1.1,
+      "position": [
+        1200,
+        -40
+      ],
+      "webhookId": "8ee6bc8d-fc4b-59a7-8c95-63b126321db0"
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "={{ $env.EXTRATOR_API }}",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify({ action: 'apiExtratorN8nStatus', args: [$env.EXTRATOR_N8N_TOKEN, { id: $('Pede a coleta').first().json.id }] }) }}",
+        "options": {
+          "timeout": 60000,
+          "response": {
+            "response": {
+              "neverError": true
+            }
+          }
+        }
+      },
+      "id": "8bc67860-9680-54f0-9abb-904a745907e8",
+      "name": "Consulta o status",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        1440,
+        -40
+      ]
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "loose",
+            "version": 2
+          },
+          "conditions": [
+            {
+              "id": "8bbe23b8-a287-52ab-8ec4-168b22d3a40e",
+              "leftValue": "={{ $json.terminou === true }}",
+              "rightValue": true,
+              "operator": {
+                "type": "boolean",
+                "operation": "true",
+                "singleValue": true
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "id": "2fbda476-f7a0-5f4f-9bdf-a726a78223de",
+      "name": "Terminou?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "position": [
+        1680,
+        -40
+      ]
+    },
+    {
+      "parameters": {},
+      "id": "b2c4c4f5-63c1-580b-ab53-aeebaf290439",
+      "name": "Avisar o resultado",
+      "type": "n8n-nodes-base.noOp",
+      "typeVersion": 1,
+      "position": [
+        1920,
+        -120
+      ],
+      "notes": "Ligue aqui um nó de e-mail ou Telegram com {{ $json.status }} e {{ JSON.stringify($json.resultado) }}.",
+      "notesInFlow": true
+    },
+    {
+      "parameters": {},
+      "id": "b6041b31-394a-53f5-8220-425e6e7f4cb5",
+      "name": "Pedido recusado",
+      "type": "n8n-nodes-base.noOp",
+      "typeVersion": 1,
+      "position": [
+        720,
+        140
+      ],
+      "notes": "A API recusou: veja {{ $json.message }} (coleção, endereços https, limite ou fila cheia).",
+      "notesInFlow": true
+    }
+  ],
+  "connections": {
+    "Formulário do pedido": {
+      "main": [
+        [
+          {
+            "node": "Pede a coleta",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Pede a coleta": {
+      "main": [
+        [
+          {
+            "node": "Pedido aceito?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Pedido aceito?": {
+      "main": [
+        [
+          {
+            "node": "Tem token do GitHub?",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Pedido recusado",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Tem token do GitHub?": {
+      "main": [
+        [
+          {
+            "node": "Dispara o extrator agora",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Espera 15 min",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Dispara o extrator agora": {
+      "main": [
+        [
+          {
+            "node": "Espera 15 min",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Espera 15 min": {
+      "main": [
+        [
+          {
+            "node": "Consulta o status",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Consulta o status": {
+      "main": [
+        [
+          {
+            "node": "Terminou?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Terminou?": {
+      "main": [
+        [
+          {
+            "node": "Avisar o resultado",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Espera 15 min",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1",
+    "saveManualExecutions": true
+  },
+  "pinData": {},
+  "active": false,
+  "tags": []
+}

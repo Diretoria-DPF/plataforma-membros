@@ -71,6 +71,13 @@ export function applyNames(structures, names) {
   return missing;
 }
 
+/** Correções de sistema que a exportação do 3D não preserva (sistemas-ajustes.json; ex.: ATL-04, laringe). */
+export function applySystems(structures, ajustes = JSON.parse(fs.readFileSync(path.join(here, 'sistemas-ajustes.json'), 'utf8')).sistemas) {
+  let n = 0;
+  for (const s of structures) if (ajustes[s.sid] && s.system !== ajustes[s.sid]) { s.system = ajustes[s.sid]; n += 1; }
+  return n;
+}
+
 function main() {
   const check = process.argv.includes('--check');
   const files = fs.readdirSync(LOTES).filter((f) => /^lote-\d+\.txt$/.test(f)).sort();
@@ -132,10 +139,16 @@ function main() {
   }, null, 2) + '\n');
 
   applyNames(structures, names);
+  applySystems(structures);
   fs.writeFileSync(path.join(DATA, 'generated/structures.json'), JSON.stringify(structures, null, 2)); // mesmo formato do pipeline
   const bootPath = path.join(DATA, 'generated/structures.boot.json');
-  const boot = JSON.parse(fs.readFileSync(bootPath, 'utf8'));
-  applyNames(boot, names);
+  // O boot sai sempre de structures.json (mesmos campos de frontend/scripts/atlas/make-boot-structures.mjs): antes era
+  // só atualizado e ficou parado em 2.427 estruturas, sem nenhum órgão do HRA na busca e nas fichas.
+  const boot = structures.map((s) => ({
+    sid: s.sid, englishName: s.englishName, latinName: s.latinName, system: s.system, layer: s.layer, side: s.side,
+    ...(s.namePt ? { namePt: s.namePt } : {}),
+    ...(s.esquematico ? { esquematico: true } : {}),
+  }));
   fs.writeFileSync(bootPath, JSON.stringify(boot));
   console.log('names-pt.json, structures.json e structures.boot.json atualizados.');
 }

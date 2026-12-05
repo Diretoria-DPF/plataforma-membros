@@ -20,7 +20,7 @@
       "titulo": "Hipotálamo, hipófise e glândulas",
       "sistema": "endocrino",
       "descricao": "Do hipotálamo à hipófise (adeno-hipófise e neuro-hipófise), depois a tireoide e a suprarrenal.",
-      "passos": ["za:hypothalamus", "za:adenohypophysis", "za:neurohypophysis", "za:thyroid-gland", "za:suprarenal-gland-r"]
+      "passos": ["za:allen-hypothalamus-l", "za:adenohypophysis", "za:neurohypophysis", "za:thyroid-gland", "za:suprarenal-gland-r"]
     },
     {
       "id": "respiratorio-pulmoes",

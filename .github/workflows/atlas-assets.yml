@@ -87,6 +87,9 @@ jobs:
           fi
 
       - name: Discover (metadados das fontes — Z-Anatomy, HRA, Blender)
+        env:
+          # Versão conferida do Z-Anatomy; atualizar só depois de revisar o que mudou no upstream.
+          ZANATOMY_REF: 38649f4193adbe58e426ccac5670b8c4dde474ec
         run: node discover.mjs --out out/discovery.json
 
       - name: Ler valores do discovery (sha do Z-Anatomy, versão do Blender)
@@ -154,8 +157,10 @@ jobs:
           if [ -f systems-map.json ]; then MAP_ARGS="--systems-map systems-map.json"; fi
           SYS_ARGS=""
           if [ "${{ steps.params.outputs.systems }}" != "all" ]; then SYS_ARGS="--systems ${{ steps.params.outputs.systems }}"; fi
-          work/blender/blender -b work/raw/Z-Anatomy/Startup.blend --python export_systems.py -- \
-            --out-dir work/raw/export $MAP_ARGS $SYS_ARGS
+          # --python-exit-code 1: erro no script derruba o passo (antes, uma exceção saía com código 0 e o
+          # commit seguia sem os sistemas que faltaram).
+          work/blender/blender -b work/raw/Z-Anatomy/Startup.blend --python-exit-code 1 --python export_systems.py -- \
+            --out-dir work/raw/export $MAP_ARGS $SYS_ARGS --excluir exclusoes-licenca.json
 
       - name: Otimizar GLBs do Z-Anatomy (LOD0/LOD1, meshopt)
         if: steps.params.outputs.mode == 'export'

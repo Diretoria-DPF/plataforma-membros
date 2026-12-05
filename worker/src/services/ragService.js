@@ -77,7 +77,7 @@ export function fuse(lists, limit) {
   return Array.from(merged.values())
     .sort((a, b) => b.score - a.score)
     .slice(0, limit)
-    .map(({ row, score }) => ({ id: row.id, source: row.source, section: row.section, content: row.content, score }));
+    .map(({ row, score }) => Object.assign({ id: row.id, source: row.source, section: row.section, content: row.content, score }, row.url ? { url: row.url } : {}));
 }
 
 /**
@@ -95,21 +95,32 @@ export function stripFiller(query) {
   return kept.length ? kept.join(' ') : original;
 }
 
-async function trigramRows(sql, query) {
+/**
+ * Módulo em uso (X4): trechos da documentação (modulos NULL) valem sempre; os das coletas, só no módulo deles.
+ * Sem módulo (Início, painéis), modulo = '' e nenhum trecho de coleta casa.
+ */
+export function moduloDaBusca(valor) {
+  const m = String(valor || '').toLowerCase();
+  return /^[a-z0-9-]{2,24}$/.test(m) ? m : '';
+}
+
+async function trigramRows(sql, query, modulo = '') {
   return sql`
-    SELECT id, source, section, content,
+    SELECT id, source, section, content, url,
            GREATEST(similarity(lower(content), ${query}), word_similarity(${query}, lower(content))) AS score
     FROM kb_chunks
-    WHERE GREATEST(similarity(lower(content), ${query}), word_similarity(${query}, lower(content))) >= ${C.RAG.MIN_TRIGRAM_SCORE}
+    WHERE (modulos IS NULL OR ${modulo} = ANY(modulos))
+      AND GREATEST(similarity(lower(content), ${query}), word_similarity(${query}, lower(content))) >= ${C.RAG.MIN_TRIGRAM_SCORE}
     ORDER BY score DESC, char_length(content) ASC -- empate: o trecho mais curto (mais focado) vem antes
     LIMIT ${C.RAG.CANDIDATES}`;
 }
 
-async function vectorRows(sql, literal) {
+async function vectorRows(sql, literal, modulo = '') {
   return sql`
-    SELECT id, source, section, content, 1 - (embedding <=> ${literal}::vector) AS score
+    SELECT id, source, section, content, url, 1 - (embedding <=> ${literal}::vector) AS score
     FROM kb_chunks
-    WHERE embedding IS NOT NULL AND 1 - (embedding <=> ${literal}::vector) >= ${C.RAG.MIN_VECTOR_SCORE}
+    WHERE embedding IS NOT NULL AND (modulos IS NULL OR ${modulo} = ANY(modulos))
+      AND 1 - (embedding <=> ${literal}::vector) >= ${C.RAG.MIN_VECTOR_SCORE}
     ORDER BY embedding <=> ${literal}::vector
     LIMIT ${C.RAG.CANDIDATES}`;
 }
@@ -123,20 +134,21 @@ async function vectorRows(sql, literal) {
  */
 export async function retrieve(sql, env, question, opts = {}) {
   const query = String(question || '').toLowerCase().slice(0, QUERY_MAX);
+  const modulo = moduloDaBusca(opts.modulo);
   let vectorList = null;
   let embeddingError = null;
   try {
     const [vec] = await embedTexts(env, [query]);
-    vectorList = aboveFloor(await vectorRows(sql, toVectorLiteral(vec)), C.RAG.MIN_VECTOR_SCORE);
+    vectorList = aboveFloor(await vectorRows(sql, toVectorLiteral(vec), modulo), C.RAG.MIN_VECTOR_SCORE);
   } catch (err) {
     embeddingError = String((err && err.message) || err).slice(0, 200);
   }
   // O trecho precisa passar pelo piso com a pergunta inteira (o ranking é este) E sem as palavras de enchimento:
   // um trecho que só casa por causa de "quanto" ou "valeu" não responde nada.
-  let trigramList = aboveFloor(await trigramRows(sql, query), C.RAG.MIN_TRIGRAM_SCORE);
+  let trigramList = aboveFloor(await trigramRows(sql, query, modulo), C.RAG.MIN_TRIGRAM_SCORE);
   const subject = stripFiller(query);
   if (subject !== query) {
-    const onSubject = new Set(aboveFloor(await trigramRows(sql, subject), C.RAG.MIN_TRIGRAM_SCORE).map((row) => row.id));
+    const onSubject = new Set(aboveFloor(await trigramRows(sql, subject, modulo), C.RAG.MIN_TRIGRAM_SCORE).map((row) => row.id));
     trigramList = trigramList.filter((row) => onSubject.has(row.id));
   }
   const lists = vectorList ? [vectorList, trigramList] : [trigramList];
@@ -175,12 +187,25 @@ async function embedInBatches(env, texts) {
  * - trecho que saiu da base: removido.
  * Devolve { total, upserted, unchanged, removed, embedded, embeddingAvailable, embeddingError }.
  */
-export async function reindex(sql, env, documents) {
+export const PREFIXO_COLETA = 'coleta/';
+
+export async function reindex(sql, env, documents, opts = {}) {
   const docs = documents || buildDocuments();
-  const existing = await sql`SELECT id, source, section, content_hash, (embedding IS NOT NULL) AS has_embedding FROM kb_chunks`;
+  // Escopo: a documentação da plataforma (padrão) nunca toca nos trechos das coletas; um pacote de coleta
+  // (opts.prefixo = 'coleta/<coleção>/<fonte>/') só toca nos próprios trechos.
+  const prefixo = opts.prefixo ? String(opts.prefixo) : null;
+  if (prefixo && (!prefixo.startsWith(PREFIXO_COLETA) || docs.some((d) => !String(d.source).startsWith(prefixo)))) {
+    throw new Error('reindex: trecho fora do prefixo do pacote');
+  }
+  if (!prefixo && docs.some((d) => String(d.source).startsWith(PREFIXO_COLETA))) throw new Error('reindex: trecho de coleta na documentação');
+  const existing = prefixo
+    ? await sql`SELECT id, source, section, content_hash, (embedding IS NOT NULL) AS has_embedding FROM kb_chunks WHERE starts_with(source, ${prefixo})`
+    : await sql`SELECT id, source, section, content_hash, (embedding IS NOT NULL) AS has_embedding FROM kb_chunks WHERE NOT starts_with(source, ${PREFIXO_COLETA})`;
   const byKey = new Map(existing.map((r) => [r.source + '|' + r.section, r]));
 
-  const hashed = await Promise.all(docs.map(async (d) => Object.assign({}, d, { hash: await reindexHash(d.content) })));
+  // O hash cobre também módulos e endereço: mudar só a etiqueta regrava o trecho.
+  const extra = (d) => (d.modulos || d.url ? '\n' + JSON.stringify([d.modulos || null, d.url || null]) : '');
+  const hashed = await Promise.all(docs.map(async (d) => Object.assign({}, d, { hash: await reindexHash(d.content + extra(d)) })));
   const pending = hashed.filter((d) => {
     const row = byKey.get(d.source + '|' + d.section);
     return !row || row.content_hash !== d.hash || !row.has_embedding;
@@ -208,11 +233,11 @@ export async function reindex(sql, env, documents) {
     if (keepOld) continue;
     written += 1;
     await sql`
-      INSERT INTO kb_chunks (source, section, content, content_hash, embedding, updated_at)
-      VALUES (${d.source}, ${d.section}, ${d.content}, ${d.hash}, ${literal}, now())
+      INSERT INTO kb_chunks (source, section, content, content_hash, embedding, modulos, url, updated_at)
+      VALUES (${d.source}, ${d.section}, ${d.content}, ${d.hash}, ${literal}, ${d.modulos || null}, ${d.url || null}, now())
       ON CONFLICT (source, section) DO UPDATE
         SET content = EXCLUDED.content, content_hash = EXCLUDED.content_hash,
-            embedding = EXCLUDED.embedding, updated_at = now()`;
+            embedding = EXCLUDED.embedding, modulos = EXCLUDED.modulos, url = EXCLUDED.url, updated_at = now()`;
   }
 
   const wanted = new Set(docs.map((d) => d.source + '|' + d.section));

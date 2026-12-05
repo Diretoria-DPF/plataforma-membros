@@ -42,6 +42,10 @@ terser (BSD-2-Clause), wrangler (MIT/Apache-2.0), jest (MIT),
 ajv (MIT), axe-core (MPL-2.0), jsqr (Apache-2.0), @gltf-transform/core (MIT),
 Playwright (Apache-2.0). Licenças a confirmar no `package-lock.json`.
 
+Extrator de dados (`tools/extrator/`, roda na máquina da Diretoria e no GitHub Actions; não vai para o site):
+Scrapling 0.5.2 (BSD-3-Clause), curl_cffi (MIT), lxml (BSD-3-Clause), Playwright para Python (Apache-2.0),
+poppler-utils/pdftotext (GPL-2.0, executado como programa externo, não distribuído). Versões em `tools/extrator/requirements.txt`.
+
 ## Dados e modelos
 Ver [NOTICE.md](NOTICE.md), seção 2 (Z-Anatomy CC BY-SA 4.0, HRA CC BY 4.0,
 Wikipédia CC BY-SA 4.0, Wikidata CC0).

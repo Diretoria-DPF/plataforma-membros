@@ -1,0 +1,7 @@
+{
+ "descricao": "Correções de sistema que a exportação do 3D (tools/atlas-pipeline) não preserva; aplicadas por names-pt.mjs depois de cada exportação. ATL-04 (Onda 0, 05/11/2026): epiglote e cartilagem tireoide pertencem ao sistema respiratório (laringe), não ao digestório nem ao esquelético.",
+ "sistemas": {
+  "za:epiglottis": "respiratorio",
+  "za:thyroid-cartilage": "respiratorio"
+ }
+}

@@ -123,7 +123,9 @@ export async function refineContext(sql, env, identity, args) {
   const chunks = parsed.ids.map((id) => {
     const node = index.get(id);
     const candidate = fromDb.get(node.source + '|' + node.section);
-    return candidate ? toChunk(candidate.source, candidate.section, candidate.content) : toChunk(node.source, node.section, node.content);
+    if (!candidate) return toChunk(node.source, node.section, node.content);
+    const chunk = toChunk(candidate.source, candidate.section, candidate.content);
+    return candidate.url ? Object.assign({}, chunk, { url: candidate.url }) : chunk; // trecho de coleta (X4) mantém a origem
   });
   return { chunks, answerable: true, usedTree: true };
 }

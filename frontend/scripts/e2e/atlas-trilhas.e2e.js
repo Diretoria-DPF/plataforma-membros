@@ -30,7 +30,7 @@ module.exports = async function atlasTrilhas() {
     const frame = await app.openModule('anatomia');
     await ready(frame);
     const modos = await frame.evaluate(() => [...document.querySelectorAll('#atlas-mode-list button')].map((b) => b.dataset.arg));
-    check(!modos.includes('trilhas') && modos.length === 6, `flag desligada: o seletor tem os 6 modos de sempre (${modos.join(',')})`);
+    check(!modos.includes('trilhas') && modos.length === 7, `flag desligada: o seletor tem os 7 modos de sempre (com Substâncias) (${modos.join(',')})`);
     await frame.evaluate(() => window.AtlasShell.setMode('trilhas'));
     await frame.waitForTimeout(300);
     check(await frame.evaluate(() => window.__atlasInternals.store.get().mode) === 'explorar', 'flag desligada: setMode("trilhas") é ignorado');

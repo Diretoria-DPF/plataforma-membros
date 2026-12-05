@@ -1,0 +1,429 @@
+Bifurcation of pulmonary trunk
+Inferior lingular artery of left lung
+Apical segmental artery of left lung
+Posterior segmental artery of left lung
+Anterior segmental artery of left lung
+Lateral basal segmental artery of left lung
+Posterior basal segmental artery of left lung
+Medial basal segmental artery of left lung
+Anterior basal segmental artery of left lung
+Left pulmonary artery
+Right pulmonary artery
+Apical segmental artery of right lung
+Anterior segmental artery of right lung
+Posterior basal segmental artery of right lung
+Anterior basal segmental artery of right lung
+Medial basal segmental artery of right lung
+Medial segmental artery of right lung
+Lateral segmental artery of right lung
+Superior segmental artery of right lung
+Superior lobar artery of right lung
+Posterior segmental artery of right lung
+Middle lobar artery of right lung
+Inferior lobar artery of right lung
+Lateral basal segmental artery of right lung
+Superior lingular artery of left lung
+Superior segmental artery of left lung
+Right superior pulmonary vein
+Medial vein of right lung
+Superior vein of right lung
+Anterior vein of left lung
+Apicoposterior vein of left lung
+Inferior lingular vein of left lung
+Superior lingular vein of left lung
+Superior basal vein of left lung
+Superior vein of left lung
+Inferior basal vein of left lung
+Right inferior pulmonary vein
+Left inferior pulmonary vein
+Left superior pulmonary vein
+Lingular vein of left lung
+Posterior vein of right lung
+Inferior basal vein of right lung
+Superior basal vein of right lung
+Apical vein of right lung
+Anterior vein of right lung
+Lateral vein of right lung
+Right coronary artery
+Circumflex artery of heart
+Anterior interventricular artery
+Left coronary artery
+Right inferolateral branch of right coronary artery
+Septal branches of anterior interventricular artery
+Great cardiac vein
+Middle cardiac vein
+Inferior vein of left ventricle (//Posterior '')
+Coronary sinus
+Inferior vein of left ventricle
+Brachiocephalic trunk
+Right common carotid artery
+Right subclavian artery
+Aortic arch
+Left common carotid artery
+Left subclavian artery
+Posterior intercostal arteries
+Subcostal artery
+Superior phrenic arteries
+Thoracic aorta
+Inferior suprarenal artery
+Inferior phrenic artery
+Lumbar arteries
+Splenic artery
+Anterior inferior pancreaticoduodenal artery
+Colic branch of ileocolic artery
+Ileocolic artery
+Ileal branch of ileocolic artery
+Appendicular artery
+Superior mesenteric artery
+Marginal artery
+Right colic artery
+Proper hepatic artery
+Coeliac trunk
+Left gastric artery
+Common hepatic artery
+Gastroduodenal artery
+Anterior branch of renal artery
+Posterior branch of renal artery
+Intrarenal arteries of left kidney
+Intrarenal arteries of right kidney
+Right renal artery
+Left renal artery
+Right testicular artery
+Descending branch of left colic artery
+Left colic artery
+Ascending branch of left colic artery
+Inferior mesenteric artery
+Sigmoid arteries
+Abdominal aorta
+Median sacral artery
+Iliacus branch of iliolumbar artery
+Superior gluteal artery
+Posterior division of internal iliac artery
+Deep artery of penis
+Dorsal artery of penis
+Inferior gluteal artery
+Anterior division of internal iliac artery
+Internal iliac artery
+Inferior epigastric artery
+External iliac artery
+Common iliac artery
+Ascending aorta
+Ascending pharyngeal artery
+Superior labial artery
+Facial artery
+Angular artery
+Inferior labial artery
+Submental artery
+Occipital artery
+Superficial temporal artery
+Frontal branch of superficial temporal artery
+Transverse facial artery
+Mental branch of inferior alveolar artery
+Inferior alveolar artery
+Mylohyoid branch of inferior alveolar artery
+Middle meningeal artery
+Accessory branch of middle meningeal artery
+Posterior deep temporal artery
+Posterior superior alveolar artery
+Artery of pterygoid canal
+Posterior lateral nasal branches of sphenopalatine artery.
+Maxillary artery
+Anterior deep temporal artery
+?x
+External carotid artery
+Central retinal artery
+Short posterior ciliary arteries
+Long posterior ciliary arteries
+Anterior ethmoidal artery
+Anterior septal branches of anterior ethmoidal artery
+Septal branches of posterior ethmoidal artery
+Posterior ethmoidal artery
+Ophthalmic artery
+Lacrimal artery
+Supra-orbital artery
+Supratrochlear artery
+Callosomarginal artery
+Frontal branches of callosomarginal artery
+Pericallosal artery
+Orbitofrontal branches of anterior cerebral artery
+Proximal lateral striate branches
+Distal lateral striate branches
+Insular branches of middle cerebral artery (M2)
+Insular branches of middle cerebral artery (M2-segment)
+Anterior temporal branch
+Temporal branches of middle cerebral artery
+Posterior temporal branch
+Branch to angular gyrus
+Temporo-occipital branch
+Prefrontal artery
+Lateral frontobasal artery
+Posterior parietal artery
+Artery of central sulcus
+Artery of precentral sulcus
+Postcentral arterial branch
+Parietal branches of middle cerebral artery
+Middle cerebral artery (M3-segment)
+Middle cerebral artery (M1-segment)
+Middle cerebral artery (M3 segment)
+Internal carotid artery
+Posterior communicating artery
+Anterior spinal artery
+Anterior inferior cerebellar artery
+Lateral pontine branches of basilar artery
+Medial pontine branches of basilar artery
+Lateral occipital artery
+Medial occipital artery
+Posterior cerebral artery
+Parieto-occipital artery
+Basilar artery
+Superior cerebellar artery
+Vertebral artery
+Posterior inferior cerebellar artery
+Internal thoracic artery
+Musculophrenic artery
+Superior epigastric artery
+Inferior thyroid artery
+Suprascapular artery
+(Deep branch of transverse cervical artery)
+Transverse cervical artery
+(Superficial branch of transverse cervical artery)
+Thyrocervical trunk
+First posterior intercostal artery
+Second posterior intercostal artery
+Costocervical trunk
+Deep cervical artery
+Thoraco-acromial artery
+Pectoral branches of thoraco-acromial artery
+Lateral thoracic artery
+Thoracodorsal artery
+Deep brachial artery
+Radial collateral artery
+Middle collateral artery
+Dorsal metacarpal arteries
+Dorsal digital arteries of hand
+Dorsal carpal anastomosis
+Palmar metacarpal arteries
+Deep palmar arch
+Radial artery
+Palmar carpal branch of radial artery
+(Ulnar recurrent artery)
+Recurrent interosseous artery
+Posterior interosseous artery
+Common palmar digital arteries
+Proper palmar digital arteries
+Ulnar artery
+Superficial palmar arch
+Dorsal carpal branch of ulnar artery
+Brachial artery
+Superior ulnar collateral artery
+Inferior ulnar collateral artery
+Axillary artery
+Anterior circumflex humeral artery
+Posterior circumflex humeral artery
+Medial circumflex femoral artery
+Lateral circumflex femoral artery
+Descending branch of lateral circumflex femoral artery
+Perforating femoral arteries
+Deep femoral artery
+Dorsal digital arteries of foot
+Arcuate artery
+Dorsalis pedis artery
+Deep plantar artery
+Lateral tarsal artery
+Anterior tibial artery
+Calcaneal branches of fibular artery
+Fibular artery
+Superficial branch of medial plantar artery
+Medial plantar artery
+Common plantar digital arteries
+Proper plantar digital arteries
+Plantar metatarsal arteries
+Perforating branches of plantar metatarsal arteries
+Plantar arch
+Lateral plantar artery
+Posterior tibial artery
+Calcaneal branches of posterior tibial artery
+Popliteal artery
+Superior medial genicular artery
+Inferior medial genicular artery
+Inferior lateral genicular artery
+Middle genicular artery
+Superior lateral genicular artery
+Patellar anastomosis
+Femoral artery
+Superficial epigastric artery
+Dorsal metatarsal arteries
+Internal pudendal artery
+Common interosseous artery
+Left testicular artery
+Supreme intercostal artery
+Subscapular artery
+Circumflex scapular artery
+Iliolumbar artery
+Spinal branch of iliolumbar artery
+Lumbar branch of iliolumbar artery
+Inferior pancreaticoduodenal artery
+Anterior cerebral artery
+Buccal artery
+Descending palatine artery
+Posterior septal branches of sphenopalatine artery
+Infra-orbital artery
+Greater palatine artery
+Superficial external pudendal artery
+Deep external pudendal artery
+Middle colic artery
+Superior anorectal artery
+Obturator artery
+Accessory hemi-azygos vein
+Left ascending lumbar vein
+Hemi-azygos vein
+Left subcostal vein
+Azygos vein
+Right ascending lumbar vein
+Right superior phrenic vein
+Right subcostal vein
+Vertebral vein
+Internal thoracic veins
+Musculophrenic veins
+Superior epigastric veins
+Right brachiocephalic vein
+Left superior intercostal vein
+Right superior intercostal vein
+Left brachiocephalic vein
+Superior vena cava
+Posterior division of retromandibular vein
+Angular vein
+Submental vein
+Inferior labial veins
+Superior labial vein
+Facial vein
+Inferior ophthalmic vein
+Superior thyroid vein
+Occipital vein
+Superficial temporal veins
+Posterior auricular vein
+Maxillary veins
+Lingual vein
+Common facial vein
+Internal jugular vein
+Straight sinus
+Inferior sagittal sinus
+Superior sagittal sinus
+Occipital sinus
+Superior petrosal sinus
+Transverse sinus
+Sigmoid sinus
+Anterior jugular vein
+Suprascapular vein
+External jugular vein
+Anterior division of retromandibular vein
+Dorsal digital veins of hand
+Dorsal venous network of hand
+Cephalic vein
+Thoracodorsal vein
+Circumflex scapular vein
+Median cubital vein
+Median antebrachial vein
+Basilic vein
+Superficial venous palmar arch
+Palmar digital veins
+Ulnar veins
+Deep venous palmar arch
+Radial veins
+Brachial veins
+Anterior circumflex humeral vein
+Posterior circumflex humeral vein
+Lateral thoracic vein
+Axillary vein
+Left subclavian vein
+Right subclavian vein
+Hepatic veins
+Intrarenal veins of right kidney
+Right renal vein
+Intrarenal veins of left kidney
+Left renal vein
+Right testicular vein
+Lateral sacral veins
+Internal pudendal vein
+Deep dorsal vein of penis
+Inferior gluteal veins
+Internal iliac vein
+Superior gluteal veins
+Inferior epigastric vein
+External iliac vein
+Common iliac vein
+Iliolumbar vein
+Inferior vena cava (thoracic part)
+Inferior vena cava (abdominal part)
+Lumbar veins
+Superficial dorsal veins of penis
+Great saphenous vein
+Superficial epigastric vein
+Deep femoral vein
+Perforating veins
+Anterior tibial veins
+Plantar digital veins
+Plantar metatarsal veins
+Plantar venous arch
+Lateral plantar veins
+Posterior tibial veins
+Fibular veins
+Medial plantar veins
+Dorsal venous arch of foot
+Intercapitular veins of foot
+Small saphenous vein
+Popliteal vein
+Genicular veins
+Femoral vein
+Lateral circumflex femoral veins
+Medial circumflex femoral veins
+Superior mesenteric vein
+Middle colic vein
+Right colic vein
+Right gastro-omental vein
+Left gastro-omental vein
+Sigmoid veins
+Splenic vein
+Inferior mesenteric vein
+Dorsal metatarsal veins
+Left testicular vein
+Hepatic portal vein
+External pudendal veins
+Subscapular vein
+Retromandibular vein
+Inferior petrosal sinus
+Posterior intercavernous sinus
+Anterior intercavernous sinus
+Superior ophthalmic vein
+Dorsal digital veins of foot
+C1 segment of cervical spinal cord
+C2 segment of cervical spinal cord
+C3 segment of cervical spinal cord
+C4 segment of cervical spinal cord
+C5 segment of cervical spinal cord
+C6 segment of cervical spinal cord
+C7 segment of cervical spinal cord
+C8 segment of cervical spinal cord
+First thoracic spinal cord segment
+Second thoracic spinal cord segment
+Third thoracic spinal cord segment
+Fourth thoracic spinal cord segment
+Fifth thoracic spinal cord segment
+Sixth thoracic spinal cord segment
+Seventh thoracic spinal cord segment
+Eighth thoracic spinal cord segment
+Ninth thoracic spinal cord segment
+Tenth thoracic spinal cord segment
+Eleventh thoracic spinal cord segment
+Twelfth thoracic spinal cord segment
+First lumbar spinal cord segment
+Second lumbar spinal cord segment
+Third lumbar spinal cord segment
+Fourth lumbar spinal cord segment
+Fifth lumbar spinal cord segment
+First sacral spinal cord segment
+Second sacral spinal cord segment
+Third sacral spinal cord segment
+Fourth sacral spinal cord segment
+Fifth sacral spinal cord segment
+Eigth thoracic spinal cord segment

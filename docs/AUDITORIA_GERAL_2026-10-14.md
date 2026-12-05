@@ -6,7 +6,7 @@ Fonte única da verdade da auditoria iniciada em 2026-10-14. Atualize **Estado**
 | Campo | Valor |
 |---|---|
 | Fase atual | **0 — Enxergar e estancar** (quase fechada) e **1 — Não cair, vazar nem barrar** (em andamento) |
-| Última atualização | 2026-10-17 |
+| Última atualização | 2026-12-04 (linhas SEC-06, OPS-06 e OPS-08 conferidas contra a `main`) |
 | Progresso por trilha | corrigidos (mergeados): SEC 8/10 (01, 02, 03, 04, 06, 07, 09 e 05/08 nesta PR) · OPS 1/9 (01; falta o monitor do dono) · DAT 1/2 · ROL 3/5 · MOB 1/10 (01) · SEO 1/3 (01) · demais abertos |
 | PR em curso | Atlas (aba Estruturas e aviso de versão nova) e botão Atualizar o aplicativo |
 | Próximo passo | Ligar o cookie em staging e depois em produção (roteiro no ADR 0011); depois OPS-06, OPS-08 e a verificação dos módulos |
@@ -47,7 +47,7 @@ Legenda — **Sev:** CRÍTICO (impede o uso ou vaza dados) · ALTO · MÉDIO · 
 | SEC-03 | Rate limit de escrita por conta (feedback, comentário, avatar; proposta já em #71) e limpeza de avatares. Achados da revisão da #71: resultado de proposta visível a quem tiver o UUID, em qualquer status; UUID inválido vira erro 500; mensagem de limite diz "minutos" para janela de 1 h | MÉDIO | `proposalService.js`, `profileService.js`, `mediaService.js` | corrigido (mergeado em 2026-10-14) | A | M | #74 | — |
 | SEC-04 | Reautenticação (step-up) nas ações de admin que mudam papel/banem | MÉDIO | `adminService.js` | corrigido (mergeado em 2026-10-14) | A | M | #74 | — |
 | SEC-05 | Cota de IA: fatia reservada a membros, IA só com e-mail confirmado, alerta a 70% do Groq | ALTO | `aiService.js`, `constants.js` | corrigido (mergeado #83: fatia de 30% do teto global para visitantes e alerta a 70% do orçamento; IA só com e-mail confirmado já valia, pois a sessão exige confirmação) | A | M | #83 | — |
-| SEC-06 | Headers/CSP/HSTS: HSTS escalonado, CSP também como header, COOP/CORP, headers na API | MÉDIO | `frontend/_headers`, `worker/src/index.js` | corrigido (mergeado; HSTS de 7 dias em escalonamento; conferir com curl -I) | A | M | #82 | — |
+| SEC-06 | Headers/CSP/HSTS: HSTS escalonado, CSP também como header, COOP/CORP, headers na API | MÉDIO | `frontend/_headers`, `worker/src/index.js` | corrigido (mergeado; HSTS escalonado: 7 dias → 30 dias → **1 ano desde 04/12/2026**, sem includeSubDomains/preload) | A | M | #82 | — |
 | SEC-07 | Teto de tamanho do corpo da requisição | MÉDIO | `worker/src/index.js`, `mediaService.js` | corrigido (mergeado em 2026-10-14) | A | P | #74 | — |
 | SEC-08 | Token de sessão: sair do localStorage para cookie HttpOnly (ADR na Fase 0; implementação sob flag nas Fases 1–2) | ALTO | `frontend/app.js` (`pm_session`), `LaiftApi.call` | corrigido e LIGADO em produção em 2026-10-17 (ADR 0011); falta conferir logout e iPhone/Safari | A | G | #83 | O37 |
 | SEC-09 | Autorização por papel e rate limit nas ações de proposta (M1 da auditoria de 2026-09-25) | ALTO | `worker/src/services/proposalService.js`, `handlers.js` (detalhe: complemento privado) | corrigido (mergeado em 2026-10-14) | A | P | #71 | M1 (2026-09-25) |
@@ -61,9 +61,9 @@ Legenda — **Sev:** CRÍTICO (impede o uso ou vaza dados) · ALTO · MÉDIO · 
 | OPS-03 | Treino de restauração completo (`tools/backup/restore-drill.sh` em branch Neon, cronometrado) e incluir `laift-memory` no backup | ALTO | `docs/BACKUP_RESTORE.md`: backup passou em 2026-10-09 e o dump abriu; **restauração completa não registrada** | aberto | D | M | — | B3, O1 |
 | OPS-04 | Remetente de e-mail no domínio (SPF/DKIM/DMARC) e confirmação do plano/limite do Brevo | ALTO | `worker/wrangler.toml` (remetente Gmail); limites do Brevo não documentados | aberto | D | M | — | — |
 | OPS-05 | Confirmar que produção usa o papel `laift_worker` (RLS efetivo) | ALTO | `sql/031`/`032`; confirmado pelo dono em 2026-10-14 | verificado por revisão (declaração do dono) | D | P | — | — |
-| OPS-06 | Status HTTP real nas respostas de erro + retry só em leitura idempotente + mensagem útil (auditar chamadores antes) | ALTO | `worker/src/index.js`, `handlers.js`, `frontend/app.js` | aberto | A | G | — | — |
+| OPS-06 | Status HTTP real nas respostas de erro + retry só em leitura idempotente + mensagem útil (auditar chamadores antes) | ALTO | `worker/src/index.js`, `handlers.js`, `frontend/app.js` | corrigido (status real opt-in por cabeçalho, `worker/src/httpStatus.js`; retry só em leitura) | A | G | #103 | — |
 | OPS-07 | Política de divulgação (repo público) e revisão dos docs de auditoria já públicos; checklist de privatização futura | MÉDIO | §3 deste arquivo | em curso | D+A | P | esta | — |
-| OPS-08 | Coleta agregada de erros do frontend (sem PII); Sentry/GlitchTip só se insuficiente | ALTO | `apiLogClientError` só planejado em `docs/ATLAS_PLANO_V2.md:120`; Atlas tem `telemetry.js` próprio (flag desligada) | aberto | A | M | — | — |
+| OPS-08 | Coleta agregada de erros do frontend (sem PII); Sentry/GlitchTip só se insuficiente | ALTO | `apiLogClientError` só planejado em `docs/ATLAS_PLANO_V2.md:120`; Atlas tem `telemetry.js` próprio (flag desligada) | corrigido (`frontend/client-errors.js` → `apiLogClientError`, `clientErrorService.js`, sql/045, limpeza em `maintenance.js`; ver `docs/erros-frontend.md`) | A | M | — | — |
 | OPS-09 | Auditar o que mantém o Neon acordado e fixar orçamento de CU-h | ALTO | `docs/cortex/ESCALA-BANCO.md`; polling de mensagens (5 s→45 s, pausa em aba oculta) e sync de 60 s | aberto | A+D | M | — | B2 |
 
 ### Dados e métricas (DAT)
@@ -173,6 +173,8 @@ Diferencial defensável: Tutor com guardrails, simulação clínica, Atlas 3D em
 
 - 2026-10-17 — Verificado contra a `main` (`6ee7c74`): mesclados #69–#79. Corrigidos SEC-01/02/03/04/07/09, OPS-01 (falta o monitor do dono), DAT-01, ROL-01/02/03 e a Biblioteca simples (#78, #79). `/health`, site, `/biblioteca` e API respondem 200 em produção. Em curso: SEC-06 + SEO-01 (agente), MOB-01 e SEC-08 (ADR 0011).
 - 2026-11-01 — MOB-04/07/09 (branch `perf/mob-04-07-09`): admin e Guia sob demanda (`lazy-bundles.js`), precache do SW só com o shell (v25), orçamento de peso em `perf-budget.test.mjs` e `Cache-Control: immutable` em vendor com versão no caminho. Detalhes e números em `docs/DESEMPENHO_MOBILE.md`.
+
+- 2026-12-04 — Conferido contra a `main`: OPS-06 (#103) e OPS-08 (`client-errors.js`, `docs/erros-frontend.md`) já estavam corrigidos e a tabela não fora atualizada. SEC-06: HSTS sobe de 30 dias para 1 ano (sem includeSubDomains/preload), na branch `feat/pendencias-plataforma`
 
 ## 10. Fases e critérios de saída
 | Fase | Itens | Critério de saída |

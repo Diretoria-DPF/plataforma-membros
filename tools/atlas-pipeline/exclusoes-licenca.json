@@ -1,0 +1,10 @@
+{
+ "descricao": "Objetos do Z-Anatomy que não entram na exportação por licença (docs/ATLAS_LICENCAS_PENDENTES.md). Decisão da Diretoria em 05/12/2026: trocar pelo HRA (CC BY 4.0) quando houver equivalente; sem equivalente, retirar.",
+ "nomes": ["Kidney.l", "Kidney.r", "Renal pelvis.l", "Renal pelvis.r", "Cochlea.l", "Cochlea.r", "Vestibule.l", "Vestibule.r"],
+ "materiais": ["Brain-Inner", "White matter", "Brain"],
+ "motivos": {
+  "Kidney / Renal pelvis": "Lissie Cowley, CC BY-NC 4.0 → substituídos pelo rim e pela pelve renal do Human Reference Atlas (feminino e masculino)",
+  "Cochlea / Vestibule": "Univ. de Dundee, CC BY-NC-SA 4.0 → retirados (o HRA não tem orelha interna)",
+  "materiais Brain-Inner, White matter, Brain": "Brainder / Univ. de Washington, sem licença informada → retirados; o encéfalo do Allen (HRA, CC BY 4.0) já está no Atlas"
+ }
+}

@@ -622,7 +622,9 @@ export const AGENTS = {
   TRACE_RETENTION_DAYS: 90,   // agent_traces (sql/035; limpeza em maintenance.js)
   MODULE_MAX: 40,             // módulo e tema do contexto: texto curto saneado
   TOPIC_MAX: 120,
-  SOURCES_MAX: 3,             // artigos publicados da Biblioteca, lista permitida de citações
+  SOURCES_MAX: 3,
+  COLETA_MAX: 2,              // X4: trechos das coletas do módulo em uso, além dos artigos da Biblioteca
+  TRECHO_MAX: 800,            // caracteres do trecho da coleta que vão ao prompt (como dado, não instrução)             // artigos publicados da Biblioteca, lista permitida de citações
   MEMORY_CONTEXT: false,      // reservado (a memória é controlada por MEMORY e por memory_enabled; ver memory/service.js)
 };
 
@@ -729,6 +731,7 @@ export const HARDENING_BODY_LIMITS = Object.freeze({
     apiRegister: 3 * 1024 * 1024,
     apiUpdateMyAvatar: 3 * 1024 * 1024,
     apiAdminUploadEventImage: 7 * 1024 * 1024,
+    apiExtratorIndexar: 1024 * 1024, // X4: até 150 trechos de 3,5 mil caracteres por balde
   }),
 });
 
@@ -804,4 +807,30 @@ export const COURSES = Object.freeze({
   EXAM_RATE_LIMIT: Object.freeze({ MAX_ATTEMPTS: 20, WINDOW_SECONDS: 3600 }),
   ADMIN_RATE_LIMIT: Object.freeze({ MAX_ATTEMPTS: 60, WINDOW_SECONDS: 3600 }),
   VERIFY_IP_RATE_LIMIT: Object.freeze({ MAX_ATTEMPTS: 30, WINDOW_SECONDS: 600 }),
+});
+
+// Extrator de dados, X3 — painel (chaves cifradas, fila de coletas) e Actions com token próprio
+// (extratorService.js; extrator/caixa.js; sql/061_extrator.sql; docs/PLANO_EXTRATOR.md).
+// PROVEDORES e COLECOES espelham tools/extrator/provedores.json e tools/extrator/colecoes/*.json.
+export const EXTRATOR = Object.freeze({
+  PROVEDORES: Object.freeze(['groq', 'openrouter', 'gemini', 'workers-ai']),
+  COLECOES: Object.freeze(['literatura', 'normas', 'substancias']),
+  CHAVE_MIN: 16,
+  CHAVE_MAX: 400,
+  CHAVES_POR_PROVEDOR: 20,
+  URL_MAX: 500,
+  URLS_MAX: 50,
+  LIMITE_PADRAO: 50,
+  LIMITE_MAX: 500,
+  FILA_MAX: 20,
+  POR_EXECUCAO: 5,
+  PEDIDOS_LISTA: 30,
+  RODANDO_MAX_HORAS: 6,
+  TOKEN_MIN: 32,
+  RATE_LIMIT: Object.freeze({ MAX_ATTEMPTS: 30, WINDOW_SECONDS: 3600 }),
+  // X4: trechos das coletas na base da Guia, por módulo da plataforma (ids de modulos/shared/catalogo.js).
+  MODULOS: Object.freeze(['farmaco', 'toxico', 'lab', 'clinica', 'bulario', 'saude', 'anatomia', 'laminas', 'mapa']),
+  TRECHOS_POR_PACOTE: 150, // por balde (coleção/fonte/xx): cabe no corpo e no teto de subrequisições do Worker
+  TRECHO_MAX: 3500,
+  SECAO_MAX: 200,
 });

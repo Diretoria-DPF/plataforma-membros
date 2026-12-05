@@ -170,7 +170,7 @@
         {
           "nome": "Depressão respiratória central",
           "receptor": "snc",
-          "sid": "za:medulla-oblongata-l",
+          "sid": "za:allen-tegmentum-of-medulla-oblongata-l",
           "descricao": "Falha do drive respiratório bulbar. A estrutura é bilateral no atlas; o destaque usa o lado esquerdo."
         },
         {
@@ -203,7 +203,7 @@
         {
           "nome": "Apneia central",
           "receptor": "snc",
-          "sid": "za:medulla-oblongata-r",
+          "sid": "za:allen-tegmentum-of-medulla-oblongata-r",
           "descricao": "Parada do estímulo respiratório central nas formas graves."
         }
       ],

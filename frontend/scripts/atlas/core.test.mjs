@@ -168,7 +168,7 @@ test('LAYERS/SYSTEMS/MODES/SHEET_STATES estão congelados e com o tamanho espera
   assert.equal(Object.isFrozen(SHEET_STATES), true);
   assert.equal(LAYERS.length, 8); // 7 + Fáscias (camada própria)
   assert.equal(SYSTEMS.length, 12);
-  assert.equal(MODES.length, 7); // 6 + Trilhas e desafios (atrás da flag `trilhas`)
+  assert.equal(MODES.length, 8); // 6 + Substâncias (ponte) + Trilhas e desafios (atrás da flag `trilhas`)
   assert.equal(SHEET_STATES.length, 3);
   assert.equal(LAYER_IDS.length, LAYERS.length);
   assert.equal(SYSTEM_IDS.length, SYSTEMS.length);

@@ -99,8 +99,8 @@ async function runAt(viewport) {
       const I = window.__atlasInternals;
       if (!I.labels || !I.labels.setSids) return null;
       I.bus.emit(I.bus.EVENTS.STRUCTURE_SELECT, { sid: null, source: 'api' });
-      for (const sid of ['za:kidney-l', 'za:kidney-r']) I.registry.setVisible(sid, true);
-      I.labels.setSids(['za:kidney-l', 'za:kidney-r']);
+      for (const sid of ['za:vh-m-kidney-capsule-l', 'za:vh-m-kidney-capsule-r']) I.registry.setVisible(sid, true);
+      I.labels.setSids(['za:vh-m-kidney-capsule-l', 'za:vh-m-kidney-capsule-r']);
       await new Promise((r) => setTimeout(r, 300));
       return [...document.querySelectorAll('.atlas-label')]
         .filter((el) => getComputedStyle(el).display !== 'none')

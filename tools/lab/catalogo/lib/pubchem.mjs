@@ -18,7 +18,14 @@ export const FONTES_ABERTAS = [
   [/^CAMEO Chemicals/i, 'cameo', 'CAMEO Chemicals (NOAA)', 'domínio público'],
   [/^ChemIDplus/i, 'chemidplus', 'ChemIDplus (NLM)', 'domínio público'],
   [/^(EPA |U\.?S\.? Environmental Protection Agency|Environmental Protection Agency)/i, 'epa', 'EPA (EUA)', 'domínio público'],
-  [/^(NIOSH|Occupational Safety and Health Administration|National Institute for Occupational Safety)/i, 'niosh', 'NIOSH/OSHA (EUA)', 'domínio público'],
+  // "The National Institute…" (com "The") ficava de fora por engano até 04/12/2026.
+  [/^(The )?(NIOSH|Occupational Safety and Health Administration|National Institute for Occupational Safety)/i, 'niosh', 'NIOSH/OSHA (EUA)', 'domínio público'],
+  // Órgãos federais dos EUA: obra do governo federal, domínio público (17 U.S.C. §105), como EPA, FDA e NIOSH.
+  // Fichas Internacionais de Segurança Química (OIT/OMS): uso autorizado pela Diretoria em 04/12/2026, citando a fonte.
+  [/^ILO-WHO International Chemical Safety Cards/i, 'icsc', 'Fichas de Segurança Química ICSC (OIT/OMS)', 'uso autorizado pela Diretoria, com citação da OIT/OMS'],
+  [/^PAC Chemical Database/i, 'doe-pac', 'PAC Chemical Database (Depto. de Energia, EUA)', 'domínio público'],
+  [/^National Drug Code \(NDC\) Directory/i, 'fda', 'FDA (EUA)', 'domínio público'],
+  [/^NCI Investigational Drugs/i, 'nci', 'NCI (NIH, EUA)', 'domínio público'],
   [/^LiverTox/i, 'livertox', 'LiverTox (NIH)', 'domínio público'],
   [/^(DailyMed|FDA Pharm Classes|Food and Drug Administration|FDA )/i, 'fda', 'FDA (EUA)', 'domínio público'],
   [/^(Medical Subject Headings|MeSH)/i, 'mesh', 'MeSH (NLM)', 'domínio público'],
@@ -71,14 +78,22 @@ export function secoes(record, heading) {
  * Valores de um heading do PUG View, só de fontes abertas, com a fonte de cada um.
  * @returns {{texto:string, fonte:string}[]} (no máximo `max`, sem textos repetidos, cada um com até `corte` caracteres)
  */
-export function valoresAbertos(record, heading, { max = 3, corte = 300, fontes } = {}) {
+export function valoresAbertos(record, heading, { max = 3, corte = 300, fontes, recusadas } = {}) {
   const refs = new Map((record?.Reference || []).map((r) => [r.ReferenceNumber, r]));
   const out = [];
   const vistos = new Set();
   for (const s of secoes(record, heading)) {
     for (const info of s.Information || []) {
-      const f = fonteAberta(refs.get(info.ReferenceNumber));
-      if (!f) continue;
+      const ref = refs.get(info.ReferenceNumber);
+      const f = fonteAberta(ref);
+      if (!f) {
+        // Relatório das fontes recusadas (nome + licença declarada), para a Diretoria avaliar fontes novas.
+        if (recusadas && ref) {
+          const k = heading + '\t' + String(ref.SourceName || '?') + '\t' + String(ref.LicenseURL || ref.LicenseNote || '').slice(0, 120);
+          recusadas.set(k, (recusadas.get(k) || 0) + 1);
+        }
+        continue;
+      }
       let t = textoDe(info);
       if (!t || vistos.has(t.toLowerCase())) continue;
       vistos.add(t.toLowerCase());

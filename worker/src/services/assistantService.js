@@ -256,10 +256,10 @@ function canUseAi(identity, env) {
  * Com rerank (rag_rerank_enabled), answerable === false quer dizer que nenhum trecho cobre a pergunta.
  * `limit` (Guia híbrida) pede mais candidatos que o TOP_K, para a escolha de seções.
  */
-async function retrieveContext(sql, env, query, correlationId, rerank = false, limit = undefined) {
+async function retrieveContext(sql, env, query, correlationId, rerank = false, limit = undefined, modulo = '') {
   let found;
   try {
-    found = await Rag.retrieve(sql, env, query, { rerank, limit });
+    found = await Rag.retrieve(sql, env, query, { rerank, limit, modulo });
   } catch (err) {
     await Logging.logError(sql, correlationId, 'ASSISTANT_RAG_FAILED', String((err && err.message) || err), null);
     return { chunks: [], failed: true, degraded: false };
@@ -272,7 +272,7 @@ async function retrieveContext(sql, env, query, correlationId, rerank = false, l
   if (chunks.length < usable.length) {
     await Logging.logAudit(sql, correlationId, null, 'ASSISTANT_RAG_CHUNK_SUPPRESSED', 'assistant', null, 'failure', { dropped: usable.length - chunks.length });
   }
-  const trimmed = chunks.map((c) => ({ source: c.source, section: c.section, content: String(c.content).slice(0, C.RAG.CONTEXT_CHARS) }));
+  const trimmed = chunks.map((c) => Object.assign({ source: c.source, section: c.section, content: String(c.content).slice(0, C.RAG.CONTEXT_CHARS) }, c.url ? { url: c.url } : {}));
   return { chunks: trimmed, failed: false, degraded };
 }
 
@@ -320,9 +320,10 @@ export function __resetKbIndexForTests() {
  * Versão do registro: hash do conteúdo que a busca usa; com o reranker ligado, ':r' (trocar o reranker invalida);
  * com a Guia híbrida, ':h' (a escolha de seções muda o que é lido, então o registro antigo não vale).
  */
-function versionOf(index, rerank, hybrid = false) {
+function versionOf(index, rerank, hybrid = false, modulo = '') {
   if (index.empty || !index.hash) return NO_INDEX;
-  return index.hash + (rerank ? RERANK_SUFFIX : '') + (hybrid ? HIBRIDA_SUFFIX : '');
+  // Com módulo, a busca vê outros trechos (os das coletas daquele módulo): a resposta registrada é outra.
+  return index.hash + (rerank ? RERANK_SUFFIX : '') + (hybrid ? HIBRIDA_SUFFIX : '') + (modulo ? ':m=' + modulo : '');
 }
 
 /** Resposta já registrada para esta pergunta e versão: sem IA, sem cota e sem busca. */
@@ -348,7 +349,7 @@ async function logKbOutcome(sql, message, version, outcome, results) {
  */
 async function answerFromKnowledge(sql, env, identity, message, history, correlationId, flags) {
   const index = await kbIndex(sql, correlationId);
-  const version = versionOf(index, flags.rerank, flags.hybrid);
+  const version = versionOf(index, flags.rerank, flags.hybrid, flags.modulo);
   const logOn = !!flags.cache && version !== NO_INDEX && usesResearchLog(identity, message, history);
   if (logOn) {
     const logged = await fromResearchLog(sql, message, version, !!flags.hybrid);
@@ -356,7 +357,7 @@ async function answerFromKnowledge(sql, env, identity, message, history, correla
   }
   if (!(await hasAiQuota(sql, env, identity))) return asDegradedIfNotAi(await askAi(sql, env, identity, message, history));
   if (index.empty) return asDegradedIfNotAi(await askAi(sql, env, identity, message, history));
-  const found = await retrieveContext(sql, env, retrievalQuery(message, history), correlationId, !!flags.rerank, flags.hybrid ? C.TREE.CANDIDATES : undefined);
+  const found = await retrieveContext(sql, env, retrievalQuery(message, history), correlationId, !!flags.rerank, flags.hybrid ? C.TREE.CANDIDATES : undefined, flags.modulo);
   if (!found.chunks.length) {
     if (found.failed) return staticKbFallback(MSG_KB_FAILED);
     if (logOn) await logKbOutcome(sql, message, version, 'empty', {});
@@ -458,7 +459,8 @@ async function answerWithKnowledge(sql, env, identity, ctx) {
       : await askAi(sql, env, identity, message, history);
     return recordAnswer(sql, identity, message, fallback, correlationId);
   }
-  const flags = { cache: await flagOn(sql, identity, FLAG_CACHE), rerank: await flagOn(sql, identity, FLAG_RERANK), hybrid: mode.hybrid };
+  const contexto = ctx.input && ctx.input.context && typeof ctx.input.context === 'object' ? ctx.input.context : {};
+  const flags = { cache: await flagOn(sql, identity, FLAG_CACHE), rerank: await flagOn(sql, identity, FLAG_RERANK), hybrid: mode.hybrid, modulo: Rag.moduloDaBusca(contexto.module) };
   const result = await answerFromKnowledge(sql, env, identity, message, history, correlationId, flags);
   return recordAnswer(sql, identity, message, result, correlationId);
 }

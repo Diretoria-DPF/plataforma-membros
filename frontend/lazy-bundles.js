@@ -24,6 +24,7 @@
 //  - biblioteca2: carregado quando a flag library_v2_enabled está ligada e a Biblioteca abre (app.js);
 //  - novidades: carregado após o login (uma vez por versão) ou ao abrir "Ver novidades" no Perfil;
 //  - creditos: carregado quando a pessoa toca três vezes seguidas na versão, em Perfil > Sobre (sobre.js);
+//  - emblema: emblema animado da LAIFT nas esperas: abertura (splash.js), módulo abrindo (learning.js) e Guia (via lia);
 //  - lia: carregado logo após o login e, para quem só visita, quando o navegador
 //    fica ocioso depois do evento load (fora do caminho crítico).
 // Cada pacote é carregado uma única vez; se falhar (sem rede e sem cache), a
@@ -39,7 +40,7 @@
     // Guia (ver REQUIRES: quem depende dela a carrega antes do próprio pacote).
     revisao: ['modulos/shared/quiz-errors.js', 'modulos/shared/revisao-espacada.js', 'para-hoje.js'],
     admin: [
-      'admin-ai.js', 'admin-moderation.js', 'admin-usage.js', 'selection-admin.js', 'privacy-admin.js',
+      'admin-extrator.js', 'admin-ai.js', 'admin-moderation.js', 'admin-usage.js', 'selection-admin.js', 'privacy-admin.js',
       'admin-library-extras.js', 'admin-library-publicar.js', 'admin-library-lote.js', 'admin-library.js',
       'admin-roles.js',
     ],
@@ -83,6 +84,8 @@
     creditos: ['creditos.js'],
     // Personagem do Tutor (3 variações): o script injeta o próprio CSS.
     tutor: ['tutor-persona.js'],
+    // Emblema animado da LAIFT nas esperas (abertura, módulo abrindo, Guia respondendo); o SVG e o CSS vêm sob demanda.
+    emblema: ['modulos/shared/emblema/emblema.js'],
     'memory-journey': ['memory-journey.js'],
     lia: [
       'modulos/shared/lia/lia-art.js', 'modulos/shared/lia/lia-states.js', 'modulos/shared/lia/lia-mood.js',
@@ -96,7 +99,7 @@
   /** Pacotes que precisam de outro antes de si (carregado por inteiro antes; o mesmo pacote nunca baixa duas vezes). */
   var REQUIRES = { inicio3: ['revisao'], aprender2: ['revisao'] };
   /** O mesmo, mas opcional: se o pacote exigido falhar (sem rede), o pedido segue sem ele (a Guia funciona sem a revisão). */
-  var OPTIONAL_REQUIRES = { lia: ['revisao'] };
+  var OPTIONAL_REQUIRES = { lia: ['revisao', 'emblema'] };
 
   /** Espera de ociosidade para quem só visita (a Guia sobe depois do load, sem disputar a primeira pintura). */
   var IDLE_TIMEOUT_MS = 3000;

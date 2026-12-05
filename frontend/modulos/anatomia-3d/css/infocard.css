@@ -588,3 +588,4 @@ html[data-theme='dark'] {
   line-height: 1.1;
   margin-top: clamp(2px, 0.5vw, 4px);
 }
+.atlas-card-esquema { margin: 4px 0 0; font-size: 13px; color: var(--laift-muted); }

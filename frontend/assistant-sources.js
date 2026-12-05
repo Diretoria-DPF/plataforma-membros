@@ -9,6 +9,8 @@
 //   - PUBLIC_PATHS: páginas públicas que uma fonte pode abrir (`url` opcional de `sources`). É IGUAL à lista de
 //     worker/src/assistant/publicLinks.js (o teste assistant.test.mjs confere).
 //   - CTA_PATHS: onde o convite para criar conta pode levar (o cadastro abre por hash na tela de entrada).
+//   - Trechos das coletas do extrator (source "coleta/…", X4): o link vai para a página de origem só se o host estiver
+//     em COLETA_HOSTS; o href é montado com o host DESTA lista e o caminho conferido pela regex.
 //   - Artigos da Biblioteca citados pela Guia (`references`, flag lia_library_enabled): título, autores, periódico e ano
 //     por textContent; o link só existe se a url for https://doi.org/ ou https://pubmed.ncbi.nlm.nih.gov/ (a mesma
 //     regra do banco), e o href é montado com o host da LISTA FIXA daqui.
@@ -24,6 +26,10 @@
   var QUERY_MAX = 120;
   var REFERENCE_URL = /^https:\/\/(doi\.org|pubmed\.ncbi\.nlm\.nih\.gov)(\/[^\s<>"']{1,260})$/;
   var REFERENCE_HOSTS = ['doi.org', 'pubmed.ncbi.nlm.nih.gov'];
+  var COLETA_HOSTS = ['www.ebi.ac.uk', 'europepmc.org', 'www.gov.br', 'pubchem.ncbi.nlm.nih.gov', 'doi.org', 'pubmed.ncbi.nlm.nih.gov'];
+  var COLETA_URL = /^https:\/\/(www\.ebi\.ac\.uk|europepmc\.org|www\.gov\.br|pubchem\.ncbi\.nlm\.nih\.gov|doi\.org|pubmed\.ncbi\.nlm\.nih\.gov)(\/[^\s<>"']{1,400})$/;
+
+  function isColeta(s) { return !!s && typeof s.source === 'string' && s.source.indexOf('coleta/') === 0; }
 
   function clip(value, max) { return typeof value === 'string' ? value.slice(0, max) : ''; }
 
@@ -39,7 +45,7 @@
       .slice(0, MAX_SOURCES)
       .map(function (s) {
         var out = { source: clip(s.source, 80).trim(), section: clip(s.section, 120).trim() };
-        if (isPublicPath(s.url)) out.url = s.url;
+        if (isPublicPath(s.url) || (isColeta(s) && typeof s.url === 'string' && COLETA_URL.test(s.url))) out.url = s.url;
         return out;
       });
   }
@@ -82,10 +88,17 @@
     var list = node(doc, 'ul', 'lia-sources-list');
     list.setAttribute('aria-label', 'Fontes desta resposta');
     sources.forEach(function (s) {
-      var label = labelOf(s.source);
+      var label = isColeta(s) ? 'Fonte externa' : labelOf(s.source);
       var text = s.section ? label + ' · ' + s.section : label;
       var item = node(doc, 'li', '');
-      if (isPublicPath(s.url)) {
+      var externo = isColeta(s) && typeof s.url === 'string' ? COLETA_URL.exec(s.url) : null;
+      if (externo && COLETA_HOSTS.indexOf(externo[1]) !== -1) {
+        var ext = node(doc, 'a', 'lia-source-link', text);
+        ext.setAttribute('href', 'https://' + COLETA_HOSTS[COLETA_HOSTS.indexOf(externo[1])] + externo[2]);
+        ext.setAttribute('target', '_blank');
+        ext.setAttribute('rel', 'noopener noreferrer');
+        item.appendChild(ext);
+      } else if (isPublicPath(s.url)) {
         var link = node(doc, 'a', 'lia-source-link', text);
         link.setAttribute('href', PUBLIC_PATHS[PUBLIC_PATHS.indexOf(s.url)]);
         link.setAttribute('target', '_blank');

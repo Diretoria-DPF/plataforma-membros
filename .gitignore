@@ -33,5 +33,11 @@ frontend/scripts/e2e/.shots/
 # Biblioteca: instantâneo buscado na CI (fetch-biblioteca.mjs); a reserva versionada é reserva.json
 frontend/biblioteca/conteudo/recente.json
 
-# Cache da coleta do catálogo do Laboratório (tools/lab/catalogo)
+# Cache da coleta do catálogo do Laboratório (tools/lab/catalogo) e do extrator
 .cache/
+# Extrator de dados: pasta exclusiva das coletas (docs/PLANO_EXTRATOR.md)
+coletas/
+__pycache__/
+
+# Aplicativo local do extrator (instalar.sh / instalar.ps1)
+tools/extrator/.venv/

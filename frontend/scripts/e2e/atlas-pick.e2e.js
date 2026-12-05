@@ -21,7 +21,7 @@ const TARGETS = [
   ['esqueletico', 'za:femur-r'],
   ['muscular', 'za:acromial-part-of-deltoid-muscle-r'],
   ['cardiovascular', 'za:left-ventricle'],
-  ['nervoso', 'za:white-matter-of-telencephalon-r'],
+  ['nervoso', 'za:allen-superior-frontal-gyrus-r'], // encéfalo do Allen (HRA): também confere que está na cabeça
   ['digestorio', 'za:liver'],
 ];
 

@@ -59,7 +59,7 @@ import * as THREE from '../../vendor/three/three.module.js';
 import { EVENTS } from '../core/bus.js';
 import {
   LAYER_ORDER, HIGHLIGHT_COLOR_VAR, FALLBACK_COLOR, FALLBACK_HIGHLIGHT, MIRROR_SUFFIX, isMirroredMatrix, isMirrorKey,
-  instanceMatrixFor, sideOfNodeName, readCssColor, classifyStructure, layerOrderOfKey, HRA_SID_RE, alignHraNode,
+  instanceMatrixFor, sideOfNodeName, readCssColor, classifyStructure, layerOrderOfKey, HRA_SID_RE, alignHraNode, hraOffsetFor,
   collectMeshes, sanitizeGeometryForBatch,
 } from './registry-helpers.js';
 import { createPicker } from './registry-pick.js';
@@ -377,7 +377,7 @@ export function createRegistry({ engine, bus } = {}) {
    * @param {string} system
    * @param {{ root: THREE.Object3D, nodeToSid: Record<string,string>, sex: string, lod: string, asset?: Object, esquematico?: boolean }} data
    */
-  function registerSystem(system, { root, nodeToSid, sex, lod, esquematico, key } = {}) {
+  function registerSystem(system, { root, nodeToSid, sex, lod, esquematico, key, asset } = {}) {
     if (!root || !nodeToSid) return;
     // `key`: o mesmo sistema pode ter mais de um arquivo (corpo Z-Anatomy +
     // órgão HRA, "cardiovascular#hra") — cada um registrado sob a própria
@@ -426,7 +426,7 @@ export function createRegistry({ engine, bus } = {}) {
         integrity.missing += 1;
         continue;
       }
-      if (HRA_SID_RE.test(sid)) alignHraNode(node);
+      if (HRA_SID_RE.test(sid)) alignHraNode(node, hraOffsetFor(sid, asset?.file || key));
       const meshes = collectMeshes(node);
       if (!meshes.length) {
         // eslint-disable-next-line no-console

@@ -1,0 +1,15 @@
+{
+  "v": 1,
+  "nota": "Valores de conjuntos externos que NÃO entram no catálogo, cada um com o motivo (validação final de 04/12/2026). O material bruto continua no acervo privado.",
+  "polimero": "Fichas de polímero (nome em inglês ou português de polímero) não recebem medições de molécula pequena: a estrutura guardada é a do monômero.",
+  "regra_polimero": "polyethylene glycol|macrogol|dimeth?icone|dimeticona|crospovidon|povidon|poloxamer|carbomer|polysorbat|polissorbato|cellulose|celulose|polymer|polímero",
+  "itens": [
+    { "fonte": "aqsoldb", "ref": "grupo G2$", "motivo": "grupo G2 do AqSolDB (medições discordantes); a validação achou etileno, propileno, benzilamina e 1,1-difluoroetileno implausíveis nele" },
+    { "fonte": "aqsoldb", "ref": "^AqSolDB C-2442;", "motivo": "quercetina di-hidratada 3.093 mg/L, incompatível com o HSDB (60 mg/L)" },
+    { "fonte": "zenodo-14333718", "inchikey": "QCTBMLYLENLHLA-UHFFFAOYSA-N", "motivo": "ácido 4-aminometilbenzoico logP 1,03: implausível para um zwitterion" },
+    { "inchikey": "LYCAIKOWRPUZTN-UHFFFAOYSA-N", "motivo": "ficha de macrogol (PEG 20000) com estrutura de etilenoglicol" },
+    { "inchikey": "UWHCKJMYHZGTIT-UHFFFAOYSA-N", "motivo": "ficha de macrogol (PEG 200) com estrutura de tetraetilenoglicol" },
+    { "inchikey": "CXQXSVUQTKDNFP-UHFFFAOYSA-N", "motivo": "ficha de dimeticona com estrutura de octametiltrissiloxano" },
+    { "inchikey": "WHNWPMSKXPGLAX-UHFFFAOYSA-N", "motivo": "ficha com nome em inglês e CAS da crospovidona e estrutura do monômero" }
+  ]
+}
