@@ -260,7 +260,12 @@ def export_system(system_id, collection_names, out_dir, systems_map_layer):
     for obj in bpy.data.objects:
         obj.select_set(False)
     exportable = [o for col in found for o in col.all_objects if is_exportable_object(o)]
+    camada = bpy.context.view_layer
     for obj in exportable:
+        # Coleções fora da camada de visualização (ex.: "Endocrine glands" na camada 'All') não deixam
+        # selecionar objetos que só existem nelas (os órgãos esquemáticos): liga também à coleção da cena.
+        if camada.objects.get(obj.name) is None:
+            bpy.context.scene.collection.objects.link(obj)
         obj.select_set(True)
 
     bpy.ops.export_scene.gltf(
