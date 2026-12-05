@@ -68,14 +68,14 @@
       "fma": "66610",
       "uberon": "UBERON:0002015"
     },
-    "summary_pt": "A cápsula renal é um tecido fibroso que recobre a superfície externa dos rins, dando-lhes um aspecto brilhante.",
+    "summary_pt": "Estrutura anatômica com dados de composição celular do órgão \"kidney\", mapeados pela tabela ASCT+B (Human Reference Atlas). Resumo ainda não redigido — aguardando revisão humana.",
     "sources": [
       {
         "field": "summary_pt",
-        "type": "wikipedia",
-        "ref": "Wikipedia",
-        "license": "CC-BY-SA-4.0",
-        "url": "https://pt.wikipedia.org/wiki/C%C3%A1psula_renal"
+        "type": "hra-asctb",
+        "ref": "HRA ASCT+B",
+        "license": "CC-BY-4.0",
+        "rev": "v1.8"
       },
       {
         "field": "histology.cells",
@@ -109,6 +109,1626 @@
       "uberon": "UBERON:0008716",
       "ta2": "A08.1.01.004"
     },
+    "summary_pt": "Hilo do rim: uma estrutura do sistema urinário, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-f-renal-papilla-l-a": {
+    "ids": {},
+    "summary_pt": "Papila renal L a: uma estrutura do sistema urinário. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-f-renal-papilla-l-b": {
+    "ids": {},
+    "summary_pt": "Papila renal L b: uma estrutura do sistema urinário. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-f-renal-papilla-l-c": {
+    "ids": {},
+    "summary_pt": "Papila renal L c: uma estrutura do sistema urinário. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-f-renal-papilla-l-d": {
+    "ids": {},
+    "summary_pt": "Papila renal L d: uma estrutura do sistema urinário. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-f-renal-papilla-l-e": {
+    "ids": {},
+    "summary_pt": "Papila renal L e: uma estrutura do sistema urinário. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-f-renal-papilla-l-f": {
+    "ids": {},
+    "summary_pt": "Papila renal L f: uma estrutura do sistema urinário. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-f-renal-papilla-l-g": {
+    "ids": {},
+    "summary_pt": "Papila renal L g: uma estrutura do sistema urinário. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-f-renal-papilla-l-h": {
+    "ids": {},
+    "summary_pt": "Papila renal L h: uma estrutura do sistema urinário. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-f-renal-papilla-l-i": {
+    "ids": {},
+    "summary_pt": "Papila renal L i: uma estrutura do sistema urinário. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-f-renal-papilla-l-j": {
+    "ids": {},
+    "summary_pt": "Papila renal L j: uma estrutura do sistema urinário. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-f-renal-papilla-l-k": {
+    "ids": {},
+    "summary_pt": "Papila renal L k: uma estrutura do sistema urinário. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-f-renal-pyramid-l-a": {
+    "ids": {},
+    "summary_pt": "Pirâmide renal L a: um nervo do sistema urinário. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-f-renal-pyramid-l-b": {
+    "ids": {},
+    "summary_pt": "Pirâmide renal L b: um nervo do sistema urinário. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-f-renal-pyramid-l-c": {
+    "ids": {},
+    "summary_pt": "Pirâmide renal L c: um nervo do sistema urinário. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-f-renal-pyramid-l-d": {
+    "ids": {},
+    "summary_pt": "Pirâmide renal L d: um nervo do sistema urinário. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-f-renal-pyramid-l-e": {
+    "ids": {},
+    "summary_pt": "Pirâmide renal L e: um nervo do sistema urinário. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-f-renal-pyramid-l-f": {
+    "ids": {},
+    "summary_pt": "Pirâmide renal L f: um nervo do sistema urinário. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-f-renal-pyramid-l-g": {
+    "ids": {},
+    "summary_pt": "Pirâmide renal L g: um nervo do sistema urinário. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-f-renal-pyramid-l-h": {
+    "ids": {},
+    "summary_pt": "Pirâmide renal L h: um nervo do sistema urinário. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-f-renal-pyramid-l-i": {
+    "ids": {},
+    "summary_pt": "Pirâmide renal L i: um nervo do sistema urinário. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-f-renal-pyramid-l-j": {
+    "ids": {},
+    "summary_pt": "Pirâmide renal L j: um nervo do sistema urinário. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-f-renal-pyramid-l-k": {
+    "ids": {},
+    "summary_pt": "Pirâmide renal L k: um nervo do sistema urinário. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-f-renal-column-l": {
+    "ids": {
+      "wikidata": "Q2340707",
+      "fma": "17633",
+      "uberon": "UBERON:0001284",
+      "ta2": "A08.1.01.019"
+    },
+    "summary_pt": "Coluna renal: uma estrutura do sistema urinário, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-f-outer-cortex-of-kidney-l": {
+    "ids": {
+      "wikidata": "Q66571600",
+      "fma": "74285",
+      "uberon": "UBERON:0002189"
+    },
+    "summary_pt": "Córtex renal externo: um córtex do sistema urinário, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-f-kidney-capsule-r": {
+    "ids": {
+      "wikidata": "Q1752136",
+      "fma": "66610",
+      "uberon": "UBERON:0002015"
+    },
+    "summary_pt": "Cápsula renal: uma estrutura do sistema urinário, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-f-hilum-of-kidney-r": {
+    "ids": {
+      "wikidata": "Q2405172",
+      "fma": "15610",
+      "uberon": "UBERON:0008716",
+      "ta2": "A08.1.01.004"
+    },
+    "summary_pt": "Hilo do rim: uma estrutura do sistema urinário, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-f-outer-cortex-of-kidney-r": {
+    "ids": {
+      "wikidata": "Q66571600",
+      "fma": "74285",
+      "uberon": "UBERON:0002189"
+    },
+    "summary_pt": "Córtex renal externo: um córtex do sistema urinário, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-f-renal-column-r": {
+    "ids": {
+      "wikidata": "Q2340707",
+      "fma": "17633",
+      "uberon": "UBERON:0001284",
+      "ta2": "A08.1.01.019"
+    },
+    "summary_pt": "Coluna renal: uma estrutura do sistema urinário, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-f-renal-papilla-r-a": {
+    "ids": {},
+    "summary_pt": "Papila renal direita a: uma estrutura do sistema urinário. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-f-renal-papilla-r-b": {
+    "ids": {},
+    "summary_pt": "Papila renal direita b: uma estrutura do sistema urinário. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-f-renal-papilla-r-c": {
+    "ids": {},
+    "summary_pt": "Papila renal direita c: uma estrutura do sistema urinário. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-f-renal-papilla-r-d": {
+    "ids": {},
+    "summary_pt": "Papila renal direita d: uma estrutura do sistema urinário. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-f-renal-papilla-r-e": {
+    "ids": {},
+    "summary_pt": "Papila renal direita e: uma estrutura do sistema urinário. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-f-renal-papilla-r-f": {
+    "ids": {},
+    "summary_pt": "Papila renal direita f: uma estrutura do sistema urinário. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-f-renal-papilla-r-g": {
+    "ids": {},
+    "summary_pt": "Papila renal direita g: uma estrutura do sistema urinário. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-f-renal-papilla-r-h": {
+    "ids": {},
+    "summary_pt": "Papila renal direita h: uma estrutura do sistema urinário. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-f-renal-papilla-r-i": {
+    "ids": {},
+    "summary_pt": "Papila renal direita i: uma estrutura do sistema urinário. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-f-renal-papilla-r-j": {
+    "ids": {},
+    "summary_pt": "Papila renal direita j: uma estrutura do sistema urinário. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-f-renal-pyramid-r-a": {
+    "ids": {},
+    "summary_pt": "Pirâmide renal direita a: um nervo do sistema urinário. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-f-renal-pyramid-r-b": {
+    "ids": {},
+    "summary_pt": "Pirâmide renal direita b: um nervo do sistema urinário. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-f-renal-pyramid-r-c": {
+    "ids": {},
+    "summary_pt": "Pirâmide renal direita c: um nervo do sistema urinário. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-f-renal-pyramid-r-d": {
+    "ids": {},
+    "summary_pt": "Pirâmide renal direita d: um nervo do sistema urinário. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-f-renal-pyramid-r-e": {
+    "ids": {},
+    "summary_pt": "Pirâmide renal direita e: um nervo do sistema urinário. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-f-renal-pyramid-r-f": {
+    "ids": {},
+    "summary_pt": "Pirâmide renal direita f: um nervo do sistema urinário. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-f-renal-pyramid-r-g": {
+    "ids": {},
+    "summary_pt": "Pirâmide renal direita g: um nervo do sistema urinário. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-f-renal-pyramid-r-h": {
+    "ids": {},
+    "summary_pt": "Pirâmide renal direita h: um nervo do sistema urinário. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-f-renal-pyramid-r-i": {
+    "ids": {},
+    "summary_pt": "Pirâmide renal direita i: um nervo do sistema urinário. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-f-renal-pyramid-r-j": {
+    "ids": {},
+    "summary_pt": "Pirâmide renal direita j: um nervo do sistema urinário. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-f-renal-pelvis-l": {
+    "ids": {
+      "wikidata": "Q955020",
+      "fma": "15575",
+      "uberon": "UBERON:0001224",
+      "ta2": "A08.1.05.001",
+      "mesh": "D007682"
+    },
+    "summary_pt": "Pelve renal: uma estrutura do sistema urinário, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-f-renal-pelvis-r": {
+    "ids": {
+      "wikidata": "Q955020",
+      "fma": "15575",
+      "uberon": "UBERON:0001224",
+      "ta2": "A08.1.05.001",
+      "mesh": "D007682"
+    },
+    "summary_pt": "Pelve renal: uma estrutura do sistema urinário, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-f-minor-calyx-l-a": {
+    "ids": {},
+    "summary_pt": "Cálice renal menor esquerdo a: uma estrutura do sistema urinário. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-f-minor-calyx-l-b": {
+    "ids": {},
+    "summary_pt": "Cálice renal menor esquerdo b: uma estrutura do sistema urinário. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-f-minor-calyx-l-c": {
+    "ids": {},
+    "summary_pt": "Cálice renal menor esquerdo c: uma estrutura do sistema urinário. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-f-minor-calyx-l-d": {
+    "ids": {},
+    "summary_pt": "Cálice renal menor esquerdo d: uma estrutura do sistema urinário. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-f-minor-calyx-l-e": {
+    "ids": {},
+    "summary_pt": "Cálice renal menor esquerdo e: uma estrutura do sistema urinário. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-f-minor-calyx-l-f": {
+    "ids": {},
+    "summary_pt": "Cálice renal menor esquerdo f: uma estrutura do sistema urinário. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-f-minor-calyx-l-g": {
+    "ids": {},
+    "summary_pt": "Cálice renal menor esquerdo g: uma estrutura do sistema urinário. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-f-minor-calyx-l-h": {
+    "ids": {},
+    "summary_pt": "Cálice renal menor esquerdo h: uma estrutura do sistema urinário. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-f-minor-calyx-l-i": {
+    "ids": {},
+    "summary_pt": "Cálice renal menor esquerdo i: uma estrutura do sistema urinário. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-f-minor-calyx-l-j": {
+    "ids": {},
+    "summary_pt": "Cálice renal menor esquerdo j: uma estrutura do sistema urinário. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-f-major-calyx-l-a": {
+    "ids": {},
+    "summary_pt": "Cálice renal maior esquerdo a: uma estrutura do sistema urinário. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-f-major-calyx-l-b": {
+    "ids": {},
+    "summary_pt": "Cálice renal maior esquerdo b: uma estrutura do sistema urinário. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-f-major-calyx-l-c": {
+    "ids": {},
+    "summary_pt": "Cálice renal maior esquerdo c: uma estrutura do sistema urinário. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-f-major-calyx-l-d": {
+    "ids": {},
+    "summary_pt": "Cálice renal maior esquerdo d: uma estrutura do sistema urinário. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-f-left-ureter": {
+    "ids": {
+      "wikidata": "Q66512237",
+      "fma": "15571",
+      "uberon": "UBERON:0001222"
+    },
+    "summary_pt": "Ureter esquerdo: uma estrutura do sistema urinário. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-f-minor-calyx-r-a": {
+    "ids": {},
+    "summary_pt": "Cálice renal menor direito a: uma estrutura do sistema urinário. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-f-minor-calyx-r-b": {
+    "ids": {},
+    "summary_pt": "Cálice renal menor direito b: uma estrutura do sistema urinário. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-f-minor-calyx-r-c": {
+    "ids": {},
+    "summary_pt": "Cálice renal menor direito c: uma estrutura do sistema urinário. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-f-minor-calyx-r-d": {
+    "ids": {},
+    "summary_pt": "Cálice renal menor direito d: uma estrutura do sistema urinário. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-f-minor-calyx-r-e": {
+    "ids": {},
+    "summary_pt": "Cálice renal menor direito e: uma estrutura do sistema urinário. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-f-minor-calyx-r-f": {
+    "ids": {},
+    "summary_pt": "Cálice renal menor direito f: uma estrutura do sistema urinário. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-f-minor-calyx-r-g": {
+    "ids": {},
+    "summary_pt": "Cálice renal menor direito g: uma estrutura do sistema urinário. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-f-minor-calyx-r-h": {
+    "ids": {},
+    "summary_pt": "Cálice renal menor direito h: uma estrutura do sistema urinário. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-f-minor-calyx-r-i": {
+    "ids": {},
+    "summary_pt": "Cálice renal menor direito i: uma estrutura do sistema urinário. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-f-minor-calyx-r-j": {
+    "ids": {},
+    "summary_pt": "Cálice renal menor direito j: uma estrutura do sistema urinário. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-f-major-calyx-r-a": {
+    "ids": {},
+    "summary_pt": "Cálice renal maior direito a: uma estrutura do sistema urinário. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-f-major-calyx-r-b": {
+    "ids": {},
+    "summary_pt": "Cálice renal maior direito b: uma estrutura do sistema urinário. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-f-major-calyx-r-c": {
+    "ids": {},
+    "summary_pt": "Cálice renal maior direito c: uma estrutura do sistema urinário. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-f-right-ureter": {
+    "ids": {
+      "wikidata": "Q66512237",
+      "fma": "15571",
+      "uberon": "UBERON:0001222"
+    },
+    "summary_pt": "Ureter direito: uma estrutura do sistema urinário. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-m-kidney-capsule-l": {
+    "ids": {
+      "wikidata": "Q1752136",
+      "fma": "66610",
+      "uberon": "UBERON:0002015"
+    },
+    "summary_pt": "Cápsula renal: uma estrutura do sistema urinário, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-m-hilum-of-kidney-l": {
+    "ids": {
+      "wikidata": "Q2405172",
+      "fma": "15610",
+      "uberon": "UBERON:0008716",
+      "ta2": "A08.1.01.004"
+    },
+    "summary_pt": "Hilo do rim: uma estrutura do sistema urinário, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-m-renal-column-l": {
+    "ids": {
+      "wikidata": "Q2340707",
+      "fma": "17633",
+      "uberon": "UBERON:0001284",
+      "ta2": "A08.1.01.019"
+    },
+    "summary_pt": "Coluna renal: uma estrutura do sistema urinário, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-m-outer-cortex-of-kidney-l": {
+    "ids": {
+      "wikidata": "Q66571600",
+      "fma": "74285",
+      "uberon": "UBERON:0002189"
+    },
+    "summary_pt": "Córtex renal externo: um córtex do sistema urinário, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-m-renal-papilla-l-a": {
+    "ids": {},
+    "summary_pt": "Papila renal L a: uma estrutura do sistema urinário. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-m-renal-papilla-l-b": {
+    "ids": {},
+    "summary_pt": "Papila renal L b: uma estrutura do sistema urinário. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-m-renal-papilla-l-c": {
+    "ids": {},
+    "summary_pt": "Papila renal L c: uma estrutura do sistema urinário. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-m-renal-papilla-l-d": {
+    "ids": {},
+    "summary_pt": "Papila renal L d: uma estrutura do sistema urinário. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-m-renal-papilla-l-e": {
+    "ids": {},
+    "summary_pt": "Papila renal L e: uma estrutura do sistema urinário. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-m-renal-papilla-l-f": {
+    "ids": {},
+    "summary_pt": "Papila renal L f: uma estrutura do sistema urinário. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-m-renal-papilla-l-g": {
+    "ids": {},
+    "summary_pt": "Papila renal L g: uma estrutura do sistema urinário. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-m-renal-papilla-l-h": {
+    "ids": {},
+    "summary_pt": "Papila renal L h: uma estrutura do sistema urinário. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-m-renal-papilla-l-i": {
+    "ids": {},
+    "summary_pt": "Papila renal L i: uma estrutura do sistema urinário. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-m-renal-pyramid-l-a": {
+    "ids": {},
+    "summary_pt": "Pirâmide renal L a: um nervo do sistema urinário. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-m-renal-pyramid-l-b": {
+    "ids": {},
+    "summary_pt": "Pirâmide renal L b: um nervo do sistema urinário. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-m-renal-pyramid-l-c": {
+    "ids": {},
+    "summary_pt": "Pirâmide renal L c: um nervo do sistema urinário. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-m-renal-pyramid-l-d": {
+    "ids": {},
+    "summary_pt": "Pirâmide renal L d: um nervo do sistema urinário. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-m-renal-pyramid-l-e": {
+    "ids": {},
+    "summary_pt": "Pirâmide renal L e: um nervo do sistema urinário. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-m-renal-pyramid-l-f": {
+    "ids": {},
+    "summary_pt": "Pirâmide renal L f: um nervo do sistema urinário. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-m-renal-pyramid-l-g": {
+    "ids": {},
+    "summary_pt": "Pirâmide renal L g: um nervo do sistema urinário. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-m-renal-pyramid-l-h": {
+    "ids": {},
+    "summary_pt": "Pirâmide renal L h: um nervo do sistema urinário. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-m-renal-pyramid-l-i": {
+    "ids": {},
+    "summary_pt": "Pirâmide renal L i: um nervo do sistema urinário. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-m-kidney-capsule-r": {
+    "ids": {
+      "wikidata": "Q1752136",
+      "fma": "66610",
+      "uberon": "UBERON:0002015"
+    },
+    "summary_pt": "A cápsula renal é um tecido fibroso que recobre a superfície externa dos rins, dando-lhes um aspecto brilhante.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "wikipedia",
+        "ref": "Wikipedia",
+        "license": "CC-BY-SA-4.0",
+        "url": "https://pt.wikipedia.org/wiki/C%C3%A1psula_renal"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-m-hilum-of-kidney-r": {
+    "ids": {
+      "wikidata": "Q2405172",
+      "fma": "15610",
+      "uberon": "UBERON:0008716",
+      "ta2": "A08.1.01.004"
+    },
     "summary_pt": "O hilo renal é uma fenda localizada no bordo interno de cada rim por onde entram as artérias e os nervos renais e por onde saem a veia renal e os ureteres. O hilo abre-se numa cavidade denominada seio renal que contém gordura e tecido conjuntivo.",
     "sources": [
       {
@@ -123,7 +1743,307 @@
       "status": "auto-draft"
     }
   },
-  "za:vh-f-renal-column-l": {
+  "za:vh-m-renal-papilla-r-j": {
+    "ids": {},
+    "summary_pt": "Papila renal direita j: uma estrutura do sistema urinário. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-m-renal-papilla-r-i": {
+    "ids": {},
+    "summary_pt": "Papila renal direita i: uma estrutura do sistema urinário. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-m-renal-papilla-r-h": {
+    "ids": {},
+    "summary_pt": "Papila renal direita h: uma estrutura do sistema urinário. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-m-renal-papilla-r-g": {
+    "ids": {},
+    "summary_pt": "Papila renal direita g: uma estrutura do sistema urinário. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-m-renal-papilla-r-f": {
+    "ids": {},
+    "summary_pt": "Papila renal direita f: uma estrutura do sistema urinário. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-m-renal-papilla-r-e": {
+    "ids": {},
+    "summary_pt": "Papila renal direita e: uma estrutura do sistema urinário. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-m-renal-papilla-r-d": {
+    "ids": {},
+    "summary_pt": "Papila renal direita d: uma estrutura do sistema urinário. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-m-renal-papilla-r-c": {
+    "ids": {},
+    "summary_pt": "Papila renal direita c: uma estrutura do sistema urinário. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-m-renal-papilla-r-b": {
+    "ids": {},
+    "summary_pt": "Papila renal direita b: uma estrutura do sistema urinário. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-m-renal-papilla-r-a": {
+    "ids": {},
+    "summary_pt": "Papila renal direita a: uma estrutura do sistema urinário. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-m-renal-pyramid-a": {
+    "ids": {},
+    "summary_pt": "Pirâmide renal A: um nervo do sistema urinário. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-m-renal-pyramid-b": {
+    "ids": {},
+    "summary_pt": "Pirâmide renal B: um nervo do sistema urinário. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-m-renal-pyramid-c": {
+    "ids": {},
+    "summary_pt": "Pirâmide renal C: um nervo do sistema urinário. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-m-renal-pyramid-d": {
+    "ids": {},
+    "summary_pt": "Pirâmide renal D: um nervo do sistema urinário. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-m-renal-pyramid-e": {
+    "ids": {},
+    "summary_pt": "Pirâmide renal E: um nervo do sistema urinário. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-m-renal-pyramid-f": {
+    "ids": {},
+    "summary_pt": "Pirâmide renal F: um nervo do sistema urinário. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-m-renal-pyramid-g": {
+    "ids": {},
+    "summary_pt": "Pirâmide renal G: um nervo do sistema urinário. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-m-renal-pyramid-h": {
+    "ids": {},
+    "summary_pt": "Pirâmide renal H: um nervo do sistema urinário. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-m-renal-pyramid-i": {
+    "ids": {},
+    "summary_pt": "Pirâmide renal I: um nervo do sistema urinário. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-m-renal-pyramid-j": {
+    "ids": {},
+    "summary_pt": "Pirâmide renal J: um nervo do sistema urinário. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-m-renal-column-r": {
     "ids": {
       "wikidata": "Q2340707",
       "fma": "17633",
@@ -138,6 +2058,456 @@
         "ref": "Wikipedia",
         "license": "CC-BY-SA-4.0",
         "url": "https://pt.wikipedia.org/wiki/Coluna_de_Bertin"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-m-outer-cortex-of-kidney-r": {
+    "ids": {
+      "wikidata": "Q66571600",
+      "fma": "74285",
+      "uberon": "UBERON:0002189"
+    },
+    "summary_pt": "Córtex renal externo: um córtex do sistema urinário, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-m-renal-pelvis-l": {
+    "ids": {
+      "wikidata": "Q955020",
+      "fma": "15575",
+      "uberon": "UBERON:0001224",
+      "ta2": "A08.1.05.001",
+      "mesh": "D007682"
+    },
+    "summary_pt": "Pelve renal: uma estrutura do sistema urinário, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-m-renal-pelvis-r": {
+    "ids": {
+      "wikidata": "Q955020",
+      "fma": "15575",
+      "uberon": "UBERON:0001224",
+      "ta2": "A08.1.05.001",
+      "mesh": "D007682"
+    },
+    "summary_pt": "Pelve renal (ou bacinete) é a porção proximal do ureter no rim que é dilatada em forma de funil. É o ponto de convergência de dois ou três cálices principais. Cada papila renal é cercada por um ramo da pelve renal chamada cálice. A principal função da pelve renal é atuar como um funil para a urina fluir para o ureter.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "wikipedia",
+        "ref": "Wikipedia",
+        "license": "CC-BY-SA-4.0",
+        "url": "https://pt.wikipedia.org/wiki/Pelve_renal"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-m-major-calyx-l-a": {
+    "ids": {},
+    "summary_pt": "Cálice renal maior esquerdo a: uma estrutura do sistema urinário. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-m-major-calyx-l-b": {
+    "ids": {},
+    "summary_pt": "Cálice renal maior esquerdo b: uma estrutura do sistema urinário. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-m-major-calyx-l-c": {
+    "ids": {},
+    "summary_pt": "Cálice renal maior esquerdo c: uma estrutura do sistema urinário. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-m-minor-calyx-l-a": {
+    "ids": {},
+    "summary_pt": "Cálice renal menor esquerdo a: uma estrutura do sistema urinário. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-m-minor-calyx-l-b": {
+    "ids": {},
+    "summary_pt": "Cálice renal menor esquerdo b: uma estrutura do sistema urinário. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-m-minor-calyx-l-c": {
+    "ids": {},
+    "summary_pt": "Cálice renal menor esquerdo c: uma estrutura do sistema urinário. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-m-minor-calyx-l-d": {
+    "ids": {},
+    "summary_pt": "Cálice renal menor esquerdo d: uma estrutura do sistema urinário. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-m-minor-calyx-l-e": {
+    "ids": {},
+    "summary_pt": "Cálice renal menor esquerdo e: uma estrutura do sistema urinário. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-m-minor-calyx-l-f": {
+    "ids": {},
+    "summary_pt": "Cálice renal menor esquerdo f: uma estrutura do sistema urinário. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-m-minor-calyx-l-g": {
+    "ids": {},
+    "summary_pt": "Cálice renal menor esquerdo g: uma estrutura do sistema urinário. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-m-minor-calyx-l-h": {
+    "ids": {},
+    "summary_pt": "Cálice renal menor esquerdo h: uma estrutura do sistema urinário. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-m-minor-calyx-l-i": {
+    "ids": {},
+    "summary_pt": "Cálice renal menor esquerdo i: uma estrutura do sistema urinário. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-m-ureter-l": {
+    "ids": {
+      "wikidata": "Q9385",
+      "fma": "9704",
+      "uberon": "UBERON:0000056",
+      "ta2": "A08.2.01.001",
+      "mesh": "D014513"
+    },
+    "summary_pt": "Ureter: uma estrutura do sistema urinário, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-m-major-calyx-r-a": {
+    "ids": {},
+    "summary_pt": "Cálice renal maior direito a: uma estrutura do sistema urinário. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-m-major-calyx-r-b": {
+    "ids": {},
+    "summary_pt": "Cálice renal maior direito b: uma estrutura do sistema urinário. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-m-minor-calyx-r-a": {
+    "ids": {},
+    "summary_pt": "Cálice renal menor direito a: uma estrutura do sistema urinário. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-m-minor-calyx-r-b": {
+    "ids": {},
+    "summary_pt": "Cálice renal menor direito b: uma estrutura do sistema urinário. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-m-minor-calyx-r-c": {
+    "ids": {},
+    "summary_pt": "Cálice renal menor direito c: uma estrutura do sistema urinário. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-m-minor-calyx-r-d": {
+    "ids": {},
+    "summary_pt": "Cálice renal menor direito d: uma estrutura do sistema urinário. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-m-minor-calyx-r-e": {
+    "ids": {},
+    "summary_pt": "Cálice renal menor direito e: uma estrutura do sistema urinário. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-m-minor-calyx-r-f": {
+    "ids": {},
+    "summary_pt": "Cálice renal menor direito f: uma estrutura do sistema urinário. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-m-minor-calyx-r-g": {
+    "ids": {},
+    "summary_pt": "Cálice renal menor direito g: uma estrutura do sistema urinário. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-m-minor-calyx-r-h": {
+    "ids": {},
+    "summary_pt": "Cálice renal menor direito h: uma estrutura do sistema urinário. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-m-minor-calyx-r-i": {
+    "ids": {},
+    "summary_pt": "Cálice renal menor direito i: uma estrutura do sistema urinário. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-m-ureter-r": {
+    "ids": {
+      "wikidata": "Q9385",
+      "fma": "9704",
+      "uberon": "UBERON:0000056",
+      "ta2": "A08.2.01.001",
+      "mesh": "D014513"
+    },
+    "summary_pt": "O uréter ou ureter é um tubo feito de músculo liso que impulsiona a urina dos rins para a bexiga urinária. No adulto humano, os ureteres têm geralmente 20-30 cm de comprimento e cerca de 3-4 mm de diâmetro. O ureter é revestido por células uroteliais, um tipo de epitélio transicional, e possui uma camada de músculo liso adicional no terço mais próximo da bexiga que auxilia no peristaltismo. Os uréteres podem ser afetados por várias doenças; incluindo infecções do trato urinário e cálculo renal. A estenose é quando um ureter é estreitado, devido, por exemplo, a uma inflamação crônica. As anomalias congênitas que afetam os ureteres podem incluir o desenvolvimento de dois ureteres no mesmo lado ou ureteres colocados de maneira anormal. Além disso, o refluxo da urina da bexiga para os ureteres é uma condição comumente observada em crianças.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "wikipedia",
+        "ref": "Wikipedia",
+        "license": "CC-BY-SA-4.0",
+        "url": "https://pt.wikipedia.org/wiki/Ureter"
       }
     ],
     "review": {

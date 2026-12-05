@@ -19,6 +19,96 @@
       "status": "auto-draft"
     }
   },
+  "za:vh-f-subcutaneous-abdominal-adipose-tissue-umbilicus-area": {
+    "ids": {},
+    "summary_pt": "Tecido adiposo subcutâneo do abdome, região umbilical: uma estrutura do sistema tegumentar. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-f-subcutaneous-abdominal-adipose-tissue-ruq-area": {
+    "ids": {},
+    "summary_pt": "Tecido adiposo subcutâneo do abdome, quadrante superior direito: uma estrutura do sistema tegumentar. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-f-subcutaneous-abdominal-adipose-tissue-luq-area": {
+    "ids": {},
+    "summary_pt": "Tecido adiposo subcutâneo do abdome, quadrante superior esquerdo: uma estrutura do sistema tegumentar. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-m-subcutaneous-abdominal-adipose-tissue-luq-area": {
+    "ids": {},
+    "summary_pt": "Tecido adiposo subcutâneo do abdome, quadrante superior esquerdo: uma estrutura do sistema tegumentar. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-m-subcutaneous-abdominal-adipose-tissue-ruq-area": {
+    "ids": {},
+    "summary_pt": "Tecido adiposo subcutâneo do abdome, quadrante superior direito: uma estrutura do sistema tegumentar. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-m-subcutaneous-abdominal-adipose-tissue-umbilicus-area": {
+    "ids": {},
+    "summary_pt": "Tecido adiposo subcutâneo do abdome, região umbilical: uma estrutura do sistema tegumentar. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
   "za:cabelo-foliculos-pilosos": {
     "ids": {
       "wikidata": "Q14076",

@@ -1,4 +1,97 @@
 {
+  "za:superior-parathyroid-gland-l": {
+    "ids": {},
+    "summary_pt": "Glândula paratireoide superior: uma glândula do sistema endócrino, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:superior-parathyroid-gland-r": {
+    "ids": {},
+    "summary_pt": "Glândula paratireoide superior: uma glândula do sistema endócrino, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:inferior-parathyroid-gland-l": {
+    "ids": {},
+    "summary_pt": "Glândula paratireoide inferior: uma glândula do sistema endócrino, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:inferior-parathyroid-gland-r": {
+    "ids": {},
+    "summary_pt": "Glândula paratireoide inferior: uma glândula do sistema endócrino, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:adenohypophysis": {
+    "ids": {},
+    "summary_pt": "Adeno-hipófise: uma estrutura do sistema endócrino. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:neurohypophysis": {
+    "ids": {
+      "wikidata": "Q66571907",
+      "fma": "74628"
+    },
+    "summary_pt": "Neuro-hipófise: uma estrutura do sistema endócrino. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
   "za:pineal-gland": {
     "ids": {
       "wikidata": "Q189292",
@@ -48,6 +141,36 @@
       "Tumor pineal",
       "Distúrbios circadianos"
     ]
+  },
+  "za:suprarenal-gland-l": {
+    "ids": {},
+    "summary_pt": "Glândula suprarrenal: uma glândula do sistema endócrino, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:suprarenal-gland-r": {
+    "ids": {},
+    "summary_pt": "Glândula suprarrenal: uma glândula do sistema endócrino, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
   },
   "za:thyroid-gland": {
     "ids": {

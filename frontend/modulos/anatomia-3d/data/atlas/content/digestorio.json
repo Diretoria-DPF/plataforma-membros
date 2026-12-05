@@ -1,4 +1,499 @@
 {
+  "za:upper-third-molar-tooth-l": {
+    "ids": {},
+    "summary_pt": "Terceiro molar superior: um dente do sistema digestório, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:upper-third-molar-tooth-r": {
+    "ids": {},
+    "summary_pt": "Terceiro molar superior: um dente do sistema digestório, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:lower-third-molar-tooth-l": {
+    "ids": {},
+    "summary_pt": "Terceiro molar inferior: um dente do sistema digestório, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:lower-third-molar-tooth-r": {
+    "ids": {},
+    "summary_pt": "Terceiro molar inferior: um dente do sistema digestório, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:oesophagus": {
+    "ids": {},
+    "summary_pt": "Esôfago: uma estrutura do sistema digestório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:lower-canine-l": {
+    "ids": {},
+    "summary_pt": "Canino inferior: um dente do sistema digestório, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:lower-canine-r": {
+    "ids": {},
+    "summary_pt": "Canino inferior: um dente do sistema digestório, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:lower-lateral-incisor-l": {
+    "ids": {},
+    "summary_pt": "Incisivo lateral inferior: um dente do sistema digestório, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:lower-lateral-incisor-r": {
+    "ids": {},
+    "summary_pt": "Incisivo lateral inferior: um dente do sistema digestório, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:lower-medial-incisor-r": {
+    "ids": {},
+    "summary_pt": "Incisivo medial inferior: um dente do sistema digestório, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:lower-medial-incisor-l": {
+    "ids": {},
+    "summary_pt": "Incisivo medial inferior: um dente do sistema digestório, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:upper-canine-l": {
+    "ids": {},
+    "summary_pt": "Canino superior: um dente do sistema digestório, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:upper-canine-r": {
+    "ids": {},
+    "summary_pt": "Canino superior: um dente do sistema digestório, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:upper-lateral-incisor-l": {
+    "ids": {},
+    "summary_pt": "Incisivo lateral superior: um dente do sistema digestório, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:upper-lateral-incisor-r": {
+    "ids": {},
+    "summary_pt": "Incisivo lateral superior: um dente do sistema digestório, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:upper-medial-incisor-l": {
+    "ids": {},
+    "summary_pt": "Incisivo medial superior: um dente do sistema digestório, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:upper-medial-incisor-r": {
+    "ids": {},
+    "summary_pt": "Incisivo medial superior: um dente do sistema digestório, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:lower-first-molar-tooth-l": {
+    "ids": {},
+    "summary_pt": "Primeiro molar inferior: um dente do sistema digestório, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:lower-first-molar-tooth-r": {
+    "ids": {},
+    "summary_pt": "Primeiro molar inferior: um dente do sistema digestório, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:lower-first-premolar-l": {
+    "ids": {},
+    "summary_pt": "Primeiro pré-molar inferior: um dente do sistema digestório, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:lower-first-premolar-r": {
+    "ids": {},
+    "summary_pt": "Primeiro pré-molar inferior: um dente do sistema digestório, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:lower-second-molar-tooth-l": {
+    "ids": {},
+    "summary_pt": "Segundo molar inferior: um dente do sistema digestório, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:lower-second-molar-tooth-r": {
+    "ids": {},
+    "summary_pt": "Segundo molar inferior: um dente do sistema digestório, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:lower-second-premolar-l": {
+    "ids": {},
+    "summary_pt": "Segundo pré-molar inferior: um dente do sistema digestório, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:lower-second-premolar-r": {
+    "ids": {},
+    "summary_pt": "Segundo pré-molar inferior: um dente do sistema digestório, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:upper-first-molar-tooth-l": {
+    "ids": {},
+    "summary_pt": "Primeiro molar superior: um dente do sistema digestório, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:upper-first-molar-tooth-r": {
+    "ids": {},
+    "summary_pt": "Primeiro molar superior: um dente do sistema digestório, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:upper-first-premolar-l": {
+    "ids": {},
+    "summary_pt": "Primeiro pré-molar superior: um dente do sistema digestório, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:upper-first-premolar-r": {
+    "ids": {},
+    "summary_pt": "Primeiro pré-molar superior: um dente do sistema digestório, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:upper-second-molar-tooth-l": {
+    "ids": {},
+    "summary_pt": "Segundo molar superior: um dente do sistema digestório, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:upper-second-molar-tooth-r": {
+    "ids": {},
+    "summary_pt": "Segundo molar superior: um dente do sistema digestório, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:upper-second-premolar-l": {
+    "ids": {},
+    "summary_pt": "Segundo pré-molar superior: um dente do sistema digestório, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:upper-second-premolar-r": {
+    "ids": {},
+    "summary_pt": "Segundo pré-molar superior: um dente do sistema digestório, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
   "za:external-anal-sphincter-l": {
     "ids": {},
     "summary_pt": "Estrutura anatômica com dados de composição celular do órgão \"muscular-system\", mapeados pela tabela ASCT+B (Human Reference Atlas). Resumo ainda não redigido — aguardando revisão humana.",
@@ -30,6 +525,156 @@
           "biomarkers": []
         }
       ]
+    }
+  },
+  "za:external-anal-sphincter-r": {
+    "ids": {},
+    "summary_pt": "Esfíncter anal externo: uma estrutura do sistema digestório, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:ascending-colon": {
+    "ids": {},
+    "summary_pt": "Colo ascendente: uma estrutura do sistema digestório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:descending-colon": {
+    "ids": {},
+    "summary_pt": "Colo descendente: uma estrutura do sistema digestório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:sigmoid-colon": {
+    "ids": {},
+    "summary_pt": "Colo sigmoide: uma estrutura do sistema digestório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:free-taenia": {
+    "ids": {},
+    "summary_pt": "Tênia livre: uma estrutura do sistema digestório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:mesocolic-taenia": {
+    "ids": {},
+    "summary_pt": "Tênia mesocólica: uma estrutura do sistema digestório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:omental-taenia": {
+    "ids": {},
+    "summary_pt": "Tênia omental: uma estrutura do sistema digestório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:transverse-colon": {
+    "ids": {},
+    "summary_pt": "Colo transverso: uma estrutura do sistema digestório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vermiform-appendix": {
+    "ids": {},
+    "summary_pt": "Apêndice vermiforme: uma estrutura do sistema digestório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:duodenum": {
+    "ids": {},
+    "summary_pt": "Duodeno: uma estrutura do sistema digestório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
     }
   },
   "za:stomach": {
@@ -103,6 +748,21 @@
       "Câncer gástrico",
       "H. pylori"
     ]
+  },
+  "za:gallbladder": {
+    "ids": {},
+    "summary_pt": "Vesícula biliar: uma estrutura do sistema digestório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
   },
   "za:liver": {
     "ids": {
@@ -178,6 +838,1277 @@
       "Carcinoma hepatocelular",
       "Esteatose hepática"
     ]
+  },
+  "za:gingiva": {
+    "ids": {},
+    "summary_pt": "Gengiva: uma estrutura do sistema digestório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:accessory-parotid-gland-l": {
+    "ids": {},
+    "summary_pt": "(Glândula parótida acessória): uma glândula do sistema digestório, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:accessory-parotid-gland-r": {
+    "ids": {},
+    "summary_pt": "(Glândula parótida acessória): uma glândula do sistema digestório, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:parotid-gland-l": {
+    "ids": {},
+    "summary_pt": "Glândula parótida: uma glândula do sistema digestório, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:parotid-gland-r": {
+    "ids": {},
+    "summary_pt": "Glândula parótida: uma glândula do sistema digestório, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:sublingual-gland-l": {
+    "ids": {},
+    "summary_pt": "Glândula sublingual: uma glândula do sistema digestório, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:sublingual-gland-r": {
+    "ids": {},
+    "summary_pt": "Glândula sublingual: uma glândula do sistema digestório, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:submandibular-gland-l": {
+    "ids": {},
+    "summary_pt": "Glândula submandibular: uma glândula do sistema digestório, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:submandibular-gland-r": {
+    "ids": {},
+    "summary_pt": "Glândula submandibular: uma glândula do sistema digestório, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:tongue": {
+    "ids": {},
+    "summary_pt": "Língua: uma estrutura do sistema digestório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:uvula-of-palate": {
+    "ids": {},
+    "summary_pt": "Úvula do palato: uma estrutura do sistema digestório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:pancreas": {
+    "ids": {},
+    "summary_pt": "Pâncreas: uma estrutura do sistema digestório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:mucosa-of-stomach": {
+    "ids": {},
+    "summary_pt": "Mucosa gástrica: uma estrutura do sistema digestório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:anterior-lateral-segment-of-liver-vi": {
+    "ids": {},
+    "summary_pt": "Segmento anterolateral do fígado (VI): uma estrutura do sistema digestório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:anterior-medial-segment-of-liver-v": {
+    "ids": {},
+    "summary_pt": "Segmento anteromedial do fígado (V): uma estrutura do sistema digestório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:left-anterior-lateral-segment-of-liver-iii": {
+    "ids": {},
+    "summary_pt": "Segmento anterolateral esquerdo do fígado (III): uma estrutura do sistema digestório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:left-medial-segment-of-liver-iv": {
+    "ids": {},
+    "summary_pt": "Segmento medial esquerdo do fígado (IV): uma estrutura do sistema digestório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:left-posterior-lateral-segment-of-liver-ii": {
+    "ids": {},
+    "summary_pt": "Segmento posterolateral esquerdo do fígado (II): uma estrutura do sistema digestório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:posterior-lateral-segment-of-liver-vii": {
+    "ids": {},
+    "summary_pt": "Segmento posterolateral do fígado (VII): uma estrutura do sistema digestório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:posterior-medial-segment-of-liver-viii": {
+    "ids": {},
+    "summary_pt": "Segmento posteromedial do fígado (VIII): uma estrutura do sistema digestório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:posterior-segment-of-liver-i": {
+    "ids": {},
+    "summary_pt": "Segmento posterior do fígado (I): uma estrutura do sistema digestório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-m-bare-area-of-liver": {
+    "ids": {},
+    "summary_pt": "Área nua do fígado: uma estrutura do sistema digestório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-m-liver-capsule": {
+    "ids": {},
+    "summary_pt": "Cápsula do fígado: uma estrutura do sistema digestório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-m-diaphragmatic-surface": {
+    "ids": {},
+    "summary_pt": "Face diafragmática: uma estrutura do sistema digestório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-m-suprarenal-impression-of-liver": {
+    "ids": {
+      "wikidata": "Q66509696",
+      "fma": "14489"
+    },
+    "summary_pt": "Impressão suprarrenal do fígado: uma estrutura do sistema digestório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-m-renal-impression-of-liver": {
+    "ids": {
+      "wikidata": "Q66509695",
+      "fma": "14488"
+    },
+    "summary_pt": "Impressão renal do fígado: uma estrutura do sistema digestório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-m-gastric-impression-of-liver": {
+    "ids": {
+      "wikidata": "Q66509693",
+      "fma": "14487"
+    },
+    "summary_pt": "Impressão gástrica do fígado: uma estrutura do sistema digestório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-m-colic-impression-of-liver": {
+    "ids": {
+      "wikidata": "Q66509687",
+      "fma": "14484"
+    },
+    "summary_pt": "Impressão cólica do fígado: uma estrutura do sistema digestório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-m-esophageal-impression-of-liver": {
+    "ids": {
+      "wikidata": "Q66509691",
+      "fma": "14486"
+    },
+    "summary_pt": "Impressão esofágica do fígado: uma estrutura do sistema digestório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-m-duodenal-impression-of-liver": {
+    "ids": {
+      "wikidata": "Q66509689",
+      "fma": "14485"
+    },
+    "summary_pt": "Impressão duodenal do fígado: uma estrutura do sistema digestório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-m-porta-hepatis": {
+    "ids": {},
+    "summary_pt": "Porta do fígado: uma estrutura do sistema digestório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-m-caudate-lobe-of-liver": {
+    "ids": {
+      "wikidata": "Q5054375",
+      "fma": "13365",
+      "uberon": "UBERON:0001117",
+      "ta2": "A05.8.01.030"
+    },
+    "summary_pt": "Lobo caudado do fígado: um lobo do sistema digestório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-m-right-posteroinferior-segment": {
+    "ids": {},
+    "summary_pt": "Segmento posteroinferior direito: uma estrutura do sistema digestório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-m-right-posterosuperior-segment": {
+    "ids": {},
+    "summary_pt": "Segmento posterosuperior direito: uma estrutura do sistema digestório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-m-right-anterosuperior-segment": {
+    "ids": {},
+    "summary_pt": "Segmento anterosuperior direito: uma estrutura do sistema digestório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-m-right-anteroinferior-segment": {
+    "ids": {},
+    "summary_pt": "Segmento anteroinferior direito: uma estrutura do sistema digestório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-m-left-anterolateral-segment": {
+    "ids": {},
+    "summary_pt": "Segmento anterolateral esquerdo: uma estrutura do sistema digestório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-m-left-posterolateral-segment": {
+    "ids": {},
+    "summary_pt": "Segmento posterolateral esquerdo: uma estrutura do sistema digestório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-m-left-superiomedial-segment": {
+    "ids": {},
+    "summary_pt": "Segmento superomedial esquerdo: uma estrutura do sistema digestório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-m-left-inferomedial-segment": {
+    "ids": {},
+    "summary_pt": "Segmento inferomedial esquerdo: uma estrutura do sistema digestório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-m-quadrate-lobe-of-liver": {
+    "ids": {
+      "wikidata": "Q6493457",
+      "fma": "13364",
+      "uberon": "UBERON:0001116",
+      "ta2": "A05.8.01.029"
+    },
+    "summary_pt": "Lobo quadrado do fígado: um lobo do sistema digestório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-m-hepataduodenal-ligament": {
+    "ids": {},
+    "summary_pt": "Ligamento hepatoduodenal: um ligamento do sistema digestório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-m-ligamentum-venosum": {
+    "ids": {
+      "wikidata": "Q3238433",
+      "fma": "14080",
+      "uberon": "UBERON:0006587",
+      "ta2": "A05.8.01.011"
+    },
+    "summary_pt": "Ligamento venoso: uma estrutura do sistema digestório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-m-round-ligament-of-liver": {
+    "ids": {
+      "wikidata": "Q6586555",
+      "fma": "14079",
+      "uberon": "UBERON:0006588",
+      "ta2": "A05.8.01.015",
+      "mesh": "D000069592"
+    },
+    "summary_pt": "Ligamento redondo do fígado: um ligamento do sistema digestório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-m-triangular-ligament-of-liver": {
+    "ids": {},
+    "summary_pt": "Ligamento triangular do fígado: um ligamento do sistema digestório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-m-falciform-ligament": {
+    "ids": {
+      "wikidata": "Q667120",
+      "fma": "15823",
+      "uberon": "UBERON:0001247",
+      "ta2": "A10.1.02.303"
+    },
+    "summary_pt": "Ligamento falciforme: um ligamento do sistema digestório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-m-coronary-ligament-of-liver": {
+    "ids": {},
+    "summary_pt": "Ligamento coronário do fígado: um ligamento do sistema digestório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-f-gastric-impression-of-liver": {
+    "ids": {
+      "wikidata": "Q66509693",
+      "fma": "14487"
+    },
+    "summary_pt": "Impressão gástrica do fígado: uma estrutura do sistema digestório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-f-suprarenal-impression-of-liver": {
+    "ids": {
+      "wikidata": "Q66509696",
+      "fma": "14489"
+    },
+    "summary_pt": "Impressão suprarrenal do fígado: uma estrutura do sistema digestório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-f-renal-impression-of-liver": {
+    "ids": {
+      "wikidata": "Q66509695",
+      "fma": "14488"
+    },
+    "summary_pt": "Impressão renal do fígado: uma estrutura do sistema digestório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-f-duodenal-impression-of-liver": {
+    "ids": {
+      "wikidata": "Q66509689",
+      "fma": "14485"
+    },
+    "summary_pt": "Impressão duodenal do fígado: uma estrutura do sistema digestório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-f-esophageal-impression-of-liver": {
+    "ids": {
+      "wikidata": "Q66509691",
+      "fma": "14486"
+    },
+    "summary_pt": "Impressão esofágica do fígado: uma estrutura do sistema digestório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-f-porta-hepatis": {
+    "ids": {},
+    "summary_pt": "Porta do fígado: uma estrutura do sistema digestório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-f-colic-impression-of-liver": {
+    "ids": {
+      "wikidata": "Q66509687",
+      "fma": "14484"
+    },
+    "summary_pt": "Impressão cólica do fígado: uma estrutura do sistema digestório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-f-capsule-of-the-liver": {
+    "ids": {},
+    "summary_pt": "Cápsula do fígado: uma estrutura do sistema digestório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-f-bare-area-of-liver": {
+    "ids": {},
+    "summary_pt": "Área nua do fígado: uma estrutura do sistema digestório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-f-diaphragmatic-surface-of-liver": {
+    "ids": {
+      "wikidata": "Q66512420",
+      "fma": "15729"
+    },
+    "summary_pt": "Face diafragmática do fígado: uma estrutura do sistema digestório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-f-left-anterolateral-segment": {
+    "ids": {},
+    "summary_pt": "Segmento anterolateral esquerdo: uma estrutura do sistema digestório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-f-left-superomedial-segment": {
+    "ids": {},
+    "summary_pt": "Segmento superomedial esquerdo: uma estrutura do sistema digestório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-f-left-superomedial-segment1": {
+    "ids": {},
+    "summary_pt": "Segmento superomedial esquerdo: uma estrutura do sistema digestório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-f-left-inferomedial-segment": {
+    "ids": {},
+    "summary_pt": "Segmento inferomedial esquerdo: uma estrutura do sistema digestório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-f-quadrate-lobe": {
+    "ids": {},
+    "summary_pt": "Lobo quadrado: um lobo do sistema digestório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-f-right-anterosuperior-segment": {
+    "ids": {},
+    "summary_pt": "Segmento anterosuperior direito: uma estrutura do sistema digestório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-f-right-posteroinferior-segment": {
+    "ids": {},
+    "summary_pt": "Segmento posteroinferior direito: uma estrutura do sistema digestório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-f-right-posterosuperior-segment": {
+    "ids": {},
+    "summary_pt": "Segmento posterosuperior direito: uma estrutura do sistema digestório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-f-right-anteroinferior-segment": {
+    "ids": {},
+    "summary_pt": "Segmento anteroinferior direito: uma estrutura do sistema digestório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-f-caudate-lobe": {
+    "ids": {
+      "wikidata": "Q5054375",
+      "fma": "13365",
+      "uberon": "UBERON:0001117",
+      "ta2": "A05.8.01.030"
+    },
+    "summary_pt": "Lobo caudado: um lobo do sistema digestório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-f-coronary-ligament-of-liver": {
+    "ids": {},
+    "summary_pt": "Ligamento coronário do fígado: um ligamento do sistema digestório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-f-falciform-ligament": {
+    "ids": {
+      "wikidata": "Q667120",
+      "fma": "15823",
+      "uberon": "UBERON:0001247",
+      "ta2": "A10.1.02.303"
+    },
+    "summary_pt": "Ligamento falciforme: um ligamento do sistema digestório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-f-triangular-ligament-of-liver": {
+    "ids": {},
+    "summary_pt": "Ligamento triangular do fígado: um ligamento do sistema digestório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-f-ligamentum-venosum": {
+    "ids": {
+      "wikidata": "Q3238433",
+      "fma": "14080",
+      "uberon": "UBERON:0006587",
+      "ta2": "A05.8.01.011"
+    },
+    "summary_pt": "Ligamento venoso: uma estrutura do sistema digestório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-f-round-ligament-of-liver": {
+    "ids": {
+      "wikidata": "Q6586555",
+      "fma": "14079",
+      "uberon": "UBERON:0006588",
+      "ta2": "A05.8.01.015",
+      "mesh": "D000069592"
+    },
+    "summary_pt": "Ligamento redondo do fígado: um ligamento do sistema digestório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-f-hepataduodenal-ligament": {
+    "ids": {},
+    "summary_pt": "Ligamento hepatoduodenal: um ligamento do sistema digestório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-f-tail-of-pancreas": {
+    "ids": {
+      "wikidata": "Q7676079",
+      "fma": "14519",
+      "uberon": "UBERON:0001151",
+      "ta2": "A05.9.01.014"
+    },
+    "summary_pt": "Cauda do pâncreas: uma estrutura do sistema digestório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-f-body-of-pancreas": {
+    "ids": {
+      "wikidata": "Q4936946",
+      "fma": "14518",
+      "uberon": "UBERON:0001150",
+      "ta2": "A05.9.01.006"
+    },
+    "summary_pt": "Corpo do pâncreas: uma estrutura do sistema digestório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-f-ucinate-process1": {
+    "ids": {},
+    "summary_pt": "Processo unciforme: uma estrutura do sistema digestório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-f-head-of-pancreas": {
+    "ids": {
+      "wikidata": "Q3985171",
+      "fma": "10468",
+      "uberon": "UBERON:0001069",
+      "ta2": "A05.9.01.002"
+    },
+    "summary_pt": "Cabeça do pâncreas: uma estrutura do sistema digestório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-f-neck-of-pancreas": {
+    "ids": {},
+    "summary_pt": "Colo do pâncreas: uma estrutura do sistema digestório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
   },
   "za:boca-dentes-lingua-labios-glandulas-salivares": {
     "ids": {

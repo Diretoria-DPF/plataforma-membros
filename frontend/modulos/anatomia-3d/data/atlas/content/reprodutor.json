@@ -1,4 +1,3287 @@
 {
+  "za:testis-l": {
+    "ids": {},
+    "summary_pt": "Testículo: uma estrutura do sistema reprodutor, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:epididymis-l": {
+    "ids": {},
+    "summary_pt": "Epidídimo: uma estrutura do sistema reprodutor, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:testis-r": {
+    "ids": {},
+    "summary_pt": "Testículo: uma estrutura do sistema reprodutor, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:epididymis-r": {
+    "ids": {},
+    "summary_pt": "Epidídimo: uma estrutura do sistema reprodutor, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-f-cervicovaginal-junction": {
+    "ids": {},
+    "summary_pt": "Junção cervicovaginal: uma estrutura do sistema reprodutor. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-f-abdominal-ostium-of-uterine-tube": {
+    "ids": {},
+    "summary_pt": "Óstio abdominal da tuba uterina: uma estrutura do sistema reprodutor. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-f-body-of-uterus": {
+    "ids": {
+      "wikidata": "Q66508550",
+      "fma": "17739",
+      "uberon": "UBERON:0009853"
+    },
+    "summary_pt": "Estrutura anatômica com dados de composição celular do órgão \"uterus\", mapeados pela tabela ASCT+B (Human Reference Atlas). Resumo ainda não redigido — aguardando revisão humana.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "hra-asctb",
+        "ref": "HRA ASCT+B",
+        "license": "CC-BY-4.0",
+        "rev": "v1.3"
+      },
+      {
+        "field": "histology.cells",
+        "type": "hra-asctb",
+        "ref": "HRA ASCT+B",
+        "license": "CC-BY-4.0",
+        "rev": "v1.3",
+        "url": "https://cdn.humanatlas.io/digital-objects/asct-b/uterus/v1.3/assets/ASCT-B_VH_Uterus.csv"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    },
+    "histology": {
+      "cells": [
+        {
+          "cl": "CL:0000115",
+          "name_pt": "endothelial cell",
+          "biomarkers": []
+        },
+        {
+          "cl": "CL:0000067",
+          "name_pt": "ciliated epithelial cell",
+          "biomarkers": []
+        },
+        {
+          "cl": "CL:0000499",
+          "name_pt": "stromal cell",
+          "biomarkers": []
+        },
+        {
+          "cl": "CL:0000235",
+          "name_pt": "macrophage",
+          "biomarkers": []
+        },
+        {
+          "cl": "CL:0000542",
+          "name_pt": "lymphocyte",
+          "biomarkers": []
+        },
+        {
+          "cl": "CL:4052028",
+          "name_pt": "uterine natural killer cell",
+          "biomarkers": []
+        },
+        {
+          "cl": "CL:0000236",
+          "name_pt": "B cell",
+          "biomarkers": []
+        },
+        {
+          "cl": "CL:0000084",
+          "name_pt": "T cell",
+          "biomarkers": []
+        },
+        {
+          "cl": "CL:0001065",
+          "name_pt": "innate lymphoid cell",
+          "biomarkers": []
+        },
+        {
+          "cl": "CL:0000097",
+          "name_pt": "mast cell",
+          "biomarkers": []
+        }
+      ]
+    }
+  },
+  "za:vh-f-fundus-of-uterus": {
+    "ids": {
+      "wikidata": "Q3747274",
+      "fma": "17561",
+      "ta2": "A09.1.03.002"
+    },
+    "summary_pt": "Estrutura anatômica com dados de composição celular do órgão \"uterus\", mapeados pela tabela ASCT+B (Human Reference Atlas). Resumo ainda não redigido — aguardando revisão humana.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "hra-asctb",
+        "ref": "HRA ASCT+B",
+        "license": "CC-BY-4.0",
+        "rev": "v1.3"
+      },
+      {
+        "field": "histology.cells",
+        "type": "hra-asctb",
+        "ref": "HRA ASCT+B",
+        "license": "CC-BY-4.0",
+        "rev": "v1.3",
+        "url": "https://cdn.humanatlas.io/digital-objects/asct-b/uterus/v1.3/assets/ASCT-B_VH_Uterus.csv"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    },
+    "histology": {
+      "cells": [
+        {
+          "cl": "CL:0000115",
+          "name_pt": "endothelial cell",
+          "biomarkers": []
+        },
+        {
+          "cl": "CL:0000067",
+          "name_pt": "ciliated epithelial cell",
+          "biomarkers": []
+        },
+        {
+          "cl": "CL:0000499",
+          "name_pt": "stromal cell",
+          "biomarkers": []
+        },
+        {
+          "cl": "CL:0000235",
+          "name_pt": "macrophage",
+          "biomarkers": []
+        },
+        {
+          "cl": "CL:0000542",
+          "name_pt": "lymphocyte",
+          "biomarkers": []
+        },
+        {
+          "cl": "CL:4052028",
+          "name_pt": "uterine natural killer cell",
+          "biomarkers": []
+        },
+        {
+          "cl": "CL:0000236",
+          "name_pt": "B cell",
+          "biomarkers": []
+        },
+        {
+          "cl": "CL:0000084",
+          "name_pt": "T cell",
+          "biomarkers": []
+        },
+        {
+          "cl": "CL:0001065",
+          "name_pt": "innate lymphoid cell",
+          "biomarkers": []
+        },
+        {
+          "cl": "CL:0000097",
+          "name_pt": "mast cell",
+          "biomarkers": []
+        }
+      ]
+    }
+  },
+  "za:vh-f-cornua": {
+    "ids": {},
+    "summary_pt": "Cornos uterinos: uma estrutura do sistema reprodutor. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-f-lower-uterine-segment": {
+    "ids": {
+      "wikidata": "Q66508576",
+      "fma": "17752"
+    },
+    "summary_pt": "Segmento uterino inferior: uma estrutura do sistema reprodutor. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-f-posterior-wall-of-uterus": {
+    "ids": {},
+    "summary_pt": "Parede posterior do útero: uma estrutura do sistema reprodutor. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-f-anterior-wall-of-uterus": {
+    "ids": {},
+    "summary_pt": "Parede anterior do útero: uma estrutura do sistema reprodutor. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-f-cervix": {
+    "ids": {
+      "wikidata": "Q666412",
+      "fma": "17740",
+      "uberon": "UBERON:0000002",
+      "ta2": "A09.1.03.010",
+      "mesh": "D002584"
+    },
+    "summary_pt": "O colo do útero ou cérvix uterino (ou cérvice) é a parte inferior do útero no sistema reprodutivo feminino da maioria dos mamíferos, incluindo humanos. O colo do útero geralmente tem de 2 a 3 cm de comprimento (aproximadamente 1 polegada) e é aproximadamente cilíndrico em forma, o que muda durante a gravidez. O estreito canal cervical central percorre todo o seu comprimento, conectando a cavidade uterina e o lúmen da vagina. A abertura para o útero é chamada de óstio interno, e a abertura para a vagina é chamada de óstio externo. A parte inferior do colo do útero, conhecida como porção vaginal do colo do útero (ou ectocérvice), projeta-se para o topo da vagina. O colo do útero humano tem sido documentado anatomicamente desde pelo menos a época de Hipócrates, há mais de 2 000 anos.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "wikipedia",
+        "ref": "Wikipedia",
+        "license": "CC-BY-SA-4.0",
+        "url": "https://pt.wikipedia.org/wiki/C%C3%A9rvix"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-f-internal-cervical-os": {
+    "ids": {
+      "wikidata": "Q66508555",
+      "fma": "17747",
+      "uberon": "UBERON:0013759"
+    },
+    "summary_pt": "Óstio interno do colo do útero: uma estrutura do sistema reprodutor. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-f-external-cervical-os": {
+    "ids": {
+      "wikidata": "Q66574295",
+      "fma": "76836",
+      "uberon": "UBERON:0013760"
+    },
+    "summary_pt": "Óstio externo do colo do útero: uma estrutura do sistema reprodutor. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-f-left-ovary": {
+    "ids": {
+      "wikidata": "Q66502831",
+      "fma": "7213",
+      "uberon": "UBERON:0002118"
+    },
+    "summary_pt": "Estrutura anatômica com dados de composição celular do órgão \"ovary\", mapeados pela tabela ASCT+B (Human Reference Atlas). Resumo ainda não redigido — aguardando revisão humana.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "hra-asctb",
+        "ref": "HRA ASCT+B",
+        "license": "CC-BY-4.0",
+        "rev": "v1.4"
+      },
+      {
+        "field": "histology.cells",
+        "type": "hra-asctb",
+        "ref": "HRA ASCT+B",
+        "license": "CC-BY-4.0",
+        "rev": "v1.4",
+        "url": "https://cdn.humanatlas.io/digital-objects/asct-b/ovary/v1.4/assets/asct-b-vh-ovary.csv"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    },
+    "histology": {
+      "cells": [
+        {
+          "cl": "CL:4033067",
+          "name_pt": "mural granulosa cell",
+          "biomarkers": [
+            "calbindin 2",
+            "mesothelin",
+            "oviductal glycoprotein 1",
+            "cadherin 1"
+          ]
+        },
+        {
+          "cl": "CL:0000654",
+          "name_pt": "primary oocyte",
+          "biomarkers": [
+            "calbindin 2",
+            "mesothelin",
+            "oviductal glycoprotein 1",
+            "cadherin 1"
+          ]
+        },
+        {
+          "cl": "CL:0000175",
+          "name_pt": "luteal cell",
+          "biomarkers": [
+            "calbindin 2",
+            "mesothelin",
+            "oviductal glycoprotein 1",
+            "cadherin 1"
+          ]
+        },
+        {
+          "cl": "CL:0000503",
+          "name_pt": "theca cell",
+          "biomarkers": [
+            "calbindin 2",
+            "mesothelin",
+            "oviductal glycoprotein 1",
+            "cadherin 1"
+          ]
+        },
+        {
+          "cl": "CL:0000711",
+          "name_pt": "cumulus cell",
+          "biomarkers": [
+            "calbindin 2",
+            "mesothelin",
+            "oviductal glycoprotein 1",
+            "cadherin 1"
+          ]
+        }
+      ]
+    }
+  },
+  "za:vh-f-right-ovary": {
+    "ids": {
+      "wikidata": "Q66502831",
+      "fma": "7213",
+      "uberon": "UBERON:0002118"
+    },
+    "summary_pt": "Ovário direito: uma estrutura do sistema reprodutor. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-f-uterine-tube-infundibulum-l": {
+    "ids": {},
+    "summary_pt": "Estrutura anatômica com dados de composição celular do órgão \"fallopian-tube\", mapeados pela tabela ASCT+B (Human Reference Atlas). Resumo ainda não redigido — aguardando revisão humana.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "hra-asctb",
+        "ref": "HRA ASCT+B",
+        "license": "CC-BY-4.0",
+        "rev": "v1.5"
+      },
+      {
+        "field": "histology.cells",
+        "type": "hra-asctb",
+        "ref": "HRA ASCT+B",
+        "license": "CC-BY-4.0",
+        "rev": "v1.5",
+        "url": "https://cdn.humanatlas.io/digital-objects/asct-b/fallopian-tube/v1.5/assets/asct-b-fallopian-tube.csv"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    },
+    "histology": {
+      "cells": [
+        {
+          "cl": "CL:0000057",
+          "name_pt": "fibroblast",
+          "biomarkers": [
+            "decorin",
+            "endoglin",
+            "5'-nucleotidase ecto",
+            "Thy-1 cell surface antigen",
+            "lysozyme",
+            "CD163 molecule",
+            "CD3 epsilon subunit of T-cell receptor complex",
+            "killer cell lectin like receptor C1",
+            "neural cell adhesion molecule 1",
+            "CD207 molecule",
+            "integrin subunit alpha X",
+            "tryptase alpha/beta 1",
+            "CD79a molecule",
+            "joining chain of multimeric IgA and IgM",
+            "Fc gamma receptor Ia",
+            "major histocompatibility complex, class II, DR alpha",
+            "vascular endothelial growth factor A",
+            "claudin 5",
+            "actin alpha 2, smooth muscle",
+            "desmin",
+            "epithelial cell adhesion molecule",
+            "CD44 molecule (Indian blood group)",
+            "integrin subunit alpha 6",
+            "forkhead box J1",
+            "paired box 8",
+            "oviductal glycoprotein 1"
+          ]
+        },
+        {
+          "cl": "CL:0008019",
+          "name_pt": "mesenchymal cell",
+          "biomarkers": [
+            "decorin",
+            "endoglin",
+            "5'-nucleotidase ecto",
+            "Thy-1 cell surface antigen",
+            "lysozyme",
+            "CD163 molecule",
+            "CD3 epsilon subunit of T-cell receptor complex",
+            "killer cell lectin like receptor C1",
+            "neural cell adhesion molecule 1",
+            "CD207 molecule",
+            "integrin subunit alpha X",
+            "tryptase alpha/beta 1",
+            "CD79a molecule",
+            "joining chain of multimeric IgA and IgM",
+            "Fc gamma receptor Ia",
+            "major histocompatibility complex, class II, DR alpha",
+            "vascular endothelial growth factor A",
+            "claudin 5",
+            "actin alpha 2, smooth muscle",
+            "desmin",
+            "epithelial cell adhesion molecule",
+            "CD44 molecule (Indian blood group)",
+            "integrin subunit alpha 6",
+            "forkhead box J1",
+            "paired box 8",
+            "oviductal glycoprotein 1"
+          ]
+        },
+        {
+          "cl": "CL:0000235",
+          "name_pt": "macrophage",
+          "biomarkers": [
+            "decorin",
+            "endoglin",
+            "5'-nucleotidase ecto",
+            "Thy-1 cell surface antigen",
+            "lysozyme",
+            "CD163 molecule",
+            "CD3 epsilon subunit of T-cell receptor complex",
+            "killer cell lectin like receptor C1",
+            "neural cell adhesion molecule 1",
+            "CD207 molecule",
+            "integrin subunit alpha X",
+            "tryptase alpha/beta 1",
+            "CD79a molecule",
+            "joining chain of multimeric IgA and IgM",
+            "Fc gamma receptor Ia",
+            "major histocompatibility complex, class II, DR alpha",
+            "vascular endothelial growth factor A",
+            "claudin 5",
+            "actin alpha 2, smooth muscle",
+            "desmin",
+            "epithelial cell adhesion molecule",
+            "CD44 molecule (Indian blood group)",
+            "integrin subunit alpha 6",
+            "forkhead box J1",
+            "paired box 8",
+            "oviductal glycoprotein 1"
+          ]
+        },
+        {
+          "cl": "CL:0000625",
+          "name_pt": "CD8-positive, alpha-beta T cell",
+          "biomarkers": [
+            "decorin",
+            "endoglin",
+            "5'-nucleotidase ecto",
+            "Thy-1 cell surface antigen",
+            "lysozyme",
+            "CD163 molecule",
+            "CD3 epsilon subunit of T-cell receptor complex",
+            "killer cell lectin like receptor C1",
+            "neural cell adhesion molecule 1",
+            "CD207 molecule",
+            "integrin subunit alpha X",
+            "tryptase alpha/beta 1",
+            "CD79a molecule",
+            "joining chain of multimeric IgA and IgM",
+            "Fc gamma receptor Ia",
+            "major histocompatibility complex, class II, DR alpha",
+            "vascular endothelial growth factor A",
+            "claudin 5",
+            "actin alpha 2, smooth muscle",
+            "desmin",
+            "epithelial cell adhesion molecule",
+            "CD44 molecule (Indian blood group)",
+            "integrin subunit alpha 6",
+            "forkhead box J1",
+            "paired box 8",
+            "oviductal glycoprotein 1"
+          ]
+        },
+        {
+          "cl": "CL:0000623",
+          "name_pt": "natural killer cell",
+          "biomarkers": [
+            "decorin",
+            "endoglin",
+            "5'-nucleotidase ecto",
+            "Thy-1 cell surface antigen",
+            "lysozyme",
+            "CD163 molecule",
+            "CD3 epsilon subunit of T-cell receptor complex",
+            "killer cell lectin like receptor C1",
+            "neural cell adhesion molecule 1",
+            "CD207 molecule",
+            "integrin subunit alpha X",
+            "tryptase alpha/beta 1",
+            "CD79a molecule",
+            "joining chain of multimeric IgA and IgM",
+            "Fc gamma receptor Ia",
+            "major histocompatibility complex, class II, DR alpha",
+            "vascular endothelial growth factor A",
+            "claudin 5",
+            "actin alpha 2, smooth muscle",
+            "desmin",
+            "epithelial cell adhesion molecule",
+            "CD44 molecule (Indian blood group)",
+            "integrin subunit alpha 6",
+            "forkhead box J1",
+            "paired box 8",
+            "oviductal glycoprotein 1"
+          ]
+        },
+        {
+          "cl": "CL:0000624",
+          "name_pt": "CD4-positive, alpha-beta T cell",
+          "biomarkers": [
+            "decorin",
+            "endoglin",
+            "5'-nucleotidase ecto",
+            "Thy-1 cell surface antigen",
+            "lysozyme",
+            "CD163 molecule",
+            "CD3 epsilon subunit of T-cell receptor complex",
+            "killer cell lectin like receptor C1",
+            "neural cell adhesion molecule 1",
+            "CD207 molecule",
+            "integrin subunit alpha X",
+            "tryptase alpha/beta 1",
+            "CD79a molecule",
+            "joining chain of multimeric IgA and IgM",
+            "Fc gamma receptor Ia",
+            "major histocompatibility complex, class II, DR alpha",
+            "vascular endothelial growth factor A",
+            "claudin 5",
+            "actin alpha 2, smooth muscle",
+            "desmin",
+            "epithelial cell adhesion molecule",
+            "CD44 molecule (Indian blood group)",
+            "integrin subunit alpha 6",
+            "forkhead box J1",
+            "paired box 8",
+            "oviductal glycoprotein 1"
+          ]
+        },
+        {
+          "cl": "CL:0000453",
+          "name_pt": "Langerhans cell",
+          "biomarkers": [
+            "decorin",
+            "endoglin",
+            "5'-nucleotidase ecto",
+            "Thy-1 cell surface antigen",
+            "lysozyme",
+            "CD163 molecule",
+            "CD3 epsilon subunit of T-cell receptor complex",
+            "killer cell lectin like receptor C1",
+            "neural cell adhesion molecule 1",
+            "CD207 molecule",
+            "integrin subunit alpha X",
+            "tryptase alpha/beta 1",
+            "CD79a molecule",
+            "joining chain of multimeric IgA and IgM",
+            "Fc gamma receptor Ia",
+            "major histocompatibility complex, class II, DR alpha",
+            "vascular endothelial growth factor A",
+            "claudin 5",
+            "actin alpha 2, smooth muscle",
+            "desmin",
+            "epithelial cell adhesion molecule",
+            "CD44 molecule (Indian blood group)",
+            "integrin subunit alpha 6",
+            "forkhead box J1",
+            "paired box 8",
+            "oviductal glycoprotein 1"
+          ]
+        },
+        {
+          "cl": "CL:0000576",
+          "name_pt": "monocyte",
+          "biomarkers": [
+            "decorin",
+            "endoglin",
+            "5'-nucleotidase ecto",
+            "Thy-1 cell surface antigen",
+            "lysozyme",
+            "CD163 molecule",
+            "CD3 epsilon subunit of T-cell receptor complex",
+            "killer cell lectin like receptor C1",
+            "neural cell adhesion molecule 1",
+            "CD207 molecule",
+            "integrin subunit alpha X",
+            "tryptase alpha/beta 1",
+            "CD79a molecule",
+            "joining chain of multimeric IgA and IgM",
+            "Fc gamma receptor Ia",
+            "major histocompatibility complex, class II, DR alpha",
+            "vascular endothelial growth factor A",
+            "claudin 5",
+            "actin alpha 2, smooth muscle",
+            "desmin",
+            "epithelial cell adhesion molecule",
+            "CD44 molecule (Indian blood group)",
+            "integrin subunit alpha 6",
+            "forkhead box J1",
+            "paired box 8",
+            "oviductal glycoprotein 1"
+          ]
+        },
+        {
+          "cl": "CL:0000451",
+          "name_pt": "dendritic cell",
+          "biomarkers": [
+            "decorin",
+            "endoglin",
+            "5'-nucleotidase ecto",
+            "Thy-1 cell surface antigen",
+            "lysozyme",
+            "CD163 molecule",
+            "CD3 epsilon subunit of T-cell receptor complex",
+            "killer cell lectin like receptor C1",
+            "neural cell adhesion molecule 1",
+            "CD207 molecule",
+            "integrin subunit alpha X",
+            "tryptase alpha/beta 1",
+            "CD79a molecule",
+            "joining chain of multimeric IgA and IgM",
+            "Fc gamma receptor Ia",
+            "major histocompatibility complex, class II, DR alpha",
+            "vascular endothelial growth factor A",
+            "claudin 5",
+            "actin alpha 2, smooth muscle",
+            "desmin",
+            "epithelial cell adhesion molecule",
+            "CD44 molecule (Indian blood group)",
+            "integrin subunit alpha 6",
+            "forkhead box J1",
+            "paired box 8",
+            "oviductal glycoprotein 1"
+          ]
+        },
+        {
+          "cl": "CL:0000097",
+          "name_pt": "mast cell",
+          "biomarkers": [
+            "decorin",
+            "endoglin",
+            "5'-nucleotidase ecto",
+            "Thy-1 cell surface antigen",
+            "lysozyme",
+            "CD163 molecule",
+            "CD3 epsilon subunit of T-cell receptor complex",
+            "killer cell lectin like receptor C1",
+            "neural cell adhesion molecule 1",
+            "CD207 molecule",
+            "integrin subunit alpha X",
+            "tryptase alpha/beta 1",
+            "CD79a molecule",
+            "joining chain of multimeric IgA and IgM",
+            "Fc gamma receptor Ia",
+            "major histocompatibility complex, class II, DR alpha",
+            "vascular endothelial growth factor A",
+            "claudin 5",
+            "actin alpha 2, smooth muscle",
+            "desmin",
+            "epithelial cell adhesion molecule",
+            "CD44 molecule (Indian blood group)",
+            "integrin subunit alpha 6",
+            "forkhead box J1",
+            "paired box 8",
+            "oviductal glycoprotein 1"
+          ]
+        },
+        {
+          "cl": "CL:0000236",
+          "name_pt": "B cell",
+          "biomarkers": [
+            "decorin",
+            "endoglin",
+            "5'-nucleotidase ecto",
+            "Thy-1 cell surface antigen",
+            "lysozyme",
+            "CD163 molecule",
+            "CD3 epsilon subunit of T-cell receptor complex",
+            "killer cell lectin like receptor C1",
+            "neural cell adhesion molecule 1",
+            "CD207 molecule",
+            "integrin subunit alpha X",
+            "tryptase alpha/beta 1",
+            "CD79a molecule",
+            "joining chain of multimeric IgA and IgM",
+            "Fc gamma receptor Ia",
+            "major histocompatibility complex, class II, DR alpha",
+            "vascular endothelial growth factor A",
+            "claudin 5",
+            "actin alpha 2, smooth muscle",
+            "desmin",
+            "epithelial cell adhesion molecule",
+            "CD44 molecule (Indian blood group)",
+            "integrin subunit alpha 6",
+            "forkhead box J1",
+            "paired box 8",
+            "oviductal glycoprotein 1"
+          ]
+        },
+        {
+          "cl": "CL:0000786",
+          "name_pt": "plasma cell",
+          "biomarkers": [
+            "decorin",
+            "endoglin",
+            "5'-nucleotidase ecto",
+            "Thy-1 cell surface antigen",
+            "lysozyme",
+            "CD163 molecule",
+            "CD3 epsilon subunit of T-cell receptor complex",
+            "killer cell lectin like receptor C1",
+            "neural cell adhesion molecule 1",
+            "CD207 molecule",
+            "integrin subunit alpha X",
+            "tryptase alpha/beta 1",
+            "CD79a molecule",
+            "joining chain of multimeric IgA and IgM",
+            "Fc gamma receptor Ia",
+            "major histocompatibility complex, class II, DR alpha",
+            "vascular endothelial growth factor A",
+            "claudin 5",
+            "actin alpha 2, smooth muscle",
+            "desmin",
+            "epithelial cell adhesion molecule",
+            "CD44 molecule (Indian blood group)",
+            "integrin subunit alpha 6",
+            "forkhead box J1",
+            "paired box 8",
+            "oviductal glycoprotein 1"
+          ]
+        },
+        {
+          "cl": "CL:0000775",
+          "name_pt": "neutrophil",
+          "biomarkers": [
+            "decorin",
+            "endoglin",
+            "5'-nucleotidase ecto",
+            "Thy-1 cell surface antigen",
+            "lysozyme",
+            "CD163 molecule",
+            "CD3 epsilon subunit of T-cell receptor complex",
+            "killer cell lectin like receptor C1",
+            "neural cell adhesion molecule 1",
+            "CD207 molecule",
+            "integrin subunit alpha X",
+            "tryptase alpha/beta 1",
+            "CD79a molecule",
+            "joining chain of multimeric IgA and IgM",
+            "Fc gamma receptor Ia",
+            "major histocompatibility complex, class II, DR alpha",
+            "vascular endothelial growth factor A",
+            "claudin 5",
+            "actin alpha 2, smooth muscle",
+            "desmin",
+            "epithelial cell adhesion molecule",
+            "CD44 molecule (Indian blood group)",
+            "integrin subunit alpha 6",
+            "forkhead box J1",
+            "paired box 8",
+            "oviductal glycoprotein 1"
+          ]
+        },
+        {
+          "cl": "CL:0000115",
+          "name_pt": "endothelial cell",
+          "biomarkers": [
+            "decorin",
+            "endoglin",
+            "5'-nucleotidase ecto",
+            "Thy-1 cell surface antigen",
+            "lysozyme",
+            "CD163 molecule",
+            "CD3 epsilon subunit of T-cell receptor complex",
+            "killer cell lectin like receptor C1",
+            "neural cell adhesion molecule 1",
+            "CD207 molecule",
+            "integrin subunit alpha X",
+            "tryptase alpha/beta 1",
+            "CD79a molecule",
+            "joining chain of multimeric IgA and IgM",
+            "Fc gamma receptor Ia",
+            "major histocompatibility complex, class II, DR alpha",
+            "vascular endothelial growth factor A",
+            "claudin 5",
+            "actin alpha 2, smooth muscle",
+            "desmin",
+            "epithelial cell adhesion molecule",
+            "CD44 molecule (Indian blood group)",
+            "integrin subunit alpha 6",
+            "forkhead box J1",
+            "paired box 8",
+            "oviductal glycoprotein 1"
+          ]
+        },
+        {
+          "cl": "CL:4033014",
+          "name_pt": "peg cell",
+          "biomarkers": [
+            "decorin",
+            "endoglin",
+            "5'-nucleotidase ecto",
+            "Thy-1 cell surface antigen",
+            "lysozyme",
+            "CD163 molecule",
+            "CD3 epsilon subunit of T-cell receptor complex",
+            "killer cell lectin like receptor C1",
+            "neural cell adhesion molecule 1",
+            "CD207 molecule",
+            "integrin subunit alpha X",
+            "tryptase alpha/beta 1",
+            "CD79a molecule",
+            "joining chain of multimeric IgA and IgM",
+            "Fc gamma receptor Ia",
+            "major histocompatibility complex, class II, DR alpha",
+            "vascular endothelial growth factor A",
+            "claudin 5",
+            "actin alpha 2, smooth muscle",
+            "desmin",
+            "epithelial cell adhesion molecule",
+            "CD44 molecule (Indian blood group)",
+            "integrin subunit alpha 6",
+            "forkhead box J1",
+            "paired box 8",
+            "oviductal glycoprotein 1"
+          ]
+        },
+        {
+          "cl": "CL:4030007",
+          "name_pt": "fallopian tube ciliated cell",
+          "biomarkers": [
+            "decorin",
+            "endoglin",
+            "5'-nucleotidase ecto",
+            "Thy-1 cell surface antigen",
+            "lysozyme",
+            "CD163 molecule",
+            "CD3 epsilon subunit of T-cell receptor complex",
+            "killer cell lectin like receptor C1",
+            "neural cell adhesion molecule 1",
+            "CD207 molecule",
+            "integrin subunit alpha X",
+            "tryptase alpha/beta 1",
+            "CD79a molecule",
+            "joining chain of multimeric IgA and IgM",
+            "Fc gamma receptor Ia",
+            "major histocompatibility complex, class II, DR alpha",
+            "vascular endothelial growth factor A",
+            "claudin 5",
+            "actin alpha 2, smooth muscle",
+            "desmin",
+            "epithelial cell adhesion molecule",
+            "CD44 molecule (Indian blood group)",
+            "integrin subunit alpha 6",
+            "forkhead box J1",
+            "paired box 8",
+            "oviductal glycoprotein 1"
+          ]
+        },
+        {
+          "cl": "CL:4030006",
+          "name_pt": "fallopian tube secretory epithelial cell",
+          "biomarkers": [
+            "decorin",
+            "endoglin",
+            "5'-nucleotidase ecto",
+            "Thy-1 cell surface antigen",
+            "lysozyme",
+            "CD163 molecule",
+            "CD3 epsilon subunit of T-cell receptor complex",
+            "killer cell lectin like receptor C1",
+            "neural cell adhesion molecule 1",
+            "CD207 molecule",
+            "integrin subunit alpha X",
+            "tryptase alpha/beta 1",
+            "CD79a molecule",
+            "joining chain of multimeric IgA and IgM",
+            "Fc gamma receptor Ia",
+            "major histocompatibility complex, class II, DR alpha",
+            "vascular endothelial growth factor A",
+            "claudin 5",
+            "actin alpha 2, smooth muscle",
+            "desmin",
+            "epithelial cell adhesion molecule",
+            "CD44 molecule (Indian blood group)",
+            "integrin subunit alpha 6",
+            "forkhead box J1",
+            "paired box 8",
+            "oviductal glycoprotein 1"
+          ]
+        }
+      ]
+    }
+  },
+  "za:vh-f-fibria-of-uterine-tube-l": {
+    "ids": {},
+    "summary_pt": "Fímbrias da tuba uterina: uma estrutura do sistema reprodutor, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-f-isthmus-of-fallopian-tube-l": {
+    "ids": {},
+    "summary_pt": "Estrutura anatômica com dados de composição celular do órgão \"fallopian-tube\", mapeados pela tabela ASCT+B (Human Reference Atlas). Resumo ainda não redigido — aguardando revisão humana.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "hra-asctb",
+        "ref": "HRA ASCT+B",
+        "license": "CC-BY-4.0",
+        "rev": "v1.5"
+      },
+      {
+        "field": "histology.cells",
+        "type": "hra-asctb",
+        "ref": "HRA ASCT+B",
+        "license": "CC-BY-4.0",
+        "rev": "v1.5",
+        "url": "https://cdn.humanatlas.io/digital-objects/asct-b/fallopian-tube/v1.5/assets/asct-b-fallopian-tube.csv"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    },
+    "histology": {
+      "cells": [
+        {
+          "cl": "CL:0000057",
+          "name_pt": "fibroblast",
+          "biomarkers": [
+            "decorin",
+            "endoglin",
+            "5'-nucleotidase ecto",
+            "Thy-1 cell surface antigen",
+            "lysozyme",
+            "CD163 molecule",
+            "CD3 epsilon subunit of T-cell receptor complex",
+            "killer cell lectin like receptor C1",
+            "neural cell adhesion molecule 1",
+            "CD207 molecule",
+            "integrin subunit alpha X",
+            "tryptase alpha/beta 1",
+            "CD79a molecule",
+            "joining chain of multimeric IgA and IgM",
+            "Fc gamma receptor Ia",
+            "major histocompatibility complex, class II, DR alpha",
+            "vascular endothelial growth factor A",
+            "claudin 5",
+            "actin alpha 2, smooth muscle",
+            "desmin",
+            "epithelial cell adhesion molecule",
+            "CD44 molecule (Indian blood group)",
+            "integrin subunit alpha 6",
+            "forkhead box J1",
+            "paired box 8",
+            "oviductal glycoprotein 1"
+          ]
+        },
+        {
+          "cl": "CL:0008019",
+          "name_pt": "mesenchymal cell",
+          "biomarkers": [
+            "decorin",
+            "endoglin",
+            "5'-nucleotidase ecto",
+            "Thy-1 cell surface antigen",
+            "lysozyme",
+            "CD163 molecule",
+            "CD3 epsilon subunit of T-cell receptor complex",
+            "killer cell lectin like receptor C1",
+            "neural cell adhesion molecule 1",
+            "CD207 molecule",
+            "integrin subunit alpha X",
+            "tryptase alpha/beta 1",
+            "CD79a molecule",
+            "joining chain of multimeric IgA and IgM",
+            "Fc gamma receptor Ia",
+            "major histocompatibility complex, class II, DR alpha",
+            "vascular endothelial growth factor A",
+            "claudin 5",
+            "actin alpha 2, smooth muscle",
+            "desmin",
+            "epithelial cell adhesion molecule",
+            "CD44 molecule (Indian blood group)",
+            "integrin subunit alpha 6",
+            "forkhead box J1",
+            "paired box 8",
+            "oviductal glycoprotein 1"
+          ]
+        },
+        {
+          "cl": "CL:0000235",
+          "name_pt": "macrophage",
+          "biomarkers": [
+            "decorin",
+            "endoglin",
+            "5'-nucleotidase ecto",
+            "Thy-1 cell surface antigen",
+            "lysozyme",
+            "CD163 molecule",
+            "CD3 epsilon subunit of T-cell receptor complex",
+            "killer cell lectin like receptor C1",
+            "neural cell adhesion molecule 1",
+            "CD207 molecule",
+            "integrin subunit alpha X",
+            "tryptase alpha/beta 1",
+            "CD79a molecule",
+            "joining chain of multimeric IgA and IgM",
+            "Fc gamma receptor Ia",
+            "major histocompatibility complex, class II, DR alpha",
+            "vascular endothelial growth factor A",
+            "claudin 5",
+            "actin alpha 2, smooth muscle",
+            "desmin",
+            "epithelial cell adhesion molecule",
+            "CD44 molecule (Indian blood group)",
+            "integrin subunit alpha 6",
+            "forkhead box J1",
+            "paired box 8",
+            "oviductal glycoprotein 1"
+          ]
+        },
+        {
+          "cl": "CL:0000625",
+          "name_pt": "CD8-positive, alpha-beta T cell",
+          "biomarkers": [
+            "decorin",
+            "endoglin",
+            "5'-nucleotidase ecto",
+            "Thy-1 cell surface antigen",
+            "lysozyme",
+            "CD163 molecule",
+            "CD3 epsilon subunit of T-cell receptor complex",
+            "killer cell lectin like receptor C1",
+            "neural cell adhesion molecule 1",
+            "CD207 molecule",
+            "integrin subunit alpha X",
+            "tryptase alpha/beta 1",
+            "CD79a molecule",
+            "joining chain of multimeric IgA and IgM",
+            "Fc gamma receptor Ia",
+            "major histocompatibility complex, class II, DR alpha",
+            "vascular endothelial growth factor A",
+            "claudin 5",
+            "actin alpha 2, smooth muscle",
+            "desmin",
+            "epithelial cell adhesion molecule",
+            "CD44 molecule (Indian blood group)",
+            "integrin subunit alpha 6",
+            "forkhead box J1",
+            "paired box 8",
+            "oviductal glycoprotein 1"
+          ]
+        },
+        {
+          "cl": "CL:0000623",
+          "name_pt": "natural killer cell",
+          "biomarkers": [
+            "decorin",
+            "endoglin",
+            "5'-nucleotidase ecto",
+            "Thy-1 cell surface antigen",
+            "lysozyme",
+            "CD163 molecule",
+            "CD3 epsilon subunit of T-cell receptor complex",
+            "killer cell lectin like receptor C1",
+            "neural cell adhesion molecule 1",
+            "CD207 molecule",
+            "integrin subunit alpha X",
+            "tryptase alpha/beta 1",
+            "CD79a molecule",
+            "joining chain of multimeric IgA and IgM",
+            "Fc gamma receptor Ia",
+            "major histocompatibility complex, class II, DR alpha",
+            "vascular endothelial growth factor A",
+            "claudin 5",
+            "actin alpha 2, smooth muscle",
+            "desmin",
+            "epithelial cell adhesion molecule",
+            "CD44 molecule (Indian blood group)",
+            "integrin subunit alpha 6",
+            "forkhead box J1",
+            "paired box 8",
+            "oviductal glycoprotein 1"
+          ]
+        },
+        {
+          "cl": "CL:0000624",
+          "name_pt": "CD4-positive, alpha-beta T cell",
+          "biomarkers": [
+            "decorin",
+            "endoglin",
+            "5'-nucleotidase ecto",
+            "Thy-1 cell surface antigen",
+            "lysozyme",
+            "CD163 molecule",
+            "CD3 epsilon subunit of T-cell receptor complex",
+            "killer cell lectin like receptor C1",
+            "neural cell adhesion molecule 1",
+            "CD207 molecule",
+            "integrin subunit alpha X",
+            "tryptase alpha/beta 1",
+            "CD79a molecule",
+            "joining chain of multimeric IgA and IgM",
+            "Fc gamma receptor Ia",
+            "major histocompatibility complex, class II, DR alpha",
+            "vascular endothelial growth factor A",
+            "claudin 5",
+            "actin alpha 2, smooth muscle",
+            "desmin",
+            "epithelial cell adhesion molecule",
+            "CD44 molecule (Indian blood group)",
+            "integrin subunit alpha 6",
+            "forkhead box J1",
+            "paired box 8",
+            "oviductal glycoprotein 1"
+          ]
+        },
+        {
+          "cl": "CL:0000453",
+          "name_pt": "Langerhans cell",
+          "biomarkers": [
+            "decorin",
+            "endoglin",
+            "5'-nucleotidase ecto",
+            "Thy-1 cell surface antigen",
+            "lysozyme",
+            "CD163 molecule",
+            "CD3 epsilon subunit of T-cell receptor complex",
+            "killer cell lectin like receptor C1",
+            "neural cell adhesion molecule 1",
+            "CD207 molecule",
+            "integrin subunit alpha X",
+            "tryptase alpha/beta 1",
+            "CD79a molecule",
+            "joining chain of multimeric IgA and IgM",
+            "Fc gamma receptor Ia",
+            "major histocompatibility complex, class II, DR alpha",
+            "vascular endothelial growth factor A",
+            "claudin 5",
+            "actin alpha 2, smooth muscle",
+            "desmin",
+            "epithelial cell adhesion molecule",
+            "CD44 molecule (Indian blood group)",
+            "integrin subunit alpha 6",
+            "forkhead box J1",
+            "paired box 8",
+            "oviductal glycoprotein 1"
+          ]
+        },
+        {
+          "cl": "CL:0000576",
+          "name_pt": "monocyte",
+          "biomarkers": [
+            "decorin",
+            "endoglin",
+            "5'-nucleotidase ecto",
+            "Thy-1 cell surface antigen",
+            "lysozyme",
+            "CD163 molecule",
+            "CD3 epsilon subunit of T-cell receptor complex",
+            "killer cell lectin like receptor C1",
+            "neural cell adhesion molecule 1",
+            "CD207 molecule",
+            "integrin subunit alpha X",
+            "tryptase alpha/beta 1",
+            "CD79a molecule",
+            "joining chain of multimeric IgA and IgM",
+            "Fc gamma receptor Ia",
+            "major histocompatibility complex, class II, DR alpha",
+            "vascular endothelial growth factor A",
+            "claudin 5",
+            "actin alpha 2, smooth muscle",
+            "desmin",
+            "epithelial cell adhesion molecule",
+            "CD44 molecule (Indian blood group)",
+            "integrin subunit alpha 6",
+            "forkhead box J1",
+            "paired box 8",
+            "oviductal glycoprotein 1"
+          ]
+        },
+        {
+          "cl": "CL:0000451",
+          "name_pt": "dendritic cell",
+          "biomarkers": [
+            "decorin",
+            "endoglin",
+            "5'-nucleotidase ecto",
+            "Thy-1 cell surface antigen",
+            "lysozyme",
+            "CD163 molecule",
+            "CD3 epsilon subunit of T-cell receptor complex",
+            "killer cell lectin like receptor C1",
+            "neural cell adhesion molecule 1",
+            "CD207 molecule",
+            "integrin subunit alpha X",
+            "tryptase alpha/beta 1",
+            "CD79a molecule",
+            "joining chain of multimeric IgA and IgM",
+            "Fc gamma receptor Ia",
+            "major histocompatibility complex, class II, DR alpha",
+            "vascular endothelial growth factor A",
+            "claudin 5",
+            "actin alpha 2, smooth muscle",
+            "desmin",
+            "epithelial cell adhesion molecule",
+            "CD44 molecule (Indian blood group)",
+            "integrin subunit alpha 6",
+            "forkhead box J1",
+            "paired box 8",
+            "oviductal glycoprotein 1"
+          ]
+        },
+        {
+          "cl": "CL:0000097",
+          "name_pt": "mast cell",
+          "biomarkers": [
+            "decorin",
+            "endoglin",
+            "5'-nucleotidase ecto",
+            "Thy-1 cell surface antigen",
+            "lysozyme",
+            "CD163 molecule",
+            "CD3 epsilon subunit of T-cell receptor complex",
+            "killer cell lectin like receptor C1",
+            "neural cell adhesion molecule 1",
+            "CD207 molecule",
+            "integrin subunit alpha X",
+            "tryptase alpha/beta 1",
+            "CD79a molecule",
+            "joining chain of multimeric IgA and IgM",
+            "Fc gamma receptor Ia",
+            "major histocompatibility complex, class II, DR alpha",
+            "vascular endothelial growth factor A",
+            "claudin 5",
+            "actin alpha 2, smooth muscle",
+            "desmin",
+            "epithelial cell adhesion molecule",
+            "CD44 molecule (Indian blood group)",
+            "integrin subunit alpha 6",
+            "forkhead box J1",
+            "paired box 8",
+            "oviductal glycoprotein 1"
+          ]
+        },
+        {
+          "cl": "CL:0000236",
+          "name_pt": "B cell",
+          "biomarkers": [
+            "decorin",
+            "endoglin",
+            "5'-nucleotidase ecto",
+            "Thy-1 cell surface antigen",
+            "lysozyme",
+            "CD163 molecule",
+            "CD3 epsilon subunit of T-cell receptor complex",
+            "killer cell lectin like receptor C1",
+            "neural cell adhesion molecule 1",
+            "CD207 molecule",
+            "integrin subunit alpha X",
+            "tryptase alpha/beta 1",
+            "CD79a molecule",
+            "joining chain of multimeric IgA and IgM",
+            "Fc gamma receptor Ia",
+            "major histocompatibility complex, class II, DR alpha",
+            "vascular endothelial growth factor A",
+            "claudin 5",
+            "actin alpha 2, smooth muscle",
+            "desmin",
+            "epithelial cell adhesion molecule",
+            "CD44 molecule (Indian blood group)",
+            "integrin subunit alpha 6",
+            "forkhead box J1",
+            "paired box 8",
+            "oviductal glycoprotein 1"
+          ]
+        },
+        {
+          "cl": "CL:0000786",
+          "name_pt": "plasma cell",
+          "biomarkers": [
+            "decorin",
+            "endoglin",
+            "5'-nucleotidase ecto",
+            "Thy-1 cell surface antigen",
+            "lysozyme",
+            "CD163 molecule",
+            "CD3 epsilon subunit of T-cell receptor complex",
+            "killer cell lectin like receptor C1",
+            "neural cell adhesion molecule 1",
+            "CD207 molecule",
+            "integrin subunit alpha X",
+            "tryptase alpha/beta 1",
+            "CD79a molecule",
+            "joining chain of multimeric IgA and IgM",
+            "Fc gamma receptor Ia",
+            "major histocompatibility complex, class II, DR alpha",
+            "vascular endothelial growth factor A",
+            "claudin 5",
+            "actin alpha 2, smooth muscle",
+            "desmin",
+            "epithelial cell adhesion molecule",
+            "CD44 molecule (Indian blood group)",
+            "integrin subunit alpha 6",
+            "forkhead box J1",
+            "paired box 8",
+            "oviductal glycoprotein 1"
+          ]
+        },
+        {
+          "cl": "CL:0000775",
+          "name_pt": "neutrophil",
+          "biomarkers": [
+            "decorin",
+            "endoglin",
+            "5'-nucleotidase ecto",
+            "Thy-1 cell surface antigen",
+            "lysozyme",
+            "CD163 molecule",
+            "CD3 epsilon subunit of T-cell receptor complex",
+            "killer cell lectin like receptor C1",
+            "neural cell adhesion molecule 1",
+            "CD207 molecule",
+            "integrin subunit alpha X",
+            "tryptase alpha/beta 1",
+            "CD79a molecule",
+            "joining chain of multimeric IgA and IgM",
+            "Fc gamma receptor Ia",
+            "major histocompatibility complex, class II, DR alpha",
+            "vascular endothelial growth factor A",
+            "claudin 5",
+            "actin alpha 2, smooth muscle",
+            "desmin",
+            "epithelial cell adhesion molecule",
+            "CD44 molecule (Indian blood group)",
+            "integrin subunit alpha 6",
+            "forkhead box J1",
+            "paired box 8",
+            "oviductal glycoprotein 1"
+          ]
+        },
+        {
+          "cl": "CL:0000115",
+          "name_pt": "endothelial cell",
+          "biomarkers": [
+            "decorin",
+            "endoglin",
+            "5'-nucleotidase ecto",
+            "Thy-1 cell surface antigen",
+            "lysozyme",
+            "CD163 molecule",
+            "CD3 epsilon subunit of T-cell receptor complex",
+            "killer cell lectin like receptor C1",
+            "neural cell adhesion molecule 1",
+            "CD207 molecule",
+            "integrin subunit alpha X",
+            "tryptase alpha/beta 1",
+            "CD79a molecule",
+            "joining chain of multimeric IgA and IgM",
+            "Fc gamma receptor Ia",
+            "major histocompatibility complex, class II, DR alpha",
+            "vascular endothelial growth factor A",
+            "claudin 5",
+            "actin alpha 2, smooth muscle",
+            "desmin",
+            "epithelial cell adhesion molecule",
+            "CD44 molecule (Indian blood group)",
+            "integrin subunit alpha 6",
+            "forkhead box J1",
+            "paired box 8",
+            "oviductal glycoprotein 1"
+          ]
+        },
+        {
+          "cl": "CL:4033014",
+          "name_pt": "peg cell",
+          "biomarkers": [
+            "decorin",
+            "endoglin",
+            "5'-nucleotidase ecto",
+            "Thy-1 cell surface antigen",
+            "lysozyme",
+            "CD163 molecule",
+            "CD3 epsilon subunit of T-cell receptor complex",
+            "killer cell lectin like receptor C1",
+            "neural cell adhesion molecule 1",
+            "CD207 molecule",
+            "integrin subunit alpha X",
+            "tryptase alpha/beta 1",
+            "CD79a molecule",
+            "joining chain of multimeric IgA and IgM",
+            "Fc gamma receptor Ia",
+            "major histocompatibility complex, class II, DR alpha",
+            "vascular endothelial growth factor A",
+            "claudin 5",
+            "actin alpha 2, smooth muscle",
+            "desmin",
+            "epithelial cell adhesion molecule",
+            "CD44 molecule (Indian blood group)",
+            "integrin subunit alpha 6",
+            "forkhead box J1",
+            "paired box 8",
+            "oviductal glycoprotein 1"
+          ]
+        },
+        {
+          "cl": "CL:4030007",
+          "name_pt": "fallopian tube ciliated cell",
+          "biomarkers": [
+            "decorin",
+            "endoglin",
+            "5'-nucleotidase ecto",
+            "Thy-1 cell surface antigen",
+            "lysozyme",
+            "CD163 molecule",
+            "CD3 epsilon subunit of T-cell receptor complex",
+            "killer cell lectin like receptor C1",
+            "neural cell adhesion molecule 1",
+            "CD207 molecule",
+            "integrin subunit alpha X",
+            "tryptase alpha/beta 1",
+            "CD79a molecule",
+            "joining chain of multimeric IgA and IgM",
+            "Fc gamma receptor Ia",
+            "major histocompatibility complex, class II, DR alpha",
+            "vascular endothelial growth factor A",
+            "claudin 5",
+            "actin alpha 2, smooth muscle",
+            "desmin",
+            "epithelial cell adhesion molecule",
+            "CD44 molecule (Indian blood group)",
+            "integrin subunit alpha 6",
+            "forkhead box J1",
+            "paired box 8",
+            "oviductal glycoprotein 1"
+          ]
+        },
+        {
+          "cl": "CL:4030006",
+          "name_pt": "fallopian tube secretory epithelial cell",
+          "biomarkers": [
+            "decorin",
+            "endoglin",
+            "5'-nucleotidase ecto",
+            "Thy-1 cell surface antigen",
+            "lysozyme",
+            "CD163 molecule",
+            "CD3 epsilon subunit of T-cell receptor complex",
+            "killer cell lectin like receptor C1",
+            "neural cell adhesion molecule 1",
+            "CD207 molecule",
+            "integrin subunit alpha X",
+            "tryptase alpha/beta 1",
+            "CD79a molecule",
+            "joining chain of multimeric IgA and IgM",
+            "Fc gamma receptor Ia",
+            "major histocompatibility complex, class II, DR alpha",
+            "vascular endothelial growth factor A",
+            "claudin 5",
+            "actin alpha 2, smooth muscle",
+            "desmin",
+            "epithelial cell adhesion molecule",
+            "CD44 molecule (Indian blood group)",
+            "integrin subunit alpha 6",
+            "forkhead box J1",
+            "paired box 8",
+            "oviductal glycoprotein 1"
+          ]
+        }
+      ]
+    }
+  },
+  "za:vh-f-ampulla-of-uterine-tube-l": {
+    "ids": {
+      "wikidata": "Q1635075",
+      "fma": "18305",
+      "uberon": "UBERON:0012648",
+      "ta2": "A09.1.02.006"
+    },
+    "summary_pt": "Estrutura anatômica com dados de composição celular do órgão \"fallopian-tube\", mapeados pela tabela ASCT+B (Human Reference Atlas). Resumo ainda não redigido — aguardando revisão humana.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "hra-asctb",
+        "ref": "HRA ASCT+B",
+        "license": "CC-BY-4.0",
+        "rev": "v1.5"
+      },
+      {
+        "field": "histology.cells",
+        "type": "hra-asctb",
+        "ref": "HRA ASCT+B",
+        "license": "CC-BY-4.0",
+        "rev": "v1.5",
+        "url": "https://cdn.humanatlas.io/digital-objects/asct-b/fallopian-tube/v1.5/assets/asct-b-fallopian-tube.csv"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    },
+    "histology": {
+      "cells": [
+        {
+          "cl": "CL:0000057",
+          "name_pt": "fibroblast",
+          "biomarkers": [
+            "decorin",
+            "endoglin",
+            "5'-nucleotidase ecto",
+            "Thy-1 cell surface antigen",
+            "lysozyme",
+            "CD163 molecule",
+            "CD3 epsilon subunit of T-cell receptor complex",
+            "killer cell lectin like receptor C1",
+            "neural cell adhesion molecule 1",
+            "CD207 molecule",
+            "integrin subunit alpha X",
+            "tryptase alpha/beta 1",
+            "CD79a molecule",
+            "joining chain of multimeric IgA and IgM",
+            "Fc gamma receptor Ia",
+            "major histocompatibility complex, class II, DR alpha",
+            "vascular endothelial growth factor A",
+            "claudin 5",
+            "actin alpha 2, smooth muscle",
+            "desmin",
+            "epithelial cell adhesion molecule",
+            "CD44 molecule (Indian blood group)",
+            "integrin subunit alpha 6",
+            "forkhead box J1",
+            "paired box 8",
+            "oviductal glycoprotein 1"
+          ]
+        },
+        {
+          "cl": "CL:0008019",
+          "name_pt": "mesenchymal cell",
+          "biomarkers": [
+            "decorin",
+            "endoglin",
+            "5'-nucleotidase ecto",
+            "Thy-1 cell surface antigen",
+            "lysozyme",
+            "CD163 molecule",
+            "CD3 epsilon subunit of T-cell receptor complex",
+            "killer cell lectin like receptor C1",
+            "neural cell adhesion molecule 1",
+            "CD207 molecule",
+            "integrin subunit alpha X",
+            "tryptase alpha/beta 1",
+            "CD79a molecule",
+            "joining chain of multimeric IgA and IgM",
+            "Fc gamma receptor Ia",
+            "major histocompatibility complex, class II, DR alpha",
+            "vascular endothelial growth factor A",
+            "claudin 5",
+            "actin alpha 2, smooth muscle",
+            "desmin",
+            "epithelial cell adhesion molecule",
+            "CD44 molecule (Indian blood group)",
+            "integrin subunit alpha 6",
+            "forkhead box J1",
+            "paired box 8",
+            "oviductal glycoprotein 1"
+          ]
+        },
+        {
+          "cl": "CL:0000235",
+          "name_pt": "macrophage",
+          "biomarkers": [
+            "decorin",
+            "endoglin",
+            "5'-nucleotidase ecto",
+            "Thy-1 cell surface antigen",
+            "lysozyme",
+            "CD163 molecule",
+            "CD3 epsilon subunit of T-cell receptor complex",
+            "killer cell lectin like receptor C1",
+            "neural cell adhesion molecule 1",
+            "CD207 molecule",
+            "integrin subunit alpha X",
+            "tryptase alpha/beta 1",
+            "CD79a molecule",
+            "joining chain of multimeric IgA and IgM",
+            "Fc gamma receptor Ia",
+            "major histocompatibility complex, class II, DR alpha",
+            "vascular endothelial growth factor A",
+            "claudin 5",
+            "actin alpha 2, smooth muscle",
+            "desmin",
+            "epithelial cell adhesion molecule",
+            "CD44 molecule (Indian blood group)",
+            "integrin subunit alpha 6",
+            "forkhead box J1",
+            "paired box 8",
+            "oviductal glycoprotein 1"
+          ]
+        },
+        {
+          "cl": "CL:0000625",
+          "name_pt": "CD8-positive, alpha-beta T cell",
+          "biomarkers": [
+            "decorin",
+            "endoglin",
+            "5'-nucleotidase ecto",
+            "Thy-1 cell surface antigen",
+            "lysozyme",
+            "CD163 molecule",
+            "CD3 epsilon subunit of T-cell receptor complex",
+            "killer cell lectin like receptor C1",
+            "neural cell adhesion molecule 1",
+            "CD207 molecule",
+            "integrin subunit alpha X",
+            "tryptase alpha/beta 1",
+            "CD79a molecule",
+            "joining chain of multimeric IgA and IgM",
+            "Fc gamma receptor Ia",
+            "major histocompatibility complex, class II, DR alpha",
+            "vascular endothelial growth factor A",
+            "claudin 5",
+            "actin alpha 2, smooth muscle",
+            "desmin",
+            "epithelial cell adhesion molecule",
+            "CD44 molecule (Indian blood group)",
+            "integrin subunit alpha 6",
+            "forkhead box J1",
+            "paired box 8",
+            "oviductal glycoprotein 1"
+          ]
+        },
+        {
+          "cl": "CL:0000623",
+          "name_pt": "natural killer cell",
+          "biomarkers": [
+            "decorin",
+            "endoglin",
+            "5'-nucleotidase ecto",
+            "Thy-1 cell surface antigen",
+            "lysozyme",
+            "CD163 molecule",
+            "CD3 epsilon subunit of T-cell receptor complex",
+            "killer cell lectin like receptor C1",
+            "neural cell adhesion molecule 1",
+            "CD207 molecule",
+            "integrin subunit alpha X",
+            "tryptase alpha/beta 1",
+            "CD79a molecule",
+            "joining chain of multimeric IgA and IgM",
+            "Fc gamma receptor Ia",
+            "major histocompatibility complex, class II, DR alpha",
+            "vascular endothelial growth factor A",
+            "claudin 5",
+            "actin alpha 2, smooth muscle",
+            "desmin",
+            "epithelial cell adhesion molecule",
+            "CD44 molecule (Indian blood group)",
+            "integrin subunit alpha 6",
+            "forkhead box J1",
+            "paired box 8",
+            "oviductal glycoprotein 1"
+          ]
+        },
+        {
+          "cl": "CL:0000624",
+          "name_pt": "CD4-positive, alpha-beta T cell",
+          "biomarkers": [
+            "decorin",
+            "endoglin",
+            "5'-nucleotidase ecto",
+            "Thy-1 cell surface antigen",
+            "lysozyme",
+            "CD163 molecule",
+            "CD3 epsilon subunit of T-cell receptor complex",
+            "killer cell lectin like receptor C1",
+            "neural cell adhesion molecule 1",
+            "CD207 molecule",
+            "integrin subunit alpha X",
+            "tryptase alpha/beta 1",
+            "CD79a molecule",
+            "joining chain of multimeric IgA and IgM",
+            "Fc gamma receptor Ia",
+            "major histocompatibility complex, class II, DR alpha",
+            "vascular endothelial growth factor A",
+            "claudin 5",
+            "actin alpha 2, smooth muscle",
+            "desmin",
+            "epithelial cell adhesion molecule",
+            "CD44 molecule (Indian blood group)",
+            "integrin subunit alpha 6",
+            "forkhead box J1",
+            "paired box 8",
+            "oviductal glycoprotein 1"
+          ]
+        },
+        {
+          "cl": "CL:0000453",
+          "name_pt": "Langerhans cell",
+          "biomarkers": [
+            "decorin",
+            "endoglin",
+            "5'-nucleotidase ecto",
+            "Thy-1 cell surface antigen",
+            "lysozyme",
+            "CD163 molecule",
+            "CD3 epsilon subunit of T-cell receptor complex",
+            "killer cell lectin like receptor C1",
+            "neural cell adhesion molecule 1",
+            "CD207 molecule",
+            "integrin subunit alpha X",
+            "tryptase alpha/beta 1",
+            "CD79a molecule",
+            "joining chain of multimeric IgA and IgM",
+            "Fc gamma receptor Ia",
+            "major histocompatibility complex, class II, DR alpha",
+            "vascular endothelial growth factor A",
+            "claudin 5",
+            "actin alpha 2, smooth muscle",
+            "desmin",
+            "epithelial cell adhesion molecule",
+            "CD44 molecule (Indian blood group)",
+            "integrin subunit alpha 6",
+            "forkhead box J1",
+            "paired box 8",
+            "oviductal glycoprotein 1"
+          ]
+        },
+        {
+          "cl": "CL:0000576",
+          "name_pt": "monocyte",
+          "biomarkers": [
+            "decorin",
+            "endoglin",
+            "5'-nucleotidase ecto",
+            "Thy-1 cell surface antigen",
+            "lysozyme",
+            "CD163 molecule",
+            "CD3 epsilon subunit of T-cell receptor complex",
+            "killer cell lectin like receptor C1",
+            "neural cell adhesion molecule 1",
+            "CD207 molecule",
+            "integrin subunit alpha X",
+            "tryptase alpha/beta 1",
+            "CD79a molecule",
+            "joining chain of multimeric IgA and IgM",
+            "Fc gamma receptor Ia",
+            "major histocompatibility complex, class II, DR alpha",
+            "vascular endothelial growth factor A",
+            "claudin 5",
+            "actin alpha 2, smooth muscle",
+            "desmin",
+            "epithelial cell adhesion molecule",
+            "CD44 molecule (Indian blood group)",
+            "integrin subunit alpha 6",
+            "forkhead box J1",
+            "paired box 8",
+            "oviductal glycoprotein 1"
+          ]
+        },
+        {
+          "cl": "CL:0000451",
+          "name_pt": "dendritic cell",
+          "biomarkers": [
+            "decorin",
+            "endoglin",
+            "5'-nucleotidase ecto",
+            "Thy-1 cell surface antigen",
+            "lysozyme",
+            "CD163 molecule",
+            "CD3 epsilon subunit of T-cell receptor complex",
+            "killer cell lectin like receptor C1",
+            "neural cell adhesion molecule 1",
+            "CD207 molecule",
+            "integrin subunit alpha X",
+            "tryptase alpha/beta 1",
+            "CD79a molecule",
+            "joining chain of multimeric IgA and IgM",
+            "Fc gamma receptor Ia",
+            "major histocompatibility complex, class II, DR alpha",
+            "vascular endothelial growth factor A",
+            "claudin 5",
+            "actin alpha 2, smooth muscle",
+            "desmin",
+            "epithelial cell adhesion molecule",
+            "CD44 molecule (Indian blood group)",
+            "integrin subunit alpha 6",
+            "forkhead box J1",
+            "paired box 8",
+            "oviductal glycoprotein 1"
+          ]
+        },
+        {
+          "cl": "CL:0000097",
+          "name_pt": "mast cell",
+          "biomarkers": [
+            "decorin",
+            "endoglin",
+            "5'-nucleotidase ecto",
+            "Thy-1 cell surface antigen",
+            "lysozyme",
+            "CD163 molecule",
+            "CD3 epsilon subunit of T-cell receptor complex",
+            "killer cell lectin like receptor C1",
+            "neural cell adhesion molecule 1",
+            "CD207 molecule",
+            "integrin subunit alpha X",
+            "tryptase alpha/beta 1",
+            "CD79a molecule",
+            "joining chain of multimeric IgA and IgM",
+            "Fc gamma receptor Ia",
+            "major histocompatibility complex, class II, DR alpha",
+            "vascular endothelial growth factor A",
+            "claudin 5",
+            "actin alpha 2, smooth muscle",
+            "desmin",
+            "epithelial cell adhesion molecule",
+            "CD44 molecule (Indian blood group)",
+            "integrin subunit alpha 6",
+            "forkhead box J1",
+            "paired box 8",
+            "oviductal glycoprotein 1"
+          ]
+        },
+        {
+          "cl": "CL:0000236",
+          "name_pt": "B cell",
+          "biomarkers": [
+            "decorin",
+            "endoglin",
+            "5'-nucleotidase ecto",
+            "Thy-1 cell surface antigen",
+            "lysozyme",
+            "CD163 molecule",
+            "CD3 epsilon subunit of T-cell receptor complex",
+            "killer cell lectin like receptor C1",
+            "neural cell adhesion molecule 1",
+            "CD207 molecule",
+            "integrin subunit alpha X",
+            "tryptase alpha/beta 1",
+            "CD79a molecule",
+            "joining chain of multimeric IgA and IgM",
+            "Fc gamma receptor Ia",
+            "major histocompatibility complex, class II, DR alpha",
+            "vascular endothelial growth factor A",
+            "claudin 5",
+            "actin alpha 2, smooth muscle",
+            "desmin",
+            "epithelial cell adhesion molecule",
+            "CD44 molecule (Indian blood group)",
+            "integrin subunit alpha 6",
+            "forkhead box J1",
+            "paired box 8",
+            "oviductal glycoprotein 1"
+          ]
+        },
+        {
+          "cl": "CL:0000786",
+          "name_pt": "plasma cell",
+          "biomarkers": [
+            "decorin",
+            "endoglin",
+            "5'-nucleotidase ecto",
+            "Thy-1 cell surface antigen",
+            "lysozyme",
+            "CD163 molecule",
+            "CD3 epsilon subunit of T-cell receptor complex",
+            "killer cell lectin like receptor C1",
+            "neural cell adhesion molecule 1",
+            "CD207 molecule",
+            "integrin subunit alpha X",
+            "tryptase alpha/beta 1",
+            "CD79a molecule",
+            "joining chain of multimeric IgA and IgM",
+            "Fc gamma receptor Ia",
+            "major histocompatibility complex, class II, DR alpha",
+            "vascular endothelial growth factor A",
+            "claudin 5",
+            "actin alpha 2, smooth muscle",
+            "desmin",
+            "epithelial cell adhesion molecule",
+            "CD44 molecule (Indian blood group)",
+            "integrin subunit alpha 6",
+            "forkhead box J1",
+            "paired box 8",
+            "oviductal glycoprotein 1"
+          ]
+        },
+        {
+          "cl": "CL:0000775",
+          "name_pt": "neutrophil",
+          "biomarkers": [
+            "decorin",
+            "endoglin",
+            "5'-nucleotidase ecto",
+            "Thy-1 cell surface antigen",
+            "lysozyme",
+            "CD163 molecule",
+            "CD3 epsilon subunit of T-cell receptor complex",
+            "killer cell lectin like receptor C1",
+            "neural cell adhesion molecule 1",
+            "CD207 molecule",
+            "integrin subunit alpha X",
+            "tryptase alpha/beta 1",
+            "CD79a molecule",
+            "joining chain of multimeric IgA and IgM",
+            "Fc gamma receptor Ia",
+            "major histocompatibility complex, class II, DR alpha",
+            "vascular endothelial growth factor A",
+            "claudin 5",
+            "actin alpha 2, smooth muscle",
+            "desmin",
+            "epithelial cell adhesion molecule",
+            "CD44 molecule (Indian blood group)",
+            "integrin subunit alpha 6",
+            "forkhead box J1",
+            "paired box 8",
+            "oviductal glycoprotein 1"
+          ]
+        },
+        {
+          "cl": "CL:0000115",
+          "name_pt": "endothelial cell",
+          "biomarkers": [
+            "decorin",
+            "endoglin",
+            "5'-nucleotidase ecto",
+            "Thy-1 cell surface antigen",
+            "lysozyme",
+            "CD163 molecule",
+            "CD3 epsilon subunit of T-cell receptor complex",
+            "killer cell lectin like receptor C1",
+            "neural cell adhesion molecule 1",
+            "CD207 molecule",
+            "integrin subunit alpha X",
+            "tryptase alpha/beta 1",
+            "CD79a molecule",
+            "joining chain of multimeric IgA and IgM",
+            "Fc gamma receptor Ia",
+            "major histocompatibility complex, class II, DR alpha",
+            "vascular endothelial growth factor A",
+            "claudin 5",
+            "actin alpha 2, smooth muscle",
+            "desmin",
+            "epithelial cell adhesion molecule",
+            "CD44 molecule (Indian blood group)",
+            "integrin subunit alpha 6",
+            "forkhead box J1",
+            "paired box 8",
+            "oviductal glycoprotein 1"
+          ]
+        },
+        {
+          "cl": "CL:4033014",
+          "name_pt": "peg cell",
+          "biomarkers": [
+            "decorin",
+            "endoglin",
+            "5'-nucleotidase ecto",
+            "Thy-1 cell surface antigen",
+            "lysozyme",
+            "CD163 molecule",
+            "CD3 epsilon subunit of T-cell receptor complex",
+            "killer cell lectin like receptor C1",
+            "neural cell adhesion molecule 1",
+            "CD207 molecule",
+            "integrin subunit alpha X",
+            "tryptase alpha/beta 1",
+            "CD79a molecule",
+            "joining chain of multimeric IgA and IgM",
+            "Fc gamma receptor Ia",
+            "major histocompatibility complex, class II, DR alpha",
+            "vascular endothelial growth factor A",
+            "claudin 5",
+            "actin alpha 2, smooth muscle",
+            "desmin",
+            "epithelial cell adhesion molecule",
+            "CD44 molecule (Indian blood group)",
+            "integrin subunit alpha 6",
+            "forkhead box J1",
+            "paired box 8",
+            "oviductal glycoprotein 1"
+          ]
+        },
+        {
+          "cl": "CL:4030007",
+          "name_pt": "fallopian tube ciliated cell",
+          "biomarkers": [
+            "decorin",
+            "endoglin",
+            "5'-nucleotidase ecto",
+            "Thy-1 cell surface antigen",
+            "lysozyme",
+            "CD163 molecule",
+            "CD3 epsilon subunit of T-cell receptor complex",
+            "killer cell lectin like receptor C1",
+            "neural cell adhesion molecule 1",
+            "CD207 molecule",
+            "integrin subunit alpha X",
+            "tryptase alpha/beta 1",
+            "CD79a molecule",
+            "joining chain of multimeric IgA and IgM",
+            "Fc gamma receptor Ia",
+            "major histocompatibility complex, class II, DR alpha",
+            "vascular endothelial growth factor A",
+            "claudin 5",
+            "actin alpha 2, smooth muscle",
+            "desmin",
+            "epithelial cell adhesion molecule",
+            "CD44 molecule (Indian blood group)",
+            "integrin subunit alpha 6",
+            "forkhead box J1",
+            "paired box 8",
+            "oviductal glycoprotein 1"
+          ]
+        },
+        {
+          "cl": "CL:4030006",
+          "name_pt": "fallopian tube secretory epithelial cell",
+          "biomarkers": [
+            "decorin",
+            "endoglin",
+            "5'-nucleotidase ecto",
+            "Thy-1 cell surface antigen",
+            "lysozyme",
+            "CD163 molecule",
+            "CD3 epsilon subunit of T-cell receptor complex",
+            "killer cell lectin like receptor C1",
+            "neural cell adhesion molecule 1",
+            "CD207 molecule",
+            "integrin subunit alpha X",
+            "tryptase alpha/beta 1",
+            "CD79a molecule",
+            "joining chain of multimeric IgA and IgM",
+            "Fc gamma receptor Ia",
+            "major histocompatibility complex, class II, DR alpha",
+            "vascular endothelial growth factor A",
+            "claudin 5",
+            "actin alpha 2, smooth muscle",
+            "desmin",
+            "epithelial cell adhesion molecule",
+            "CD44 molecule (Indian blood group)",
+            "integrin subunit alpha 6",
+            "forkhead box J1",
+            "paired box 8",
+            "oviductal glycoprotein 1"
+          ]
+        }
+      ]
+    }
+  },
+  "za:vh-f-ampulla-of-uterine-tube-r": {
+    "ids": {
+      "wikidata": "Q1635075",
+      "fma": "18305",
+      "uberon": "UBERON:0012648",
+      "ta2": "A09.1.02.006"
+    },
+    "summary_pt": "Ampola da tuba uterina: uma estrutura do sistema reprodutor, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-f-isthmus-of-fallopian-tube-r": {
+    "ids": {},
+    "summary_pt": "Istmo da tuba uterina: uma estrutura do sistema reprodutor, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-f-fibria-of-uterine-tube-r": {
+    "ids": {},
+    "summary_pt": "Fímbrias da tuba uterina: uma estrutura do sistema reprodutor, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-f-uterine-tube-infundibulum-r": {
+    "ids": {},
+    "summary_pt": "Infundíbulo da tuba uterina: uma estrutura do sistema reprodutor, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-f-basal-plate": {
+    "ids": {
+      "wikidata": "Q4866183",
+      "uberon": "UBERON:0004064"
+    },
+    "summary_pt": "Placa basal: uma estrutura do sistema reprodutor. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-f-chorionic-plate": {
+    "ids": {},
+    "summary_pt": "Estrutura anatômica com dados de composição celular do órgão \"placenta\", mapeados pela tabela ASCT+B (Human Reference Atlas). Resumo ainda não redigido — aguardando revisão humana.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "hra-asctb",
+        "ref": "HRA ASCT+B",
+        "license": "CC-BY-4.0",
+        "rev": "v1.3"
+      },
+      {
+        "field": "histology.cells",
+        "type": "hra-asctb",
+        "ref": "HRA ASCT+B",
+        "license": "CC-BY-4.0",
+        "rev": "v1.3",
+        "url": "https://cdn.humanatlas.io/digital-objects/asct-b/placenta/v1.3/assets/asct-b-vh-placenta.csv"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    },
+    "histology": {
+      "cells": [
+        {
+          "cl": "CL:0002558",
+          "name_pt": "fibroblast of villous mesenchyme",
+          "biomarkers": [
+            "CD44 molecule (Indian blood group)",
+            "Thy-1 cell surface antigen",
+            "endoglin",
+            "5'-nucleotidase ecto",
+            "epidermal growth factor receptor",
+            "tumor protein p63",
+            "keratin 7",
+            "chorionic gonadotropin subunit beta 3",
+            "chorionic somatomammotropin hormone 1",
+            "pregnancy specific beta-1-glycoprotein 4",
+            "major histocompatibility complex, class I, G",
+            "melanoma cell adhesion molecule",
+            "placenta associated 8",
+            "von Willebrand factor",
+            "platelet and endothelial cell adhesion molecule 1",
+            "desmin",
+            "actin alpha 2, smooth muscle",
+            "platelet derived growth factor receptor beta",
+            "chondroitin sulfate proteoglycan 4"
+          ]
+        },
+        {
+          "cl": "CL:0000523",
+          "name_pt": "mononuclear cytotrophoblast cell",
+          "biomarkers": [
+            "CD44 molecule (Indian blood group)",
+            "Thy-1 cell surface antigen",
+            "endoglin",
+            "5'-nucleotidase ecto",
+            "epidermal growth factor receptor",
+            "tumor protein p63",
+            "keratin 7",
+            "chorionic gonadotropin subunit beta 3",
+            "chorionic somatomammotropin hormone 1",
+            "pregnancy specific beta-1-glycoprotein 4",
+            "major histocompatibility complex, class I, G",
+            "melanoma cell adhesion molecule",
+            "placenta associated 8",
+            "von Willebrand factor",
+            "platelet and endothelial cell adhesion molecule 1",
+            "desmin",
+            "actin alpha 2, smooth muscle",
+            "platelet derived growth factor receptor beta",
+            "chondroitin sulfate proteoglycan 4"
+          ]
+        },
+        {
+          "cl": "CL:0000525",
+          "name_pt": "syncytiotrophoblast cell",
+          "biomarkers": [
+            "CD44 molecule (Indian blood group)",
+            "Thy-1 cell surface antigen",
+            "endoglin",
+            "5'-nucleotidase ecto",
+            "epidermal growth factor receptor",
+            "tumor protein p63",
+            "keratin 7",
+            "chorionic gonadotropin subunit beta 3",
+            "chorionic somatomammotropin hormone 1",
+            "pregnancy specific beta-1-glycoprotein 4",
+            "major histocompatibility complex, class I, G",
+            "melanoma cell adhesion molecule",
+            "placenta associated 8",
+            "von Willebrand factor",
+            "platelet and endothelial cell adhesion molecule 1",
+            "desmin",
+            "actin alpha 2, smooth muscle",
+            "platelet derived growth factor receptor beta",
+            "chondroitin sulfate proteoglycan 4"
+          ]
+        },
+        {
+          "cl": "CL:0008036",
+          "name_pt": "extravillous trophoblast",
+          "biomarkers": [
+            "CD44 molecule (Indian blood group)",
+            "Thy-1 cell surface antigen",
+            "endoglin",
+            "5'-nucleotidase ecto",
+            "epidermal growth factor receptor",
+            "tumor protein p63",
+            "keratin 7",
+            "chorionic gonadotropin subunit beta 3",
+            "chorionic somatomammotropin hormone 1",
+            "pregnancy specific beta-1-glycoprotein 4",
+            "major histocompatibility complex, class I, G",
+            "melanoma cell adhesion molecule",
+            "placenta associated 8",
+            "von Willebrand factor",
+            "platelet and endothelial cell adhesion molecule 1",
+            "desmin",
+            "actin alpha 2, smooth muscle",
+            "platelet derived growth factor receptor beta",
+            "chondroitin sulfate proteoglycan 4"
+          ]
+        },
+        {
+          "cl": "CL:0000071",
+          "name_pt": "blood vessel endothelial cell",
+          "biomarkers": [
+            "CD44 molecule (Indian blood group)",
+            "Thy-1 cell surface antigen",
+            "endoglin",
+            "5'-nucleotidase ecto",
+            "epidermal growth factor receptor",
+            "tumor protein p63",
+            "keratin 7",
+            "chorionic gonadotropin subunit beta 3",
+            "chorionic somatomammotropin hormone 1",
+            "pregnancy specific beta-1-glycoprotein 4",
+            "major histocompatibility complex, class I, G",
+            "melanoma cell adhesion molecule",
+            "placenta associated 8",
+            "von Willebrand factor",
+            "platelet and endothelial cell adhesion molecule 1",
+            "desmin",
+            "actin alpha 2, smooth muscle",
+            "platelet derived growth factor receptor beta",
+            "chondroitin sulfate proteoglycan 4"
+          ]
+        },
+        {
+          "cl": "CL:0000669",
+          "name_pt": "pericyte",
+          "biomarkers": [
+            "CD44 molecule (Indian blood group)",
+            "Thy-1 cell surface antigen",
+            "endoglin",
+            "5'-nucleotidase ecto",
+            "epidermal growth factor receptor",
+            "tumor protein p63",
+            "keratin 7",
+            "chorionic gonadotropin subunit beta 3",
+            "chorionic somatomammotropin hormone 1",
+            "pregnancy specific beta-1-glycoprotein 4",
+            "major histocompatibility complex, class I, G",
+            "melanoma cell adhesion molecule",
+            "placenta associated 8",
+            "von Willebrand factor",
+            "platelet and endothelial cell adhesion molecule 1",
+            "desmin",
+            "actin alpha 2, smooth muscle",
+            "platelet derived growth factor receptor beta",
+            "chondroitin sulfate proteoglycan 4"
+          ]
+        },
+        {
+          "cl": "CL:0000359",
+          "name_pt": "vascular associated smooth muscle cell",
+          "biomarkers": [
+            "CD44 molecule (Indian blood group)",
+            "Thy-1 cell surface antigen",
+            "endoglin",
+            "5'-nucleotidase ecto",
+            "epidermal growth factor receptor",
+            "tumor protein p63",
+            "keratin 7",
+            "chorionic gonadotropin subunit beta 3",
+            "chorionic somatomammotropin hormone 1",
+            "pregnancy specific beta-1-glycoprotein 4",
+            "major histocompatibility complex, class I, G",
+            "melanoma cell adhesion molecule",
+            "placenta associated 8",
+            "von Willebrand factor",
+            "platelet and endothelial cell adhesion molecule 1",
+            "desmin",
+            "actin alpha 2, smooth muscle",
+            "platelet derived growth factor receptor beta",
+            "chondroitin sulfate proteoglycan 4"
+          ]
+        }
+      ]
+    }
+  },
+  "za:vh-f-placenta-vessels": {
+    "ids": {},
+    "summary_pt": "Vasos da placenta: uma estrutura do sistema reprodutor. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-f-amnion": {
+    "ids": {
+      "wikidata": "Q473749",
+      "fma": "80223",
+      "uberon": "UBERON:0000305",
+      "mesh": "D000650"
+    },
+    "summary_pt": "Âmnion (português brasileiro) ou amnião (português europeu) é uma membrana que constitui a bolsa amniótica o qual envolve e protege o embrião. Derivada da somatopleura, que é a combinação do ectoderma com o mesoderma. As células amniogênicas (formadoras do âmnio) - os amnioblastos - se separam do epiblasto e revestem o âmnio, que envolve a cavidade amniótica. O epiblasto forma o assoalho da cavidade amniótica e é contínuo perifericamente com o âmnio. Este tem a função de produção do líquido amniótico que protege o embrião contra choques mecânicos e dessecação, mantém a temperatura do corpo e permite a movimentação do embrião. Ocorre em répteis, aves e mamíferos.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "wikipedia",
+        "ref": "Wikipedia",
+        "license": "CC-BY-SA-4.0",
+        "url": "https://pt.wikipedia.org/wiki/%C3%82mnion"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-f-umbilical-cord": {
+    "ids": {
+      "wikidata": "Q172563",
+      "uberon": "UBERON:0002331",
+      "mesh": "D014470"
+    },
+    "summary_pt": "Nos mamíferos placentários, o cordão umbilical (também designado em termos científicos por funiculus umbilicalis) serve de canal de ligação entre o embrião ou feto em desenvolvimento e a placenta. Durante o desenvolvimento pré-natal, o cordão umbilical integra o feto tanto a nível fisiológico como genético. Na espécie humana, contém normalmente duas artérias (as artérias umbilicais) e uma veia (a veia umbilical), todas elas envolvidas pela geleia de Wharton. A veia umbilical é responsável por fornecer ao feto sangue oxigenado e rico em nutrientes proveniente da placenta. Em contrapartida, o coração fetal bombeia sangue pobre em oxigénio e esgotado de nutrientes de volta à placenta através das artérias umbilicais.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "wikipedia",
+        "ref": "Wikipedia",
+        "license": "CC-BY-SA-4.0",
+        "url": "https://pt.wikipedia.org/wiki/Cord%C3%A3o_umbilical"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-f-umbilical-artery-1": {
+    "ids": {},
+    "summary_pt": "Artéria umbilical 1: uma artéria do sistema reprodutor. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-f-umbilical-artery-2": {
+    "ids": {},
+    "summary_pt": "Artéria umbilical 2: uma artéria do sistema reprodutor. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-f-umbilical-vein": {
+    "ids": {
+      "wikidata": "Q1232438",
+      "fma": "70317",
+      "uberon": "UBERON:0002066",
+      "ta2": "A12.3.12.010",
+      "mesh": "D014471"
+    },
+    "summary_pt": "A veia umbilical é uma veia fetal. Tem como função levar sangue oxigenado ao feto.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "wikipedia",
+        "ref": "Wikipedia",
+        "license": "CC-BY-SA-4.0",
+        "url": "https://pt.wikipedia.org/wiki/Veia_umbilical"
+      },
+      {
+        "field": "histology.cells",
+        "type": "hra-asctb",
+        "ref": "HRA ASCT+B",
+        "license": "CC-BY-4.0",
+        "rev": "v1.3",
+        "url": "https://cdn.humanatlas.io/digital-objects/asct-b/placenta/v1.3/assets/asct-b-vh-placenta.csv"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    },
+    "histology": {
+      "cells": [
+        {
+          "cl": "CL:0000071",
+          "name_pt": "blood vessel endothelial cell",
+          "biomarkers": [
+            "melanoma cell adhesion molecule",
+            "von Willebrand factor",
+            "platelet and endothelial cell adhesion molecule 1",
+            "desmin",
+            "actin alpha 2, smooth muscle",
+            "platelet derived growth factor receptor beta",
+            "chondroitin sulfate proteoglycan 4"
+          ]
+        },
+        {
+          "cl": "CL:0000669",
+          "name_pt": "pericyte",
+          "biomarkers": [
+            "melanoma cell adhesion molecule",
+            "von Willebrand factor",
+            "platelet and endothelial cell adhesion molecule 1",
+            "desmin",
+            "actin alpha 2, smooth muscle",
+            "platelet derived growth factor receptor beta",
+            "chondroitin sulfate proteoglycan 4"
+          ]
+        },
+        {
+          "cl": "CL:0000359",
+          "name_pt": "vascular associated smooth muscle cell",
+          "biomarkers": [
+            "melanoma cell adhesion molecule",
+            "von Willebrand factor",
+            "platelet and endothelial cell adhesion molecule 1",
+            "desmin",
+            "actin alpha 2, smooth muscle",
+            "platelet derived growth factor receptor beta",
+            "chondroitin sulfate proteoglycan 4"
+          ]
+        }
+      ]
+    }
+  },
+  "za:vh-f-fat-l": {
+    "ids": {
+      "wikidata": "Q193583",
+      "fma": "20110",
+      "uberon": "UBERON:0001013",
+      "mesh": "D000273"
+    },
+    "summary_pt": "Estrutura anatômica com dados de composição celular do órgão \"thymus\", mapeados pela tabela ASCT+B (Human Reference Atlas). Resumo ainda não redigido — aguardando revisão humana.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "hra-asctb",
+        "ref": "HRA ASCT+B",
+        "license": "CC-BY-4.0",
+        "rev": "v1.5"
+      },
+      {
+        "field": "histology.cells",
+        "type": "hra-asctb",
+        "ref": "HRA ASCT+B",
+        "license": "CC-BY-4.0",
+        "rev": "v1.5",
+        "url": "https://cdn.humanatlas.io/digital-objects/asct-b/thymus/v1.5/assets/asct-b-vh-thymus.csv"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    },
+    "histology": {
+      "cells": [
+        {
+          "cl": "CL:0001070",
+          "name_pt": "beige adipocyte",
+          "biomarkers": [
+            "TBX1"
+          ]
+        }
+      ]
+    }
+  },
+  "za:vh-f-areolar-tubercles-l": {
+    "ids": {},
+    "summary_pt": "Tubérculos areolares: uma estrutura do sistema reprodutor, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-f-nipple-l": {
+    "ids": {
+      "wikidata": "Q188641",
+      "fma": "67771",
+      "uberon": "UBERON:0002030",
+      "ta2": "A16.0.02.004",
+      "mesh": "D009558"
+    },
+    "summary_pt": "Papila mamária: uma estrutura do sistema reprodutor, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-f-areola-l": {
+    "ids": {
+      "wikidata": "Q843533",
+      "fma": "67796",
+      "uberon": "UBERON:0002032",
+      "ta2": "A16.0.02.012"
+    },
+    "summary_pt": "Aréola: uma estrutura do sistema reprodutor, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-f-mammary-lobes-l": {
+    "ids": {},
+    "summary_pt": "Lobos da glândula mamária: uma estrutura do sistema reprodutor, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-f-main-lactiferous-ducts-l": {
+    "ids": {},
+    "summary_pt": "Ductos lactíferos principais: uma estrutura do sistema reprodutor, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-f-main-lactiferous-sinuses-l": {
+    "ids": {},
+    "summary_pt": "Seios lactíferos principais: uma estrutura do sistema reprodutor, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-f-suspensory-ligaments-l": {
+    "ids": {},
+    "summary_pt": "Ligamentos suspensores da mama: uma estrutura do sistema reprodutor, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-f-fat-r": {
+    "ids": {
+      "wikidata": "Q193583",
+      "fma": "20110",
+      "uberon": "UBERON:0001013",
+      "mesh": "D000273"
+    },
+    "summary_pt": "O tecido adiposo é uma variedade especial de tecido conjuntivo no qual se encontra o predomínio de células adiposas (adipócitos), um tipo de célula que acumula gotículas de lipídios em seu citoplasma. Localizado principalmente embaixo da pele, na chamada hipoderme, o tecido adiposo modela a superfície do corpo e ajuda no isolamento térmico (mau condutor de calor) do organismo. Além disso, tem a importante função de servir como depósito de energia: os triglicerídios acumulados nos adipócitos são usados para fornecer energia no intervalo entre as refeições. Em um ser humano de peso normal, o tecido adiposo corresponde a 20–25% do peso corporal nas mulheres e 15–20% nos homens.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "wikipedia",
+        "ref": "Wikipedia",
+        "license": "CC-BY-SA-4.0",
+        "url": "https://pt.wikipedia.org/wiki/Tecido_adiposo"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-f-areolar-tubercles-r": {
+    "ids": {},
+    "summary_pt": "Tubérculos areolares: uma estrutura do sistema reprodutor, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-f-nipple-r": {
+    "ids": {
+      "wikidata": "Q188641",
+      "fma": "67771",
+      "uberon": "UBERON:0002030",
+      "ta2": "A16.0.02.004",
+      "mesh": "D009558"
+    },
+    "summary_pt": "Mamilo (do latim mamilla) compreende a junção dos dutos mamários, a abertura para saída do leite e a aréola, parte mais escura ao redor da abertura. A aparência dos mamilos está relacionada a vários fatores com a cor da pele, tamanho das mamas, taxa de gordura, exposição ao Sol, estado emocional, sensação de frio, idade, fase de amamentação (lactação). Uma das formas de se descobrir algum sintoma de câncer da mama é fazer o autoexame, apalpando-se os mamilos. Aperte suavemente o mamilo de cada mama, com os dedos polegar e indicador. O aparecimento de secreção abundante ou sanguinolenta deverá ser relatado imediatamente a um médico. Os médicos alertam o perigo de se furar os mamilos para colocar piercing. Trata-se de uma área muito sensível, podendo causar problemas futuros, principalmente na época da amamentação.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "wikipedia",
+        "ref": "Wikipedia",
+        "license": "CC-BY-SA-4.0",
+        "url": "https://pt.wikipedia.org/wiki/Mamilo"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-f-areola-r": {
+    "ids": {
+      "wikidata": "Q843533",
+      "fma": "67796",
+      "uberon": "UBERON:0002032",
+      "ta2": "A16.0.02.012"
+    },
+    "summary_pt": "A aréola humana é a área pigmentada na mama ao redor do mamilo. A aréola, mais geralmente, é uma pequena área circular no corpo com uma histologia diferente do tecido circundante, ou outras pequenas áreas circulares, como uma região inflamada da pele. O mamilo feminino humano maduro tem várias pequenas aberturas dispostas radialmente ao redor da ponta dos ductos lactíferos dos quais o leite é liberado durante a lactação. Outras pequenas aberturas na aréola são as glândulas sebáceas, também conhecidas como glândulas areolares.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "wikipedia",
+        "ref": "Wikipedia",
+        "license": "CC-BY-SA-4.0",
+        "url": "https://pt.wikipedia.org/wiki/Ar%C3%A9ola"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-f-main-lactiferous-sinuses-r": {
+    "ids": {},
+    "summary_pt": "Seios lactíferos principais: uma estrutura do sistema reprodutor, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-f-main-lactiferous-ducts-r": {
+    "ids": {},
+    "summary_pt": "Ductos lactíferos principais: uma estrutura do sistema reprodutor, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-f-mammary-lobes-r": {
+    "ids": {},
+    "summary_pt": "Lobos da glândula mamária: uma estrutura do sistema reprodutor, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-f-suspensory-ligaments-r": {
+    "ids": {},
+    "summary_pt": "Ligamentos suspensores da mama: uma estrutura do sistema reprodutor, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-m-vas-deferens-l": {
+    "ids": {
+      "wikidata": "Q735505",
+      "fma": "19234",
+      "uberon": "UBERON:0001000",
+      "ta2": "A09.3.05.001",
+      "mesh": "D014649"
+    },
+    "summary_pt": "Ducto deferente: uma estrutura do sistema reprodutor, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-m-vas-deferens-r": {
+    "ids": {
+      "wikidata": "Q735505",
+      "fma": "19234",
+      "uberon": "UBERON:0001000",
+      "ta2": "A09.3.05.001",
+      "mesh": "D014649"
+    },
+    "summary_pt": "O ducto deferente ou canal deferente é um canal muscular que conduz os espermatozoides a partir do epidídimo, que é o local onde eles são armazenados após serem produzidos nos testículos. Representam uma continuação direta da cauda do epidídimo. O tamanho pode variar entre 30 e 40cm. Divisão: Parte testicular Parte Funicular Parte Inguinal Parte Pélvica Ampola do Ducto deferente ( une-se com o ducto excretor da vesícula seminal para formar o Ducto ejaculatório).",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "wikipedia",
+        "ref": "Wikipedia",
+        "license": "CC-BY-SA-4.0",
+        "url": "https://pt.wikipedia.org/wiki/Ducto_deferente"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-m-seminal-vesicle": {
+    "ids": {
+      "wikidata": "Q217259",
+      "fma": "19386",
+      "uberon": "UBERON:0000998",
+      "ta2": "A09.3.06.001",
+      "mesh": "D012669"
+    },
+    "summary_pt": "As vesículas seminais (glândulas vesiculosas) ou vesiculares são duas glândulas que produzem um líquido viscoso alcalino, o líquido seminal, que vai se misturar à secreção prostática e aos espermatozoides vindos do ducto deferente, para formar o sêmen. É o local onde se produz a maior quantidade (60%) do líquido seminal. Esse líquido nutre os espermatozoides e facilita sua mobilidade.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "wikipedia",
+        "ref": "Wikipedia",
+        "license": "CC-BY-SA-4.0",
+        "url": "https://pt.wikipedia.org/wiki/Ves%C3%ADcula_seminal"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-m-ejaculatory-duct": {
+    "ids": {
+      "wikidata": "Q1063420",
+      "fma": "19325",
+      "uberon": "UBERON:0000999",
+      "ta2": "A09.3.07.001",
+      "mesh": "D004543"
+    },
+    "summary_pt": "Os ductos ejaculatórios ou canais ejaculadores (ductus ejaculatorii) são um par de estruturas que fazem parte do sistema reprodutor masculino e causam a ação de emissão, em que os espermatozoides são depositados na uretra prostática. Têm início na estrutura denominada ductos deferentes, penetram na próstata e abrem-se um em cada orifício, de cada lado do utrículo na uretra prostática. À emissão, em que se misturam os componentes do sêmen na uretra prostática, segue-se a ejaculação. Durante a ejaculação, o sêmen é expulso da uretra prostática pela contração rítmica da musculatura perineal, que o impele pelo restante da uretra em direcção à extremidade do pênis.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "wikipedia",
+        "ref": "Wikipedia",
+        "license": "CC-BY-SA-4.0",
+        "url": "https://pt.wikipedia.org/wiki/Ducto_ejaculat%C3%B3rio"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-m-prostatic-utricle": {
+    "ids": {
+      "wikidata": "Q2632491",
+      "fma": "19702",
+      "uberon": "UBERON:0011199",
+      "ta2": "A09.4.02.009"
+    },
+    "summary_pt": "O utrículo prostático é um órgão residual existente na uretra prostática. É uma estrutura hipoplásica sacular, que se abre através do orifício do utrículo prostático. Corresponde na mulher ao útero. É uma pequena bolsa de fundo cego que se abre no colículo seminal. Tem de cada lado o ósteo do ducto ejaculatório: conexão sistema urinário e genital.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "wikipedia",
+        "ref": "Wikipedia",
+        "license": "CC-BY-SA-4.0",
+        "url": "https://pt.wikipedia.org/wiki/Utr%C3%ADculo_prost%C3%A1tico"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-m-seminal-colliculus": {
+    "ids": {},
+    "summary_pt": "Colículo seminal: uma região do encéfalo do sistema reprodutor. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-m-prostate-duct-r": {
+    "ids": {},
+    "summary_pt": "Ducto prostático: uma estrutura do sistema reprodutor, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-m-prostate-duct-l": {
+    "ids": {},
+    "summary_pt": "Ducto prostático: uma estrutura do sistema reprodutor, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-m-apex-of-prostate": {
+    "ids": {
+      "wikidata": "Q66510894",
+      "fma": "19594",
+      "uberon": "UBERON:0035441"
+    },
+    "summary_pt": "Ápice da próstata: uma estrutura do sistema reprodutor. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-m-base-of-prostate": {
+    "ids": {
+      "wikidata": "Q66510895",
+      "fma": "19595",
+      "uberon": "UBERON:0035331"
+    },
+    "summary_pt": "Base da próstata: uma estrutura do sistema reprodutor. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-m-peripheral-zone-of-prostate-r": {
+    "ids": {
+      "wikidata": "Q66510884",
+      "fma": "19587"
+    },
+    "summary_pt": "Zona periférica da próstata: uma estrutura do sistema reprodutor, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-m-peripheral-zone-of-prostate-l": {
+    "ids": {
+      "wikidata": "Q66510884",
+      "fma": "19587"
+    },
+    "summary_pt": "Zona periférica da próstata: uma estrutura do sistema reprodutor, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-m-transition-zone-of-prostate-l": {
+    "ids": {
+      "wikidata": "Q66536034",
+      "fma": "45721"
+    },
+    "summary_pt": "Zona de transição da próstata: uma estrutura do sistema reprodutor, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-m-transition-zone-of-prostate-r": {
+    "ids": {
+      "wikidata": "Q66536034",
+      "fma": "45721"
+    },
+    "summary_pt": "Zona de transição da próstata: uma estrutura do sistema reprodutor, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-m-central-zone-of-prostate-r": {
+    "ids": {
+      "wikidata": "Q66571555",
+      "fma": "74231"
+    },
+    "summary_pt": "Zona central da próstata: uma estrutura do sistema reprodutor, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-m-central-zone-of-prostate-l": {
+    "ids": {
+      "wikidata": "Q66571555",
+      "fma": "74231"
+    },
+    "summary_pt": "Zona central da próstata: uma estrutura do sistema reprodutor, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-m-anterior-fibromuscular-stroma-l": {
+    "ids": {},
+    "summary_pt": "Estroma fibromuscular anterior: um músculo do sistema reprodutor, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
+  "za:vh-m-anterior-fibromuscular-stroma-r": {
+    "ids": {},
+    "summary_pt": "Estroma fibromuscular anterior: um músculo do sistema reprodutor, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+    "sources": [
+      {
+        "field": "summary_pt",
+        "type": "other",
+        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+        "license": "proprietary-laift"
+      }
+    ],
+    "review": {
+      "status": "auto-draft"
+    }
+  },
   "za:epididimo-m": {
     "ids": {
       "wikidata": "Q173253",
