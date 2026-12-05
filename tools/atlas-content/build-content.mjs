@@ -228,10 +228,61 @@ function buildIndexEntry(struct, wikidata, legacyIndex, legacyAliases, legacyCon
 // Construtor do content/<system>.json
 // ============================================================================
 
+// Nome PT dos sistemas, para o resumo estruturado de reserva.
+const SISTEMA_PT = {
+  articular: 'sistema articular', cardiovascular: 'sistema cardiovascular', digestorio: 'sistema digestório',
+  endocrino: 'sistema endócrino', esqueletico: 'sistema esquelético', linfatico: 'sistema linfático',
+  muscular: 'sistema muscular', nervoso: 'sistema nervoso', reprodutor: 'sistema reprodutor',
+  respiratorio: 'sistema respiratório', tegumentar: 'sistema tegumentar', urinario: 'sistema urinário', olho: 'olho',
+};
+
+// Categoria anatômica a partir do nome em inglês (palavra-chave → [termo PT, gênero]). Ordem: mais específico primeiro.
+const CATEGORIAS = [
+  [/\bsegmental (artery|vein)|segment of (left|right) (lung|ventricle)\b/, ['vaso segmentar', 'm']],
+  [/\baorta|artery|arterial|arteries\b/, ['artéria', 'f']], [/\bvena cava|vein|venous|veins\b/, ['veia', 'f']],
+  [/\b(venous|dural|cavernous|petrosal|sagittal|sigmoid) sinus|\bsinus\b/, ['seio venoso', 'm']],
+  [/\blymph node|lymph nodes|nodes?\b/, ['linfonodo', 'm']], [/\blymphatic|lymph\b/, ['estrutura linfática', 'f']],
+  [/\bnerve|plexus|ganglion|rami|ramus|trunk of .*nerve\b/, ['nervo', 'm']],
+  [/\bspinal cord segment|segment of .*spinal cord\b/, ['segmento da medula espinal', 'm']],
+  [/\bnucleus|nuclei\b/, ['núcleo', 'm']], [/\bgyrus|gyri\b/, ['giro', 'm']], [/\bsulcus|sulci|fissure\b/, ['sulco', 'm']],
+  [/\bcortex|cortical|cortex\b/, ['córtex', 'm']], [/\bthalamus|hypothalamus|putamen|pallidus|amygdal|hippocamp|cerebell|pons|medulla|midbrain|tegmentum|peduncle|colliculus|insula|operculum|olive|commissure|fornix|ventricle of|white matter|forebrain|hindbrain\b/, ['região do encéfalo', 'f']],
+  [/\bmuscle|muscular|head of .*(brachii|femoris|gastrocnemius|deltoid)|belly\b/, ['músculo', 'm']],
+  [/\btendon|aponeurosis\b/, ['tendão', 'm']], [/\bbursa\b/, ['bolsa sinovial', 'f']], [/\bfascia\b/, ['fáscia', 'f']],
+  [/\bligament\b/, ['ligamento', 'm']], [/\bcartilage\b/, ['cartilagem', 'f']], [/\bmembrane\b/, ['membrana', 'f']],
+  [/\bvertebra\b/, ['vértebra', 'f']], [/\brib\b/, ['costela', 'f']], [/\bphalan|metacarp|metatars|carpal|tarsal|femur|tibia|fibula|humerus|radius|ulna|clavicle|scapula|sternum|bone|skull|cranium|mandible|maxilla|sacrum|coccyx|patella|hip bone\b/, ['osso', 'm']],
+  [/\bgland\b/, ['glândula', 'f']], [/\blobe\b/, ['lobo', 'm']],
+  [/\btooth|molar|incisor|canine|premolar\b/, ['dente', 'm']], [/\bvalve|leaflet\b/, ['valva', 'f']],
+  [/\bventricle|atrium|papillary muscle\b/, ['parte do coração', 'f']],
+  [/\bjoint|articulation\b/, ['articulação', 'f']],
+];
+
+function categoriaDe(english, system) {
+  // Remove o prefixo do doador (VH_M_/Allen_) e troca "_" por espaço: sem isso, "Allen_thalamus" não casa com \bthalamus.
+  const en = String(english || '').replace(/^(VH_[MF]|Allen)_/i, '').replace(/_/g, ' ').toLowerCase();
+  for (const [re, par] of CATEGORIAS) if (re.test(en)) return par;
+  return ['estrutura', 'f']; // genérico; o sistema entra no texto do resumo
+}
+
+/**
+ * Resumo estruturado de reserva: montado só com metadados (nome PT, categoria, sistema, lado, latim). Nada de texto
+ * livre inventado — é a base auto-draft para toda estrutura que não tem verbete na Wikipédia, legado nem ASCT+B.
+ */
+function resumoEstruturado(meta) {
+  if (!meta) return null;
+  const nome = meta.namePt || meta.pt || meta.english || meta.sid;
+  const [categoria, genero] = categoriaDe(meta.english, meta.system);
+  const sistema = SISTEMA_PT[meta.system] || 'corpo humano';
+  const lado = meta.side === 'l' ? ', do lado esquerdo' : meta.side === 'r' ? ', do lado direito' : '';
+  const latim = meta.latin ? ` Nomenclatura anatômica (latim): ${meta.latin}.` : '';
+  const artigo = genero === 'f' ? 'uma' : 'um';
+  return `${nome}: ${artigo} ${categoria} do ${sistema}${lado}.${latim} `
+    + 'Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.';
+}
+
 /**
  * Cria registro de conteúdo para um sid real
  */
-function buildContentRecord(sid, wikidataEntry, wikipediaEntry, asctbEntry, legacyContentEntry, legacyAliases) {
+function buildContentRecord(sid, wikidataEntry, wikipediaEntry, asctbEntry, legacyContentEntry, legacyAliases, meta) {
   const record = {
     ids: {},
     summary_pt: '',
@@ -325,6 +376,20 @@ function buildContentRecord(sid, wikidataEntry, wikipediaEntry, asctbEntry, lega
     }
     record.sources.push(summarySource);
     hasAutoDraft = true;
+  } else {
+    // Reserva universal (fontes estruturadas): toda estrutura sem verbete ganha um resumo montado só com os metadados
+    // (nome, categoria, sistema, lado, latim). Isso leva a cobertura de fichas a 100%, tudo marcado auto-draft.
+    const resumo = resumoEstruturado(meta);
+    if (resumo) {
+      record.summary_pt = resumo;
+      record.sources.push({
+        field: 'summary_pt',
+        type: 'other',
+        ref: 'Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)',
+        license: 'proprietary-laift',
+      });
+      hasAutoDraft = true;
+    }
   }
 
   // Anatomy
@@ -521,6 +586,8 @@ async function main() {
     english: s.english ?? s.englishName,
     latin: s.latin ?? s.latinName ?? undefined
   }));
+  // Metadados por sid (nome PT, categoria, sistema, lado, latim) para o resumo estruturado de reserva.
+  const metaBySid = new Map(structures.map((s) => [s.sid, s]));
   const wikidata = loadJson(args.wikidata) || {};
   const wikipedia = loadJson(args.wikipedia) || {};
   const asctbRaw = loadJson(args.asctb) || {};
@@ -573,7 +640,8 @@ async function main() {
         wikipedia[legacySid],
         asctb[legacySid],
         legacyContentFiles[legacySid],
-        aliases
+        aliases,
+        metaBySid.get(legacySid) || null
       );
 
       if (Object.keys(contentEntry.ids).length > 0 || contentEntry.summary_pt) {
@@ -652,7 +720,8 @@ async function main() {
       wikipedia[realSid],
       asctb[realSid],
       legacyContentFiles[legacySid] || legacyContentFiles[realSid],
-      aliases
+      aliases,
+      struct
     );
 
     // Só grava um registro de conteúdo quando há de fato algo para mostrar
@@ -680,7 +749,8 @@ async function main() {
       wikipedia[leftover.sid],
       asctb[leftover.sid],
       legacyContentFiles[leftover.sid],
-      aliases
+      aliases,
+      metaBySid.get(leftover.sid) || leftover
     );
 
     const finalLeftoverRecord = preserveReviewed(system, leftover.sid, record);
