@@ -102,9 +102,15 @@ function slugify(name) {
 function extractSide(nodeName) {
   const m = nodeName.match(/[._]([LlRr])$/);
   if (!m) return null;
-  const lado = m[1].toLowerCase();
-  if (/^Allen_/i.test(nodeName)) return lado === 'l' ? 'r' : 'l';
-  return lado;
+  return m[1].toLowerCase();
+}
+
+/** Lado final do nó (extras.side ou sufixo do nome), com a troca do Allen descrita acima. */
+function ladoDe(nodeName, extras = {}) {
+  const lado = extras.side || extractSide(nodeName);
+  if (!lado) return lado;
+  const allen = /^Allen_/i.test(nodeName) || /^Allen_/i.test(extras.englishName || '');
+  return allen ? (lado === 'l' ? 'r' : 'l') : lado;
 }
 
 /** Nome "base" do nó sem o sufixo de lado. */
@@ -125,7 +131,7 @@ function deriveSid(nodeName, extras) {
   if (extraObj.fmaId) {
     return `fma:${extraObj.fmaId}`;
   }
-  const side = extraObj.side || extractSide(nodeName);
+  const side = ladoDe(nodeName, extraObj);
   const base = stripSide(nodeName);
   const slug = slugify(extraObj.englishName || base);
   return side ? `za:${slug}-${side}` : `za:${slug}`;
@@ -303,7 +309,7 @@ async function main() {
             system: key,
             layer: entry.layer,
             parentCollection: n.extras.collection || key,
-            side: n.extras.side || extractSide(n.name) || null,
+            side: ladoDe(n.name, n.extras) || null,
             bbox: n.bbox,
             source: 'zanatomy',
             ...(n.extras.esquematico ? { esquematico: true } : {}),
@@ -358,7 +364,7 @@ async function main() {
             system: entry.system,
             layer: entry.layer || 'visceras',
             parentCollection: entry.organId || key,
-            side: n.extras.side || extractSide(n.name) || null,
+            side: ladoDe(n.name, n.extras) || null,
             bbox: n.bbox,
             source: 'hra',
           });
