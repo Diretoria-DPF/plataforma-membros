@@ -26,3 +26,9 @@ description = "Catálogo do Laboratório: sinônimos de combinações de fármac
 condition = "AND"
 paths = ['''^frontend/modulos/laboratorio/catalogo/(p|chembl)/\d+\.json$''']
 regexes = ['''^[A-Za-z][A-Za-z0-9 .,'()+-]*/[A-Za-z][A-Za-z0-9 .,'()+/-]*$''']
+
+[[allowlists]]
+description = "Atlas: nomes de proteínas em PT (\"fosfolipase A2 secretora\", \"secretina\") lidos como chave genérica. Só neste arquivo de nomes e só para valores feitos de palavras."
+condition = "AND"
+paths = ['''^tools/atlas-content/proteinas-pt\.json$''']
+regexes = ['''^[\p{L}0-9 ,.()/:+-]+$''']
