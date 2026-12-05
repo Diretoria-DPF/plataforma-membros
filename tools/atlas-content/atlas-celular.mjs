@@ -42,6 +42,8 @@ export const SISTEMAS = {
 const PARTE = new Set(['BFO:0000050', 'part_of']);
 const SUBCONJ = new Set(['human_reference_atlas', 'cellxgene_subset']);
 const MAX_REC = 12;
+/** Termos de outras espécies (camundongo, nematoides, teleósteos): o Atlas é humano. */
+export const OUTRA_ESPECIE = /\((sensu [^)]*|Mmus|Mus)\)/;
 
 /** Lê um OBO: { id: { id, name, def, is_a[], rel[[prop, alvo, rotulo]], sub[], obs, fig } }. */
 export function lerObo(texto) {
@@ -93,6 +95,8 @@ export function gerar({ cl, uberon }) {
   const nomes = JSON.parse(fs.readFileSync(path.join(AQUI, 'receptoma-nomes-pt.json'), 'utf8'));
   const arqExtra = path.join(AQUI, 'atlas-celular-nomes-pt.json');
   const extra = fs.existsSync(arqExtra) ? JSON.parse(fs.readFileSync(arqExtra, 'utf8')) : { celulas: {}, orgaos: {}, funcoes: {} };
+  const manual = JSON.parse(fs.readFileSync(path.join(AQUI, 'hpa-cl.json'), 'utf8')).mapa;
+  for (const c of rec.celulas) if (!c.cl && manual[c.en]) c.cl = manual[c.en]; // o mesmo mapa que receptoma.mjs aplica
   const ptCel = new Map();
   for (const c of rec.celulas) if (c.cl && c.pt) ptCel.set(c.cl, c.pt);
   const ptOrg = new Map();
@@ -106,14 +110,26 @@ export function gerar({ cl, uberon }) {
   });
   void nomes;
 
+  // Órgão de cada célula: o "parte de" do próprio termo ou, se não houver, o do ancestral (is_a) mais próximo que o declare.
+  const memoP = new Map();
+  const partesDe = (id, visto = new Set()) => {
+    if (memoP.has(id)) return memoP.get(id);
+    const t = C[id];
+    if (!t || visto.has(id)) return [];
+    visto.add(id);
+    let p = t.rel.filter((r) => PARTE.has(r[0]) && r[1].startsWith('UBERON:'));
+    if (!p.length) for (const a of t.is_a) { p = partesDe(a, visto); if (p.length) break; }
+    memoP.set(id, p);
+    return p;
+  };
   const faltam = { celulas: new Set(), orgaos: new Set(), funcoes: new Set() };
   const saida = {};
   for (const [sis, [raiz, titulo]] of Object.entries(SISTEMAS)) {
     const orgaos = [], idxOrg = new Map(), go = {};
     const celulas = [];
     for (const t of Object.values(C)) {
-      if (!t.id?.startsWith('CL:') || t.obs || !t.sub.some((s) => SUBCONJ.has(s))) continue;
-      const parte = t.rel.filter((r) => PARTE.has(r[0]) && r[1].startsWith('UBERON:'));
+      if (!t.id?.startsWith('CL:') || t.obs || !t.sub.some((s) => SUBCONJ.has(s)) || OUTRA_ESPECIE.test(t.name || '')) continue;
+      const parte = partesDe(t.id);
       const aqui = parte.filter((r) => r[1] === raiz || sobe(r[1]).has(raiz));
       if (!aqui.length) continue;
       const orgs = aqui.map(([, o, rot]) => {
