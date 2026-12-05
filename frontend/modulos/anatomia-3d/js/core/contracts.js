@@ -102,6 +102,7 @@ export const MODES = Object.freeze([
   Object.freeze({ id: 'explorar', label: 'Explorar', icon: 'body' }),
   Object.freeze({ id: 'fisiologia', label: 'Fisiologia & Vias', icon: 'route' }),
   Object.freeze({ id: 'farmacologia', label: 'Farmacologia', icon: 'pill' }),
+  Object.freeze({ id: 'substancias', label: 'Substâncias', icon: 'pill' }),
   Object.freeze({ id: 'moleculas', label: 'Moléculas', icon: 'molecule' }),
   Object.freeze({ id: 'quiz', label: 'Quiz', icon: 'check' }),
   Object.freeze({ id: 'estudo', label: 'Meu estudo', icon: 'bookmark' }),

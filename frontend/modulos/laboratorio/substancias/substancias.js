@@ -23,6 +23,19 @@
 
   var estado = { itens: [], porId: {}, familia: '', atual: null, fontes: {}, visor: null, fotos: {} };
 
+  // Chaves com alvo na ponte do Atlas (ponte.json: PDB; ponte-chembl.json: ChEMBL), lidas uma vez e só quando a ficha abre.
+  var chavesPonte = null;
+  function temAlvoNoCorpo(ik) {
+    if (!chavesPonte) {
+      var base = '../../anatomia-3d/data/atlas/';
+      var ler = function (arq) { return fetch(base + arq).then(function (r) { return r.ok ? r.json() : {}; }).catch(function () { return {}; }); };
+      chavesPonte = Promise.all([ler('ponte.json'), ler('ponte-chembl.json')]).then(function (d) {
+        return new Set(Object.keys((d[0] && d[0].pdb) || {}).concat(Object.keys((d[1] && d[1].mec) || {})));
+      });
+    }
+    return chavesPonte.then(function (s) { return s.has(ik); });
+  }
+
   function h(tag, attrs) {
     var e = document.createElement(tag);
     Object.keys(attrs || {}).forEach(function (k) {
@@ -271,8 +284,11 @@
         fo.citacao ? h('span', { class: 'cs-fonte', text: ' Citação: ' + fo.citacao }) : null);
     })), h('p', { class: 'cs-fonte', text: 'Coletado em ' + String(f.coletado_em || '').split('-').reverse().join('/') + '.' }));
 
+    // "Onde age no corpo": abre o modo Substâncias do Atlas (#ponte=InChIKey) quando a substância tem alvo conhecido.
+    var linkCorpo = h('a', { class: 'cs-btn', id: 'csCorpo', href: '../../anatomia-3d/index.html#ponte=' + encodeURIComponent(f.id), hidden: '', text: 'Onde age no corpo' });
+    temAlvoNoCorpo(f.id).then(function (ok) { if (ok) linkCorpo.hidden = false; });
     var acoes = h('div', { class: 'cs-acoes' },
-      h('a', { class: 'cs-btn cs-principal', id: 'csVer3d', href: '../studio/index.html?catalogo=' + encodeURIComponent(f.id), text: 'Abrir no Estúdio 3D' }));
+      h('a', { class: 'cs-btn cs-principal', id: 'csVer3d', href: '../studio/index.html?catalogo=' + encodeURIComponent(f.id), text: 'Abrir no Estúdio 3D' }), linkCorpo);
 
     // Topo ilustrado: estrutura 2D e modelo 3D lado a lado (empilhados no celular).
     var tela2d = h('canvas', { class: 'cs-2d', role: 'img', 'aria-label': 'Estrutura 2D de ' + nome });

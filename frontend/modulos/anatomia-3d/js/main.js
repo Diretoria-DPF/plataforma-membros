@@ -1109,6 +1109,7 @@ async function boot() {
       });
     }),
     farmacologia: () => import('./modes/pharmacology.js').then((m) => m.createPharmacologyMode({ bus, loadCompounds: () => fetchJson(`${CONTENT_BASE}compounds.json`), loadScenario: () => fetchJson(`${CONTENT_BASE}scenarios/crise-colinergica.json`) })),
+    substancias: () => import('./modes/ponte.js').then((m) => m.createPonteMode({ bus, fetchJson, base: CONTENT_BASE, indiceLab: '../laboratorio/catalogo/indice.json', mostrarCamada: showLayer })),
     moleculas: () => import('./modes/molecules.js').then((m) => m.createMoleculesMode({ bus, loadProteins: () => fetchJson(`${CONTENT_BASE}proteins.json`) })),
     estudo: () => import('./modes/study.js').then(async (m) => {
       const studyStore = (await getStudyStore()) || (await import('./modes/study-store.js')).createStudyStore();
@@ -1247,6 +1248,11 @@ async function boot() {
   }
 
   function openFromHash() {
+    // Link da ficha do Laboratório: #ponte=<InChIKey> abre o modo Substâncias (ele mesmo lê a chave do hash).
+    if (/(^#|&)ponte=/.test(window.location.hash)) {
+      if (storeGet().mode !== 'substancias') window.AtlasShell.setMode('substancias');
+      return true;
+    }
     const link = parseAtlasHash(window.location.hash);
     if (!link.sid || !contentStore.getEntry(link.sid)) return false;
     if (link.view) emit(EVENTS.VIEW_PRESET, { name: link.view });

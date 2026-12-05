@@ -51,9 +51,12 @@ async function cenario(viewport, theme, capturar) {
     check(secoes.includes('Identificação') && secoes.includes('Fontes desta ficha'), `${rotulo}: ficha com identificação e fontes (${secoes.join(', ')})`);
     const href = await page.getAttribute('#csVer3d', 'href');
     check(/studio\/index\.html\?catalogo=[A-Z]{14}-[A-Z]{10}-[A-Z]$/.test(href), `${rotulo}: link para o 3D no Estúdio (${href})`);
+    await page.waitForSelector('#csCorpo:not([hidden])', { timeout: 15000 }).catch(() => {});
+    const corpo = await page.evaluate(() => { const a = document.getElementById('csCorpo'); return a && !a.hidden ? a.getAttribute('href') : null; });
+    check(/anatomia-3d\/index\.html#ponte=[A-Z]{14}-[A-Z]{10}-[A-Z]$/.test(corpo || ''), `${rotulo}: "Onde age no corpo" leva ao Atlas (${corpo})`);
     const excesso = await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth);
     check(excesso <= 0, `${rotulo}: sem rolagem horizontal (excesso ${excesso} px)`);
-    const pequenos = await page.$$eval('.cs-item, .cs-filtro, #csVer3d, .cs-voltar', (els) => els.filter((e) => e.getBoundingClientRect().height < 44).length);
+    const pequenos = await page.$$eval('.cs-item, .cs-filtro, #csVer3d, #csCorpo, .cs-voltar', (els) => els.filter((e) => e.getBoundingClientRect().height < 44).length);
     check(pequenos === 0, `${rotulo}: alvos com 44 px ou mais (${pequenos} menores)`);
 
     // Texto da IA: só aprovado, com selo; nunca "em revisão" na tela.
