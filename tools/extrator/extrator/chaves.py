@@ -15,6 +15,7 @@ from __future__ import annotations
 import json
 import os
 import re
+import threading
 import time
 import urllib.error
 import urllib.request
@@ -50,6 +51,10 @@ class Chave:
     tokens: int = 0
     erros: int = 0
     ref: str | None = None  # id da chave no painel admin (X3), para devolver o uso
+    ok: int = 0  # respostas recebidas
+    tempo: float = 0.0  # segundos somados das chamadas terminadas (para o tempo médio)
+    saude_erro: float = 0.0  # média móvel (0 a 1) da taxa de erro recente: quem acerta sobe na preferência
+    em_voo: int = 0  # chamadas em andamento agora (concorrência)
 
     @property
     def rotulo(self) -> str:
@@ -89,10 +94,24 @@ class LimiteEsgotado(Exception):
     """Todas as chaves de todos os provedores estão em pausa ou esgotaram os modelos."""
 
 
-class Rodizio:
-    """Rodízio igual entre as chaves ativas; cada provedor usa seus modelos preferidos em ordem."""
+PESO_ERRO = 3.0  # quanto a taxa de erro recente pesa na escolha (uma chave 100% errando perde para qualquer saudável)
+PESO_EVITAR_PROVEDOR = 10.0  # nova tentativa após reprovação: vai para outro provedor
+PESO_EVITAR_MODELO = 4.0  # ... ou, no mesmo provedor, para outro modelo
+SUAVIZACAO = 0.3
 
-    def __init__(self, chaves: list[Chave], provedores: dict, env: dict | None = None, abrir=None, agora=time.time, dormir=time.sleep):
+
+class Rodizio:
+    """Rodízio entre as chaves ativas, seguro para várias threads, com escolha pela saúde recente.
+
+    Cada chamada vai para a chave livre (fora de pausa e sem outra chamada em andamento) de menor penalidade: taxa de
+    erro recente e, se pedido, `evitar` (provedor/modelo da tentativa que falhou). Em empate, a menos usada; depois o
+    rodízio circular. Com tudo saudável, a ordem é a de sempre e cada chave recebe a sua parte (provedor com mais chaves
+    recebe mais), sem esvaziar um provedor antes de passar ao outro. O lock só protege o estado em
+    memória: nunca fica preso durante a chamada de rede nem durante a espera de uma pausa.
+    """
+
+    def __init__(self, chaves: list[Chave], provedores: dict, env: dict | None = None, abrir=None, agora=time.time, dormir=time.sleep,
+                 relogio=time.monotonic):
         self.chaves = chaves
         self.provedores = provedores
         self.env = dict(os.environ if env is None else env)
@@ -100,6 +119,8 @@ class Rodizio:
         self._abrir = abrir or urllib.request.urlopen
         self._agora = agora
         self._dormir = dormir
+        self._relogio = relogio
+        self._cond = threading.Condition()
 
     def _modelo(self, c: Chave) -> str | None:
         for m in self.provedores[c.provedor].get("preferidos", []):
@@ -108,30 +129,75 @@ class Rodizio:
         return None
 
     def ativas(self) -> list[Chave]:
-        return [c for c in self.chaves if self._modelo(c)]
+        with self._cond:
+            return [c for c in self.chaves if self._modelo(c)]
 
-    def chat(self, mensagens: list[dict], *, json_saida: bool = True, temperatura: float = 0.2, max_tokens: int = 1200,
-             prazo: float = 900.0) -> dict:
-        """Uma resposta do próximo provedor/chave do rodízio. Devolve {conteudo, modelo, chave, tokens}.
+    def _penalidade(self, c: Chave, modelo: str, evitar_provedores, evitar_modelos) -> float:
+        p = PESO_ERRO * c.saude_erro
+        if c.provedor in evitar_provedores:
+            p += PESO_EVITAR_PROVEDOR
+        if modelo in evitar_modelos:
+            p += PESO_EVITAR_MODELO
+        return round(p, 1)  # erro antigo já diluído (< 0,05) conta como zero: a chave volta ao rodízio normal
 
-        Pausa por minuto (429 curto, 413, erro de rede) só espera a chave voltar; LimiteEsgotado sai quando todas as
-        chaves esgotaram os modelos no dia ou quando `prazo` segundos passam sem resposta.
-        """
-        fim = self._agora() + prazo
-        while True:
-            ativas = self.ativas()
+    def _escolher(self, evitar_provedores, evitar_modelos):
+        """(chave, modelo, espera): a chave escolhida já sai marcada como em voo; sem chave, `espera` diz quanto aguardar
+        (0 = só ocupadas, espera um aviso)."""
+        with self._cond:
+            ativas = [c for c in self.chaves if self._modelo(c)]
             if not ativas:
                 raise LimiteEsgotado("todas as chaves esgotaram os modelos")
             agora = self._agora()
-            if agora >= fim:
-                raise LimiteEsgotado("nenhuma chave respondeu no prazo")
-            livres = [c for c in ativas if c.livre_em <= agora]
+            livres = [c for c in ativas if c.livre_em <= agora and c.em_voo == 0]
             if not livres:
-                self._dormir(max(0.05, min(60.0, min(c.livre_em for c in ativas) - agora, fim - agora)))
+                pausadas = [c.livre_em - agora for c in ativas if c.livre_em > agora]
+                return None, None, (min(60.0, max(0.05, min(pausadas))) if pausadas else 0.0)
+            n = len(self.chaves)
+            pos = {id(c): k for k, c in enumerate(self.chaves)}
+            c = min(livres, key=lambda k: (self._penalidade(k, self._modelo(k), evitar_provedores, evitar_modelos), k.chamadas, (pos[id(k)] - self.i) % n))
+            self.i = pos[id(c)] + 1
+            c.em_voo += 1
+            c.chamadas += 1
+            return c, self._modelo(c), 0.0
+
+    def _registrar(self, c: Chave, *, ok: bool, segundos: float, tokens: int = 0, pausa: float | None = None, esgotar=(), modelo_esgotado=None) -> None:
+        with self._cond:
+            c.em_voo -= 1
+            c.tempo += segundos
+            c.saude_erro = (1 - SUAVIZACAO) * c.saude_erro + SUAVIZACAO * (0.0 if ok else 1.0)
+            if ok:
+                c.ok += 1
+                c.tokens += tokens
+            else:
+                c.erros += 1
+            if modelo_esgotado:
+                c.esgotados.add(modelo_esgotado)
+            c.esgotados.update(esgotar)
+            if pausa is not None:
+                c.livre_em = max(c.livre_em, self._agora() + pausa)
+            self._cond.notify_all()
+
+    def chat(self, mensagens: list[dict], *, json_saida: bool = True, temperatura: float = 0.2, max_tokens: int = 1200,
+             prazo: float = 900.0, evitar_provedores=(), evitar_modelos=()) -> dict:
+        """Uma resposta do próximo provedor/chave. Devolve {conteudo, modelo, chave, provedor, tokens}.
+
+        Pausa por minuto (429 curto, 413, erro de rede) só espera a chave voltar, sem segurar as outras; LimiteEsgotado
+        sai quando todas as chaves esgotaram os modelos no dia ou quando `prazo` segundos passam sem resposta.
+        `evitar_*`: preferência (não proibição) por outro provedor/modelo, usada na nova tentativa após reprovação.
+        """
+        evitar_provedores, evitar_modelos = set(evitar_provedores or ()), set(evitar_modelos or ())
+        fim = self._agora() + prazo
+        while True:
+            if self._agora() >= fim:
+                raise LimiteEsgotado("nenhuma chave respondeu no prazo")
+            c, modelo, espera = self._escolher(evitar_provedores, evitar_modelos)
+            if c is None:
+                if espera:
+                    self._dormir(max(0.05, min(espera, fim - self._agora())))  # fora do lock: as outras threads seguem
+                else:
+                    with self._cond:  # todas ocupadas por outras chamadas: espera uma terminar
+                        self._cond.wait(0.05)
                 continue
-            c = livres[self.i % len(livres)]
-            self.i += 1
-            modelo = self._modelo(c)
             corpo = {"model": modelo, "messages": mensagens, "temperature": temperatura, "max_tokens": max_tokens}
             if json_saida and self.provedores[c.provedor].get("json", True):  # NVIDIA: JSON pela instrução
                 corpo["response_format"] = {"type": "json_object"}
@@ -141,34 +207,68 @@ class Rodizio:
                 headers={"authorization": f"Bearer {c.valor}", "content-type": "application/json", "user-agent": AGENTE},
                 method="POST",
             )
-            c.chamadas += 1
+            t0 = self._relogio()
             try:
                 with self._abrir(req, timeout=90) as r:
                     j = json.loads(r.read().decode("utf-8"))
                 uso = (j.get("usage") or {}).get("total_tokens", 0)
-                c.tokens += uso
-                return {"conteudo": j["choices"][0]["message"]["content"] or "", "modelo": modelo, "chave": c.rotulo, "tokens": uso}
+                conteudo = j["choices"][0]["message"]["content"] or ""
+                self._registrar(c, ok=True, segundos=self._relogio() - t0, tokens=uso)
+                return {"conteudo": conteudo, "modelo": modelo, "chave": c.rotulo, "provedor": c.provedor, "tokens": uso}
             except urllib.error.HTTPError as e:
-                c.erros += 1
                 ra = float(e.headers.get("retry-after") or 0) if e.headers else 0
+                extra = {"segundos": self._relogio() - t0, "ok": False}
                 if e.code == 429:
-                    if ra > 600:  # limite diário do modelo nesta chave
-                        c.esgotados.add(modelo)
-                    c.livre_em = self._agora() + max(ra, 5)
+                    self._registrar(c, pausa=max(ra, 5), modelo_esgotado=modelo if ra > 600 else None, **extra)  # >10 min: limite diário
                 elif e.code in (401, 403):
-                    c.esgotados.update(self.provedores[c.provedor].get("preferidos", []))
+                    self._registrar(c, esgotar=self.provedores[c.provedor].get("preferidos", []), **extra)
                 elif e.code == 413:  # pedido grande demais para o limite por minuto: espera, sem esgotar o modelo
-                    c.livre_em = self._agora() + max(ra, 20)
+                    self._registrar(c, pausa=max(ra, 20), **extra)
                 elif e.code in (400, 404):
-                    c.esgotados.add(modelo)  # modelo retirado ou sem suporte a JSON
+                    self._registrar(c, modelo_esgotado=modelo, **extra)  # modelo retirado ou sem suporte a JSON
                 else:
-                    c.livre_em = self._agora() + 10
-            except (urllib.error.URLError, TimeoutError, KeyError, json.JSONDecodeError):
-                c.erros += 1
-                c.livre_em = self._agora() + 10
+                    self._registrar(c, pausa=10, **extra)
+            except (urllib.error.URLError, TimeoutError, KeyError, IndexError, TypeError, json.JSONDecodeError):
+                self._registrar(c, ok=False, segundos=self._relogio() - t0, pausa=10)
 
     def uso(self) -> list[dict]:
-        return [{"chave": c.rotulo, "chamadas": c.chamadas, "tokens": c.tokens, "erros": c.erros, "esgotados": sorted(c.esgotados)} for c in self.chaves]
+        with self._cond:
+            return [{"chave": c.rotulo, "provedor": c.provedor, "chamadas": c.chamadas, "ok": c.ok, "tokens": c.tokens, "erros": c.erros,
+                     "segundos": round(c.tempo, 3), "esgotados": sorted(c.esgotados)} for c in self.chaves]
+
+    def uso_por_provedor(self) -> dict:
+        return agregar_por_provedor(self.uso())
+
+
+def agregar_por_provedor(uso: list[dict]) -> dict:
+    """{provedor: {chaves, chamadas, ok, erros, tokens, tempo_medio_s}} a partir do uso por chave (sem expor chave)."""
+    out: dict = {}
+    for u in uso:
+        p = u.get("provedor") or str(u.get("chave", "?")).split("…")[0]
+        a = out.setdefault(p, {"chaves": 0, "chamadas": 0, "ok": 0, "erros": 0, "tokens": 0, "segundos": 0.0})
+        a["chaves"] += 1
+        for k in ("chamadas", "ok", "erros", "tokens"):
+            a[k] += int(u.get(k, 0))
+        a["segundos"] += float(u.get("segundos", 0.0))
+    for a in out.values():
+        feitas = a["ok"] + a["erros"]
+        a["tempo_medio_s"] = round(a["segundos"] / feitas, 2) if feitas else 0.0
+        del a["segundos"]
+    return out
+
+
+def mesclar_uso(a: list[dict], b: list[dict]) -> list[dict]:
+    """Soma dois relatórios de uso por chave (mesmo rótulo = mesma chave)."""
+    por = {u["chave"]: dict(u) for u in a}
+    for u in b:
+        if u["chave"] in por:
+            x = por[u["chave"]]
+            for k in ("chamadas", "ok", "erros", "tokens", "segundos"):
+                x[k] = round(x.get(k, 0) + u.get(k, 0), 3)
+            x["esgotados"] = sorted(set(x.get("esgotados", [])) | set(u.get("esgotados", [])))
+        else:
+            por[u["chave"]] = dict(u)
+    return list(por.values())
 
 
 def eh_gratuito(provedor: str, prov: dict, modelo: dict) -> bool:
