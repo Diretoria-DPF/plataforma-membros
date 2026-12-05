@@ -56688,13 +56688,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-olfactory-bulb-l",
+    "sid": "za:allen-olfactory-bulb-r",
     "englishName": "Allen_olfactory_bulb",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "l",
+    "side": "r",
     "bbox": {
       "min": [
         -0.009224087212430112,
@@ -56710,13 +56710,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-anterior-olfactory-nucleus-l",
+    "sid": "za:allen-anterior-olfactory-nucleus-r",
     "englishName": "Allen_anterior_olfactory_nucleus",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "l",
+    "side": "r",
     "bbox": {
       "min": [
         -0.01930475978330951,
@@ -56732,13 +56732,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-piriform-region-l",
+    "sid": "za:allen-piriform-region-r",
     "englishName": "Allen_piriform_region",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "l",
+    "side": "r",
     "bbox": {
       "min": [
         -0.035895202308893204,
@@ -56754,13 +56754,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-frontal-agranular-insular-cortex-area-fl-l",
+    "sid": "za:allen-frontal-agranular-insular-cortex-area-fl-r",
     "englishName": "Allen_frontal_agranular_insular_cortex_area_Fl",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "l",
+    "side": "r",
     "bbox": {
       "min": [
         -0.03730737417936325,
@@ -56776,13 +56776,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-temporal-agranular-insular-cortex-area-tl-l",
+    "sid": "za:allen-temporal-agranular-insular-cortex-area-tl-r",
     "englishName": "Allen_temporal_agranular_insular_cortex_area_Tl",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "l",
+    "side": "r",
     "bbox": {
       "min": [
         -0.039437346160411835,
@@ -56798,13 +56798,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-head-of-caudate-l",
+    "sid": "za:allen-head-of-caudate-r",
     "englishName": "Allen_head_of_caudate",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "l",
+    "side": "r",
     "bbox": {
       "min": [
         -0.023761934581585233,
@@ -56820,13 +56820,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-body-of-caudate-l",
+    "sid": "za:allen-body-of-caudate-r",
     "englishName": "Allen_body_of_caudate",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "l",
+    "side": "r",
     "bbox": {
       "min": [
         -0.028339750261669044,
@@ -56842,13 +56842,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-tail-of-caudate-l",
+    "sid": "za:allen-tail-of-caudate-r",
     "englishName": "Allen_tail_of_caudate",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "l",
+    "side": "r",
     "bbox": {
       "min": [
         -0.04089705684297686,
@@ -56864,13 +56864,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-putamen-l",
+    "sid": "za:allen-putamen-r",
     "englishName": "Allen_putamen",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "l",
+    "side": "r",
     "bbox": {
       "min": [
         -0.037807319410265564,
@@ -56886,13 +56886,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-nucleus-accumbens-l",
+    "sid": "za:allen-nucleus-accumbens-r",
     "englishName": "Allen_nucleus_accumbens",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "l",
+    "side": "r",
     "bbox": {
       "min": [
         -0.023612860590219498,
@@ -56908,13 +56908,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-external-segment-of-globus-pallidus-l",
+    "sid": "za:allen-external-segment-of-globus-pallidus-r",
     "englishName": "Allen_external_segment_of_globus_pallidus",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "l",
+    "side": "r",
     "bbox": {
       "min": [
         -0.03011026334631841,
@@ -56930,13 +56930,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-internal-segment-of-globus-pallidus-l",
+    "sid": "za:allen-internal-segment-of-globus-pallidus-r",
     "englishName": "Allen_internal_segment_of_globus_pallidus",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "l",
+    "side": "r",
     "bbox": {
       "min": [
         -0.027794211558910317,
@@ -56952,13 +56952,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-claustrum-l",
+    "sid": "za:allen-claustrum-r",
     "englishName": "Allen_claustrum",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "l",
+    "side": "r",
     "bbox": {
       "min": [
         -0.04026294075852234,
@@ -56974,13 +56974,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-basal-forebrain-l",
+    "sid": "za:allen-basal-forebrain-r",
     "englishName": "Allen_basal_forebrain",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "l",
+    "side": "r",
     "bbox": {
       "min": [
         -0.02763165906071663,
@@ -56996,13 +56996,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-septal-nuclei-l",
+    "sid": "za:allen-septal-nuclei-r",
     "englishName": "Allen_septal_nuclei",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "l",
+    "side": "r",
     "bbox": {
       "min": [
         -0.008052256686462495,
@@ -57018,13 +57018,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-amygdaloid-complex-l",
+    "sid": "za:allen-amygdaloid-complex-r",
     "englishName": "Allen_amygdaloid_complex",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "l",
+    "side": "r",
     "bbox": {
       "min": [
         -0.03715469490429873,
@@ -57040,13 +57040,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-anterior-amygdaloid-area-l",
+    "sid": "za:allen-anterior-amygdaloid-area-r",
     "englishName": "Allen_anterior_amygdaloid_area",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "l",
+    "side": "r",
     "bbox": {
       "min": [
         -0.03207102045416832,
@@ -57062,13 +57062,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-central-nuclear-group-l",
+    "sid": "za:allen-central-nuclear-group-r",
     "englishName": "Allen_central_nuclear_group",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "l",
+    "side": "r",
     "bbox": {
       "min": [
         -0.030878561435169954,
@@ -57084,13 +57084,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-lateral-nucleus-l",
+    "sid": "za:allen-lateral-nucleus-r",
     "englishName": "Allen_lateral_nucleus",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "l",
+    "side": "r",
     "bbox": {
       "min": [
         -0.037126507610082626,
@@ -57106,13 +57106,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-basolateral-nucleus-basal-nucleus-l",
+    "sid": "za:allen-basolateral-nucleus-basal-nucleus-r",
     "englishName": "Allen_basolateral_nucleus_basal_nucleus",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "l",
+    "side": "r",
     "bbox": {
       "min": [
         -0.034316372126340866,
@@ -57128,13 +57128,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-basomedial-nucleus-accessory-basal-nucleus-l",
+    "sid": "za:allen-basomedial-nucleus-accessory-basal-nucleus-r",
     "englishName": "Allen_basomedial_nucleus_accessory_basal_nucleus",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "l",
+    "side": "r",
     "bbox": {
       "min": [
         -0.02929854023528926,
@@ -57150,13 +57150,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-anterior-cortical-nucleus-l",
+    "sid": "za:allen-anterior-cortical-nucleus-r",
     "englishName": "Allen_anterior_cortical_nucleus",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "l",
+    "side": "r",
     "bbox": {
       "min": [
         -0.026193108409643173,
@@ -57172,13 +57172,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-posterior-cortical-nucleus-l",
+    "sid": "za:allen-posterior-cortical-nucleus-r",
     "englishName": "Allen_posterior_cortical_nucleus",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "l",
+    "side": "r",
     "bbox": {
       "min": [
         -0.025088617578148842,
@@ -57194,13 +57194,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-medial-nucleus-l",
+    "sid": "za:allen-medial-nucleus-r",
     "englishName": "Allen_medial_nucleus",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "l",
+    "side": "r",
     "bbox": {
       "min": [
         -0.027358862222588,
@@ -57216,13 +57216,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-amygdalohippocampal-area-l",
+    "sid": "za:allen-amygdalohippocampal-area-r",
     "englishName": "Allen_amygdalohippocampal_area",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "l",
+    "side": "r",
     "bbox": {
       "min": [
         -0.024494733661413193,
@@ -57238,13 +57238,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-bed-nucleus-of-stria-terminalis-l",
+    "sid": "za:allen-bed-nucleus-of-stria-terminalis-r",
     "englishName": "Allen_bed_nucleus_of_stria_terminalis",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "l",
+    "side": "r",
     "bbox": {
       "min": [
         -0.01711589061612129,
@@ -57260,13 +57260,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-thalamus-l",
+    "sid": "za:allen-thalamus-r",
     "englishName": "Allen_thalamus",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "l",
+    "side": "r",
     "bbox": {
       "min": [
         -0.030526422243093505,
@@ -57282,13 +57282,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-anterior-nuclear-complex-of-thalamus-l",
+    "sid": "za:allen-anterior-nuclear-complex-of-thalamus-r",
     "englishName": "Allen_anterior_nuclear_complex_of_thalamus",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "l",
+    "side": "r",
     "bbox": {
       "min": [
         -0.012432006653199316,
@@ -57304,13 +57304,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-lateral-dorsal-nucleus-of-thalamus-l",
+    "sid": "za:allen-lateral-dorsal-nucleus-of-thalamus-r",
     "englishName": "Allen_lateral_dorsal_nucleus_of_thalamus",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "l",
+    "side": "r",
     "bbox": {
       "min": [
         -0.01782788402525771,
@@ -57326,13 +57326,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-mediodorsal-nucleus-of-thalamus-l",
+    "sid": "za:allen-mediodorsal-nucleus-of-thalamus-r",
     "englishName": "Allen_mediodorsal_nucleus_of_thalamus",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "l",
+    "side": "r",
     "bbox": {
       "min": [
         -0.016456143041609878,
@@ -57348,13 +57348,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-reuniens-nucleus-medioventral-nucleus-of-thalamus-l",
+    "sid": "za:allen-reuniens-nucleus-medioventral-nucleus-of-thalamus-r",
     "englishName": "Allen_reuniens_nucleus_medioventral_nucleus_of_thalamus",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "l",
+    "side": "r",
     "bbox": {
       "min": [
         -0.008851531095505825,
@@ -57370,13 +57370,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-lateral-posterior-nucleus-of-thalamus-l",
+    "sid": "za:allen-lateral-posterior-nucleus-of-thalamus-r",
     "englishName": "Allen_lateral_posterior_nucleus_of_thalamus",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "l",
+    "side": "r",
     "bbox": {
       "min": [
         -0.027501411933775796,
@@ -57392,13 +57392,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-pulvinar-of-thalamus-l",
+    "sid": "za:allen-pulvinar-of-thalamus-r",
     "englishName": "Allen_pulvinar_of_thalamus",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "l",
+    "side": "r",
     "bbox": {
       "min": [
         -0.029124697094868625,
@@ -57414,13 +57414,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-ventral-anterior-nucleus-of-thalamus-l",
+    "sid": "za:allen-ventral-anterior-nucleus-of-thalamus-r",
     "englishName": "Allen_ventral_anterior_nucleus_of_thalamus",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "l",
+    "side": "r",
     "bbox": {
       "min": [
         -0.021054747595175248,
@@ -57436,13 +57436,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-ventral-lateral-nucleus-of-thalamus-l",
+    "sid": "za:allen-ventral-lateral-nucleus-of-thalamus-r",
     "englishName": "Allen_ventral_lateral_nucleus_of_thalamus",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "l",
+    "side": "r",
     "bbox": {
       "min": [
         -0.02375115127641418,
@@ -57458,13 +57458,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-ventral-posterior-lateral-nucleus-l",
+    "sid": "za:allen-ventral-posterior-lateral-nucleus-r",
     "englishName": "Allen_ventral_posterior_lateral_nucleus",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "l",
+    "side": "r",
     "bbox": {
       "min": [
         -0.027865533914343016,
@@ -57480,13 +57480,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-ventral-posterior-medial-nucleus-l",
+    "sid": "za:allen-ventral-posterior-medial-nucleus-r",
     "englishName": "Allen_ventral_posterior_medial_nucleus",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "l",
+    "side": "r",
     "bbox": {
       "min": [
         -0.019674001043377576,
@@ -57502,13 +57502,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-dorsal-lateral-geniculate-nucleus-l",
+    "sid": "za:allen-dorsal-lateral-geniculate-nucleus-r",
     "englishName": "Allen_dorsal_lateral_geniculate_nucleus",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "l",
+    "side": "r",
     "bbox": {
       "min": [
         -0.030316064802312817,
@@ -57524,13 +57524,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-medial-geniculate-nuclei-l",
+    "sid": "za:allen-medial-geniculate-nuclei-r",
     "englishName": "Allen_medial_geniculate_nuclei",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "l",
+    "side": "r",
     "bbox": {
       "min": [
         -0.024241073057055473,
@@ -57546,13 +57546,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-centromedian-nucleus-of-thalamus-l",
+    "sid": "za:allen-centromedian-nucleus-of-thalamus-r",
     "englishName": "Allen_centromedian_nucleus_of_thalamus",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "l",
+    "side": "r",
     "bbox": {
       "min": [
         -0.01792666306780861,
@@ -57568,13 +57568,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-parafascicular-nucleus-of-thalamus-l",
+    "sid": "za:allen-parafascicular-nucleus-of-thalamus-r",
     "englishName": "Allen_parafascicular_nucleus_of_thalamus",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "l",
+    "side": "r",
     "bbox": {
       "min": [
         -0.014222072065936718,
@@ -57590,13 +57590,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-habenular-nuclei-l",
+    "sid": "za:allen-habenular-nuclei-r",
     "englishName": "Allen_habenular_nuclei",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "l",
+    "side": "r",
     "bbox": {
       "min": [
         -0.011460059862275206,
@@ -57612,13 +57612,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-pineal-body-l",
+    "sid": "za:allen-pineal-body-r",
     "englishName": "Allen_pineal_body",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "l",
+    "side": "r",
     "bbox": {
       "min": [
         -0.008925396500402435,
@@ -57634,13 +57634,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-zona-incerta-l",
+    "sid": "za:allen-zona-incerta-r",
     "englishName": "Allen_zona_incerta",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "l",
+    "side": "r",
     "bbox": {
       "min": [
         -0.02565162628889084,
@@ -57656,13 +57656,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-supraoptic-region-of-hth-l",
+    "sid": "za:allen-supraoptic-region-of-hth-r",
     "englishName": "Allen_supraoptic_region_of_HTH",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "l",
+    "side": "r",
     "bbox": {
       "min": [
         -0.015561730828835458,
@@ -57678,13 +57678,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-preoptic-region-of-hth-l",
+    "sid": "za:allen-preoptic-region-of-hth-r",
     "englishName": "Allen_preoptic_region_of_HTH",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "l",
+    "side": "r",
     "bbox": {
       "min": [
         -0.012853855797049191,
@@ -57700,13 +57700,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-tuberal-region-of-hth-l",
+    "sid": "za:allen-tuberal-region-of-hth-r",
     "englishName": "Allen_tuberal_region_of_HTH",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "l",
+    "side": "r",
     "bbox": {
       "min": [
         -0.019068293106075496,
@@ -57722,13 +57722,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-white-matter-of-forebrain-l",
+    "sid": "za:allen-white-matter-of-forebrain-r",
     "englishName": "Allen_white_matter_of_forebrain",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "l",
+    "side": "r",
     "bbox": {
       "min": [
         -0.07136954448982291,
@@ -57744,13 +57744,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-anterior-commissure-l",
+    "sid": "za:allen-anterior-commissure-r",
     "englishName": "Allen_anterior_commissure",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "l",
+    "side": "r",
     "bbox": {
       "min": [
         -0.03451128304004669,
@@ -57766,13 +57766,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-corpus-callosum-l",
+    "sid": "za:allen-corpus-callosum-r",
     "englishName": "Allen_corpus_callosum",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "l",
+    "side": "r",
     "bbox": {
       "min": [
         -0.021439805051884024,
@@ -57788,13 +57788,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-fornix-l",
+    "sid": "za:allen-fornix-r",
     "englishName": "Allen_fornix",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "l",
+    "side": "r",
     "bbox": {
       "min": [
         -0.021767261827979743,
@@ -57810,13 +57810,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-mammillothalamic-tract-l",
+    "sid": "za:allen-mammillothalamic-tract-r",
     "englishName": "Allen_mammillothalamic_tract",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "l",
+    "side": "r",
     "bbox": {
       "min": [
         -0.011993298312134625,
@@ -57832,13 +57832,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-optic-tract-l",
+    "sid": "za:allen-optic-tract-r",
     "englishName": "Allen_optic_tract",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "l",
+    "side": "r",
     "bbox": {
       "min": [
         -0.02989207005327393,
@@ -57854,13 +57854,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-anterior-horn-of-lateral-ventricle-l",
+    "sid": "za:allen-anterior-horn-of-lateral-ventricle-r",
     "englishName": "Allen_anterior_horn_of_lateral_ventricle",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "l",
+    "side": "r",
     "bbox": {
       "min": [
         -0.021337140616744955,
@@ -57876,13 +57876,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-body-of-lateral-ventricle-l",
+    "sid": "za:allen-body-of-lateral-ventricle-r",
     "englishName": "Allen_body_of_lateral_ventricle",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "l",
+    "side": "r",
     "bbox": {
       "min": [
         -0.03207123537833988,
@@ -57898,13 +57898,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-posterior-horn-of-lateral-ventricle-l",
+    "sid": "za:allen-posterior-horn-of-lateral-ventricle-r",
     "englishName": "Allen_posterior_horn_of_lateral_ventricle",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "l",
+    "side": "r",
     "bbox": {
       "min": [
         -0.0378957013044908,
@@ -57920,13 +57920,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-inferior-horn-of-lateral-ventricle-l",
+    "sid": "za:allen-inferior-horn-of-lateral-ventricle-r",
     "englishName": "Allen_inferior_horn_of_lateral_ventricle",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "l",
+    "side": "r",
     "bbox": {
       "min": [
         -0.04362416221364657,
@@ -57942,13 +57942,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-third-ventricle-l",
+    "sid": "za:allen-third-ventricle-r",
     "englishName": "Allen_third_ventricle",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "l",
+    "side": "r",
     "bbox": {
       "min": [
         -0.008485599695775507,
@@ -57964,13 +57964,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-cerebellar-vermis-l",
+    "sid": "za:allen-cerebellar-vermis-r",
     "englishName": "Allen_cerebellar_vermis",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "l",
+    "side": "r",
     "bbox": {
       "min": [
         -0.014100236544548925,
@@ -57986,13 +57986,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-cerebellar-deep-nuclei-l",
+    "sid": "za:allen-cerebellar-deep-nuclei-r",
     "englishName": "Allen_cerebellar_deep_nuclei",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "l",
+    "side": "r",
     "bbox": {
       "min": [
         -0.025657380800392378,
@@ -58008,13 +58008,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-white-matter-of-hindbrain-l",
+    "sid": "za:allen-white-matter-of-hindbrain-r",
     "englishName": "Allen_white_matter_of_hindbrain",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "l",
+    "side": "r",
     "bbox": {
       "min": [
         -0.05497393576738044,
@@ -58030,13 +58030,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-olfactory-tract-l",
+    "sid": "za:allen-olfactory-tract-r",
     "englishName": "Allen_olfactory_tract",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "l",
+    "side": "r",
     "bbox": {
       "min": [
         -0.01626962727156957,
@@ -58052,13 +58052,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-primary-motor-cortex-l",
+    "sid": "za:allen-primary-motor-cortex-r",
     "englishName": "Allen_primary_motor_cortex",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "l",
+    "side": "r",
     "bbox": {
       "min": [
         -0.06709400065833354,
@@ -58074,13 +58074,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-superior-frontal-gyrus-l",
+    "sid": "za:allen-superior-frontal-gyrus-r",
     "englishName": "Allen_superior_frontal_gyrus",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "l",
+    "side": "r",
     "bbox": {
       "min": [
         -0.03530519952262756,
@@ -58096,13 +58096,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-middle-frontal-gyrus-l",
+    "sid": "za:allen-middle-frontal-gyrus-r",
     "englishName": "Allen_middle_frontal_gyrus",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "l",
+    "side": "r",
     "bbox": {
       "min": [
         -0.05671339328717845,
@@ -58118,13 +58118,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-inferior-frontal-gyrus-triangular-part-l",
+    "sid": "za:allen-inferior-frontal-gyrus-triangular-part-r",
     "englishName": "Allen_inferior_frontal_gyrus_triangular_part",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "l",
+    "side": "r",
     "bbox": {
       "min": [
         -0.06100053674957719,
@@ -58140,13 +58140,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-inferior-frontal-gyrus-opercular-part-l",
+    "sid": "za:allen-inferior-frontal-gyrus-opercular-part-r",
     "englishName": "Allen_inferior_frontal_gyrus_opercular_part",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "l",
+    "side": "r",
     "bbox": {
       "min": [
         -0.062286386886019764,
@@ -58162,13 +58162,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-gyrus-rectus-straight-gyrus-l",
+    "sid": "za:allen-gyrus-rectus-straight-gyrus-r",
     "englishName": "Allen_gyrus_rectus_straight_gyrus",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "l",
+    "side": "r",
     "bbox": {
       "min": [
         -0.017431137610291133,
@@ -58184,13 +58184,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-medial-orbital-gyrus-l",
+    "sid": "za:allen-medial-orbital-gyrus-r",
     "englishName": "Allen_medial_orbital_gyrus",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "l",
+    "side": "r",
     "bbox": {
       "min": [
         -0.028759829042536298,
@@ -58206,13 +58206,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-anterior-intermediate-orbital-gyrus-l",
+    "sid": "za:allen-anterior-intermediate-orbital-gyrus-r",
     "englishName": "Allen_anterior_intermediate_orbital_gyrus",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "l",
+    "side": "r",
     "bbox": {
       "min": [
         -0.04051625022026181,
@@ -58228,13 +58228,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-posterior-intermediate-orbital-gyrus-l",
+    "sid": "za:allen-posterior-intermediate-orbital-gyrus-r",
     "englishName": "Allen_posterior_intermediate_orbital_gyrus",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "l",
+    "side": "r",
     "bbox": {
       "min": [
         -0.046842505102457306,
@@ -58250,13 +58250,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-lateral-orbital-gyrus-l",
+    "sid": "za:allen-lateral-orbital-gyrus-r",
     "englishName": "Allen_lateral_orbital_gyrus",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "l",
+    "side": "r",
     "bbox": {
       "min": [
         -0.05552327104773494,
@@ -58272,13 +58272,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-paracentral-lobule-rostral-part-l",
+    "sid": "za:allen-paracentral-lobule-rostral-part-r",
     "englishName": "Allen_paracentral_lobule_rostral_part",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "l",
+    "side": "r",
     "bbox": {
       "min": [
         -0.023381669481912233,
@@ -58294,13 +58294,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-frontal-operculum-l",
+    "sid": "za:allen-frontal-operculum-r",
     "englishName": "Allen_frontal_operculum",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "l",
+    "side": "r",
     "bbox": {
       "min": [
         -0.05301547128513101,
@@ -58316,13 +58316,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-postcentral-gyrus-l",
+    "sid": "za:allen-postcentral-gyrus-r",
     "englishName": "Allen_postcentral_gyrus",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "l",
+    "side": "r",
     "bbox": {
       "min": [
         -0.0711183691448811,
@@ -58338,13 +58338,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-supraparietal-lobule-l",
+    "sid": "za:allen-supraparietal-lobule-r",
     "englishName": "Allen_supraparietal_lobule",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "l",
+    "side": "r",
     "bbox": {
       "min": [
         -0.04983778802418946,
@@ -58360,13 +58360,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-supramarginal-gyrus-l",
+    "sid": "za:allen-supramarginal-gyrus-r",
     "englishName": "Allen_supramarginal_gyrus",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "l",
+    "side": "r",
     "bbox": {
       "min": [
         -0.07189075029939873,
@@ -58382,13 +58382,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-angular-gyrus-l",
+    "sid": "za:allen-angular-gyrus-r",
     "englishName": "Allen_angular_gyrus",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "l",
+    "side": "r",
     "bbox": {
       "min": [
         -0.0693960688436601,
@@ -58404,13 +58404,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-precuneus-l",
+    "sid": "za:allen-precuneus-r",
     "englishName": "Allen_precuneus",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "l",
+    "side": "r",
     "bbox": {
       "min": [
         -0.03399076370789438,
@@ -58426,13 +58426,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-paracentral-lobule-caudal-part-l",
+    "sid": "za:allen-paracentral-lobule-caudal-part-r",
     "englishName": "Allen_paracentral_lobule_caudal_part",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "l",
+    "side": "r",
     "bbox": {
       "min": [
         -0.024163900833335267,
@@ -58448,13 +58448,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-superior-temporal-gyrus-l",
+    "sid": "za:allen-superior-temporal-gyrus-r",
     "englishName": "Allen_superior_temporal_gyrus",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "l",
+    "side": "r",
     "bbox": {
       "min": [
         -0.07390546727848571,
@@ -58470,13 +58470,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-middle-temporal-gyrus-l",
+    "sid": "za:allen-middle-temporal-gyrus-r",
     "englishName": "Allen_middle_temporal_gyrus",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "l",
+    "side": "r",
     "bbox": {
       "min": [
         -0.07464811284750815,
@@ -58492,13 +58492,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-inferior-temporal-gyrus-l",
+    "sid": "za:allen-inferior-temporal-gyrus-r",
     "englishName": "Allen_inferior_temporal_gyrus",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "l",
+    "side": "r",
     "bbox": {
       "min": [
         -0.07147089884004126,
@@ -58514,13 +58514,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-occipitotemporal-fusiform-gyrus-temporal-part-l",
+    "sid": "za:allen-occipitotemporal-fusiform-gyrus-temporal-part-r",
     "englishName": "Allen_occipitotemporal_fusiform_gyrus_temporal_part",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "l",
+    "side": "r",
     "bbox": {
       "min": [
         -0.05757558094726688,
@@ -58536,13 +58536,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-transverse-temporal-gyrus-heschls-gyrus-l",
+    "sid": "za:allen-transverse-temporal-gyrus-heschls-gyrus-r",
     "englishName": "Allen_transverse_temporal_gyrus_Heschls_gyrus",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "l",
+    "side": "r",
     "bbox": {
       "min": [
         -0.0639810466691913,
@@ -58558,13 +58558,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-planum-temporale-l",
+    "sid": "za:allen-planum-temporale-r",
     "englishName": "Allen_planum_temporale",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "l",
+    "side": "r",
     "bbox": {
       "min": [
         -0.06671078737288423,
@@ -58580,13 +58580,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-temporal-pole-l",
+    "sid": "za:allen-temporal-pole-r",
     "englishName": "Allen_temporal_pole",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "l",
+    "side": "r",
     "bbox": {
       "min": [
         -0.056556883644287945,
@@ -58602,13 +58602,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-planum-polare-l",
+    "sid": "za:allen-planum-polare-r",
     "englishName": "Allen_planum_polare",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "l",
+    "side": "r",
     "bbox": {
       "min": [
         -0.06147521121759563,
@@ -58624,13 +58624,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-occipital-pole-l",
+    "sid": "za:allen-occipital-pole-r",
     "englishName": "Allen_occipital_pole",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "l",
+    "side": "r",
     "bbox": {
       "min": [
         -0.037070160853449774,
@@ -58646,13 +58646,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-cuneus-l",
+    "sid": "za:allen-cuneus-r",
     "englishName": "Allen_cuneus",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "l",
+    "side": "r",
     "bbox": {
       "min": [
         -0.03292298808015268,
@@ -58668,13 +58668,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-lingual-gyrus-medial-occipitotemporal-gyrus-l",
+    "sid": "za:allen-lingual-gyrus-medial-occipitotemporal-gyrus-r",
     "englishName": "Allen_lingual_gyrus_medial_occipitotemporal_gyrus",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "l",
+    "side": "r",
     "bbox": {
       "min": [
         -0.03930200121871438,
@@ -58690,13 +58690,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-lateral-occipitotemporal-fusiform-gyrus-occipital-part-l",
+    "sid": "za:allen-lateral-occipitotemporal-fusiform-gyrus-occipital-part-r",
     "englishName": "Allen_lateral_occipitotemporal_fusiform_gyrus_occipital_part",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "l",
+    "side": "r",
     "bbox": {
       "min": [
         -0.05815870687365532,
@@ -58712,13 +58712,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-inferior-occipital-gyrus-l",
+    "sid": "za:allen-inferior-occipital-gyrus-r",
     "englishName": "Allen_inferior_occipital_gyrus",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "l",
+    "side": "r",
     "bbox": {
       "min": [
         -0.06146711379309637,
@@ -58734,13 +58734,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-superior-occipital-gyrus-l",
+    "sid": "za:allen-superior-occipital-gyrus-r",
     "englishName": "Allen_superior_occipital_gyrus",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "l",
+    "side": "r",
     "bbox": {
       "min": [
         -0.05509749872496965,
@@ -58756,13 +58756,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-cingulate-gyrus-rostral-anterior-part-l",
+    "sid": "za:allen-cingulate-gyrus-rostral-anterior-part-r",
     "englishName": "Allen_cingulate_gyrus_rostral_anterior_part",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "l",
+    "side": "r",
     "bbox": {
       "min": [
         -0.01741536746374951,
@@ -58778,13 +58778,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-cingulate-gyrus-caudal-posterior-part-l",
+    "sid": "za:allen-cingulate-gyrus-caudal-posterior-part-r",
     "englishName": "Allen_cingulate_gyrus_caudal_posterior_part",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "l",
+    "side": "r",
     "bbox": {
       "min": [
         -0.03157036664654292,
@@ -58800,13 +58800,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-ingulo-parahippocampal-isthmus-l",
+    "sid": "za:allen-ingulo-parahippocampal-isthmus-r",
     "englishName": "Allen_ingulo_parahippocampal_isthmus",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "l",
+    "side": "r",
     "bbox": {
       "min": [
         -0.025842813774943352,
@@ -58822,13 +58822,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-subcallosal-gyrus-parolfactory-gyrus-l",
+    "sid": "za:allen-subcallosal-gyrus-parolfactory-gyrus-r",
     "englishName": "Allen_subcallosal_gyrus_parolfactory_gyrus",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "l",
+    "side": "r",
     "bbox": {
       "min": [
         -0.011463432701451046,
@@ -58844,13 +58844,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-anterior-parahippocampal-gyrus-l",
+    "sid": "za:allen-anterior-parahippocampal-gyrus-r",
     "englishName": "Allen_anterior_parahippocampal_gyrus",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "l",
+    "side": "r",
     "bbox": {
       "min": [
         -0.03920243107060182,
@@ -58866,13 +58866,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-posterior-parahippocampal-gyrus-l",
+    "sid": "za:allen-posterior-parahippocampal-gyrus-r",
     "englishName": "Allen_posterior_parahippocampal_gyrus",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "l",
+    "side": "r",
     "bbox": {
       "min": [
         -0.03970725539638907,
@@ -58888,13 +58888,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-gyrus-ambiens-l",
+    "sid": "za:allen-gyrus-ambiens-r",
     "englishName": "Allen_gyrus_ambiens",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "l",
+    "side": "r",
     "bbox": {
       "min": [
         -0.021377015173051846,
@@ -58910,13 +58910,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-long-insular-gyri-l",
+    "sid": "za:allen-long-insular-gyri-r",
     "englishName": "Allen_long_insular_gyri",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "l",
+    "side": "r",
     "bbox": {
       "min": [
         -0.04799977563984178,
@@ -58932,13 +58932,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-short-insular-gyri-l",
+    "sid": "za:allen-short-insular-gyri-r",
     "englishName": "Allen_short_insular_gyri",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "l",
+    "side": "r",
     "bbox": {
       "min": [
         -0.048534148626239136,
@@ -58954,13 +58954,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-limen-insula-l",
+    "sid": "za:allen-limen-insula-r",
     "englishName": "Allen_limen_insula",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "l",
+    "side": "r",
     "bbox": {
       "min": [
         -0.04249800741672516,
@@ -58976,13 +58976,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-pretectal-region-l",
+    "sid": "za:allen-pretectal-region-r",
     "englishName": "Allen_pretectal_region",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "l",
+    "side": "r",
     "bbox": {
       "min": [
         -0.01915615424513817,
@@ -58998,13 +58998,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-substantia-nigra-l",
+    "sid": "za:allen-substantia-nigra-r",
     "englishName": "Allen_substantia_nigra",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "l",
+    "side": "r",
     "bbox": {
       "min": [
         -0.019768650839515386,
@@ -59020,13 +59020,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-superior-colliculus-l",
+    "sid": "za:allen-superior-colliculus-r",
     "englishName": "Allen_superior_colliculus",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "l",
+    "side": "r",
     "bbox": {
       "min": [
         -0.016452549025416374,
@@ -59042,13 +59042,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-cerebral-peduncle-crus-cerebri-l",
+    "sid": "za:allen-cerebral-peduncle-crus-cerebri-r",
     "englishName": "Allen_cerebral_peduncle_crus_cerebri",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "l",
+    "side": "r",
     "bbox": {
       "min": [
         -0.02601303562854649,
@@ -59064,13 +59064,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-superior-cerebellar-peduncle-brachium-conjunctivum-l",
+    "sid": "za:allen-superior-cerebellar-peduncle-brachium-conjunctivum-r",
     "englishName": "Allen_superior_cerebellar_peduncle_brachium_conjunctivum",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "l",
+    "side": "r",
     "bbox": {
       "min": [
         -0.015586950071869433,
@@ -59086,13 +59086,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-cerebral-aqueduct-l",
+    "sid": "za:allen-cerebral-aqueduct-r",
     "englishName": "Allen_cerebral_aqueduct",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "l",
+    "side": "r",
     "bbox": {
       "min": [
         -0.009115422820904264,
@@ -59108,13 +59108,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-paravermis-of-cerebellum-l",
+    "sid": "za:allen-paravermis-of-cerebellum-r",
     "englishName": "Allen_paravermis_of_cerebellum",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "l",
+    "side": "r",
     "bbox": {
       "min": [
         -0.02403727289379961,
@@ -59130,13 +59130,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-lateral-hemisphere-of-cerebellum-l",
+    "sid": "za:allen-lateral-hemisphere-of-cerebellum-r",
     "englishName": "Allen_lateral_hemisphere_of_cerebellum",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "l",
+    "side": "r",
     "bbox": {
       "min": [
         -0.06193691165587706,
@@ -59152,13 +59152,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-basilar-part-of-pons-l",
+    "sid": "za:allen-basilar-part-of-pons-r",
     "englishName": "Allen_basilar_part_of_pons",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "l",
+    "side": "r",
     "bbox": {
       "min": [
         -0.025805163945479236,
@@ -59174,13 +59174,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-pontine-tegmentum-l",
+    "sid": "za:allen-pontine-tegmentum-r",
     "englishName": "Allen_pontine_tegmentum",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "l",
+    "side": "r",
     "bbox": {
       "min": [
         -0.018686782500152117,
@@ -59196,13 +59196,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-pyramidal-part-of-medulla-oblongata-l",
+    "sid": "za:allen-pyramidal-part-of-medulla-oblongata-r",
     "englishName": "Allen_pyramidal_part_of_medulla_oblongata",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "l",
+    "side": "r",
     "bbox": {
       "min": [
         -0.012812398346318907,
@@ -59218,13 +59218,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-tegmentum-of-medulla-oblongata-l",
+    "sid": "za:allen-tegmentum-of-medulla-oblongata-r",
     "englishName": "Allen_tegmentum_of_medulla_oblongata",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "l",
+    "side": "r",
     "bbox": {
       "min": [
         -0.0175346150355944,
@@ -59240,13 +59240,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-inferior-olive-l",
+    "sid": "za:allen-inferior-olive-r",
     "englishName": "Allen_inferior_olive",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "l",
+    "side": "r",
     "bbox": {
       "min": [
         -0.016385391866835165,
@@ -59262,13 +59262,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-middle-cerebellar-peduncle-l",
+    "sid": "za:allen-middle-cerebellar-peduncle-r",
     "englishName": "Allen_middle_cerebellar_peduncle",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "l",
+    "side": "r",
     "bbox": {
       "min": [
         -0.03240771219134331,
@@ -59284,13 +59284,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-fourth-ventricle-l",
+    "sid": "za:allen-fourth-ventricle-r",
     "englishName": "Allen_fourth_ventricle",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "l",
+    "side": "r",
     "bbox": {
       "min": [
         -0.020143427857475707,
@@ -59306,13 +59306,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-central-canal-of-medulla-oblongata-l",
+    "sid": "za:allen-central-canal-of-medulla-oblongata-r",
     "englishName": "Allen_central_canal_of_medulla_oblongata",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "l",
+    "side": "r",
     "bbox": {
       "min": [
         -0.008478214631214837,
@@ -59328,13 +59328,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-midline-nuclear-complex-l",
+    "sid": "za:allen-midline-nuclear-complex-r",
     "englishName": "Allen_midline_nuclear_complex",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "l",
+    "side": "r",
     "bbox": {
       "min": [
         -0.010326537254533641,
@@ -59350,13 +59350,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-lateral-olfactory-gyrus-l",
+    "sid": "za:allen-lateral-olfactory-gyrus-r",
     "englishName": "Allen_lateral_olfactory_gyrus",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "l",
+    "side": "r",
     "bbox": {
       "min": [
         -0.029901688918471336,
@@ -59372,13 +59372,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-parietal-operculum-l",
+    "sid": "za:allen-parietal-operculum-r",
     "englishName": "Allen_parietal_operculum",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "l",
+    "side": "r",
     "bbox": {
       "min": [
         -0.06392540248607091,
@@ -59394,13 +59394,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-optic-radiation-l",
+    "sid": "za:allen-optic-radiation-r",
     "englishName": "Allen_optic_radiation",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "l",
+    "side": "r",
     "bbox": {
       "min": [
         -0.03835365591704833,
@@ -59416,13 +59416,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-posteroventral-putamen-l",
+    "sid": "za:allen-posteroventral-putamen-r",
     "englishName": "Allen_posteroventral_putamen",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "l",
+    "side": "r",
     "bbox": {
       "min": [
         -0.020391187457276458,
@@ -59438,13 +59438,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-atrium-of-lateral-ventricle-l",
+    "sid": "za:allen-atrium-of-lateral-ventricle-r",
     "englishName": "Allen_atrium_of_lateral_ventricle",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "l",
+    "side": "r",
     "bbox": {
       "min": [
         -0.01585618104997301,
@@ -59460,13 +59460,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-paracingulate-gyrus-l",
+    "sid": "za:allen-paracingulate-gyrus-r",
     "englishName": "Allen_paracingulate_gyrus",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "l",
+    "side": "r",
     "bbox": {
       "min": [
         -0.044849470257759094,
@@ -59482,13 +59482,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-rostral-gyrus-l",
+    "sid": "za:allen-rostral-gyrus-r",
     "englishName": "Allen_rostral_gyrus",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "l",
+    "side": "r",
     "bbox": {
       "min": [
         -0.030228218453563292,
@@ -59504,13 +59504,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-frontomarginal-gyrus-l",
+    "sid": "za:allen-frontomarginal-gyrus-r",
     "englishName": "Allen_frontomarginal_gyrus",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "l",
+    "side": "r",
     "bbox": {
       "min": [
         -0.04778700298032117,
@@ -59526,13 +59526,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-frontal-pole-l",
+    "sid": "za:allen-frontal-pole-r",
     "englishName": "Allen_frontal_pole",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "l",
+    "side": "r",
     "bbox": {
       "min": [
         -0.04884200255082495,
@@ -59548,13 +59548,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-inferior-cerebellar-peduncle-l",
+    "sid": "za:allen-inferior-cerebellar-peduncle-r",
     "englishName": "Allen_inferior_cerebellar_peduncle",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "l",
+    "side": "r",
     "bbox": {
       "min": [
         -0.02079438242957448,
@@ -59570,13 +59570,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-perirhinal-gyrus-rostral-part-of-fugt-l",
+    "sid": "za:allen-perirhinal-gyrus-rostral-part-of-fugt-r",
     "englishName": "Allen_perirhinal_gyrus_rostral_part_of_FuGt",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "l",
+    "side": "r",
     "bbox": {
       "min": [
         -0.04139574916917521,
@@ -59592,13 +59592,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-head-of-hippocampus-l",
+    "sid": "za:allen-head-of-hippocampus-r",
     "englishName": "Allen_head_of_hippocampus",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "l",
+    "side": "r",
     "bbox": {
       "min": [
         -0.04055546224117279,
@@ -59614,13 +59614,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-body-of-hippocampus-l",
+    "sid": "za:allen-body-of-hippocampus-r",
     "englishName": "Allen_body_of_hippocampus",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "l",
+    "side": "r",
     "bbox": {
       "min": [
         -0.040885962545871735,
@@ -59636,13 +59636,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-tail-of-hippocampus-l",
+    "sid": "za:allen-tail-of-hippocampus-r",
     "englishName": "Allen_tail_of_hippocampus",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "l",
+    "side": "r",
     "bbox": {
       "min": [
         -0.04009249433875084,
@@ -59658,13 +59658,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-olfactory-bulb-r",
+    "sid": "za:allen-olfactory-bulb-l",
     "englishName": "Allen_olfactory_bulb",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "r",
+    "side": "l",
     "bbox": {
       "min": [
         -0.00234105074402808,
@@ -59680,13 +59680,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-anterior-olfactory-nucleus-r",
+    "sid": "za:allen-anterior-olfactory-nucleus-l",
     "englishName": "Allen_anterior_olfactory_nucleus",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "r",
+    "side": "l",
     "bbox": {
       "min": [
         0.004642379960551368,
@@ -59702,13 +59702,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-piriform-region-r",
+    "sid": "za:allen-piriform-region-l",
     "englishName": "Allen_piriform_region",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "r",
+    "side": "l",
     "bbox": {
       "min": [
         0.010794274508953094,
@@ -59724,13 +59724,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-frontal-agranular-insular-cortex-area-fl-r",
+    "sid": "za:allen-frontal-agranular-insular-cortex-area-fl-l",
     "englishName": "Allen_frontal_agranular_insular_cortex_area_Fl",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "r",
+    "side": "l",
     "bbox": {
       "min": [
         0.01966133527457714,
@@ -59746,13 +59746,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-temporal-agranular-insular-cortex-area-tl-r",
+    "sid": "za:allen-temporal-agranular-insular-cortex-area-tl-l",
     "englishName": "Allen_temporal_agranular_insular_cortex_area_Tl",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "r",
+    "side": "l",
     "bbox": {
       "min": [
         0.016794433817267418,
@@ -59768,13 +59768,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-head-of-caudate-r",
+    "sid": "za:allen-head-of-caudate-l",
     "englishName": "Allen_head_of_caudate",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "r",
+    "side": "l",
     "bbox": {
       "min": [
         -0.000491697767335389,
@@ -59790,13 +59790,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-body-of-caudate-r",
+    "sid": "za:allen-body-of-caudate-l",
     "englishName": "Allen_body_of_caudate",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "r",
+    "side": "l",
     "bbox": {
       "min": [
         0.0032756549291107252,
@@ -59812,13 +59812,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-tail-of-caudate-r",
+    "sid": "za:allen-tail-of-caudate-l",
     "englishName": "Allen_tail_of_caudate",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "r",
+    "side": "l",
     "bbox": {
       "min": [
         0.01130427133589999,
@@ -59834,13 +59834,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-putamen-r",
+    "sid": "za:allen-putamen-l",
     "englishName": "Allen_putamen",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "r",
+    "side": "l",
     "bbox": {
       "min": [
         0.008266256365947926,
@@ -59856,13 +59856,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-nucleus-accumbens-r",
+    "sid": "za:allen-nucleus-accumbens-l",
     "englishName": "Allen_nucleus_accumbens",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "r",
+    "side": "l",
     "bbox": {
       "min": [
         -0.0016612359322607517,
@@ -59878,13 +59878,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-external-segment-of-globus-pallidus-r",
+    "sid": "za:allen-external-segment-of-globus-pallidus-l",
     "englishName": "Allen_external_segment_of_globus_pallidus",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "r",
+    "side": "l",
     "bbox": {
       "min": [
         0.004449363914734063,
@@ -59900,13 +59900,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-internal-segment-of-globus-pallidus-r",
+    "sid": "za:allen-internal-segment-of-globus-pallidus-l",
     "englishName": "Allen_internal_segment_of_globus_pallidus",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "r",
+    "side": "l",
     "bbox": {
       "min": [
         0.004762182026916145,
@@ -59922,13 +59922,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-claustrum-r",
+    "sid": "za:allen-claustrum-l",
     "englishName": "Allen_claustrum",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "r",
+    "side": "l",
     "bbox": {
       "min": [
         0.015838392583064586,
@@ -59944,13 +59944,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-basal-forebrain-r",
+    "sid": "za:allen-basal-forebrain-l",
     "englishName": "Allen_basal_forebrain",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "r",
+    "side": "l",
     "bbox": {
       "min": [
         -0.004453021567314863,
@@ -59966,13 +59966,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-septal-nuclei-r",
+    "sid": "za:allen-septal-nuclei-l",
     "englishName": "Allen_septal_nuclei",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "r",
+    "side": "l",
     "bbox": {
       "min": [
         -0.005542746093117756,
@@ -59988,13 +59988,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-amygdaloid-complex-r",
+    "sid": "za:allen-amygdaloid-complex-l",
     "englishName": "Allen_amygdaloid_complex",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "r",
+    "side": "l",
     "bbox": {
       "min": [
         0.009661695826491713,
@@ -60010,13 +60010,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-anterior-amygdaloid-area-r",
+    "sid": "za:allen-anterior-amygdaloid-area-l",
     "englishName": "Allen_anterior_amygdaloid_area",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "r",
+    "side": "l",
     "bbox": {
       "min": [
         0.012816792353987694,
@@ -60032,13 +60032,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-central-nuclear-group-r",
+    "sid": "za:allen-central-nuclear-group-l",
     "englishName": "Allen_central_nuclear_group",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "r",
+    "side": "l",
     "bbox": {
       "min": [
         0.015147735699567292,
@@ -60054,13 +60054,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-lateral-nucleus-r",
+    "sid": "za:allen-lateral-nucleus-l",
     "englishName": "Allen_lateral_nucleus",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "r",
+    "side": "l",
     "bbox": {
       "min": [
         0.013564788736402988,
@@ -60076,13 +60076,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-basolateral-nucleus-basal-nucleus-r",
+    "sid": "za:allen-basolateral-nucleus-basal-nucleus-l",
     "englishName": "Allen_basolateral_nucleus_basal_nucleus",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "r",
+    "side": "l",
     "bbox": {
       "min": [
         0.00900632981210947,
@@ -60098,13 +60098,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-basomedial-nucleus-accessory-basal-nucleus-r",
+    "sid": "za:allen-basomedial-nucleus-accessory-basal-nucleus-l",
     "englishName": "Allen_basomedial_nucleus_accessory_basal_nucleus",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "r",
+    "side": "l",
     "bbox": {
       "min": [
         0.010894900501407866,
@@ -60120,13 +60120,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-anterior-cortical-nucleus-r",
+    "sid": "za:allen-anterior-cortical-nucleus-l",
     "englishName": "Allen_anterior_cortical_nucleus",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "r",
+    "side": "l",
     "bbox": {
       "min": [
         0.006702415179461241,
@@ -60142,13 +60142,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-posterior-cortical-nucleus-r",
+    "sid": "za:allen-posterior-cortical-nucleus-l",
     "englishName": "Allen_posterior_cortical_nucleus",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "r",
+    "side": "l",
     "bbox": {
       "min": [
         0.00733308307826519,
@@ -60164,13 +60164,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-medial-nucleus-r",
+    "sid": "za:allen-medial-nucleus-l",
     "englishName": "Allen_medial_nucleus",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "r",
+    "side": "l",
     "bbox": {
       "min": [
         0.011484936364354905,
@@ -60186,13 +60186,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-amygdalohippocampal-area-r",
+    "sid": "za:allen-amygdalohippocampal-area-l",
     "englishName": "Allen_amygdalohippocampal_area",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "r",
+    "side": "l",
     "bbox": {
       "min": [
         0.005993681028485298,
@@ -60208,13 +60208,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-bed-nucleus-of-stria-terminalis-r",
+    "sid": "za:allen-bed-nucleus-of-stria-terminalis-l",
     "englishName": "Allen_bed_nucleus_of_stria_terminalis",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "r",
+    "side": "l",
     "bbox": {
       "min": [
         -0.002737687022127679,
@@ -60230,13 +60230,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-thalamus-r",
+    "sid": "za:allen-thalamus-l",
     "englishName": "Allen_thalamus",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "r",
+    "side": "l",
     "bbox": {
       "min": [
         -0.005628645580022514,
@@ -60252,13 +60252,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-anterior-nuclear-complex-of-thalamus-r",
+    "sid": "za:allen-anterior-nuclear-complex-of-thalamus-l",
     "englishName": "Allen_anterior_nuclear_complex_of_thalamus",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "r",
+    "side": "l",
     "bbox": {
       "min": [
         -0.003608019882782542,
@@ -60274,13 +60274,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-lateral-dorsal-nucleus-of-thalamus-r",
+    "sid": "za:allen-lateral-dorsal-nucleus-of-thalamus-l",
     "englishName": "Allen_lateral_dorsal_nucleus_of_thalamus",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "r",
+    "side": "l",
     "bbox": {
       "min": [
         -0.0016856944358865406,
@@ -60296,13 +60296,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-mediodorsal-nucleus-of-thalamus-r",
+    "sid": "za:allen-mediodorsal-nucleus-of-thalamus-l",
     "englishName": "Allen_mediodorsal_nucleus_of_thalamus",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "r",
+    "side": "l",
     "bbox": {
       "min": [
         -0.004055282200173066,
@@ -60318,13 +60318,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-reuniens-nucleus-medioventral-nucleus-of-thalamus-r",
+    "sid": "za:allen-reuniens-nucleus-medioventral-nucleus-of-thalamus-l",
     "englishName": "Allen_reuniens_nucleus_medioventral_nucleus_of_thalamus",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "r",
+    "side": "l",
     "bbox": {
       "min": [
         -0.005760005264097033,
@@ -60340,13 +60340,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-lateral-posterior-nucleus-of-thalamus-r",
+    "sid": "za:allen-lateral-posterior-nucleus-of-thalamus-l",
     "englishName": "Allen_lateral_posterior_nucleus_of_thalamus",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "r",
+    "side": "l",
     "bbox": {
       "min": [
         0.005298604583077795,
@@ -60362,13 +60362,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-pulvinar-of-thalamus-r",
+    "sid": "za:allen-pulvinar-of-thalamus-l",
     "englishName": "Allen_pulvinar_of_thalamus",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "r",
+    "side": "l",
     "bbox": {
       "min": [
         -0.0001669492989029124,
@@ -60384,13 +60384,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-ventral-anterior-nucleus-of-thalamus-r",
+    "sid": "za:allen-ventral-anterior-nucleus-of-thalamus-l",
     "englishName": "Allen_ventral_anterior_nucleus_of_thalamus",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "r",
+    "side": "l",
     "bbox": {
       "min": [
         -0.003089292520512596,
@@ -60406,13 +60406,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-ventral-lateral-nucleus-of-thalamus-r",
+    "sid": "za:allen-ventral-lateral-nucleus-of-thalamus-l",
     "englishName": "Allen_ventral_lateral_nucleus_of_thalamus",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "r",
+    "side": "l",
     "bbox": {
       "min": [
         0.0012284265650220928,
@@ -60428,13 +60428,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-ventral-posterior-lateral-nucleus-r",
+    "sid": "za:allen-ventral-posterior-lateral-nucleus-l",
     "englishName": "Allen_ventral_posterior_lateral_nucleus",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "r",
+    "side": "l",
     "bbox": {
       "min": [
         0.0042561122237132236,
@@ -60450,13 +60450,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-ventral-posterior-medial-nucleus-r",
+    "sid": "za:allen-ventral-posterior-medial-nucleus-l",
     "englishName": "Allen_ventral_posterior_medial_nucleus",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "r",
+    "side": "l",
     "bbox": {
       "min": [
         0.0015348368116836816,
@@ -60472,13 +60472,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-dorsal-lateral-geniculate-nucleus-r",
+    "sid": "za:allen-dorsal-lateral-geniculate-nucleus-l",
     "englishName": "Allen_dorsal_lateral_geniculate_nucleus",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "r",
+    "side": "l",
     "bbox": {
       "min": [
         0.011704630300686981,
@@ -60494,13 +60494,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-medial-geniculate-nuclei-r",
+    "sid": "za:allen-medial-geniculate-nuclei-l",
     "englishName": "Allen_medial_geniculate_nuclei",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "r",
+    "side": "l",
     "bbox": {
       "min": [
         0.00530049717053771,
@@ -60516,13 +60516,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-centromedian-nucleus-of-thalamus-r",
+    "sid": "za:allen-centromedian-nucleus-of-thalamus-l",
     "englishName": "Allen_centromedian_nucleus_of_thalamus",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "r",
+    "side": "l",
     "bbox": {
       "min": [
         -0.0003881423990235431,
@@ -60538,13 +60538,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-parafascicular-nucleus-of-thalamus-r",
+    "sid": "za:allen-parafascicular-nucleus-of-thalamus-l",
     "englishName": "Allen_parafascicular_nucleus_of_thalamus",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "r",
+    "side": "l",
     "bbox": {
       "min": [
         -0.0026474408092709745,
@@ -60560,13 +60560,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-habenular-nuclei-r",
+    "sid": "za:allen-habenular-nuclei-l",
     "englishName": "Allen_habenular_nuclei",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "r",
+    "side": "l",
     "bbox": {
       "min": [
         -0.0051403709979466,
@@ -60582,13 +60582,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-pineal-body-r",
+    "sid": "za:allen-pineal-body-l",
     "englishName": "Allen_pineal_body",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "r",
+    "side": "l",
     "bbox": {
       "min": [
         -0.007042521961395249,
@@ -60604,13 +60604,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-zona-incerta-r",
+    "sid": "za:allen-zona-incerta-l",
     "englishName": "Allen_zona_incerta",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "r",
+    "side": "l",
     "bbox": {
       "min": [
         -0.00007035972690810563,
@@ -60626,13 +60626,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-supraoptic-region-of-hth-r",
+    "sid": "za:allen-supraoptic-region-of-hth-l",
     "englishName": "Allen_supraoptic_region_of_HTH",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "r",
+    "side": "l",
     "bbox": {
       "min": [
         -0.00435684764411196,
@@ -60648,13 +60648,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-white-matter-of-forebrain-r",
+    "sid": "za:allen-white-matter-of-forebrain-l",
     "englishName": "Allen_white_matter_of_forebrain",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "r",
+    "side": "l",
     "bbox": {
       "min": [
         -0.007468098595639329,
@@ -60670,13 +60670,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-anterior-commissure-r",
+    "sid": "za:allen-anterior-commissure-l",
     "englishName": "Allen_anterior_commissure",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "r",
+    "side": "l",
     "bbox": {
       "min": [
         -0.005627280566841364,
@@ -60692,13 +60692,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-corpus-callosum-r",
+    "sid": "za:allen-corpus-callosum-l",
     "englishName": "Allen_corpus_callosum",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "r",
+    "side": "l",
     "bbox": {
       "min": [
         -0.0069191380971733735,
@@ -60714,13 +60714,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-fornix-r",
+    "sid": "za:allen-fornix-l",
     "englishName": "Allen_fornix",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "r",
+    "side": "l",
     "bbox": {
       "min": [
         -0.005515815964650833,
@@ -60736,13 +60736,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-mammillothalamic-tract-r",
+    "sid": "za:allen-mammillothalamic-tract-l",
     "englishName": "Allen_mammillothalamic_tract",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "r",
+    "side": "l",
     "bbox": {
       "min": [
         -0.00409280593014656,
@@ -60758,13 +60758,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-optic-tract-r",
+    "sid": "za:allen-optic-tract-l",
     "englishName": "Allen_optic_tract",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "r",
+    "side": "l",
     "bbox": {
       "min": [
         -0.002644526062407603,
@@ -60780,13 +60780,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-anterior-horn-of-lateral-ventricle-r",
+    "sid": "za:allen-anterior-horn-of-lateral-ventricle-l",
     "englishName": "Allen_anterior_horn_of_lateral_ventricle",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "r",
+    "side": "l",
     "bbox": {
       "min": [
         -0.004350232560238795,
@@ -60802,13 +60802,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-body-of-lateral-ventricle-r",
+    "sid": "za:allen-body-of-lateral-ventricle-l",
     "englishName": "Allen_body_of_lateral_ventricle",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "r",
+    "side": "l",
     "bbox": {
       "min": [
         -0.004194813700207016,
@@ -60824,13 +60824,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-posterior-horn-of-lateral-ventricle-r",
+    "sid": "za:allen-posterior-horn-of-lateral-ventricle-l",
     "englishName": "Allen_posterior_horn_of_lateral_ventricle",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "r",
+    "side": "l",
     "bbox": {
       "min": [
         0.009422507321039506,
@@ -60846,13 +60846,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-inferior-horn-of-lateral-ventricle-r",
+    "sid": "za:allen-inferior-horn-of-lateral-ventricle-l",
     "englishName": "Allen_inferior_horn_of_lateral_ventricle",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "r",
+    "side": "l",
     "bbox": {
       "min": [
         0.011114630624711028,
@@ -60868,13 +60868,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-third-ventricle-r",
+    "sid": "za:allen-third-ventricle-l",
     "englishName": "Allen_third_ventricle",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "r",
+    "side": "l",
     "bbox": {
       "min": [
         -0.006727002402434,
@@ -60890,13 +60890,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-cerebellar-vermis-r",
+    "sid": "za:allen-cerebellar-vermis-l",
     "englishName": "Allen_cerebellar_vermis",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "r",
+    "side": "l",
     "bbox": {
       "min": [
         -0.008414927204650213,
@@ -60912,13 +60912,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-cerebellar-deep-nuclei-r",
+    "sid": "za:allen-cerebellar-deep-nuclei-l",
     "englishName": "Allen_cerebellar_deep_nuclei",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "r",
+    "side": "l",
     "bbox": {
       "min": [
         -0.003965112524132167,
@@ -60934,13 +60934,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-white-matter-of-hindbrain-r",
+    "sid": "za:allen-white-matter-of-hindbrain-l",
     "englishName": "Allen_white_matter_of_hindbrain",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "r",
+    "side": "l",
     "bbox": {
       "min": [
         -0.008044968308452256,
@@ -60956,13 +60956,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-olfactory-tract-r",
+    "sid": "za:allen-olfactory-tract-l",
     "englishName": "Allen_olfactory_tract",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "r",
+    "side": "l",
     "bbox": {
       "min": [
         0.0003584082107431553,
@@ -60978,13 +60978,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-primary-motor-cortex-r",
+    "sid": "za:allen-primary-motor-cortex-l",
     "englishName": "Allen_primary_motor_cortex",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "r",
+    "side": "l",
     "bbox": {
       "min": [
         0.0008299466392406377,
@@ -61000,13 +61000,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-superior-frontal-gyrus-r",
+    "sid": "za:allen-superior-frontal-gyrus-l",
     "englishName": "Allen_superior_frontal_gyrus",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "r",
+    "side": "l",
     "bbox": {
       "min": [
         -0.0037515721549909696,
@@ -61022,13 +61022,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-middle-frontal-gyrus-r",
+    "sid": "za:allen-middle-frontal-gyrus-l",
     "englishName": "Allen_middle_frontal_gyrus",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "r",
+    "side": "l",
     "bbox": {
       "min": [
         0.015358709610136745,
@@ -61044,13 +61044,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-inferior-frontal-gyrus-triangular-part-r",
+    "sid": "za:allen-inferior-frontal-gyrus-triangular-part-l",
     "englishName": "Allen_inferior_frontal_gyrus_triangular_part",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "r",
+    "side": "l",
     "bbox": {
       "min": [
         0.0233641678750226,
@@ -61066,13 +61066,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-inferior-frontal-gyrus-opercular-part-r",
+    "sid": "za:allen-inferior-frontal-gyrus-opercular-part-l",
     "englishName": "Allen_inferior_frontal_gyrus_opercular_part",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "r",
+    "side": "l",
     "bbox": {
       "min": [
         0.02338480734461803,
@@ -61088,13 +61088,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-gyrus-rectus-straight-gyrus-r",
+    "sid": "za:allen-gyrus-rectus-straight-gyrus-l",
     "englishName": "Allen_gyrus_rectus_straight_gyrus",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "r",
+    "side": "l",
     "bbox": {
       "min": [
         -0.004318355406690303,
@@ -61110,13 +61110,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-medial-orbital-gyrus-r",
+    "sid": "za:allen-medial-orbital-gyrus-l",
     "englishName": "Allen_medial_orbital_gyrus",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "r",
+    "side": "l",
     "bbox": {
       "min": [
         0.0023879931598289137,
@@ -61132,13 +61132,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-anterior-intermediate-orbital-gyrus-r",
+    "sid": "za:allen-anterior-intermediate-orbital-gyrus-l",
     "englishName": "Allen_anterior_intermediate_orbital_gyrus",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "r",
+    "side": "l",
     "bbox": {
       "min": [
         0.011901899240363872,
@@ -61154,13 +61154,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-posterior-intermediate-orbital-gyrus-r",
+    "sid": "za:allen-posterior-intermediate-orbital-gyrus-l",
     "englishName": "Allen_posterior_intermediate_orbital_gyrus",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "r",
+    "side": "l",
     "bbox": {
       "min": [
         0.012724960348084393,
@@ -61176,13 +61176,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-lateral-orbital-gyrus-r",
+    "sid": "za:allen-lateral-orbital-gyrus-l",
     "englishName": "Allen_lateral_orbital_gyrus",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "r",
+    "side": "l",
     "bbox": {
       "min": [
         0.021214880198639048,
@@ -61198,13 +61198,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-paracentral-lobule-rostral-part-r",
+    "sid": "za:allen-paracentral-lobule-rostral-part-l",
     "englishName": "Allen_paracentral_lobule_rostral_part",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "r",
+    "side": "l",
     "bbox": {
       "min": [
         -0.004923301310804493,
@@ -61220,13 +61220,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-frontal-operculum-r",
+    "sid": "za:allen-frontal-operculum-l",
     "englishName": "Allen_frontal_operculum",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "r",
+    "side": "l",
     "bbox": {
       "min": [
         0.025774250419080352,
@@ -61242,13 +61242,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-postcentral-gyrus-r",
+    "sid": "za:allen-postcentral-gyrus-l",
     "englishName": "Allen_postcentral_gyrus",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "r",
+    "side": "l",
     "bbox": {
       "min": [
         0.00026839631342100156,
@@ -61264,13 +61264,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-supraparietal-lobule-r",
+    "sid": "za:allen-supraparietal-lobule-l",
     "englishName": "Allen_supraparietal_lobule",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "r",
+    "side": "l",
     "bbox": {
       "min": [
         -0.00120132547348192,
@@ -61286,13 +61286,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-supramarginal-gyrus-r",
+    "sid": "za:allen-supramarginal-gyrus-l",
     "englishName": "Allen_supramarginal_gyrus",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "r",
+    "side": "l",
     "bbox": {
       "min": [
         0.025275230903205624,
@@ -61308,13 +61308,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-angular-gyrus-r",
+    "sid": "za:allen-angular-gyrus-l",
     "englishName": "Allen_angular_gyrus",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "r",
+    "side": "l",
     "bbox": {
       "min": [
         0.018059547006030893,
@@ -61330,13 +61330,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-precuneus-r",
+    "sid": "za:allen-precuneus-l",
     "englishName": "Allen_precuneus",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "r",
+    "side": "l",
     "bbox": {
       "min": [
         -0.0073852058013371726,
@@ -61352,13 +61352,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-paracentral-lobule-caudal-part-r",
+    "sid": "za:allen-paracentral-lobule-caudal-part-l",
     "englishName": "Allen_paracentral_lobule_caudal_part",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "r",
+    "side": "l",
     "bbox": {
       "min": [
         -0.0051723809093917935,
@@ -61374,13 +61374,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-superior-temporal-gyrus-r",
+    "sid": "za:allen-superior-temporal-gyrus-l",
     "englishName": "Allen_superior_temporal_gyrus",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "r",
+    "side": "l",
     "bbox": {
       "min": [
         0.030888527411712052,
@@ -61396,13 +61396,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-middle-temporal-gyrus-r",
+    "sid": "za:allen-middle-temporal-gyrus-l",
     "englishName": "Allen_middle_temporal_gyrus",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "r",
+    "side": "l",
     "bbox": {
       "min": [
         0.02324492400876761,
@@ -61418,13 +61418,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-inferior-temporal-gyrus-r",
+    "sid": "za:allen-inferior-temporal-gyrus-l",
     "englishName": "Allen_inferior_temporal_gyrus",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "r",
+    "side": "l",
     "bbox": {
       "min": [
         0.027730971681709057,
@@ -61440,13 +61440,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-occipitotemporal-fusiform-gyrus-temporal-part-r",
+    "sid": "za:allen-occipitotemporal-fusiform-gyrus-temporal-part-l",
     "englishName": "Allen_occipitotemporal_fusiform_gyrus_temporal_part",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "r",
+    "side": "l",
     "bbox": {
       "min": [
         0.012638748227092106,
@@ -61462,13 +61462,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-transverse-temporal-gyrus-heschls-gyrus-r",
+    "sid": "za:allen-transverse-temporal-gyrus-heschls-gyrus-l",
     "englishName": "Allen_transverse_temporal_gyrus_Heschls_gyrus",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "r",
+    "side": "l",
     "bbox": {
       "min": [
         0.022768301889300346,
@@ -61484,13 +61484,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-planum-temporale-r",
+    "sid": "za:allen-planum-temporale-l",
     "englishName": "Allen_planum_temporale",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "r",
+    "side": "l",
     "bbox": {
       "min": [
         0.029757754841738288,
@@ -61506,13 +61506,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-temporal-pole-r",
+    "sid": "za:allen-temporal-pole-l",
     "englishName": "Allen_temporal_pole",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "r",
+    "side": "l",
     "bbox": {
       "min": [
         0.01452547576594564,
@@ -61528,13 +61528,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-planum-polare-r",
+    "sid": "za:allen-planum-polare-l",
     "englishName": "Allen_planum_polare",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "r",
+    "side": "l",
     "bbox": {
       "min": [
         0.02682760215473852,
@@ -61550,13 +61550,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-occipital-pole-r",
+    "sid": "za:allen-occipital-pole-l",
     "englishName": "Allen_occipital_pole",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "r",
+    "side": "l",
     "bbox": {
       "min": [
         -0.005055345528544671,
@@ -61572,13 +61572,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-cuneus-r",
+    "sid": "za:allen-cuneus-l",
     "englishName": "Allen_cuneus",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "r",
+    "side": "l",
     "bbox": {
       "min": [
         -0.00863558334612018,
@@ -61594,13 +61594,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-lingual-gyrus-medial-occipitotemporal-gyrus-r",
+    "sid": "za:allen-lingual-gyrus-medial-occipitotemporal-gyrus-l",
     "englishName": "Allen_lingual_gyrus_medial_occipitotemporal_gyrus",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "r",
+    "side": "l",
     "bbox": {
       "min": [
         -0.008580441926024616,
@@ -61616,13 +61616,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-lateral-occipitotemporal-fusiform-gyrus-occipital-part-r",
+    "sid": "za:allen-lateral-occipitotemporal-fusiform-gyrus-occipital-part-l",
     "englishName": "Allen_lateral_occipitotemporal_fusiform_gyrus_occipital_part",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "r",
+    "side": "l",
     "bbox": {
       "min": [
         0.012236418202519417,
@@ -61638,13 +61638,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-inferior-occipital-gyrus-r",
+    "sid": "za:allen-inferior-occipital-gyrus-l",
     "englishName": "Allen_inferior_occipital_gyrus",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "r",
+    "side": "l",
     "bbox": {
       "min": [
         0.005108668894826203,
@@ -61660,13 +61660,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-superior-occipital-gyrus-r",
+    "sid": "za:allen-superior-occipital-gyrus-l",
     "englishName": "Allen_superior_occipital_gyrus",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "r",
+    "side": "l",
     "bbox": {
       "min": [
         -0.00312506377222874,
@@ -61682,13 +61682,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-cingulate-gyrus-rostral-anterior-part-r",
+    "sid": "za:allen-cingulate-gyrus-rostral-anterior-part-l",
     "englishName": "Allen_cingulate_gyrus_rostral_anterior_part",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "r",
+    "side": "l",
     "bbox": {
       "min": [
         -0.0038390445990153,
@@ -61704,13 +61704,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-cingulate-gyrus-caudal-posterior-part-r",
+    "sid": "za:allen-cingulate-gyrus-caudal-posterior-part-l",
     "englishName": "Allen_cingulate_gyrus_caudal_posterior_part",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "r",
+    "side": "l",
     "bbox": {
       "min": [
         -0.006198922739332858,
@@ -61726,13 +61726,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-ingulo-parahippocampal-isthmus-r",
+    "sid": "za:allen-ingulo-parahippocampal-isthmus-l",
     "englishName": "Allen_ingulo_parahippocampal_isthmus",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "r",
+    "side": "l",
     "bbox": {
       "min": [
         -0.0009659945499151945,
@@ -61748,13 +61748,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-subcallosal-gyrus-parolfactory-gyrus-r",
+    "sid": "za:allen-subcallosal-gyrus-parolfactory-gyrus-l",
     "englishName": "Allen_subcallosal_gyrus_parolfactory_gyrus",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "r",
+    "side": "l",
     "bbox": {
       "min": [
         -0.004529089194470053,
@@ -61770,13 +61770,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-anterior-parahippocampal-gyrus-r",
+    "sid": "za:allen-anterior-parahippocampal-gyrus-l",
     "englishName": "Allen_anterior_parahippocampal_gyrus",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "r",
+    "side": "l",
     "bbox": {
       "min": [
         0.008734854454333292,
@@ -61792,13 +61792,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-posterior-parahippocampal-gyrus-r",
+    "sid": "za:allen-posterior-parahippocampal-gyrus-l",
     "englishName": "Allen_posterior_parahippocampal_gyrus",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "r",
+    "side": "l",
     "bbox": {
       "min": [
         0.006200350643298951,
@@ -61814,13 +61814,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-gyrus-ambiens-r",
+    "sid": "za:allen-gyrus-ambiens-l",
     "englishName": "Allen_gyrus_ambiens",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "r",
+    "side": "l",
     "bbox": {
       "min": [
         0.004049522853962786,
@@ -61836,13 +61836,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-long-insular-gyri-r",
+    "sid": "za:allen-long-insular-gyri-l",
     "englishName": "Allen_long_insular_gyri",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "r",
+    "side": "l",
     "bbox": {
       "min": [
         0.021618595312957144,
@@ -61858,13 +61858,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-short-insular-gyri-r",
+    "sid": "za:allen-short-insular-gyri-l",
     "englishName": "Allen_short_insular_gyri",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "r",
+    "side": "l",
     "bbox": {
       "min": [
         0.01825137746775831,
@@ -61880,13 +61880,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-limen-insula-r",
+    "sid": "za:allen-limen-insula-l",
     "englishName": "Allen_limen_insula",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "r",
+    "side": "l",
     "bbox": {
       "min": [
         0.02437729574739933,
@@ -61902,13 +61902,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-pretectal-region-r",
+    "sid": "za:allen-pretectal-region-l",
     "englishName": "Allen_pretectal_region",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "r",
+    "side": "l",
     "bbox": {
       "min": [
         -0.004680866375565529,
@@ -61924,13 +61924,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-red-nucleus-r",
+    "sid": "za:allen-red-nucleus-l",
     "englishName": "Allen_red_nucleus",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "r",
+    "side": "l",
     "bbox": {
       "min": [
         -0.00443741017960946,
@@ -61946,13 +61946,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-substantia-nigra-r",
+    "sid": "za:allen-substantia-nigra-l",
     "englishName": "Allen_substantia_nigra",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "r",
+    "side": "l",
     "bbox": {
       "min": [
         -0.0013499470811688848,
@@ -61968,13 +61968,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-superior-colliculus-r",
+    "sid": "za:allen-superior-colliculus-l",
     "englishName": "Allen_superior_colliculus",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "r",
+    "side": "l",
     "bbox": {
       "min": [
         -0.006450698245316744,
@@ -61990,13 +61990,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-inferior-colliculus-r",
+    "sid": "za:allen-inferior-colliculus-l",
     "englishName": "Allen_inferior_colliculus",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "r",
+    "side": "l",
     "bbox": {
       "min": [
         -0.006483681499958038,
@@ -62012,13 +62012,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-cerebral-peduncle-crus-cerebri-r",
+    "sid": "za:allen-cerebral-peduncle-crus-cerebri-l",
     "englishName": "Allen_cerebral_peduncle_crus_cerebri",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "r",
+    "side": "l",
     "bbox": {
       "min": [
         -0.002433756054729211,
@@ -62034,13 +62034,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-superior-cerebellar-peduncle-brachium-conjunctivum-r",
+    "sid": "za:allen-superior-cerebellar-peduncle-brachium-conjunctivum-l",
     "englishName": "Allen_superior_cerebellar_peduncle_brachium_conjunctivum",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "r",
+    "side": "l",
     "bbox": {
       "min": [
         -0.004619472925813221,
@@ -62056,13 +62056,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-cerebral-aqueduct-r",
+    "sid": "za:allen-cerebral-aqueduct-l",
     "englishName": "Allen_cerebral_aqueduct",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "r",
+    "side": "l",
     "bbox": {
       "min": [
         -0.007491923170476876,
@@ -62078,13 +62078,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-paravermis-of-cerebellum-r",
+    "sid": "za:allen-paravermis-of-cerebellum-l",
     "englishName": "Allen_paravermis_of_cerebellum",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "r",
+    "side": "l",
     "bbox": {
       "min": [
         -0.007973278558215564,
@@ -62100,13 +62100,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-lateral-hemisphere-of-cerebellum-r",
+    "sid": "za:allen-lateral-hemisphere-of-cerebellum-l",
     "englishName": "Allen_lateral_hemisphere_of_cerebellum",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "r",
+    "side": "l",
     "bbox": {
       "min": [
         0.005643667598461126,
@@ -62122,13 +62122,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-basilar-part-of-pons-r",
+    "sid": "za:allen-basilar-part-of-pons-l",
     "englishName": "Allen_basilar_part_of_pons",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "r",
+    "side": "l",
     "bbox": {
       "min": [
         -0.007054568407131938,
@@ -62144,13 +62144,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-pontine-tegmentum-r",
+    "sid": "za:allen-pontine-tegmentum-l",
     "englishName": "Allen_pontine_tegmentum",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "r",
+    "side": "l",
     "bbox": {
       "min": [
         -0.007281445923383306,
@@ -62166,13 +62166,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-pyramidal-part-of-medulla-oblongata-r",
+    "sid": "za:allen-pyramidal-part-of-medulla-oblongata-l",
     "englishName": "Allen_pyramidal_part_of_medulla_oblongata",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "r",
+    "side": "l",
     "bbox": {
       "min": [
         -0.006897752937639957,
@@ -62188,13 +62188,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-tegmentum-of-medulla-oblongata-r",
+    "sid": "za:allen-tegmentum-of-medulla-oblongata-l",
     "englishName": "Allen_tegmentum_of_medulla_oblongata",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "r",
+    "side": "l",
     "bbox": {
       "min": [
         -0.008083697454034647,
@@ -62210,13 +62210,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-inferior-olive-r",
+    "sid": "za:allen-inferior-olive-l",
     "englishName": "Allen_inferior_olive",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "r",
+    "side": "l",
     "bbox": {
       "min": [
         -0.002242820500372033,
@@ -62232,13 +62232,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-inferior-cerebellar-peduncle-r",
+    "sid": "za:allen-inferior-cerebellar-peduncle-l",
     "englishName": "Allen_inferior_cerebellar_peduncle",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "r",
+    "side": "l",
     "bbox": {
       "min": [
         0.0009739435536421657,
@@ -62254,13 +62254,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-middle-cerebellar-peduncle-r",
+    "sid": "za:allen-middle-cerebellar-peduncle-l",
     "englishName": "Allen_middle_cerebellar_peduncle",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "r",
+    "side": "l",
     "bbox": {
       "min": [
         0.0035511257592588663,
@@ -62276,13 +62276,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-fourth-ventricle-r",
+    "sid": "za:allen-fourth-ventricle-l",
     "englishName": "Allen_fourth_ventricle",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "r",
+    "side": "l",
     "bbox": {
       "min": [
         -0.008446585534312823,
@@ -62298,13 +62298,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-central-canal-of-medulla-oblongata-r",
+    "sid": "za:allen-central-canal-of-medulla-oblongata-l",
     "englishName": "Allen_central_canal_of_medulla_oblongata",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "r",
+    "side": "l",
     "bbox": {
       "min": [
         -0.007956411271658264,
@@ -62320,13 +62320,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-midline-nuclear-complex-r",
+    "sid": "za:allen-midline-nuclear-complex-l",
     "englishName": "Allen_midline_nuclear_complex",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "r",
+    "side": "l",
     "bbox": {
       "min": [
         -0.005812776523380001,
@@ -62342,13 +62342,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-lateral-olfactory-gyrus-r",
+    "sid": "za:allen-lateral-olfactory-gyrus-l",
     "englishName": "Allen_lateral_olfactory_gyrus",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "r",
+    "side": "l",
     "bbox": {
       "min": [
         0.005990717094391584,
@@ -62364,13 +62364,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-parietal-operculum-r",
+    "sid": "za:allen-parietal-operculum-l",
     "englishName": "Allen_parietal_operculum",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "r",
+    "side": "l",
     "bbox": {
       "min": [
         0.021837048810613754,
@@ -62386,13 +62386,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-optic-radiation-r",
+    "sid": "za:allen-optic-radiation-l",
     "englishName": "Allen_optic_radiation",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "r",
+    "side": "l",
     "bbox": {
       "min": [
         0.01853026019157873,
@@ -62408,13 +62408,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-posteroventral-putamen-r",
+    "sid": "za:allen-posteroventral-putamen-l",
     "englishName": "Allen_posteroventral_putamen",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "r",
+    "side": "l",
     "bbox": {
       "min": [
         -0.0036444963109436377,
@@ -62430,13 +62430,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-atrium-of-lateral-ventricle-r",
+    "sid": "za:allen-atrium-of-lateral-ventricle-l",
     "englishName": "Allen_atrium_of_lateral_ventricle",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "r",
+    "side": "l",
     "bbox": {
       "min": [
         -0.00384167554173099,
@@ -62452,13 +62452,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-paracingulate-gyrus-r",
+    "sid": "za:allen-paracingulate-gyrus-l",
     "englishName": "Allen_paracingulate_gyrus",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "r",
+    "side": "l",
     "bbox": {
       "min": [
         0.0044892472214996815,
@@ -62474,13 +62474,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-rostral-gyrus-r",
+    "sid": "za:allen-rostral-gyrus-l",
     "englishName": "Allen_rostral_gyrus",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "r",
+    "side": "l",
     "bbox": {
       "min": [
         -0.0020644721804678936,
@@ -62496,13 +62496,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-frontomarginal-gyrus-r",
+    "sid": "za:allen-frontomarginal-gyrus-l",
     "englishName": "Allen_frontomarginal_gyrus",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "r",
+    "side": "l",
     "bbox": {
       "min": [
         0.01280976712883506,
@@ -62518,13 +62518,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-frontal-pole-r",
+    "sid": "za:allen-frontal-pole-l",
     "englishName": "Allen_frontal_pole",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "r",
+    "side": "l",
     "bbox": {
       "min": [
         0.008920877930868902,
@@ -62540,13 +62540,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-perirhinal-gyrus-rostral-part-of-fugt-r",
+    "sid": "za:allen-perirhinal-gyrus-rostral-part-of-fugt-l",
     "englishName": "Allen_perirhinal_gyrus_rostral_part_of_FuGt",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "r",
+    "side": "l",
     "bbox": {
       "min": [
         0.010991936158222297,
@@ -62562,13 +62562,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-hypothalamus-l",
+    "sid": "za:allen-hypothalamus-r",
     "englishName": "Allen_hypothalamus",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "l",
+    "side": "r",
     "bbox": {
       "min": [
         -0.011325078455446592,
@@ -62584,13 +62584,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-hypothalamus-r",
+    "sid": "za:allen-hypothalamus-l",
     "englishName": "Allen_hypothalamus",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "r",
+    "side": "l",
     "bbox": {
       "min": [
         -0.005869140593382602,
@@ -62606,13 +62606,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-subthalamic-nucleus-r",
+    "sid": "za:allen-subthalamic-nucleus-l",
     "englishName": "Allen_subthalamic_nucleus",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "r",
+    "side": "l",
     "bbox": {
       "min": [
         -0.00037909043710347874,
@@ -62628,13 +62628,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-mammillary-region-of-hth-r",
+    "sid": "za:allen-mammillary-region-of-hth-l",
     "englishName": "Allen_mammillary_region_of_HTH",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "r",
+    "side": "l",
     "bbox": {
       "min": [
         -0.005629555551983762,
@@ -62650,13 +62650,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-midbrain-tegmentum-r",
+    "sid": "za:allen-midbrain-tegmentum-l",
     "englishName": "Allen_midbrain_tegmentum",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "r",
+    "side": "l",
     "bbox": {
       "min": [
         -0.006686685174117753,
@@ -62672,13 +62672,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-tuberal-region-of-hth-r",
+    "sid": "za:allen-tuberal-region-of-hth-l",
     "englishName": "Allen_tuberal_region_of_HTH",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "r",
+    "side": "l",
     "bbox": {
       "min": [
         -0.005474404564158193,
@@ -62694,13 +62694,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-preoptic-region-of-hth-r",
+    "sid": "za:allen-preoptic-region-of-hth-l",
     "englishName": "Allen_preoptic_region_of_HTH",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "r",
+    "side": "l",
     "bbox": {
       "min": [
         -0.004264242923176889,
@@ -62716,13 +62716,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-midbrain-tegmentum-l",
+    "sid": "za:allen-midbrain-tegmentum-r",
     "englishName": "Allen_midbrain_tegmentum",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "l",
+    "side": "r",
     "bbox": {
       "min": [
         -0.021242937778268557,
@@ -62738,13 +62738,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-red-nucleus-l",
+    "sid": "za:allen-red-nucleus-r",
     "englishName": "Allen_red_nucleus",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "l",
+    "side": "r",
     "bbox": {
       "min": [
         -0.015134641214054419,
@@ -62760,13 +62760,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-inferior-colliculus-l",
+    "sid": "za:allen-inferior-colliculus-r",
     "englishName": "Allen_inferior_colliculus",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "l",
+    "side": "r",
     "bbox": {
       "min": [
         -0.01738956943154335,
@@ -62782,13 +62782,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-mammillary-region-of-hth-l",
+    "sid": "za:allen-mammillary-region-of-hth-r",
     "englishName": "Allen_mammillary_region_of_HTH",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "l",
+    "side": "r",
     "bbox": {
       "min": [
         -0.018731502278936978,
@@ -62804,13 +62804,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-subthalamic-nucleus-l",
+    "sid": "za:allen-subthalamic-nucleus-r",
     "englishName": "Allen_subthalamic_nucleus",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "l",
+    "side": "r",
     "bbox": {
       "min": [
         -0.019016658751535097,
@@ -62826,13 +62826,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-head-of-hippocampus-r",
+    "sid": "za:allen-head-of-hippocampus-l",
     "englishName": "Allen_head_of_hippocampus",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "r",
+    "side": "l",
     "bbox": {
       "min": [
         0.005024978891015053,
@@ -62848,13 +62848,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-body-of-hippocampus-r",
+    "sid": "za:allen-body-of-hippocampus-l",
     "englishName": "Allen_body_of_hippocampus",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "r",
+    "side": "l",
     "bbox": {
       "min": [
         0.009007442742586136,
@@ -62870,13 +62870,13 @@
     "source": "hra"
   },
   {
-    "sid": "za:allen-tail-of-hippocampus-r",
+    "sid": "za:allen-tail-of-hippocampus-l",
     "englishName": "Allen_tail_of_hippocampus",
     "latinName": null,
     "system": "nervoso",
     "layer": "nervos",
     "parentCollection": "https://purl.humanatlas.io/ref-organ/brain-female/v1.4#primary",
-    "side": "r",
+    "side": "l",
     "bbox": {
       "min": [
         0.003456719219684601,

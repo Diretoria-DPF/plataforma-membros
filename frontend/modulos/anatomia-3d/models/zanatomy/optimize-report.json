@@ -15,10 +15,10 @@
       },
       "lod1": {
         "path": "articular.lod1.glb",
-        "bytes": 649572,
+        "bytes": 649620,
         "triangles": 58143,
         "jsonBytes": 340344,
-        "binBytes": 309200,
+        "binBytes": 309248,
         "ratio": 0.25,
         "error": 0.01,
         "overBudget": false
@@ -77,20 +77,20 @@
       "nodeCount": 10,
       "lod0": {
         "path": "endocrino.glb",
-        "bytes": 79252,
+        "bytes": 79580,
         "triangles": 13676,
         "jsonBytes": 13304,
-        "binBytes": 65920,
+        "binBytes": 66248,
         "ratio": 1,
         "error": 0.01,
         "overBudget": false
       },
       "lod1": {
         "path": "endocrino.lod1.glb",
-        "bytes": 35096,
+        "bytes": 35060,
         "triangles": 4016,
         "jsonBytes": 13240,
-        "binBytes": 21828,
+        "binBytes": 21792,
         "ratio": 0.25,
         "error": 0.01,
         "overBudget": false
@@ -197,20 +197,20 @@
       "nodeCount": 4,
       "lod0": {
         "path": "reprodutor.glb",
-        "bytes": 18936,
-        "triangles": 2880,
-        "jsonBytes": 5388,
-        "binBytes": 13520,
+        "bytes": 14468,
+        "triangles": 2160,
+        "jsonBytes": 4476,
+        "binBytes": 9964,
         "ratio": 1,
         "error": 0.01,
         "overBudget": false
       },
       "lod1": {
         "path": "reprodutor.lod1.glb",
-        "bytes": 10608,
-        "triangles": 936,
-        "jsonBytes": 5356,
-        "binBytes": 5224,
+        "bytes": 8768,
+        "triangles": 756,
+        "jsonBytes": 4456,
+        "binBytes": 4284,
         "ratio": 0.25,
         "error": 0.01,
         "overBudget": false
