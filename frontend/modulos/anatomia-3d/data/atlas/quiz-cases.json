@@ -178,12 +178,20 @@
     "system": "urinario",
     "prompt_pt": "Farmacocinética de Eliminação: Depuração Glomerular. Idoso diabético hipertenso faz uso de metformina e aminoglicosídeo; o ajuste posológico exige avaliação da taxa de depuração plasmática da creatinina.\n\nAponte no modelo 3D o órgão retroperitoneal responsável pela ultrafiltração plasmática e excreção hidrossolúvel de xenobióticos.",
     "difficulty": "medio",
-    "correctSid": "za:kidney-r",
+    "correctSid": "za:vh-f-kidney-capsule-r",
     "correctSids": [
-      "za:kidney-r",
-      "za:kidney-l",
+      "za:vh-f-kidney-capsule-r",
+      "za:vh-f-outer-cortex-of-kidney-r",
+      "za:vh-f-hilum-of-kidney-r",
+      "za:vh-m-kidney-capsule-r",
+      "za:vh-m-outer-cortex-of-kidney-r",
+      "za:vh-m-hilum-of-kidney-r",
       "za:vh-f-kidney-capsule-l",
+      "za:vh-f-outer-cortex-of-kidney-l",
       "za:vh-f-hilum-of-kidney-l",
+      "za:vh-m-kidney-capsule-l",
+      "za:vh-m-outer-cortex-of-kidney-l",
+      "za:vh-m-hilum-of-kidney-l",
       "za:vh-f-renal-papilla-l-a",
       "za:vh-f-renal-papilla-l-b",
       "za:vh-f-renal-papilla-l-c",
@@ -206,8 +214,7 @@
       "za:vh-f-renal-pyramid-l-i",
       "za:vh-f-renal-pyramid-l-j",
       "za:vh-f-renal-pyramid-l-k",
-      "za:vh-f-renal-column-l",
-      "za:vh-f-outer-cortex-of-kidney-l"
+      "za:vh-f-renal-column-l"
     ],
     "distractorSids": [
       "za:urinary-bladder",
@@ -216,7 +223,7 @@
     ],
     "anchors": [
       {
-        "sid": "za:kidney-r"
+        "sid": "za:vh-f-kidney-capsule-r"
       }
     ],
     "explanation_pt": "Os rins, órgãos retroperitoneais, filtram o plasma nos glomérulos e excretam fármacos hidrossolúveis; a depuração de creatinina estima a taxa de filtração glomerular."

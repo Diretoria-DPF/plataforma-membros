@@ -47,8 +47,9 @@ async function pedir(url, corpo) {
   const falta = ultimo + INTERVALO_MS - Date.now();
   if (falta > 0) await espera(falta);
   ultimo = Date.now();
-  for (let t = 0; t < 3; t++) {
-    const r = await fetch(url, { method: corpo ? 'POST' : 'GET', body: corpo, headers: { 'User-Agent': UA } });
+  for (let t = 0; t < 5; t++) {
+    let r;
+    try { r = await fetch(url, { method: corpo ? 'POST' : 'GET', body: corpo, headers: { 'User-Agent': UA } }); } catch { await espera(30_000); continue; } // queda de rede: tenta de novo
     if (r.status === 404) return null;
     if (r.ok) return r;
     await espera(30_000);

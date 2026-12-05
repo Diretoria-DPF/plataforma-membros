@@ -307,7 +307,15 @@ def _colecao(nome):
     return col
 
 
+def _liberar_nome(nome):
+    """Objetos vazios ou curvas do Z-Anatomy podem já ter o nome (o novo viraria 'Nome.001')."""
+    velho = bpy.data.objects.get(nome)
+    if velho is not None:
+        velho.name = nome + " (original)"
+
+
 def _elipsoide(nome, centro, raios, colecao):
+    _liberar_nome(nome)
     malha = bpy.data.meshes.new(nome)
     import bmesh
     bm = bmesh.new()
@@ -331,12 +339,11 @@ def curvas_para_malha():
             print(f"AVISO: curva '{nome}' não encontrada")
             continue
         malha = bpy.data.meshes.new_from_object(obj.evaluated_get(grafo))
-        novo = bpy.data.objects.new(nome + " (malha)", malha)
+        obj.name = nome + " (curva)"  # libera o nome antes: a malha herda o nome anatômico
+        novo = bpy.data.objects.new(nome, malha)
         novo.matrix_world = obj.matrix_world.copy()
         for col in obj.users_collection:
             col.objects.link(novo)
-        novo.name = nome  # o nome some do objeto curva (fica 'Oesophagus.001'); a malha herda o nome anatômico
-        obj.name = nome + " (curva)"
         print(f"Curva convertida em malha: {nome} ({len(malha.vertices)} vértices)")
 
 
@@ -353,6 +360,7 @@ def criar_esquematicos():
                 continue
             delta = (sc[0] + sc[1]) / 2 - (pri[0] + pri[1]) / 2
             novo = seg.copy()
+            _liberar_nome(f"{arc} third molar tooth.{lado}")
             novo.name = f"{arc} third molar tooth.{lado}"
             novo.parent = None
             novo.matrix_world = Matrix.Translation(delta) @ seg.matrix_world
@@ -360,28 +368,30 @@ def criar_esquematicos():
             for col in seg.users_collection:
                 col.objects.link(novo)
             criados.append(novo.name)
+    # Eixos do Blender: Z para cima, -Y para a frente (anterior), +X para a esquerda do corpo.
     # Paratireoides: 4 corpos de ~6 x 4 x 2 mm na face posterior dos lobos da tireoide.
     tir = _caixa("Thyroid gland")
     if tir:
         mn, mx = tir
-        col = bpy.data.objects["Thyroid gland"].users_collection[0]
+        col = bpy.data.collections.get("Endocrine glands") or bpy.data.objects["Thyroid gland"].users_collection[0]
+        cx = (mn.x + mx.x) / 2
         larg = (mx.x - mn.x) / 2
-        for pos, fy in (("Superior", 0.72), ("Inferior", 0.25)):
+        for pos, fz in (("Superior", 0.72), ("Inferior", 0.25)):
             for lado, sx in (("l", 1), ("r", -1)):
-                c = Vector((sx * larg * 0.6, mn.y + (mx.y - mn.y) * fy, mn.z + 0.0025))
-                criados.append(_elipsoide(f"{pos} parathyroid gland.{lado}", c, (0.0025, 0.003, 0.0012), col).name)
-    # Testículos e epidídimos (sistema reprodutor masculino; o Z-Anatomy não tem genitais externos):
-    # testículo ~4,5 x 2,5 x 3 cm, na bolsa escrotal, abaixo da sínfise púbica.
+                c = Vector((cx + sx * larg * 0.6, mx.y - 0.0025, mn.z + (mx.z - mn.z) * fz))
+                criados.append(_elipsoide(f"{pos} parathyroid gland.{lado}", c, (0.0025, 0.0012, 0.003), col).name)
+    # Testículos (~4,5 x 2,5 x 3 cm) e epidídimos na bolsa escrotal, abaixo e à frente da sínfise púbica
+    # (o Z-Anatomy não tem genitais externos masculinos).
     sinf = _caixa("Pubic symphysis")
     if sinf:
         mn, mx = sinf
         col = _colecao("LAIFT reprodutor esquemático")
-        cz = (mn.z + mx.z) / 2 + 0.01
+        cx, cy = (mn.x + mx.x) / 2, (mn.y + mx.y) / 2
         for lado, sx in (("l", 1), ("r", -1)):
-            c = Vector((sx * 0.022, mn.y - 0.065, cz))
-            criados.append(_elipsoide(f"Testis.{lado}", c, (0.0125, 0.022, 0.015), col).name)
-            ce = Vector((sx * 0.03, mn.y - 0.06, cz - 0.012))
-            criados.append(_elipsoide(f"Epididymis.{lado}", ce, (0.005, 0.024, 0.006), col).name)
+            c = Vector((cx + sx * 0.022, cy - 0.015, mn.z - 0.065))
+            criados.append(_elipsoide(f"Testis.{lado}", c, (0.0125, 0.015, 0.022), col).name)
+            ce = Vector((cx + sx * 0.03, cy - 0.002, mn.z - 0.06))
+            criados.append(_elipsoide(f"Epididymis.{lado}", ce, (0.005, 0.006, 0.024), col).name)
     print(f"Órgãos esquemáticos criados: {len(criados)} ({', '.join(criados)})")
 
 

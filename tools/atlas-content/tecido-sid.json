@@ -70,8 +70,10 @@
   "kidney": {
    "sistema": "urinario",
    "sids": [
-    "za:kidney-l",
-    "za:kidney-r"
+    "za:vh-f-kidney-capsule-l",
+    "za:vh-f-kidney-capsule-r",
+    "za:vh-m-kidney-capsule-l",
+    "za:vh-m-kidney-capsule-r"
    ]
   },
   "urinary bladder": {

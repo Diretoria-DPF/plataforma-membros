@@ -1782,7 +1782,7 @@
       "Sistema renina-angiotensina",
       "Pró-fármaco parcial"
     ],
-    "targetSid": "za:kidney-r",
+    "targetSid": "za:vh-f-kidney-capsule-r",
     "mecanismo": "Antagonista competitivo e seletivo do receptor AT1 da angiotensina II; o metabólito ativo E-3174, formado por CYP2C9 e CYP3A4, é muito mais potente e tem ação mais longa, e responde por boa parte do efeito. O bloqueio de AT1 causa vasodilatação arterial e venosa e reduz a secreção de aldosterona e a retenção de Na+ e água, além de proteger o rim na nefropatia diabética. Não aumenta a bradicinina, por isso quase não causa tosse.",
     "pk": {
       "route": "ORAL",
@@ -1958,7 +1958,7 @@
       "Sistema renina-angiotensina",
       "Molécula modelada: enalaprilat"
     ],
-    "targetSid": "za:kidney-l",
+    "targetSid": "za:vh-f-kidney-capsule-l",
     "mecanismo": "O enalapril é um pró-fármaco hidrolisado por esterases hepáticas a enalaprilat, que inibe a enzima conversora de angiotensina (ECA) ao se ligar ao sítio ativo com o zinco da enzima. Isso reduz a angiotensina II e a aldosterona (vasodilatação e menor retenção de Na+ e água) e impede a degradação da bradicinina, o que contribui para a vasodilatação, mas também para a tosse seca e o angioedema. A redução da pós-carga e da pré-carga beneficia a insuficiência cardíaca e a nefropatia.",
     "pk": {
       "route": "ORAL",
@@ -2289,7 +2289,7 @@
       "Túbulo contorcido distal",
       "Hipocalemia"
     ],
-    "targetSid": "za:kidney-r",
+    "targetSid": "za:vh-f-kidney-capsule-r",
     "mecanismo": "Diurético tiazídico que chega à luz tubular por secreção no túbulo proximal e inibe o cotransportador Na+-Cl- (NCC) da membrana luminal do túbulo contorcido distal, aumentando a excreção de Na+, Cl- e água; a maior oferta de Na+ ao ducto coletor eleva a perda de K+ e H+, e há retenção de Ca2+. O efeito anti-hipertensivo vem primeiro da redução do volume plasmático e, com o uso crônico, da queda da resistência vascular periférica.",
     "pk": {
       "route": "ORAL",
@@ -2924,7 +2924,7 @@
       "Nefrotoxicidade",
       "Ototoxicidade"
     ],
-    "targetSid": "za:kidney-r",
+    "targetSid": "za:vh-f-kidney-capsule-r",
     "mecanismo": "Liga-se de modo irreversível à subunidade ribossomal 30S bacteriana, causando leitura errada do mRNA e inibição da síntese proteica; o resultado é bactericida com efeito concentração-dependente e efeito pós-antibiótico prolongado contra bacilos Gram-negativos aeróbios.",
     "clinicalUse": [
       "Sepse e infecções graves por bacilos Gram-negativos aeróbios, em geral associada a um β-lactâmico",
@@ -3053,7 +3053,7 @@
       "Gram-positivos",
       "MRSA"
     ],
-    "targetSid": "za:kidney-l",
+    "targetSid": "za:vh-f-kidney-capsule-l",
     "mecanismo": "Liga-se ao terminal D-alanil-D-alanina dos precursores do peptidoglicano, bloqueando a transglicosilação e a transpeptidação; a parede celular de bactérias Gram-positivas fica fraca e a bactéria morre por efeito bactericida tempo-dependente.",
     "clinicalUse": [
       "Infecções graves por Staphylococcus aureus resistente à meticilina (MRSA): bacteremia, endocardite, pneumonia, osteomielite",

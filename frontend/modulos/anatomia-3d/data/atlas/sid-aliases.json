@@ -5,5 +5,9 @@
   "za:bexiga-urinaria": "za:urinary-bladder",
   "za:glandula-pineal-epifise": "za:pineal-gland",
   "za:glandula-tireoide": "za:thyroid-gland",
+  "za:kidney-l": "za:vh-f-kidney-capsule-l",
+  "za:kidney-r": "za:vh-f-kidney-capsule-r",
+  "za:renal-pelvis-l": "za:vh-f-renal-pelvis-l",
+  "za:renal-pelvis-r": "za:vh-f-renal-pelvis-r",
   "za:traqueia": "za:trachea"
 }
