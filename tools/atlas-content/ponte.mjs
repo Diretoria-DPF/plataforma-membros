@@ -35,7 +35,7 @@ const LOTE = 50;
 export const ACAO = {
   INHIBITOR: 'inibidor', AGONIST: 'agonista', ANTAGONIST: 'antagonista', 'PARTIAL AGONIST': 'agonista parcial',
   'INVERSE AGONIST': 'agonista inverso', 'POSITIVE ALLOSTERIC MODULATOR': 'modulador alostérico positivo',
-  'NEGATIVE ALLOSTERIC MODULATOR': 'modulador alostérico negativo', 'ALLOSTERIC ANTAGONIST': 'antagonista alostérico',
+  'NEGATIVE ALLOSTERIC MODULATOR': 'modulador alostérico negativo', 'POSITIVE MODULATOR': 'modulador positivo', 'NEGATIVE MODULATOR': 'modulador negativo', 'ALLOSTERIC ANTAGONIST': 'antagonista alostérico',
   BLOCKER: 'bloqueador', OPENER: 'abridor de canal', ACTIVATOR: 'ativador', MODULATOR: 'modulador', SUBSTRATE: 'substrato',
   'RELEASING AGENT': 'liberador', 'CROSS-LINKING AGENT': 'agente de ligação cruzada', 'BINDING AGENT': 'ligante',
   'DISRUPTING AGENT': 'desestruturador', 'CHELATING AGENT': 'quelante', 'HYDROLYTIC ENZYME': 'enzima hidrolítica',
@@ -104,6 +104,7 @@ export async function gerar({ hpaZip, cache }) {
   const texto = execFileSync('unzip', ['-p', hpaZip], { maxBuffer: 512 * 1024 * 1024 }).toString('utf8');
   for (const r of tsv(texto)) for (const u of String(r.Uniprot || '').split(',').map((s) => s.trim()).filter(Boolean)) hpa.set(u, r);
 
+  const nomesPt = JSON.parse(fs.readFileSync(path.join(AQUI, 'receptoma-nomes-pt.json'), 'utf8'));
   const celulas = rec.celulas.map((c) => ({ en: c.en, pt: c.pt, cl: c.cl }));
   const tecidos = rec.tecidos.map((t) => ({ en: t.en, pt: t.pt, uberon: t.uberon, sistema: tecSid[t.en]?.sistema || null, sids: tecSid[t.en]?.sids || [] }));
   const idx = (lista, en, novo) => { let i = lista.findIndex((x) => x.en === en); if (i < 0) { lista.push(novo(en)); i = lista.length - 1; } return i; };
@@ -116,8 +117,8 @@ export async function gerar({ hpaZip, cache }) {
     const h = hpa.get(u);
     const a = { u, g: r?.g || h?.Gene || '', n: r?.n || h?.['Gene description'] || '' };
     if (r) a.r = 1; // é receptor do receptoma
-    const ce = h ? pares(h['RNA single cell type specific nCPM']).map(([n, v]) => [idx(celulas, n, (en) => ({ en, pt: null, cl: null })), Math.round(v * 10) / 10]) : [];
-    const te = h ? pares(h['RNA tissue specific nTPM']).map(([n, v]) => [idx(tecidos, n, (en) => ({ en, pt: null, uberon: null, sistema: tecSid[en]?.sistema || null, sids: tecSid[en]?.sids || [] })), Math.round(v * 10) / 10]) : [];
+    const ce = h ? pares(h['RNA single cell type specific nCPM']).map(([n, v]) => [idx(celulas, n, (en) => ({ en, pt: nomesPt.celulas[en] || null, cl: null })), Math.round(v * 10) / 10]) : [];
+    const te = h ? pares(h['RNA tissue specific nTPM']).map(([n, v]) => [idx(tecidos, n, (en) => ({ en, pt: nomesPt.tecidos[en] || null, uberon: null, sistema: tecSid[en]?.sistema || null, sids: tecSid[en]?.sids || [] })), Math.round(v * 10) / 10]) : [];
     if (ce.length) a.ce = ce.sort((x, y) => y[1] - x[1]);
     if (te.length) a.te = te.sort((x, y) => y[1] - x[1]);
     if (h?.['RNA tissue specificity']) a.et = h['RNA tissue specificity'];
