@@ -1,1435 +1,1425 @@
 {
-  "za:thyroid-cartilage": {
-    "ids": {},
-    "summary_pt": "Cartilagem tireóidea: uma cartilagem do sistema respiratório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
-    "sources": [
-      {
-        "field": "summary_pt",
-        "type": "other",
-        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
-        "license": "proprietary-laift"
-      }
-    ],
-    "review": {
-      "status": "auto-draft"
-    }
-  },
-  "za:epiglottis": {
-    "ids": {},
-    "summary_pt": "Epiglote: uma estrutura do sistema respiratório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
-    "sources": [
-      {
-        "field": "summary_pt",
-        "type": "other",
-        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
-        "license": "proprietary-laift"
-      }
-    ],
-    "review": {
-      "status": "auto-draft"
-    }
-  },
-  "za:inferior-lobe-of-left-lung": {
-    "ids": {},
-    "summary_pt": "Lobo inferior do pulmão esquerdo: um lobo do sistema respiratório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
-    "sources": [
-      {
-        "field": "summary_pt",
-        "type": "other",
-        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
-        "license": "proprietary-laift"
-      }
-    ],
-    "review": {
-      "status": "auto-draft"
-    }
-  },
-  "za:superior-lobe-of-left-lung": {
-    "ids": {},
-    "summary_pt": "Lobo superior do pulmão esquerdo: um lobo do sistema respiratório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
-    "sources": [
-      {
-        "field": "summary_pt",
-        "type": "other",
-        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
-        "license": "proprietary-laift"
-      }
-    ],
-    "review": {
-      "status": "auto-draft"
-    }
-  },
-  "za:inferior-lobe-of-right-lung": {
-    "ids": {},
-    "summary_pt": "Lobo inferior do pulmão direito: um lobo do sistema respiratório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
-    "sources": [
-      {
-        "field": "summary_pt",
-        "type": "other",
-        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
-        "license": "proprietary-laift"
-      }
-    ],
-    "review": {
-      "status": "auto-draft"
-    }
-  },
-  "za:middle-lobe-of-right-lung": {
-    "ids": {},
-    "summary_pt": "Lobo médio do pulmão direito: um lobo do sistema respiratório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
-    "sources": [
-      {
-        "field": "summary_pt",
-        "type": "other",
-        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
-        "license": "proprietary-laift"
-      }
-    ],
-    "review": {
-      "status": "auto-draft"
-    }
-  },
-  "za:superior-lobe-of-right-lung": {
-    "ids": {},
-    "summary_pt": "Lobo superior do pulmão direito: um lobo do sistema respiratório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
-    "sources": [
-      {
-        "field": "summary_pt",
-        "type": "other",
-        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
-        "license": "proprietary-laift"
-      }
-    ],
-    "review": {
-      "status": "auto-draft"
-    }
-  },
-  "za:trachea": {
-    "ids": {
-      "wikidata": "Q173466",
-      "mesh": "D014132",
-      "icd10": [
-        "J39.8",
-        "C33",
-        "J04.1"
-      ],
-      "ta2": "A06.3.01.001"
-    },
-    "summary_pt": "Tubo fibrocartilaginoso com 16 a 20 anéis em C mantendo a patência da luz contra pressões pleurais negativas. Função: Condução do ar",
-    "sources": [
-      {
-        "field": "summary_pt",
-        "type": "other",
-        "ref": "bio-database.js (o-bala-vip, curadoria LAIFT)",
-        "license": "proprietary-laift"
-      },
-      {
-        "field": "anatomy.vascularization",
-        "type": "other",
-        "ref": "bio-database.js (o-bala-vip, curadoria LAIFT)",
-        "license": "proprietary-laift"
-      },
-      {
-        "field": "anatomy.innervation",
-        "type": "other",
-        "ref": "bio-database.js (o-bala-vip, curadoria LAIFT)",
-        "license": "proprietary-laift"
-      },
-      {
-        "field": "histology.epithelium",
-        "type": "other",
-        "ref": "bio-database.js (o-bala-vip, curadoria LAIFT)",
-        "license": "proprietary-laift"
-      },
-      {
-        "field": "histology.tissues",
-        "type": "other",
-        "ref": "bio-database.js (o-bala-vip, curadoria LAIFT)",
-        "license": "proprietary-laift"
-      },
-      {
-        "field": "clinical",
-        "type": "other",
-        "ref": "bio-database.js (o-bala-vip, curadoria LAIFT)",
-        "license": "proprietary-laift"
-      }
-    ],
-    "review": {
-      "status": "legacy-unverified"
-    },
-    "anatomy": {
-      "vascularization": "Arterial: aa. traqueais (ramos das tireocervicais); Venosa: plexo venoso traqueal → vv. braquiocefálicas; Linfática: linfonodos paratraqueais e traqueobronquiais",
-      "innervation": "Sensitiva: NC X - laríngeo recorrente; Parassimpática: NC X (secreção e broncoconstrição)"
-    },
-    "histology": {
-      "epithelium": "Pseudoestratificado ciliado",
-      "tissues": [
-        "Cartilagem hialina (anéis), músculo liso (traqueal)"
-      ]
-    },
-    "clinical": [
-      "Traqueíte",
-      "Estenose traqueal"
-    ]
-  },
-  "za:pleura": {
-    "ids": {},
-    "summary_pt": "Pleura: uma estrutura do sistema respiratório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
-    "sources": [
-      {
-        "field": "summary_pt",
-        "type": "other",
-        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
-        "license": "proprietary-laift"
-      }
-    ],
-    "review": {
-      "status": "auto-draft"
-    }
-  },
-  "za:vh-f-hilum-l": {
-    "ids": {
-      "wikidata": "Q4131640",
-      "fma": "62842",
-      "uberon": "UBERON:0035495",
-      "ta2": "A11.5.00.009"
-    },
-    "summary_pt": "Hilo: uma estrutura do sistema respiratório, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
-    "sources": [
-      {
-        "field": "summary_pt",
-        "type": "other",
-        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
-        "license": "proprietary-laift"
-      }
-    ],
-    "review": {
-      "status": "auto-draft"
-    }
-  },
-  "za:vh-f-hilum-upper-l": {
-    "ids": {},
-    "summary_pt": "Hilo superior: uma estrutura do sistema respiratório, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
-    "sources": [
-      {
-        "field": "summary_pt",
-        "type": "other",
-        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
-        "license": "proprietary-laift"
-      }
-    ],
-    "review": {
-      "status": "auto-draft"
-    }
-  },
-  "za:vh-f-lingula-superior-bronchopulmonary-segment": {
-    "ids": {},
-    "summary_pt": "Segmento broncopulmonar lingular superior: uma estrutura do sistema respiratório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
-    "sources": [
-      {
-        "field": "summary_pt",
-        "type": "other",
-        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
-        "license": "proprietary-laift"
-      }
-    ],
-    "review": {
-      "status": "auto-draft"
-    }
-  },
-  "za:vh-f-left-anterior-bronchopulmonary-segment": {
-    "ids": {
-      "wikidata": "Q66502926",
-      "fma": "7373"
-    },
-    "summary_pt": "Segmento broncopulmonar anterior esquerdo: uma estrutura do sistema respiratório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
-    "sources": [
-      {
-        "field": "summary_pt",
-        "type": "other",
-        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
-        "license": "proprietary-laift"
-      }
-    ],
-    "review": {
-      "status": "auto-draft"
-    }
-  },
-  "za:vh-f-left-apical-bronchopulmonary-segment": {
-    "ids": {
-      "wikidata": "Q66502911",
-      "fma": "7338"
-    },
-    "summary_pt": "Segmento broncopulmonar apical esquerdo: uma estrutura do sistema respiratório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
-    "sources": [
-      {
-        "field": "summary_pt",
-        "type": "other",
-        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
-        "license": "proprietary-laift"
-      }
-    ],
-    "review": {
-      "status": "auto-draft"
-    }
-  },
-  "za:vh-f-left-posterior-bronchopulmonary-segment": {
-    "ids": {
-      "wikidata": "Q66502912",
-      "fma": "7339"
-    },
-    "summary_pt": "Segmento broncopulmonar posterior esquerdo: uma estrutura do sistema respiratório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
-    "sources": [
-      {
-        "field": "summary_pt",
-        "type": "other",
-        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
-        "license": "proprietary-laift"
-      }
-    ],
-    "review": {
-      "status": "auto-draft"
-    }
-  },
-  "za:vh-f-lingula-inferior-bronchopulmonary-segment": {
-    "ids": {},
-    "summary_pt": "Segmento broncopulmonar lingular inferior: uma estrutura do sistema respiratório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
-    "sources": [
-      {
-        "field": "summary_pt",
-        "type": "other",
-        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
-        "license": "proprietary-laift"
-      }
-    ],
-    "review": {
-      "status": "auto-draft"
-    }
-  },
-  "za:vh-f-left-superior-bronchopulmonary-segment": {
-    "ids": {
-      "wikidata": "Q66502921",
-      "fma": "7366"
-    },
-    "summary_pt": "Segmento broncopulmonar superior esquerdo: uma estrutura do sistema respiratório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
-    "sources": [
-      {
-        "field": "summary_pt",
-        "type": "other",
-        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
-        "license": "proprietary-laift"
-      }
-    ],
-    "review": {
-      "status": "auto-draft"
-    }
-  },
-  "za:vh-f-left-posterior-basal-bronchopulmonary-segment": {
-    "ids": {
-      "wikidata": "Q66502933",
-      "fma": "7380"
-    },
-    "summary_pt": "Segmento broncopulmonar basal posterior esquerdo: uma estrutura do sistema respiratório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
-    "sources": [
-      {
-        "field": "summary_pt",
-        "type": "other",
-        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
-        "license": "proprietary-laift"
-      }
-    ],
-    "review": {
-      "status": "auto-draft"
-    }
-  },
-  "za:vh-f-left-anterior-basal-bronchopulmonary-segment": {
-    "ids": {
-      "wikidata": "Q66502919",
-      "fma": "7364"
-    },
-    "summary_pt": "Segmento broncopulmonar basal anterior esquerdo: uma estrutura do sistema respiratório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
-    "sources": [
-      {
-        "field": "summary_pt",
-        "type": "other",
-        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
-        "license": "proprietary-laift"
-      }
-    ],
-    "review": {
-      "status": "auto-draft"
-    }
-  },
-  "za:vh-f-left-lateral-basal-bronchopulmonary-segment": {
-    "ids": {
-      "wikidata": "Q66502932",
-      "fma": "7379"
-    },
-    "summary_pt": "Segmento broncopulmonar basal lateral esquerdo: uma estrutura do sistema respiratório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
-    "sources": [
-      {
-        "field": "summary_pt",
-        "type": "other",
-        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
-        "license": "proprietary-laift"
-      }
-    ],
-    "review": {
-      "status": "auto-draft"
-    }
-  },
-  "za:vh-f-left-medial-basal-bronchopulmonary-segment": {
-    "ids": {
-      "wikidata": "Q66502920",
-      "fma": "7365"
-    },
-    "summary_pt": "Segmento broncopulmonar basal medial esquerdo: uma estrutura do sistema respiratório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
-    "sources": [
-      {
-        "field": "summary_pt",
-        "type": "other",
-        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
-        "license": "proprietary-laift"
-      }
-    ],
-    "review": {
-      "status": "auto-draft"
-    }
-  },
-  "za:vh-f-hilum-lower-l": {
-    "ids": {},
-    "summary_pt": "Hilo inferior: uma estrutura do sistema respiratório, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
-    "sources": [
-      {
-        "field": "summary_pt",
-        "type": "other",
-        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
-        "license": "proprietary-laift"
-      }
-    ],
-    "review": {
-      "status": "auto-draft"
-    }
-  },
-  "za:vh-f-hilum-r": {
-    "ids": {
-      "wikidata": "Q4131640",
-      "fma": "62842",
-      "uberon": "UBERON:0035495",
-      "ta2": "A11.5.00.009"
-    },
-    "summary_pt": "Hilo é uma fissura ou depressão numa víscera, especialmente no baço, pulmão, rim ou ovário, pela qual entram e saem os elementos vasculares, nervosos e linfáticos. A mesma designação, por vezes como «hilo cárpico» é utilizada em botânica para designar a cicatriz deixada na semente no ponto de inserção do funículo no óvulo.",
-    "sources": [
-      {
-        "field": "summary_pt",
-        "type": "wikipedia",
-        "ref": "Wikipedia",
-        "license": "CC-BY-SA-4.0",
-        "url": "https://pt.wikipedia.org/wiki/Hilo"
-      }
-    ],
-    "review": {
-      "status": "auto-draft"
-    }
-  },
-  "za:vh-f-right-medial-basal-bronchopulmonary-segment": {
-    "ids": {
-      "wikidata": "Q66502920",
-      "fma": "7365"
-    },
-    "summary_pt": "Segmento broncopulmonar basal medial: uma estrutura do sistema respiratório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
-    "sources": [
-      {
-        "field": "summary_pt",
-        "type": "other",
-        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
-        "license": "proprietary-laift"
-      }
-    ],
-    "review": {
-      "status": "auto-draft"
-    }
-  },
-  "za:vh-f-right-posterior-basal-bronchopulmonary-segment": {
-    "ids": {
-      "wikidata": "Q66502933",
-      "fma": "7380"
-    },
-    "summary_pt": "Segmento broncopulmonar basal posterior: uma estrutura do sistema respiratório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
-    "sources": [
-      {
-        "field": "summary_pt",
-        "type": "other",
-        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
-        "license": "proprietary-laift"
-      }
-    ],
-    "review": {
-      "status": "auto-draft"
-    }
-  },
-  "za:vh-f-right-anterior-basal-bronchopulmonary-segment": {
-    "ids": {
-      "wikidata": "Q66502919",
-      "fma": "7364"
-    },
-    "summary_pt": "Segmento broncopulmonar basal anterior direito: uma estrutura do sistema respiratório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
-    "sources": [
-      {
-        "field": "summary_pt",
-        "type": "other",
-        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
-        "license": "proprietary-laift"
-      }
-    ],
-    "review": {
-      "status": "auto-draft"
-    }
-  },
-  "za:vh-f-right-lateral-basal-bronchopulmonary-segment": {
-    "ids": {
-      "wikidata": "Q66502932",
-      "fma": "7379"
-    },
-    "summary_pt": "Segmento broncopulmonar basal lateral: uma estrutura do sistema respiratório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
-    "sources": [
-      {
-        "field": "summary_pt",
-        "type": "other",
-        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
-        "license": "proprietary-laift"
-      }
-    ],
-    "review": {
-      "status": "auto-draft"
-    }
-  },
-  "za:vh-f-right-superior-bronchopulmonary-segment": {
-    "ids": {
-      "wikidata": "Q66502921",
-      "fma": "7366"
-    },
-    "summary_pt": "Segmento broncopulmonar superior: uma estrutura do sistema respiratório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
-    "sources": [
-      {
-        "field": "summary_pt",
-        "type": "other",
-        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
-        "license": "proprietary-laift"
-      }
-    ],
-    "review": {
-      "status": "auto-draft"
-    }
-  },
-  "za:vh-f-hilum-lower-r": {
-    "ids": {},
-    "summary_pt": "Hilo inferior: uma estrutura do sistema respiratório, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
-    "sources": [
-      {
-        "field": "summary_pt",
-        "type": "other",
-        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
-        "license": "proprietary-laift"
-      }
-    ],
-    "review": {
-      "status": "auto-draft"
-    }
-  },
-  "za:vh-f-right-medial-bronchopulmonary-segment": {
-    "ids": {},
-    "summary_pt": "Segmento broncopulmonar medial: uma estrutura do sistema respiratório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
-    "sources": [
-      {
-        "field": "summary_pt",
-        "type": "other",
-        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
-        "license": "proprietary-laift"
-      }
-    ],
-    "review": {
-      "status": "auto-draft"
-    }
-  },
-  "za:vh-f-right-lateral-bronchopulmonary-segmennt": {
-    "ids": {},
-    "summary_pt": "Segmento broncopulmonar lateral: uma estrutura do sistema respiratório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
-    "sources": [
-      {
-        "field": "summary_pt",
-        "type": "other",
-        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
-        "license": "proprietary-laift"
-      }
-    ],
-    "review": {
-      "status": "auto-draft"
-    }
-  },
-  "za:vh-f-hilum-middle-r": {
-    "ids": {},
-    "summary_pt": "Hilo médio: uma estrutura do sistema respiratório, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
-    "sources": [
-      {
-        "field": "summary_pt",
-        "type": "other",
-        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
-        "license": "proprietary-laift"
-      }
-    ],
-    "review": {
-      "status": "auto-draft"
-    }
-  },
-  "za:vh-f-right-anterior-bronchopulmonary-segm": {
-    "ids": {},
-    "summary_pt": "Segmento broncopulmonar anterior direito: uma estrutura do sistema respiratório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
-    "sources": [
-      {
-        "field": "summary_pt",
-        "type": "other",
-        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
-        "license": "proprietary-laift"
-      }
-    ],
-    "review": {
-      "status": "auto-draft"
-    }
-  },
-  "za:vh-f-right-apical-bronchopulmonary-segment": {
-    "ids": {
-      "wikidata": "Q66502911",
-      "fma": "7338"
-    },
-    "summary_pt": "Segmento broncopulmonar apical: uma estrutura do sistema respiratório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
-    "sources": [
-      {
-        "field": "summary_pt",
-        "type": "other",
-        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
-        "license": "proprietary-laift"
-      }
-    ],
-    "review": {
-      "status": "auto-draft"
-    }
-  },
-  "za:vh-f-right-posterior-bronchopulmonary-segment": {
-    "ids": {
-      "wikidata": "Q66502912",
-      "fma": "7339"
-    },
-    "summary_pt": "Segmento broncopulmonar posterior: uma estrutura do sistema respiratório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
-    "sources": [
-      {
-        "field": "summary_pt",
-        "type": "other",
-        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
-        "license": "proprietary-laift"
-      }
-    ],
-    "review": {
-      "status": "auto-draft"
-    }
-  },
-  "za:vh-f-hilum-upper-r": {
-    "ids": {},
-    "summary_pt": "Hilo superior: uma estrutura do sistema respiratório, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
-    "sources": [
-      {
-        "field": "summary_pt",
-        "type": "other",
-        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
-        "license": "proprietary-laift"
-      }
-    ],
-    "review": {
-      "status": "auto-draft"
-    }
-  },
-  "za:vh-f-cartilage-of-lobar-bronchus-l": {
-    "ids": {
-      "wikidata": "Q66559029",
-      "fma": "62659"
-    },
-    "summary_pt": "Cartilagem do brônquio lobar: uma cartilagem do sistema respiratório, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
-    "sources": [
-      {
-        "field": "summary_pt",
-        "type": "other",
-        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
-        "license": "proprietary-laift"
-      }
-    ],
-    "review": {
-      "status": "auto-draft"
-    }
-  },
-  "za:vh-f-cartilage-of-tertiary-bronchus-l": {
-    "ids": {},
-    "summary_pt": "Cartilagem do brônquio terciário: uma cartilagem do sistema respiratório, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
-    "sources": [
-      {
-        "field": "summary_pt",
-        "type": "other",
-        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
-        "license": "proprietary-laift"
-      }
-    ],
-    "review": {
-      "status": "auto-draft"
-    }
-  },
-  "za:vh-f-left-superior-lobar-bronchus": {
-    "ids": {
-      "wikidata": "Q66502957",
-      "fma": "7423",
-      "uberon": "UBERON:0012065",
-      "ta2": "A06.4.02.015"
-    },
-    "summary_pt": "Brônquio lobar superior esquerdo: uma estrutura do sistema respiratório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
-    "sources": [
-      {
-        "field": "summary_pt",
-        "type": "other",
-        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
-        "license": "proprietary-laift"
-      }
-    ],
-    "review": {
-      "status": "auto-draft"
-    }
-  },
-  "za:vh-f-left-inferior-lobar-bronchus": {
-    "ids": {
-      "wikidata": "Q66502965",
-      "fma": "7432",
-      "uberon": "UBERON:0012066"
-    },
-    "summary_pt": "Brônquio lobar inferior esquerdo: uma estrutura do sistema respiratório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
-    "sources": [
-      {
-        "field": "summary_pt",
-        "type": "other",
-        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
-        "license": "proprietary-laift"
-      }
-    ],
-    "review": {
-      "status": "auto-draft"
-    }
-  },
-  "za:vh-f-left-anterior-basal-bronchus": {
-    "ids": {},
-    "summary_pt": "Brônquio basal anterior esquerdo: uma estrutura do sistema respiratório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
-    "sources": [
-      {
-        "field": "summary_pt",
-        "type": "other",
-        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
-        "license": "proprietary-laift"
-      }
-    ],
-    "review": {
-      "status": "auto-draft"
-    }
-  },
-  "za:vh-f-left-lingula-superior-bronchus": {
-    "ids": {},
-    "summary_pt": "Brônquio lingular superior esquerdo: uma estrutura do sistema respiratório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
-    "sources": [
-      {
-        "field": "summary_pt",
-        "type": "other",
-        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
-        "license": "proprietary-laift"
-      }
-    ],
-    "review": {
-      "status": "auto-draft"
-    }
-  },
-  "za:vh-f-left-apical-bronchus": {
-    "ids": {},
-    "summary_pt": "Brônquio apical esquerdo: uma estrutura do sistema respiratório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
-    "sources": [
-      {
-        "field": "summary_pt",
-        "type": "other",
-        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
-        "license": "proprietary-laift"
-      }
-    ],
-    "review": {
-      "status": "auto-draft"
-    }
-  },
-  "za:vh-f-left-posterior-basal-bronchus": {
-    "ids": {},
-    "summary_pt": "Brônquio basal posterior esquerdo: uma estrutura do sistema respiratório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
-    "sources": [
-      {
-        "field": "summary_pt",
-        "type": "other",
-        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
-        "license": "proprietary-laift"
-      }
-    ],
-    "review": {
-      "status": "auto-draft"
-    }
-  },
-  "za:vh-f-left-medial-basal-bronchus": {
-    "ids": {},
-    "summary_pt": "Brônquio basal medial esquerdo: uma estrutura do sistema respiratório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
-    "sources": [
-      {
-        "field": "summary_pt",
-        "type": "other",
-        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
-        "license": "proprietary-laift"
-      }
-    ],
-    "review": {
-      "status": "auto-draft"
-    }
-  },
-  "za:vh-f-left-superior-bronchus": {
-    "ids": {},
-    "summary_pt": "Brônquio superior esquerdo: uma estrutura do sistema respiratório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
-    "sources": [
-      {
-        "field": "summary_pt",
-        "type": "other",
-        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
-        "license": "proprietary-laift"
-      }
-    ],
-    "review": {
-      "status": "auto-draft"
-    }
-  },
-  "za:vh-f-left-anterior-bronchus": {
-    "ids": {},
-    "summary_pt": "Brônquio anterior esquerdo: uma estrutura do sistema respiratório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
-    "sources": [
-      {
-        "field": "summary_pt",
-        "type": "other",
-        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
-        "license": "proprietary-laift"
-      }
-    ],
-    "review": {
-      "status": "auto-draft"
-    }
-  },
-  "za:vh-f-left-posterior-bronchus": {
-    "ids": {},
-    "summary_pt": "Brônquio posterior esquerdo: uma estrutura do sistema respiratório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
-    "sources": [
-      {
-        "field": "summary_pt",
-        "type": "other",
-        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
-        "license": "proprietary-laift"
-      }
-    ],
-    "review": {
-      "status": "auto-draft"
-    }
-  },
-  "za:vh-f-left-lateral-basal-bronchus": {
-    "ids": {},
-    "summary_pt": "Brônquio basal lateral esquerdo: uma estrutura do sistema respiratório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
-    "sources": [
-      {
-        "field": "summary_pt",
-        "type": "other",
-        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
-        "license": "proprietary-laift"
-      }
-    ],
-    "review": {
-      "status": "auto-draft"
-    }
-  },
-  "za:vh-f-left-lingula-inferior-bronchi": {
-    "ids": {},
-    "summary_pt": "Brônquios lingulares inferiores esquerdos: uma estrutura do sistema respiratório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
-    "sources": [
-      {
-        "field": "summary_pt",
-        "type": "other",
-        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
-        "license": "proprietary-laift"
-      }
-    ],
-    "review": {
-      "status": "auto-draft"
-    }
-  },
-  "za:vh-f-cartilage-of-lobar-bronchus-r": {
-    "ids": {
-      "wikidata": "Q66559029",
-      "fma": "62659"
-    },
-    "summary_pt": "Cartilagem do brônquio lobar: uma cartilagem do sistema respiratório, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
-    "sources": [
-      {
-        "field": "summary_pt",
-        "type": "other",
-        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
-        "license": "proprietary-laift"
-      }
-    ],
-    "review": {
-      "status": "auto-draft"
-    }
-  },
-  "za:vh-f-cartilage-of-tertiary-bronchus-r": {
-    "ids": {},
-    "summary_pt": "Cartilagem do brônquio terciário: uma cartilagem do sistema respiratório, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
-    "sources": [
-      {
-        "field": "summary_pt",
-        "type": "other",
-        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
-        "license": "proprietary-laift"
-      }
-    ],
-    "review": {
-      "status": "auto-draft"
-    }
-  },
-  "za:vh-f-right-middle-lobar-bronchus": {
-    "ids": {},
-    "summary_pt": "Brônquio lobar médio: uma estrutura do sistema respiratório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
-    "sources": [
-      {
-        "field": "summary_pt",
-        "type": "other",
-        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
-        "license": "proprietary-laift"
-      }
-    ],
-    "review": {
-      "status": "auto-draft"
-    }
-  },
-  "za:vh-f-right-superior-lobar-bronchus": {
-    "ids": {
-      "wikidata": "Q5382068",
-      "fma": "7397",
-      "uberon": "UBERON:0005244",
-      "ta2": "A06.4.02.002"
-    },
-    "summary_pt": "Brônquio lobar superior: uma estrutura do sistema respiratório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
-    "sources": [
-      {
-        "field": "summary_pt",
-        "type": "other",
-        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
-        "license": "proprietary-laift"
-      }
-    ],
-    "review": {
-      "status": "auto-draft"
-    }
-  },
-  "za:vh-f-right-inferior-lobar-bronchus": {
-    "ids": {
-      "wikidata": "Q66502948",
-      "fma": "7404"
-    },
-    "summary_pt": "Brônquio lobar inferior: uma estrutura do sistema respiratório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
-    "sources": [
-      {
-        "field": "summary_pt",
-        "type": "other",
-        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
-        "license": "proprietary-laift"
-      }
-    ],
-    "review": {
-      "status": "auto-draft"
-    }
-  },
-  "za:vh-f-right-anterior-bronchus": {
-    "ids": {},
-    "summary_pt": "Brônquio anterior: uma estrutura do sistema respiratório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
-    "sources": [
-      {
-        "field": "summary_pt",
-        "type": "other",
-        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
-        "license": "proprietary-laift"
-      }
-    ],
-    "review": {
-      "status": "auto-draft"
-    }
-  },
-  "za:vh-f-right-lateral-basal-bronchus": {
-    "ids": {},
-    "summary_pt": "Brônquio basal lateral: uma estrutura do sistema respiratório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
-    "sources": [
-      {
-        "field": "summary_pt",
-        "type": "other",
-        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
-        "license": "proprietary-laift"
-      }
-    ],
-    "review": {
-      "status": "auto-draft"
-    }
-  },
-  "za:vh-f-right-lateral-bronchus": {
-    "ids": {},
-    "summary_pt": "Brônquio lateral: uma estrutura do sistema respiratório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
-    "sources": [
-      {
-        "field": "summary_pt",
-        "type": "other",
-        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
-        "license": "proprietary-laift"
-      }
-    ],
-    "review": {
-      "status": "auto-draft"
-    }
-  },
-  "za:vh-f-right-medial-bronchus": {
-    "ids": {},
-    "summary_pt": "Brônquio medial: uma estrutura do sistema respiratório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
-    "sources": [
-      {
-        "field": "summary_pt",
-        "type": "other",
-        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
-        "license": "proprietary-laift"
-      }
-    ],
-    "review": {
-      "status": "auto-draft"
-    }
-  },
-  "za:vh-f-right-medial-basal-bronchus": {
-    "ids": {},
-    "summary_pt": "Brônquio basal medial: uma estrutura do sistema respiratório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
-    "sources": [
-      {
-        "field": "summary_pt",
-        "type": "other",
-        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
-        "license": "proprietary-laift"
-      }
-    ],
-    "review": {
-      "status": "auto-draft"
-    }
-  },
-  "za:vh-f-right-posterior-basal-bronchus": {
-    "ids": {},
-    "summary_pt": "Brônquio basal posterior: uma estrutura do sistema respiratório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
-    "sources": [
-      {
-        "field": "summary_pt",
-        "type": "other",
-        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
-        "license": "proprietary-laift"
-      }
-    ],
-    "review": {
-      "status": "auto-draft"
-    }
-  },
-  "za:vh-f-right-posterior-bronchus": {
-    "ids": {},
-    "summary_pt": "Brônquio posterior: uma estrutura do sistema respiratório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
-    "sources": [
-      {
-        "field": "summary_pt",
-        "type": "other",
-        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
-        "license": "proprietary-laift"
-      }
-    ],
-    "review": {
-      "status": "auto-draft"
-    }
-  },
-  "za:vh-f-right-superior-bronchus": {
-    "ids": {},
-    "summary_pt": "Brônquio superior: uma estrutura do sistema respiratório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
-    "sources": [
-      {
-        "field": "summary_pt",
-        "type": "other",
-        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
-        "license": "proprietary-laift"
-      }
-    ],
-    "review": {
-      "status": "auto-draft"
-    }
-  },
-  "za:vh-f-right-apical-bronchus": {
-    "ids": {},
-    "summary_pt": "Brônquio apical: uma estrutura do sistema respiratório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
-    "sources": [
-      {
-        "field": "summary_pt",
-        "type": "other",
-        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
-        "license": "proprietary-laift"
-      }
-    ],
-    "review": {
-      "status": "auto-draft"
-    }
-  },
-  "za:vh-f-right-anterior-basal-bronchus": {
-    "ids": {},
-    "summary_pt": "Brônquio basal anterior direito: uma estrutura do sistema respiratório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
-    "sources": [
-      {
-        "field": "summary_pt",
-        "type": "other",
-        "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
-        "license": "proprietary-laift"
-      }
-    ],
-    "review": {
-      "status": "auto-draft"
-    }
-  },
-  "za:arvore-bronquica": {
-    "ids": {
-      "wikidata": "Q66517812",
-      "mesh": "D001982",
-      "icd10": [
-        "J40",
-        "J47",
-        "J45",
-        "J44"
-      ],
-      "ta2": "A06.4.01.001"
-    },
-    "summary_pt": "Ramificações condutoras até bronquíolos terminais e respiratórios suscetíveis a broncoconstrição colinérgica. Função: Condução e condicionamento do ar",
-    "sources": [
-      {
-        "field": "summary_pt",
-        "type": "other",
-        "ref": "bio-database.js (o-bala-vip, curadoria LAIFT)",
-        "license": "proprietary-laift"
-      },
-      {
-        "field": "anatomy.vascularization",
-        "type": "other",
-        "ref": "bio-database.js (o-bala-vip, curadoria LAIFT)",
-        "license": "proprietary-laift"
-      },
-      {
-        "field": "anatomy.innervation",
-        "type": "other",
-        "ref": "bio-database.js (o-bala-vip, curadoria LAIFT)",
-        "license": "proprietary-laift"
-      },
-      {
-        "field": "histology.epithelium",
-        "type": "other",
-        "ref": "bio-database.js (o-bala-vip, curadoria LAIFT)",
-        "license": "proprietary-laift"
-      },
-      {
-        "field": "clinical",
-        "type": "other",
-        "ref": "bio-database.js (o-bala-vip, curadoria LAIFT)",
-        "license": "proprietary-laift"
-      }
-    ],
-    "review": {
-      "status": "legacy-unverified"
-    },
-    "anatomy": {
-      "vascularization": "Arterial: aa. brônquicas (ramos da aorta torácica); Venosa: vv. brônquicas; Linfática: linfonodos hilares",
-      "innervation": "Simpática: T2-T5 → β2 (broncodilatação); Parassimpática: NC X → M3 (broncoconstrição e secreção)"
-    },
-    "histology": {
-      "epithelium": "Pseudoestratificado ciliado (brônquios) → cuboide simples (bronquíolos)"
-    },
-    "clinical": [
-      "Asma",
-      "DPOC",
-      "Bronquiectasia"
-    ]
-  },
-  "za:faringe": {
-    "ids": {
-      "wikidata": "Q174778",
-      "mesh": "D010614",
-      "icd10": [
-        "J39.2",
-        "J02.0",
-        "C11"
-      ],
-      "ta2": "A05.3.01.001"
-    },
-    "summary_pt": "Zona de transição aerodigestiva com anel linfático de Waldeyer protegendo contra patógenos inalados. Função: Passagem aerodigestiva",
-    "sources": [
-      {
-        "field": "summary_pt",
-        "type": "other",
-        "ref": "bio-database.js (o-bala-vip, curadoria LAIFT)",
-        "license": "proprietary-laift"
-      },
-      {
-        "field": "anatomy.vascularization",
-        "type": "other",
-        "ref": "bio-database.js (o-bala-vip, curadoria LAIFT)",
-        "license": "proprietary-laift"
-      },
-      {
-        "field": "anatomy.innervation",
-        "type": "other",
-        "ref": "bio-database.js (o-bala-vip, curadoria LAIFT)",
-        "license": "proprietary-laift"
-      },
-      {
-        "field": "histology.epithelium",
-        "type": "other",
-        "ref": "bio-database.js (o-bala-vip, curadoria LAIFT)",
-        "license": "proprietary-laift"
-      },
-      {
-        "field": "clinical",
-        "type": "other",
-        "ref": "bio-database.js (o-bala-vip, curadoria LAIFT)",
-        "license": "proprietary-laift"
-      }
-    ],
-    "review": {
-      "status": "legacy-unverified"
-    },
-    "anatomy": {
-      "vascularization": "Arterial: a. faríngea ascendente, aa. palatinas; Venosa: plexo faríngeo; Linfática: linfonodos cervicais profundos",
-      "innervation": "Sensitiva: NC IX, NC X; Motora: NC IX, NC X, NC XI"
-    },
-    "histology": {
-      "epithelium": "Pseudoestratificado ciliado (nasofaringe) → escamoso estratificado (orofaringe)"
-    },
-    "clinical": [
-      "Faringite estreptocócica",
-      "Câncer de nasofaringe"
-    ]
-  },
-  "za:laringe": {
-    "ids": {
-      "wikidata": "Q16364",
-      "mesh": "D007830",
-      "icd10": [
-        "J38.0",
-        "J38.6",
-        "J04.0",
-        "C32"
-      ],
-      "ta2": "A06.2.01.001"
-    },
-    "summary_pt": "Órgão fonador com proteção de vias aéreas inferiores via reflexo de fechamento glótico pela epiglote. Função: Fonação e proteção da via aérea",
-    "sources": [
-      {
-        "field": "summary_pt",
-        "type": "other",
-        "ref": "bio-database.js (o-bala-vip, curadoria LAIFT)",
-        "license": "proprietary-laift"
-      },
-      {
-        "field": "anatomy.vascularization",
-        "type": "other",
-        "ref": "bio-database.js (o-bala-vip, curadoria LAIFT)",
-        "license": "proprietary-laift"
-      },
-      {
-        "field": "anatomy.innervation",
-        "type": "other",
-        "ref": "bio-database.js (o-bala-vip, curadoria LAIFT)",
-        "license": "proprietary-laift"
-      },
-      {
-        "field": "histology.epithelium",
-        "type": "other",
-        "ref": "bio-database.js (o-bala-vip, curadoria LAIFT)",
-        "license": "proprietary-laift"
-      },
-      {
-        "field": "clinical",
-        "type": "other",
-        "ref": "bio-database.js (o-bala-vip, curadoria LAIFT)",
-        "license": "proprietary-laift"
-      }
-    ],
-    "review": {
-      "status": "legacy-unverified"
-    },
-    "anatomy": {
-      "vascularization": "Arterial: a. laríngea superior (ramo da tiroideana superior), a. laríngea inferior (ramo da tiroideana inferior); Venosa: vv. laríngeas superior e inferior → v. jugular interna; Linfática: linfonodos cervicais profundos",
-      "innervation": "Sensitiva: NC X - ramo interno do laríngeo superior (supraglote), NC X - laríngeo recorrente (infraglote); Motora: NC X - laríngeo recorrente, NC X - laríngeo externo (cricotireóideo)"
-    },
-    "histology": {
-      "epithelium": "Escamoso estratificado (cordas vocais) + pseudoestratificado ciliado (restante)"
-    },
-    "clinical": [
-      "Laringite aguda",
-      "Câncer de laringe",
-      "Paralisia de corda vocal"
-    ]
-  },
-  "za:nariz-cavidade-nasal": {
-    "ids": {
-      "wikidata": "Q7363",
-      "mesh": "D009299",
-      "icd10": [
-        "J34.0",
-        "J34.2",
-        "J30",
-        "J32",
-        "R04.0"
-      ],
-      "ta2": "A06.1.00.001"
-    },
-    "summary_pt": "Filtração por vibrissas, termorregulação do fluxo aéreo e absorção rápida de fármacos via plexo de Kiesselbach. Função: Condicionamento do ar e olfação",
-    "sources": [
-      {
-        "field": "summary_pt",
-        "type": "other",
-        "ref": "bio-database.js (o-bala-vip, curadoria LAIFT)",
-        "license": "proprietary-laift"
-      },
-      {
-        "field": "anatomy.vascularization",
-        "type": "other",
-        "ref": "bio-database.js (o-bala-vip, curadoria LAIFT)",
-        "license": "proprietary-laift"
-      },
-      {
-        "field": "anatomy.innervation",
-        "type": "other",
-        "ref": "bio-database.js (o-bala-vip, curadoria LAIFT)",
-        "license": "proprietary-laift"
-      },
-      {
-        "field": "histology.epithelium",
-        "type": "other",
-        "ref": "bio-database.js (o-bala-vip, curadoria LAIFT)",
-        "license": "proprietary-laift"
-      },
-      {
-        "field": "histology.tissues",
-        "type": "other",
-        "ref": "bio-database.js (o-bala-vip, curadoria LAIFT)",
-        "license": "proprietary-laift"
-      },
-      {
-        "field": "clinical",
-        "type": "other",
-        "ref": "bio-database.js (o-bala-vip, curadoria LAIFT)",
-        "license": "proprietary-laift"
-      }
-    ],
-    "review": {
-      "status": "legacy-unverified"
-    },
-    "anatomy": {
-      "vascularization": "Arterial: aa. etmoidais anteriores e posteriores, aa. esfenopalatinas; Venosa: plexo de Kiesselbach, vv. faciais; Linfática: linfonodos submandibulares, linfonodos retrofaríngeos",
-      "innervation": "Sensitiva: NC I (olfatório), NC V1 e V2 (trigêmeo); Simpática: T1-T2 (vasoconstrição); Parassimpática: NC VII (secreção glandular)"
-    },
-    "histology": {
-      "epithelium": "Pseudoestratificado ciliado (região respiratória)",
-      "tissues": [
-        "Lâmina própria com colágeno I e III"
-      ]
-    },
-    "clinical": [
-      "Rinite alérgica",
-      "Sinusite crônica",
-      "Epistaxe"
-    ]
-  },
-  "za:pulmoes-alveolos": {
-    "ids": {
-      "wikidata": "Q7886",
-      "mesh": "D008168",
-      "icd10": [
-        "J98.4",
-        "C34",
-        "J18",
-        "J43",
-        "U07.1",
-        "J80"
-      ],
-      "ta2": "A06.5.01.001"
-    },
-    "summary_pt": "Área alveolar de ~100 m² revestida por pneumócitos tipo I (troca gasosa) e pneumócitos tipo II (surfactante pulmonar). Função: Hematose (troca gasosa O₂/CO₂)",
-    "sources": [
-      {
-        "field": "summary_pt",
-        "type": "other",
-        "ref": "bio-database.js (o-bala-vip, curadoria LAIFT)",
-        "license": "proprietary-laift"
-      },
-      {
-        "field": "anatomy.vascularization",
-        "type": "other",
-        "ref": "bio-database.js (o-bala-vip, curadoria LAIFT)",
-        "license": "proprietary-laift"
-      },
-      {
-        "field": "anatomy.innervation",
-        "type": "other",
-        "ref": "bio-database.js (o-bala-vip, curadoria LAIFT)",
-        "license": "proprietary-laift"
-      },
-      {
-        "field": "histology.epithelium",
-        "type": "other",
-        "ref": "bio-database.js (o-bala-vip, curadoria LAIFT)",
-        "license": "proprietary-laift"
-      },
-      {
-        "field": "histology.tissues",
-        "type": "other",
-        "ref": "bio-database.js (o-bala-vip, curadoria LAIFT)",
-        "license": "proprietary-laift"
-      },
-      {
-        "field": "clinical",
-        "type": "other",
-        "ref": "bio-database.js (o-bala-vip, curadoria LAIFT)",
-        "license": "proprietary-laift"
-      }
-    ],
-    "review": {
-      "status": "legacy-unverified"
-    },
-    "anatomy": {
-      "vascularization": "Arterial: aa. pulmonares, aa. brônquicas; Venosa: vv. pulmonares (4), vv. brônquicas; Linfática: plexo linfático subpleural, linfonodos hilares",
-      "innervation": "Simpática: T1-T5 (broncodilatação, vasodilatação); Parassimpática: NC X (broncoconstrição, secreção)"
-    },
-    "histology": {
-      "epithelium": "Pavimentoso simples (alvéolos)",
-      "tissues": [
-        "Elastina, colágeno I/III (interstício)"
-      ]
-    },
-    "clinical": [
-      "Pneumonia",
-      "Enfisema pulmonar",
-      "COVID-19",
-      "Câncer de pulmão",
-      "SDRA"
-    ]
+ "za:arvore-bronquica": {
+  "ids": {
+   "wikidata": "Q66517812",
+   "mesh": "D001982",
+   "icd10": [
+    "J40",
+    "J47",
+    "J45",
+    "J44"
+   ],
+   "ta2": "A06.4.01.001"
+  },
+  "summary_pt": "Ramificações condutoras até bronquíolos terminais e respiratórios suscetíveis a broncoconstrição colinérgica. Função: Condução e condicionamento do ar",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "bio-database.js (o-bala-vip, curadoria LAIFT)",
+    "license": "proprietary-laift"
+   },
+   {
+    "field": "anatomy.vascularization",
+    "type": "other",
+    "ref": "bio-database.js (o-bala-vip, curadoria LAIFT)",
+    "license": "proprietary-laift"
+   },
+   {
+    "field": "anatomy.innervation",
+    "type": "other",
+    "ref": "bio-database.js (o-bala-vip, curadoria LAIFT)",
+    "license": "proprietary-laift"
+   },
+   {
+    "field": "histology.epithelium",
+    "type": "other",
+    "ref": "bio-database.js (o-bala-vip, curadoria LAIFT)",
+    "license": "proprietary-laift"
+   },
+   {
+    "field": "clinical",
+    "type": "other",
+    "ref": "bio-database.js (o-bala-vip, curadoria LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "legacy-unverified"
+  },
+  "anatomy": {
+   "vascularization": "Arterial: aa. brônquicas (ramos da aorta torácica); Venosa: vv. brônquicas; Linfática: linfonodos hilares",
+   "innervation": "Simpática: T2-T5 → β2 (broncodilatação); Parassimpática: NC X → M3 (broncoconstrição e secreção)"
+  },
+  "histology": {
+   "epithelium": "Pseudoestratificado ciliado (brônquios) → cuboide simples (bronquíolos)"
+  },
+  "clinical": [
+   "Asma",
+   "DPOC",
+   "Bronquiectasia"
+  ]
+ },
+ "za:epiglottis": {
+  "ids": {},
+  "summary_pt": "Epiglote: uma estrutura do sistema respiratório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-05"
   }
+ },
+ "za:faringe": {
+  "ids": {
+   "wikidata": "Q174778",
+   "mesh": "D010614",
+   "icd10": [
+    "J39.2",
+    "J02.0",
+    "C11"
+   ],
+   "ta2": "A05.3.01.001"
+  },
+  "summary_pt": "Zona de transição aerodigestiva com anel linfático de Waldeyer protegendo contra patógenos inalados. Função: Passagem aerodigestiva",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "bio-database.js (o-bala-vip, curadoria LAIFT)",
+    "license": "proprietary-laift"
+   },
+   {
+    "field": "anatomy.vascularization",
+    "type": "other",
+    "ref": "bio-database.js (o-bala-vip, curadoria LAIFT)",
+    "license": "proprietary-laift"
+   },
+   {
+    "field": "anatomy.innervation",
+    "type": "other",
+    "ref": "bio-database.js (o-bala-vip, curadoria LAIFT)",
+    "license": "proprietary-laift"
+   },
+   {
+    "field": "histology.epithelium",
+    "type": "other",
+    "ref": "bio-database.js (o-bala-vip, curadoria LAIFT)",
+    "license": "proprietary-laift"
+   },
+   {
+    "field": "clinical",
+    "type": "other",
+    "ref": "bio-database.js (o-bala-vip, curadoria LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "legacy-unverified"
+  },
+  "anatomy": {
+   "vascularization": "Arterial: a. faríngea ascendente, aa. palatinas; Venosa: plexo faríngeo; Linfática: linfonodos cervicais profundos",
+   "innervation": "Sensitiva: NC IX, NC X; Motora: NC IX, NC X, NC XI"
+  },
+  "histology": {
+   "epithelium": "Pseudoestratificado ciliado (nasofaringe) → escamoso estratificado (orofaringe)"
+  },
+  "clinical": [
+   "Faringite estreptocócica",
+   "Câncer de nasofaringe"
+  ]
+ },
+ "za:inferior-lobe-of-left-lung": {
+  "ids": {},
+  "summary_pt": "Lobo inferior do pulmão esquerdo: um lobo do sistema respiratório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-05"
+  }
+ },
+ "za:inferior-lobe-of-right-lung": {
+  "ids": {},
+  "summary_pt": "Lobo inferior do pulmão direito: um lobo do sistema respiratório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-05"
+  }
+ },
+ "za:laringe": {
+  "ids": {
+   "wikidata": "Q16364",
+   "mesh": "D007830",
+   "icd10": [
+    "J38.0",
+    "J38.6",
+    "J04.0",
+    "C32"
+   ],
+   "ta2": "A06.2.01.001"
+  },
+  "summary_pt": "Órgão fonador com proteção de vias aéreas inferiores via reflexo de fechamento glótico pela epiglote. Função: Fonação e proteção da via aérea",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "bio-database.js (o-bala-vip, curadoria LAIFT)",
+    "license": "proprietary-laift"
+   },
+   {
+    "field": "anatomy.vascularization",
+    "type": "other",
+    "ref": "bio-database.js (o-bala-vip, curadoria LAIFT)",
+    "license": "proprietary-laift"
+   },
+   {
+    "field": "anatomy.innervation",
+    "type": "other",
+    "ref": "bio-database.js (o-bala-vip, curadoria LAIFT)",
+    "license": "proprietary-laift"
+   },
+   {
+    "field": "histology.epithelium",
+    "type": "other",
+    "ref": "bio-database.js (o-bala-vip, curadoria LAIFT)",
+    "license": "proprietary-laift"
+   },
+   {
+    "field": "clinical",
+    "type": "other",
+    "ref": "bio-database.js (o-bala-vip, curadoria LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "legacy-unverified"
+  },
+  "anatomy": {
+   "vascularization": "Arterial: a. laríngea superior (ramo da tiroideana superior), a. laríngea inferior (ramo da tiroideana inferior); Venosa: vv. laríngeas superior e inferior → v. jugular interna; Linfática: linfonodos cervicais profundos",
+   "innervation": "Sensitiva: NC X - ramo interno do laríngeo superior (supraglote), NC X - laríngeo recorrente (infraglote); Motora: NC X - laríngeo recorrente, NC X - laríngeo externo (cricotireóideo)"
+  },
+  "histology": {
+   "epithelium": "Escamoso estratificado (cordas vocais) + pseudoestratificado ciliado (restante)"
+  },
+  "clinical": [
+   "Laringite aguda",
+   "Câncer de laringe",
+   "Paralisia de corda vocal"
+  ]
+ },
+ "za:middle-lobe-of-right-lung": {
+  "ids": {},
+  "summary_pt": "Lobo médio do pulmão direito: um lobo do sistema respiratório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-05"
+  }
+ },
+ "za:nariz-cavidade-nasal": {
+  "ids": {
+   "wikidata": "Q7363",
+   "mesh": "D009299",
+   "icd10": [
+    "J34.0",
+    "J34.2",
+    "J30",
+    "J32",
+    "R04.0"
+   ],
+   "ta2": "A06.1.00.001"
+  },
+  "summary_pt": "Filtração por vibrissas, termorregulação do fluxo aéreo e absorção rápida de fármacos via plexo de Kiesselbach. Função: Condicionamento do ar e olfação",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "bio-database.js (o-bala-vip, curadoria LAIFT)",
+    "license": "proprietary-laift"
+   },
+   {
+    "field": "anatomy.vascularization",
+    "type": "other",
+    "ref": "bio-database.js (o-bala-vip, curadoria LAIFT)",
+    "license": "proprietary-laift"
+   },
+   {
+    "field": "anatomy.innervation",
+    "type": "other",
+    "ref": "bio-database.js (o-bala-vip, curadoria LAIFT)",
+    "license": "proprietary-laift"
+   },
+   {
+    "field": "histology.epithelium",
+    "type": "other",
+    "ref": "bio-database.js (o-bala-vip, curadoria LAIFT)",
+    "license": "proprietary-laift"
+   },
+   {
+    "field": "histology.tissues",
+    "type": "other",
+    "ref": "bio-database.js (o-bala-vip, curadoria LAIFT)",
+    "license": "proprietary-laift"
+   },
+   {
+    "field": "clinical",
+    "type": "other",
+    "ref": "bio-database.js (o-bala-vip, curadoria LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "legacy-unverified"
+  },
+  "anatomy": {
+   "vascularization": "Arterial: aa. etmoidais anteriores e posteriores, aa. esfenopalatinas; Venosa: plexo de Kiesselbach, vv. faciais; Linfática: linfonodos submandibulares, linfonodos retrofaríngeos",
+   "innervation": "Sensitiva: NC I (olfatório), NC V1 e V2 (trigêmeo); Simpática: T1-T2 (vasoconstrição); Parassimpática: NC VII (secreção glandular)"
+  },
+  "histology": {
+   "epithelium": "Pseudoestratificado ciliado (região respiratória)",
+   "tissues": [
+    "Lâmina própria com colágeno I e III"
+   ]
+  },
+  "clinical": [
+   "Rinite alérgica",
+   "Sinusite crônica",
+   "Epistaxe"
+  ]
+ },
+ "za:pleura": {
+  "ids": {},
+  "summary_pt": "Pleura: uma estrutura do sistema respiratório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-05"
+  }
+ },
+ "za:pulmoes-alveolos": {
+  "ids": {
+   "wikidata": "Q7886",
+   "mesh": "D008168",
+   "icd10": [
+    "J98.4",
+    "C34",
+    "J18",
+    "J43",
+    "U07.1",
+    "J80"
+   ],
+   "ta2": "A06.5.01.001"
+  },
+  "summary_pt": "Área alveolar de ~100 m² revestida por pneumócitos tipo I (troca gasosa) e pneumócitos tipo II (surfactante pulmonar). Função: Hematose (troca gasosa O₂/CO₂)",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "bio-database.js (o-bala-vip, curadoria LAIFT)",
+    "license": "proprietary-laift"
+   },
+   {
+    "field": "anatomy.vascularization",
+    "type": "other",
+    "ref": "bio-database.js (o-bala-vip, curadoria LAIFT)",
+    "license": "proprietary-laift"
+   },
+   {
+    "field": "anatomy.innervation",
+    "type": "other",
+    "ref": "bio-database.js (o-bala-vip, curadoria LAIFT)",
+    "license": "proprietary-laift"
+   },
+   {
+    "field": "histology.epithelium",
+    "type": "other",
+    "ref": "bio-database.js (o-bala-vip, curadoria LAIFT)",
+    "license": "proprietary-laift"
+   },
+   {
+    "field": "histology.tissues",
+    "type": "other",
+    "ref": "bio-database.js (o-bala-vip, curadoria LAIFT)",
+    "license": "proprietary-laift"
+   },
+   {
+    "field": "clinical",
+    "type": "other",
+    "ref": "bio-database.js (o-bala-vip, curadoria LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "legacy-unverified"
+  },
+  "anatomy": {
+   "vascularization": "Arterial: aa. pulmonares, aa. brônquicas; Venosa: vv. pulmonares (4), vv. brônquicas; Linfática: plexo linfático subpleural, linfonodos hilares",
+   "innervation": "Simpática: T1-T5 (broncodilatação, vasodilatação); Parassimpática: NC X (broncoconstrição, secreção)"
+  },
+  "histology": {
+   "epithelium": "Pavimentoso simples (alvéolos)",
+   "tissues": [
+    "Elastina, colágeno I/III (interstício)"
+   ]
+  },
+  "clinical": [
+   "Pneumonia",
+   "Enfisema pulmonar",
+   "COVID-19",
+   "Câncer de pulmão",
+   "SDRA"
+  ]
+ },
+ "za:superior-lobe-of-left-lung": {
+  "ids": {},
+  "summary_pt": "Lobo superior do pulmão esquerdo: um lobo do sistema respiratório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-05"
+  }
+ },
+ "za:superior-lobe-of-right-lung": {
+  "ids": {},
+  "summary_pt": "Lobo superior do pulmão direito: um lobo do sistema respiratório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-05"
+  }
+ },
+ "za:thyroid-cartilage": {
+  "ids": {},
+  "summary_pt": "Cartilagem tireóidea: uma cartilagem do sistema respiratório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-05"
+  }
+ },
+ "za:trachea": {
+  "ids": {
+   "wikidata": "Q173466",
+   "mesh": "D014132",
+   "icd10": [
+    "J39.8",
+    "C33",
+    "J04.1"
+   ],
+   "ta2": "A06.3.01.001"
+  },
+  "summary_pt": "Tubo fibrocartilaginoso com 16 a 20 anéis em C mantendo a patência da luz contra pressões pleurais negativas. Função: Condução do ar",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "bio-database.js (o-bala-vip, curadoria LAIFT)",
+    "license": "proprietary-laift"
+   },
+   {
+    "field": "anatomy.vascularization",
+    "type": "other",
+    "ref": "bio-database.js (o-bala-vip, curadoria LAIFT)",
+    "license": "proprietary-laift"
+   },
+   {
+    "field": "anatomy.innervation",
+    "type": "other",
+    "ref": "bio-database.js (o-bala-vip, curadoria LAIFT)",
+    "license": "proprietary-laift"
+   },
+   {
+    "field": "histology.epithelium",
+    "type": "other",
+    "ref": "bio-database.js (o-bala-vip, curadoria LAIFT)",
+    "license": "proprietary-laift"
+   },
+   {
+    "field": "histology.tissues",
+    "type": "other",
+    "ref": "bio-database.js (o-bala-vip, curadoria LAIFT)",
+    "license": "proprietary-laift"
+   },
+   {
+    "field": "clinical",
+    "type": "other",
+    "ref": "bio-database.js (o-bala-vip, curadoria LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "legacy-unverified"
+  },
+  "anatomy": {
+   "vascularization": "Arterial: aa. traqueais (ramos das tireocervicais); Venosa: plexo venoso traqueal → vv. braquiocefálicas; Linfática: linfonodos paratraqueais e traqueobronquiais",
+   "innervation": "Sensitiva: NC X - laríngeo recorrente; Parassimpática: NC X (secreção e broncoconstrição)"
+  },
+  "histology": {
+   "epithelium": "Pseudoestratificado ciliado",
+   "tissues": [
+    "Cartilagem hialina (anéis), músculo liso (traqueal)"
+   ]
+  },
+  "clinical": [
+   "Traqueíte",
+   "Estenose traqueal"
+  ]
+ },
+ "za:vh-f-cartilage-of-lobar-bronchus-l": {
+  "ids": {},
+  "summary_pt": "Cartilagem do brônquio lobar: uma cartilagem do sistema respiratório, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-05"
+  }
+ },
+ "za:vh-f-cartilage-of-lobar-bronchus-r": {
+  "ids": {},
+  "summary_pt": "Cartilagem do brônquio lobar: uma cartilagem do sistema respiratório, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-05"
+  }
+ },
+ "za:vh-f-cartilage-of-tertiary-bronchus-l": {
+  "ids": {},
+  "summary_pt": "Cartilagem do brônquio terciário: uma cartilagem do sistema respiratório, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-05"
+  }
+ },
+ "za:vh-f-cartilage-of-tertiary-bronchus-r": {
+  "ids": {},
+  "summary_pt": "Cartilagem do brônquio terciário: uma cartilagem do sistema respiratório, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-05"
+  }
+ },
+ "za:vh-f-hilum-l": {
+  "ids": {},
+  "summary_pt": "Hilo: uma estrutura do sistema respiratório, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-05"
+  }
+ },
+ "za:vh-f-hilum-lower-l": {
+  "ids": {},
+  "summary_pt": "Hilo inferior: uma estrutura do sistema respiratório, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-05"
+  }
+ },
+ "za:vh-f-hilum-lower-r": {
+  "ids": {},
+  "summary_pt": "Hilo inferior: uma estrutura do sistema respiratório, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-05"
+  }
+ },
+ "za:vh-f-hilum-middle-r": {
+  "ids": {},
+  "summary_pt": "Hilo médio: uma estrutura do sistema respiratório, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-05"
+  }
+ },
+ "za:vh-f-hilum-r": {
+  "ids": {
+   "wikidata": "Q4131640",
+   "fma": "62842",
+   "uberon": "UBERON:0035495",
+   "ta2": "A11.5.00.009"
+  },
+  "summary_pt": "Hilo é uma fissura ou depressão numa víscera, especialmente no baço, pulmão, rim ou ovário, pela qual entram e saem os elementos vasculares, nervosos e linfáticos. A mesma designação, por vezes como «hilo cárpico» é utilizada em botânica para designar a cicatriz deixada na semente no ponto de inserção do funículo no óvulo.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "wikipedia",
+    "ref": "Wikipedia",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://pt.wikipedia.org/wiki/Hilo"
+   }
+  ],
+  "review": {
+   "status": "auto-draft"
+  }
+ },
+ "za:vh-f-hilum-upper-l": {
+  "ids": {},
+  "summary_pt": "Hilo superior: uma estrutura do sistema respiratório, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-05"
+  }
+ },
+ "za:vh-f-hilum-upper-r": {
+  "ids": {},
+  "summary_pt": "Hilo superior: uma estrutura do sistema respiratório, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-05"
+  }
+ },
+ "za:vh-f-left-anterior-basal-bronchopulmonary-segment": {
+  "ids": {},
+  "summary_pt": "Segmento broncopulmonar basal anterior esquerdo: uma estrutura do sistema respiratório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-05"
+  }
+ },
+ "za:vh-f-left-anterior-basal-bronchus": {
+  "ids": {},
+  "summary_pt": "Brônquio basal anterior esquerdo: uma estrutura do sistema respiratório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-05"
+  }
+ },
+ "za:vh-f-left-anterior-bronchopulmonary-segment": {
+  "ids": {},
+  "summary_pt": "Segmento broncopulmonar anterior esquerdo: uma estrutura do sistema respiratório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-05"
+  }
+ },
+ "za:vh-f-left-anterior-bronchus": {
+  "ids": {},
+  "summary_pt": "Brônquio anterior esquerdo: uma estrutura do sistema respiratório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-05"
+  }
+ },
+ "za:vh-f-left-apical-bronchopulmonary-segment": {
+  "ids": {},
+  "summary_pt": "Segmento broncopulmonar apical esquerdo: uma estrutura do sistema respiratório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-05"
+  }
+ },
+ "za:vh-f-left-apical-bronchus": {
+  "ids": {},
+  "summary_pt": "Brônquio apical esquerdo: uma estrutura do sistema respiratório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-05"
+  }
+ },
+ "za:vh-f-left-inferior-lobar-bronchus": {
+  "ids": {},
+  "summary_pt": "Brônquio lobar inferior esquerdo: uma estrutura do sistema respiratório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-05"
+  }
+ },
+ "za:vh-f-left-lateral-basal-bronchopulmonary-segment": {
+  "ids": {},
+  "summary_pt": "Segmento broncopulmonar basal lateral esquerdo: uma estrutura do sistema respiratório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-05"
+  }
+ },
+ "za:vh-f-left-lateral-basal-bronchus": {
+  "ids": {},
+  "summary_pt": "Brônquio basal lateral esquerdo: uma estrutura do sistema respiratório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-05"
+  }
+ },
+ "za:vh-f-left-lingula-inferior-bronchi": {
+  "ids": {},
+  "summary_pt": "Brônquios lingulares inferiores esquerdos: uma estrutura do sistema respiratório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-05"
+  }
+ },
+ "za:vh-f-left-lingula-superior-bronchus": {
+  "ids": {},
+  "summary_pt": "Brônquio lingular superior esquerdo: uma estrutura do sistema respiratório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-05"
+  }
+ },
+ "za:vh-f-left-medial-basal-bronchopulmonary-segment": {
+  "ids": {},
+  "summary_pt": "Segmento broncopulmonar basal medial esquerdo: uma estrutura do sistema respiratório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-05"
+  }
+ },
+ "za:vh-f-left-medial-basal-bronchus": {
+  "ids": {},
+  "summary_pt": "Brônquio basal medial esquerdo: uma estrutura do sistema respiratório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-05"
+  }
+ },
+ "za:vh-f-left-posterior-basal-bronchopulmonary-segment": {
+  "ids": {},
+  "summary_pt": "Segmento broncopulmonar basal posterior esquerdo: uma estrutura do sistema respiratório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-05"
+  }
+ },
+ "za:vh-f-left-posterior-basal-bronchus": {
+  "ids": {},
+  "summary_pt": "Brônquio basal posterior esquerdo: uma estrutura do sistema respiratório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-05"
+  }
+ },
+ "za:vh-f-left-posterior-bronchopulmonary-segment": {
+  "ids": {},
+  "summary_pt": "Segmento broncopulmonar posterior esquerdo: uma estrutura do sistema respiratório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-05"
+  }
+ },
+ "za:vh-f-left-posterior-bronchus": {
+  "ids": {},
+  "summary_pt": "Brônquio posterior esquerdo: uma estrutura do sistema respiratório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-05"
+  }
+ },
+ "za:vh-f-left-superior-bronchopulmonary-segment": {
+  "ids": {},
+  "summary_pt": "Segmento broncopulmonar superior esquerdo: uma estrutura do sistema respiratório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-05"
+  }
+ },
+ "za:vh-f-left-superior-bronchus": {
+  "ids": {},
+  "summary_pt": "Brônquio superior esquerdo: uma estrutura do sistema respiratório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-05"
+  }
+ },
+ "za:vh-f-left-superior-lobar-bronchus": {
+  "ids": {},
+  "summary_pt": "Brônquio lobar superior esquerdo: uma estrutura do sistema respiratório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-05"
+  }
+ },
+ "za:vh-f-lingula-inferior-bronchopulmonary-segment": {
+  "ids": {},
+  "summary_pt": "Segmento broncopulmonar lingular inferior: uma estrutura do sistema respiratório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-05"
+  }
+ },
+ "za:vh-f-lingula-superior-bronchopulmonary-segment": {
+  "ids": {},
+  "summary_pt": "Segmento broncopulmonar lingular superior: uma estrutura do sistema respiratório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-05"
+  }
+ },
+ "za:vh-f-right-anterior-basal-bronchopulmonary-segment": {
+  "ids": {},
+  "summary_pt": "Segmento broncopulmonar basal anterior direito: uma estrutura do sistema respiratório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-05"
+  }
+ },
+ "za:vh-f-right-anterior-basal-bronchus": {
+  "ids": {},
+  "summary_pt": "Brônquio basal anterior direito: uma estrutura do sistema respiratório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-05"
+  }
+ },
+ "za:vh-f-right-anterior-bronchopulmonary-segm": {
+  "ids": {},
+  "summary_pt": "Segmento broncopulmonar anterior direito: uma estrutura do sistema respiratório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-05"
+  }
+ },
+ "za:vh-f-right-anterior-bronchus": {
+  "ids": {},
+  "summary_pt": "Brônquio anterior: uma estrutura do sistema respiratório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-05"
+  }
+ },
+ "za:vh-f-right-apical-bronchopulmonary-segment": {
+  "ids": {},
+  "summary_pt": "Segmento broncopulmonar apical: uma estrutura do sistema respiratório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-05"
+  }
+ },
+ "za:vh-f-right-apical-bronchus": {
+  "ids": {},
+  "summary_pt": "Brônquio apical: uma estrutura do sistema respiratório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-05"
+  }
+ },
+ "za:vh-f-right-inferior-lobar-bronchus": {
+  "ids": {},
+  "summary_pt": "Brônquio lobar inferior: uma estrutura do sistema respiratório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-05"
+  }
+ },
+ "za:vh-f-right-lateral-basal-bronchopulmonary-segment": {
+  "ids": {},
+  "summary_pt": "Segmento broncopulmonar basal lateral: uma estrutura do sistema respiratório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-05"
+  }
+ },
+ "za:vh-f-right-lateral-basal-bronchus": {
+  "ids": {},
+  "summary_pt": "Brônquio basal lateral: uma estrutura do sistema respiratório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-05"
+  }
+ },
+ "za:vh-f-right-lateral-bronchopulmonary-segmennt": {
+  "ids": {},
+  "summary_pt": "Segmento broncopulmonar lateral: uma estrutura do sistema respiratório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-05"
+  }
+ },
+ "za:vh-f-right-lateral-bronchus": {
+  "ids": {},
+  "summary_pt": "Brônquio lateral: uma estrutura do sistema respiratório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-05"
+  }
+ },
+ "za:vh-f-right-medial-basal-bronchopulmonary-segment": {
+  "ids": {},
+  "summary_pt": "Segmento broncopulmonar basal medial: uma estrutura do sistema respiratório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-05"
+  }
+ },
+ "za:vh-f-right-medial-basal-bronchus": {
+  "ids": {},
+  "summary_pt": "Brônquio basal medial: uma estrutura do sistema respiratório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-05"
+  }
+ },
+ "za:vh-f-right-medial-bronchopulmonary-segment": {
+  "ids": {},
+  "summary_pt": "Segmento broncopulmonar medial: uma estrutura do sistema respiratório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-05"
+  }
+ },
+ "za:vh-f-right-medial-bronchus": {
+  "ids": {},
+  "summary_pt": "Brônquio medial: uma estrutura do sistema respiratório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-05"
+  }
+ },
+ "za:vh-f-right-middle-lobar-bronchus": {
+  "ids": {},
+  "summary_pt": "Brônquio lobar médio: uma estrutura do sistema respiratório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-05"
+  }
+ },
+ "za:vh-f-right-posterior-basal-bronchopulmonary-segment": {
+  "ids": {},
+  "summary_pt": "Segmento broncopulmonar basal posterior: uma estrutura do sistema respiratório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-05"
+  }
+ },
+ "za:vh-f-right-posterior-basal-bronchus": {
+  "ids": {},
+  "summary_pt": "Brônquio basal posterior: uma estrutura do sistema respiratório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-05"
+  }
+ },
+ "za:vh-f-right-posterior-bronchopulmonary-segment": {
+  "ids": {},
+  "summary_pt": "Segmento broncopulmonar posterior: uma estrutura do sistema respiratório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-05"
+  }
+ },
+ "za:vh-f-right-posterior-bronchus": {
+  "ids": {},
+  "summary_pt": "Brônquio posterior: uma estrutura do sistema respiratório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-05"
+  }
+ },
+ "za:vh-f-right-superior-bronchopulmonary-segment": {
+  "ids": {},
+  "summary_pt": "Segmento broncopulmonar superior: uma estrutura do sistema respiratório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-05"
+  }
+ },
+ "za:vh-f-right-superior-bronchus": {
+  "ids": {},
+  "summary_pt": "Brônquio superior: uma estrutura do sistema respiratório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-05"
+  }
+ },
+ "za:vh-f-right-superior-lobar-bronchus": {
+  "ids": {},
+  "summary_pt": "Brônquio lobar superior: uma estrutura do sistema respiratório. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-05"
+  }
+ }
 }

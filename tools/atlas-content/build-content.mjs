@@ -267,7 +267,7 @@ function categoriaDe(english, system) {
  * Resumo estruturado de reserva: montado só com metadados (nome PT, categoria, sistema, lado, latim). Nada de texto
  * livre inventado — é a base auto-draft para toda estrutura que não tem verbete na Wikipédia, legado nem ASCT+B.
  */
-function resumoEstruturado(meta) {
+export function resumoEstruturado(meta) {
   if (!meta) return null;
   const nome = meta.namePt || meta.pt || meta.english || meta.sid;
   const [categoria, genero] = categoriaDe(meta.english, meta.system);
@@ -822,7 +822,10 @@ async function main() {
   console.log('✓ Build concluído com sucesso.');
 }
 
-main().catch(err => {
-  console.error('Erro durante build:', err.message);
-  process.exit(1);
-});
+// Só roda o build quando chamado como script (permite importar os helpers, ex.: resumoEstruturado, sem disparar main).
+if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
+  main().catch(err => {
+    console.error('Erro durante build:', err.message);
+    process.exit(1);
+  });
+}
