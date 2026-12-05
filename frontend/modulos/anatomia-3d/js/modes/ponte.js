@@ -146,7 +146,7 @@ export function createPonteMode({ bus, fetchJson, base, indiceLab, mostrarCamada
       // Nome da proteína em PT (proteinas-pt.json); sem tradução, só o símbolo do gene e o código UniProt (nunca o inglês).
       const lista = h('ul', { className: 'ponte-lista' }, caso.alvos.map((a) => {
         const est = estruturas?.itens?.[a.u];
-        const ver = est ? h('button', { type: 'button', className: 'ponte-ver', 'aria-expanded': alvoAberto === a.u ? 'true' : 'false', onClick: () => abrirAtomico(a), text: alvoAberto === a.u ? 'Fechar estrutura' : 'Ver estrutura atômica' }) : null;
+        const ver = est && est.k != null ? h('button', { type: 'button', className: 'ponte-ver', 'aria-expanded': alvoAberto === a.u ? 'true' : 'false', onClick: () => abrirAtomico(a), text: alvoAberto === a.u ? 'Fechar estrutura' : 'Ver estrutura atômica' }) : null;
         return linha(a.p ? `${a.g} · ${a.p}` : `${a.g} (UniProt ${a.u})`, a.acoes.map((x) => `${x.pt} (${x.fonte})`).join('; '), null, ver);
       }));
       return h('div', {}, [lista, h('div', { className: 'ponte-atomico', dataset: { ponteAtomico: '' } })]);

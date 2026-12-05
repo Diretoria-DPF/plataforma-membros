@@ -204,6 +204,9 @@ export async function gerar({ cache: dir, coordenadas = true }) {
   }
   for (const a of fs.readdirSync(DIR_EST)) if (/^\d+\.json$/.test(a)) fs.rmSync(path.join(DIR_EST, a));
   pacotes.forEach((m, k) => fs.writeFileSync(path.join(DIR_EST, `${String(k).padStart(2, '0')}.json`), JSON.stringify({ v: 1, pacote: k, fonte: 'pdb', escala: 10, mol: m || {} })));
+  // Sem coordenadas (cadeia curta ou arquivo indisponível): o índice fica sem pacote e a tela não oferece o visor.
+  for (const [u, it] of Object.entries(indice.itens)) if (!pacotes[it.k]?.[u]) delete it.k;
+  fs.writeFileSync(path.join(DIR_EST, 'indice.json'), JSON.stringify(indice));
   return { rec, comCoord };
 }
 

@@ -293,10 +293,10 @@ async function createContentStore() {
   };
 }
 
-// Nomes crus do HRA vêm como "VH_M_papillary_muscle_of_heart_anterior":
+// Nomes crus do HRA vêm como "VH_M_papillary_muscle_of_heart_anterior" ou "Allen_thalamus":
 // sem o prefixo do doador e com espaços, a busca e os rótulos ficam legíveis.
 function prettifyName(raw) {
-  const name = String(raw || '').replace(/^VH_[MF]_/, '').replace(/_/g, ' ').replace(/\s+/g, ' ').trim();
+  const name = String(raw || '').replace(/^(VH_[MF]|Allen)_/, '').replace(/_/g, ' ').replace(/\s+/g, ' ').trim();
   return name ? name.charAt(0).toUpperCase() + name.slice(1) : '';
 }
 

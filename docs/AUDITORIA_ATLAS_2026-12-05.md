@@ -80,3 +80,82 @@ As 215 fichas ainda não foram revisadas: 143 foram geradas automaticamente e 72
 - Todo item na tela tem nome em PT (teste do atlas celular e da ponte).
 - Todo `sid` do mapa tecido → 3D existe no `structures.json`.
 - O ChEMBL nunca entra no arquivo aberto da ponte.
+
+## 5. Revisão geral depois da troca das peças NC e dos órgãos novos
+
+**O 3D agora.** São 3.182 estruturas:
+- Z-Anatomy (CC BY-SA 4.0): 2.455;
+- HRA (CC BY 4.0): 429;
+- encéfalo do Allen Institute no HRA (CC BY 4.0): 282;
+- modelos esquemáticos da LAIFT: 12 (16 registros, porque os terceiros molares aparecem no esquelético e no digestório).
+
+Por sistema:
+
+| Sistema | Estruturas |
+|---|---:|
+| Articular | 413 |
+| Cardiovascular | 703 |
+| Digestório | 125 |
+| Respiratório | 66 |
+| Endócrino | 10 |
+| Esquelético | 280 |
+| Linfático | 170 |
+| Muscular | 683 |
+| Nervoso | 499 |
+| Reprodutor | 67 |
+| Urinário | 159 |
+| Tegumentar | 7 |
+
+Todas têm nome em PT. Os 206 ossos continuam 206/206.
+
+**Saíram, por licença** (`tools/atlas-pipeline/exclusoes-licenca.json`; um teste impede a volta):
+- rim e pelve renal (CC BY-NC 4.0);
+- cóclea e vestíbulo (CC BY-NC-SA 4.0);
+- 174 partes do cérebro e da medula sem licença informada.
+
+**Substitutos:**
+- Rim, pelve renal e ureter: HRA, masculino e feminino.
+- Encéfalo: Allen.
+- Medula espinal: HRA, em 30 segmentos.
+- Quiz, compostos, trilhas, fichas, cenários e processos foram trocados para os equivalentes. A tabela fica em `tools/atlas-content/cerebro-allen.json`; os sulcos vão para o giro vizinho.
+- As fichas da medula que tratam de tratos e núcleos ficam com o sid antigo e aparecem na lista "sem 3D".
+- Cóclea e vestíbulo não têm alternativa aberta; as fichas continuam na lista "sem 3D".
+
+**Entraram:**
+- 654 vasos (aorta, carótidas, cavas, artérias e veias dos membros e das vísceras). No Z-Anatomy são curvas com espessura, e o exportador só levava malhas.
+- Esôfago (também curva).
+- Medula espinal (HRA).
+- Modelos esquemáticos, marcados na ficha: terceiros molares, paratireoides, testículos e epidídimos.
+
+**Defeitos achados e corrigidos na revisão:**
+1. **Encéfalo do Allen na altura da pelve.** O app só alinhava os sids `za:vh-*`. O modelo também vinha espelhado: em 141 de 141 pares, o "esquerdo" ficava à direita do corpo.
+   - Correção: deslocamento próprio, medido pelo mesencéfalo e pelo bulbo do Z-Anatomy. O lado é trocado no pipeline.
+   - Conferido no navegador: o tálamo do Allen ficou a 0,5 cm do tálamo antigo.
+2. **Órgãos femininos do HRA cerca de 9 cm para trás e 4 cm abaixo.**
+   - Correção: deslocamento medido com coração, fígado, rim e pâncreas (`js/engine/hra-offsets.js`).
+3. **Um único arquivo do HRA por sistema, e só quando alguém selecionava uma estrutura dele.** Com o rim e o cérebro retirados, o corpo padrão ficaria sem esses órgãos.
+   - Correção: os órgãos do HRA que substituem peças ou preenchem lacunas carregam junto com o sistema, um arquivo por órgão.
+   - Órgãos de um sexo só não aparecem no corpo do outro sexo.
+4. **`structures.boot.json` parado em 2.427 estruturas.** Nenhum órgão do HRA chegava à busca nem às fichas.
+   - Correção: o arquivo agora é gerado sempre a partir de `structures.json` (em `names-pt.mjs`).
+5. **Exportação seguia com sistemas faltando.** Uma exceção no Blender saía com código 0, e o robô commitou sem os sistemas endócrino, linfático e reprodutor.
+   - Correção: `--python-exit-code 1`.
+6. **Pontos de ancoragem errados.** Os processos de ciclo menstrual e espermatogênese usavam pontos aproximados na bexiga e na sínfise púbica.
+   - Correção: agora apontam para útero, ovário e testículo.
+
+**Para a revisão humana:**
+- Nomes do lote 23: 429 vasos e segmentos medulares, traduzidos automaticamente e marcados como tradução assistida.
+- Escolha dos equivalentes no Allen para sulcos sem par (`cerebro-allen.json`).
+- Medidas dos modelos esquemáticos.
+
+**Limites:**
+- O tronco encefálico e o cerebelo aparecem nas duas fontes: Z-Anatomy, com licença aberta, e Allen. Eles ficam sobrepostos.
+- O `body.glb` (modelo de reserva) segue sem origem documentada.
+
+**Verificação:**
+- 2.937 testes unitários;
+- testes do pipeline;
+- `atlas:validate`;
+- todos os e2e do Atlas;
+- e2e novo `atlas-orgaos` (posições e lado dos órgãos novos);
+- capturas em `docs/atlas-orgaos/capturas` e `docs/atlas-ponte/capturas`.
