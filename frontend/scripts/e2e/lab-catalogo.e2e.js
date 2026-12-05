@@ -37,6 +37,25 @@ async function cenario(viewport, theme, capturar) {
     await page.waitForFunction(() => /substâncias no catálogo/.test(document.getElementById('csStatus').textContent), null, { timeout: 15000 });
     const total = await page.evaluate(() => Number(document.getElementById('csStatus').textContent.replace(/\D/g, '')));
     check(total >= 5000, `${rotulo}: índice com ${total} substâncias`);
+    // Filtros por tipo de dado, ordem A a Z e "mostrar mais".
+    const num = (t) => Number(String(t).replace(/\D/g, ''));
+    await page.click('.cs-flag[data-flag="3"]');
+    const com3d = await page.evaluate(() => document.getElementById('csStatus').textContent);
+    await page.click('.cs-flag[data-flag="r"]');
+    const rename3d = await page.evaluate(() => document.getElementById('csStatus').textContent);
+    check(num(com3d) > 1000 && num(rename3d) > 0 && num(rename3d) < num(com3d), `${rotulo}: filtros combinam (${com3d} / ${rename3d})`);
+    await page.selectOption('#csOrdem', 'nome');
+    const nomes = await page.evaluate(() => [...document.querySelectorAll('.cs-item-nome')].map((e) => e.textContent));
+    check(nomes.length > 1 && nomes.every((n, i) => !i || nomes[i - 1].localeCompare(n, 'pt-BR') <= 0), `${rotulo}: ordem A a Z`);
+    await page.click('.cs-flag[data-flag="3"]');
+    await page.click('.cs-flag[data-flag="r"]');
+    await page.click('.cs-flag[data-flag="3"]');
+    const qtdAntes = await page.evaluate(() => document.querySelectorAll("#csResultados li").length);
+    await page.click('#csMais');
+    const qtdDepois = await page.evaluate(() => document.querySelectorAll("#csResultados li").length);
+    check(qtdDepois > qtdAntes, `${rotulo}: mostrar mais (${qtdAntes} para ${qtdDepois})`);
+    await page.click('.cs-flag[data-flag="3"]');
+    await page.selectOption('#csOrdem', '');
 
     await page.fill('#csTermo', 'paracetamol');
     await page.waitForFunction(() => document.getElementById('csStatus').textContent.indexOf('paracetamol') !== -1);

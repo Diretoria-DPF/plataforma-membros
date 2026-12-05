@@ -54,3 +54,13 @@ test('texto da IA só aparece aprovado; formulação só com papel e faixa', () 
   assert.equal(C.ingredienteFormulacao({ formulacao: null }), false);
   assert.deepEqual(C.faixasPorVia({ formulacao: { papel: 'excipiente', faixa } }).map((g) => g.via), ['ORAL']);
 });
+
+test('filtro por tipo de dado (flags), ordem A a Z e total além do limite', () => {
+  assert.deepEqual(C.buscar(itens, '', { exigir: '3' }).map((x) => x.nomePt), ['paracetamol', 'ácido acetilsalicílico']);
+  assert.deepEqual(C.buscar(itens, '', { exigir: 'r3' }).map((x) => x.nomePt), ['paracetamol']);
+  assert.equal(C.buscar(itens, '', { exigir: 'x' }).length, 0);
+  assert.equal(C.buscar(itens, '', { ordem: 'nome' })[0].nomePt, 'ácido acetilsalicílico');
+  const r = C.buscar(itens, '', { limite: 2 });
+  assert.equal(r.length, 2);
+  assert.equal(r.total, 4);
+});

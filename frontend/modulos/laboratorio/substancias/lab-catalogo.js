@@ -48,7 +48,7 @@
 
   /**
    * Busca no índice: pontua começo de nome PT > começo de nome EN > palavra > sinônimo > fórmula; RENAME desempata.
-   * @param {Array} itens linhas do índice; @param {string} termo; @param {{familia?:string, limite?:number}} op
+   * @param {Array} itens linhas do índice; @param {string} termo; @param {{familia?:string, limite?:number, exigir?:string, ordem?:string}} op (exigir: letras de flags que o item precisa ter; ordem: 'nome' ou relevância; o resultado traz .total)
    */
   function buscar(itens, termo, op) {
     op = op || {};
@@ -58,6 +58,7 @@
     for (var i = 0; i < itens.length; i++) {
       var it = Array.isArray(itens[i]) ? item(itens[i]) : itens[i];
       if (op.familia && it.familia !== op.familia) continue;
+      if (op.exigir && !String(op.exigir).split('').every(function (f) { return it.flags.indexOf(f) !== -1; })) continue;
       var p = 0;
       if (!q) p = 1;
       else {
@@ -74,8 +75,11 @@
       }
       if (p > 0) out.push({ p: p + (it.rename ? 5 : 0), i: i, it: it });
     }
-    out.sort(function (a, b) { return b.p - a.p || a.i - b.i; });
-    return out.slice(0, limite).map(function (x) { return x.it; });
+    if (op.ordem === 'nome') out.sort(function (a, b) { return nomeExibido(a.it).localeCompare(nomeExibido(b.it), 'pt-BR') || a.i - b.i; });
+    else out.sort(function (a, b) { return b.p - a.p || a.i - b.i; });
+    var res = out.slice(0, limite).map(function (x) { return x.it; });
+    res.total = out.length;
+    return res;
   }
 
   /** Inverso do compactar3d do pipeline: {e:"CClNO", c:[delta ×100], b:[i,j,ordem]} → {e:[], x:[], b:[]}. */

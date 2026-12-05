@@ -21,7 +21,7 @@
   if (!C || !termo || !lista || !painel) return;
   window.LAB_CATALOGO_BASE = window.LAB_CATALOGO_BASE || '../catalogo/';
 
-  var estado = { itens: [], porId: {}, familia: '', atual: null, fontes: {}, visor: null, fotos: {} };
+  var estado = { itens: [], porId: {}, familia: '', exigir: '', ordem: '', limite: 30, atual: null, fontes: {}, visor: null, fotos: {} };
 
   // Chaves com alvo na ponte do Atlas (ponte.json: PDB; ponte-chembl.json: ChEMBL), lidas uma vez e só quando a ficha abre.
   var chavesPonte = null;
@@ -97,7 +97,7 @@
 
   // ---------- resultados ----------
   function renderResultados() {
-    var achados = C.buscar(estado.itens, termo.value, { familia: estado.familia || undefined, limite: 30 });
+    var achados = C.buscar(estado.itens, termo.value, { familia: estado.familia || undefined, exigir: estado.exigir || undefined, ordem: estado.ordem || undefined, limite: estado.limite });
     limpar(lista);
     achados.forEach(function (it) {
       var foto = estado.fotos[it.id];
@@ -119,8 +119,10 @@
     });
     var q = termo.value.trim();
     status.textContent = q
-      ? (achados.length ? achados.length + (achados.length === 30 ? '+' : '') + ' resultado(s) para "' + q + '".' : 'Nada encontrado para "' + q + '".')
-      : estado.itens.length.toLocaleString('pt-BR') + ' substâncias no catálogo. Digite para buscar.';
+      ? (achados.total ? achados.total.toLocaleString('pt-BR') + ' resultado(s) para "' + q + '".' : 'Nada encontrado para "' + q + '".')
+      : (estado.exigir || estado.familia ? achados.total.toLocaleString('pt-BR') + ' substância(s) com esses filtros.' : estado.itens.length.toLocaleString('pt-BR') + ' substâncias no catálogo. Digite para buscar.');
+    var mais = el('csMais');
+    if (mais) { mais.hidden = achados.length >= achados.total; mais.textContent = 'Mostrar mais (' + achados.length + ' de ' + achados.total.toLocaleString('pt-BR') + ')'; }
   }
 
   var espera = null;
@@ -128,10 +130,28 @@
   Array.prototype.forEach.call(document.querySelectorAll('.cs-filtro'), function (b) {
     b.addEventListener('click', function () {
       estado.familia = b.getAttribute('data-familia');
+      estado.limite = 30;
       Array.prototype.forEach.call(document.querySelectorAll('.cs-filtro'), function (x) { x.setAttribute('aria-pressed', String(x === b)); });
       renderResultados();
     });
   });
+
+  // Filtros por tipo de dado (letras das flags do índice), ordem e "mostrar mais".
+  Array.prototype.forEach.call(document.querySelectorAll('.cs-flag'), function (b) {
+    b.addEventListener('click', function () {
+      var f = b.getAttribute('data-flag');
+      var on = b.getAttribute('aria-pressed') !== 'true';
+      b.setAttribute('aria-pressed', String(on));
+      estado.exigir = estado.exigir.replace(f, '') + (on ? f : '');
+      estado.limite = 30;
+      renderResultados();
+    });
+  });
+  var ordemSel = el('csOrdem');
+  if (ordemSel) ordemSel.addEventListener('change', function () { estado.ordem = ordemSel.value; estado.limite = 30; renderResultados(); });
+  var maisBtn = el('csMais');
+  if (maisBtn) maisBtn.addEventListener('click', function () { estado.limite += 60; renderResultados(); });
+  termo.addEventListener('input', function () { estado.limite = 30; });
 
   // ---------- ficha ----------
   function linha(rotulo, valor, fonte) {
