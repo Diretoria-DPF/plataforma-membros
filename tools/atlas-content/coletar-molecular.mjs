@@ -1,3 +1,8 @@
+/*
+ * Plataforma de Membros LAIFT
+ * © 2026 Daniel Pires Francisco. Todos os direitos reservados.
+ * Licença proprietária: ver LICENSE na raiz do repositório.
+ */
 // Coleta determinística (sem IA) de receptores, canais, enzimas e neurotransmissores do sistema nervoso.
 // Fontes abertas: UniProt (CC BY 4.0), ChEBI (CC BY 4.0). Saída: docs/atlas-conteudo/molecular/nervoso.json
 // Uso: node tools/atlas-content/coletar-molecular.mjs
