@@ -130,8 +130,9 @@ export async function gerar({ cache: dirCache }) {
     if (h?.['RNA single cell type specificity']) item.es = h['RNA single cell type specificity'];
     itens.push(item);
   }
+  const manual = JSON.parse(fs.readFileSync(path.join(AQUI, 'hpa-cl.json'), 'utf8')).mapa;
   const tipos = [];
-  for (const n of celulas) tipos.push({ en: n, pt: nomesPt.celulas[n] || null, cl: await ols('cl', n, cacheOls.cl) });
+  for (const n of celulas) tipos.push({ en: n, pt: nomesPt.celulas[n] || null, cl: (await ols('cl', n, cacheOls.cl)) || manual[n] || null });
   const tecs = [];
   for (const n of tecidos) tecs.push({ en: n, pt: nomesPt.tecidos[n] || null, uberon: await ols('uberon', n, cacheOls.uberon) });
   fs.writeFileSync(arqOls, JSON.stringify(cacheOls));
