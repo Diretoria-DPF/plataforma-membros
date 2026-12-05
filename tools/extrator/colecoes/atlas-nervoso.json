@@ -1,0 +1,39 @@
+{
+  "nome": "atlas-nervoso",
+  "descricao": "Sistema nervoso para o Atlas: nervos, tipos celulares, receptores e canais, enzimas, neurotransmissores e protocolos. Só fontes abertas e comerciáveis (CC0, CC BY, CC BY-SA, domínio público).",
+  "chave_natural": "nome",
+  "modulos": ["atlas", "farmaco"],
+  "campos": [
+    {"nome": "nome", "descricao": "nome padronizado (termo anatômico ou nome oficial da proteína/molécula)", "obrigatorio": true},
+    {"nome": "categoria", "descricao": "nervo, ramo, tipo celular, receptor, canal, enzima, neurotransmissor ou protocolo"},
+    {"nome": "descricao", "descricao": "o que é, em uma ou duas frases fiéis ao trecho"},
+    {"nome": "funcao", "descricao": "função principal descrita na fonte"},
+    {"nome": "localizacao", "descricao": "onde ocorre (região, tecido, célula, sinapse)"},
+    {"nome": "identificadores", "descricao": "UniProt, ChEBI, Reactome, FMA ou outro código oficial"},
+    {"nome": "relacoes", "descricao": "estruturas ou moléculas relacionadas citadas (origem, ramos, alvos, vias)"}
+  ],
+  "fontes": [
+    {"nome": "uniprot", "licenca": "CC BY 4.0", "urls": [
+      "https://rest.uniprot.org/uniprotkb/search?query=(gene_exact:ACHE+OR+gene_exact:BCHE+OR+gene_exact:MAOA+OR+gene_exact:MAOB+OR+gene_exact:COMT+OR+gene_exact:TH+OR+gene_exact:DDC+OR+gene_exact:CHAT+OR+gene_exact:GAD1+OR+gene_exact:SLC6A4+OR+gene_exact:SLC6A3+OR+gene_exact:GABRA1+OR+gene_exact:GRIN1+OR+gene_exact:GRIA2+OR+gene_exact:CHRNA7+OR+gene_exact:CHRM1+OR+gene_exact:CHRM2+OR+gene_exact:DRD2+OR+gene_exact:HTR2A+OR+gene_exact:HTR1A+OR+gene_exact:ADRB1+OR+gene_exact:ADRA2A+OR+gene_exact:SCN1A+OR+gene_exact:SCN8A+OR+gene_exact:KCNQ2+OR+gene_exact:OPRM1)+AND+organism_id:9606+AND+reviewed:true&format=json&fields=accession,gene_names,protein_name,cc_function,cc_subcellular_location,cc_tissue_specificity&size=50"
+    ]},
+    {"nome": "chebi", "licenca": "CC BY 4.0", "urls": [
+      "https://www.ebi.ac.uk/chebi/backend/api/public/compound/CHEBI:15355/",
+      "https://www.ebi.ac.uk/chebi/backend/api/public/compound/CHEBI:18243/",
+      "https://www.ebi.ac.uk/chebi/backend/api/public/compound/CHEBI:28790/",
+      "https://www.ebi.ac.uk/chebi/backend/api/public/compound/CHEBI:16865/",
+      "https://www.ebi.ac.uk/chebi/backend/api/public/compound/CHEBI:18357/",
+      "https://www.ebi.ac.uk/chebi/backend/api/public/compound/CHEBI:15428/",
+      "https://www.ebi.ac.uk/chebi/backend/api/public/compound/CHEBI:18295/"
+    ]},
+    {"nome": "openstax", "licenca": "CC BY 4.0", "urls": [
+      "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-introduction",
+      "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-1-the-embryologic-perspective",
+      "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system",
+      "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-3-circulation-and-the-central-nervous-system",
+      "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-4-the-peripheral-nervous-system"
+    ]},
+    {"nome": "reactome", "licenca": "CC0", "urls": [
+      "https://reactome.org/ContentService/data/query/R-HSA-112316"
+    ]}
+  ]
+}
