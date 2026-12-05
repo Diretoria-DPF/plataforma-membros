@@ -1,0 +1,123 @@
+/*
+ * Plataforma de Membros LAIFT
+ * © 2026 Daniel Pires Francisco. Todos os direitos reservados.
+ * Licença proprietária: ver LICENSE na raiz do repositório.
+ */
+/* lab-areas.css — navegação entre as áreas do Laboratório (lab-areas.js).
+   Duas formas da MESMA navegação:
+   - .lab-areas--barra: barra no topo dos sub-apps (fluxo normal). Lista sempre visível, rola na horizontal no celular.
+   - .lab-areas--menu: botão "Áreas ▾" no cabeçalho da bancada/estúdio (layout travado em 100dvh). Lista como menu suspenso.
+   Cores próprias (os sub-apps não carregam os tokens), com variante de tema claro. Alvos de toque de 44 px. */
+
+.lab-areas {
+  --la-fundo: #11202b;
+  --la-borda: #2d4455;
+  --la-texto: #c7d6e0;
+  --la-texto-forte: #ffffff;
+  --la-atual-fundo: #1f6feb;
+  --la-atual-texto: #ffffff;
+  --la-hover: #1c3140;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  box-sizing: border-box;
+}
+html[data-theme="light"] .lab-areas {
+  --la-fundo: #f3f6f9;
+  --la-borda: #cdd8e1;
+  --la-texto: #2b3a46;
+  --la-texto-forte: #0b1b26;
+  --la-atual-fundo: #1f6feb;
+  --la-atual-texto: #ffffff;
+  --la-hover: #e4ebf1;
+}
+.lab-areas *, .lab-areas *::before, .lab-areas *::after { box-sizing: border-box; }
+
+/* ---- forma BARRA (sub-apps) ---- */
+.lab-areas--barra {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: var(--la-fundo);
+  border-bottom: 1px solid var(--la-borda);
+}
+.lab-areas--barra .lab-areas-lista {
+  display: flex;
+  flex-wrap: nowrap;
+  gap: 6px;
+  margin: 0;
+  padding: 6px 10px;
+  list-style: none;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: thin;
+}
+.lab-areas--barra .lab-areas-lista li { flex: 0 0 auto; }
+
+/* ---- forma MENU (bancada/estúdio) ---- */
+.lab-areas--menu { position: relative; display: inline-block; }
+.lab-areas-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  min-height: 44px;
+  padding: 0 12px;
+  background: var(--la-fundo);
+  color: var(--la-texto-forte);
+  border: 1px solid var(--la-borda);
+  border-radius: 8px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+.lab-areas-toggle:hover, .lab-areas-toggle:focus-visible { background: var(--la-hover); }
+.lab-areas-seta { font-size: 0.7rem; transition: transform 0.15s ease; }
+.lab-areas-aberto .lab-areas-seta { transform: rotate(180deg); }
+.lab-areas--menu .lab-areas-lista {
+  position: absolute;
+  top: calc(100% + 6px);
+  right: 0;
+  min-width: 220px;
+  margin: 0;
+  padding: 6px;
+  list-style: none;
+  display: none;
+  flex-direction: column;
+  gap: 2px;
+  background: var(--la-fundo);
+  border: 1px solid var(--la-borda);
+  border-radius: 10px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+}
+.lab-areas-aberto .lab-areas-lista { display: flex; }
+
+/* ---- links (comuns às duas formas) ---- */
+.lab-areas-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  min-height: 44px;
+  padding: 0 13px;
+  border-radius: 8px;
+  color: var(--la-texto);
+  text-decoration: none;
+  font-size: 0.85rem;
+  font-weight: 600;
+  white-space: nowrap;
+  border: 1px solid transparent;
+}
+.lab-areas--menu .lab-areas-link { width: 100%; }
+.lab-areas-link:hover, .lab-areas-link:focus-visible {
+  background: var(--la-hover);
+  color: var(--la-texto-forte);
+  outline: none;
+}
+.lab-areas-link:focus-visible { box-shadow: 0 0 0 2px var(--la-atual-fundo); }
+.lab-areas-atual, .lab-areas-atual:hover {
+  background: var(--la-atual-fundo);
+  color: var(--la-atual-texto);
+  border-color: var(--la-atual-fundo);
+}
+.lab-areas-ico { font-size: 1rem; line-height: 1; }
+
+@media (prefers-reduced-motion: reduce) {
+  .lab-areas-seta { transition: none; }
+}

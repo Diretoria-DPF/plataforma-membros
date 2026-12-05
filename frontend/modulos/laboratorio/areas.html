@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <!-- CSP do módulo: tudo do próprio domínio, sem script nem estilo inline, sem rede externa. -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; worker-src 'none'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta name="robots" content="noindex">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script src="../shared/laift-identity.js"></script>
+  <title>Laboratório virtual — Áreas</title>
+  <link rel="stylesheet" href="../shared/laift-tokens.css">
+  <link rel="stylesheet" href="lab-areas.css">
+  <link rel="stylesheet" href="areas.css">
+</head>
+<body class="hub">
+  <div id="labAreasMount" class="lab-areas--barra"></div>
+  <main class="hub-main">
+    <header class="hub-cabeca">
+      <h1>Laboratório virtual</h1>
+      <p>Escolha uma área. Todas ficam sempre à mão na barra do topo, em qualquer tela do Laboratório.</p>
+    </header>
+    <div class="hub-grade">
+      <a class="hub-card" href="index.html">
+        <span class="hub-card-ico" aria-hidden="true">🧪</span>
+        <span class="hub-card-titulo">Bancada de síntese</span>
+        <span class="hub-card-desc">Simulador de bancada: reagentes, vidraria, temperatura, pH, agitação e missões guiadas passo a passo.</span>
+      </a>
+      <a class="hub-card" href="substancias/index.html">
+        <span class="hub-card-ico" aria-hidden="true">📚</span>
+        <span class="hub-card-titulo">Catálogo de substâncias</span>
+        <span class="hub-card-desc">Fármacos, excipientes, reagentes e substâncias de toxicologia, com estrutura 2D e 3D, propriedades, segurança e a fonte de cada valor.</span>
+      </a>
+      <a class="hub-card" href="produtos/index.html">
+        <span class="hub-card-ico" aria-hidden="true">🧴</span>
+        <span class="hub-card-titulo">Produtos e controle de qualidade</span>
+        <span class="hub-card-desc">Formulações com a tabela de produção e o material, farmacotécnica, saneantes, cosméticos, estéreis e os ensaios de qualidade.</span>
+      </a>
+      <a class="hub-card" href="reacoes/index.html">
+        <span class="hub-card-ico" aria-hidden="true">⚗️</span>
+        <span class="hub-card-titulo">Reações químicas</span>
+        <span class="hub-card-desc">Reações passo a passo: estruturas, grupos funcionais, etapas e o que acontece em cada uma.</span>
+      </a>
+      <a class="hub-card" href="studio/index.html">
+        <span class="hub-card-ico" aria-hidden="true">🧬</span>
+        <span class="hub-card-titulo">Estúdio 3D</span>
+        <span class="hub-card-desc">Modelagem molecular 3D e descoberta, a partir do catálogo ou de uma estrutura sua.</span>
+      </a>
+      <a class="hub-card" href="regulacao/index.html">
+        <span class="hub-card-ico" aria-hidden="true">📋</span>
+        <span class="hub-card-titulo">Regulação (controlados)</span>
+        <span class="hub-card-desc">Listas de substâncias controladas e as regras de prescrição e dispensação.</span>
+      </a>
+    </div>
+  </main>
+  <script src="lab-areas.js" defer></script>
+</body>
+</html>

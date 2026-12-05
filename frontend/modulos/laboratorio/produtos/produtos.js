@@ -70,7 +70,9 @@
       if (proc.objetivos) { alvo.appendChild(h('h3', { text: 'Objetivos' })); alvo.appendChild(lista(proc.objetivos)); }
       if (proc.formulacao) {
         alvo.appendChild(h('h3', { text: 'Formulação ' + proc.formulacao.base }));
-        var tab = h('table', { class: 'pr-tabela' }, h('thead', null, h('tr', null, h('th', { text: 'Componente' }), h('th', { text: 'Função' }), h('th', { class: 'pr-num', text: 'Quantidade' }))));
+        var tab = h('table', { class: 'pr-tabela' },
+          h('caption', { class: 'pr-tabela-cap', text: 'Tabela de produção: material (componente), função e quantidade para esta formulação.' }),
+          h('thead', null, h('tr', null, h('th', { text: 'Componente' }), h('th', { text: 'Função' }), h('th', { class: 'pr-num', text: 'Quantidade' }))));
         var tb = h('tbody');
         proc.formulacao.itens.forEach(function (it) {
           tb.appendChild(h('tr', null, h('td', { text: it.especie.replace(/_[a-z]+$/, '') }), h('td', { text: it.funcao }), h('td', { class: 'pr-num', text: (it.quantidade.qsp ? 'q.s.p. ' : '') + String(it.quantidade.valor).replace('.', ',') + ' ' + it.quantidade.unidade })));

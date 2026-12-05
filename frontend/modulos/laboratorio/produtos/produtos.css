@@ -28,6 +28,7 @@ body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, san
 .pr-resultado.pr-certo { background: var(--pr-ok-fundo); color: var(--pr-ok); }
 .pr-resultado.pr-errado { background: var(--pr-erro-fundo); color: var(--pr-erro); }
 .pr-tabela { width: 100%; border-collapse: collapse; font-size: 0.92rem; }
+.pr-tabela-cap { caption-side: top; text-align: left; color: var(--pr-suave); font-size: 0.82rem; padding: 0 0 6px; }
 .pr-tabela th, .pr-tabela td { border-bottom: 1px solid var(--pr-borda); padding: 6px 8px; text-align: left; }
 .pr-tabela .pr-num { text-align: right; font-variant-numeric: tabular-nums; }
 .pr-etapa { border: 1px solid var(--pr-borda); border-radius: 10px; padding: 4px 12px; margin: 0 0 8px; background: var(--pr-card); }
@@ -35,3 +36,17 @@ body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, san
 .pr-erro { color: var(--pr-erro); }
 @media (max-width: 480px) { .pr-entrada { width: 100%; } }
 @media (prefers-reduced-motion: no-preference) { .pr-aba, .pr-btn { transition: background-color 0.15s; } }
+
+/* Seleção de texto desabilitada em toda a plataforma (pedido do responsável).
+   Campos de entrada e áreas editáveis continuam selecionáveis. */
+html, body {
+  -webkit-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+  -webkit-tap-highlight-color: transparent;
+}
+input, textarea, select, option, [contenteditable="true"], [contenteditable=""] {
+  -webkit-user-select: text;
+  -ms-user-select: text;
+  user-select: text;
+}

@@ -123,6 +123,20 @@
       : estado.itens.length.toLocaleString('pt-BR') + ' substâncias no catálogo. Digite para buscar.';
   }
 
+  // Contagem por família nas abas de filtro: mostra de cara quantos itens há em cada grupo (consulta mais fácil).
+  function anotarContagens() {
+    var cont = { '': estado.itens.length };
+    estado.itens.forEach(function (it) { cont[it.familia] = (cont[it.familia] || 0) + 1; });
+    Array.prototype.forEach.call(document.querySelectorAll('.cs-filtro'), function (b) {
+      var fam = b.getAttribute('data-familia') || '';
+      var n = cont[fam] || 0;
+      var badge = b.querySelector('.cs-filtro-contagem');
+      if (!badge) { badge = h('span', { class: 'cs-filtro-contagem' }); b.appendChild(badge); }
+      badge.textContent = n.toLocaleString('pt-BR');
+      b.setAttribute('aria-label', (b.getAttribute('data-rotulo') || b.firstChild.textContent || '') + ': ' + n + ' substâncias');
+    });
+  }
+
   var espera = null;
   termo.addEventListener('input', function () { clearTimeout(espera); espera = setTimeout(renderResultados, 120); });
   Array.prototype.forEach.call(document.querySelectorAll('.cs-filtro'), function (b) {
@@ -362,6 +376,7 @@
     estado.itens = r[0].itens.map(C.item);
     estado.itens.forEach(function (it) { estado.porId[it.id] = it; });
     estado.fontes = r[1];
+    anotarContagens();
     var p = new URLSearchParams(location.search);
     if (p.get('q')) termo.value = p.get('q');
     renderResultados();

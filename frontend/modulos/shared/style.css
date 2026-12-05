@@ -2250,3 +2250,17 @@ textarea:focus-visible,
   .suggestions-chips { max-height: 124px; }
   .suggestion-chip { text-align: left; min-height: 44px; }
 }
+
+/* Seleção de texto desabilitada em toda a plataforma (pedido do responsável).
+   Campos de entrada e áreas editáveis continuam selecionáveis. */
+html, body {
+  -webkit-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+  -webkit-tap-highlight-color: transparent;
+}
+input, textarea, select, option, [contenteditable="true"], [contenteditable=""] {
+  -webkit-user-select: text;
+  -ms-user-select: text;
+  user-select: text;
+}

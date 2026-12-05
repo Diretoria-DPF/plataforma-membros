@@ -31,7 +31,7 @@ async function cenarioDesligado() {
   const { app, frame } = await abrir({ labMotor: false, labCatalogo: false, labProdutos: false, labRegulacao: false });
   try {
     check(await frame.evaluate(() => !document.getElementById('btnProcessoGuiado')), 'sem botão "Processo guiado" com a chave desligada');
-    check(await frame.evaluate(() => !document.getElementById('labAtalhos')), 'sem atalhos de Catálogo, Produtos e Regulação com as chaves desligadas');
+    check(await frame.evaluate(() => { const n = document.querySelector('#labAreasMount nav.lab-areas'); return !!n && n.querySelectorAll('.lab-areas-link').length === 7; }), 'navegação das áreas presente mesmo com as chaves do motor desligadas');
     check(await frame.evaluate(() => typeof window.LabMotorProcesso === 'undefined'), 'motor não carregado');
     check(await frame.evaluate(() => window.LabMissoes.MISSOES.length === 10 && /Missão 1 de 10/.test(document.getElementById('faixaRotulo').textContent)), 'missões e faixa da O1 seguem iguais');
     check(app.errors.length === 0, 'sem erro de JavaScript');
@@ -43,10 +43,16 @@ async function cenarioLigado(viewport, nome) {
   const { app, frame, csp } = await abrir({ labMotor: true }, viewport);
   try {
     check(await frame.evaluate(() => typeof window.LabMotorProcesso === 'undefined'), 'motor ainda não baixado antes do toque');
-    await frame.evaluate(() => { if (window.switchRightTab) window.switchRightTab('tabMissao'); if (window.innerWidth < 640 && window.setMobileView) window.setMobileView('analise'); });
-    const atalhos = await frame.evaluate(() => [...document.querySelectorAll('#labAtalhos a')].map((a) => ({ href: a.getAttribute('href'), h: Math.round(a.getBoundingClientRect().height), texto: a.textContent })));
-    check(atalhos.length === 3 && atalhos[0].href === 'substancias/index.html' && atalhos[1].href === 'produtos/index.html' && atalhos[2].href === 'regulacao/index.html', `atalhos de Catálogo, Produtos e Regulação visíveis por padrão (${JSON.stringify(atalhos)})`);
-    check(atalhos.every((a) => a.h >= 44), 'atalhos com alvo de toque de 44 px');
+    const areas = await frame.evaluate(() => {
+      const btn = document.querySelector('#labAreasMount .lab-areas-toggle');
+      if (btn) btn.click();
+      return [...document.querySelectorAll('#labAreasMount .lab-areas-link')].map((a) => ({ href: a.getAttribute('href'), area: a.dataset.area, h: Math.round(a.getBoundingClientRect().height), texto: a.textContent.trim() }));
+    });
+    const temArea = (area, href) => areas.some((a) => a.area === area && a.href === href);
+    check(areas.length === 7 && temArea('catalogo', 'substancias/index.html') && temArea('produtos', 'produtos/index.html') && temArea('regulacao', 'regulacao/index.html') && temArea('reacoes', 'reacoes/index.html') && temArea('studio', 'studio/index.html'), `áreas do Laboratório na navegação única (${JSON.stringify(areas.map((a) => a.area))})`);
+    check(areas.every((a) => a.h >= 44), 'itens da navegação com alvo de toque de 44 px');
+    // Fecha o menu de áreas antes de seguir (no uso real, um clique fora também fecha).
+    await frame.evaluate(() => { const b = document.querySelector('#labAreasMount .lab-areas-toggle'); if (b && b.getAttribute('aria-expanded') === 'true') b.click(); });
     await frame.evaluate(() => { if (window.switchRightTab) window.switchRightTab('tabMissao'); if (window.innerWidth < 640 && window.setMobileView) window.setMobileView('analise'); });
     await frame.click('#btnProcessoGuiado');
     await frame.waitForSelector('#labProcesso #lpProgresso');

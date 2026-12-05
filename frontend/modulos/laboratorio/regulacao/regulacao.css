@@ -42,3 +42,17 @@ fieldset { border: 1px solid var(--rg-borda); border-radius: 10px; margin: 8px 0
   .rg-tabela { font-size: 0.85rem; }
   .rg-tabela th, .rg-tabela td { padding: 6px 4px; }
 }
+
+/* Seleção de texto desabilitada em toda a plataforma (pedido do responsável).
+   Campos de entrada e áreas editáveis continuam selecionáveis. */
+html, body {
+  -webkit-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+  -webkit-tap-highlight-color: transparent;
+}
+input, textarea, select, option, [contenteditable="true"], [contenteditable=""] {
+  -webkit-user-select: text;
+  -ms-user-select: text;
+  user-select: text;
+}

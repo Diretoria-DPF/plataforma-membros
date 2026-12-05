@@ -45,6 +45,7 @@
 
   <link rel="stylesheet" href="../../shared/laift-dialog.css">
   <link rel="stylesheet" href="../../shared/laift-tokens.css">
+  <link rel="stylesheet" href="../lab-areas.css">
   <link rel="stylesheet" href="studio.css">
 </head>
 
@@ -79,6 +80,8 @@
       <button type="button" class="studio-btn btn-action-transfer" data-action="carregarCompostoDoStudioNaBancada" id="btnCarregarNaBancada" title="Transferir para bancada" aria-label="Transferir para bancada" style="display:none;">
         🧪 <span class="btn-text">Bancada</span>
       </button>
+
+      <div id="labAreasMount" class="lab-areas--menu"></div>
 
       <button type="button" class="studio-btn btn-action-back" data-action="retornarAoLaboratorio" title="Retornar à Bancada" aria-label="Voltar">✕</button>
     </div>
@@ -415,6 +418,7 @@
        9. CONTROLADORES GLOBAIS (sem <script> inline — preparo da CSP)
        ========================================================================== -->
   <script src="studio-ui.js"></script>
+  <script src="../lab-areas.js" defer></script>
 
 </body>
 </html>

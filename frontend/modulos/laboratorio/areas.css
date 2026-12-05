@@ -1,0 +1,66 @@
+/*
+ * Plataforma de Membros LAIFT
+ * © 2026 Daniel Pires Francisco. Todos os direitos reservados.
+ * Licença proprietária: ver LICENSE na raiz do repositório.
+ */
+/* areas.css — página inicial do Laboratório (areas.html): cartões de cada área. Tema claro/escuro, alvos de 44 px. */
+
+.hub {
+  --hub-fundo: #0c1820;
+  --hub-card: #132430;
+  --hub-borda: #294055;
+  --hub-texto: #e6eef4;
+  --hub-sub: #9fb3c2;
+  --hub-acento: #39b1ff;
+  min-height: 100dvh;
+  margin: 0;
+  background: var(--hub-fundo);
+  color: var(--hub-texto);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+html[data-theme="light"] .hub {
+  --hub-fundo: #eef3f7;
+  --hub-card: #ffffff;
+  --hub-borda: #d2dde6;
+  --hub-texto: #0b1b26;
+  --hub-sub: #51616e;
+  --hub-acento: #1f6feb;
+}
+
+.hub-main { max-width: 980px; margin: 0 auto; padding: 24px 16px 48px; }
+.hub-cabeca { margin: 10px 0 22px; }
+.hub-cabeca h1 { font-size: 1.5rem; font-weight: 800; margin: 0 0 6px; letter-spacing: 0.01em; }
+.hub-cabeca p { margin: 0; color: var(--hub-sub); font-size: 0.95rem; line-height: 1.5; max-width: 60ch; }
+
+.hub-grade {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 14px;
+}
+.hub-card {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-height: 44px;
+  padding: 18px;
+  background: var(--hub-card);
+  border: 1px solid var(--hub-borda);
+  border-radius: 14px;
+  color: inherit;
+  text-decoration: none;
+  transition: border-color 0.15s ease, transform 0.15s ease;
+}
+.hub-card:hover, .hub-card:focus-visible {
+  border-color: var(--hub-acento);
+  transform: translateY(-2px);
+  outline: none;
+}
+.hub-card:focus-visible { box-shadow: 0 0 0 2px var(--hub-acento); }
+.hub-card-ico { font-size: 1.7rem; line-height: 1; }
+.hub-card-titulo { font-size: 1.05rem; font-weight: 700; }
+.hub-card-desc { font-size: 0.85rem; color: var(--hub-sub); line-height: 1.45; }
+
+@media (prefers-reduced-motion: reduce) {
+  .hub-card { transition: none; }
+  .hub-card:hover, .hub-card:focus-visible { transform: none; }
+}

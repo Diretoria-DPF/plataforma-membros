@@ -115,37 +115,8 @@
     return true;
   }
 
-  const ATALHOS = [
-    { flag: 'labCatalogo', id: 'lnkCatalogo', texto: 'Catálogo de substâncias', href: 'substancias/index.html' },
-    { flag: 'labProdutos', id: 'lnkProdutos', texto: 'Produtos e controle de qualidade', href: 'produtos/index.html' },
-    { flag: 'labRegulacao', id: 'lnkRegulacao', texto: 'Regulação (controlados)', href: 'regulacao/index.html' }
-  ];
-
-  /** Atalhos (Catálogo, Produtos, Regulação), cada um na sua chave, abaixo do cabeçalho de Missões. */
-  function iniciarAtalhos(janela) {
-    const doc = janela.document;
-    const G = janela.LabGuia;
-    if (!G || typeof G.flagLigada !== 'function') return false;
-    const cabecalho = doc.querySelector('#tabMissao .panel-section-header');
-    if (!cabecalho || !cabecalho.parentNode || doc.getElementById('labAtalhos')) return false;
-    const busca = janela.location ? janela.location.search : '';
-    const ativos = ATALHOS.filter((a) => G.flagLigada(a.flag, busca, janela.__labFlags || null));
-    if (!ativos.length) return false;
-    const nav = doc.createElement('nav');
-    nav.id = 'labAtalhos';
-    nav.className = 'lab-atalhos';
-    nav.setAttribute('aria-label', 'Outras áreas do Laboratório');
-    ativos.forEach((a) => {
-      const link = doc.createElement('a');
-      link.id = a.id;
-      link.className = 'lab-atalho';
-      link.href = a.href;
-      link.textContent = a.texto;
-      nav.appendChild(link);
-    });
-    cabecalho.parentNode.insertBefore(nav, cabecalho.nextSibling);
-    return true;
-  }
+  /* Os antigos "atalhos" (Catálogo, Produtos, Regulação) ficavam escondidos abaixo do cabeçalho da aba Missões.
+     Agora essas áreas estão na navegação única e sempre visível do Laboratório (lab-areas.js), presente em toda tela. */
 
   /** Abre a trilha (O4): a Missão 1 é jogada no motor, no lugar da bancada clássica, só enquanto durar. */
   async function abrirTrilha(janela) {
@@ -180,8 +151,8 @@
     if (btn) { btn.disabled = false; btn.textContent = 'Processo guiado'; }
   }
 
-  const API = { ARQUIVOS, ARQUIVOS_TUTOR, TRILHA, PROCESSOS, carregarMotor, carregarTutor, carregarProcesso, carregarTrilha, flagLigada, iniciar, iniciarAtalhos, abrir, abrirTrilha };
+  const API = { ARQUIVOS, ARQUIVOS_TUTOR, TRILHA, PROCESSOS, carregarMotor, carregarTutor, carregarProcesso, carregarTrilha, flagLigada, iniciar, abrir, abrirTrilha };
   if (typeof module !== 'undefined' && module.exports) module.exports = API;
   if (raiz) raiz.LabMotorCarregador = API;
-  if (raiz && raiz.document && !(typeof module !== 'undefined' && module.exports)) { iniciar(raiz); iniciarAtalhos(raiz); }
+  if (raiz && raiz.document && !(typeof module !== 'undefined' && module.exports)) { iniciar(raiz); }
 })(typeof window !== 'undefined' ? window : (typeof globalThis !== 'undefined' ? globalThis : null));

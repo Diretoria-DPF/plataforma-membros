@@ -335,3 +335,17 @@ html.laift-always-dark > body {
   .lia-svg, .lia-svg * { animation: none !important; }
   .lia[data-state="suspended"] { transition: none !important; }
 }
+
+/* Seleção de texto desabilitada em toda a plataforma (pedido do responsável);
+   campos de entrada e áreas editáveis reativam a seleção para não quebrar digitação/cópia. */
+html, body {
+  -webkit-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+  -webkit-tap-highlight-color: transparent;
+}
+input, textarea, select, option, [contenteditable="true"], [contenteditable=""] {
+  -webkit-user-select: text;
+  -ms-user-select: text;
+  user-select: text;
+}
