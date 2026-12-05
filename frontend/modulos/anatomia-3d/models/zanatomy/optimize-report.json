@@ -5,20 +5,20 @@
       "nodeCount": 413,
       "lod0": {
         "path": "articular.glb",
-        "bytes": 1317992,
+        "bytes": 1306052,
         "triangles": 217604,
-        "jsonBytes": 340064,
-        "binBytes": 977900,
+        "jsonBytes": 339720,
+        "binBytes": 966304,
         "ratio": 1,
         "error": 0.01,
         "overBudget": false
       },
       "lod1": {
         "path": "articular.lod1.glb",
-        "bytes": 649512,
+        "bytes": 649648,
         "triangles": 58143,
         "jsonBytes": 340344,
-        "binBytes": 309140,
+        "binBytes": 309276,
         "ratio": 0.25,
         "error": 0.01,
         "overBudget": false
@@ -149,21 +149,21 @@
       "nodeCount": 683,
       "lod0": {
         "path": "muscular.glb",
-        "bytes": 4741440,
+        "bytes": 4741444,
         "triangles": 883565,
         "jsonBytes": 655220,
-        "binBytes": 4086192,
+        "binBytes": 4086196,
         "ratio": 0.7365537904576289,
         "error": 0.05,
         "overBudget": false
       },
       "lod1": {
         "path": "muscular.lod1.glb",
-        "bytes": 1797636,
-        "triangles": 218911,
-        "jsonBytes": 651808,
-        "binBytes": 1145800,
-        "ratio": 0.1828097253570686,
+        "bytes": 1797644,
+        "triangles": 218913,
+        "jsonBytes": 651812,
+        "binBytes": 1145804,
+        "ratio": 0.1828100586516145,
         "error": 0.05,
         "overBudget": false
       }
@@ -173,20 +173,20 @@
       "nodeCount": 335,
       "lod0": {
         "path": "nervoso.glb",
-        "bytes": 2904972,
+        "bytes": 2905008,
         "triangles": 573911,
         "jsonBytes": 345104,
-        "binBytes": 2559840,
+        "binBytes": 2559876,
         "ratio": 0.70101313690719,
         "error": 0.05,
         "overBudget": false
       },
       "lod1": {
         "path": "nervoso.lod1.glb",
-        "bytes": 1472576,
+        "bytes": 1472536,
         "triangles": 231270,
         "jsonBytes": 344224,
-        "binBytes": 1128324,
+        "binBytes": 1128284,
         "ratio": 0.25,
         "error": 0.01,
         "overBudget": false

@@ -1,13 +1,13 @@
 {
-  "version": "38649f4193adbe58e426ccac5670b8c4dde474ec",
-  "generatedAt": "2026-09-27",
+  "version": "4b9e36c710196c7f4f93f8ce9384bd72491494da",
+  "generatedAt": "2026-12-05",
   "assets": [
     {
       "file": "models/zanatomy/articular.glb",
       "system": "articular",
       "lod": "lod0",
       "sex": "U",
-      "bytes": 1317992,
+      "bytes": 1306052,
       "triangles": 217604,
       "bbox": {
         "min": [
@@ -439,7 +439,7 @@
       "license": "CC-BY-SA-4.0",
       "attribution": "Z-Anatomy (Lluís Vinent e colaboradores), CC BY-SA 4.0 — https://github.com/Z-Anatomy/Models-of-human-anatomy",
       "sourceUrl": "https://github.com/Z-Anatomy/Models-of-human-anatomy",
-      "sourceVersion": "38649f4193adbe58e426ccac5670b8c4dde474ec",
+      "sourceVersion": "4b9e36c710196c7f4f93f8ce9384bd72491494da",
       "transform": null,
       "rmsError": null
     },
@@ -448,7 +448,7 @@
       "system": "articular",
       "lod": "lod1",
       "sex": "U",
-      "bytes": 649512,
+      "bytes": 649648,
       "triangles": 58143,
       "bbox": {
         "min": [
@@ -880,7 +880,7 @@
       "license": "CC-BY-SA-4.0",
       "attribution": "Z-Anatomy (Lluís Vinent e colaboradores), CC BY-SA 4.0 — https://github.com/Z-Anatomy/Models-of-human-anatomy",
       "sourceUrl": "https://github.com/Z-Anatomy/Models-of-human-anatomy",
-      "sourceVersion": "38649f4193adbe58e426ccac5670b8c4dde474ec",
+      "sourceVersion": "4b9e36c710196c7f4f93f8ce9384bd72491494da",
       "transform": null,
       "rmsError": null
     },
@@ -930,7 +930,7 @@
       "license": "CC-BY-SA-4.0",
       "attribution": "Z-Anatomy (Lluís Vinent e colaboradores), CC BY-SA 4.0 — https://github.com/Z-Anatomy/Models-of-human-anatomy",
       "sourceUrl": "https://github.com/Z-Anatomy/Models-of-human-anatomy",
-      "sourceVersion": "38649f4193adbe58e426ccac5670b8c4dde474ec",
+      "sourceVersion": "4b9e36c710196c7f4f93f8ce9384bd72491494da",
       "transform": null,
       "rmsError": null
     },
@@ -980,7 +980,7 @@
       "license": "CC-BY-SA-4.0",
       "attribution": "Z-Anatomy (Lluís Vinent e colaboradores), CC BY-SA 4.0 — https://github.com/Z-Anatomy/Models-of-human-anatomy",
       "sourceUrl": "https://github.com/Z-Anatomy/Models-of-human-anatomy",
-      "sourceVersion": "38649f4193adbe58e426ccac5670b8c4dde474ec",
+      "sourceVersion": "4b9e36c710196c7f4f93f8ce9384bd72491494da",
       "transform": null,
       "rmsError": null
     },
@@ -1073,7 +1073,7 @@
       "license": "CC-BY-SA-4.0",
       "attribution": "Z-Anatomy (Lluís Vinent e colaboradores), CC BY-SA 4.0 — https://github.com/Z-Anatomy/Models-of-human-anatomy",
       "sourceUrl": "https://github.com/Z-Anatomy/Models-of-human-anatomy",
-      "sourceVersion": "38649f4193adbe58e426ccac5670b8c4dde474ec",
+      "sourceVersion": "4b9e36c710196c7f4f93f8ce9384bd72491494da",
       "transform": null,
       "rmsError": null
     },
@@ -1166,7 +1166,7 @@
       "license": "CC-BY-SA-4.0",
       "attribution": "Z-Anatomy (Lluís Vinent e colaboradores), CC BY-SA 4.0 — https://github.com/Z-Anatomy/Models-of-human-anatomy",
       "sourceUrl": "https://github.com/Z-Anatomy/Models-of-human-anatomy",
-      "sourceVersion": "38649f4193adbe58e426ccac5670b8c4dde474ec",
+      "sourceVersion": "4b9e36c710196c7f4f93f8ce9384bd72491494da",
       "transform": null,
       "rmsError": null
     },
@@ -1200,7 +1200,7 @@
       "license": "CC-BY-SA-4.0",
       "attribution": "Z-Anatomy (Lluís Vinent e colaboradores), CC BY-SA 4.0 — https://github.com/Z-Anatomy/Models-of-human-anatomy",
       "sourceUrl": "https://github.com/Z-Anatomy/Models-of-human-anatomy",
-      "sourceVersion": "38649f4193adbe58e426ccac5670b8c4dde474ec",
+      "sourceVersion": "4b9e36c710196c7f4f93f8ce9384bd72491494da",
       "transform": null,
       "rmsError": null
     },
@@ -1234,7 +1234,7 @@
       "license": "CC-BY-SA-4.0",
       "attribution": "Z-Anatomy (Lluís Vinent e colaboradores), CC BY-SA 4.0 — https://github.com/Z-Anatomy/Models-of-human-anatomy",
       "sourceUrl": "https://github.com/Z-Anatomy/Models-of-human-anatomy",
-      "sourceVersion": "38649f4193adbe58e426ccac5670b8c4dde474ec",
+      "sourceVersion": "4b9e36c710196c7f4f93f8ce9384bd72491494da",
       "transform": null,
       "rmsError": null
     },
@@ -1539,7 +1539,7 @@
       "license": "CC-BY-SA-4.0",
       "attribution": "Z-Anatomy (Lluís Vinent e colaboradores), CC BY-SA 4.0 — https://github.com/Z-Anatomy/Models-of-human-anatomy",
       "sourceUrl": "https://github.com/Z-Anatomy/Models-of-human-anatomy",
-      "sourceVersion": "38649f4193adbe58e426ccac5670b8c4dde474ec",
+      "sourceVersion": "4b9e36c710196c7f4f93f8ce9384bd72491494da",
       "transform": null,
       "rmsError": null
     },
@@ -1844,7 +1844,7 @@
       "license": "CC-BY-SA-4.0",
       "attribution": "Z-Anatomy (Lluís Vinent e colaboradores), CC BY-SA 4.0 — https://github.com/Z-Anatomy/Models-of-human-anatomy",
       "sourceUrl": "https://github.com/Z-Anatomy/Models-of-human-anatomy",
-      "sourceVersion": "38649f4193adbe58e426ccac5670b8c4dde474ec",
+      "sourceVersion": "4b9e36c710196c7f4f93f8ce9384bd72491494da",
       "transform": null,
       "rmsError": null
     },
@@ -2035,7 +2035,7 @@
       "license": "CC-BY-SA-4.0",
       "attribution": "Z-Anatomy (Lluís Vinent e colaboradores), CC BY-SA 4.0 — https://github.com/Z-Anatomy/Models-of-human-anatomy",
       "sourceUrl": "https://github.com/Z-Anatomy/Models-of-human-anatomy",
-      "sourceVersion": "38649f4193adbe58e426ccac5670b8c4dde474ec",
+      "sourceVersion": "4b9e36c710196c7f4f93f8ce9384bd72491494da",
       "transform": null,
       "rmsError": null
     },
@@ -2226,7 +2226,7 @@
       "license": "CC-BY-SA-4.0",
       "attribution": "Z-Anatomy (Lluís Vinent e colaboradores), CC BY-SA 4.0 — https://github.com/Z-Anatomy/Models-of-human-anatomy",
       "sourceUrl": "https://github.com/Z-Anatomy/Models-of-human-anatomy",
-      "sourceVersion": "38649f4193adbe58e426ccac5670b8c4dde474ec",
+      "sourceVersion": "4b9e36c710196c7f4f93f8ce9384bd72491494da",
       "transform": null,
       "rmsError": null
     },
@@ -2235,7 +2235,7 @@
       "system": "muscular",
       "lod": "lod0",
       "sex": "U",
-      "bytes": 4741440,
+      "bytes": 4741444,
       "triangles": 883565,
       "bbox": {
         "min": [
@@ -2937,7 +2937,7 @@
       "license": "CC-BY-SA-4.0",
       "attribution": "Z-Anatomy (Lluís Vinent e colaboradores), CC BY-SA 4.0 — https://github.com/Z-Anatomy/Models-of-human-anatomy",
       "sourceUrl": "https://github.com/Z-Anatomy/Models-of-human-anatomy",
-      "sourceVersion": "38649f4193adbe58e426ccac5670b8c4dde474ec",
+      "sourceVersion": "4b9e36c710196c7f4f93f8ce9384bd72491494da",
       "transform": null,
       "rmsError": null
     },
@@ -2946,8 +2946,8 @@
       "system": "muscular",
       "lod": "lod1",
       "sex": "U",
-      "bytes": 1797636,
-      "triangles": 218911,
+      "bytes": 1797644,
+      "triangles": 218913,
       "bbox": {
         "min": [
           -0.33535967004444867,
@@ -3648,7 +3648,7 @@
       "license": "CC-BY-SA-4.0",
       "attribution": "Z-Anatomy (Lluís Vinent e colaboradores), CC BY-SA 4.0 — https://github.com/Z-Anatomy/Models-of-human-anatomy",
       "sourceUrl": "https://github.com/Z-Anatomy/Models-of-human-anatomy",
-      "sourceVersion": "38649f4193adbe58e426ccac5670b8c4dde474ec",
+      "sourceVersion": "4b9e36c710196c7f4f93f8ce9384bd72491494da",
       "transform": null,
       "rmsError": null
     },
@@ -3657,7 +3657,7 @@
       "system": "nervoso",
       "lod": "lod0",
       "sex": "U",
-      "bytes": 2904972,
+      "bytes": 2905008,
       "triangles": 573911,
       "bbox": {
         "min": [
@@ -3766,7 +3766,7 @@
         "Orbital gyri (Frontomarginal gyrus and sulcus*).r": "za:orbital-gyri-frontomarginal-gyrus-and-sulcus-r",
         "Orbital gyri.l": "za:orbital-gyri-l",
         "Orbital gyri.r": "za:orbital-gyri-r",
-        "Orbital part of  inferior frontal gyrus.l": "za:orbital-part-of-inferior-frontal-gyrus-l",
+        "Orbital part of inferior frontal gyrus.l": "za:orbital-part-of-inferior-frontal-gyrus-l",
         "Orbital sulci (H-shaped orbital sulci*).l": "za:orbital-sulci-h-shaped-orbital-sulci-l",
         "Orbital sulci (H-shaped orbital sulci*).r": "za:orbital-sulci-h-shaped-orbital-sulci-r",
         "Orbital sulci (Lateral Orbital sulcus*).l": "za:orbital-sulci-lateral-orbital-sulcus-l",
@@ -3799,8 +3799,8 @@
         "Triangular part of inferior frontal gyrus.r": "za:triangular-part-of-inferior-frontal-gyrus-r",
         "Insula (Subcentral gyrus and ant. and post. sulci*).l": "za:insula-subcentral-gyrus-and-ant-and-post-sulci-l",
         "Insula (Subcentral gyrus and ant. and post. sulci*).r": "za:insula-subcentral-gyrus-and-ant-and-post-sulci-r",
-        " Posterior transverse collateral sulcus.l": "za:posterior-transverse-collateral-sulcus-l",
-        " Posterior transverse collateral sulcus.r": "za:posterior-transverse-collateral-sulcus-r",
+        "Posterior transverse collateral sulcus.l": "za:posterior-transverse-collateral-sulcus-l",
+        "Posterior transverse collateral sulcus.r": "za:posterior-transverse-collateral-sulcus-r",
         "Anterior occipital sulcus*.l": "za:anterior-occipital-sulcus-l",
         "Anterior occipital sulcus*.r": "za:anterior-occipital-sulcus-r",
         "Central sulcus.l": "za:central-sulcus-l",
@@ -3991,7 +3991,7 @@
         "Superior salivatory nucleus.r": "za:superior-salivatory-nucleus-r",
         "Vestibular nuclei.l": "za:vestibular-nuclei-l",
         "Vestibular nuclei.r": "za:vestibular-nuclei-r",
-        "Orbital part of  inferior frontal gyrus.r": "za:orbital-part-of-inferior-frontal-gyrus-r",
+        "Orbital part of inferior frontal gyrus.r": "za:orbital-part-of-inferior-frontal-gyrus-r",
         "Stria terminalis.l": "za:stria-terminalis-l",
         "Stria terminalis.r": "za:stria-terminalis-r",
         "Anterior commissure": "za:anterior-commissure",
@@ -4011,7 +4011,7 @@
       "license": "CC-BY-SA-4.0",
       "attribution": "Z-Anatomy (Lluís Vinent e colaboradores), CC BY-SA 4.0 — https://github.com/Z-Anatomy/Models-of-human-anatomy",
       "sourceUrl": "https://github.com/Z-Anatomy/Models-of-human-anatomy",
-      "sourceVersion": "38649f4193adbe58e426ccac5670b8c4dde474ec",
+      "sourceVersion": "4b9e36c710196c7f4f93f8ce9384bd72491494da",
       "transform": null,
       "rmsError": null
     },
@@ -4020,7 +4020,7 @@
       "system": "nervoso",
       "lod": "lod1",
       "sex": "U",
-      "bytes": 1472576,
+      "bytes": 1472536,
       "triangles": 231270,
       "bbox": {
         "min": [
@@ -4129,7 +4129,7 @@
         "Orbital gyri (Frontomarginal gyrus and sulcus*).r": "za:orbital-gyri-frontomarginal-gyrus-and-sulcus-r",
         "Orbital gyri.l": "za:orbital-gyri-l",
         "Orbital gyri.r": "za:orbital-gyri-r",
-        "Orbital part of  inferior frontal gyrus.l": "za:orbital-part-of-inferior-frontal-gyrus-l",
+        "Orbital part of inferior frontal gyrus.l": "za:orbital-part-of-inferior-frontal-gyrus-l",
         "Orbital sulci (H-shaped orbital sulci*).l": "za:orbital-sulci-h-shaped-orbital-sulci-l",
         "Orbital sulci (H-shaped orbital sulci*).r": "za:orbital-sulci-h-shaped-orbital-sulci-r",
         "Orbital sulci (Lateral Orbital sulcus*).l": "za:orbital-sulci-lateral-orbital-sulcus-l",
@@ -4162,8 +4162,8 @@
         "Triangular part of inferior frontal gyrus.r": "za:triangular-part-of-inferior-frontal-gyrus-r",
         "Insula (Subcentral gyrus and ant. and post. sulci*).l": "za:insula-subcentral-gyrus-and-ant-and-post-sulci-l",
         "Insula (Subcentral gyrus and ant. and post. sulci*).r": "za:insula-subcentral-gyrus-and-ant-and-post-sulci-r",
-        " Posterior transverse collateral sulcus.l": "za:posterior-transverse-collateral-sulcus-l",
-        " Posterior transverse collateral sulcus.r": "za:posterior-transverse-collateral-sulcus-r",
+        "Posterior transverse collateral sulcus.l": "za:posterior-transverse-collateral-sulcus-l",
+        "Posterior transverse collateral sulcus.r": "za:posterior-transverse-collateral-sulcus-r",
         "Anterior occipital sulcus*.l": "za:anterior-occipital-sulcus-l",
         "Anterior occipital sulcus*.r": "za:anterior-occipital-sulcus-r",
         "Central sulcus.l": "za:central-sulcus-l",
@@ -4354,7 +4354,7 @@
         "Superior salivatory nucleus.r": "za:superior-salivatory-nucleus-r",
         "Vestibular nuclei.l": "za:vestibular-nuclei-l",
         "Vestibular nuclei.r": "za:vestibular-nuclei-r",
-        "Orbital part of  inferior frontal gyrus.r": "za:orbital-part-of-inferior-frontal-gyrus-r",
+        "Orbital part of inferior frontal gyrus.r": "za:orbital-part-of-inferior-frontal-gyrus-r",
         "Stria terminalis.l": "za:stria-terminalis-l",
         "Stria terminalis.r": "za:stria-terminalis-r",
         "Anterior commissure": "za:anterior-commissure",
@@ -4374,7 +4374,7 @@
       "license": "CC-BY-SA-4.0",
       "attribution": "Z-Anatomy (Lluís Vinent e colaboradores), CC BY-SA 4.0 — https://github.com/Z-Anatomy/Models-of-human-anatomy",
       "sourceUrl": "https://github.com/Z-Anatomy/Models-of-human-anatomy",
-      "sourceVersion": "38649f4193adbe58e426ccac5670b8c4dde474ec",
+      "sourceVersion": "4b9e36c710196c7f4f93f8ce9384bd72491494da",
       "transform": null,
       "rmsError": null
     },
@@ -4409,7 +4409,7 @@
       "license": "CC-BY-SA-4.0",
       "attribution": "Z-Anatomy (Lluís Vinent e colaboradores), CC BY-SA 4.0 — https://github.com/Z-Anatomy/Models-of-human-anatomy",
       "sourceUrl": "https://github.com/Z-Anatomy/Models-of-human-anatomy",
-      "sourceVersion": "38649f4193adbe58e426ccac5670b8c4dde474ec",
+      "sourceVersion": "4b9e36c710196c7f4f93f8ce9384bd72491494da",
       "transform": null,
       "rmsError": null
     },
@@ -4444,7 +4444,7 @@
       "license": "CC-BY-SA-4.0",
       "attribution": "Z-Anatomy (Lluís Vinent e colaboradores), CC BY-SA 4.0 — https://github.com/Z-Anatomy/Models-of-human-anatomy",
       "sourceUrl": "https://github.com/Z-Anatomy/Models-of-human-anatomy",
-      "sourceVersion": "38649f4193adbe58e426ccac5670b8c4dde474ec",
+      "sourceVersion": "4b9e36c710196c7f4f93f8ce9384bd72491494da",
       "transform": null,
       "rmsError": null
     },
@@ -4477,7 +4477,7 @@
       "license": "CC-BY-SA-4.0",
       "attribution": "Z-Anatomy (Lluís Vinent e colaboradores), CC BY-SA 4.0 — https://github.com/Z-Anatomy/Models-of-human-anatomy",
       "sourceUrl": "https://github.com/Z-Anatomy/Models-of-human-anatomy",
-      "sourceVersion": "38649f4193adbe58e426ccac5670b8c4dde474ec",
+      "sourceVersion": "4b9e36c710196c7f4f93f8ce9384bd72491494da",
       "transform": null,
       "rmsError": null
     },
@@ -4510,7 +4510,7 @@
       "license": "CC-BY-SA-4.0",
       "attribution": "Z-Anatomy (Lluís Vinent e colaboradores), CC BY-SA 4.0 — https://github.com/Z-Anatomy/Models-of-human-anatomy",
       "sourceUrl": "https://github.com/Z-Anatomy/Models-of-human-anatomy",
-      "sourceVersion": "38649f4193adbe58e426ccac5670b8c4dde474ec",
+      "sourceVersion": "4b9e36c710196c7f4f93f8ce9384bd72491494da",
       "transform": null,
       "rmsError": null
     },
@@ -5605,6 +5605,1100 @@
       "license": "CC-BY-4.0",
       "attribution": "Human Reference Atlas 3D Reference Object Library (CC BY 4.0), humanatlas.io",
       "sourceUrl": "https://cdn.humanatlas.io/digital-objects/ref-organ/skin-female/v1.5/assets/3d-vh-f-skin.glb",
+      "sourceVersion": "assets",
+      "transform": null,
+      "rmsError": null
+    },
+    {
+      "file": "models/hra/uterus-female.glb",
+      "system": "reprodutor",
+      "lod": "lod0",
+      "sex": "F",
+      "bytes": 189412,
+      "triangles": 40950,
+      "bbox": {
+        "min": [
+          -0.03974504396319389,
+          0.0024023003265109637,
+          -0.090388730953431
+        ],
+        "max": [
+          0.012742566876113415,
+          0.05321351479962125,
+          -0.027497626296008514
+        ]
+      },
+      "nodeToSid": {
+        "VH_F_cervicovaginal_junction": "za:vh-f-cervicovaginal-junction",
+        "VH_F_abdominal_ostium_of_uterine_tube": "za:vh-f-abdominal-ostium-of-uterine-tube",
+        "VH_F_body_of_uterus": "za:vh-f-body-of-uterus",
+        "VH_F_fundus_of_uterus": "za:vh-f-fundus-of-uterus",
+        "VH_F_cornua": "za:vh-f-cornua",
+        "VH_F_lower_uterine_segment": "za:vh-f-lower-uterine-segment",
+        "VH_F_posterior_wall_of_uterus": "za:vh-f-posterior-wall-of-uterus",
+        "VH_F_anterior_wall_of_uterus": "za:vh-f-anterior-wall-of-uterus",
+        "VH_F_cervix": "za:vh-f-cervix",
+        "VH_F_internal_cervical_os": "za:vh-f-internal-cervical-os",
+        "VH_F_external_cervical_os": "za:vh-f-external-cervical-os"
+      },
+      "license": "CC-BY-4.0",
+      "attribution": "Human Reference Atlas 3D Reference Object Library (CC BY 4.0), humanatlas.io",
+      "sourceUrl": "https://cdn.humanatlas.io/digital-objects/ref-organ/uterus-female/v1.2/assets/3d-vh-f-uterus.glb",
+      "sourceVersion": "assets",
+      "transform": null,
+      "rmsError": null
+    },
+    {
+      "file": "models/hra/uterus-female.lod1.glb",
+      "system": "reprodutor",
+      "lod": "lod1",
+      "sex": "F",
+      "bytes": 66792,
+      "triangles": 10285,
+      "bbox": {
+        "min": [
+          -0.03974504396319389,
+          0.002403098432354341,
+          -0.09038704055580503
+        ],
+        "max": [
+          0.012742566876113415,
+          0.05321254108329533,
+          -0.02749703507878394
+        ]
+      },
+      "nodeToSid": {
+        "VH_F_cervicovaginal_junction": "za:vh-f-cervicovaginal-junction",
+        "VH_F_abdominal_ostium_of_uterine_tube": "za:vh-f-abdominal-ostium-of-uterine-tube",
+        "VH_F_body_of_uterus": "za:vh-f-body-of-uterus",
+        "VH_F_fundus_of_uterus": "za:vh-f-fundus-of-uterus",
+        "VH_F_cornua": "za:vh-f-cornua",
+        "VH_F_lower_uterine_segment": "za:vh-f-lower-uterine-segment",
+        "VH_F_posterior_wall_of_uterus": "za:vh-f-posterior-wall-of-uterus",
+        "VH_F_anterior_wall_of_uterus": "za:vh-f-anterior-wall-of-uterus",
+        "VH_F_cervix": "za:vh-f-cervix",
+        "VH_F_internal_cervical_os": "za:vh-f-internal-cervical-os",
+        "VH_F_external_cervical_os": "za:vh-f-external-cervical-os"
+      },
+      "license": "CC-BY-4.0",
+      "attribution": "Human Reference Atlas 3D Reference Object Library (CC BY 4.0), humanatlas.io",
+      "sourceUrl": "https://cdn.humanatlas.io/digital-objects/ref-organ/uterus-female/v1.2/assets/3d-vh-f-uterus.glb",
+      "sourceVersion": "assets",
+      "transform": null,
+      "rmsError": null
+    },
+    {
+      "file": "models/hra/ovary-left-female.glb",
+      "system": "reprodutor",
+      "lod": "lod0",
+      "sex": "F",
+      "bytes": 4132,
+      "triangles": 424,
+      "bbox": {
+        "min": [
+          0.038216790192962244,
+          0.04897678270936012,
+          -0.05073653786413131
+        ],
+        "max": [
+          0.050493212408184454,
+          0.07292377203702927,
+          -0.040203136662321705
+        ]
+      },
+      "nodeToSid": {
+        "VH_F_left_ovary": "za:vh-f-left-ovary"
+      },
+      "license": "CC-BY-4.0",
+      "attribution": "Human Reference Atlas 3D Reference Object Library (CC BY 4.0), humanatlas.io",
+      "sourceUrl": "https://cdn.humanatlas.io/digital-objects/ref-organ/ovary-female-left/v1.3/assets/3d-vh-f-ovary-l.glb",
+      "sourceVersion": "assets",
+      "transform": null,
+      "rmsError": null
+    },
+    {
+      "file": "models/hra/ovary-left-female.lod1.glb",
+      "system": "reprodutor",
+      "lod": "lod1",
+      "sex": "F",
+      "bytes": 2932,
+      "triangles": 186,
+      "bbox": {
+        "min": [
+          0.03831060641932752,
+          0.04906417801976204,
+          -0.05073677350969013
+        ],
+        "max": [
+          0.05049399992894862,
+          0.0728297010064125,
+          -0.0402338730803043
+        ]
+      },
+      "nodeToSid": {
+        "VH_F_left_ovary": "za:vh-f-left-ovary"
+      },
+      "license": "CC-BY-4.0",
+      "attribution": "Human Reference Atlas 3D Reference Object Library (CC BY 4.0), humanatlas.io",
+      "sourceUrl": "https://cdn.humanatlas.io/digital-objects/ref-organ/ovary-female-left/v1.3/assets/3d-vh-f-ovary-l.glb",
+      "sourceVersion": "assets",
+      "transform": null,
+      "rmsError": null
+    },
+    {
+      "file": "models/hra/ovary-right-female.glb",
+      "system": "reprodutor",
+      "lod": "lod0",
+      "sex": "F",
+      "bytes": 4048,
+      "triangles": 410,
+      "bbox": {
+        "min": [
+          -0.07671652379338494,
+          0.04890891909599304,
+          -0.05081635605088295
+        ],
+        "max": [
+          -0.06440793332751045,
+          0.07289581000804901,
+          -0.04018927101501404
+        ]
+      },
+      "nodeToSid": {
+        "VH_F_right_ovary": "za:vh-f-right-ovary"
+      },
+      "license": "CC-BY-4.0",
+      "attribution": "Human Reference Atlas 3D Reference Object Library (CC BY 4.0), humanatlas.io",
+      "sourceUrl": "https://cdn.humanatlas.io/digital-objects/ref-organ/ovary-female-right/v1.3/assets/3d-vh-f-ovary-r.glb",
+      "sourceVersion": "assets",
+      "transform": null,
+      "rmsError": null
+    },
+    {
+      "file": "models/hra/ovary-right-female.lod1.glb",
+      "system": "reprodutor",
+      "lod": "lod1",
+      "sex": "F",
+      "bytes": 2936,
+      "triangles": 186,
+      "bbox": {
+        "min": [
+          -0.07671725665065561,
+          0.04903224855661392,
+          -0.05069953303430669
+        ],
+        "max": [
+          -0.06440720047023978,
+          0.0728745236992836,
+          -0.040188907574671584
+        ]
+      },
+      "nodeToSid": {
+        "VH_F_right_ovary": "za:vh-f-right-ovary"
+      },
+      "license": "CC-BY-4.0",
+      "attribution": "Human Reference Atlas 3D Reference Object Library (CC BY 4.0), humanatlas.io",
+      "sourceUrl": "https://cdn.humanatlas.io/digital-objects/ref-organ/ovary-female-right/v1.3/assets/3d-vh-f-ovary-r.glb",
+      "sourceVersion": "assets",
+      "transform": null,
+      "rmsError": null
+    },
+    {
+      "file": "models/hra/fallopian-tube-left-female.glb",
+      "system": "reprodutor",
+      "lod": "lod0",
+      "sex": "F",
+      "bytes": 87848,
+      "triangles": 18281,
+      "bbox": {
+        "min": [
+          0.012065276503562927,
+          0.04088765904829773,
+          -0.0520339198410511
+        ],
+        "max": [
+          0.050687219249290656,
+          0.08535903692245483,
+          -0.03348489138012232
+        ]
+      },
+      "nodeToSid": {
+        "VH_F_uterine_tube_infundibulum_L": "za:vh-f-uterine-tube-infundibulum-l",
+        "VH_F_fibria_of_uterine_tube_L": "za:vh-f-fibria-of-uterine-tube-l",
+        "VH_F_isthmus_of_fallopian_tube_L": "za:vh-f-isthmus-of-fallopian-tube-l",
+        "VH_F_ampulla_of_uterine_tube_L": "za:vh-f-ampulla-of-uterine-tube-l"
+      },
+      "license": "CC-BY-4.0",
+      "attribution": "Human Reference Atlas 3D Reference Object Library (CC BY 4.0), humanatlas.io",
+      "sourceUrl": "https://cdn.humanatlas.io/digital-objects/ref-organ/fallopian-tube-female-left/v1.2/assets/3d-vh-f-fallopian-tube-l.glb",
+      "sourceVersion": "assets",
+      "transform": null,
+      "rmsError": null
+    },
+    {
+      "file": "models/hra/fallopian-tube-left-female.lod1.glb",
+      "system": "reprodutor",
+      "lod": "lod1",
+      "sex": "F",
+      "bytes": 28612,
+      "triangles": 4569,
+      "bbox": {
+        "min": [
+          0.012065276503562927,
+          0.04088765904829773,
+          -0.05201873555779457
+        ],
+        "max": [
+          0.050687219249290656,
+          0.08535903692245483,
+          -0.03348596053843798
+        ]
+      },
+      "nodeToSid": {
+        "VH_F_uterine_tube_infundibulum_L": "za:vh-f-uterine-tube-infundibulum-l",
+        "VH_F_fibria_of_uterine_tube_L": "za:vh-f-fibria-of-uterine-tube-l",
+        "VH_F_isthmus_of_fallopian_tube_L": "za:vh-f-isthmus-of-fallopian-tube-l",
+        "VH_F_ampulla_of_uterine_tube_L": "za:vh-f-ampulla-of-uterine-tube-l"
+      },
+      "license": "CC-BY-4.0",
+      "attribution": "Human Reference Atlas 3D Reference Object Library (CC BY 4.0), humanatlas.io",
+      "sourceUrl": "https://cdn.humanatlas.io/digital-objects/ref-organ/fallopian-tube-female-left/v1.2/assets/3d-vh-f-fallopian-tube-l.glb",
+      "sourceVersion": "assets",
+      "transform": null,
+      "rmsError": null
+    },
+    {
+      "file": "models/hra/fallopian-tube-right-female.glb",
+      "system": "reprodutor",
+      "lod": "lod0",
+      "sex": "F",
+      "bytes": 85284,
+      "triangles": 17770,
+      "bbox": {
+        "min": [
+          -0.07373371930641094,
+          0.03989290163084893,
+          -0.05797995926176364
+        ],
+        "max": [
+          -0.03932168707251549,
+          0.08449626713991165,
+          -0.037108051641924225
+        ]
+      },
+      "nodeToSid": {
+        "VH_F_ampulla_of_uterine_tube_R": "za:vh-f-ampulla-of-uterine-tube-r",
+        "VH_F_isthmus_of_fallopian_tube_R": "za:vh-f-isthmus-of-fallopian-tube-r",
+        "VH_F_fibria_of_uterine_tube_R": "za:vh-f-fibria-of-uterine-tube-r",
+        "VH_F_uterine_tube_infundibulum_R": "za:vh-f-uterine-tube-infundibulum-r"
+      },
+      "license": "CC-BY-4.0",
+      "attribution": "Human Reference Atlas 3D Reference Object Library (CC BY 4.0), humanatlas.io",
+      "sourceUrl": "https://cdn.humanatlas.io/digital-objects/ref-organ/fallopian-tube-female-right/v1.2/assets/3d-vh-f-fallopian-tube-r.glb",
+      "sourceVersion": "assets",
+      "transform": null,
+      "rmsError": null
+    },
+    {
+      "file": "models/hra/fallopian-tube-right-female.lod1.glb",
+      "system": "reprodutor",
+      "lod": "lod1",
+      "sex": "F",
+      "bytes": 28272,
+      "triangles": 4442,
+      "bbox": {
+        "min": [
+          -0.07373371930641094,
+          0.03989290163084893,
+          -0.05797995926176364
+        ],
+        "max": [
+          -0.03932168707251549,
+          0.08449626713991165,
+          -0.037109435587270104
+        ]
+      },
+      "nodeToSid": {
+        "VH_F_ampulla_of_uterine_tube_R": "za:vh-f-ampulla-of-uterine-tube-r",
+        "VH_F_isthmus_of_fallopian_tube_R": "za:vh-f-isthmus-of-fallopian-tube-r",
+        "VH_F_fibria_of_uterine_tube_R": "za:vh-f-fibria-of-uterine-tube-r",
+        "VH_F_uterine_tube_infundibulum_R": "za:vh-f-uterine-tube-infundibulum-r"
+      },
+      "license": "CC-BY-4.0",
+      "attribution": "Human Reference Atlas 3D Reference Object Library (CC BY 4.0), humanatlas.io",
+      "sourceUrl": "https://cdn.humanatlas.io/digital-objects/ref-organ/fallopian-tube-female-right/v1.2/assets/3d-vh-f-fallopian-tube-r.glb",
+      "sourceVersion": "assets",
+      "transform": null,
+      "rmsError": null
+    },
+    {
+      "file": "models/hra/placenta-female.glb",
+      "system": "reprodutor",
+      "lod": "lod0",
+      "sex": "F",
+      "bytes": 787212,
+      "triangles": 188365,
+      "bbox": {
+        "min": [
+          -0.13838191330432892,
+          0.07962245696348223,
+          0.0988801830520773
+        ],
+        "max": [
+          0.11251536011695862,
+          0.3101520816131207,
+          0.23266540467739105
+        ]
+      },
+      "nodeToSid": {
+        "VH_F_basal_plate": "za:vh-f-basal-plate",
+        "VH_F_chorionic_plate": "za:vh-f-chorionic-plate",
+        "VH_F_placenta_vessels": "za:vh-f-placenta-vessels",
+        "VH_F_amnion": "za:vh-f-amnion",
+        "VH_F_umbilical_cord": "za:vh-f-umbilical-cord",
+        "VH_F_umbilical_artery_1": "za:vh-f-umbilical-artery-1",
+        "VH_F_umbilical_artery_2": "za:vh-f-umbilical-artery-2",
+        "VH_F_umbilical_vein": "za:vh-f-umbilical-vein"
+      },
+      "license": "CC-BY-4.0",
+      "attribution": "Human Reference Atlas 3D Reference Object Library (CC BY 4.0), humanatlas.io",
+      "sourceUrl": "https://cdn.humanatlas.io/digital-objects/ref-organ/placenta-full-term-female/v1.1/assets/3d-vh-f-placenta-full-term.glb",
+      "sourceVersion": "assets",
+      "transform": null,
+      "rmsError": null
+    },
+    {
+      "file": "models/hra/placenta-female.lod1.glb",
+      "system": "reprodutor",
+      "lod": "lod1",
+      "sex": "F",
+      "bytes": 223776,
+      "triangles": 47084,
+      "bbox": {
+        "min": [
+          -0.13836707174777985,
+          0.07961396221290336,
+          0.09888450066160048
+        ],
+        "max": [
+          0.11251536011695862,
+          0.3101605763636996,
+          0.23266540467739105
+        ]
+      },
+      "nodeToSid": {
+        "VH_F_basal_plate": "za:vh-f-basal-plate",
+        "VH_F_chorionic_plate": "za:vh-f-chorionic-plate",
+        "VH_F_placenta_vessels": "za:vh-f-placenta-vessels",
+        "VH_F_amnion": "za:vh-f-amnion",
+        "VH_F_umbilical_cord": "za:vh-f-umbilical-cord",
+        "VH_F_umbilical_artery_1": "za:vh-f-umbilical-artery-1",
+        "VH_F_umbilical_artery_2": "za:vh-f-umbilical-artery-2",
+        "VH_F_umbilical_vein": "za:vh-f-umbilical-vein"
+      },
+      "license": "CC-BY-4.0",
+      "attribution": "Human Reference Atlas 3D Reference Object Library (CC BY 4.0), humanatlas.io",
+      "sourceUrl": "https://cdn.humanatlas.io/digital-objects/ref-organ/placenta-full-term-female/v1.1/assets/3d-vh-f-placenta-full-term.glb",
+      "sourceVersion": "assets",
+      "transform": null,
+      "rmsError": null
+    },
+    {
+      "file": "models/hra/mammary-gland-left-female.glb",
+      "system": "reprodutor",
+      "lod": "lod0",
+      "sex": "F",
+      "bytes": 1148472,
+      "triangles": 270799,
+      "bbox": {
+        "min": [
+          0.010586094042606256,
+          0.3459487557411194,
+          -0.022491673023410416
+        ],
+        "max": [
+          0.13874224487101328,
+          0.527815043926239,
+          0.08936393789388358
+        ]
+      },
+      "nodeToSid": {
+        "VH_F_fat_L": "za:vh-f-fat-l",
+        "VH_F_areolar_tubercles_L": "za:vh-f-areolar-tubercles-l",
+        "VH_F_nipple_L": "za:vh-f-nipple-l",
+        "VH_F_areola_L": "za:vh-f-areola-l",
+        "VH_F_mammary_lobes_L": "za:vh-f-mammary-lobes-l",
+        "VH_F_main_lactiferous_ducts_L": "za:vh-f-main-lactiferous-ducts-l",
+        "VH_F_main_lactiferous_sinuses_L": "za:vh-f-main-lactiferous-sinuses-l",
+        "VH_F_suspensory_ligaments_L": "za:vh-f-suspensory-ligaments-l"
+      },
+      "license": "CC-BY-4.0",
+      "attribution": "Human Reference Atlas 3D Reference Object Library (CC BY 4.0), humanatlas.io",
+      "sourceUrl": "https://cdn.humanatlas.io/digital-objects/ref-organ/mammary-gland-female-left/v1.1/assets/3d-vh-f-mammary-gland-l.glb",
+      "sourceVersion": "assets",
+      "transform": null,
+      "rmsError": null
+    },
+    {
+      "file": "models/hra/mammary-gland-left-female.lod1.glb",
+      "system": "reprodutor",
+      "lod": "lod1",
+      "sex": "F",
+      "bytes": 323076,
+      "triangles": 67633,
+      "bbox": {
+        "min": [
+          0.010609083416215373,
+          0.3459487557411194,
+          -0.02245676407840798
+        ],
+        "max": [
+          0.13865010200227124,
+          0.5277461409568787,
+          0.08936356212104189
+        ]
+      },
+      "nodeToSid": {
+        "VH_F_fat_L": "za:vh-f-fat-l",
+        "VH_F_areolar_tubercles_L": "za:vh-f-areolar-tubercles-l",
+        "VH_F_nipple_L": "za:vh-f-nipple-l",
+        "VH_F_areola_L": "za:vh-f-areola-l",
+        "VH_F_mammary_lobes_L": "za:vh-f-mammary-lobes-l",
+        "VH_F_main_lactiferous_ducts_L": "za:vh-f-main-lactiferous-ducts-l",
+        "VH_F_main_lactiferous_sinuses_L": "za:vh-f-main-lactiferous-sinuses-l",
+        "VH_F_suspensory_ligaments_L": "za:vh-f-suspensory-ligaments-l"
+      },
+      "license": "CC-BY-4.0",
+      "attribution": "Human Reference Atlas 3D Reference Object Library (CC BY 4.0), humanatlas.io",
+      "sourceUrl": "https://cdn.humanatlas.io/digital-objects/ref-organ/mammary-gland-female-left/v1.1/assets/3d-vh-f-mammary-gland-l.glb",
+      "sourceVersion": "assets",
+      "transform": null,
+      "rmsError": null
+    },
+    {
+      "file": "models/hra/mammary-gland-right-female.glb",
+      "system": "reprodutor",
+      "lod": "lod0",
+      "sex": "F",
+      "bytes": 1410376,
+      "triangles": 332913,
+      "bbox": {
+        "min": [
+          -0.15016111991575917,
+          0.348506361246109,
+          -0.024120284356317835
+        ],
+        "max": [
+          -0.02186723352202216,
+          0.5285100340843201,
+          0.0890713961481244
+        ]
+      },
+      "nodeToSid": {
+        "VH_F_fat_R": "za:vh-f-fat-r",
+        "VH_F_areolar_tubercles_R": "za:vh-f-areolar-tubercles-r",
+        "VH_F_nipple_R": "za:vh-f-nipple-r",
+        "VH_F_areola_R": "za:vh-f-areola-r",
+        "VH_F_main_lactiferous_sinuses_R": "za:vh-f-main-lactiferous-sinuses-r",
+        "VH_F_main_lactiferous_ducts_R": "za:vh-f-main-lactiferous-ducts-r",
+        "VH_F_mammary_lobes_R": "za:vh-f-mammary-lobes-r",
+        "VH_F_suspensory_ligaments_R": "za:vh-f-suspensory-ligaments-r"
+      },
+      "license": "CC-BY-4.0",
+      "attribution": "Human Reference Atlas 3D Reference Object Library (CC BY 4.0), humanatlas.io",
+      "sourceUrl": "https://cdn.humanatlas.io/digital-objects/ref-organ/mammary-gland-female-right/v1.1/assets/3d-vh-f-mammary-gland-r.glb",
+      "sourceVersion": "assets",
+      "transform": null,
+      "rmsError": null
+    },
+    {
+      "file": "models/hra/mammary-gland-right-female.lod1.glb",
+      "system": "reprodutor",
+      "lod": "lod1",
+      "sex": "F",
+      "bytes": 649652,
+      "triangles": 146282,
+      "bbox": {
+        "min": [
+          -0.1501576572999237,
+          0.34852156043052673,
+          -0.02410252144489787
+        ],
+        "max": [
+          -0.021896575729561038,
+          0.5285100340843201,
+          0.0890713961481244
+        ]
+      },
+      "nodeToSid": {
+        "VH_F_fat_R": "za:vh-f-fat-r",
+        "VH_F_areolar_tubercles_R": "za:vh-f-areolar-tubercles-r",
+        "VH_F_nipple_R": "za:vh-f-nipple-r",
+        "VH_F_areola_R": "za:vh-f-areola-r",
+        "VH_F_main_lactiferous_sinuses_R": "za:vh-f-main-lactiferous-sinuses-r",
+        "VH_F_main_lactiferous_ducts_R": "za:vh-f-main-lactiferous-ducts-r",
+        "VH_F_mammary_lobes_R": "za:vh-f-mammary-lobes-r",
+        "VH_F_suspensory_ligaments_R": "za:vh-f-suspensory-ligaments-r"
+      },
+      "license": "CC-BY-4.0",
+      "attribution": "Human Reference Atlas 3D Reference Object Library (CC BY 4.0), humanatlas.io",
+      "sourceUrl": "https://cdn.humanatlas.io/digital-objects/ref-organ/mammary-gland-female-right/v1.1/assets/3d-vh-f-mammary-gland-r.glb",
+      "sourceVersion": "assets",
+      "transform": null,
+      "rmsError": null
+    },
+    {
+      "file": "models/hra/prostate-male.glb",
+      "system": "reprodutor",
+      "lod": "lod0",
+      "sex": "M",
+      "bytes": 929236,
+      "triangles": 224676,
+      "bbox": {
+        "min": [
+          -0.037444964791557844,
+          -0.008280419744551182,
+          -0.042603847709299925
+        ],
+        "max": [
+          0.04552729369606823,
+          0.062326246444324614,
+          0.00024456199291619535
+        ]
+      },
+      "nodeToSid": {
+        "VH_M_vas_deferens_L": "za:vh-m-vas-deferens-l",
+        "VH_M_vas_deferens_R": "za:vh-m-vas-deferens-r",
+        "VH_M_seminal_vesicle": "za:vh-m-seminal-vesicle",
+        "VH_M_ejaculatory_duct": "za:vh-m-ejaculatory-duct",
+        "VH_M_prostatic_utricle": "za:vh-m-prostatic-utricle",
+        "VH_M_seminal_colliculus": "za:vh-m-seminal-colliculus",
+        "VH_M_prostate_duct_R": "za:vh-m-prostate-duct-r",
+        "VH_M_prostate_duct_L": "za:vh-m-prostate-duct-l",
+        "VH_M_apex_of_prostate": "za:vh-m-apex-of-prostate",
+        "VH_M_base_of_prostate": "za:vh-m-base-of-prostate",
+        "VH_M_peripheral_zone_of_prostate_R": "za:vh-m-peripheral-zone-of-prostate-r",
+        "VH_M_peripheral_zone_of_prostate_L": "za:vh-m-peripheral-zone-of-prostate-l",
+        "VH_M_transition_zone__of_prostate_L": "za:vh-m-transition-zone-of-prostate-l",
+        "VH_M_transition_zone_of_prostate_R": "za:vh-m-transition-zone-of-prostate-r",
+        "VH_M_central_zone_of_prostate_R": "za:vh-m-central-zone-of-prostate-r",
+        "VH_M_central_zone_of_prostate_L": "za:vh-m-central-zone-of-prostate-l",
+        "VH_M_anterior_fibromuscular_stroma_L": "za:vh-m-anterior-fibromuscular-stroma-l",
+        "VH_M_anterior_fibromuscular_stroma_R": "za:vh-m-anterior-fibromuscular-stroma-r"
+      },
+      "license": "CC-BY-4.0",
+      "attribution": "Human Reference Atlas 3D Reference Object Library (CC BY 4.0), humanatlas.io",
+      "sourceUrl": "https://cdn.humanatlas.io/digital-objects/ref-organ/prostate-male/v1.2/assets/3d-vh-m-prostate.glb",
+      "sourceVersion": "assets",
+      "transform": null,
+      "rmsError": null
+    },
+    {
+      "file": "models/hra/prostate-male.lod1.glb",
+      "system": "reprodutor",
+      "lod": "lod1",
+      "sex": "M",
+      "bytes": 275636,
+      "triangles": 56442,
+      "bbox": {
+        "min": [
+          -0.03744300330710312,
+          -0.008280419744551182,
+          -0.042603847709305545
+        ],
+        "max": [
+          0.04552729369606823,
+          0.06232492449777571,
+          0.0002441438440731027
+        ]
+      },
+      "nodeToSid": {
+        "VH_M_vas_deferens_L": "za:vh-m-vas-deferens-l",
+        "VH_M_vas_deferens_R": "za:vh-m-vas-deferens-r",
+        "VH_M_seminal_vesicle": "za:vh-m-seminal-vesicle",
+        "VH_M_ejaculatory_duct": "za:vh-m-ejaculatory-duct",
+        "VH_M_prostatic_utricle": "za:vh-m-prostatic-utricle",
+        "VH_M_seminal_colliculus": "za:vh-m-seminal-colliculus",
+        "VH_M_prostate_duct_R": "za:vh-m-prostate-duct-r",
+        "VH_M_prostate_duct_L": "za:vh-m-prostate-duct-l",
+        "VH_M_apex_of_prostate": "za:vh-m-apex-of-prostate",
+        "VH_M_base_of_prostate": "za:vh-m-base-of-prostate",
+        "VH_M_peripheral_zone_of_prostate_R": "za:vh-m-peripheral-zone-of-prostate-r",
+        "VH_M_peripheral_zone_of_prostate_L": "za:vh-m-peripheral-zone-of-prostate-l",
+        "VH_M_transition_zone__of_prostate_L": "za:vh-m-transition-zone-of-prostate-l",
+        "VH_M_transition_zone_of_prostate_R": "za:vh-m-transition-zone-of-prostate-r",
+        "VH_M_central_zone_of_prostate_R": "za:vh-m-central-zone-of-prostate-r",
+        "VH_M_central_zone_of_prostate_L": "za:vh-m-central-zone-of-prostate-l",
+        "VH_M_anterior_fibromuscular_stroma_L": "za:vh-m-anterior-fibromuscular-stroma-l",
+        "VH_M_anterior_fibromuscular_stroma_R": "za:vh-m-anterior-fibromuscular-stroma-r"
+      },
+      "license": "CC-BY-4.0",
+      "attribution": "Human Reference Atlas 3D Reference Object Library (CC BY 4.0), humanatlas.io",
+      "sourceUrl": "https://cdn.humanatlas.io/digital-objects/ref-organ/prostate-male/v1.2/assets/3d-vh-m-prostate.glb",
+      "sourceVersion": "assets",
+      "transform": null,
+      "rmsError": null
+    },
+    {
+      "file": "models/hra/kidney-right-female.glb",
+      "system": "urinario",
+      "lod": "lod0",
+      "sex": "F",
+      "bytes": 370960,
+      "triangles": 75138,
+      "bbox": {
+        "min": [
+          -0.10871982376511012,
+          0.19859576225280762,
+          -0.1344383926758885
+        ],
+        "max": [
+          -0.035332528991151704,
+          0.2964504659175873,
+          -0.06489755495690111
+        ]
+      },
+      "nodeToSid": {
+        "VH_F_kidney_capsule_R": "za:vh-f-kidney-capsule-r",
+        "VH_F_hilum_of_kidney_R": "za:vh-f-hilum-of-kidney-r",
+        "VH_F_outer_cortex_of_kidney_R": "za:vh-f-outer-cortex-of-kidney-r",
+        "VH_F_renal_column_R": "za:vh-f-renal-column-r",
+        "VH_F_renal_papilla_R_a": "za:vh-f-renal-papilla-r-a",
+        "VH_F_renal_papilla_R_b": "za:vh-f-renal-papilla-r-b",
+        "VH_F_renal_papilla_R_c": "za:vh-f-renal-papilla-r-c",
+        "VH_F_renal_papilla_R_d": "za:vh-f-renal-papilla-r-d",
+        "VH_F_renal_papilla_R_e": "za:vh-f-renal-papilla-r-e",
+        "VH_F_renal_papilla_R_f": "za:vh-f-renal-papilla-r-f",
+        "VH_F_renal_papilla_R_g": "za:vh-f-renal-papilla-r-g",
+        "VH_F_renal_papilla_R_h": "za:vh-f-renal-papilla-r-h",
+        "VH_F_renal_papilla_R_i": "za:vh-f-renal-papilla-r-i",
+        "VH_F_renal_papilla_R_j": "za:vh-f-renal-papilla-r-j",
+        "VH_F_renal_pyramid_R_a": "za:vh-f-renal-pyramid-r-a",
+        "VH_F_renal_pyramid_R_b": "za:vh-f-renal-pyramid-r-b",
+        "VH_F_renal_pyramid_R_c": "za:vh-f-renal-pyramid-r-c",
+        "VH_F_renal_pyramid_R_d": "za:vh-f-renal-pyramid-r-d",
+        "VH_F_renal_pyramid_R_e": "za:vh-f-renal-pyramid-r-e",
+        "VH_F_renal_pyramid_R_f": "za:vh-f-renal-pyramid-r-f",
+        "VH_F_renal_pyramid_R_g": "za:vh-f-renal-pyramid-r-g",
+        "VH_F_renal_pyramid_R_h": "za:vh-f-renal-pyramid-r-h",
+        "VH_F_renal_pyramid_R_i": "za:vh-f-renal-pyramid-r-i",
+        "VH_F_renal_pyramid_R_j": "za:vh-f-renal-pyramid-r-j"
+      },
+      "license": "CC-BY-4.0",
+      "attribution": "Human Reference Atlas 3D Reference Object Library (CC BY 4.0), humanatlas.io",
+      "sourceUrl": "https://cdn.humanatlas.io/digital-objects/ref-organ/kidney-female-right/v1.3/assets/3d-vh-f-kidney-r.glb",
+      "sourceVersion": "assets",
+      "transform": null,
+      "rmsError": null
+    },
+    {
+      "file": "models/hra/kidney-right-female.lod1.glb",
+      "system": "urinario",
+      "lod": "lod1",
+      "sex": "F",
+      "bytes": 129288,
+      "triangles": 19266,
+      "bbox": {
+        "min": [
+          -0.10872453695573724,
+          0.1986190229654312,
+          -0.13443609885615607
+        ],
+        "max": [
+          -0.03532781580052459,
+          0.2964504659175873,
+          -0.06489984877663355
+        ]
+      },
+      "nodeToSid": {
+        "VH_F_kidney_capsule_R": "za:vh-f-kidney-capsule-r",
+        "VH_F_hilum_of_kidney_R": "za:vh-f-hilum-of-kidney-r",
+        "VH_F_outer_cortex_of_kidney_R": "za:vh-f-outer-cortex-of-kidney-r",
+        "VH_F_renal_column_R": "za:vh-f-renal-column-r",
+        "VH_F_renal_papilla_R_a": "za:vh-f-renal-papilla-r-a",
+        "VH_F_renal_papilla_R_b": "za:vh-f-renal-papilla-r-b",
+        "VH_F_renal_papilla_R_c": "za:vh-f-renal-papilla-r-c",
+        "VH_F_renal_papilla_R_d": "za:vh-f-renal-papilla-r-d",
+        "VH_F_renal_papilla_R_e": "za:vh-f-renal-papilla-r-e",
+        "VH_F_renal_papilla_R_f": "za:vh-f-renal-papilla-r-f",
+        "VH_F_renal_papilla_R_g": "za:vh-f-renal-papilla-r-g",
+        "VH_F_renal_papilla_R_h": "za:vh-f-renal-papilla-r-h",
+        "VH_F_renal_papilla_R_i": "za:vh-f-renal-papilla-r-i",
+        "VH_F_renal_papilla_R_j": "za:vh-f-renal-papilla-r-j",
+        "VH_F_renal_pyramid_R_a": "za:vh-f-renal-pyramid-r-a",
+        "VH_F_renal_pyramid_R_b": "za:vh-f-renal-pyramid-r-b",
+        "VH_F_renal_pyramid_R_c": "za:vh-f-renal-pyramid-r-c",
+        "VH_F_renal_pyramid_R_d": "za:vh-f-renal-pyramid-r-d",
+        "VH_F_renal_pyramid_R_e": "za:vh-f-renal-pyramid-r-e",
+        "VH_F_renal_pyramid_R_f": "za:vh-f-renal-pyramid-r-f",
+        "VH_F_renal_pyramid_R_g": "za:vh-f-renal-pyramid-r-g",
+        "VH_F_renal_pyramid_R_h": "za:vh-f-renal-pyramid-r-h",
+        "VH_F_renal_pyramid_R_i": "za:vh-f-renal-pyramid-r-i",
+        "VH_F_renal_pyramid_R_j": "za:vh-f-renal-pyramid-r-j"
+      },
+      "license": "CC-BY-4.0",
+      "attribution": "Human Reference Atlas 3D Reference Object Library (CC BY 4.0), humanatlas.io",
+      "sourceUrl": "https://cdn.humanatlas.io/digital-objects/ref-organ/kidney-female-right/v1.3/assets/3d-vh-f-kidney-r.glb",
+      "sourceVersion": "assets",
+      "transform": null,
+      "rmsError": null
+    },
+    {
+      "file": "models/hra/renal-pelvis-left-female.glb",
+      "system": "urinario",
+      "lod": "lod0",
+      "sex": "F",
+      "bytes": 17252,
+      "triangles": 3206,
+      "bbox": {
+        "min": [
+          0.059571999179725554,
+          0.22290213406085968,
+          -0.09872163200217342
+        ],
+        "max": [
+          0.07210971875249872,
+          0.2471681386232376,
+          -0.08268253392142201
+        ]
+      },
+      "nodeToSid": {
+        "VH_F_renal_pelvis_L": "za:vh-f-renal-pelvis-l"
+      },
+      "license": "CC-BY-4.0",
+      "attribution": "Human Reference Atlas 3D Reference Object Library (CC BY 4.0), humanatlas.io",
+      "sourceUrl": "https://cdn.humanatlas.io/digital-objects/ref-organ/renal-pelvis-female-left/v1.0/assets/3d-vh-f-renal-pelvis-l.glb",
+      "sourceVersion": "assets",
+      "transform": null,
+      "rmsError": null
+    },
+    {
+      "file": "models/hra/renal-pelvis-left-female.lod1.glb",
+      "system": "urinario",
+      "lod": "lod1",
+      "sex": "F",
+      "bytes": 6556,
+      "triangles": 801,
+      "bbox": {
+        "min": [
+          0.059571999179725554,
+          0.22290213406085968,
+          -0.09872163200217342
+        ],
+        "max": [
+          0.07210971875249872,
+          0.2471681386232376,
+          -0.08268253392142201
+        ]
+      },
+      "nodeToSid": {
+        "VH_F_renal_pelvis_L": "za:vh-f-renal-pelvis-l"
+      },
+      "license": "CC-BY-4.0",
+      "attribution": "Human Reference Atlas 3D Reference Object Library (CC BY 4.0), humanatlas.io",
+      "sourceUrl": "https://cdn.humanatlas.io/digital-objects/ref-organ/renal-pelvis-female-left/v1.0/assets/3d-vh-f-renal-pelvis-l.glb",
+      "sourceVersion": "assets",
+      "transform": null,
+      "rmsError": null
+    },
+    {
+      "file": "models/hra/renal-pelvis-right-female.glb",
+      "system": "urinario",
+      "lod": "lod0",
+      "sex": "F",
+      "bytes": 16784,
+      "triangles": 3012,
+      "bbox": {
+        "min": [
+          -0.07289542525895965,
+          0.23263245820999146,
+          -0.09892189378304761
+        ],
+        "max": [
+          -0.05439072206727136,
+          0.252375990152359,
+          -0.08536105727390964
+        ]
+      },
+      "nodeToSid": {
+        "VH_F_renal_pelvis_R": "za:vh-f-renal-pelvis-r"
+      },
+      "license": "CC-BY-4.0",
+      "attribution": "Human Reference Atlas 3D Reference Object Library (CC BY 4.0), humanatlas.io",
+      "sourceUrl": "https://cdn.humanatlas.io/digital-objects/ref-organ/renal-pelvis-female-right/v1.0/assets/3d-vh-f-renal-pelvis-r.glb",
+      "sourceVersion": "assets",
+      "transform": null,
+      "rmsError": null
+    },
+    {
+      "file": "models/hra/renal-pelvis-right-female.lod1.glb",
+      "system": "urinario",
+      "lod": "lod1",
+      "sex": "F",
+      "bytes": 6352,
+      "triangles": 752,
+      "bbox": {
+        "min": [
+          -0.07287599447571536,
+          0.23263245820999146,
+          -0.09892162048428224
+        ],
+        "max": [
+          -0.0543904311636756,
+          0.252340167760849,
+          -0.085361330572675
+        ]
+      },
+      "nodeToSid": {
+        "VH_F_renal_pelvis_R": "za:vh-f-renal-pelvis-r"
+      },
+      "license": "CC-BY-4.0",
+      "attribution": "Human Reference Atlas 3D Reference Object Library (CC BY 4.0), humanatlas.io",
+      "sourceUrl": "https://cdn.humanatlas.io/digital-objects/ref-organ/renal-pelvis-female-right/v1.0/assets/3d-vh-f-renal-pelvis-r.glb",
+      "sourceVersion": "assets",
+      "transform": null,
+      "rmsError": null
+    },
+    {
+      "file": "models/hra/ureter-left-female.glb",
+      "system": "urinario",
+      "lod": "lod0",
+      "sex": "F",
+      "bytes": 188536,
+      "triangles": 36226,
+      "bbox": {
+        "min": [
+          0.009633667529690942,
+          0.009128126315772533,
+          -0.11684569433182783
+        ],
+        "max": [
+          0.0921245813369751,
+          0.2751232744820006,
+          -0.05118704108766857
+        ]
+      },
+      "nodeToSid": {
+        "VH_F_minor_calyx_L_a": "za:vh-f-minor-calyx-l-a",
+        "VH_F_minor_calyx_L_b": "za:vh-f-minor-calyx-l-b",
+        "VH_F_minor_calyx_L_c": "za:vh-f-minor-calyx-l-c",
+        "VH_F_minor_calyx_L_d": "za:vh-f-minor-calyx-l-d",
+        "VH_F_minor_calyx_L_e": "za:vh-f-minor-calyx-l-e",
+        "VH_F_minor_calyx_L_f": "za:vh-f-minor-calyx-l-f",
+        "VH_F_minor_calyx_L_g": "za:vh-f-minor-calyx-l-g",
+        "VH_F_minor_calyx_L_h": "za:vh-f-minor-calyx-l-h",
+        "VH_F_minor_calyx_L_i": "za:vh-f-minor-calyx-l-i",
+        "VH_F_minor_calyx_L_j": "za:vh-f-minor-calyx-l-j",
+        "VH_F_major_calyx_L_a": "za:vh-f-major-calyx-l-a",
+        "VH_F_major_calyx_L_b": "za:vh-f-major-calyx-l-b",
+        "VH_F_major_calyx_L_c": "za:vh-f-major-calyx-l-c",
+        "VH_F_major_calyx_L_d": "za:vh-f-major-calyx-l-d",
+        "VH_F_renal_pelvis_L": "za:vh-f-renal-pelvis-l",
+        "VH_F_left_ureter": "za:vh-f-left-ureter"
+      },
+      "license": "CC-BY-4.0",
+      "attribution": "Human Reference Atlas 3D Reference Object Library (CC BY 4.0), humanatlas.io",
+      "sourceUrl": "https://cdn.humanatlas.io/digital-objects/ref-organ/ureter-female-left/v1.2/assets/3d-vh-f-ureter-l.glb",
+      "sourceVersion": "assets",
+      "transform": null,
+      "rmsError": null
+    },
+    {
+      "file": "models/hra/ureter-left-female.lod1.glb",
+      "system": "urinario",
+      "lod": "lod1",
+      "sex": "F",
+      "bytes": 69456,
+      "triangles": 9334,
+      "bbox": {
+        "min": [
+          0.009633667529690942,
+          0.009128126315772533,
+          -0.11683744642143756
+        ],
+        "max": [
+          0.09208451211452484,
+          0.275122610327271,
+          -0.05118498845271412
+        ]
+      },
+      "nodeToSid": {
+        "VH_F_minor_calyx_L_a": "za:vh-f-minor-calyx-l-a",
+        "VH_F_minor_calyx_L_b": "za:vh-f-minor-calyx-l-b",
+        "VH_F_minor_calyx_L_c": "za:vh-f-minor-calyx-l-c",
+        "VH_F_minor_calyx_L_d": "za:vh-f-minor-calyx-l-d",
+        "VH_F_minor_calyx_L_e": "za:vh-f-minor-calyx-l-e",
+        "VH_F_minor_calyx_L_f": "za:vh-f-minor-calyx-l-f",
+        "VH_F_minor_calyx_L_g": "za:vh-f-minor-calyx-l-g",
+        "VH_F_minor_calyx_L_h": "za:vh-f-minor-calyx-l-h",
+        "VH_F_minor_calyx_L_i": "za:vh-f-minor-calyx-l-i",
+        "VH_F_minor_calyx_L_j": "za:vh-f-minor-calyx-l-j",
+        "VH_F_major_calyx_L_a": "za:vh-f-major-calyx-l-a",
+        "VH_F_major_calyx_L_b": "za:vh-f-major-calyx-l-b",
+        "VH_F_major_calyx_L_c": "za:vh-f-major-calyx-l-c",
+        "VH_F_major_calyx_L_d": "za:vh-f-major-calyx-l-d",
+        "VH_F_renal_pelvis_L": "za:vh-f-renal-pelvis-l",
+        "VH_F_left_ureter": "za:vh-f-left-ureter"
+      },
+      "license": "CC-BY-4.0",
+      "attribution": "Human Reference Atlas 3D Reference Object Library (CC BY 4.0), humanatlas.io",
+      "sourceUrl": "https://cdn.humanatlas.io/digital-objects/ref-organ/ureter-female-left/v1.2/assets/3d-vh-f-ureter-l.glb",
+      "sourceVersion": "assets",
+      "transform": null,
+      "rmsError": null
+    },
+    {
+      "file": "models/hra/ureter-right-female.glb",
+      "system": "urinario",
+      "lod": "lod0",
+      "sex": "F",
+      "bytes": 171992,
+      "triangles": 32316,
+      "bbox": {
+        "min": [
+          -0.08623227506439876,
+          0.011176318861544132,
+          -0.11676541695862241
+        ],
+        "max": [
+          -0.03444045905369318,
+          0.27385130524635315,
+          -0.05355331178340849
+        ]
+      },
+      "nodeToSid": {
+        "VH_F_minor_calyx_R_a": "za:vh-f-minor-calyx-r-a",
+        "VH_F_minor_calyx_R_b": "za:vh-f-minor-calyx-r-b",
+        "VH_F_minor_calyx_R_c": "za:vh-f-minor-calyx-r-c",
+        "VH_F_minor_calyx_R_d": "za:vh-f-minor-calyx-r-d",
+        "VH_F_minor_calyx_R_e": "za:vh-f-minor-calyx-r-e",
+        "VH_F_minor_calyx_R_f": "za:vh-f-minor-calyx-r-f",
+        "VH_F_minor_calyx_R_g": "za:vh-f-minor-calyx-r-g",
+        "VH_F_minor_calyx_R_h": "za:vh-f-minor-calyx-r-h",
+        "VH_F_minor_calyx_R_i": "za:vh-f-minor-calyx-r-i",
+        "VH_F_minor_calyx_R_j": "za:vh-f-minor-calyx-r-j",
+        "VH_F_major_calyx_R_a": "za:vh-f-major-calyx-r-a",
+        "VH_F_major_calyx_R_b": "za:vh-f-major-calyx-r-b",
+        "VH_F_major_calyx_R_c": "za:vh-f-major-calyx-r-c",
+        "VH_F_renal_pelvis_R": "za:vh-f-renal-pelvis-r",
+        "VH_F_right_ureter": "za:vh-f-right-ureter"
+      },
+      "license": "CC-BY-4.0",
+      "attribution": "Human Reference Atlas 3D Reference Object Library (CC BY 4.0), humanatlas.io",
+      "sourceUrl": "https://cdn.humanatlas.io/digital-objects/ref-organ/ureter-female-right/v1.2/assets/3d-vh-f-ureter-r.glb",
+      "sourceVersion": "assets",
+      "transform": null,
+      "rmsError": null
+    },
+    {
+      "file": "models/hra/ureter-right-female.lod1.glb",
+      "system": "urinario",
+      "lod": "lod1",
+      "sex": "F",
+      "bytes": 65252,
+      "triangles": 8704,
+      "bbox": {
+        "min": [
+          -0.08620697314303766,
+          0.011176318861544132,
+          -0.11674358672404848
+        ],
+        "max": [
+          -0.03444045905369318,
+          0.27385130524635315,
+          -0.05355089034471449
+        ]
+      },
+      "nodeToSid": {
+        "VH_F_minor_calyx_R_a": "za:vh-f-minor-calyx-r-a",
+        "VH_F_minor_calyx_R_b": "za:vh-f-minor-calyx-r-b",
+        "VH_F_minor_calyx_R_c": "za:vh-f-minor-calyx-r-c",
+        "VH_F_minor_calyx_R_d": "za:vh-f-minor-calyx-r-d",
+        "VH_F_minor_calyx_R_e": "za:vh-f-minor-calyx-r-e",
+        "VH_F_minor_calyx_R_f": "za:vh-f-minor-calyx-r-f",
+        "VH_F_minor_calyx_R_g": "za:vh-f-minor-calyx-r-g",
+        "VH_F_minor_calyx_R_h": "za:vh-f-minor-calyx-r-h",
+        "VH_F_minor_calyx_R_i": "za:vh-f-minor-calyx-r-i",
+        "VH_F_minor_calyx_R_j": "za:vh-f-minor-calyx-r-j",
+        "VH_F_major_calyx_R_a": "za:vh-f-major-calyx-r-a",
+        "VH_F_major_calyx_R_b": "za:vh-f-major-calyx-r-b",
+        "VH_F_major_calyx_R_c": "za:vh-f-major-calyx-r-c",
+        "VH_F_renal_pelvis_R": "za:vh-f-renal-pelvis-r",
+        "VH_F_right_ureter": "za:vh-f-right-ureter"
+      },
+      "license": "CC-BY-4.0",
+      "attribution": "Human Reference Atlas 3D Reference Object Library (CC BY 4.0), humanatlas.io",
+      "sourceUrl": "https://cdn.humanatlas.io/digital-objects/ref-organ/ureter-female-right/v1.2/assets/3d-vh-f-ureter-r.glb",
+      "sourceVersion": "assets",
+      "transform": null,
+      "rmsError": null
+    },
+    {
+      "file": "models/hra/lymph-node-female.glb",
+      "system": "linfatico",
+      "lod": "lod0",
+      "sex": "F",
+      "bytes": 1127252,
+      "triangles": 254663,
+      "bbox": {
+        "min": [
+          0.01007393840700388,
+          0.21688348538247312,
+          -0.0175880218848391
+        ],
+        "max": [
+          0.029705533757805824,
+          0.22821688774153334,
+          -0.00507492618582715
+        ]
+      },
+      "nodeToSid": {
+        "Yao_afferent_lymphatic_vessel": "za:yao-afferent-lymphatic-vessel",
+        "Yao_capsule_of_lymph_node": "za:yao-capsule-of-lymph-node",
+        "Yao_follicles": "za:yao-follicles",
+        "Yao_efferent_lymph_node": "za:yao-efferent-lymph-node",
+        "Yao_medulla_of_lymph_node": "za:yao-medulla-of-lymph-node",
+        "Yao_paracortex": "za:yao-paracortex",
+        "Yao_blood_vasculature": "za:yao-blood-vasculature"
+      },
+      "license": "CC-BY-4.0",
+      "attribution": "Human Reference Atlas 3D Reference Object Library (CC BY 4.0), humanatlas.io",
+      "sourceUrl": "https://cdn.humanatlas.io/digital-objects/ref-organ/lymph-node-female/v1.4/assets/3d-nih-f-lymph-node.glb",
+      "sourceVersion": "assets",
+      "transform": null,
+      "rmsError": null
+    },
+    {
+      "file": "models/hra/lymph-node-female.lod1.glb",
+      "system": "linfatico",
+      "lod": "lod1",
+      "sex": "F",
+      "bytes": 298536,
+      "triangles": 63331,
+      "bbox": {
+        "min": [
+          0.01007393840700388,
+          0.21688339136930052,
+          -0.0175880218848391
+        ],
+        "max": [
+          0.029705533757805824,
+          0.22821660976304753,
+          -0.005074804315928607
+        ]
+      },
+      "nodeToSid": {
+        "Yao_afferent_lymphatic_vessel": "za:yao-afferent-lymphatic-vessel",
+        "Yao_capsule_of_lymph_node": "za:yao-capsule-of-lymph-node",
+        "Yao_follicles": "za:yao-follicles",
+        "Yao_efferent_lymph_node": "za:yao-efferent-lymph-node",
+        "Yao_medulla_of_lymph_node": "za:yao-medulla-of-lymph-node",
+        "Yao_paracortex": "za:yao-paracortex",
+        "Yao_blood_vasculature": "za:yao-blood-vasculature"
+      },
+      "license": "CC-BY-4.0",
+      "attribution": "Human Reference Atlas 3D Reference Object Library (CC BY 4.0), humanatlas.io",
+      "sourceUrl": "https://cdn.humanatlas.io/digital-objects/ref-organ/lymph-node-female/v1.4/assets/3d-nih-f-lymph-node.glb",
       "sourceVersion": "assets",
       "transform": null,
       "rmsError": null
