@@ -222,5 +222,19 @@
     "sex": "male",
     "system": "tegumentar",
     "layer": "pele"
+  },
+  {
+    "key": "spinal-cord-male",
+    "labelMatch": "spinal cord",
+    "sex": "male",
+    "system": "nervoso",
+    "layer": "nervos"
+  },
+  {
+    "key": "spinal-cord-female",
+    "labelMatch": "spinal cord",
+    "sex": "female",
+    "system": "nervoso",
+    "layer": "nervos"
   }
 ]
