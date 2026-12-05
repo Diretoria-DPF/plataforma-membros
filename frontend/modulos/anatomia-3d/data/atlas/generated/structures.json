@@ -11114,6 +11114,230 @@
     "source": "zanatomy"
   },
   {
+    "sid": "za:superior-parathyroid-gland-l",
+    "englishName": "Superior parathyroid gland",
+    "latinName": null,
+    "system": "endocrino",
+    "layer": "visceras",
+    "parentCollection": "endocrino",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.012383924075556512,
+        1.4763375730253756,
+        -0.0037295558116382894
+      ],
+      "max": [
+        0.01738413774858642,
+        1.4823375730775297,
+        -0.0013298853906818693
+      ]
+    },
+    "source": "zanatomy",
+    "esquematico": true
+  },
+  {
+    "sid": "za:superior-parathyroid-gland-r",
+    "englishName": "Superior parathyroid gland",
+    "latinName": null,
+    "system": "endocrino",
+    "layer": "visceras",
+    "parentCollection": "endocrino",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.017384107014941457,
+        1.4763375730253756,
+        -0.0037295558116382894
+      ],
+      "max": [
+        -0.01238389334191155,
+        1.4823375730775297,
+        -0.0013298853906818693
+      ]
+    },
+    "source": "zanatomy",
+    "esquematico": true
+  },
+  {
+    "sid": "za:inferior-parathyroid-gland-l",
+    "englishName": "Inferior parathyroid gland",
+    "latinName": null,
+    "system": "endocrino",
+    "layer": "visceras",
+    "parentCollection": "endocrino",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.012383924075556512,
+        1.4594689817167819,
+        -0.0037295558116382894
+      ],
+      "max": [
+        0.01738413774858642,
+        1.465468981768936,
+        -0.0013298853906818693
+      ]
+    },
+    "source": "zanatomy",
+    "esquematico": true
+  },
+  {
+    "sid": "za:inferior-parathyroid-gland-r",
+    "englishName": "Inferior parathyroid gland",
+    "latinName": null,
+    "system": "endocrino",
+    "layer": "visceras",
+    "parentCollection": "endocrino",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.017384107014941457,
+        1.4594689817167819,
+        -0.0037295558116382894
+      ],
+      "max": [
+        -0.01238389334191155,
+        1.465468981768936,
+        -0.0013298853906818693
+      ]
+    },
+    "source": "zanatomy",
+    "esquematico": true
+  },
+  {
+    "sid": "za:adenohypophysis",
+    "englishName": "Adenohypophysis",
+    "latinName": null,
+    "system": "endocrino",
+    "layer": "visceras",
+    "parentCollection": "endocrino",
+    "side": null,
+    "bbox": {
+      "min": [
+        -0.005949975042844616,
+        1.5956869708159138,
+        0.01334576498480533
+      ],
+      "max": [
+        0.005949975042844616,
+        1.6077384509740582,
+        0.0214556052963102
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:neurohypophysis",
+    "englishName": "Neurohypophysis",
+    "latinName": null,
+    "system": "endocrino",
+    "layer": "visceras",
+    "parentCollection": "endocrino",
+    "side": null,
+    "bbox": {
+      "min": [
+        -0.005857477439858778,
+        1.5951786738580127,
+        0.012298506080802614
+      ],
+      "max": [
+        0.005857477439858778,
+        1.6072959724777567,
+        0.018118078467011592
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:pineal-gland",
+    "englishName": "Pineal gland",
+    "latinName": null,
+    "system": "endocrino",
+    "layer": "visceras",
+    "parentCollection": "endocrino",
+    "side": null,
+    "bbox": {
+      "min": [
+        -0.0031812196989224493,
+        1.6122755196683072,
+        -0.028431280743854537
+      ],
+      "max": [
+        0.0031812196989224493,
+        1.619707504150586,
+        -0.0173408428382697
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:suprarenal-gland-l",
+    "englishName": "Suprarenal gland",
+    "latinName": null,
+    "system": "endocrino",
+    "layer": "visceras",
+    "parentCollection": "endocrino",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.027315163984894753,
+        1.1381169981399781,
+        -0.035012139477359615
+      ],
+      "max": [
+        0.07549172639846802,
+        1.1830001403501027,
+        -0.014861994884384314
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:suprarenal-gland-r",
+    "englishName": "Suprarenal gland",
+    "latinName": null,
+    "system": "endocrino",
+    "layer": "visceras",
+    "parentCollection": "endocrino",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.06253529367668298,
+        1.1203031241893768,
+        -0.023042903833132074
+      ],
+      "max": [
+        -0.030629484637847874,
+        1.162583127617836,
+        0.004195808053057477
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:thyroid-gland",
+    "englishName": "Thyroid gland",
+    "latinName": null,
+    "system": "endocrino",
+    "layer": "visceras",
+    "parentCollection": "endocrino",
+    "side": null,
+    "bbox": {
+      "min": [
+        -0.024314315989613533,
+        1.4546583564956064,
+        -0.004541481711919971
+      ],
+      "max": [
+        0.024314314126968384,
+        1.4887771952172555,
+        0.037028900431820236
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
     "sid": "za:upper-third-molar-tooth-l",
     "englishName": "Upper third molar tooth",
     "latinName": null,
@@ -17295,6 +17519,3592 @@
         0.014118669375022375,
         1.6049855242140307,
         0.039709453193444655
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:left-lobe-of-thymus",
+    "englishName": "Left lobe of thymus",
+    "latinName": null,
+    "system": "linfatico",
+    "layer": "linfatico",
+    "parentCollection": "linfatico",
+    "side": null,
+    "bbox": {
+      "min": [
+        0.004964839549821829,
+        1.316778551813286,
+        0.03409910642562161
+      ],
+      "max": [
+        0.04283593178527248,
+        1.3721422401087864,
+        0.06331934707573864
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:right-lobe-of-thymus",
+    "englishName": "Right lobe of thymus",
+    "latinName": null,
+    "system": "linfatico",
+    "layer": "linfatico",
+    "parentCollection": "linfatico",
+    "side": null,
+    "bbox": {
+      "min": [
+        -0.006992900554516264,
+        1.3105169054444161,
+        0.043441076988600974
+      ],
+      "max": [
+        0.01658743479242289,
+        1.361996458915229,
+        0.06773781744168242
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:inferior-diaphragmatic-nodes",
+    "englishName": "Inferior diaphragmatic nodes",
+    "latinName": null,
+    "system": "linfatico",
+    "layer": "linfatico",
+    "parentCollection": "linfatico",
+    "side": null,
+    "bbox": {
+      "min": [
+        -0.030839589514540904,
+        1.2282482386886948,
+        -0.0004445275794608284
+      ],
+      "max": [
+        0.019063769473161372,
+        1.2486337404852403,
+        0.03789202377284773
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:inferior-epigastric-nodes-l",
+    "englishName": "Inferior epigastric nodes",
+    "latinName": null,
+    "system": "linfatico",
+    "layer": "linfatico",
+    "parentCollection": "linfatico",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.041002776491540154,
+        0.869254466688677,
+        0.053765511724790105
+      ],
+      "max": [
+        0.0500185326860449,
+        0.8806941540937117,
+        0.06065501569904054
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:inferior-epigastric-nodes-r",
+    "englishName": "Inferior epigastric nodes",
+    "latinName": null,
+    "system": "linfatico",
+    "layer": "linfatico",
+    "parentCollection": "linfatico",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.05001746418413443,
+        0.869254493554885,
+        0.05376548585858645
+      ],
+      "max": [
+        -0.041001708721732116,
+        0.8806941740755886,
+        0.06065498476490606
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:lateral-aortic-nodes",
+    "englishName": "Lateral aortic nodes",
+    "latinName": null,
+    "system": "linfatico",
+    "layer": "linfatico",
+    "parentCollection": "linfatico",
+    "side": null,
+    "bbox": {
+      "min": [
+        -0.013467168094453702,
+        1.0528046627533425,
+        0.019358208778309037
+      ],
+      "max": [
+        -0.009773392550996221,
+        1.1717888541524712,
+        0.03952942102350258
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:pre-aortic-nodes",
+    "englishName": "Pre-aortic nodes",
+    "latinName": null,
+    "system": "linfatico",
+    "layer": "linfatico",
+    "parentCollection": "linfatico",
+    "side": null,
+    "bbox": {
+      "min": [
+        -0.009920185096640246,
+        1.0574149895556089,
+        0.014106092670182474
+      ],
+      "max": [
+        -0.0033687137973887823,
+        1.1724434077582482,
+        0.0380568562864044
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:retro-aortic-nodes",
+    "englishName": "Retro-aortic nodes",
+    "latinName": null,
+    "system": "linfatico",
+    "layer": "linfatico",
+    "parentCollection": "linfatico",
+    "side": null,
+    "bbox": {
+      "min": [
+        0.005561511714995424,
+        1.0485943925908607,
+        -0.003507515662963213
+      ],
+      "max": [
+        0.012581232214937435,
+        1.161607458604581,
+        0.018260915542547614
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:lateral-caval-nodes",
+    "englishName": "Lateral caval nodes",
+    "latinName": null,
+    "system": "linfatico",
+    "layer": "linfatico",
+    "parentCollection": "linfatico",
+    "side": null,
+    "bbox": {
+      "min": [
+        -0.008950477212631654,
+        1.0528067024674945,
+        0.02063310666876704
+      ],
+      "max": [
+        -0.004751238359259851,
+        1.1769530257462713,
+        0.03958096428859014
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:precaval-nodes",
+    "englishName": "Precaval nodes",
+    "latinName": null,
+    "system": "linfatico",
+    "layer": "linfatico",
+    "parentCollection": "linfatico",
+    "side": null,
+    "bbox": {
+      "min": [
+        -0.010212642509301649,
+        1.0485962858623659,
+        0.024084853127607855
+      ],
+      "max": [
+        -0.0031853666858255806,
+        1.1727681571448463,
+        0.03668810642170703
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:retrocaval-nodes",
+    "englishName": "Retrocaval nodes",
+    "latinName": null,
+    "system": "linfatico",
+    "layer": "linfatico",
+    "parentCollection": "linfatico",
+    "side": null,
+    "bbox": {
+      "min": [
+        -0.010214210361907424,
+        1.048595399671096,
+        0.004872703409538041
+      ],
+      "max": [
+        -0.0031838118354149698,
+        1.1616064325736986,
+        0.01781855526782645
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:coeliac-nodes",
+    "englishName": "Coeliac nodes",
+    "latinName": null,
+    "system": "linfatico",
+    "layer": "linfatico",
+    "parentCollection": "linfatico",
+    "side": null,
+    "bbox": {
+      "min": [
+        0.003188721049158563,
+        1.1376337116544095,
+        0.021334652197347304
+      ],
+      "max": [
+        0.01733261150622206,
+        1.1531394413422658,
+        0.027319997504491707
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:cystic-node",
+    "englishName": "Cystic node",
+    "latinName": null,
+    "system": "linfatico",
+    "layer": "linfatico",
+    "parentCollection": "linfatico",
+    "side": null,
+    "bbox": {
+      "min": [
+        -0.024251680668531346,
+        1.1577161790515091,
+        0.03727111786406971
+      ],
+      "max": [
+        -0.021684510743167608,
+        1.1602717427740201,
+        0.03983186969993434
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:left-colic-nodes",
+    "englishName": "Left colic nodes",
+    "latinName": null,
+    "system": "linfatico",
+    "layer": "linfatico",
+    "parentCollection": "linfatico",
+    "side": null,
+    "bbox": {
+      "min": [
+        0.039266563671250795,
+        1.0581751886478452,
+        0.017835135546750733
+      ],
+      "max": [
+        0.04937086405508809,
+        1.091297523322301,
+        0.02934366706567974
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:sigmoid-nodes",
+    "englishName": "Sigmoid nodes",
+    "latinName": null,
+    "system": "linfatico",
+    "layer": "linfatico",
+    "parentCollection": "linfatico",
+    "side": null,
+    "bbox": {
+      "min": [
+        0.02351839512363771,
+        0.9533741614049611,
+        -0.023712965672432803
+      ],
+      "max": [
+        0.05367827886141709,
+        1.0250725093627115,
+        0.027241442926014707
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:intermediate-lumbar-nodes",
+    "englishName": "Intermediate lumbar nodes",
+    "latinName": null,
+    "system": "linfatico",
+    "layer": "linfatico",
+    "parentCollection": "linfatico",
+    "side": null,
+    "bbox": {
+      "min": [
+        -0.0035519669174191707,
+        1.0528277776680506,
+        0.011587961488368975
+      ],
+      "max": [
+        0.0033798570977303668,
+        1.1756155108470852,
+        0.03401367856554495
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:inferior-pancreatic-nodes",
+    "englishName": "Inferior pancreatic nodes",
+    "latinName": null,
+    "system": "linfatico",
+    "layer": "linfatico",
+    "parentCollection": "linfatico",
+    "side": null,
+    "bbox": {
+      "min": [
+        -0.009454543323030615,
+        1.1040418336316702,
+        0.0005851304800037101
+      ],
+      "max": [
+        0.059778062802944565,
+        1.1335663912563205,
+        0.042399989273916236
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:superior-pancreatic-nodes",
+    "englishName": "Superior pancreatic nodes",
+    "latinName": null,
+    "system": "linfatico",
+    "layer": "linfatico",
+    "parentCollection": "linfatico",
+    "side": null,
+    "bbox": {
+      "min": [
+        -0.010789486740531823,
+        1.1393737879706836,
+        0.011866676213487953
+      ],
+      "max": [
+        0.039603433169244404,
+        1.149705422330946,
+        0.03640705924754577
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:superior-pancreaticoduodenal-nodes",
+    "englishName": "Superior pancreaticoduodenal nodes",
+    "latinName": null,
+    "system": "linfatico",
+    "layer": "linfatico",
+    "parentCollection": "linfatico",
+    "side": null,
+    "bbox": {
+      "min": [
+        -0.04512438067604364,
+        1.112650767651863,
+        0.02525535069329035
+      ],
+      "max": [
+        -0.03319960950584773,
+        1.1212209414463536,
+        0.04177601248322685
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:retropyloric-nodes",
+    "englishName": "(Retropyloric nodes)",
+    "latinName": null,
+    "system": "linfatico",
+    "layer": "linfatico",
+    "parentCollection": "linfatico",
+    "side": null,
+    "bbox": {
+      "min": [
+        -0.012223094648746421,
+        1.1399554445180384,
+        0.056360201622806
+      ],
+      "max": [
+        -0.009655924723382683,
+        1.1425110082405494,
+        0.05892095345867063
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:subpyloric-nodes",
+    "englishName": "(Subpyloric nodes)",
+    "latinName": null,
+    "system": "linfatico",
+    "layer": "linfatico",
+    "parentCollection": "linfatico",
+    "side": null,
+    "bbox": {
+      "min": [
+        -0.021341526673117728,
+        1.118747391525706,
+        0.05710457950450992
+      ],
+      "max": [
+        -0.015036917668982743,
+        1.1224866726036575,
+        0.06130727443663972
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:suprapyloric-node",
+    "englishName": "(Suprapyloric node)",
+    "latinName": null,
+    "system": "linfatico",
+    "layer": "linfatico",
+    "parentCollection": "linfatico",
+    "side": null,
+    "bbox": {
+      "min": [
+        -0.013758157551934463,
+        1.1413854612812786,
+        0.05873469144416043
+      ],
+      "max": [
+        -0.011190987626570725,
+        1.1439410250037896,
+        0.06129544328002506
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:right-gastric-nodes",
+    "englishName": "Right gastric nodes",
+    "latinName": null,
+    "system": "linfatico",
+    "layer": "linfatico",
+    "parentCollection": "linfatico",
+    "side": null,
+    "bbox": {
+      "min": [
+        -0.023732014102813975,
+        1.1452120249632964,
+        0.04862098862360715
+      ],
+      "max": [
+        -0.0038654326462119817,
+        1.1808758645970148,
+        0.07885512892111815
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:right-gastro-omental-nodes",
+    "englishName": "Right gastro-omental nodes",
+    "latinName": null,
+    "system": "linfatico",
+    "layer": "linfatico",
+    "parentCollection": "linfatico",
+    "side": null,
+    "bbox": {
+      "min": [
+        -0.0597792232512436,
+        1.1483157023637682,
+        0.04616524327509994
+      ],
+      "max": [
+        -0.0005037940675482362,
+        1.2215144550091426,
+        0.09492232265872538
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:splenic-nodes",
+    "englishName": "Splenic nodes",
+    "latinName": null,
+    "system": "linfatico",
+    "layer": "linfatico",
+    "parentCollection": "linfatico",
+    "side": null,
+    "bbox": {
+      "min": [
+        0.0790731647085221,
+        1.159578616068757,
+        -0.006678925080703143
+      ],
+      "max": [
+        0.09176616557922342,
+        1.167529887872086,
+        0.012892131988263587
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:appendicular-nodes",
+    "englishName": "Appendicular nodes",
+    "latinName": null,
+    "system": "linfatico",
+    "layer": "linfatico",
+    "parentCollection": "linfatico",
+    "side": null,
+    "bbox": {
+      "min": [
+        -0.05768324874360473,
+        0.9551223836805557,
+        0.009982830281151142
+      ],
+      "max": [
+        -0.03907510978569465,
+        0.9788375122411698,
+        0.018359253699034073
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:central-superior-mesenteric-nodes",
+    "englishName": "Central superior mesenteric nodes",
+    "latinName": null,
+    "system": "linfatico",
+    "layer": "linfatico",
+    "parentCollection": "linfatico",
+    "side": null,
+    "bbox": {
+      "min": [
+        -0.009007655620797814,
+        1.048703005948718,
+        0.04742337142488401
+      ],
+      "max": [
+        -0.006439187417841739,
+        1.0977356175463966,
+        0.05456339423038699
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:ileocolic-nodes",
+    "englishName": "Ileocolic nodes",
+    "latinName": null,
+    "system": "linfatico",
+    "layer": "linfatico",
+    "parentCollection": "linfatico",
+    "side": null,
+    "bbox": {
+      "min": [
+        -0.009308633399267026,
+        1.10431071395217,
+        0.02206911935788925
+      ],
+      "max": [
+        -0.001030830881772889,
+        1.1216466829218577,
+        0.02861313150751886
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:juxta-intestinal-mesenteric-nodes",
+    "englishName": "Juxta-intestinal mesenteric nodes",
+    "latinName": null,
+    "system": "linfatico",
+    "layer": "linfatico",
+    "parentCollection": "linfatico",
+    "side": null,
+    "bbox": {
+      "min": [
+        -0.06771442280702511,
+        0.914026522297974,
+        0.04212685275843838
+      ],
+      "max": [
+        0.07573212553513255,
+        1.0616430350090644,
+        0.07338044208630132
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:middle-colic-nodes",
+    "englishName": "Middle colic nodes",
+    "latinName": null,
+    "system": "linfatico",
+    "layer": "linfatico",
+    "parentCollection": "linfatico",
+    "side": null,
+    "bbox": {
+      "min": [
+        -0.06043531503539904,
+        1.0990207586113918,
+        0.022089230318840337
+      ],
+      "max": [
+        -0.020457227058851793,
+        1.1131084394455588,
+        0.04805439137021372
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:paracolic-superior-mesenteric-nodes",
+    "englishName": "Paracolic superior mesenteric nodes",
+    "latinName": null,
+    "system": "linfatico",
+    "layer": "linfatico",
+    "parentCollection": "linfatico",
+    "side": null,
+    "bbox": {
+      "min": [
+        -0.0806087667233214,
+        0.9220809266245743,
+        0.0016014587175848041
+      ],
+      "max": [
+        0.09877220074009177,
+        1.0789579991875669,
+        0.07321847227378889
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:precaecal-nodes",
+    "englishName": "Precaecal nodes",
+    "latinName": null,
+    "system": "linfatico",
+    "layer": "linfatico",
+    "parentCollection": "linfatico",
+    "side": null,
+    "bbox": {
+      "min": [
+        -0.08250774611091333,
+        0.9585382039572713,
+        0.03939949181662596
+      ],
+      "max": [
+        -0.07658810135541186,
+        0.9677216782777115,
+        0.0420560568793148
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:retrocaecal-nodes",
+    "englishName": "Retrocaecal nodes",
+    "latinName": null,
+    "system": "linfatico",
+    "layer": "linfatico",
+    "parentCollection": "linfatico",
+    "side": null,
+    "bbox": {
+      "min": [
+        -0.06400379954789776,
+        0.9474563285503605,
+        -0.00033218548825147314
+      ],
+      "max": [
+        -0.05266710302531724,
+        0.9566392312393397,
+        0.006710898519844576
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:right-colic-nodes",
+    "englishName": "Right colic nodes",
+    "latinName": null,
+    "system": "linfatico",
+    "layer": "linfatico",
+    "parentCollection": "linfatico",
+    "side": null,
+    "bbox": {
+      "min": [
+        -0.05516091804876498,
+        1.1011752537828141,
+        0.030196240231064302
+      ],
+      "max": [
+        -0.0205737532637396,
+        1.1121671192614913,
+        0.05167837157899209
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:infra-auricular-nodes-l",
+    "englishName": "Infra-auricular nodes",
+    "latinName": null,
+    "system": "linfatico",
+    "layer": "linfatico",
+    "parentCollection": "linfatico",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.056436766801056276,
+        1.5592311753283814,
+        0.004926982700002095
+      ],
+      "max": [
+        0.05974006148431954,
+        1.5679856402758177,
+        0.008248108436846497
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:infra-auricular-nodes-r",
+    "englishName": "Infra-auricular nodes",
+    "latinName": null,
+    "system": "linfatico",
+    "layer": "linfatico",
+    "parentCollection": "linfatico",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.059990886763888265,
+        1.5606189308757574,
+        0.0027532833961433
+      ],
+      "max": [
+        -0.05618421372839104,
+        1.566597885664567,
+        0.010421801022607088
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:intraglandular-parotid-nodes-l",
+    "englishName": "Intraglandular parotid nodes",
+    "latinName": null,
+    "system": "linfatico",
+    "layer": "linfatico",
+    "parentCollection": "linfatico",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.05059003916980976,
+        1.5403319679137786,
+        0.02296497082740854
+      ],
+      "max": [
+        0.06000994177761118,
+        1.556718174130746,
+        0.0333746347923448
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:intraglandular-parotid-nodes-r",
+    "englishName": "Intraglandular parotid nodes",
+    "latinName": null,
+    "system": "linfatico",
+    "layer": "linfatico",
+    "parentCollection": "linfatico",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.06000905957646105,
+        1.5403319676854377,
+        0.022964978614780234
+      ],
+      "max": [
+        -0.050589161999494384,
+        1.5567181736245563,
+        0.033374636767451345
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:pre-auricular-nodes-l",
+    "englishName": "Pre-auricular nodes",
+    "latinName": null,
+    "system": "linfatico",
+    "layer": "linfatico",
+    "parentCollection": "linfatico",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.060626416489107306,
+        1.584404775513879,
+        0.012124339939535458
+      ],
+      "max": [
+        0.06619701874961104,
+        1.5906537671250647,
+        0.020326120558193723
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:pre-auricular-nodes-r",
+    "englishName": "Pre-auricular nodes",
+    "latinName": null,
+    "system": "linfatico",
+    "layer": "linfatico",
+    "parentCollection": "linfatico",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.06619613792357637,
+        1.5844047758257305,
+        0.012124343903348973
+      ],
+      "max": [
+        -0.06062553843029639,
+        1.5906537670755378,
+        0.020326122826165124
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:bucinator-node-l",
+    "englishName": "Bucinator node",
+    "latinName": null,
+    "system": "linfatico",
+    "layer": "linfatico",
+    "parentCollection": "linfatico",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.024428774860749812,
+        1.5410529985763066,
+        0.06899051540156088
+      ],
+      "max": [
+        0.0316548386450668,
+        1.5487538722927583,
+        0.07657258710953802
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:bucinator-node-r",
+    "englishName": "Bucinator node",
+    "latinName": null,
+    "system": "linfatico",
+    "layer": "linfatico",
+    "parentCollection": "linfatico",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.03165391588662925,
+        1.5410530022639795,
+        0.06899051553859689
+      ],
+      "max": [
+        -0.024427853949227585,
+        1.5487538726359331,
+        0.07657258457773554
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:mandibular-node-l",
+    "englishName": "Mandibular node",
+    "latinName": null,
+    "system": "linfatico",
+    "layer": "linfatico",
+    "parentCollection": "linfatico",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.008747484278066923,
+        1.50461020862024,
+        0.06774244624193011
+      ],
+      "max": [
+        0.02804804850955783,
+        1.5207586360849943,
+        0.08350814564907244
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:mandibular-node-r",
+    "englishName": "Mandibular node",
+    "latinName": null,
+    "system": "linfatico",
+    "layer": "linfatico",
+    "parentCollection": "linfatico",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.028047135322753408,
+        1.504610208613585,
+        0.06774244110787632
+      ],
+      "max": [
+        -0.00874657673318272,
+        1.5207586305221281,
+        0.08350813121741255
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:nasolabial-node-l",
+    "englishName": "Nasolabial node",
+    "latinName": null,
+    "system": "linfatico",
+    "layer": "linfatico",
+    "parentCollection": "linfatico",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.01950011878435332,
+        1.5636603706787786,
+        0.07868329901099182
+      ],
+      "max": [
+        0.02208207673742991,
+        1.5662581252576104,
+        0.08126652036262565
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:nasolabial-node-r",
+    "englishName": "Nasolabial node",
+    "latinName": null,
+    "system": "linfatico",
+    "layer": "linfatico",
+    "parentCollection": "linfatico",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.02208115267661237,
+        1.5636603708894474,
+        0.07868329909859902
+      ],
+      "max": [
+        -0.019499195101180034,
+        1.566258125047006,
+        0.08126652027501403
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:mastoid-nodes-l",
+    "englishName": "Mastoid nodes",
+    "latinName": null,
+    "system": "linfatico",
+    "layer": "linfatico",
+    "parentCollection": "linfatico",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.05121411652683801,
+        1.5501069084062482,
+        -0.023341946916959618
+      ],
+      "max": [
+        0.061488275923836114,
+        1.5676066453641169,
+        -0.006187014971861013
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:mastoid-nodes-r",
+    "englishName": "Mastoid nodes",
+    "latinName": null,
+    "system": "linfatico",
+    "layer": "linfatico",
+    "parentCollection": "linfatico",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.06148765818328949,
+        1.550106932704582,
+        -0.023341915113842295
+      ],
+      "max": [
+        -0.05121350581402366,
+        1.5676066615247508,
+        -0.006186987818229678
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:occipital-nodes-l",
+    "englishName": "Occipital nodes",
+    "latinName": null,
+    "system": "linfatico",
+    "layer": "linfatico",
+    "parentCollection": "linfatico",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.030435579478019007,
+        1.5859010520263004,
+        -0.0930568007238485
+      ],
+      "max": [
+        0.034913703130937356,
+        1.5930164200390613,
+        -0.08412485601347214
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:occipital-nodes-r",
+    "englishName": "Occipital nodes",
+    "latinName": null,
+    "system": "linfatico",
+    "layer": "linfatico",
+    "parentCollection": "linfatico",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.034913107125582446,
+        1.5859010519597632,
+        -0.09305680025400737
+      ],
+      "max": [
+        -0.03043498526756058,
+        1.5930164218191465,
+        -0.08412485603015207
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:superficial-parotid-nodes-l",
+    "englishName": "Superficial parotid nodes",
+    "latinName": null,
+    "system": "linfatico",
+    "layer": "linfatico",
+    "parentCollection": "linfatico",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.04638208888190433,
+        1.5456247600484596,
+        0.006690231500974647
+      ],
+      "max": [
+        0.056846144204684396,
+        1.553941097435537,
+        0.01691675512825082
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:superficial-parotid-nodes-r",
+    "englishName": "Superficial parotid nodes",
+    "latinName": null,
+    "system": "linfatico",
+    "layer": "linfatico",
+    "parentCollection": "linfatico",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.05684557690762726,
+        1.5456247607430693,
+        0.006690234106503727
+      ],
+      "max": [
+        -0.04638152298182112,
+        1.5539410971222594,
+        0.01691675290841261
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:anterior-tibial-node-l",
+    "englishName": "(Anterior tibial node)",
+    "latinName": null,
+    "system": "linfatico",
+    "layer": "linfatico",
+    "parentCollection": "linfatico",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.10827549481723119,
+        0.34383746369254736,
+        -0.01550010718062944
+      ],
+      "max": [
+        0.11085065530533873,
+        0.34641442347192114,
+        -0.012903474868955956
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:anterior-tibial-node-r",
+    "englishName": "(Anterior tibial node)",
+    "latinName": null,
+    "system": "linfatico",
+    "layer": "linfatico",
+    "parentCollection": "linfatico",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.11085030500961052,
+        0.3438374636832183,
+        -0.015500107171300383
+      ],
+      "max": [
+        -0.10827514475838329,
+        0.3464144234812502,
+        -0.012903474878285037
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:fibular-node-l",
+    "englishName": "(Fibular node)",
+    "latinName": null,
+    "system": "linfatico",
+    "layer": "linfatico",
+    "parentCollection": "linfatico",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.11190190903122779,
+        0.3329271304653533,
+        -0.055140768594744774
+      ],
+      "max": [
+        0.11449867494986973,
+        0.33549539000056444,
+        -0.05254981919115925
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:fibular-node-r",
+    "englishName": "(Fibular node)",
+    "latinName": null,
+    "system": "linfatico",
+    "layer": "linfatico",
+    "parentCollection": "linfatico",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.1144983621545718,
+        0.3329271303389799,
+        -0.0551407611095706
+      ],
+      "max": [
+        -0.11190159597775552,
+        0.33549539012693796,
+        -0.05254981177517211
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:posterior-tibial-node-l",
+    "englishName": "(Posterior tibial node)",
+    "latinName": null,
+    "system": "linfatico",
+    "layer": "linfatico",
+    "parentCollection": "linfatico",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.07729964011950967,
+        0.31736542020518504,
+        -0.047529575762535255
+      ],
+      "max": [
+        0.07989519783405087,
+        0.3199226140612909,
+        -0.04494092872692861
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:posterior-tibial-node-r",
+    "englishName": "(Posterior tibial node)",
+    "latinName": null,
+    "system": "linfatico",
+    "layer": "linfatico",
+    "parentCollection": "linfatico",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.0798948559504852,
+        0.31736541891648024,
+        -0.04752958020302859
+      ],
+      "max": [
+        -0.07729929654966042,
+        0.31992261534999583,
+        -0.04494093173701596
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:intermediate-deep-inguinal-node-l",
+    "englishName": "(Intermediate deep inguinal node)",
+    "latinName": null,
+    "system": "linfatico",
+    "layer": "linfatico",
+    "parentCollection": "linfatico",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.04178696770150338,
+        0.8390421796657379,
+        0.05229542276227939
+      ],
+      "max": [
+        0.04436212889800291,
+        0.8416191413404361,
+        0.05489205697395236
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:intermediate-deep-inguinal-node-r",
+    "englishName": "(Intermediate deep inguinal node)",
+    "latinName": null,
+    "system": "linfatico",
+    "layer": "linfatico",
+    "parentCollection": "linfatico",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.04436122725931547,
+        0.8390421796567437,
+        0.052295422771273636
+      ],
+      "max": [
+        -0.04178606629968635,
+        0.8416191413494304,
+        0.054892056964958094
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:proximal-deep-inguinal-node-l",
+    "englishName": "(Proximal deep inguinal node)",
+    "latinName": null,
+    "system": "linfatico",
+    "layer": "linfatico",
+    "parentCollection": "linfatico",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.041519070900270086,
+        0.8494257856227692,
+        0.047723627298717375
+      ],
+      "max": [
+        0.04409423209676962,
+        0.8520027472974674,
+        0.050320261510390346
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:proximal-deep-inguinal-node-r",
+    "englishName": "(Proximal deep inguinal node)",
+    "latinName": null,
+    "system": "linfatico",
+    "layer": "linfatico",
+    "parentCollection": "linfatico",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.044093330458082176,
+        0.8494257856137749,
+        0.047723627307711625
+      ],
+      "max": [
+        -0.04151816949845306,
+        0.8520027473064616,
+        0.05032026150139608
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:inferior-superficial-inguinal-nodes-l",
+    "englishName": "Inferior superficial inguinal nodes",
+    "latinName": null,
+    "system": "linfatico",
+    "layer": "linfatico",
+    "parentCollection": "linfatico",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.05526312270724376,
+        0.7921684708182507,
+        0.0436593183951252
+      ],
+      "max": [
+        0.06711569782221564,
+        0.837611608573303,
+        0.05097766419355225
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:inferior-superficial-inguinal-nodes-r",
+    "englishName": "Inferior superficial inguinal nodes",
+    "latinName": null,
+    "system": "linfatico",
+    "layer": "linfatico",
+    "parentCollection": "linfatico",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.06711475238183763,
+        0.79216847092455,
+        0.04365931954112759
+      ],
+      "max": [
+        -0.055262176557606915,
+        0.8376116084956831,
+        0.05097766504695818
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:superolateral-superficial-inguinal-nodes-l",
+    "englishName": "Superolateral superficial inguinal nodes",
+    "latinName": null,
+    "system": "linfatico",
+    "layer": "linfatico",
+    "parentCollection": "linfatico",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.05258337206792713,
+        0.8595513233438743,
+        0.05350811289984665
+      ],
+      "max": [
+        0.06640029081478993,
+        0.8717981698197446,
+        0.05685240755422063
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:superolateral-superficial-inguinal-nodes-r",
+    "englishName": "Superolateral superficial inguinal nodes",
+    "latinName": null,
+    "system": "linfatico",
+    "layer": "linfatico",
+    "parentCollection": "linfatico",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.06639933692033313,
+        0.8595513233094125,
+        0.05350811342782776
+      ],
+      "max": [
+        -0.052582418601499405,
+        0.8717981698345916,
+        0.056852407474034056
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:superomedial-superficial-inguinal-nodes-l",
+    "englishName": "Superomedial superficial inguinal nodes",
+    "latinName": null,
+    "system": "linfatico",
+    "layer": "linfatico",
+    "parentCollection": "linfatico",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.015343312998059935,
+        0.8400341314128557,
+        0.05569415012465904
+      ],
+      "max": [
+        0.02863579843249945,
+        0.8466467466105647,
+        0.05980999485487349
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:superomedial-superficial-inguinal-nodes-r",
+    "englishName": "Superomedial superficial inguinal nodes",
+    "latinName": null,
+    "system": "linfatico",
+    "layer": "linfatico",
+    "parentCollection": "linfatico",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.0286348442307799,
+        0.8400341313220521,
+        0.05569415157685993
+      ],
+      "max": [
+        -0.015342359721924069,
+        0.8466467466283426,
+        0.05980999456519616
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:deep-popliteal-nodes-l",
+    "englishName": "Deep popliteal nodes",
+    "latinName": null,
+    "system": "linfatico",
+    "layer": "linfatico",
+    "parentCollection": "linfatico",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.07320063155958238,
+        0.48906907184130355,
+        -0.040062234863715435
+      ],
+      "max": [
+        0.07744221073878056,
+        0.4994787301959356,
+        -0.035544067785298505
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:deep-popliteal-nodes-r",
+    "englishName": "Deep popliteal nodes",
+    "latinName": null,
+    "system": "linfatico",
+    "layer": "linfatico",
+    "parentCollection": "linfatico",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.07744177842359354,
+        0.4890690717805619,
+        -0.04006223498818948
+      ],
+      "max": [
+        -0.07320019960741989,
+        0.4994787302566771,
+        -0.03554406766082452
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:superficial-popliteal-nodes-l",
+    "englishName": "Superficial popliteal nodes",
+    "latinName": null,
+    "system": "linfatico",
+    "layer": "linfatico",
+    "parentCollection": "linfatico",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.0715125577811746,
+        0.4849987392710813,
+        -0.05445924906400149
+      ],
+      "max": [
+        0.08082892746343112,
+        0.4948778988273871,
+        -0.04651309789387482
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:superficial-popliteal-nodes-r",
+    "englishName": "Superficial popliteal nodes",
+    "latinName": null,
+    "system": "linfatico",
+    "layer": "linfatico",
+    "parentCollection": "linfatico",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.08082849652875837,
+        0.484998739255812,
+        -0.05445924820696321
+      ],
+      "max": [
+        -0.07151212444849817,
+        0.49487789884265637,
+        -0.04651309875091314
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:paratracheal-cervical-nodes",
+    "englishName": "Paratracheal cervical nodes",
+    "latinName": null,
+    "system": "linfatico",
+    "layer": "linfatico",
+    "parentCollection": "linfatico",
+    "side": null,
+    "bbox": {
+      "min": [
+        -0.013060400701413306,
+        1.4272242444844634,
+        0.003095598932145733
+      ],
+      "max": [
+        0.013060735140439006,
+        1.4513474354630072,
+        0.010326495566511714
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:pretracheal-nodes-l",
+    "englishName": "Pretracheal nodes",
+    "latinName": null,
+    "system": "linfatico",
+    "layer": "linfatico",
+    "parentCollection": "linfatico",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.006140458519517749,
+        1.4377831523723854,
+        0.023572192160290013
+      ],
+      "max": [
+        0.012635492824986723,
+        1.4589544738897486,
+        0.027255545412531636
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:pretracheal-nodes-r",
+    "englishName": "Pretracheal nodes",
+    "latinName": null,
+    "system": "linfatico",
+    "layer": "linfatico",
+    "parentCollection": "linfatico",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.012634120082069055,
+        1.437783156414183,
+        0.023572195286222078
+      ],
+      "max": [
+        -0.006139089311537873,
+        1.4589544709083921,
+        0.02725554328108981
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:thyroid-nodes-l",
+    "englishName": "Thyroid nodes",
+    "latinName": null,
+    "system": "linfatico",
+    "layer": "linfatico",
+    "parentCollection": "linfatico",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.009740007706378548,
+        1.470216512632791,
+        0.017638982775611104
+      ],
+      "max": [
+        0.013959735109913309,
+        1.4817353450243065,
+        0.02075080029239176
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:thyroid-nodes-r",
+    "englishName": "Thyroid nodes",
+    "latinName": null,
+    "system": "linfatico",
+    "layer": "linfatico",
+    "parentCollection": "linfatico",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.013958362505840738,
+        1.4702165119580524,
+        0.017638984722749683
+      ],
+      "max": [
+        -0.009738639068846778,
+        1.4817353457185998,
+        0.020750798236413077
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:superficial-anterior-cervical-nodes",
+    "englishName": "Superficial anterior cervical nodes",
+    "latinName": null,
+    "system": "linfatico",
+    "layer": "linfatico",
+    "parentCollection": "linfatico",
+    "side": null,
+    "bbox": {
+      "min": [
+        -0.011954019780321125,
+        1.4182281692694023,
+        0.0373385324069172
+      ],
+      "max": [
+        0.011953761114438157,
+        1.441963468112183,
+        0.04855310701417158
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:inferior-deep-lateral-cervical-nodes-l",
+    "englishName": "Inferior deep lateral cervical nodes",
+    "latinName": null,
+    "system": "linfatico",
+    "layer": "linfatico",
+    "parentCollection": "linfatico",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.0263278223056735,
+        1.414396879854272,
+        0.009005336373320422
+      ],
+      "max": [
+        0.03668802815159684,
+        1.4222825602705698,
+        0.016070777181872227
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:inferior-deep-lateral-cervical-nodes-r",
+    "englishName": "Inferior deep lateral cervical nodes",
+    "latinName": null,
+    "system": "linfatico",
+    "layer": "linfatico",
+    "parentCollection": "linfatico",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.036688026318882,
+        1.4143968816403554,
+        0.009005337281292219
+      ],
+      "max": [
+        -0.026327823081351003,
+        1.422282559016737,
+        0.016070774524077062
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:superficial-lateral-cervical-nodes-l",
+    "englishName": "Superficial lateral cervical nodes",
+    "latinName": null,
+    "system": "linfatico",
+    "layer": "linfatico",
+    "parentCollection": "linfatico",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.042798965395213405,
+        1.4454462491942335,
+        -0.0190254205796554
+      ],
+      "max": [
+        0.06531224787616242,
+        1.4869856906596703,
+        -0.004004117348913814
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:superficial-lateral-cervical-nodes-r",
+    "englishName": "Superficial lateral cervical nodes",
+    "latinName": null,
+    "system": "linfatico",
+    "layer": "linfatico",
+    "parentCollection": "linfatico",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.0653112373975925,
+        1.4454462579454153,
+        -0.01902540879193714
+      ],
+      "max": [
+        -0.0427979544686581,
+        1.4869856800627312,
+        -0.0040041162985540715
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:jugulodigastric-node-l",
+    "englishName": "Jugulodigastric node",
+    "latinName": null,
+    "system": "linfatico",
+    "layer": "linfatico",
+    "parentCollection": "linfatico",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.03149344402350232,
+        1.5293575260908818,
+        -0.0026435559368203874
+      ],
+      "max": [
+        0.034072517771838215,
+        1.5319064724609197,
+        -0.00007896880932125542
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:jugulodigastric-node-r",
+    "englishName": "Jugulodigastric node",
+    "latinName": null,
+    "system": "linfatico",
+    "layer": "linfatico",
+    "parentCollection": "linfatico",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.03407114657758464,
+        1.5293575266325592,
+        -0.0026435553675526312
+      ],
+      "max": [
+        -0.03149207340410169,
+        1.5319064719192597,
+        -0.00007896937859147774
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:lateral-superior-jugular-node-l",
+    "englishName": "Lateral superior jugular node",
+    "latinName": null,
+    "system": "linfatico",
+    "layer": "linfatico",
+    "parentCollection": "linfatico",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.025363250803879273,
+        1.4861979892467616,
+        0.0036970961861714086
+      ],
+      "max": [
+        0.03381363854652496,
+        1.5217162067222385,
+        0.013630993813668075
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:lateral-superior-jugular-node-r",
+    "englishName": "Lateral superior jugular node",
+    "latinName": null,
+    "system": "linfatico",
+    "layer": "linfatico",
+    "parentCollection": "linfatico",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.03381226671443072,
+        1.4861979888375563,
+        0.0036970954921636597
+      ],
+      "max": [
+        -0.02536188164112034,
+        1.5217162069650134,
+        0.013630994117119828
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:retropharyngeal-nodes-l",
+    "englishName": "Retropharyngeal nodes",
+    "latinName": null,
+    "system": "linfatico",
+    "layer": "linfatico",
+    "parentCollection": "linfatico",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.010474028286401774,
+        1.5381181593444349,
+        0.013165649480150539
+      ],
+      "max": [
+        0.013176347954513942,
+        1.5498200137635778,
+        0.016391553166162358
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:retropharyngeal-nodes-r",
+    "englishName": "Retropharyngeal nodes",
+    "latinName": null,
+    "system": "linfatico",
+    "layer": "linfatico",
+    "parentCollection": "linfatico",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.013175692693712913,
+        1.5381181596787514,
+        0.013165649879737134
+      ],
+      "max": [
+        -0.010473371957632094,
+        1.5498200137123463,
+        0.016391552850632072
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:submandibular-nodes-l",
+    "englishName": "Submandibular nodes",
+    "latinName": null,
+    "system": "linfatico",
+    "layer": "linfatico",
+    "parentCollection": "linfatico",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.003086586301046107,
+        1.498418284414269,
+        0.043093900091207005
+      ],
+      "max": [
+        0.009581620539566887,
+        1.5009800090489986,
+        0.06431275848386278
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:submandibular-nodes-r",
+    "englishName": "Submandibular nodes",
+    "latinName": null,
+    "system": "linfatico",
+    "layer": "linfatico",
+    "parentCollection": "linfatico",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.00958161865021814,
+        1.4984182836781508,
+        0.04309390010022529
+      ],
+      "max": [
+        -0.0030865812199138256,
+        1.5009800082564242,
+        0.06431275845450382
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:submental-nodes-l",
+    "englishName": "Submental nodes",
+    "latinName": null,
+    "system": "linfatico",
+    "layer": "linfatico",
+    "parentCollection": "linfatico",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.004638880468994036,
+        1.4935197860004865,
+        0.059453423644322136
+      ],
+      "max": [
+        0.02816882940777872,
+        1.5010020685953225,
+        0.07669006236409906
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:submental-nodes-r",
+    "englishName": "Submental nodes",
+    "latinName": null,
+    "system": "linfatico",
+    "layer": "linfatico",
+    "parentCollection": "linfatico",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.02816836790865553,
+        1.4935203790322527,
+        0.05945345696390489
+      ],
+      "max": [
+        -0.004638410396884642,
+        1.5010026612264775,
+        0.07669010281123062
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:supraclavicular-nodes-l",
+    "englishName": "Supraclavicular nodes",
+    "latinName": null,
+    "system": "linfatico",
+    "layer": "linfatico",
+    "parentCollection": "linfatico",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.027500151935705958,
+        1.410455724021527,
+        0.01745403383220357
+      ],
+      "max": [
+        0.03605022617325427,
+        1.4206410105677902,
+        0.023695329435101782
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:supraclavicular-nodes-r",
+    "englishName": "Supraclavicular nodes",
+    "latinName": null,
+    "system": "linfatico",
+    "layer": "linfatico",
+    "parentCollection": "linfatico",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.03604957127046261,
+        1.4104557228615089,
+        0.017454036099096862
+      ],
+      "max": [
+        -0.027499496003911196,
+        1.420641009439814,
+        0.023695332006132948
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:anterior-axillary-nodes-l",
+    "englishName": "Anterior axillary nodes",
+    "latinName": null,
+    "system": "linfatico",
+    "layer": "linfatico",
+    "parentCollection": "linfatico",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.11077034569798219,
+        1.303389049178356,
+        0.015734826821888752
+      ],
+      "max": [
+        0.12622556455554523,
+        1.3472096491580319,
+        0.04049669275844891
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:anterior-axillary-nodes-r",
+    "englishName": "Anterior axillary nodes",
+    "latinName": null,
+    "system": "linfatico",
+    "layer": "linfatico",
+    "parentCollection": "linfatico",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.1262244314959977,
+        1.3033890501609904,
+        0.015734825295076534
+      ],
+      "max": [
+        -0.11076921433088474,
+        1.3472096484767604,
+        0.04049669589047574
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:apical-axillary-nodes-l",
+    "englishName": "Apical axillary nodes",
+    "latinName": null,
+    "system": "linfatico",
+    "layer": "linfatico",
+    "parentCollection": "linfatico",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.1390151360829953,
+        1.327829021903098,
+        -0.03703610504686798
+      ],
+      "max": [
+        0.14812338557483049,
+        1.3304074816215032,
+        -0.03448064706627324
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:apical-axillary-nodes-r",
+    "englishName": "Apical axillary nodes",
+    "latinName": null,
+    "system": "linfatico",
+    "layer": "linfatico",
+    "parentCollection": "linfatico",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.14812225352116046,
+        1.3278290221230618,
+        -0.037036105978163564
+      ],
+      "max": [
+        -0.13901400316016385,
+        1.3304074814015394,
+        -0.034480646134977644
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:central-axillary-nodes-l",
+    "englishName": "Central axillary nodes",
+    "latinName": null,
+    "system": "linfatico",
+    "layer": "linfatico",
+    "parentCollection": "linfatico",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.14187484091111274,
+        1.3079949904659411,
+        -0.038304523427548795
+      ],
+      "max": [
+        0.14526406790009005,
+        1.3165241192994155,
+        -0.033212020029820655
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:central-axillary-nodes-r",
+    "englishName": "Central axillary nodes",
+    "latinName": null,
+    "system": "linfatico",
+    "layer": "linfatico",
+    "parentCollection": "linfatico",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.14526293486687916,
+        1.3079949895606195,
+        -0.0383045242880281
+      ],
+      "max": [
+        -0.14187370896782217,
+        1.3165241202047375,
+        -0.03321201916934143
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:lateral-axillary-nodes-l",
+    "englishName": "Lateral axillary nodes",
+    "latinName": null,
+    "system": "linfatico",
+    "layer": "linfatico",
+    "parentCollection": "linfatico",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.15236295095767477,
+        1.3080112370656265,
+        -0.0383423008478781
+      ],
+      "max": [
+        0.15575217346796483,
+        1.3165076343576245,
+        -0.03317367649526676
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:lateral-axillary-nodes-r",
+    "englishName": "Lateral axillary nodes",
+    "latinName": null,
+    "system": "linfatico",
+    "layer": "linfatico",
+    "parentCollection": "linfatico",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.1557510421796268,
+        1.308011236060928,
+        -0.03834230083686484
+      ],
+      "max": [
+        -0.15236181726951134,
+        1.316507635362323,
+        -0.033173676506280114
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:posterior-axillary-nodes-l",
+    "englishName": "Posterior axillary nodes",
+    "latinName": null,
+    "system": "linfatico",
+    "layer": "linfatico",
+    "parentCollection": "linfatico",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.1514502942271245,
+        1.3327205144835401,
+        -0.019025448286501996
+      ],
+      "max": [
+        0.17396357670807353,
+        1.374259955948977,
+        -0.004004145055760409
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:posterior-axillary-nodes-r",
+    "englishName": "Posterior axillary nodes",
+    "latinName": null,
+    "system": "linfatico",
+    "layer": "linfatico",
+    "parentCollection": "linfatico",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.17396244893342278,
+        1.3327205142760452,
+        -0.01902544593441328
+      ],
+      "max": [
+        -0.15144916191551366,
+        1.3742599566078646,
+        -0.004004145349999183
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:brachial-nodes-l",
+    "englishName": "Brachial nodes",
+    "latinName": null,
+    "system": "linfatico",
+    "layer": "linfatico",
+    "parentCollection": "linfatico",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.14266741121492055,
+        1.3497914692575064,
+        0.007200317515508429
+      ],
+      "max": [
+        0.16472899971937915,
+        1.3785865729778228,
+        0.01499358805313853
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:brachial-nodes-r",
+    "englishName": "Brachial nodes",
+    "latinName": null,
+    "system": "linfatico",
+    "layer": "linfatico",
+    "parentCollection": "linfatico",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.1647283486100768,
+        1.3497914708734453,
+        0.00720031666788446
+      ],
+      "max": [
+        -0.14266675118424504,
+        1.3785865710541816,
+        0.01499358808200274
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:cubital-nodes-l",
+    "englishName": "Cubital nodes",
+    "latinName": null,
+    "system": "linfatico",
+    "layer": "linfatico",
+    "parentCollection": "linfatico",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.20822439845914725,
+        1.0552979849969666,
+        -0.011004498436362425
+      ],
+      "max": [
+        0.22614507923466665,
+        1.0937044623501713,
+        0.000676305817719932
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:cubital-nodes-r",
+    "englishName": "Cubital nodes",
+    "latinName": null,
+    "system": "linfatico",
+    "layer": "linfatico",
+    "parentCollection": "linfatico",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.2261443568918289,
+        1.0552979920875476,
+        -0.011004489691338572
+      ],
+      "max": [
+        -0.2082236883448257,
+        1.093704455997213,
+        0.0006763095662813143
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:infraclavicular-nodes-l",
+    "englishName": "Infraclavicular nodes",
+    "latinName": null,
+    "system": "linfatico",
+    "layer": "linfatico",
+    "parentCollection": "linfatico",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.08263161431573282,
+        1.3929138990160213,
+        -0.003890073876585266
+      ],
+      "max": [
+        0.11233512123055214,
+        1.4072270191409397,
+        0.009535255574709519
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:infraclavicular-nodes-r",
+    "englishName": "Infraclavicular nodes",
+    "latinName": null,
+    "system": "linfatico",
+    "layer": "linfatico",
+    "parentCollection": "linfatico",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.11233438391785806,
+        1.3929139034828857,
+        -0.0038900557059543955
+      ],
+      "max": [
+        -0.08263089164373467,
+        1.4072270161606648,
+        0.00953525714848288
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:interpectoral-nodes-l",
+    "englishName": "Interpectoral nodes",
+    "latinName": null,
+    "system": "linfatico",
+    "layer": "linfatico",
+    "parentCollection": "linfatico",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.10825611346152311,
+        1.313301442078806,
+        0.035825745148333074
+      ],
+      "max": [
+        0.12175066358564475,
+        1.3498734246212962,
+        0.05923543747512102
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:interpectoral-nodes-r",
+    "englishName": "Interpectoral nodes",
+    "latinName": null,
+    "system": "linfatico",
+    "layer": "linfatico",
+    "parentCollection": "linfatico",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.1217499359884416,
+        1.313301439653099,
+        0.03582574782531977
+      ],
+      "max": [
+        -0.10825538176783497,
+        1.3498734276072022,
+        0.05923544128441933
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:intermediate-common-iliac-nodes",
+    "englishName": "Intermediate common iliac nodes",
+    "latinName": null,
+    "system": "linfatico",
+    "layer": "linfatico",
+    "parentCollection": "linfatico",
+    "side": null,
+    "bbox": {
+      "min": [
+        -0.0041213148131092,
+        0.9996472331858404,
+        0.019576906952912296
+      ],
+      "max": [
+        0.006128843691250551,
+        1.0181022696699,
+        0.024516718177620606
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:lateral-common-iliac-nodes",
+    "englishName": "Lateral common iliac nodes",
+    "latinName": null,
+    "system": "linfatico",
+    "layer": "linfatico",
+    "parentCollection": "linfatico",
+    "side": null,
+    "bbox": {
+      "min": [
+        -0.025795545870218935,
+        0.9993503240707446,
+        0.019666173412214938
+      ],
+      "max": [
+        0.028686307540405468,
+        1.0179835449513983,
+        0.025252870675330986
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:medial-common-iliac-nodes",
+    "englishName": "Medial common iliac nodes",
+    "latinName": null,
+    "system": "linfatico",
+    "layer": "linfatico",
+    "parentCollection": "linfatico",
+    "side": null,
+    "bbox": {
+      "min": [
+        -0.00894421157037906,
+        0.9870968453145014,
+        0.015365789808648764
+      ],
+      "max": [
+        0.005886854211884941,
+        0.9996782301042001,
+        0.021106993461808887
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:median-sacral-nodes",
+    "englishName": "Median sacral nodes",
+    "latinName": null,
+    "system": "linfatico",
+    "layer": "linfatico",
+    "parentCollection": "linfatico",
+    "side": null,
+    "bbox": {
+      "min": [
+        -0.0071336071695729236,
+        0.9365830200832587,
+        -0.017824881986107478
+      ],
+      "max": [
+        0.008456530368430287,
+        0.9580174013203833,
+        0.007807393470403634
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:subaortic-nodes",
+    "englishName": "Subaortic nodes",
+    "latinName": null,
+    "system": "linfatico",
+    "layer": "linfatico",
+    "parentCollection": "linfatico",
+    "side": null,
+    "bbox": {
+      "min": [
+        0.0012829442269217516,
+        1.0065767637339833,
+        0.02982212477209912
+      ],
+      "max": [
+        0.007931123397946854,
+        1.0118026418247927,
+        0.03436102369652341
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:intermediate-lacunar-node-l",
+    "englishName": "(Intermediate lacunar node)",
+    "latinName": null,
+    "system": "linfatico",
+    "layer": "linfatico",
+    "parentCollection": "linfatico",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.03895571114064724,
+        0.8547262086369948,
+        0.03843314560104712
+      ],
+      "max": [
+        0.04155259561830447,
+        0.8573165995867597,
+        0.041026610990642295
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:intermediate-lacunar-node-r",
+    "englishName": "(Intermediate lacunar node)",
+    "latinName": null,
+    "system": "linfatico",
+    "layer": "linfatico",
+    "parentCollection": "linfatico",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.04155098617384918,
+        0.8547262092442682,
+        0.03843314606325587
+      ],
+      "max": [
+        -0.038954101934284655,
+        0.8573165989794864,
+        0.04102661052843356
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:lateral-lacunar-node-l",
+    "englishName": "(Lateral lacunar node)",
+    "latinName": null,
+    "system": "linfatico",
+    "layer": "linfatico",
+    "parentCollection": "linfatico",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.04789394171477816,
+        0.8571190967073569,
+        0.03873138489055213
+      ],
+      "max": [
+        0.05049082619243557,
+        0.8597094876547032,
+        0.041324850282565766
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:lateral-lacunar-node-r",
+    "englishName": "(Lateral lacunar node)",
+    "latinName": null,
+    "system": "linfatico",
+    "layer": "linfatico",
+    "parentCollection": "linfatico",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.0504892167479798,
+        0.8571190973135764,
+        0.03873138535381491
+      ],
+      "max": [
+        -0.04789233250841605,
+        0.8597094870484839,
+        0.041324849819303046
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:medial-lacunar-node-l",
+    "englishName": "(Medial lacunar node)",
+    "latinName": null,
+    "system": "linfatico",
+    "layer": "linfatico",
+    "parentCollection": "linfatico",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.03222094507457278,
+        0.8492641582002768,
+        0.04455736266302642
+      ],
+      "max": [
+        0.03481782955223019,
+        0.8518545491476232,
+        0.047150828055040055
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:medial-lacunar-node-r",
+    "englishName": "(Medial lacunar node)",
+    "latinName": null,
+    "system": "linfatico",
+    "layer": "linfatico",
+    "parentCollection": "linfatico",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.034816220226840826,
+        0.8492641582126526,
+        0.04455736265065058
+      ],
+      "max": [
+        -0.03221933574914427,
+        0.8518545491352474,
+        0.04715082806741594
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:intermediate-external-iliac-nodes-l",
+    "englishName": "Intermediate external iliac nodes",
+    "latinName": null,
+    "system": "linfatico",
+    "layer": "linfatico",
+    "parentCollection": "linfatico",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.0328370475763444,
+        0.8944795502031682,
+        0.005276925874540551
+      ],
+      "max": [
+        0.05254841354253271,
+        0.9641517223239084,
+        0.03640010397274491
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:intermediate-external-iliac-nodes-r",
+    "englishName": "Intermediate external iliac nodes",
+    "latinName": null,
+    "system": "linfatico",
+    "layer": "linfatico",
+    "parentCollection": "linfatico",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.052546798744478145,
+        0.8944795559952992,
+        0.005276924288363131
+      ],
+      "max": [
+        -0.032835446756665804,
+        0.9641517202050066,
+        0.03640010696251033
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:medial-external-iliac-nodes-l",
+    "englishName": "Medial external iliac nodes",
+    "latinName": null,
+    "system": "linfatico",
+    "layer": "linfatico",
+    "parentCollection": "linfatico",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.011984806478760584,
+        0.8944679611757165,
+        -0.00031688031512472695
+      ],
+      "max": [
+        0.039225942493246166,
+        0.973881897710039,
+        0.03313958986541935
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:medial-external-iliac-nodes-r",
+    "englishName": "Medial external iliac nodes",
+    "latinName": null,
+    "system": "linfatico",
+    "layer": "linfatico",
+    "parentCollection": "linfatico",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.03922431996186733,
+        0.8944679723401997,
+        -0.000316876363876447
+      ],
+      "max": [
+        -0.011983214162996678,
+        0.9738818893455955,
+        0.03313958870592919
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:obturator-nodes-l",
+    "englishName": "Obturator nodes",
+    "latinName": null,
+    "system": "linfatico",
+    "layer": "linfatico",
+    "parentCollection": "linfatico",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.04134691479902487,
+        0.8643826628060703,
+        -0.03466983203816875
+      ],
+      "max": [
+        0.055437174187467804,
+        0.8888963788830295,
+        -0.002577909677665448
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:obturator-nodes-r",
+    "englishName": "Obturator nodes",
+    "latinName": null,
+    "system": "linfatico",
+    "layer": "linfatico",
+    "parentCollection": "linfatico",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.05543557613191187,
+        0.8643826662306106,
+        -0.034669831945847066
+      ],
+      "max": [
+        -0.04134530652332861,
+        0.888896376013407,
+        -0.0025779033051438714
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:inferior-gluteal-nodes-l",
+    "englishName": "Inferior gluteal nodes",
+    "latinName": null,
+    "system": "linfatico",
+    "layer": "linfatico",
+    "parentCollection": "linfatico",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.02387126066178712,
+        0.9074401199726675,
+        -0.03560363967486105
+      ],
+      "max": [
+        0.03735810334552897,
+        0.9224199063400909,
+        -0.016756335155054456
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:inferior-gluteal-nodes-r",
+    "englishName": "Inferior gluteal nodes",
+    "latinName": null,
+    "system": "linfatico",
+    "layer": "linfatico",
+    "parentCollection": "linfatico",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.037356317206287494,
+        0.9074401163149298,
+        -0.035603643071160145
+      ],
+      "max": [
+        -0.02386946954456291,
+        0.9224199099592193,
+        -0.016756332627050625
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:superior-gluteal-nodes-l",
+    "englishName": "Superior gluteal nodes",
+    "latinName": null,
+    "system": "linfatico",
+    "layer": "linfatico",
+    "parentCollection": "linfatico",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.030731178345212655,
+        0.9153275395674373,
+        -0.039893634834468006
+      ],
+      "max": [
+        0.04646973599817367,
+        0.9346389143602966,
+        -0.019775786045950695
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:superior-gluteal-nodes-r",
+    "englishName": "Superior gluteal nodes",
+    "latinName": null,
+    "system": "linfatico",
+    "layer": "linfatico",
+    "parentCollection": "linfatico",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.04646795173607524,
+        0.9153275344100137,
+        -0.039893637737261095
+      ],
+      "max": [
+        -0.03072938801202166,
+        0.9346389186774596,
+        -0.019775782394182824
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:lateral-sacral-nodes-l",
+    "englishName": "Lateral sacral nodes",
+    "latinName": null,
+    "system": "linfatico",
+    "layer": "linfatico",
+    "parentCollection": "linfatico",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.01397280979539033,
+        0.8808119749718811,
+        -0.07605447020554912
+      ],
+      "max": [
+        0.031064906093777604,
+        0.9339558502682521,
+        -0.03549855429237006
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:lateral-sacral-nodes-r",
+    "englishName": "Lateral sacral nodes",
+    "latinName": null,
+    "system": "linfatico",
+    "layer": "linfatico",
+    "parentCollection": "linfatico",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.031063296684697476,
+        0.8808119783202787,
+        -0.07605446069384018
+      ],
+      "max": [
+        -0.01397120248450669,
+        0.9339558466982615,
+        -0.035498562808916743
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:pararectal-nodes",
+    "englishName": "Pararectal nodes",
+    "latinName": null,
+    "system": "linfatico",
+    "layer": "linfatico",
+    "parentCollection": "linfatico",
+    "side": null,
+    "bbox": {
+      "min": [
+        -0.010240059649266952,
+        0.8077675176702139,
+        -0.05995677811845191
+      ],
+      "max": [
+        0.012797459435395704,
+        0.8227545251855487,
+        -0.04756346991920821
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:lateral-vesical-nodes-l",
+    "englishName": "Lateral vesical nodes",
+    "latinName": null,
+    "system": "linfatico",
+    "layer": "linfatico",
+    "parentCollection": "linfatico",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.020100843478130483,
+        0.8360554730391014,
+        -0.014896077165889556
+      ],
+      "max": [
+        0.038519971459051144,
+        0.8588138294023909,
+        0.01855589381653505
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:lateral-vesical-nodes-r",
+    "englishName": "Lateral vesical nodes",
+    "latinName": null,
+    "system": "linfatico",
+    "layer": "linfatico",
+    "parentCollection": "linfatico",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.03851818296272859,
+        0.8360554749992094,
+        -0.014896079078219085
+      ],
+      "max": [
+        -0.020099060520969346,
+        0.8588138283377844,
+        0.018555892882521435
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:postvesical-nodes",
+    "englishName": "Postvesical nodes",
+    "latinName": null,
+    "system": "linfatico",
+    "layer": "linfatico",
+    "parentCollection": "linfatico",
+    "side": null,
+    "bbox": {
+      "min": [
+        -0.023016991625737983,
+        0.8381672572295307,
+        -0.04432662158080847
+      ],
+      "max": [
+        0.027399236798599395,
+        0.868046631233932,
+        -0.03519213437498317
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:prevesical-nodes",
+    "englishName": "Prevesical nodes",
+    "latinName": null,
+    "system": "linfatico",
+    "layer": "linfatico",
+    "parentCollection": "linfatico",
+    "side": null,
+    "bbox": {
+      "min": [
+        -0.0037837869777941537,
+        0.841255003569956,
+        0.021406812667121248
+      ],
+      "max": [
+        0.0052254141156964405,
+        0.8532915112877597,
+        0.03468298915254753
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:brachiocephalic-nodes",
+    "englishName": "Brachiocephalic nodes",
+    "latinName": null,
+    "system": "linfatico",
+    "layer": "linfatico",
+    "parentCollection": "linfatico",
+    "side": null,
+    "bbox": {
+      "min": [
+        -0.02864905551578515,
+        1.387910743133881,
+        0.009899683755957138
+      ],
+      "max": [
+        -0.014670619082348827,
+        1.4007746907576164,
+        0.031868334014644756
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:inferior-tracheobronchial-nodes",
+    "englishName": "Inferior tracheobronchial nodes",
+    "latinName": null,
+    "system": "linfatico",
+    "layer": "linfatico",
+    "parentCollection": "linfatico",
+    "side": null,
+    "bbox": {
+      "min": [
+        -0.018683274959087316,
+        1.3527042842403847,
+        -0.020908454455696716
+      ],
+      "max": [
+        0.01709955544800154,
+        1.3700772612025873,
+        -0.003576005277886412
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:juxta-oesophageal-nodes",
+    "englishName": "Juxta-oesophageal nodes",
+    "latinName": null,
+    "system": "linfatico",
+    "layer": "linfatico",
+    "parentCollection": "linfatico",
+    "side": null,
+    "bbox": {
+      "min": [
+        -0.002145602228379397,
+        1.2147356231615845,
+        -0.03706108867081431
+      ],
+      "max": [
+        0.002725401015573165,
+        1.4304394577121584,
+        -0.003902827761905146
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:lateral-pericardial-nodes",
+    "englishName": "Lateral pericardial nodes",
+    "latinName": null,
+    "system": "linfatico",
+    "layer": "linfatico",
+    "parentCollection": "linfatico",
+    "side": null,
+    "bbox": {
+      "min": [
+        -0.0366176792770077,
+        1.256689012796248,
+        0.02695780808563689
+      ],
+      "max": [
+        -0.02050778575904516,
+        1.2977548835998651,
+        0.03486530902011213
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:node-of-arch-of-azygos-vein",
+    "englishName": "Node of arch of azygos vein",
+    "latinName": null,
+    "system": "linfatico",
+    "layer": "linfatico",
+    "parentCollection": "linfatico",
+    "side": null,
+    "bbox": {
+      "min": [
+        -0.011964708620210826,
+        1.3548015963654714,
+        -0.00852356299796789
+      ],
+      "max": [
+        -0.009392231057387386,
+        1.3573992861433979,
+        -0.005934148301005657
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:node-of-ligamentum-arteriosum",
+    "englishName": "Node of ligamentum arteriosum",
+    "latinName": null,
+    "system": "linfatico",
+    "layer": "linfatico",
+    "parentCollection": "linfatico",
+    "side": null,
+    "bbox": {
+      "min": [
+        0.02748943973859086,
+        1.3663023020303462,
+        0.0029360858057842837
+      ],
+      "max": [
+        0.03004592752718442,
+        1.3688930327929865,
+        0.005509915874116194
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:paratracheal-thoracic-nodes",
+    "englishName": "Paratracheal thoracic nodes",
+    "latinName": null,
+    "system": "linfatico",
+    "layer": "linfatico",
+    "parentCollection": "linfatico",
+    "side": null,
+    "bbox": {
+      "min": [
+        -0.012919005284040488,
+        1.3721922917852039,
+        -0.011693078808307566
+      ],
+      "max": [
+        0.01291968483384204,
+        1.4187798490606836,
+        0.0031158405879272467
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:prepericardial-nodes",
+    "englishName": "Prepericardial nodes",
+    "latinName": null,
+    "system": "linfatico",
+    "layer": "linfatico",
+    "parentCollection": "linfatico",
+    "side": null,
+    "bbox": {
+      "min": [
+        -0.03035243309591095,
+        1.3695168102024728,
+        0.022178031912725365
+      ],
+      "max": [
+        -0.01959702554798651,
+        1.4078632393462287,
+        0.0366740947198355
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:superior-tracheobronchial-nodes",
+    "englishName": "Superior tracheobronchial nodes",
+    "latinName": null,
+    "system": "linfatico",
+    "layer": "linfatico",
+    "parentCollection": "linfatico",
+    "side": null,
+    "bbox": {
+      "min": [
+        -0.012804142378031326,
+        1.3726323791176023,
+        -0.017241090969199915
+      ],
+      "max": [
+        0.012927380874518784,
+        1.3808069284539652,
+        -0.0010877089575806699
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:intercostal-nodes-l",
+    "englishName": "Intercostal nodes",
+    "latinName": null,
+    "system": "linfatico",
+    "layer": "linfatico",
+    "parentCollection": "linfatico",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.015563875933826802,
+        1.1351288671167592,
+        -0.06426118571970052
+      ],
+      "max": [
+        0.025398792301743925,
+        1.4326608008416244,
+        -0.02269469559437577
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:intercostal-nodes-r",
+    "englishName": "Intercostal nodes",
+    "latinName": null,
+    "system": "linfatico",
+    "layer": "linfatico",
+    "parentCollection": "linfatico",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.02539830849376664,
+        1.1351288738595804,
+        -0.06426119359029074
+      ],
+      "max": [
+        -0.015563403074300323,
+        1.432660807545019,
+        -0.02269463533609655
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:parasternal-nodes-l",
+    "englishName": "Parasternal nodes",
+    "latinName": null,
+    "system": "linfatico",
+    "layer": "linfatico",
+    "parentCollection": "linfatico",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.015928683167497428,
+        1.2407863415442366,
+        0.05876289101449693
+      ],
+      "max": [
+        0.026025029511904538,
+        1.3653505544806392,
+        0.10328550920304268
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:parasternal-nodes-r",
+    "englishName": "Parasternal nodes",
+    "latinName": null,
+    "system": "linfatico",
+    "layer": "linfatico",
+    "parentCollection": "linfatico",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.026024195101490788,
+        1.2407863505151888,
+        0.05876289116440417
+      ],
+      "max": [
+        -0.015927848766064897,
+        1.3653505477471408,
+        0.10328550889904242
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:prevertebral-nodes",
+    "englishName": "Prevertebral nodes",
+    "latinName": null,
+    "system": "linfatico",
+    "layer": "linfatico",
+    "parentCollection": "linfatico",
+    "side": null,
+    "bbox": {
+      "min": [
+        -0.0029092692215813287,
+        1.2147310727861385,
+        -0.03454080098438692
+      ],
+      "max": [
+        0.0030502559130364537,
+        1.4304442378378095,
+        -0.010878640432536637
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:superior-diaphragmatic-nodes",
+    "englishName": "Superior diaphragmatic nodes",
+    "latinName": null,
+    "system": "linfatico",
+    "layer": "linfatico",
+    "parentCollection": "linfatico",
+    "side": null,
+    "bbox": {
+      "min": [
+        -0.030839058277336816,
+        1.2283497933731884,
+        -0.008082609448794548
+      ],
+      "max": [
+        0.018011472223605947,
+        1.2478116166106155,
+        0.033790060443258205
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:intrapulmonary-nodes",
+    "englishName": "Intrapulmonary nodes",
+    "latinName": null,
+    "system": "linfatico",
+    "layer": "linfatico",
+    "parentCollection": "linfatico",
+    "side": null,
+    "bbox": {
+      "min": [
+        -0.0816295302373713,
+        1.2215986348220742,
+        -0.0674801353717155
+      ],
+      "max": [
+        0.1008934122444591,
+        1.4017259393660864,
+        0.0638143582263195
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:palatine-tonsil-l",
+    "englishName": "Palatine tonsil",
+    "latinName": null,
+    "system": "linfatico",
+    "layer": "linfatico",
+    "parentCollection": "linfatico",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.023999963836090876,
+        1.550383750537256,
+        0.02469444366329486
+      ],
+      "max": [
+        0.03153362129428308,
+        1.5602679248124334,
+        0.034398002768627575
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:palatine-tonsil-r",
+    "englishName": "Palatine tonsil",
+    "latinName": null,
+    "system": "linfatico",
+    "layer": "linfatico",
+    "parentCollection": "linfatico",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.031533663053100264,
+        1.5503837487734522,
+        0.02469444534439732
+      ],
+      "max": [
+        -0.024000007193344743,
+        1.5602679217692654,
+        0.03439800464057969
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:spleen",
+    "englishName": "Spleen",
+    "latinName": null,
+    "system": "linfatico",
+    "layer": "linfatico",
+    "parentCollection": "linfatico",
+    "side": null,
+    "bbox": {
+      "min": [
+        0.055631118254961684,
+        1.1263849454768968,
+        -0.051951141096651554
+      ],
+      "max": [
+        0.11387114377110986,
+        1.1966130045405554,
+        0.04311466123908758
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:anterior-inferior-jugular-nodes-l",
+    "englishName": "Anterior inferior jugular nodes",
+    "latinName": null,
+    "system": "linfatico",
+    "layer": "linfatico",
+    "parentCollection": "linfatico",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.0238977800154619,
+        1.4267799001792418,
+        0.01302132097346173
+      ],
+      "max": [
+        0.03541391184941892,
+        1.4703872165477547,
+        0.023958884397279633
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:anterior-inferior-jugular-nodes-r",
+    "englishName": "Anterior inferior jugular nodes",
+    "latinName": null,
+    "system": "linfatico",
+    "layer": "linfatico",
+    "parentCollection": "linfatico",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.035413990578568526,
+        1.4267799469164206,
+        0.013021587289189597
+      ],
+      "max": [
+        -0.02389784998333352,
+        1.470387234938884,
+        0.02395913827497931
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:supratrochlear-nodes-l",
+    "englishName": "Supratrochlear nodes",
+    "latinName": null,
+    "system": "linfatico",
+    "layer": "linfatico",
+    "parentCollection": "linfatico",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.18499951307463783,
+        1.1073248482852158,
+        -0.03791911282734407
+      ],
+      "max": [
+        0.20093689136316104,
+        1.133956231941956,
+        -0.02327482179113645
+      ]
+    },
+    "source": "zanatomy"
+  },
+  {
+    "sid": "za:supratrochlear-nodes-r",
+    "englishName": "Supratrochlear nodes",
+    "latinName": null,
+    "system": "linfatico",
+    "layer": "linfatico",
+    "parentCollection": "linfatico",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.20093627219181892,
+        1.1073248891811927,
+        -0.03791923358277632
+      ],
+      "max": [
+        -0.18499889539415565,
+        1.1339562609323395,
+        -0.0232749494230378
       ]
     },
     "source": "zanatomy"
@@ -35778,6 +39588,98 @@
       ]
     },
     "source": "zanatomy"
+  },
+  {
+    "sid": "za:testis-l",
+    "englishName": "Testis",
+    "latinName": null,
+    "system": "reprodutor",
+    "layer": "visceras",
+    "parentCollection": "reprodutor",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.009499772206161659,
+        0.7474234849214554,
+        0.04282167238767773
+      ],
+      "max": [
+        0.034500290885354834,
+        0.7914234846830368,
+        0.07282283192847341
+      ]
+    },
+    "source": "zanatomy",
+    "esquematico": true
+  },
+  {
+    "sid": "za:epididymis-l",
+    "englishName": "Epididymis",
+    "latinName": null,
+    "system": "reprodutor",
+    "layer": "visceras",
+    "parentCollection": "reprodutor",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.025001830611705723,
+        0.7504234798252583,
+        0.038821334885424504
+      ],
+      "max": [
+        0.034998229514479694,
+        0.7984234802424908,
+        0.05082316610031711
+      ]
+    },
+    "source": "zanatomy",
+    "esquematico": true
+  },
+  {
+    "sid": "za:testis-r",
+    "englishName": "Testis",
+    "latinName": null,
+    "system": "reprodutor",
+    "layer": "visceras",
+    "parentCollection": "reprodutor",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.03450022941806491,
+        0.7474234849214554,
+        0.04282167238767773
+      ],
+      "max": [
+        -0.009499710738871734,
+        0.7914234846830368,
+        0.07282283192847341
+      ]
+    },
+    "source": "zanatomy",
+    "esquematico": true
+  },
+  {
+    "sid": "za:epididymis-r",
+    "englishName": "Epididymis",
+    "latinName": null,
+    "system": "reprodutor",
+    "layer": "visceras",
+    "parentCollection": "reprodutor",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.03499816990983492,
+        0.7504234798252583,
+        0.038821334885424504
+      ],
+      "max": [
+        -0.025001771007060948,
+        0.7984234802424908,
+        0.05082316610031711
+      ]
+    },
+    "source": "zanatomy",
+    "esquematico": true
   },
   {
     "sid": "za:inferior-lobe-of-left-lung",
