@@ -200,6 +200,11 @@ async function inspectGlb(io, filePath) {
       const extras = node.getExtras() || {};
       const name = node.getName() || '(sem nome)';
       const sid = deriveSid(name, extras);
+      if (!/^(fma:[0-9]+|za:[a-z0-9]+(-[a-z0-9]+)*)$/.test(sid)) {
+        // Nome sem nenhuma letra latina (ex.: só símbolos) não gera sid válido: fica fora, com aviso.
+        console.warn(`AVISO: nó "${name}" em ${path.basename(filePath)} sem sid válido (${sid}) — ignorado.`);
+        continue;
+      }
       const nodeBbox = bboxToPlain(getBounds(node));
       fileBbox = mergeBbox(fileBbox, nodeBbox);
       nodes.push({ name, extras, sid, bbox: nodeBbox });
