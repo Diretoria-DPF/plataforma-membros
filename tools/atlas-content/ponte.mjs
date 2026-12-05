@@ -105,6 +105,8 @@ export async function gerar({ hpaZip, cache }) {
   for (const r of tsv(texto)) for (const u of String(r.Uniprot || '').split(',').map((s) => s.trim()).filter(Boolean)) hpa.set(u, r);
 
   const nomesPt = JSON.parse(fs.readFileSync(path.join(AQUI, 'receptoma-nomes-pt.json'), 'utf8'));
+  const arqProt = path.join(AQUI, 'proteinas-pt.json');
+  const nomesProteinas = fs.existsSync(arqProt) ? JSON.parse(fs.readFileSync(arqProt, 'utf8')).nomes : {};
   const celulas = rec.celulas.map((c) => ({ en: c.en, pt: c.pt, cl: c.cl }));
   const tecidos = rec.tecidos.map((t) => ({ en: t.en, pt: t.pt, uberon: t.uberon, sistema: tecSid[t.en]?.sistema || null, sids: tecSid[t.en]?.sids || [] }));
   const idx = (lista, en, novo) => { let i = lista.findIndex((x) => x.en === en); if (i < 0) { lista.push(novo(en)); i = lista.length - 1; } return i; };
@@ -116,6 +118,7 @@ export async function gerar({ hpaZip, cache }) {
     const r = rec.itens.find((x) => x.u === u);
     const h = hpa.get(u);
     const a = { u, g: r?.g || h?.Gene || '', n: r?.n || h?.['Gene description'] || '' };
+    if (nomesProteinas[a.n]) a.p = nomesProteinas[a.n]; // nome em PT (proteinas-pt.json, gerado automaticamente)
     if (r) a.r = 1; // é receptor do receptoma
     const ce = h ? pares(h['RNA single cell type specific nCPM']).map(([n, v]) => [idx(celulas, n, (en) => ({ en, pt: nomesPt.celulas[en] || null, cl: null })), Math.round(v * 10) / 10]) : [];
     const te = h ? pares(h['RNA tissue specific nTPM']).map(([n, v]) => [idx(tecidos, n, (en) => ({ en, pt: nomesPt.tecidos[en] || null, uberon: null, sistema: tecSid[en]?.sistema || null, sids: tecSid[en]?.sids || [] })), Math.round(v * 10) / 10]) : [];
@@ -158,7 +161,7 @@ export async function gerar({ hpaZip, cache }) {
       hpa: rec.fontes.hpa,
       atlas3d: 'tecido → estruturas do 3D por tools/atlas-content/tecido-sid.json'
     },
-    legenda: { alvos: '{u UniProt, g gene, n nome, r receptor, ce [célula, nCPM], te [tecido, nTPM], et especificidade por tecido}', pdb: 'InChIKey → índices de alvos com co-cristal no PDB' },
+    legenda: { alvos: '{u UniProt, g gene, n nome (inglês, UniProt), p nome em PT, r receptor, ce [célula, nCPM], te [tecido, nTPM], et especificidade por tecido}', pdb: 'InChIKey → índices de alvos com co-cristal no PDB' },
     celulas, tecidos, alvos, pdb
   };
   const separado = {

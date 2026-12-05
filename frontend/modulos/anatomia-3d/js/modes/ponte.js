@@ -89,8 +89,8 @@ export function createPonteMode({ bus, fetchJson, base, indiceLab, mostrarCamada
       return h('div', {}, [h('p', {}, [h('strong', { text: caso.nome })]), h('p', { className: 'ponte-ik', text: `InChIKey ${caso.ik}` })]);
     }
     if (etapa === 1) {
-      // Nome da proteína só em PT (fila de tradução); até lá, símbolo do gene e código UniProt.
-      return h('ul', { className: 'ponte-lista' }, caso.alvos.map((a) => linha(`${a.g} (UniProt ${a.u})`,
+      // Nome da proteína em PT (proteinas-pt.json); sem tradução, só o símbolo do gene e o código UniProt (nunca o inglês).
+      return h('ul', { className: 'ponte-lista' }, caso.alvos.map((a) => linha(a.p ? `${a.g} · ${a.p}` : `${a.g} (UniProt ${a.u})`,
         a.acoes.map((x) => `${x.pt} (${x.fonte})`).join('; '), null)));
     }
     if (etapa === 2) {

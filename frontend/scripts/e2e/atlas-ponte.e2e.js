@@ -37,7 +37,7 @@ async function cenario(viewport, theme, capturar) {
       status: document.querySelector('.ponte-status')?.textContent || ''
     }));
     check(estado.modo, `${rotulo}: #ponte= abre o modo Substâncias`);
-    check(estado.alvos.some((t) => /^PTGS1 /.test(t)) && estado.alvos.some((t) => /^PTGS2 /.test(t)), `${rotulo}: AAS → COX-1 e COX-2 (${estado.alvos.join(' | ')})`);
+    check(estado.alvos.some((t) => /^PTGS1 · prostaglandina/.test(t)) && estado.alvos.some((t) => /^PTGS2 · prostaglandina/.test(t)), `${rotulo}: AAS → COX-1 e COX-2 (${estado.alvos.join(' | ')})`);
     check(/inibidor \(ChEMBL\)/.test(estado.acoes), `${rotulo}: ação em português com a fonte`);
     check(estado.trilha.length === 4 && /Alvos/.test(estado.trilha[1]), `${rotulo}: trilha com 4 etapas e contadores (${estado.trilha.join(' › ')})`);
     await frame.waitForFunction(() => /estrutura\(s\) acesa\(s\) no 3D/.test(document.querySelector('.ponte-status')?.textContent || ''), null, { timeout: 60000 }).catch(() => {});

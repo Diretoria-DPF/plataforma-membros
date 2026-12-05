@@ -30,7 +30,11 @@ const SISTEMA = 'Você é tradutor técnico de bioquímica para português do Br
 /** Normaliza a saída do modelo: hífens especiais, grafia europeia, espaços, inicial minúscula (exceto sigla). */
 export function normalizar(t) {
   let s = String(t || '').replace(/[‐-–−]/g, '-').replace(/ /g, ' ').replace(/\s+/g, ' ').trim();
-  const pares = [[/catiónic/g, 'catiônic'], [/aniónic/g, 'aniônic'], [/iónic/g, 'iônic'], [/protéic/g, 'proteic'], [/génic/g, 'gênic'], [/ómic/g, 'ômic'], [/fosfolipas/g, 'fosfolipas']];
+  const pares = [[/catiónic/g, 'catiônic'], [/aniónic/g, 'aniônic'], [/iónic/g, 'iônic'], [/protéic/g, 'proteic'], [/génic/g, 'gênic'], [/ómic/g, 'ômic'], [/interferão/g, 'interferon'], [/oxygenas/g, 'oxigenas'], [/cadherin/g, 'caderin'], [/protocaderin/g, 'protocaderin'],
+    [/quinase (tirosina|serina\/treonina|serina-treonina)/g, '$1 quinase'], [/lipoxigenase (\d+)-aracídica/g, 'araquidonato $1-lipoxigenase'],
+    [/lipoxigenase (\d+[A-Z]?)-aracídica/g, 'araquidonato $1-lipoxigenase'], [/aracídic[oa]/g, 'araquidônico'], [/ de não-receptor/g, ' não receptora'],
+    [/ sem receptor\b/g, ' não receptora'], [/glutationa S-transferase/g, 'glutationa S-transferase'], [/\bfator de elongação\b/g, 'fator de alongamento'],
+    [/receptor Toll-like/g, 'receptor do tipo Toll'], [/tipo-?(\d+)-like/g, 'semelhante ao tipo $1'], [/([\p{L}\d]+)-like/gu, 'semelhante a $1']];
   for (const [a, b] of pares) s = s.replace(a, b);
   if (/^[A-ZÁÉÍÓÚÂÊÔÃÕÇ][a-záéíóúâêôãõç]/.test(s)) s = s[0].toLowerCase() + s.slice(1);
   return s;

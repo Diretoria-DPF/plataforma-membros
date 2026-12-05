@@ -23,6 +23,8 @@ test('ponte.json não carrega nada do ChEMBL e aponta só para o que existe', ()
   const sids = new Set((Array.isArray(s3d) ? s3d : s3d.structures || Object.values(s3d)).map((e) => e.sid));
   for (const t of p.tecidos) { for (const s of t.sids) assert.ok(sids.has(s), `sid inexistente: ${s}`); }
   for (const [ik, l] of Object.entries(p.pdb)) { assert.ok(cat.has(ik)); for (const a of l) assert.ok(p.alvos[a]); }
+  const semPt = p.alvos.filter((a) => a.n && !a.p).length;
+  assert.ok(semPt / p.alvos.length < 0.02, `alvos sem nome em PT: ${semPt}`);
   for (const a of p.alvos) {
     for (const [c] of a.ce || []) assert.ok(p.celulas[c]?.pt, `célula sem PT: ${p.celulas[c]?.en}`);
     for (const [t] of a.te || []) assert.ok(p.tecidos[t]?.pt, `tecido sem PT: ${p.tecidos[t]?.en}`);
