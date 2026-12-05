@@ -71,3 +71,5 @@ body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, san
 .cs-ordem { display: inline-flex; align-items: center; gap: 8px; margin-left: auto; }
 .cs-ordem .cs-entrada { width: auto; min-height: 44px; }
 #csMais { margin: 12px 0; }
+.cs-alvos-lista ul { margin: 2px 0 6px; }
+.cs-atlas { color: var(--cs-destaque, inherit); font-weight: 600; }

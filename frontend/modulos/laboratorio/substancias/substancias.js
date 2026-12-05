@@ -24,17 +24,23 @@
   var estado = { itens: [], porId: {}, familia: '', exigir: '', ordem: '', limite: 30, atual: null, fontes: {}, visor: null, fotos: {} };
 
   // Chaves com alvo na ponte do Atlas (ponte.json: PDB; ponte-chembl.json: ChEMBL), lidas uma vez e só quando a ficha abre.
-  var chavesPonte = null;
-  function temAlvoNoCorpo(ik) {
-    if (!chavesPonte) {
+  var dadosPonte = null;
+  function lerPonte() {
+    if (!dadosPonte) {
       var base = '../../anatomia-3d/data/atlas/';
       var ler = function (arq) { return fetch(base + arq).then(function (r) { return r.ok ? r.json() : {}; }).catch(function () { return {}; }); };
-      chavesPonte = Promise.all([ler('ponte.json'), ler('ponte-chembl.json')]).then(function (d) {
-        return new Set(Object.keys((d[0] && d[0].pdb) || {}).concat(Object.keys((d[1] && d[1].mec) || {})));
+      dadosPonte = Promise.all([ler('ponte.json'), ler('ponte-chembl.json'), fetch(window.LAB_CATALOGO_BASE + 'atlas-molecular.json').then(function (r) { return r.ok ? r.json() : {}; }).catch(function () { return {}; })]).then(function (d) {
+        var nervoso = d[2] && d[2].nervoso && d[2].nervoso.uniprot;
+        return {
+          chaves: new Set(Object.keys((d[0] && d[0].pdb) || {}).concat(Object.keys((d[1] && d[1].mec) || {}))),
+          alvos: (d[0] && d[0].alvos) || [], mec: (d[1] && d[1].mec) || {}, acoes: (d[1] && d[1].acoes) || {},
+          nervoso: new Set(nervoso || []),
+        };
       });
     }
-    return chavesPonte.then(function (s) { return s.has(ik); });
+    return dadosPonte;
   }
+  function temAlvoNoCorpo(ik) { return lerPonte().then(function (p) { return p.chaves.has(ik); }); }
 
   function h(tag, attrs) {
     var e = document.createElement(tag);
@@ -278,8 +284,27 @@
         h('ul', { class: 'cs-lista' },
           chembl.dados.fase_max != null ? h('li', { text: 'Fase máxima de desenvolvimento: ' + num(chembl.dados.fase_max, 1) }) : null,
           chembl.dados.primeira_aprovacao ? h('li', { text: 'Primeira aprovação: ' + chembl.dados.primeira_aprovacao }) : null,
-          (chembl.dados.mecanismos || []).slice(0, 5).map(function (m) { return h('li', { text: m.moa + (m.tipo ? ' (' + m.tipo.toLowerCase() + ')' : '') }); })),
+          chembl.dados.mecanismos && chembl.dados.mecanismos.length ? h('li', { text: 'Mecanismos e alvos: na seção "Alvos", logo abaixo.' }) : null),
         h('p', { class: 'cs-fonte', text: chembl.atribuicao })) : null);
+
+    // Alvos: cada mecanismo do ChEMBL com tipo de ação e, quando a ponte do Atlas traz, nome do alvo, gene e UniProt.
+    var temMec = chembl && chembl.dados.mecanismos && chembl.dados.mecanismos.length;
+    var blocoAlvos = temMec ? h('section', { class: 'cs-alvos', id: 'csAlvos', hidden: '' }) : null;
+    if (blocoAlvos) lerPonte().then(function (p) {
+      var itens = C.alvosDaFicha(chembl.dados.mecanismos, p.mec[f.id], p.alvos, p.acoes, p.nervoso).slice(0, 8);
+      if (!itens.length || estado.atual !== f.id) return;
+      blocoAlvos.appendChild(h('h3', { text: 'Alvos' }));
+      blocoAlvos.appendChild(h('ul', { class: 'cs-lista cs-alvos-lista' }, itens.map(function (m) {
+        return h('li', null,
+          h('strong', { text: m.moa }), m.acao ? h('span', { class: 'cs-fonte', text: ' · ação: ' + m.acao }) : null,
+          m.alvos.length ? h('ul', { class: 'cs-lista' }, m.alvos.map(function (a) {
+            return h('li', null, [a.nome, a.gene ? 'gene ' + a.gene : '', 'UniProt ' + a.uniprot].filter(Boolean).join(' · '),
+              a.noAtlas ? h('span', { class: 'cs-atlas', text: ' · Também no Atlas (sistema nervoso)' }) : null);
+          })) : h('span', { class: 'cs-fonte', text: m.chembl ? ' · alvo ChEMBL ' + m.chembl : '' }));
+      })));
+      blocoAlvos.appendChild(h('p', { class: 'cs-fonte', text: 'Fonte: ChEMBL (' + chembl.licenca + '), com nomes e códigos de alvo do UniProt (CC BY 4.0). Conteúdo de referência automático, copiado das fontes: confira antes de usar.' }));
+      blocoAlvos.hidden = false;
+    });
 
     var faixas = C.faixasPorVia(f);
     var formulacao = faixas.length ? secao('Uso em formulação',
@@ -334,7 +359,7 @@
       ghs && ghs.pictogramas.length ? linhaSimples('Perigos (GHS)', ghs.pictogramas.map(function (p) { return C.PICTOGRAMAS[p] || p; }).join('; ')) : null]));
 
     var todos = h('details', { class: 'cs-mais', id: 'csTodos' }, h('summary', { text: 'Todos os dados, com fonte e referência' }),
-      ident, fisico, seguranca, farmaco);
+      ident, fisico, seguranca, farmaco, blocoAlvos);
     var creditos = h('details', { class: 'cs-mais', id: 'csCreditos' }, h('summary', { text: 'Créditos e fontes desta ficha' }),
       fontes,
       h('section', null, h('h3', { text: 'Ilustrações' }), h('ul', { class: 'cs-lista' },

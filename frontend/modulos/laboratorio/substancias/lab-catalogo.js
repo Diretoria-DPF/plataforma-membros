@@ -199,7 +199,35 @@
     });
   }
 
+  /**
+   * Alvos de uma substância: junta cada mecanismo do ChEMBL (moa, tipo de ação, alvo ChEMBL) aos alvos com UniProt/gene
+   * da ponte do Atlas (ponte-chembl.json: [índice do alvo, tipo, alvo ChEMBL]; ponte.json: alvos[i] = {u, g, n, p}).
+   * Sem dado, nada é inventado: o mecanismo sai só com o que a fonte trouxe. `uniprotAtlas` marca os que o Atlas já cobre.
+   */
+  function alvosDaFicha(mecanismos, ligacoes, alvosPonte, acoes, uniprotAtlas) {
+    var noAtlas = uniprotAtlas instanceof Set ? uniprotAtlas : new Set(uniprotAtlas || []);
+    var vistos = {};
+    var saida = [];
+    (Array.isArray(mecanismos) ? mecanismos : []).forEach(function (m) {
+      if (!m || !m.moa) return;
+      var chave = [m.moa, m.tipo || '', m.alvo || ''].join('|');
+      if (vistos[chave]) return;
+      vistos[chave] = true;
+      var us = {};
+      var alvos = [];
+      (Array.isArray(ligacoes) ? ligacoes : []).forEach(function (x) {
+        var a = alvosPonte && alvosPonte[x[0]];
+        if (!a || !a.u || x[2] !== m.alvo || us[a.u]) return;
+        us[a.u] = true;
+        alvos.push({ uniprot: a.u, gene: a.g || '', nome: a.p || a.n || '', noAtlas: noAtlas.has(a.u) });
+      });
+      saida.push({ moa: m.moa, acao: m.tipo ? ((acoes && acoes[m.tipo]) || String(m.tipo).toLowerCase()) : '', chembl: m.alvo || '', alvos: alvos });
+    });
+    return saida;
+  }
+
   return {
+    alvosDaFicha: alvosDaFicha,
     FAMILIAS: FAMILIAS, ROTULO_FAMILIA: ROTULO_FAMILIA, PICTOGRAMAS: PICTOGRAMAS,
     normalizar: normalizar, item: item, nomeExibido: nomeExibido, buscar: buscar, expandir3d: expandir3d, paraSdf: paraSdf,
     textoVisivel: textoVisivel, ingredienteFormulacao: ingredienteFormulacao, faixasPorVia: faixasPorVia,
