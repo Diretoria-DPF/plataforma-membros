@@ -6,6 +6,7 @@
  */
 
 import { SYSTEMS, LAYERS } from '../core/contracts.js';
+import { temAbaMolecular, itensValidos, filtrarItens, agruparPorCategoria, textoDoItem, localizacaoUnica, nomeDaFonte } from '../core/molecular.js';
 
 /**
  * Cria um objeto com os métodos da ficha.
@@ -35,7 +36,7 @@ export function plainFacts(entry, { systemLabel = '', layerLabel = '', sideLabel
 
 const SIDE_LABEL = { l: 'Esquerdo', L: 'Esquerdo', r: 'Direito', R: 'Direito' };
 
-export function createInfoCard(container, { onAction = () => {}, tts = false, isPinned = null, sem3d = false } = {}) {
+export function createInfoCard(container, { onAction = () => {}, tts = false, isPinned = null, sem3d = false, loadMolecular = null } = {}) {
   const { h, setHtml, clear: clearEl, safeUrl } = window.LaiftDom;
 
   let currentEntry = null;
@@ -182,6 +183,7 @@ export function createInfoCard(container, { onAction = () => {}, tts = false, is
       { id: 'anatomia', label: 'Anatomia' },
       { id: 'histologia', label: 'Histologia & Células' },
       { id: 'clinica', label: 'Clínica' },
+      { id: 'molecular', label: 'Molecular' },
       { id: 'referencias', label: 'Referências' },
     ];
 
@@ -190,6 +192,7 @@ export function createInfoCard(container, { onAction = () => {}, tts = false, is
       anatomia: currentContent && currentContent.anatomy,
       histologia: currentContent && currentContent.histology,
       clinica: currentContent && currentContent.clinical && currentContent.clinical.length > 0,
+      molecular: !!loadMolecular && !!currentEntry && temAbaMolecular(currentEntry.system),
       referencias: true, // sempre mostra
     };
 
@@ -352,9 +355,72 @@ export function createInfoCard(container, { onAction = () => {}, tts = false, is
       contentBox.contentArea.appendChild(renderHistologia());
     } else if (currentTabId === 'clinica') {
       contentBox.contentArea.appendChild(renderClinica());
+    } else if (currentTabId === 'molecular') {
+      contentBox.contentArea.appendChild(renderMolecular());
     } else if (currentTabId === 'referencias') {
       contentBox.contentArea.appendChild(renderReferencias());
     }
+  }
+
+  /**
+   * Aba Molecular (sistema nervoso): catálogo de referência agrupado por categoria.
+   * Não há ligação estrutura→molécula; os textos vêm das fontes, em inglês.
+   */
+  function renderMolecular() {
+    const section = h('div', { className: 'atlas-card-tab-content atlas-mol' });
+    const sys = currentEntry && currentEntry.system;
+    const tabEntry = currentEntry;
+    section.appendChild(h('p', { className: 'atlas-mol-intro', text: 'Conteúdo de referência do sistema nervoso: moléculas importantes para o sistema como um todo, sem ligação com esta estrutura específica.' }));
+    const lista = h('div', { className: 'atlas-mol-lista', 'aria-live': 'polite' });
+    const aviso = (txt) => { clearEl(lista); lista.appendChild(h('p', { className: 'atlas-card-empty', text: txt })); };
+    aviso('Carregando moléculas…');
+    Promise.resolve().then(() => loadMolecular(sys)).then((dados) => {
+      if (currentEntry !== tabEntry || currentTabId !== 'molecular') return;
+      const itens = itensValidos(dados);
+      if (!itens.length) { aviso('Nenhuma molécula disponível.'); return; }
+      const busca = h('input', { type: 'search', className: 'atlas-mol-busca', placeholder: 'Filtrar por nome ou gene', 'aria-label': 'Filtrar moléculas por nome ou gene' });
+      const pinta = () => {
+        clearEl(lista);
+        const grupos = agruparPorCategoria(filtrarItens(itens, busca.value));
+        if (!grupos.length) { lista.appendChild(h('p', { className: 'atlas-card-empty', text: 'Nenhuma molécula encontrada.' })); return; }
+        grupos.forEach((g) => lista.appendChild(renderGrupoMolecular(g)));
+      };
+      busca.addEventListener('input', pinta);
+      section.insertBefore(busca, lista);
+      pinta();
+    }).catch(() => { if (currentEntry === tabEntry) aviso('Não foi possível carregar as moléculas agora.'); });
+    section.appendChild(lista);
+    return section;
+  }
+
+  function renderGrupoMolecular(grupo) {
+    const box = h('div', { className: 'atlas-card-field-group atlas-mol-grupo', 'data-categoria': grupo.id });
+    box.appendChild(h('h4', { className: 'atlas-card-field-label', text: `${grupo.label} (${grupo.itens.length})` }));
+    grupo.itens.forEach((i) => {
+      const card = h('article', { className: 'atlas-mol-item', 'data-mol-id': i.id, 'data-status': (i.revisao && i.revisao.status) || '' });
+      card.appendChild(h('h5', { className: 'atlas-mol-nome', text: i.nome_pt || i.nome_en }));
+      if (i.nome_pt && i.nome_en) card.appendChild(h('p', { className: 'atlas-mol-meta', text: i.nome_en }));
+      if (i.gene) card.appendChild(h('p', { className: 'atlas-mol-meta', text: `Gene: ${i.gene}` }));
+      const texto = textoDoItem(i);
+      if (texto) {
+        card.appendChild(h('p', { className: 'atlas-mol-texto', lang: 'en', text: texto }));
+        card.appendChild(h('p', { className: 'atlas-mol-origem', text: 'Texto da fonte, em inglês.' }));
+      }
+      const loc = localizacaoUnica(i);
+      if (loc.length) card.appendChild(h('p', { className: 'atlas-mol-meta', lang: 'en', text: `Localização subcelular: ${loc.join(', ')}` }));
+      if (i.tecidos_en) card.appendChild(h('p', { className: 'atlas-mol-meta', lang: 'en', text: `Tecidos: ${i.tecidos_en}` }));
+      const f = i.fonte || {};
+      const url = f.url && safeUrl(f.url);
+      const rodape = h('p', { className: 'atlas-mol-fonte' });
+      rodape.appendChild(h('span', { text: 'Fonte: ' }));
+      rodape.appendChild(url
+        ? h('a', { href: url, className: 'atlas-card-link', target: '_blank', rel: 'noopener noreferrer', text: nomeDaFonte(f) || url })
+        : h('span', { text: nomeDaFonte(f) }));
+      rodape.appendChild(h('span', { className: 'atlas-mol-licenca', text: ` · Licença: ${f.licenca || 'não informada'}` }));
+      card.appendChild(rodape);
+      box.appendChild(card);
+    });
+    return box;
   }
 
   function renderResumo() {

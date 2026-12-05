@@ -21,20 +21,26 @@
   if (!C || !termo || !lista || !painel) return;
   window.LAB_CATALOGO_BASE = window.LAB_CATALOGO_BASE || '../catalogo/';
 
-  var estado = { itens: [], porId: {}, familia: '', atual: null, fontes: {}, visor: null, fotos: {} };
+  var estado = { itens: [], porId: {}, familia: '', exigir: '', ordem: '', limite: 30, atual: null, fontes: {}, visor: null, fotos: {} };
 
   // Chaves com alvo na ponte do Atlas (ponte.json: PDB; ponte-chembl.json: ChEMBL), lidas uma vez e só quando a ficha abre.
-  var chavesPonte = null;
-  function temAlvoNoCorpo(ik) {
-    if (!chavesPonte) {
+  var dadosPonte = null;
+  function lerPonte() {
+    if (!dadosPonte) {
       var base = '../../anatomia-3d/data/atlas/';
       var ler = function (arq) { return fetch(base + arq).then(function (r) { return r.ok ? r.json() : {}; }).catch(function () { return {}; }); };
-      chavesPonte = Promise.all([ler('ponte.json'), ler('ponte-chembl.json')]).then(function (d) {
-        return new Set(Object.keys((d[0] && d[0].pdb) || {}).concat(Object.keys((d[1] && d[1].mec) || {})));
+      dadosPonte = Promise.all([ler('ponte.json'), ler('ponte-chembl.json'), fetch(window.LAB_CATALOGO_BASE + 'atlas-molecular.json').then(function (r) { return r.ok ? r.json() : {}; }).catch(function () { return {}; })]).then(function (d) {
+        var nervoso = d[2] && d[2].nervoso && d[2].nervoso.uniprot;
+        return {
+          chaves: new Set(Object.keys((d[0] && d[0].pdb) || {}).concat(Object.keys((d[1] && d[1].mec) || {}))),
+          alvos: (d[0] && d[0].alvos) || [], mec: (d[1] && d[1].mec) || {}, acoes: (d[1] && d[1].acoes) || {},
+          nervoso: new Set(nervoso || []),
+        };
       });
     }
-    return chavesPonte.then(function (s) { return s.has(ik); });
+    return dadosPonte;
   }
+  function temAlvoNoCorpo(ik) { return lerPonte().then(function (p) { return p.chaves.has(ik); }); }
 
   function h(tag, attrs) {
     var e = document.createElement(tag);
@@ -97,7 +103,7 @@
 
   // ---------- resultados ----------
   function renderResultados() {
-    var achados = C.buscar(estado.itens, termo.value, { familia: estado.familia || undefined, limite: 30 });
+    var achados = C.buscar(estado.itens, termo.value, { familia: estado.familia || undefined, exigir: estado.exigir || undefined, ordem: estado.ordem || undefined, limite: estado.limite });
     limpar(lista);
     achados.forEach(function (it) {
       var foto = estado.fotos[it.id];
@@ -119,8 +125,10 @@
     });
     var q = termo.value.trim();
     status.textContent = q
-      ? (achados.length ? achados.length + (achados.length === 30 ? '+' : '') + ' resultado(s) para "' + q + '".' : 'Nada encontrado para "' + q + '".')
-      : estado.itens.length.toLocaleString('pt-BR') + ' substâncias no catálogo. Digite para buscar.';
+      ? (achados.total ? achados.total.toLocaleString('pt-BR') + ' resultado(s) para "' + q + '".' : 'Nada encontrado para "' + q + '".')
+      : (estado.exigir || estado.familia ? achados.total.toLocaleString('pt-BR') + ' substância(s) com esses filtros.' : estado.itens.length.toLocaleString('pt-BR') + ' substâncias no catálogo. Digite para buscar.');
+    var mais = el('csMais');
+    if (mais) { mais.hidden = achados.length >= achados.total; mais.textContent = 'Mostrar mais (' + achados.length + ' de ' + achados.total.toLocaleString('pt-BR') + ')'; }
   }
 
   var espera = null;
@@ -128,10 +136,28 @@
   Array.prototype.forEach.call(document.querySelectorAll('.cs-filtro'), function (b) {
     b.addEventListener('click', function () {
       estado.familia = b.getAttribute('data-familia');
+      estado.limite = 30;
       Array.prototype.forEach.call(document.querySelectorAll('.cs-filtro'), function (x) { x.setAttribute('aria-pressed', String(x === b)); });
       renderResultados();
     });
   });
+
+  // Filtros por tipo de dado (letras das flags do índice), ordem e "mostrar mais".
+  Array.prototype.forEach.call(document.querySelectorAll('.cs-flag'), function (b) {
+    b.addEventListener('click', function () {
+      var f = b.getAttribute('data-flag');
+      var on = b.getAttribute('aria-pressed') !== 'true';
+      b.setAttribute('aria-pressed', String(on));
+      estado.exigir = estado.exigir.replace(f, '') + (on ? f : '');
+      estado.limite = 30;
+      renderResultados();
+    });
+  });
+  var ordemSel = el('csOrdem');
+  if (ordemSel) ordemSel.addEventListener('change', function () { estado.ordem = ordemSel.value; estado.limite = 30; renderResultados(); });
+  var maisBtn = el('csMais');
+  if (maisBtn) maisBtn.addEventListener('click', function () { estado.limite += 60; renderResultados(); });
+  termo.addEventListener('input', function () { estado.limite = 30; });
 
   // ---------- ficha ----------
   function linha(rotulo, valor, fonte) {
@@ -258,8 +284,27 @@
         h('ul', { class: 'cs-lista' },
           chembl.dados.fase_max != null ? h('li', { text: 'Fase máxima de desenvolvimento: ' + num(chembl.dados.fase_max, 1) }) : null,
           chembl.dados.primeira_aprovacao ? h('li', { text: 'Primeira aprovação: ' + chembl.dados.primeira_aprovacao }) : null,
-          (chembl.dados.mecanismos || []).slice(0, 5).map(function (m) { return h('li', { text: m.moa + (m.tipo ? ' (' + m.tipo.toLowerCase() + ')' : '') }); })),
+          chembl.dados.mecanismos && chembl.dados.mecanismos.length ? h('li', { text: 'Mecanismos e alvos: na seção "Alvos", logo abaixo.' }) : null),
         h('p', { class: 'cs-fonte', text: chembl.atribuicao })) : null);
+
+    // Alvos: cada mecanismo do ChEMBL com tipo de ação e, quando a ponte do Atlas traz, nome do alvo, gene e UniProt.
+    var temMec = chembl && chembl.dados.mecanismos && chembl.dados.mecanismos.length;
+    var blocoAlvos = temMec ? h('section', { class: 'cs-alvos', id: 'csAlvos', hidden: '' }) : null;
+    if (blocoAlvos) lerPonte().then(function (p) {
+      var itens = C.alvosDaFicha(chembl.dados.mecanismos, p.mec[f.id], p.alvos, p.acoes, p.nervoso).slice(0, 8);
+      if (!itens.length || estado.atual !== f.id) return;
+      blocoAlvos.appendChild(h('h3', { text: 'Alvos' }));
+      blocoAlvos.appendChild(h('ul', { class: 'cs-lista cs-alvos-lista' }, itens.map(function (m) {
+        return h('li', null,
+          h('strong', { text: m.moa }), m.acao ? h('span', { class: 'cs-fonte', text: ' · ação: ' + m.acao }) : null,
+          m.alvos.length ? h('ul', { class: 'cs-lista' }, m.alvos.map(function (a) {
+            return h('li', null, [a.nome, a.gene ? 'gene ' + a.gene : '', 'UniProt ' + a.uniprot].filter(Boolean).join(' · '),
+              a.noAtlas ? h('span', { class: 'cs-atlas', text: ' · Também no Atlas (sistema nervoso)' }) : null);
+          })) : h('span', { class: 'cs-fonte', text: m.chembl ? ' · alvo ChEMBL ' + m.chembl : '' }));
+      })));
+      blocoAlvos.appendChild(h('p', { class: 'cs-fonte', text: 'Fonte: ChEMBL (' + chembl.licenca + '), com nomes e códigos de alvo do UniProt (CC BY 4.0). Conteúdo de referência automático, copiado das fontes: confira antes de usar.' }));
+      blocoAlvos.hidden = false;
+    });
 
     var faixas = C.faixasPorVia(f);
     var formulacao = faixas.length ? secao('Uso em formulação',
@@ -314,7 +359,7 @@
       ghs && ghs.pictogramas.length ? linhaSimples('Perigos (GHS)', ghs.pictogramas.map(function (p) { return C.PICTOGRAMAS[p] || p; }).join('; ')) : null]));
 
     var todos = h('details', { class: 'cs-mais', id: 'csTodos' }, h('summary', { text: 'Todos os dados, com fonte e referência' }),
-      ident, fisico, seguranca, farmaco);
+      ident, fisico, seguranca, farmaco, blocoAlvos);
     var creditos = h('details', { class: 'cs-mais', id: 'csCreditos' }, h('summary', { text: 'Créditos e fontes desta ficha' }),
       fontes,
       h('section', null, h('h3', { text: 'Ilustrações' }), h('ul', { class: 'cs-lista' },

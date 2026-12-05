@@ -48,7 +48,7 @@
 
   /**
    * Busca no índice: pontua começo de nome PT > começo de nome EN > palavra > sinônimo > fórmula; RENAME desempata.
-   * @param {Array} itens linhas do índice; @param {string} termo; @param {{familia?:string, limite?:number}} op
+   * @param {Array} itens linhas do índice; @param {string} termo; @param {{familia?:string, limite?:number, exigir?:string, ordem?:string}} op (exigir: letras de flags que o item precisa ter; ordem: 'nome' ou relevância; o resultado traz .total)
    */
   function buscar(itens, termo, op) {
     op = op || {};
@@ -58,6 +58,7 @@
     for (var i = 0; i < itens.length; i++) {
       var it = Array.isArray(itens[i]) ? item(itens[i]) : itens[i];
       if (op.familia && it.familia !== op.familia) continue;
+      if (op.exigir && !String(op.exigir).split('').every(function (f) { return it.flags.indexOf(f) !== -1; })) continue;
       var p = 0;
       if (!q) p = 1;
       else {
@@ -74,8 +75,11 @@
       }
       if (p > 0) out.push({ p: p + (it.rename ? 5 : 0), i: i, it: it });
     }
-    out.sort(function (a, b) { return b.p - a.p || a.i - b.i; });
-    return out.slice(0, limite).map(function (x) { return x.it; });
+    if (op.ordem === 'nome') out.sort(function (a, b) { return nomeExibido(a.it).localeCompare(nomeExibido(b.it), 'pt-BR') || a.i - b.i; });
+    else out.sort(function (a, b) { return b.p - a.p || a.i - b.i; });
+    var res = out.slice(0, limite).map(function (x) { return x.it; });
+    res.total = out.length;
+    return res;
   }
 
   /** Inverso do compactar3d do pipeline: {e:"CClNO", c:[delta ×100], b:[i,j,ordem]} → {e:[], x:[], b:[]}. */
@@ -195,7 +199,35 @@
     });
   }
 
+  /**
+   * Alvos de uma substância: junta cada mecanismo do ChEMBL (moa, tipo de ação, alvo ChEMBL) aos alvos com UniProt/gene
+   * da ponte do Atlas (ponte-chembl.json: [índice do alvo, tipo, alvo ChEMBL]; ponte.json: alvos[i] = {u, g, n, p}).
+   * Sem dado, nada é inventado: o mecanismo sai só com o que a fonte trouxe. `uniprotAtlas` marca os que o Atlas já cobre.
+   */
+  function alvosDaFicha(mecanismos, ligacoes, alvosPonte, acoes, uniprotAtlas) {
+    var noAtlas = uniprotAtlas instanceof Set ? uniprotAtlas : new Set(uniprotAtlas || []);
+    var vistos = {};
+    var saida = [];
+    (Array.isArray(mecanismos) ? mecanismos : []).forEach(function (m) {
+      if (!m || !m.moa) return;
+      var chave = [m.moa, m.tipo || '', m.alvo || ''].join('|');
+      if (vistos[chave]) return;
+      vistos[chave] = true;
+      var us = {};
+      var alvos = [];
+      (Array.isArray(ligacoes) ? ligacoes : []).forEach(function (x) {
+        var a = alvosPonte && alvosPonte[x[0]];
+        if (!a || !a.u || x[2] !== m.alvo || us[a.u]) return;
+        us[a.u] = true;
+        alvos.push({ uniprot: a.u, gene: a.g || '', nome: a.p || a.n || '', noAtlas: noAtlas.has(a.u) });
+      });
+      saida.push({ moa: m.moa, acao: m.tipo ? ((acoes && acoes[m.tipo]) || String(m.tipo).toLowerCase()) : '', chembl: m.alvo || '', alvos: alvos });
+    });
+    return saida;
+  }
+
   return {
+    alvosDaFicha: alvosDaFicha,
     FAMILIAS: FAMILIAS, ROTULO_FAMILIA: ROTULO_FAMILIA, PICTOGRAMAS: PICTOGRAMAS,
     normalizar: normalizar, item: item, nomeExibido: nomeExibido, buscar: buscar, expandir3d: expandir3d, paraSdf: paraSdf,
     textoVisivel: textoVisivel, ingredienteFormulacao: ingredienteFormulacao, faixasPorVia: faixasPorVia,

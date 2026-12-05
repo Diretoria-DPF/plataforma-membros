@@ -1,0 +1,745 @@
+{
+ "gerado_por": "tools/atlas-content/coletar-molecular.mjs",
+ "licencas": {
+  "uniprot": "CC BY 4.0",
+  "chebi": "CC BY 4.0"
+ },
+ "itens": [
+  {
+   "id": "uniprot:P22303",
+   "categoria": "enzima",
+   "gene": "ACHE",
+   "nome_en": "Acetylcholinesterase",
+   "funcao_en": "Hydrolyzes rapidly the acetylcholine neurotransmitter released into the synaptic cleft allowing to terminate the signal transduction at the neuromuscular junction. Role in neuronal apoptosis",
+   "localizacao_subcelular": [
+    "Synapse",
+    "Secreted",
+    "Cell membrane",
+    "Nucleus",
+    "Cell membrane"
+   ],
+   "tecidos_en": "Isoform H is highly expressed in erythrocytes",
+   "fonte": {
+    "nome": "UniProtKB (revisado, Swiss-Prot)",
+    "url": "https://www.uniprot.org/uniprotkb/P22303",
+    "licenca": "CC BY 4.0"
+   },
+   "revisao": {
+    "status": "auto-draft"
+   }
+  },
+  {
+   "id": "uniprot:P06276",
+   "categoria": "enzima",
+   "gene": "BCHE",
+   "nome_en": "Cholinesterase",
+   "funcao_en": "Esterase with broad substrate specificity. Contributes to the inactivation of the neurotransmitter acetylcholine. Can degrade neurotoxic organophosphate esters",
+   "localizacao_subcelular": [
+    "Secreted"
+   ],
+   "tecidos_en": "Detected in blood plasma (at protein level). Present in most cells except erythrocytes",
+   "fonte": {
+    "nome": "UniProtKB (revisado, Swiss-Prot)",
+    "url": "https://www.uniprot.org/uniprotkb/P06276",
+    "licenca": "CC BY 4.0"
+   },
+   "revisao": {
+    "status": "auto-draft"
+   }
+  },
+  {
+   "id": "uniprot:P21397",
+   "categoria": "enzima",
+   "gene": "MAOA",
+   "nome_en": "Amine oxidase [flavin-containing] A",
+   "funcao_en": "Catalyzes the oxidative deamination of primary and some secondary amine such as neurotransmitters, with concomitant reduction of oxygen to hydrogen peroxide and has important functions in the metabolism of neuroactive and vasoactive amines in the central nervous system and peripheral tissues (PubMed:18391214, PubMed:20493079, PubMed:24169519, PubMed:8316221). Preferentially oxidizes serotonin (PubMed:20493079, PubMed:24169519). Also catalyzes the oxidative deamination of kynuramine to 3-(2-aminophenyl)-3-oxopropanal that can spontaneously condense to 4-hydroxyquinoline (By similarity)",
+   "localizacao_subcelular": [
+    "Mitochondrion outer membrane"
+   ],
+   "tecidos_en": "Heart, liver, duodenum, blood vessels and kidney",
+   "fonte": {
+    "nome": "UniProtKB (revisado, Swiss-Prot)",
+    "url": "https://www.uniprot.org/uniprotkb/P21397",
+    "licenca": "CC BY 4.0"
+   },
+   "revisao": {
+    "status": "auto-draft"
+   }
+  },
+  {
+   "id": "uniprot:P27338",
+   "categoria": "enzima",
+   "gene": "MAOB",
+   "nome_en": "Amine oxidase [flavin-containing] B",
+   "funcao_en": "Catalyzes the oxidative deamination of primary and some secondary amines such as neurotransmitters, and exogenous amines including the tertiary amine, neurotoxin 1-methyl-4-phenyl-1,2,3,6-tetrahydropyridine (MPTP), with concomitant reduction of oxygen to hydrogen peroxide and participates in the metabolism of neuroactive and vasoactive amines in the central nervous system and peripheral tissues (PubMed:11049757, PubMed:11134050, PubMed:20493079, PubMed:8316221, PubMed:8665924). Preferentially degrades benzylamine and phenylethylamine (PubMed:11049757, PubMed:11134050, PubMed:20493079, PubMed:8316221, PubMed:8665924)",
+   "localizacao_subcelular": [
+    "Mitochondrion outer membrane"
+   ],
+   "tecidos_en": null,
+   "fonte": {
+    "nome": "UniProtKB (revisado, Swiss-Prot)",
+    "url": "https://www.uniprot.org/uniprotkb/P27338",
+    "licenca": "CC BY 4.0"
+   },
+   "revisao": {
+    "status": "auto-draft"
+   }
+  },
+  {
+   "id": "uniprot:P21964",
+   "categoria": "enzima",
+   "gene": "COMT",
+   "nome_en": "Catechol O-methyltransferase",
+   "funcao_en": "Catalyzes the O-methylation, and thereby the inactivation, of catecholamine neurotransmitters and catechol hormones. Also shortens the biological half-lives of certain neuroactive drugs, like L-DOPA, alpha-methyl DOPA and isoproterenol",
+   "localizacao_subcelular": [
+    "Cytoplasm",
+    "Cell membrane"
+   ],
+   "tecidos_en": "Brain, liver, placenta, lymphocytes and erythrocytes",
+   "fonte": {
+    "nome": "UniProtKB (revisado, Swiss-Prot)",
+    "url": "https://www.uniprot.org/uniprotkb/P21964",
+    "licenca": "CC BY 4.0"
+   },
+   "revisao": {
+    "status": "auto-draft"
+   }
+  },
+  {
+   "id": "uniprot:P07101",
+   "categoria": "enzima",
+   "gene": "TH",
+   "nome_en": "Tyrosine 3-monooxygenase",
+   "funcao_en": "Catalyzes the conversion of L-tyrosine to L-dihydroxyphenylalanine (L-Dopa), the rate-limiting step in the biosynthesis of catecholamines, dopamine, noradrenaline, and adrenaline. Uses tetrahydrobiopterin and molecular oxygen to convert tyrosine to L-Dopa (PubMed:15287903, PubMed:1680128, PubMed:17391063, PubMed:24753243, PubMed:34922205, PubMed:8528210, Ref.18). In addition to tyrosine, is able to catalyze the hydroxylation of phenylalanine and tryptophan with lower specificity (By similarity). Positively regulates the regression of retinal hyaloid vessels during postnatal development (By similarity) Lacks catalytic activity Lacks catalytic activity",
+   "localizacao_subcelular": [
+    "Cytoplasm, perinuclear region",
+    "Nucleus",
+    "Cell projection, axon",
+    "Cytoplasm",
+    "Cytoplasmic vesicle, secretory vesicle, synaptic vesicle"
+   ],
+   "tecidos_en": "Mainly expressed in the brain and adrenal glands",
+   "fonte": {
+    "nome": "UniProtKB (revisado, Swiss-Prot)",
+    "url": "https://www.uniprot.org/uniprotkb/P07101",
+    "licenca": "CC BY 4.0"
+   },
+   "revisao": {
+    "status": "auto-draft"
+   }
+  },
+  {
+   "id": "uniprot:P20711",
+   "categoria": "enzima",
+   "gene": "DDC",
+   "nome_en": "Aromatic-L-amino-acid decarboxylase",
+   "funcao_en": "Catalyzes the decarboxylation of L-3,4-dihydroxyphenylalanine (DOPA) to dopamine and L-5-hydroxytryptophan to serotonin",
+   "localizacao_subcelular": [],
+   "tecidos_en": "High expression in kidney",
+   "fonte": {
+    "nome": "UniProtKB (revisado, Swiss-Prot)",
+    "url": "https://www.uniprot.org/uniprotkb/P20711",
+    "licenca": "CC BY 4.0"
+   },
+   "revisao": {
+    "status": "auto-draft"
+   }
+  },
+  {
+   "id": "uniprot:P28329",
+   "categoria": "enzima",
+   "gene": "CHAT",
+   "nome_en": "Choline O-acetyltransferase",
+   "funcao_en": "Catalyzes the reversible synthesis of acetylcholine (ACh) from acetyl CoA and choline at cholinergic synapses",
+   "localizacao_subcelular": [],
+   "tecidos_en": null,
+   "fonte": {
+    "nome": "UniProtKB (revisado, Swiss-Prot)",
+    "url": "https://www.uniprot.org/uniprotkb/P28329",
+    "licenca": "CC BY 4.0"
+   },
+   "revisao": {
+    "status": "auto-draft"
+   }
+  },
+  {
+   "id": "uniprot:Q99259",
+   "categoria": "enzima",
+   "gene": "GAD1",
+   "nome_en": "Glutamate decarboxylase 1",
+   "funcao_en": "Catalyzes the synthesis of the inhibitory neurotransmitter gamma-aminobutyric acid (GABA) with pyridoxal 5'-phosphate as cofactor Enzymatically inactive as glutamate decarboxylase",
+   "localizacao_subcelular": [],
+   "tecidos_en": "Expressed in brain Expressed in pancreatic islets, testis, adrenal cortex, and perhaps other endocrine tissues, but not in brain",
+   "fonte": {
+    "nome": "UniProtKB (revisado, Swiss-Prot)",
+    "url": "https://www.uniprot.org/uniprotkb/Q99259",
+    "licenca": "CC BY 4.0"
+   },
+   "revisao": {
+    "status": "auto-draft"
+   }
+  },
+  {
+   "id": "uniprot:P09172",
+   "categoria": "enzima",
+   "gene": "DBH",
+   "nome_en": "Dopamine beta-hydroxylase",
+   "funcao_en": "Catalyzes the hydroxylation of dopamine to noradrenaline (also known as norepinephrine), and is thus vital for regulation of these neurotransmitters",
+   "localizacao_subcelular": [
+    "Cytoplasmic vesicle, secretory vesicle lumen",
+    "Cytoplasmic vesicle, secretory vesicle, chromaffin granule lumen",
+    "Secreted",
+    "Cytoplasmic vesicle, secretory vesicle membrane",
+    "Cytoplasmic vesicle, secretory vesicle, chromaffin granule membrane"
+   ],
+   "tecidos_en": null,
+   "fonte": {
+    "nome": "UniProtKB (revisado, Swiss-Prot)",
+    "url": "https://www.uniprot.org/uniprotkb/P09172",
+    "licenca": "CC BY 4.0"
+   },
+   "revisao": {
+    "status": "auto-draft"
+   }
+  },
+  {
+   "id": "uniprot:P11086",
+   "categoria": "enzima",
+   "gene": "PNMT",
+   "nome_en": "Phenylethanolamine N-methyltransferase",
+   "funcao_en": "Catalyzes the transmethylation of nonepinephrine (noradrenaline) to form epinephrine (adrenaline), using S-adenosyl-L-methionine as the methyl donor (PubMed:20496117). Other substrates include phenylethanolamine and octopamine (PubMed:16277617, PubMed:16363801, PubMed:8812853). Also methylates normetanephrine (By similarity)",
+   "localizacao_subcelular": [],
+   "tecidos_en": null,
+   "fonte": {
+    "nome": "UniProtKB (revisado, Swiss-Prot)",
+    "url": "https://www.uniprot.org/uniprotkb/P11086",
+    "licenca": "CC BY 4.0"
+   },
+   "revisao": {
+    "status": "auto-draft"
+   }
+  },
+  {
+   "id": "uniprot:Q8IWU9",
+   "categoria": "enzima",
+   "gene": "TPH2",
+   "nome_en": "Tryptophan 5-hydroxylase 2",
+   "funcao_en": "Neuron-specific enzyme that catalyzes the conversion of L-tryptophan into 5-hydroxy-L-tryptophan, the rate-limiting step in serotonin production, using Fe(2+) as cofactor and molecular oxygen and tetrahydrobiopterin (BH4) as cosubstrates (PubMed:17905754, PubMed:19319927, PubMed:37608910). Plays a crucial role in regulating mood, anxiety and sleep (By similarity)",
+   "localizacao_subcelular": [],
+   "tecidos_en": "Brain specific",
+   "fonte": {
+    "nome": "UniProtKB (revisado, Swiss-Prot)",
+    "url": "https://www.uniprot.org/uniprotkb/Q8IWU9",
+    "licenca": "CC BY 4.0"
+   },
+   "revisao": {
+    "status": "auto-draft"
+   }
+  },
+  {
+   "id": "uniprot:P14867",
+   "categoria": "receptor",
+   "gene": "GABRA1",
+   "nome_en": "Gamma-aminobutyric acid receptor subunit alpha-1",
+   "funcao_en": "Alpha subunit of the heteropentameric ligand-gated chloride channel gated by Gamma-aminobutyric acid (GABA), a major inhibitory neurotransmitter in the brain (PubMed:23909897, PubMed:25489750, PubMed:29950725, PubMed:30602789). GABA-gated chloride channels, also named GABA(A) receptors (GABAAR), consist of five subunits arranged around a central pore and contain GABA active binding site(s) located at the alpha and beta subunit interface(s) (PubMed:29950725, PubMed:30602789). When activated by GABA, GABAARs selectively allow the flow of chloride anions across the cell membrane down their electrochemical gradient (PubMed:23909897, PubMed:29950725, PubMed:30602789). Alpha-1/GABRA1-containing GABAARs are largely synaptic (By similarity). Chloride influx into the postsynaptic neuron following GABAAR opening decreases the neuron ability to generate a new action potential, thereby reducing nerve transmission (By similarity). GABAARs containing alpha-1 and beta-2 or -3 subunits exhibit synaptogenic activity; the gamma-2 subunit being necessary but not sufficient to induce rapid synaptic contacts formation (PubMed:23909897, PubMed:25489750). GABAARs function also as histamine receptor where histamine binds at the interface of two neighboring beta subunits and potentiates GABA response (By similarity). GABAARs containing alpha, beta and epsilon subunits also permit spontaneous chloride channel activity while preserving the structural information required for GABA-gated openings (By similarity). Alpha-1-mediated plasticity in the orbitofrontal cortex regulates context-dependent action selection (By similarity). Together with rho subunits, may also control neuronal and glial GABAergic transmission in the cerebellum (By similarity)",
+   "localizacao_subcelular": [
+    "Postsynaptic cell membrane",
+    "Cell membrane",
+    "Cytoplasmic vesicle membrane"
+   ],
+   "tecidos_en": null,
+   "fonte": {
+    "nome": "UniProtKB (revisado, Swiss-Prot)",
+    "url": "https://www.uniprot.org/uniprotkb/P14867",
+    "licenca": "CC BY 4.0"
+   },
+   "revisao": {
+    "status": "auto-draft"
+   }
+  },
+  {
+   "id": "uniprot:Q05586",
+   "categoria": "receptor",
+   "gene": "GRIN1",
+   "nome_en": "Glutamate receptor ionotropic, NMDA 1",
+   "funcao_en": "Component of N-methyl-D-aspartate (NMDA) receptors (NMDARs) that function as heterotetrameric, ligand-gated cation channels with high calcium permeability and voltage-dependent block by Mg(2+) (PubMed:21376300, PubMed:26875626, PubMed:26919761, PubMed:28126851, PubMed:28228639, PubMed:36959261, PubMed:7679115, PubMed:7681588, PubMed:7685113). NMDARs participate in synaptic plasticity for learning and memory formation by contributing to the long-term potentiation (LTP) (PubMed:26875626). Channel activation requires binding of the neurotransmitter L-glutamate to the GluN2 subunit, glycine or D-serine binding to the GluN1 subunit, plus membrane depolarization to eliminate channel inhibition by Mg(2+) (PubMed:21376300, PubMed:26875626, PubMed:26919761, PubMed:27164704, PubMed:28095420, PubMed:28105280, PubMed:28126851, PubMed:28228639, PubMed:36959261, PubMed:38538865, PubMed:7679115, PubMed:7681588, PubMed:7685113). NMDARs mediate simultaneously the potassium efflux and the influx of calcium and sodium (By similarity). Each GluN2 or GluN3 subunit confers differential attributes to channel properties, including activation, deactivation and desensitization kinetics, pH sensitivity, Ca2(+) permeability, and binding to allosteric modulators (PubMed:26875626, PubMed:26919761, PubMed:36309015, PubMed:38598639)",
+   "localizacao_subcelular": [
+    "Cell membrane",
+    "Postsynaptic cell membrane",
+    "Postsynaptic density membrane",
+    "Synaptic cell membrane"
+   ],
+   "tecidos_en": null,
+   "fonte": {
+    "nome": "UniProtKB (revisado, Swiss-Prot)",
+    "url": "https://www.uniprot.org/uniprotkb/Q05586",
+    "licenca": "CC BY 4.0"
+   },
+   "revisao": {
+    "status": "auto-draft"
+   }
+  },
+  {
+   "id": "uniprot:P42262",
+   "categoria": "receptor",
+   "gene": "GRIA2",
+   "nome_en": "Glutamate receptor 2",
+   "funcao_en": "Ionotropic glutamate receptor that functions as a ligand-gated cation channel, gated by L-glutamate and glutamatergic agonists such as alpha-amino-3-hydroxy-5-methyl-4-isoxazolepropionic acid (AMPA), quisqualic acid, and kainic acid (PubMed:20614889, PubMed:31300657, PubMed:8003671). L-glutamate acts as an excitatory neurotransmitter at many synapses in the central nervous system and plays an important role in fast excitatory synaptic transmission (PubMed:14687553). Binding of the excitatory neurotransmitter L-glutamate induces a conformation change, leading to the opening of the cation channel, and thereby converts the chemical signal to an electrical impulse upon entry of monovalent and divalent cations such as sodium and calcium (PubMed:20614889, PubMed:8003671). The receptor then desensitizes rapidly and enters in a transient inactive state, characterized by the presence of bound agonist (By similarity). In the presence of CACNG4 or CACNG7 or CACNG8, shows resensitization which is characterized by a delayed accumulation of current flux upon continued application of L-glutamate (By similarity). Through complex formation with NSG1, GRIP1 and STX12 controls the intracellular fate of AMPAR and the endosomal sorting of the GRIA2 subunit toward recycling and membrane targeting (By similarity)",
+   "localizacao_subcelular": [
+    "Cell membrane",
+    "Postsynaptic cell membrane",
+    "Postsynaptic density membrane"
+   ],
+   "tecidos_en": null,
+   "fonte": {
+    "nome": "UniProtKB (revisado, Swiss-Prot)",
+    "url": "https://www.uniprot.org/uniprotkb/P42262",
+    "licenca": "CC BY 4.0"
+   },
+   "revisao": {
+    "status": "auto-draft"
+   }
+  },
+  {
+   "id": "uniprot:P36544",
+   "categoria": "receptor",
+   "gene": "CHRNA7",
+   "nome_en": "Neuronal acetylcholine receptor subunit alpha-7",
+   "funcao_en": "Component of neuronal acetylcholine receptors (nAChRs) that function as pentameric, ligand-gated cation channels with high calcium permeability among other activities. nAChRs are excitatory neurotrasnmitter receptors formed by a collection of nAChR subunits known to mediate synaptic transmission in the nervous system and the neuromuscular junction. Each nAchR subunit confers differential attributes to channel properties, including activation, deactivation and desensitization kinetics, pH sensitivity, cation permeability, and binding to allosteric modulators (PubMed:15609996, PubMed:33735609, PubMed:8145738). CHRNA7 forms homopentameric neuronal acetylcholine receptors abundantly expressed in the central nervous system, characterized by fast desensitization and high calcium permeability (PubMed:31560909, PubMed:33735609, PubMed:38382524, PubMed:8145738). Also forms heteropentamers with CHRNB2, mainly expressed in basal forebrain cholinergic neurons. Involved in the modulation of calcium-dependent signaling pathways and influences the release of neurotransmitters, including dopamine, glutamate and GABA (PubMed:33239400). Also expressed in non-neuronal cells such as immune cells like lymphocytes, monocytes and macrophages (PubMed:12508119, PubMed:16968406, PubMed:25259522). In T cells, activation induces metabotropic signaling that results in an increase of intracellular Ca2+ concentrations, independent of ionotropic receptor functions (PubMed:17709503). In macrophages, required for acetylcholine-mediated inhibition of TNF and other inflammatory cytokine release (PubMed:12508119). Once activated by acetylcholine, nicotine or other agonists, selectively inhibits production of pro-inflammatory cytokines while leaving anti-inflammatory cytokines undisturbed (PubMed:12508119, PubMed:25259522). Stimulates the cholinergic anti-inflammatory pathway, controlling inflammation by inhibiting NFKB nuclear translocation and activating the JAK2-STAT3 pathway, independently of ion channel activity (PubMed:16968406, PubMed:25259522). Also expressed in the urothelium where it modulates reflex bladder activity by increasing intracellular calcium through internal stores and decreasing basal ATP release (By similarity)",
+   "localizacao_subcelular": [
+    "Postsynaptic cell membrane",
+    "Cell membrane"
+   ],
+   "tecidos_en": "Expressed in neuronal cells (PubMed:8145738). Expressed in macrophages (at protein level) (PubMed:12508119)",
+   "fonte": {
+    "nome": "UniProtKB (revisado, Swiss-Prot)",
+    "url": "https://www.uniprot.org/uniprotkb/P36544",
+    "licenca": "CC BY 4.0"
+   },
+   "revisao": {
+    "status": "auto-draft"
+   }
+  },
+  {
+   "id": "uniprot:P11229",
+   "categoria": "receptor",
+   "gene": "CHRM1",
+   "nome_en": "Muscarinic acetylcholine receptor M1",
+   "funcao_en": "The muscarinic acetylcholine receptor mediates various cellular responses, including inhibition of adenylate cyclase, breakdown of phosphoinositides and modulation of potassium channels through the action of G proteins. Primary transducing effect is Pi turnover",
+   "localizacao_subcelular": [
+    "Cell membrane",
+    "Postsynaptic cell membrane"
+   ],
+   "tecidos_en": null,
+   "fonte": {
+    "nome": "UniProtKB (revisado, Swiss-Prot)",
+    "url": "https://www.uniprot.org/uniprotkb/P11229",
+    "licenca": "CC BY 4.0"
+   },
+   "revisao": {
+    "status": "auto-draft"
+   }
+  },
+  {
+   "id": "uniprot:P08172",
+   "categoria": "receptor",
+   "gene": "CHRM2",
+   "nome_en": "Muscarinic acetylcholine receptor M2",
+   "funcao_en": "Muscarinic receptor for acetylcholine, a neurotransmitter found in the brain, neuromuscular junctions and the autonomic ganglia (PubMed:24256733, PubMed:3443095, PubMed:36690613). Ligand binding causes a conformation change that triggers signaling via guanine nucleotide-binding proteins (G proteins) and modulates the activity of downstream effectors, such as adenylate cyclase (PubMed:36690613). CHRM2 is coupled to G(i)/G(o) (GNAI1 or GNAO1) G proteins and mediates signaling by inhibiting adenylate cyclase activity (PubMed:36690613)",
+   "localizacao_subcelular": [
+    "Cell membrane",
+    "Postsynaptic cell membrane"
+   ],
+   "tecidos_en": null,
+   "fonte": {
+    "nome": "UniProtKB (revisado, Swiss-Prot)",
+    "url": "https://www.uniprot.org/uniprotkb/P08172",
+    "licenca": "CC BY 4.0"
+   },
+   "revisao": {
+    "status": "auto-draft"
+   }
+  },
+  {
+   "id": "uniprot:P14416",
+   "categoria": "receptor",
+   "gene": "DRD2",
+   "nome_en": "Dopamine receptor D2",
+   "funcao_en": "G protein-coupled receptor for dopamine, a catecholamine neurotransmitter hormone that functions as the brain's 'reward chemical', driving motivation, reinforcement learning and pleasure (PubMed:21645528, PubMed:32103023, PubMed:32528175, PubMed:33353947, PubMed:33571431, PubMed:37221270, PubMed:39103320). Dopamine binding causes a conformation change that triggers signaling via guanine nucleotide-binding proteins (G proteins) and modulates the activity of downstream effectors, such as adenylate cyclase (PubMed:32103023, PubMed:32528175, PubMed:33353947, PubMed:33571431, PubMed:37221270). Dopamine receptors can be classified in two categories: (1) DRD2 (together with DRD3 and DRD4) is a D2-type receptor and is coupled to G(i)/G(o) G proteins, mediating inhibition of adenylate cyclase activity, while D1-type receptors (DRD1 and DRD5) are coupled to G(s) G proteins and promote activation of adenylate cyclase activity (PubMed:32103023, PubMed:32528175, PubMed:33353947, PubMed:33571431, PubMed:37221270). In the central nervous system, DRD2 is mainly coupled to G(o)/GNAO1 (By similarity). D1- and D2-type dopamine receptors have antagonistic effects, particularly in the brain's striatum, where they govern voluntary movement and reward: D1-type receptors generally stimulate neural activity and promotes action, while D2-type receptors tend to inhibit neural activity and suppress movement (By similarity). DRD1 and DRD2 are the most abundant dopamine receptors in the central nervous system, especially in the basal ganglia and the prefrontal cortex (PubMed:33571431). DRD2 receptor plays a key role in risky decision-making by modulating reward sensitivity and executive control; DRD2 activation in nucleus accumbens cells leading to increased risk-taking and impulsivity (By similarity). DRD2 can also couple with G(q) by forming a heteromer with the ghrelin receptor GHSR in neurons independently of ghrelin (By similarity). Following DRD2 activation by dopamine in lumbosacral defecation centers, GHSR acts as a coreceptor promoting DRD2 coupling to G(q) at the expense of G(i)/G(o), regulating defecation (By similarity). In addition to dopamine, also acts as a receptor for tryptophan-derived metabolites in intestinal epithelial cells: activation by tryptophan metabolites produced by the gut microbiota initiates a phospholipase-C-dependent signaling that promotes colonization resistance by pathogens by controlling actin cytoskeletal organization in the gut epithelium (By similarity). Positively regulates postnatal regression of retinal hyaloid vessels via suppression of VEGFR2/KDR activity, downstream of OPN5 (By similarity). Also acts as a receptor for D-lysergic (LSD) psychedelic drug (PubMed:40683247)",
+   "localizacao_subcelular": [
+    "Postsynaptic cell membrane",
+    "Cell membrane",
+    "Golgi apparatus membrane"
+   ],
+   "tecidos_en": "Expressed in the anterior pituitary gland Expressed in the anterior pituitary gland",
+   "fonte": {
+    "nome": "UniProtKB (revisado, Swiss-Prot)",
+    "url": "https://www.uniprot.org/uniprotkb/P14416",
+    "licenca": "CC BY 4.0"
+   },
+   "revisao": {
+    "status": "auto-draft"
+   }
+  },
+  {
+   "id": "uniprot:P28223",
+   "categoria": "receptor",
+   "gene": "HTR2A",
+   "nome_en": "5-hydroxytryptamine receptor 2A",
+   "funcao_en": "G protein-coupled receptor for 5-hydroxytryptamine (serotonin) (PubMed:1330647, PubMed:18703043, PubMed:19057895, PubMed:21645528, PubMed:22300836, PubMed:35084960, PubMed:38552625). Also functions as a receptor for various drugs and psychoactive substances, including mescaline, psilocybin, 1-(2,5-dimethoxy-4-iodophenyl)-2-aminopropane (DOI) and lysergic acid diethylamide (LSD) (PubMed:28129538, PubMed:35084960). Ligand binding causes a conformation change that triggers signaling via guanine nucleotide-binding proteins (G proteins) and modulates the activity of downstream effectors (PubMed:28129538, PubMed:35084960). HTR2A is coupled to G(q)/G(11) G alpha proteins and activates phospholipase C-beta, releasing diacylglycerol (DAG) and inositol 1,4,5-trisphosphate (IP3) second messengers that modulate the activity of phosphatidylinositol 3-kinase and promote the release of Ca(2+) ions from intracellular stores, respectively (PubMed:18703043, PubMed:28129538, PubMed:35084960). Beta-arrestin family members inhibit signaling via G proteins and mediate activation of alternative signaling pathways (PubMed:28129538, PubMed:35084960). Affects neural activity, perception, cognition and mood (PubMed:18297054). Plays a role in the regulation of behavior, including responses to anxiogenic situations and psychoactive substances. Plays a role in intestinal smooth muscle contraction, and may play a role in arterial vasoconstriction (By similarity) (Microbial infection) Acts as a receptor for human JC polyomavirus/JCPyV",
+   "localizacao_subcelular": [
+    "Cell membrane",
+    "Cell projection, dendrite",
+    "Cell projection, axon",
+    "Cytoplasmic vesicle",
+    "Membrane, caveola",
+    "Presynapse"
+   ],
+   "tecidos_en": "Detected in brain cortex (at protein level). Detected in blood platelets",
+   "fonte": {
+    "nome": "UniProtKB (revisado, Swiss-Prot)",
+    "url": "https://www.uniprot.org/uniprotkb/P28223",
+    "licenca": "CC BY 4.0"
+   },
+   "revisao": {
+    "status": "auto-draft"
+   }
+  },
+  {
+   "id": "uniprot:P08908",
+   "categoria": "receptor",
+   "gene": "HTR1A",
+   "nome_en": "5-hydroxytryptamine receptor 1A",
+   "funcao_en": "G protein-coupled receptor for 5-hydroxytryptamine (serotonin) (PubMed:22957663, PubMed:3138543, PubMed:33762731, PubMed:37935376, PubMed:37935377, PubMed:8138923, PubMed:8393041). Also functions as a receptor for various drugs and psychoactive substances (PubMed:22957663, PubMed:3138543, PubMed:33762731, PubMed:38552625, PubMed:8138923, PubMed:8393041). Ligand binding causes a conformation change that triggers signaling via guanine nucleotide-binding proteins (G proteins) and modulates the activity of downstream effectors, such as adenylate cyclase (PubMed:22957663, PubMed:3138543, PubMed:33762731, PubMed:8138923, PubMed:8393041). HTR1A is coupled to G(i)/G(o) G alpha proteins and mediates inhibitory neurotransmission: signaling inhibits adenylate cyclase activity and activates a phosphatidylinositol-calcium second messenger system that regulates the release of Ca(2+) ions from intracellular stores (PubMed:33762731, PubMed:35610220). Beta-arrestin family members regulate signaling by mediating both receptor desensitization and resensitization processes (PubMed:18476671, PubMed:20363322, PubMed:20945968). Plays a role in the regulation of 5-hydroxytryptamine release and in the regulation of dopamine and 5-hydroxytryptamine metabolism (PubMed:18476671, PubMed:20363322, PubMed:20945968). Plays a role in the regulation of dopamine and 5-hydroxytryptamine levels in the brain, and thereby affects neural activity, mood and behavior (PubMed:18476671, PubMed:20363322, PubMed:20945968). Plays a role in the response to anxiogenic stimuli (PubMed:18476671, PubMed:20363322, PubMed:20945968)",
+   "localizacao_subcelular": [
+    "Cell membrane",
+    "Cell projection, dendrite"
+   ],
+   "tecidos_en": "Detected in lymph nodes, thymus and spleen. Detected in activated T-cells, but not in resting T-cells",
+   "fonte": {
+    "nome": "UniProtKB (revisado, Swiss-Prot)",
+    "url": "https://www.uniprot.org/uniprotkb/P08908",
+    "licenca": "CC BY 4.0"
+   },
+   "revisao": {
+    "status": "auto-draft"
+   }
+  },
+  {
+   "id": "uniprot:P08588",
+   "categoria": "receptor",
+   "gene": "ADRB1",
+   "nome_en": "Beta-1 adrenergic receptor",
+   "funcao_en": "G protein-coupled receptor for catecholamines that couples to G(s) proteins to activate adenylate cyclase and cAMP-dependent pathway (PubMed:10212248, PubMed:12391161, PubMed:15358775). Binds epinephrine and norepinephrine with approximately equal affinity (PubMed:33093660). Mediates the activation of Ras via binding with cAMP-dependent RAPGEF2 (PubMed:12391161). As part of the sympathetic nervous system, plays a role in the physiologic regulation of cardiac functions such as stimulation of cardiomyocyte contraction (PubMed:11052857). Also delivers pro-apoptotic signals in cardiomyocytes (By similarity). Involved in the regulation of sleep/wake behaviors (PubMed:11854867, PubMed:31473062)",
+   "localizacao_subcelular": [
+    "Cell membrane"
+   ],
+   "tecidos_en": null,
+   "fonte": {
+    "nome": "UniProtKB (revisado, Swiss-Prot)",
+    "url": "https://www.uniprot.org/uniprotkb/P08588",
+    "licenca": "CC BY 4.0"
+   },
+   "revisao": {
+    "status": "auto-draft"
+   }
+  },
+  {
+   "id": "uniprot:P08913",
+   "categoria": "receptor",
+   "gene": "ADRA2A",
+   "nome_en": "Alpha-2A adrenergic receptor",
+   "funcao_en": "Alpha-2 adrenergic receptors are G protein-coupled receptors for catecholamines that activate the G(i/o) protein pathway, thereby promoting adenylyl cyclase inhibition, ERK1/2 stimulation, and voltage-gated calcium channels suppression (PubMed:2170371, PubMed:23105096, PubMed:2568356, PubMed:35245122, PubMed:27376152). Control a variety of physiological processes, such as regulation of blood pressure, lipolysis and insulin release (PubMed:2568356, PubMed:27376152). ADRA2A and ADRA2C mediates the presynaptic feedback inhibition of neurotransmitter release from noradrenergic nerve terminals in sympathetic and central nervous systems. ADRA2A inhibits transmitter release at high stimulation frequencies, whereas ADRA2C modulates neurotransmission at lower levels of nerve activity (By similarity). The rank order of potency for agonists of ADRA2A is oxymetazoline > clonidine > epinephrine > norepinephrine > phenylephrine > dopamine > p-synephrine > p-tyramine > serotonin = p-octopamine. For antagonists, the rank order is yohimbine > phentolamine = mianserine > chlorpromazine = spiperone = prazosin > propanolol > alprenolol = pindolol (PubMed:2170371, PubMed:2568356)",
+   "localizacao_subcelular": [
+    "Cell membrane"
+   ],
+   "tecidos_en": null,
+   "fonte": {
+    "nome": "UniProtKB (revisado, Swiss-Prot)",
+    "url": "https://www.uniprot.org/uniprotkb/P08913",
+    "licenca": "CC BY 4.0"
+   },
+   "revisao": {
+    "status": "auto-draft"
+   }
+  },
+  {
+   "id": "uniprot:P35372",
+   "categoria": "receptor",
+   "gene": "OPRM1",
+   "nome_en": "Mu-type opioid receptor",
+   "funcao_en": "Receptor for endogenous opioids such as beta-endorphin and endomorphin (PubMed:10529478, PubMed:12589820, PubMed:7891175, PubMed:7905839, PubMed:7957926, PubMed:9689128). Receptor for natural and synthetic opioids including morphine, heroin, DAMGO, fentanyl, etorphine, buprenorphin and methadone (PubMed:10529478, PubMed:10836142, PubMed:12589820, PubMed:19300905, PubMed:7891175, PubMed:7905839, PubMed:7957926, PubMed:9689128). Also activated by enkephalin peptides, such as Met-enkephalin or Met-enkephalin-Arg-Phe, with higher affinity for Met-enkephalin-Arg-Phe (By similarity). Agonist binding to the receptor induces coupling to an inactive GDP-bound heterotrimeric G protein complex and subsequent exchange of GDP for GTP in the G protein alpha subunit leading to dissociation of the G protein complex with the free GTP-bound G protein alpha and the G protein beta-gamma dimer activating downstream cellular effectors (PubMed:7905839). The agonist- and cell type-specific activity is predominantly coupled to pertussis toxin-sensitive G(i) and G(o) G alpha proteins, GNAI1, GNAI2, GNAI3 and GNAO1 isoforms Alpha-1 and Alpha-2, and to a lesser extent to pertussis toxin-insensitive G alpha proteins GNAZ and GNA15 (PubMed:12068084). They mediate an array of downstream cellular responses, including inhibition of adenylate cyclase activity and both N-type and L-type calcium channels, activation of inward rectifying potassium channels, mitogen-activated protein kinase (MAPK), phospholipase C (PLC), phosphoinositide/protein kinase (PKC), phosphoinositide 3-kinase (PI3K) and regulation of NF-kappa-B (By similarity). Also couples to adenylate cyclase stimulatory G alpha proteins (By similarity). The selective temporal coupling to G proteins and subsequent signaling can be regulated by RGSZ proteins, such as RGS9, RGS17 and RGS4 (By similarity). Phosphorylation by members of the GPRK subfamily of Ser/Thr protein kinases and association with beta-arrestins is involved in short-term receptor desensitization (By similarity). Beta-arrestins associate with the GPRK-phosphorylated receptor and uncouple it from the G protein thus terminating signal transduction (By similarity). The phosphorylated receptor is internalized through endocytosis via clathrin-coated pits which involves beta-arrestins (By similarity). The activation of the ERK pathway occurs either in a G protein-dependent or a beta-arrestin-dependent manner and is regulated by agonist-specific receptor phosphorylation (By similarity). Acts as a class A G protein-coupled receptor (GPCR) which dissociates from beta-arrestin at or near the plasma membrane and undergoes rapid recycling (By similarity). Receptor down-regulation pathways are varying with the agonist and occur dependent or independent of G protein coupling (By similarity). Endogenous ligands induce rapid desensitization, endocytosis and recycling (By similarity). Heterooligomerization with other GPCRs can modulate agonist binding, signaling and trafficking properties (By similarity) Couples to GNAS and is proposed to be involved in excitatory effects Does not bind agonists but may act through oligomerization with binding-competent OPRM1 isoforms and reduce their ligand binding activity Does not bind agonists but may act through oligomerization with binding-competent OPRM1 isoforms and reduce their ligand binding activity",
+   "localizacao_subcelular": [
+    "Cell membrane",
+    "Cell projection, axon",
+    "Perikaryon",
+    "Cell projection, dendrite",
+    "Endosome",
+    "Cytoplasm"
+   ],
+   "tecidos_en": "Expressed in brain. Isoform 16 and isoform 17 are detected in brain",
+   "fonte": {
+    "nome": "UniProtKB (revisado, Swiss-Prot)",
+    "url": "https://www.uniprot.org/uniprotkb/P35372",
+    "licenca": "CC BY 4.0"
+   },
+   "revisao": {
+    "status": "auto-draft"
+   }
+  },
+  {
+   "id": "uniprot:P35498",
+   "categoria": "canal",
+   "gene": "SCN1A",
+   "nome_en": "Sodium channel protein type 1 subunit alpha",
+   "funcao_en": "Pore-forming subunit of Nav1.1, a voltage-gated sodium (Nav) channel that directly mediates the depolarizing phase of action potentials in excitable membranes. Navs, also called VGSCs (voltage-gated sodium channels) or VDSCs (voltage-dependent sodium channels), operate by switching between closed and open conformations depending on the voltage difference across the membrane. In the open conformation they allow Na(+) ions to selectively pass through the pore, along their electrochemical gradient. The influx of Na(+) ions provokes membrane depolarization, initiating the propagation of electrical signals throughout cells and tissues (PubMed:14672992). By regulating the excitability of neurons, ensures that they respond appropriately to synaptic inputs, maintaining the balance between excitation and inhibition in brain neural circuits (By similarity). Nav1.1 plays a role in controlling the excitability and action potential propagation from somatosensory neurons, thereby contributing to the sensory perception of mechanically-induced pain (By similarity)",
+   "localizacao_subcelular": [
+    "Cell membrane"
+   ],
+   "tecidos_en": null,
+   "fonte": {
+    "nome": "UniProtKB (revisado, Swiss-Prot)",
+    "url": "https://www.uniprot.org/uniprotkb/P35498",
+    "licenca": "CC BY 4.0"
+   },
+   "revisao": {
+    "status": "auto-draft"
+   }
+  },
+  {
+   "id": "uniprot:Q9UQD0",
+   "categoria": "canal",
+   "gene": "SCN8A",
+   "nome_en": "Sodium channel protein type 8 subunit alpha",
+   "funcao_en": "Pore-forming subunit of a voltage-gated sodium channel complex assuming opened or closed conformations in response to the voltage difference across membranes and through which sodium ions selectively pass along their electrochemical gradient (PubMed:24874546, PubMed:25239001, PubMed:25725044, PubMed:26900580, PubMed:29726066, PubMed:33245860, PubMed:36696443, PubMed:36823201). Contributes to neuronal excitability by regulating action potential threshold and propagation (PubMed:24874546, PubMed:25239001, PubMed:25725044, PubMed:26900580, PubMed:29726066, PubMed:33245860, PubMed:36696443, PubMed:36823201) More specifically expressed in non-neuronal cells, could play a role in sodium release from intracellular compartments and participate in the control of podosomes formation and macrophages adhesion and movement",
+   "localizacao_subcelular": [
+    "Cell membrane",
+    "Cell projection, axon",
+    "Cytoplasmic vesicle",
+    "Cell projection, podosome"
+   ],
+   "tecidos_en": "Expressed in the hippocampus with increased expression in epileptic tissue compared to normal adjacent tissue (at protein level) (PubMed:28842554) Expressed in non-neuronal tissues, such as monocytes/macrophages",
+   "fonte": {
+    "nome": "UniProtKB (revisado, Swiss-Prot)",
+    "url": "https://www.uniprot.org/uniprotkb/Q9UQD0",
+    "licenca": "CC BY 4.0"
+   },
+   "revisao": {
+    "status": "auto-draft"
+   }
+  },
+  {
+   "id": "uniprot:O43526",
+   "categoria": "canal",
+   "gene": "KCNQ2",
+   "nome_en": "Potassium voltage-gated channel subfamily KQT member 2",
+   "funcao_en": "Pore-forming subunit of the voltage-gated potassium (Kv) M-channel which is responsible for the M-current, a key controller of neuronal excitability (PubMed:24277843, PubMed:28793216, PubMed:9836639). M-channel is composed of pore-forming subunits KCNQ2 and KCNQ3 assembled as heterotetramers (PubMed:10781098, PubMed:14534157, PubMed:32884139, PubMed:37857637, PubMed:9836639). The native M-current has a slowly activating and deactivating potassium conductance which plays a critical role in determining the subthreshold electrical excitability of neurons as well as the responsiveness to synaptic inputs (PubMed:14534157, PubMed:28793216, PubMed:9836639). KCNQ2-KCNQ3 M-channel is selectively permeable in vitro to other cations besides potassium, in decreasing order of affinity K(+) > Rb(+) > Cs(+) > Na(+) (PubMed:28793216). M-channel association with SLC5A3/SMIT1 alters channel ion selectivity, increasing Na(+) and Cs(+) permeation relative to K(+) (PubMed:28793216). Suppressed by activation of the muscarinic acetylcholine receptor CHRM1 (PubMed:10684873, PubMed:10713961)",
+   "localizacao_subcelular": [
+    "Cell membrane"
+   ],
+   "tecidos_en": "In adult and fetal brain. Highly expressed in areas containing neuronal cell bodies, low in spinal cord and corpus callosum. Isoform 2 is preferentially expressed in differentiated neurons. Isoform 6 is prominent in fetal brain, undifferentiated neuroblastoma cells and brain tumors",
+   "fonte": {
+    "nome": "UniProtKB (revisado, Swiss-Prot)",
+    "url": "https://www.uniprot.org/uniprotkb/O43526",
+    "licenca": "CC BY 4.0"
+   },
+   "revisao": {
+    "status": "auto-draft"
+   }
+  },
+  {
+   "id": "uniprot:P31645",
+   "categoria": "transportador",
+   "gene": "SLC6A4",
+   "nome_en": "Sodium-dependent serotonin transporter",
+   "funcao_en": "Serotonin transporter that cotransports serotonin with one Na(+) ion in exchange for one K(+) ion and possibly one proton in an overall electroneutral transport cycle. Transports serotonin across the plasma membrane from the extracellular compartment to the cytosol thus limiting serotonin intercellular signaling (PubMed:10407194, PubMed:12869649, PubMed:21730057, PubMed:27049939, PubMed:27756841, PubMed:34851672). Essential for serotonin homeostasis in the central nervous system. In the developing somatosensory cortex, acts in glutamatergic neurons to control serotonin uptake and its trophic functions accounting for proper spatial organization of cortical neurons and elaboration of sensory circuits. In the mature cortex, acts primarily in brainstem raphe neurons to mediate serotonin uptake from the synaptic cleft back into the pre-synaptic terminal thus terminating serotonin signaling at the synapse (By similarity). Modulates mucosal serotonin levels in the gastrointestinal tract through uptake and clearance of serotonin in enterocytes. Required for enteric neurogenesis and gastrointestinal reflexes (By similarity). Regulates blood serotonin levels by ensuring rapid high affinity uptake of serotonin from plasma to platelets, where it is further stored in dense granules via vesicular monoamine transporters and then released upon stimulation (PubMed:17506858, PubMed:18317590). Mechanistically, the transport cycle starts with an outward-open conformation having Na1(+) and Cl(-) sites occupied. The binding of a second extracellular Na2(+) ion and serotonin substrate leads to structural changes to outward-occluded to inward-occluded to inward-open, where the Na2(+) ion and serotonin are released into the cytosol. Binding of intracellular K(+) ion induces conformational transitions to inward-occluded to outward-open and completes the cycle by releasing K(+) possibly together with a proton bound to Asp-98 into the extracellular compartment. Na1(+) and Cl(-) ions remain bound throughout the transport cycle (PubMed:10407194, PubMed:12869649, PubMed:21730057, PubMed:27049939, PubMed:27756841, PubMed:34851672). Additionally, displays serotonin-induced channel-like conductance for monovalent cations, mainly Na(+) ions. The channel activity is uncoupled from the transport cycle and may contribute to the membrane resting potential or excitability (By similarity)",
+   "localizacao_subcelular": [
+    "Cell membrane",
+    "Endomembrane system",
+    "Endosome membrane",
+    "Synapse",
+    "Cell junction, focal adhesion",
+    "Cell projection, neuron projection"
+   ],
+   "tecidos_en": "Expressed in platelets (at protein level)",
+   "fonte": {
+    "nome": "UniProtKB (revisado, Swiss-Prot)",
+    "url": "https://www.uniprot.org/uniprotkb/P31645",
+    "licenca": "CC BY 4.0"
+   },
+   "revisao": {
+    "status": "auto-draft"
+   }
+  },
+  {
+   "id": "uniprot:Q01959",
+   "categoria": "transportador",
+   "gene": "SLC6A3",
+   "nome_en": "Sodium-dependent dopamine transporter",
+   "funcao_en": "Mediates sodium- and chloride-dependent transport of dopamine (PubMed:10375632, PubMed:11093780, PubMed:1406597, PubMed:15505207, PubMed:19478460, PubMed:39112701, PubMed:39112703, PubMed:39112705, PubMed:8302271). Also mediates sodium- and chloride-dependent transport of norepinephrine (also known as noradrenaline) (By similarity). Regulator of light-dependent retinal hyaloid vessel regression, downstream of OPN5 signaling (By similarity)",
+   "localizacao_subcelular": [
+    "Cell membrane",
+    "Cell projection, neuron projection",
+    "Cell projection, axon"
+   ],
+   "tecidos_en": "Highly expressed in substantia nigra (PubMed:7637582). Expressed in axonal varicosities in dopaminergic nerve terminals (at protein level) (PubMed:17296554). Expressed in the striatum (at protein level) (PubMed:17296554)",
+   "fonte": {
+    "nome": "UniProtKB (revisado, Swiss-Prot)",
+    "url": "https://www.uniprot.org/uniprotkb/Q01959",
+    "licenca": "CC BY 4.0"
+   },
+   "revisao": {
+    "status": "auto-draft"
+   }
+  },
+  {
+   "id": "uniprot:Q9P2U7",
+   "categoria": "transportador",
+   "gene": "SLC17A7",
+   "nome_en": "Vesicular glutamate transporter 1",
+   "funcao_en": "Multifunctional transporter that transports L-glutamate as well as multiple ions such as chloride, proton, potassium, sodium and phosphate (PubMed:10820226). At the synaptic vesicle membrane, mainly functions as an uniporter which transports preferentially L-glutamate but also phosphate from the cytoplasm into synaptic vesicles at presynaptic nerve terminals of excitatory neural cells (By similarity). The L-glutamate or phosphate uniporter activity is electrogenic and is driven by the proton electrochemical gradient, mainly by the electrical gradient established by the vacuolar H(+)-ATPase across the synaptic vesicle membrane (By similarity). In addition, functions as a chloride channel that allows a chloride permeation through the synaptic vesicle membrane that affects the proton electrochemical gradient and promotes synaptic vesicles acidification (By similarity). Moreover, may function as a K(+)/H(+) antiport allowing to maintain the electrical gradient and to decrease chemical gradient and therefore sustain vesicular glutamate uptake (By similarity). The vesicular K(+)/H(+) antiport activity is electroneutral (By similarity). At the plasma membrane, following exocytosis, functions as a symporter of Na(+) and phosphate from the extracellular space to the cytoplasm allowing synaptic phosphate homeostasis regulation (PubMed:10820226). The symporter activity is driven by an inside negative membrane potential and is electrogenic (By similarity). Is necessary for synaptic signaling of visual-evoked responses from photoreceptors (By similarity)",
+   "localizacao_subcelular": [
+    "Cytoplasmic vesicle, secretory vesicle, synaptic vesicle membrane",
+    "Cell membrane",
+    "Synapse, synaptosome"
+   ],
+   "tecidos_en": "Expressed in several regions of the brain including amygdala, cerebellum, cerebral cortex, hippocampus, frontal lobe, medulla, occipital lobe, putamen and temporal lobe",
+   "fonte": {
+    "nome": "UniProtKB (revisado, Swiss-Prot)",
+    "url": "https://www.uniprot.org/uniprotkb/Q9P2U7",
+    "licenca": "CC BY 4.0"
+   },
+   "revisao": {
+    "status": "auto-draft"
+   }
+  },
+  {
+   "id": "chebi:15355",
+   "categoria": "neurotransmissor",
+   "nome_pt": "acetilcolina",
+   "nome_en": "acetylcholine",
+   "definicao_en": "Actylcholine is an ester of acetic acid and choline, which acts as a neurotransmitter.",
+   "formula": "C7H16NO2",
+   "fonte": {
+    "nome": "ChEBI",
+    "url": "https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:15355",
+    "licenca": "CC BY 4.0"
+   },
+   "revisao": {
+    "status": "auto-draft"
+   }
+  },
+  {
+   "id": "chebi:15428",
+   "categoria": "neurotransmissor",
+   "nome_pt": "glicina",
+   "nome_en": "glycine",
+   "definicao_en": "The simplest (and the only achiral) proteinogenic amino acid, with a hydrogen atom as its side chain.",
+   "formula": "C2H5NO2",
+   "fonte": {
+    "nome": "ChEBI",
+    "url": "https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:15428",
+    "licenca": "CC BY 4.0"
+   },
+   "revisao": {
+    "status": "auto-draft"
+   }
+  },
+  {
+   "id": "chebi:16015",
+   "categoria": "neurotransmissor",
+   "nome_pt": "glutamato",
+   "nome_en": "L-glutamic acid",
+   "definicao_en": "An optically active form of glutamic acid having L-configuration.",
+   "formula": "C5H9NO4",
+   "fonte": {
+    "nome": "ChEBI",
+    "url": "https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:16015",
+    "licenca": "CC BY 4.0"
+   },
+   "revisao": {
+    "status": "auto-draft"
+   }
+  },
+  {
+   "id": "chebi:16865",
+   "categoria": "neurotransmissor",
+   "nome_pt": "GABA",
+   "nome_en": "γ-aminobutyric acid",
+   "definicao_en": "A γ-amino acid that is butanoic acid with the amino substituent located at C-4.",
+   "formula": "C4H9NO2",
+   "fonte": {
+    "nome": "ChEBI",
+    "url": "https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:16865",
+    "licenca": "CC BY 4.0"
+   },
+   "revisao": {
+    "status": "auto-draft"
+   }
+  },
+  {
+   "id": "chebi:18243",
+   "categoria": "neurotransmissor",
+   "nome_pt": "dopamina",
+   "nome_en": "dopamine",
+   "definicao_en": "Catechol in which the hydrogen at position 4 is substituted by a 2-aminoethyl group.",
+   "formula": "C8H11NO2",
+   "fonte": {
+    "nome": "ChEBI",
+    "url": "https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:18243",
+    "licenca": "CC BY 4.0"
+   },
+   "revisao": {
+    "status": "auto-draft"
+   }
+  },
+  {
+   "id": "chebi:18295",
+   "categoria": "neurotransmissor",
+   "nome_pt": "histamina",
+   "nome_en": "histamine",
+   "definicao_en": "A member of the class of imidazoles that is 1H-imidazole substituted at position C-4 by a 2-aminoethyl group.",
+   "formula": "C5H9N3",
+   "fonte": {
+    "nome": "ChEBI",
+    "url": "https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:18295",
+    "licenca": "CC BY 4.0"
+   },
+   "revisao": {
+    "status": "auto-draft"
+   }
+  },
+  {
+   "id": "chebi:18357",
+   "categoria": "neurotransmissor",
+   "nome_pt": "noradrenalina",
+   "nome_en": "(R)-noradrenaline",
+   "definicao_en": "The R-enantiomer of noradrenaline.",
+   "formula": "C8H11NO3",
+   "fonte": {
+    "nome": "ChEBI",
+    "url": "https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:18357",
+    "licenca": "CC BY 4.0"
+   },
+   "revisao": {
+    "status": "auto-draft"
+   }
+  },
+  {
+   "id": "chebi:28790",
+   "categoria": "neurotransmissor",
+   "nome_pt": "serotonina",
+   "nome_en": "serotonin",
+   "definicao_en": "A primary amino compound that is the 5-hydroxy derivative of tryptamine.",
+   "formula": "C10H12N2O",
+   "fonte": {
+    "nome": "ChEBI",
+    "url": "https://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:28790",
+    "licenca": "CC BY 4.0"
+   },
+   "revisao": {
+    "status": "auto-draft"
+   }
+  }
+ ]
+}
