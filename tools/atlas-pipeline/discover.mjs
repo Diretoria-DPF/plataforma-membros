@@ -114,7 +114,8 @@ async function discoverZAnatomy() {
     console.log(`  commit HEAD (pin sugerido): ${headCommit.value.sha}`);
   }
   // Versão conferida do Z-Anatomy (ZANATOMY_REF no workflow): uma mudança no upstream não entra sem revisão.
-  // Ex.: 4b9e36c (dez/2026) moveu epiglote e cartilagem tireoide para outros sistemas e quebrou ATL-04.
+  // (A laringe fora do respiratório não vem daí: é correção manual da Onda 0, hoje reaplicada por
+  // tools/atlas-content/sistemas-ajustes.json.)
   if (process.env.ZANATOMY_REF) {
     s.headCommitSha = process.env.ZANATOMY_REF;
     console.log(`  usando a versão fixada ZANATOMY_REF=${process.env.ZANATOMY_REF}${headCommit.ok && headCommit.value.sha !== process.env.ZANATOMY_REF ? ` (há versão mais nova: ${headCommit.value.sha})` : ''}`);
