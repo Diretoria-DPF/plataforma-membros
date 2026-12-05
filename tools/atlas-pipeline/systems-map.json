@@ -20,7 +20,8 @@
   },
   "cardiovascular": {
     "collections": [
-      "5: Cardiovascular system"
+      "5: Cardiovascular system",
+      "LAIFT vasos (curvas do Z-Anatomy)"
     ],
     "layer": "vasos"
   },

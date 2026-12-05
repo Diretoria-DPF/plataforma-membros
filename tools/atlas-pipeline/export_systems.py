@@ -291,7 +291,8 @@ def export_system(system_id, collection_names, out_dir, systems_map_layer):
 # obj["esquematico"] = True (a tela mostra que é esquema). Medidas médias do adulto (Gray's Anatomy, 42ª ed.).
 from mathutils import Matrix, Vector  # noqa: E402
 
-CURVAS_INCLUIR = {"Oesophagus"}  # curvas do Z-Anatomy que viram malha na exportação (o esôfago é modelado como curva)
+CURVAS_INCLUIR = {"Oesophagus"}
+CURVAS_COLECOES = {"Cardiovascular system": "LAIFT vasos (curvas do Z-Anatomy)"}  # coleção de curvas → coleção nova com as malhas  # curvas do Z-Anatomy que viram malha na exportação (o esôfago é modelado como curva)
 
 
 def _caixa(nome):
@@ -350,6 +351,30 @@ def curvas_para_malha():
         for col in obj.users_collection:
             col.objects.link(novo)
         print(f"Curva convertida em malha: {nome} ({len(malha.vertices)} vértices)")
+    # Vasos sanguíneos: no Z-Anatomy são curvas com espessura (bevel) dentro de "Cardiovascular system"
+    # (Bonus collection); sem converter, o Atlas fica sem aorta, artérias e veias.
+    for origem, destino in CURVAS_COLECOES.items():
+        col_o = bpy.data.collections.get(origem)
+        if col_o is None:
+            print(f"AVISO: coleção de curvas '{origem}' não encontrada")
+            continue
+        col_d = _colecao(destino)
+        feitos, vazios = 0, 0
+        for obj in [o for o in col_o.all_objects if o.type == "CURVE"]:
+            nome = obj.name
+            if nome.endswith(" (curva)"):
+                continue
+            malha = bpy.data.meshes.new_from_object(obj.evaluated_get(grafo))
+            if len(malha.polygons) == 0:  # curva sem espessura (perfil de bevel, guia): nada a mostrar
+                bpy.data.meshes.remove(malha)
+                vazios += 1
+                continue
+            obj.name = nome + " (curva)"
+            novo = bpy.data.objects.new(nome, malha)
+            novo.matrix_world = obj.matrix_world.copy()
+            col_d.objects.link(novo)
+            feitos += 1
+        print(f"Curvas de '{origem}' convertidas em malha: {feitos} (sem espessura: {vazios})")
 
 
 def criar_esquematicos():
