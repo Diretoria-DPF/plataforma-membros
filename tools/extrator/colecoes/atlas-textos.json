@@ -1,0 +1,45 @@
+{
+  "nome": "atlas-textos",
+  "descricao": "Texto didático aberto (CC BY) sobre o sistema nervoso, para resumos e relações do Atlas.",
+  "chave_natural": "titulo",
+  "modulos": [
+    "atlas"
+  ],
+  "campos": [
+    {
+      "nome": "titulo",
+      "descricao": "título da página ou seção",
+      "obrigatorio": true
+    },
+    {
+      "nome": "resumo",
+      "descricao": "resumo fiel em 3 a 5 frases"
+    },
+    {
+      "nome": "estruturas",
+      "descricao": "estruturas anatômicas citadas (nervos, ramos, regiões)"
+    },
+    {
+      "nome": "celulas_moleculas",
+      "descricao": "células, receptores, enzimas ou neurotransmissores citados"
+    },
+    {
+      "nome": "relacoes",
+      "descricao": "origem, trajeto, ramos e funções descritos"
+    }
+  ],
+  "fontes": [
+    {
+      "nome": "openstax",
+      "licenca": "CC BY 4.0",
+      "urls": [
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-1-the-embryologic-perspective",
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system",
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-3-circulation-and-the-central-nervous-system",
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-4-the-peripheral-nervous-system",
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-1-basic-structure-and-function-of-the-nervous-system",
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-5-communication-between-neurons"
+      ]
+    }
+  ]
+}
