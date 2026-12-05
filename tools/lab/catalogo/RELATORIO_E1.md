@@ -2,17 +2,19 @@
 
 Gerado por `tools/lab/catalogo/resolver.mjs`. Não edite à mão: rode `sementes.mjs` e depois `resolver.mjs`.
 
-**5299 substâncias únicas por InChIKey** (meta da E1: ≥ 5.000).
+> Correção de identidade de 05/12/2026 aplicada sem o PubChem (`corrigir-identidade.mjs`): polímeros e misturas já separados; a rejeição das sementes resolvidas por nome ou UNII depois que o CAS falhou entra na próxima execução completa do `resolver.mjs`.
+
+**5227 substâncias únicas por InChIKey** (meta da E1: ≥ 5.000).
 
 ## Sementes por fonte
 
 | Fonte | Linhas no CSV | Pedidos de resolução | Não resolvidos |
 |---|---|---|---|
-| RENAME 2024 (Apêndice A, nomes DCB) | 420 | 420 | 32 |
-| EML da OMS (só nomes; sem vacinas e biológicos) | 650 | 676 | 74 |
-| Wikidata, itens com ATC (CC0) | 3150 | 3150 | 241 |
-| FDA IID (por UNII) + DCB excipientes (EXA) | 974 + 353 | 1327 | 448 |
-| ChEBI, papéis de reagente e de toxicologia (CC BY 4.0) | 2946 | 2946 | 111 |
+| RENAME 2024 (Apêndice A, nomes DCB) | 420 | 420 | 30 |
+| EML da OMS (só nomes; sem vacinas e biológicos) | 650 | 676 | 69 |
+| Wikidata, itens com ATC (CC0) | 3150 | 3150 | 229 |
+| FDA IID (por UNII) + DCB excipientes (EXA) | 973 + 353 | 1326 | 125 |
+| ChEBI, papéis de reagente e de toxicologia (CC BY 4.0) | 2946 | 2946 | 109 |
 | PubChem/HSDB com antídoto e tratamento | 3766 | 3766 | 36 |
 | DCB consolidada (Anvisa), dicionário de nomes PT | 10463 | — | — |
 
@@ -20,16 +22,17 @@ Gerado por `tools/lab/catalogo/resolver.mjs`. Não edite à mão: rode `sementes
 
 | Família | Total | Com nome DCB | Com nome PT do Wikidata (revisão) | Sem nome PT (IA traduz na E3) |
 |---|---|---|---|---|
-| farmaco | 3152 | 2648 | 118 | 386 |
-| excipiente | 647 | 445 | 40 | 162 |
-| reagente | 800 | 8 | 151 | 641 |
+| farmaco | 3140 | 2640 | 116 | 384 |
+| excipiente | 587 | 413 | 37 | 137 |
+| reagente | 800 | 8 | 152 | 640 |
 | toxicologia | 700 | 52 | 523 | 125 |
 
-- Na RENAME: 388; na EML: 503; com ATC: 2904.
-- Em mais de uma família: 1235 (a família principal segue a prioridade RENAME → EML → ATC → excipiente → reagente → toxicologia).
+- Na RENAME: 388; na EML: 501; com ATC: 2893.
+- Em mais de uma família: 1228 (a família principal segue a prioridade RENAME → EML → ATC → excipiente → reagente → toxicologia).
 - Retiradas pela lista de bloqueio CBRN: 27 (`bloqueados.csv`).
-- Fora do teto das famílias de cauda longa (reagente 800, toxicologia 700; ficam as mais citadas na Wikipédia): 3210.
-- Não resolvidos: 942 (`nao-resolvidos.csv`). A maioria é biológico, mistura ou forma farmacêutica sem estrutura única no PubChem.
+- Fora do teto das famílias de cauda longa (reagente 800, toxicologia 700; ficam as mais citadas na Wikipédia): 3214.
+- Polímeros e misturas: 423 fichas sem estrutura (313 polímeros, 110 misturas; `polimeros-misturas.csv`, regra de nome em `lib/identidade.mjs`). Não recebem 3D de monômero nem propriedades de molécula pequena.
+- Não resolvidos: 598 (`nao-resolvidos.csv`). A maioria é biológico, mistura ou forma farmacêutica sem estrutura única no PubChem.
 
 ## Licenças
 

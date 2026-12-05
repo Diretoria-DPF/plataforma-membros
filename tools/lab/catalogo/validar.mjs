@@ -8,6 +8,8 @@
  * validar.mjs — validador do catálogo publicado do Laboratório (E4; roda no CI por frontend/scripts/lab-catalogo.test.mjs).
  *
  *  - esquema do índice, dos pacotes, do 3D e do ChEMBL; ids únicos e InChIKey bem formado;
+ *  - identidade: ficha de molécula não leva nome de polímero ou mistura; ficha de polímero ou mistura (id UNII-, WD- ou
+ *    NOME-) não tem CID, estrutura, 3D, 2D nem propriedades de molécula pequena (lib/identidade.mjs);
  *  - orçamento de peso (gzip): índice ≤ 350 KB; pacote de fichas ≤ 150 KB; pacote 3D ≤ 200 KB;
  *  - cada valor com fonte cadastrada em fontes.json; ChEMBL nunca dentro das fichas (licença BY-SA separada);
  *  - texto de IA sempre com ia:true e status 'em_revisao' ou 'aprovado' (aprovado só com o hash em revisao.json);
@@ -19,10 +21,31 @@ import path from 'node:path';
 import zlib from 'node:zlib';
 import { fileURLToPath } from 'node:url';
 import { bloqueado, RE_INCHIKEY } from './resolver.mjs';
-import { DIR_CATALOGO, FAMILIA_COD, expandir3d, hashTexto } from './compactar.mjs';
+import { DIR_CATALOGO, FAMILIA_COD, TIPO_COD, expandir3d, hashTexto } from './compactar.mjs';
+import { RE_ID_MACRO, tipoMacro } from './lib/identidade.mjs';
 
 export const ORCAMENTO_GZIP = { indice: 350 * 1024, pacote: 150 * 1024, tres_d: 200 * 1024, fisicoquimica: 200 * 1024, estruturas: 40 * 1024 };
 const FAMILIAS = new Set(Object.keys(FAMILIA_COD));
+
+/** Erros de identidade de uma ficha (molécula × polímero ou mistura). */
+export function errosDeIdentidade(f, flags = '') {
+  const erros = [];
+  const marca = (TIPO_COD[f.tipo] || '');
+  if (f.tipo) {
+    if (!TIPO_COD[f.tipo]) erros.push(`${f.id}: tipo ${f.tipo}`);
+    if (!RE_ID_MACRO.test(f.id)) erros.push(`${f.id}: ${f.tipo} sem id UNII-, WD- ou NOME-`);
+    if (f.cid != null) erros.push(`${f.id}: ${f.tipo} com CID (estrutura de monômero ou componente)`);
+    if (f.estrutura?.tem_3d || f.estrutura?.smiles || f.estrutura?.formula) erros.push(`${f.id}: ${f.tipo} com estrutura`);
+    if (Object.keys(f.calculadas || {}).length) erros.push(`${f.id}: ${f.tipo} com propriedades calculadas de molécula`);
+    if (Object.keys(f.experimentais || {}).length) erros.push(`${f.id}: ${f.tipo} com propriedades experimentais de molécula`);
+  } else {
+    if (!RE_INCHIKEY.test(f.id)) erros.push(`${f.id}: molécula sem InChIKey`);
+    const t = tipoMacro([f.nome?.en, f.nome?.pt]);
+    if (t) erros.push(`${f.id}: nome de ${t === 'polimero' ? 'polímero' : 'mistura'} (${f.nome?.en || f.nome?.pt}) em ficha de molécula`);
+  }
+  for (const c of Object.values(TIPO_COD)) if (String(flags).includes(c) !== (c === marca)) erros.push(`${f.id}: marca de tipo no índice não confere`);
+  return erros;
+}
 const gz = (buf) => zlib.gzipSync(buf, { level: 9 }).length;
 
 /** Percorre a ficha: todo objeto com `texto` ou `v` (valor de fonte) precisa de `fonte` cadastrada. */
@@ -48,9 +71,10 @@ export function validarCatalogo(dir = DIR_CATALOGO) {
   if (tam.indice > ORCAMENTO_GZIP.indice) erros.push(`índice com ${Math.round(tam.indice / 1024)} KB gzip (teto ${ORCAMENTO_GZIP.indice / 1024})`);
   if (indice.itens.length !== indice.total) erros.push('índice: total diferente do número de itens');
   const ids = new Map();
+  const flagsDe = new Map(indice.itens.map((l) => [l[0], l[7] || '']));
   for (const it of indice.itens) {
     const [id, nomePt, nomeEn, , fam, , pac] = it;
-    if (!RE_INCHIKEY.test(id)) erros.push(`índice: InChIKey inválido ${id}`);
+    if (!RE_INCHIKEY.test(id) && !RE_ID_MACRO.test(id)) erros.push(`índice: id inválido ${id}`);
     if (ids.has(id)) erros.push(`índice: duplicado ${id}`);
     ids.set(id, pac);
     if (!indice.familias[fam]) erros.push(`índice: família ${fam} em ${id}`);
@@ -76,6 +100,8 @@ export function validarCatalogo(dir = DIR_CATALOGO) {
       fichas++;
       if (ids.get(f.id) !== p) erros.push(`${f.id}: está no pacote ${p} mas o índice diz ${ids.get(f.id)}`);
       if (!FAMILIAS.has(f.familia)) erros.push(`${f.id}: família ${f.familia}`);
+      erros.push(...errosDeIdentidade(f, flagsDe.get(f.id)));
+      if (f.tipo && mol[f.id]) erros.push(`${f.id}: ${f.tipo} com 3D no 3d/${nn}.json`);
       if ('chembl' in f) erros.push(`${f.id}: campo do ChEMBL dentro da ficha`);
       for (const k of f.fontes || []) if (!fontes[k]) erros.push(`${f.id}: fonte ${k} sem cadastro`);
       for (const c of valoresSemFonte({ calculadas: f.calculadas, experimentais: f.experimentais, toxicologia: f.toxicologia, farmacologia: f.farmacologia, formulacao: f.formulacao, usos: f.usos }, fontes)) {
@@ -128,6 +154,7 @@ export function validarCatalogo(dir = DIR_CATALOGO) {
       if (gz(b) > ORCAMENTO_GZIP.estruturas) erros.push(`2d/${nn}.json acima do teto`);
       for (const [id, m] of Object.entries(JSON.parse(b).mol)) {
         if (ids.get(id) !== p) erros.push(`2d/${nn}.json: ${id} não é deste pacote`);
+        if (RE_ID_MACRO.test(id)) erros.push(`2d/${nn}.json: ${id} é polímero ou mistura e não tem estrutura 2D`);
         const n = (m.e.match(/[A-Z][a-z]?/g) || []).length;
         if (m.c.length !== 2 * n || m.b.length % 3 || m.b.some((x, i) => i % 3 < 2 && x >= n)) erros.push(`2d/${nn}.json: ${id} malformado`);
       }

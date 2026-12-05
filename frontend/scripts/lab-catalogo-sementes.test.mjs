@@ -92,6 +92,9 @@ test('FDA IID: agrega por UNII e guarda a faixa por via', () => {
     ['INGREDIENT_NAME', 'ROUTE', 'DOSAGE_FORM', 'CAS_NUMBER', 'UNII', 'POTENCY_AMOUNT', 'POTENCY_UNIT', 'MAXIMUM_DAILY_EXPOSURE', 'MAXIMUM_DAILY_EXPOSURE_UNIT'],
     ['TALC', 'ORAL', 'TABLET', '14807966', '7SEV7J4R1U', '40', 'mg', '', ''],
     ['TALC', 'TOPICAL', 'POWDER', '14807966', '7SEV7J4R1U', '90', '%w/w', '', ''],
+    // sem UNII válido ("NA"): fora, senão ingredientes diferentes virariam um só
+    ['SOME COPOLYMER', 'ORAL', 'TABLET', '8047378', 'NA', '1', 'mg', '', ''],
+    ['OTHER INGREDIENT', 'ORAL', 'TABLET', '', 'NA', '2', 'mg', '', ''],
   ]);
   assert.equal(iid.length, 1);
   assert.equal(iid[0].cas, '14807-96-6');

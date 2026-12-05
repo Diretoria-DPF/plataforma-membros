@@ -55,10 +55,12 @@ jobs:
           if [ "${{ github.event_name }}" = "push" ]; then
             f=tools/lab/catalogo/execucao.json
             echo "sementes=$(node -p "Boolean(require('./$f').sementes)")" >> "$GITHUB_OUTPUT"
+            echo "resolver=$(node -p "Boolean(require('./$f').resolver)")" >> "$GITHUB_OUTPUT"
             echo "minutos=$(node -p "require('./$f').minutos_ia ?? 240")" >> "$GITHUB_OUTPUT"
             echo "etapas=$(node -p "(require('./$f').etapas || ['coletar','textos']).join(',')")" >> "$GITHUB_OUTPUT"
           else
             echo "sementes=${{ github.event_name == 'schedule' || inputs.sementes }}" >> "$GITHUB_OUTPUT"
+            echo "resolver=false" >> "$GITHUB_OUTPUT"
             echo "minutos=${{ inputs.minutos_ia || '240' }}" >> "$GITHUB_OUTPUT"
             echo "etapas=coletar,textos" >> "$GITHUB_OUTPUT"
           fi
@@ -76,6 +78,12 @@ jobs:
           sudo apt-get install -y -qq poppler-utils >/dev/null
           node tools/lab/catalogo/sementes.mjs
           node tools/lab/catalogo/resolver.mjs
+
+      # Só a resolução, com as sementes já versionadas (execucao.json "resolver": true): refaz consolidado.csv e
+      # polimeros-misturas.csv com as regras de identidade (lib/identidade.mjs) sem baixar as listas de novo.
+      - name: Resolução das sementes versionadas
+        if: steps.op.outputs.sementes != 'true' && steps.op.outputs.resolver == 'true'
+        run: node tools/lab/catalogo/resolver.mjs
 
       - name: Coleta (PubChem, ChEMBL, Wikidata) e mapeamento
         if: contains(steps.op.outputs.etapas, 'coletar')

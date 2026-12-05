@@ -75,21 +75,16 @@ export function faixasPorVia(linhas) {
   return [...melhor.values()].sort((a, b) => a.via.localeCompare(b.via) || a.tipo.localeCompare(b.tipo) || a.unidade.localeCompare(b.unidade));
 }
 
-/** Monta a ficha (sem o 3D e sem o ChEMBL) a partir da semente e da coleta. */
-export function montarFicha(sem, col, { faixas = [], data }) {
-  const p = col?.propriedades || {};
+/** Fontes que vêm da semente (e não da coleta): saem e entram de novo quando a semente muda (ressemear.mjs). */
+export const FONTES_DA_SEMENTE = ['dcb', 'wikidata', 'rename', 'fda-iid', 'chebi'];
+
+/**
+ * Campos da ficha que vêm só da semente (consolidado.csv ou polimeros-misturas.csv) e das faixas da FDA IID: família,
+ * nomes, identificadores, ATC, formulação e as fontes correspondentes. `usos` (Wikidata, da coleta) entra na formulação.
+ */
+export function camposDaSemente(sem, { faixas = [], usos = [] } = {}) {
   const familias = sem.familias.split(';').filter(Boolean);
-  const exp = {};
-  for (const [k, lista] of Object.entries(col?.experimentais || {})) {
-    exp[k] = lista.map((x) => {
-      const c = ['ponto_fusao', 'ponto_ebulicao', 'ponto_fulgor'].includes(k) ? temperaturaC(x.texto) : null;
-      return c === null ? x : { ...x, c };
-    });
-  }
-  const farm = { ...(col?.farmacologia || {}) };
   const atc = sem.atc ? sem.atc.split(';').filter(Boolean) : [];
-  if (atc.length) farm.atc = { v: atc, fonte: 'wikidata' };
-  const usos = (col?.usos || []).map((u) => ({ pt: u.pt, en: u.en })).filter((u) => u.pt || u.en);
   let formulacao = null;
   if (familias.includes('excipiente') || familias.includes('farmaco')) {
     const ehExc = familias.includes('excipiente');
@@ -99,16 +94,13 @@ export function montarFicha(sem, col, { faixas = [], data }) {
       funcoes: ehExc && usos.length ? { v: usos.map((u) => u.pt || u.en), fonte: 'wikidata' } : null,
     };
   }
-  const fontesUsadas = new Set(['pubchem', ...Object.keys(col?.fontes || {})]);
-  if (sem.nome_pt_fonte === 'DCB') fontesUsadas.add('dcb');
-  if (sem.nome_pt_fonte === 'wikidata' || atc.length || usos.length) fontesUsadas.add('wikidata');
-  if (sem.origens.includes('rename')) fontesUsadas.add('rename');
-  if (formulacao?.faixa) fontesUsadas.add('fda-iid');
-  if (sem.chebi) fontesUsadas.add('chebi');
-
-  const ficha = {
-    id: sem.inchikey,
-    cid: Number(sem.cid),
+  const fontes = new Set();
+  if (sem.nome_pt_fonte === 'DCB') fontes.add('dcb');
+  if (sem.nome_pt_fonte === 'wikidata' || atc.length || usos.length) fontes.add('wikidata');
+  if (sem.origens.includes('rename')) fontes.add('rename');
+  if (formulacao?.faixa) fontes.add('fda-iid');
+  if (sem.chebi) fontes.add('chebi');
+  return {
     familia: sem.familia,
     familias,
     prioridade: Number(sem.prioridade),
@@ -118,13 +110,46 @@ export function montarFicha(sem, col, { faixas = [], data }) {
       pt_fonte: sem.nome_pt_fonte === 'DCB' ? 'dcb' : sem.nome_pt_fonte === 'wikidata' ? 'wikidata' : null,
       dcb: sem.dcb || null,
       en: sem.nome_en || sem.titulo || null,
-      iupac: p.IUPACName || null,
-      sinonimos: sinonimosCurtos(col?.sinonimos, [sem.nome_pt, sem.nome_en, sem.titulo]),
     },
     ids: {
       cas: sem.cas || null, unii: sem.unii || null, chebi: sem.chebi || null, wikidata: sem.qid || null,
       hsdb: sem.hsdb || null,
     },
+    atc: atc.length ? { v: atc, fonte: 'wikidata' } : null,
+    formulacao,
+    fontes,
+  };
+}
+
+/** Monta a ficha (sem o 3D e sem o ChEMBL) a partir da semente e da coleta. */
+export function montarFicha(sem, col, { faixas = [], data }) {
+  const p = col?.propriedades || {};
+  const exp = {};
+  for (const [k, lista] of Object.entries(col?.experimentais || {})) {
+    exp[k] = lista.map((x) => {
+      const c = ['ponto_fusao', 'ponto_ebulicao', 'ponto_fulgor'].includes(k) ? temperaturaC(x.texto) : null;
+      return c === null ? x : { ...x, c };
+    });
+  }
+  const usos = (col?.usos || []).map((u) => ({ pt: u.pt, en: u.en })).filter((u) => u.pt || u.en);
+  const s = camposDaSemente(sem, { faixas, usos });
+  const farm = { ...(col?.farmacologia || {}) };
+  if (s.atc) farm.atc = s.atc;
+  const fontesUsadas = new Set(['pubchem', ...Object.keys(col?.fontes || {}), ...s.fontes]);
+
+  const ficha = {
+    id: sem.inchikey,
+    cid: Number(sem.cid),
+    familia: s.familia,
+    familias: s.familias,
+    prioridade: s.prioridade,
+    rename: s.rename,
+    nome: {
+      ...s.nome,
+      iupac: p.IUPACName || null,
+      sinonimos: sinonimosCurtos(col?.sinonimos, [sem.nome_pt, sem.nome_en, sem.titulo]),
+    },
+    ids: s.ids,
     estrutura: {
       formula: p.MolecularFormula || sem.formula || null, smiles: p.SMILES || null, tem_3d: Boolean(col?.tres_d), fonte: 'pubchem',
       // Sal ou mistura sem confôrmero próprio: o 3D é o do composto pai no PubChem (CID indicado).
@@ -140,13 +165,42 @@ export function montarFicha(sem, col, { faixas = [], data }) {
     seguranca: { ghs: col?.ghs || null },
     toxicologia: col?.toxicologia || {},
     farmacologia: farm,
-    formulacao,
+    formulacao: s.formulacao,
     usos: usos.length ? { v: usos, fonte: 'wikidata' } : null,
     texto: null, // E3: resumo didático em PT pela IA, com status 'em_revisao' até a Diretoria aprovar
     fontes: [...fontesUsadas].sort(),
     coletado_em: data,
   };
   return ficha;
+}
+
+/**
+ * Ficha de polímero ou mistura (polimeros-misturas.csv): sem CID, sem estrutura, sem 3D e sem propriedades de molécula
+ * pequena (as do monômero ou de um componente não valem para o material). Ficam nomes, identificadores, ATC e formulação.
+ */
+export function montarFichaMacro(sem, { faixas = [], data }) {
+  const s = camposDaSemente(sem, { faixas });
+  return {
+    id: sem.id,
+    tipo: sem.tipo,
+    familia: s.familia,
+    familias: s.familias,
+    prioridade: s.prioridade,
+    rename: s.rename,
+    nome: { ...s.nome, iupac: null, sinonimos: [] },
+    ids: s.ids,
+    estrutura: { formula: null, smiles: null, tem_3d: false, fonte: null },
+    calculadas: {},
+    experimentais: {},
+    seguranca: { ghs: null },
+    toxicologia: {},
+    farmacologia: s.atc ? { atc: s.atc } : {},
+    formulacao: s.formulacao,
+    usos: null,
+    texto: null,
+    fontes: [...s.fontes].sort(),
+    coletado_em: data,
+  };
 }
 
 async function main() {
@@ -184,6 +238,13 @@ async function main() {
       fs.writeSync(fChembl, JSON.stringify({ id: ficha.id, chembl: c.id, fase_max: num(c.fase), primeira_aprovacao: c.aprovacao || null, mecanismos: c.mecanismos, fonte: 'chembl', coletado_em: data }) + '\n');
     }
   }
+  // Polímeros e misturas: não passam pela coleta (não têm CID); a ficha sai só da semente e da FDA IID.
+  const arqMacro = path.join(AQUI, 'sementes', 'polimeros-misturas.csv');
+  for (const sem of fs.existsSync(arqMacro) ? lerCsv(arqMacro) : []) {
+    const ficha = montarFichaMacro(sem, { faixas: faixasPorVia(faixasPorUnii.get(sem.unii)), data });
+    fichas.push(ficha);
+    fs.writeSync(fFichas, JSON.stringify(ficha) + '\n');
+  }
   for (const f of [fFichas, f3d, fChembl]) fs.closeSync(f);
   fs.writeFileSync(path.join(saida, 'fontes.json'), JSON.stringify(fontes, null, 1));
   fs.writeFileSync(path.join(AQUI, 'RELATORIO_E2.md'), relatorio({ fichas, com3d, comChembl, semColeta, fontes, data, saida }));
@@ -200,7 +261,7 @@ export function relatorio({ fichas, com3d, comChembl, semColeta, fontes, data, s
   return [
     '# Catálogo do Laboratório: relatório da etapa E2 (coleta e mapeamento)', '',
     `Gerado por \`tools/lab/catalogo/mapear.mjs\` em ${data}. Não edite à mão.`, '',
-    `**${n} fichas** com InChIKey (sem coleta: ${semColeta}). **3D do PubChem: ${com3d} (${pct(com3d)})**; meta ≥ 90 %.`, '',
+    `**${n} fichas**: ${c((f) => !f.tipo)} com InChIKey (sem coleta: ${semColeta}) e ${c((f) => f.tipo)} de polímero ou mistura, sem estrutura. **3D do PubChem: ${com3d} (${pct(com3d)})**; meta ≥ 90 %.`, '',
     '## Cobertura por seção', '', '| Seção | Fichas | % |', '|---|---|---|',
     `| Nome PT (DCB) | ${c((f) => f.nome.pt_fonte === 'dcb')} | ${pct(c((f) => f.nome.pt_fonte === 'dcb'))} |`,
     `| Nome PT (Wikidata, vai para a revisão) | ${c((f) => f.nome.pt_fonte === 'wikidata')} | ${pct(c((f) => f.nome.pt_fonte === 'wikidata'))} |`,

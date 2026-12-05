@@ -55,6 +55,7 @@ export const PAPEIS_CHEBI = {
   },
 };
 
+export const RE_UNII = /^[A-Z0-9]{10}$/;
 const RE_ATC = /\b([A-V]\d\d[A-Z]{0,2}\d{0,2})\s*$/;
 
 export function normalizar(s) {
@@ -149,7 +150,8 @@ export function extrairIid(linhas) {
   for (const r of dados) {
     const nome = r[ix.INGREDIENT_NAME];
     const unii = r[ix.UNII];
-    if (!nome || !unii) continue;
+    // Sem UNII válido (a planilha usa "NA"), o agrupamento por UNII juntaria ingredientes diferentes num só.
+    if (!nome || !RE_UNII.test(unii || '')) continue;
     const cas = formatarCas(r[ix.CAS_NUMBER]);
     const via = r[ix.ROUTE] || '';
     if (!porUnii.has(unii)) porUnii.set(unii, { unii, nome_en: nome, cas, vias: new Set(), registros: 0 });

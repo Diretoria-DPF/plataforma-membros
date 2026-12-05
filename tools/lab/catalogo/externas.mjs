@@ -17,6 +17,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { tipoMacro } from './lib/identidade.mjs';
 
 const AQUI = path.dirname(fileURLToPath(import.meta.url));
 const DIR_DADOS = path.join(AQUI, 'externas', 'dados');
@@ -55,14 +56,11 @@ export function lerConjuntos(dir = DIR_DADOS) {
   return { conjuntos, erros };
 }
 
-/** Lê externas/exclusoes.json: { regra_polimero, itens: [{ fonte?, inchikey?, ref? (expressão), motivo }] }. */
+/** Lê externas/exclusoes.json: { itens: [{ fonte?, inchikey?, ref? (expressão), motivo }] }. */
 export function lerExclusoes(arq = ARQ_EXCLUSOES) {
-  if (!fs.existsSync(arq)) return { polimero: null, itens: [] };
+  if (!fs.existsSync(arq)) return { itens: [] };
   const d = JSON.parse(fs.readFileSync(arq, 'utf8'));
-  return {
-    polimero: d.regra_polimero ? new RegExp(d.regra_polimero, 'i') : null,
-    itens: (d.itens || []).map((x) => ({ ...x, re: x.ref ? new RegExp(x.ref) : null })),
-  };
+  return { itens: (d.itens || []).map((x) => ({ ...x, re: x.ref ? new RegExp(x.ref) : null })) };
 }
 
 /** O registro cai em alguma exclusão? (todas as condições do item precisam valer) */
@@ -71,10 +69,13 @@ export function excluido(r, chaveFonte, exclusoes) {
     && (!x.re || x.re.test(r.referencia || '')));
 }
 
-/** Ficha de polímero guardada com a estrutura do monômero: não recebe medição de molécula pequena. */
-export function fichaDePolimero(ficha, exclusoes) {
-  const n = ficha.nome || {};
-  return Boolean(exclusoes.polimero && [n.en, n.pt].some((t) => t && exclusoes.polimero.test(t)));
+/**
+ * Ficha de polímero ou mistura (tipo marcado pelo pipeline, lib/identidade.mjs) não recebe medição de molécula pequena.
+ * A regra de nome fica como rede de segurança: ficha de molécula com nome de polímero é erro de identidade (o validador
+ * acusa) e também não recebe medição.
+ */
+export function fichaDePolimero(ficha) {
+  return Boolean(ficha.tipo) || Boolean(tipoMacro([ficha.nome?.en, ficha.nome?.pt]));
 }
 
 /** Índice inchikey → [{ chave, entrada }] com os valores válidos. */
@@ -136,7 +137,7 @@ function main() {
     const arq = path.join(dir, 'p', a);
     const pac = JSON.parse(fs.readFileSync(arq, 'utf8'));
     for (const f of pac.fichas) {
-      const n = juntar(f, fichaDePolimero(f, exclusoes) ? [] : mapa.get(f.id), chavesExternas);
+      const n = juntar(f, fichaDePolimero(f) ? [] : mapa.get(f.id), chavesExternas);
       total += n;
       if (n) fichasCom++;
     }

@@ -70,11 +70,15 @@ export function textoDaFicha(ficha, textos, revisao) {
   };
 }
 
-/** Linha do índice. Flags: r = RENAME, 3 = tem 3D, x = texto aprovado, q = tem ChEMBL. */
+/** Marca do tipo no índice: p = polímero, m = mistura (sem estrutura); molécula não tem marca. */
+export const TIPO_COD = { polimero: 'p', mistura: 'm' };
+
+/** Linha do índice. Flags: r = RENAME, 3 = tem 3D, x = texto aprovado, q = tem ChEMBL, p/m = polímero/mistura. */
 export function linhaIndice(f, pacote, temChembl) {
   const sin = (f.nome.sinonimos || []).slice(0, 3).join('|');
   const nomePt = f.nome.pt || (f.texto?.status === 'aprovado' ? f.texto.nome_pt : '') || '';
-  const flags = (f.rename ? 'r' : '') + (f.estrutura.tem_3d ? '3' : '') + (f.texto?.status === 'aprovado' ? 'x' : '') + (temChembl ? 'q' : '');
+  const flags = (f.rename ? 'r' : '') + (f.estrutura.tem_3d ? '3' : '') + (f.texto?.status === 'aprovado' ? 'x' : '') + (temChembl ? 'q' : '')
+    + (TIPO_COD[f.tipo] || '');
   return [f.id, nomePt, f.nome.en || '', sin, FAMILIA_COD[f.familia], f.estrutura.formula || '', pacote, flags];
 }
 
@@ -118,6 +122,49 @@ export function atualizarTextosNosPacotes({ dir = DIR_CATALOGO, textos = lerText
   return { fichas: indice.itens.length, comTexto };
 }
 
+/**
+ * Grava os pacotes p/, 3d/ e chembl/, o índice e o fontes.json a partir das fichas já montadas (ordem por prioridade,
+ * estável). `mol3d`: id → 3D compacto; `chembl`: id → campos do ChEMBL sem o id.
+ */
+export function empacotar({ fichas, mol3d = new Map(), chembl = new Map(), fontes, porPacote = 85, textos = lerTextos(), dir = DIR_CATALOGO, gerado }) {
+  const arqRev = path.join(dir, 'revisao.json');
+  const revisao = fs.existsSync(arqRev) ? JSON.parse(fs.readFileSync(arqRev, 'utf8')).aprovados || {} : {};
+  const ordem = [...fichas].sort((a, b) => a.prioridade - b.prioridade);
+  for (const d of ['p', '3d', 'chembl']) limparDir(path.join(dir, d));
+  const indice = [];
+  let comTexto = 0;
+  for (let i = 0, pac = 0; i < ordem.length; i += porPacote, pac++) {
+    const lote = ordem.slice(i, i + porPacote).map((f) => {
+      const texto = textoDaFicha(f, textos, revisao);
+      if (texto) comTexto++;
+      return { ...f, texto };
+    });
+    const m3d = {};
+    const mChembl = {};
+    for (const f of lote) {
+      const t = mol3d.get(f.id);
+      if (t && !f.tipo) m3d[f.id] = t;
+      const c = chembl.get(f.id);
+      if (c) mChembl[f.id] = c;
+      indice.push(linhaIndice(f, pac, Boolean(c)));
+    }
+    const base = { v: VERSAO, pacote: pac };
+    fs.writeFileSync(path.join(dir, 'p', `${nn(pac)}.json`), JSON.stringify({ ...base, fichas: lote }));
+    fs.writeFileSync(path.join(dir, '3d', `${nn(pac)}.json`), JSON.stringify({ ...base, fonte: 'pubchem', escala: 100, mol: m3d }));
+    fs.writeFileSync(path.join(dir, 'chembl', `${nn(pac)}.json`), JSON.stringify({ ...base, licenca: 'CC BY-SA 3.0', atribuicao: ATRIBUICAO_CHEMBL, itens: mChembl }));
+  }
+  fs.writeFileSync(path.join(dir, 'indice.json'), JSON.stringify({
+    v: VERSAO, gerado: gerado || ordem[0]?.coletado_em || new Date().toISOString().slice(0, 10), total: indice.length,
+    pacotes: Math.ceil(ordem.length / porPacote),
+    campos: ['id', 'nome_pt', 'nome_en', 'sinonimos', 'familia', 'formula', 'pacote', 'flags'],
+    familias: Object.fromEntries(Object.entries(FAMILIA_COD).map(([k, v]) => [v, k])),
+    itens: indice,
+  }));
+  fs.writeFileSync(path.join(dir, 'fontes.json'), JSON.stringify(fontes));
+  if (!fs.existsSync(arqRev)) fs.writeFileSync(arqRev, JSON.stringify({ v: VERSAO, aprovados: {} }) + '\n');
+  return { total: indice.length, pacotes: Math.ceil(ordem.length / porPacote), comTexto };
+}
+
 async function main() {
   if (process.argv.includes('--textos')) {
     const r = atualizarTextosNosPacotes();
@@ -129,47 +176,11 @@ async function main() {
   const porPacote = Number(arg('por-pacote')) || 85;
   const fichas = lerJsonl(path.join(entrada, 'fichas.jsonl'));
   if (!fichas.length) throw new Error(`sem fichas em ${entrada}`);
-  const tres = new Map(lerJsonl(path.join(entrada, '3d.jsonl')).map((m) => [m.id, m]));
-  const chembl = new Map(lerJsonl(path.join(entrada, 'chembl.jsonl')).map((m) => [m.id, m]));
+  const tres = new Map(lerJsonl(path.join(entrada, '3d.jsonl')).map((m) => [m.id, compactar3d(m)]));
+  const chembl = new Map(lerJsonl(path.join(entrada, 'chembl.jsonl')).map(({ id, ...resto }) => [id, resto]));
   const fontes = JSON.parse(fs.readFileSync(path.join(entrada, 'fontes.json'), 'utf8'));
-  const textos = lerTextos();
-  const arqRev = path.join(DIR_CATALOGO, 'revisao.json');
-  const revisao = fs.existsSync(arqRev) ? JSON.parse(fs.readFileSync(arqRev, 'utf8')).aprovados || {} : {};
-
-  fichas.sort((a, b) => a.prioridade - b.prioridade);
-  for (const d of ['p', '3d', 'chembl']) limparDir(path.join(DIR_CATALOGO, d));
-  const indice = [];
-  let comTexto = 0;
-  for (let i = 0, pac = 0; i < fichas.length; i += porPacote, pac++) {
-    const lote = fichas.slice(i, i + porPacote).map((f) => {
-      const texto = textoDaFicha(f, textos, revisao);
-      if (texto) comTexto++;
-      return { ...f, texto };
-    });
-    const m3d = {};
-    const mChembl = {};
-    for (const f of lote) {
-      const t = tres.get(f.id);
-      if (t) m3d[f.id] = compactar3d(t);
-      const c = chembl.get(f.id);
-      if (c) { const { id, ...resto } = c; mChembl[f.id] = resto; }
-      indice.push(linhaIndice(f, pac, Boolean(c)));
-    }
-    const base = { v: VERSAO, pacote: pac };
-    fs.writeFileSync(path.join(DIR_CATALOGO, 'p', `${nn(pac)}.json`), JSON.stringify({ ...base, fichas: lote }));
-    fs.writeFileSync(path.join(DIR_CATALOGO, '3d', `${nn(pac)}.json`), JSON.stringify({ ...base, fonte: 'pubchem', escala: 100, mol: m3d }));
-    fs.writeFileSync(path.join(DIR_CATALOGO, 'chembl', `${nn(pac)}.json`), JSON.stringify({ ...base, licenca: 'CC BY-SA 3.0', atribuicao: ATRIBUICAO_CHEMBL, itens: mChembl }));
-  }
-  const gerado = fichas[0]?.coletado_em || new Date().toISOString().slice(0, 10);
-  fs.writeFileSync(path.join(DIR_CATALOGO, 'indice.json'), JSON.stringify({
-    v: VERSAO, gerado, total: indice.length, pacotes: Math.ceil(fichas.length / porPacote),
-    campos: ['id', 'nome_pt', 'nome_en', 'sinonimos', 'familia', 'formula', 'pacote', 'flags'],
-    familias: Object.fromEntries(Object.entries(FAMILIA_COD).map(([k, v]) => [v, k])),
-    itens: indice,
-  }));
-  fs.writeFileSync(path.join(DIR_CATALOGO, 'fontes.json'), JSON.stringify(fontes));
-  if (!fs.existsSync(arqRev)) fs.writeFileSync(arqRev, JSON.stringify({ v: VERSAO, aprovados: {} }) + '\n');
-  console.log(`índice: ${indice.length}; pacotes: ${Math.ceil(fichas.length / porPacote)}; com texto: ${comTexto}; 3D: ${tres.size}; ChEMBL: ${chembl.size}`);
+  const r = empacotar({ fichas, mol3d: tres, chembl, fontes, porPacote });
+  console.log(`índice: ${r.total}; pacotes: ${r.pacotes}; com texto: ${r.comTexto}; 3D: ${tres.size}; ChEMBL: ${chembl.size}`);
 }
 
 if (import.meta.url === `file://${process.argv[1]}`) await main();

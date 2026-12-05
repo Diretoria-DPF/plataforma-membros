@@ -23,6 +23,8 @@
 
   var FAMILIAS = { f: 'farmaco', e: 'excipiente', r: 'reagente', t: 'toxicologia' };
   var ROTULO_FAMILIA = { farmaco: 'Fármaco', excipiente: 'Excipiente', reagente: 'Reagente e solvente', toxicologia: 'Toxicologia' };
+  /** Ficha sem estrutura única (marca p/m no índice; campo `tipo` na ficha). */
+  var ROTULO_TIPO = { polimero: 'Polímero', mistura: 'Mistura' };
   /** Pictogramas do GHS (nomes oficiais em português, ABNT NBR 14725 / ONU). */
   var PICTOGRAMAS = {
     GHS01: 'Explosivo', GHS02: 'Inflamável', GHS03: 'Oxidante', GHS04: 'Gás sob pressão', GHS05: 'Corrosivo',
@@ -36,10 +38,12 @@
 
   /** Item do índice (array compacto) → objeto. */
   function item(linha) {
+    var flags = String(linha[7] || '');
     return {
       id: linha[0], nomePt: linha[1], nomeEn: linha[2], sinonimos: linha[3] ? String(linha[3]).split('|') : [],
       familia: FAMILIAS[linha[4]] || linha[4], formula: linha[5], pacote: linha[6], flags: linha[7] || '',
-      rename: String(linha[7] || '').indexOf('r') !== -1, tem3d: String(linha[7] || '').indexOf('3') !== -1,
+      rename: flags.indexOf('r') !== -1, tem3d: flags.indexOf('3') !== -1,
+      tipo: flags.indexOf('p') !== -1 ? 'polimero' : flags.indexOf('m') !== -1 ? 'mistura' : null,
     };
   }
 
@@ -174,7 +178,7 @@
   function urlCatalogo(rel) { return base() + rel; }
   /** Coordenadas 2D (pacote 2d/NN.json, calculadas no pipeline) de um item do índice, ou null. */
   function obterMol2d(it) {
-    if (!it) return Promise.resolve(null);
+    if (!it || it.tipo) return Promise.resolve(null);
     return obterJson('2d/' + nn(it.pacote) + '.json').then(function (p) { return p.mol[it.id] || null; });
   }
   /** Molécula 3D expandida ({e, x, b}) do pacote local, ou null; é o que o visor da ficha desenha. */
@@ -196,7 +200,7 @@
   }
 
   return {
-    FAMILIAS: FAMILIAS, ROTULO_FAMILIA: ROTULO_FAMILIA, PICTOGRAMAS: PICTOGRAMAS,
+    FAMILIAS: FAMILIAS, ROTULO_FAMILIA: ROTULO_FAMILIA, ROTULO_TIPO: ROTULO_TIPO, PICTOGRAMAS: PICTOGRAMAS,
     normalizar: normalizar, item: item, nomeExibido: nomeExibido, buscar: buscar, expandir3d: expandir3d, paraSdf: paraSdf,
     textoVisivel: textoVisivel, ingredienteFormulacao: ingredienteFormulacao, faixasPorVia: faixasPorVia,
     carregarIndice: carregarIndice, carregarFontes: carregarFontes, obterFicha: obterFicha, obterChembl: obterChembl,

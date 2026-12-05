@@ -97,7 +97,8 @@
         h('span', { class: 'cs-item-texto' },
           h('span', { class: 'cs-item-nome', text: C.nomeExibido(it) }),
           h('span', { class: 'cs-item-tags' }, h('span', { class: 'cs-etiqueta' }, icone(it.familia), C.ROTULO_FAMILIA[it.familia]),
-            it.rename ? h('span', { class: 'cs-etiqueta', text: 'RENAME' }) : null),
+            it.rename ? h('span', { class: 'cs-etiqueta', text: 'RENAME' }) : null,
+            it.tipo ? h('span', { class: 'cs-etiqueta', text: C.ROTULO_TIPO[it.tipo] }) : null),
           h('span', { class: 'cs-item-meta', text: [it.formula, it.nomePt && it.nomeEn ? it.nomeEn : ''].filter(Boolean).join(' · ') })));
       if (estado.atual === it.id) btn.setAttribute('aria-current', 'true');
       btn.addEventListener('click', function () { abrir(it.id, true); });
@@ -197,7 +198,7 @@
 
     var cabeca = h('header', null,
       h('h2', { id: 'csFichaTitulo', text: nome }),
-      h('p', { class: 'cs-fonte', text: [C.ROTULO_FAMILIA[f.familia], f.rename ? 'RENAME 2024' : '', f.nome.en && f.nome.en !== nome ? 'em inglês: ' + f.nome.en : ''].filter(Boolean).join(' · ') }),
+      h('p', { class: 'cs-fonte', text: [C.ROTULO_FAMILIA[f.familia], C.ROTULO_TIPO[f.tipo] || '', f.rename ? 'RENAME 2024' : '', f.nome.en && f.nome.en !== nome ? 'em inglês: ' + f.nome.en : ''].filter(Boolean).join(' · ') }),
       nomeFontePt ? h('p', { class: 'cs-fonte', text: 'Nome em português: ' + nomeFontePt }) : null);
 
     var blocoTexto = texto ? h('section', null,
@@ -212,7 +213,7 @@
       calc.massa_molar ? linha('Massa molar', num(calc.massa_molar.v) + ' g/mol', calc.massa_molar.fonte) : null,
       linha('CAS', f.ids.cas), linha('UNII (FDA)', f.ids.unii), linha('ChEBI', f.ids.chebi),
       farm.atc ? linha('ATC', farm.atc.v.join(', '), farm.atc.fonte) : null,
-      linha('Nome IUPAC', f.nome.iupac, 'pubchem'), linha('SMILES', f.estrutura.smiles, 'pubchem'), linha('InChIKey', f.id),
+      linha('Nome IUPAC', f.nome.iupac, 'pubchem'), linha('SMILES', f.estrutura.smiles, 'pubchem'), f.tipo ? null : linha('InChIKey', f.id),
       f.nome.sinonimos && f.nome.sinonimos.length ? linha('Sinônimos', f.nome.sinonimos.slice(0, 8).join('; '), 'pubchem') : null]));
 
     var calcRotulos = [['xlogp', 'XLogP3 (calculado)'], ['tpsa', 'Área polar (TPSA)'], ['doadores_h', 'Doadores de ligação H'],
@@ -271,7 +272,12 @@
         fo.citacao ? h('span', { class: 'cs-fonte', text: ' Citação: ' + fo.citacao }) : null);
     })), h('p', { class: 'cs-fonte', text: 'Coletado em ' + String(f.coletado_em || '').split('-').reverse().join('/') + '.' }));
 
-    var acoes = h('div', { class: 'cs-acoes' },
+    // Polímero ou mistura: sem estrutura única, então sem 2D, 3D, Estúdio e propriedades de molécula pequena.
+    var semEstrutura = f.tipo ? h('p', { class: 'cs-aviso', id: 'csSemEstrutura', text: (f.tipo === 'polimero'
+      ? 'Polímero: cadeias de tamanho variável, sem uma estrutura única.'
+      : 'Mistura de composição variável, sem uma estrutura única.')
+      + ' Por isso a ficha não mostra estrutura 2D, modelo 3D nem propriedades de molécula pequena: as do monômero ou de um componente não valem para o material.' }) : null;
+    var acoes = f.tipo ? null : h('div', { class: 'cs-acoes' },
       h('a', { class: 'cs-btn cs-principal', id: 'csVer3d', href: '../studio/index.html?catalogo=' + encodeURIComponent(f.id), text: 'Abrir no Estúdio 3D' }));
 
     // Topo ilustrado: estrutura 2D e modelo 3D lado a lado (empilhados no celular).
@@ -286,8 +292,9 @@
       h('img', { class: 'cs-foto', src: C.urlCatalogo(foto.arquivo), alt: 'Foto de uma amostra de ' + nome, decoding: 'async' }),
       h('figcaption', null, 'Foto: ' + (foto.autor || 'autor no Commons') + ' · ' + foto.licenca + ' · ',
         h('a', { class: 'cs-link-fonte', href: foto.pagina, target: '_blank', rel: 'noopener noreferrer', text: 'Wikimedia Commons' }))) : null;
-    var visual = h('section', { class: 'cs-visual' + (foto ? ' cs-visual-3' : ''), 'aria-label': 'Estrutura e imagem' },
-      figFoto, h('figure', { class: 'cs-fig' }, tela2d, h('figcaption', { text: 'Estrutura 2D · ' + (f.estrutura.formula || '') })), fig3d);
+    var visual = f.tipo ? (figFoto ? h('section', { class: 'cs-visual', 'aria-label': 'Imagem' }, figFoto) : null)
+      : h('section', { class: 'cs-visual' + (foto ? ' cs-visual-3' : ''), 'aria-label': 'Estrutura e imagem' },
+        figFoto, h('figure', { class: 'cs-fig' }, tela2d, h('figcaption', { text: 'Estrutura 2D · ' + (f.estrutura.formula || '') })), fig3d);
 
     // Essencial: o que se estuda primeiro. Um valor por propriedade, sem a lista de fontes (essa fica em "Todos os dados").
     var essencial = secao('Essencial', tabela([
@@ -301,9 +308,9 @@
       ident, fisico, seguranca, farmaco);
     var creditos = h('details', { class: 'cs-mais', id: 'csCreditos' }, h('summary', { text: 'Créditos e fontes desta ficha' }),
       fontes,
-      h('section', null, h('h3', { text: 'Ilustrações' }), h('ul', { class: 'cs-lista' },
-        h('li', { text: 'Estrutura 2D: coordenadas calculadas com o OpenChemLib (licença BSD-3) a partir do SMILES do PubChem (domínio público) e desenhadas pelo Laboratório.' }),
-        h('li', { text: 'Modelo 3D: confôrmero do PubChem (domínio público), desenhado pelo visor do Laboratório.' }),
+      f.tipo && !foto ? null : h('section', null, h('h3', { text: 'Ilustrações' }), h('ul', { class: 'cs-lista' },
+        f.tipo ? null : h('li', { text: 'Estrutura 2D: coordenadas calculadas com o OpenChemLib (licença BSD-3) a partir do SMILES do PubChem (domínio público) e desenhadas pelo Laboratório.' }),
+        f.tipo ? null : h('li', { text: 'Modelo 3D: confôrmero do PubChem (domínio público), desenhado pelo visor do Laboratório.' }),
         foto ? h('li', null, 'Foto: ' + (foto.titulo || '').replace(/^File:/, '') + ', de ' + (foto.autor || 'autor indicado no Commons') + ', ' + foto.licenca +
           (foto.atribuicao ? ' (' + foto.atribuicao + ')' : '') + (foto.bysa ? '; reutilização pela mesma licença' : '') + '. ',
           h('a', { class: 'cs-link-fonte', href: foto.pagina, target: '_blank', rel: 'noopener noreferrer', text: 'Página do arquivo' }),
@@ -311,7 +318,12 @@
 
     if (estado.visor) { estado.visor.destruir(); estado.visor = null; }
     limpar(painel);
-    [cabeca, visual, blocoTexto, essencial, acoes, formulacao, usos, todos, creditos].forEach(function (b) { if (b) painel.appendChild(b); });
+    [cabeca, semEstrutura, visual, blocoTexto, essencial, acoes, formulacao, usos, todos, creditos].forEach(function (b) { if (b) painel.appendChild(b); });
+    if (f.tipo) {
+      painel.setAttribute('aria-labelledby', 'csFichaTitulo');
+      painel.hidden = false;
+      return;
+    }
     C.obterMol2d(estado.porId[f.id]).then(function (m) {
       if (!m || !window.LabDesenho2d.desenhar(tela2d, m, { grande: true })) tela2d.classList.add('cs-sem-desenho');
     }).catch(function () { tela2d.classList.add('cs-sem-desenho'); });

@@ -72,9 +72,12 @@ test('exclusões registradas: por fonte, InChIKey e referência; ficha de polím
   assert.equal(X.excluido({ ...g2, referencia: 'AqSolDB B-5; origem B; grupo G1' }, 'aqsoldb', ex), false);
   assert.equal(X.excluido({ inchikey: 'QCTBMLYLENLHLA-UHFFFAOYSA-N' }, 'zenodo-14333718', ex), true);
   assert.equal(X.excluido({ inchikey: 'QCTBMLYLENLHLA-UHFFFAOYSA-N' }, 'zenodo-19387552', ex), false);
-  assert.equal(X.fichaDePolimero({ nome: { pt: 'macrogol', en: 'polyethylene glycol 200' } }, ex), true);
-  assert.equal(X.fichaDePolimero({ nome: { pt: 'N-vinilpirrolidona', en: 'crospovidone' } }, ex), true);
-  assert.equal(X.fichaDePolimero({ nome: { pt: 'paracetamol', en: 'acetaminophen' } }, ex), false);
+  assert.equal(X.fichaDePolimero({ id: 'UNII-R95B8J264J', tipo: 'polimero', nome: { pt: 'macrogol', en: 'polyethylene glycol 200' } }), true);
+  assert.equal(X.fichaDePolimero({ id: 'UNII-03DH2IZ3FY', tipo: 'mistura', nome: { en: 'coco-betaine' } }), true);
+  // rede de segurança: molécula com nome de polímero (erro de identidade) também fica sem medição
+  assert.equal(X.fichaDePolimero({ nome: { pt: 'N-vinilpirrolidona', en: 'crospovidone' } }), true);
+  assert.equal(X.fichaDePolimero({ nome: { pt: 'paracetamol', en: 'acetaminophen' } }), false);
+  assert.equal(X.fichaDePolimero({ nome: { pt: 'etilenoglicol', en: 'ethylene glycol' } }), false);
   const mapa = X.indexar([{ fonte: { chave: 'aqsoldb' }, registros: [{ ...g2, propriedade: 'solubilidade_agua', valor: 11170, texto: '11.170 mg/L' }] }], ex);
   assert.equal(mapa.size, 0);
 });

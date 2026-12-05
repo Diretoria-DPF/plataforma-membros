@@ -152,6 +152,29 @@ ordenada por importância (RENAME primeiro), para a Diretoria revisar por partes
   `CATALOGO_TETO_GROQ`) e passa a usar o **Google Gemini** como provedor principal quando existir o segredo `GEMINI_API_KEYS`
   (cota gratuita própria). Textos sem o cache da coleta: `compactar.mjs --textos` troca só o texto nos pacotes publicados,
   então qualquer branch roda a E3 (`execucao.json` com `"etapas": ["textos"]`).
+- **Identidade das sementes (validação de 04/12/2026, correção em 05/12/2026):** fichas de excipiente com nome e CAS de
+  polímero ou mistura e a estrutura de outra molécula (macrogol/PEG 20000 com a do etilenoglicol, PEG 200 com a do
+  tetraetilenoglicol, dimeticona com a do octametiltrissiloxano, crospovidona com a da N-vinilpirrolidona, cocobetaína na
+  ficha da sarcosina, "palmitostearic acid" na do ácido esteárico). **Causa:** o PubChem guarda polímeros e misturas como
+  substâncias de depositantes padronizadas para o monômero ou um componente; a busca por nome ou UNII devolve esse CID
+  (o CAS da fonte não acha composto nenhum) e o `resolver.mjs` aceitava, deixando a primeira semente dar nome, CAS e UNII à
+  ficha. Um item do Wikidata (crospovidona) também traz o CID do monômero. O UNII "NA" da FDA IID juntava 1.596 registros
+  de ingredientes diferentes num só.
+  - **Representação decidida:** polímero e mistura viram ficha própria, marcada (`tipo: 'polimero' | 'mistura'`, marca
+    `p`/`m` no índice), com id `UNII-…` (FDA IID), `WD-Q…` (Wikidata) ou `NOME-…`, **sem CID, estrutura, 2D, 3D, Estúdio
+    nem propriedades de molécula pequena**; ficam nomes, CAS, UNII, ATC e a faixa da FDA IID. Uma ficha por ingrediente da
+    FDA IID (o CAS não agrupa: povidona e crospovidona dividem 9003-39-8). A molécula definida fica com o próprio nome e CAS.
+  - **Regras** (`tools/lab/catalogo/lib/identidade.mjs`): nome de polímero ou mistura da própria fonte nunca vira molécula;
+    semente com CAS que só achou CID por nome ou UNII depois que o CAS falhou não tem identidade confirmada
+    (`nao-resolvidos.csv`); nome PT da DCB ou do Wikidata que é de polímero não vai para molécula. O validador acusa nome de
+    polímero em ficha de molécula e estrutura ou propriedade em ficha de polímero. A regra de nome em
+    `externas/exclusoes.json` e os 4 bloqueios provisórios saíram (o tipo da ficha cobre).
+  - **Aplicado em 05/12/2026 sem o PubChem** (o PubChem recusava o IP da sessão): `corrigir-identidade.mjs` +
+    `ressemear.mjs`. 5.650 fichas: 5.227 moléculas e 423 polímeros/misturas; 9 fichas de molécula corrigidas (etilenoglicol,
+    ácido esteárico, monoestearato de glicol e de propilenoglicol, lactato de laurila, Precirol, monolinoleína, sódio,
+    hexilbiguanida), 72 saíram (68 eram só o monômero de um polímero ou mistura; tetraetilenoglicol e Elmiron passaram para
+    trás do teto da toxicologia, e 2 outras pelo teto). **Falta:** rodar o `resolver.mjs` completo na Action
+    (`execucao.json` com `"resolver": true` e `"etapas": ["coletar"]`), que aplica também a regra do CAS sem composto.
 
 ## 6. Riscos e cuidados
 - **Limite do Groq** (5.000 textos ≈ 2–3 milhões de tokens): o pipeline guarda cada texto pronto e retoma de onde parou; o Workers AI é a reserva.

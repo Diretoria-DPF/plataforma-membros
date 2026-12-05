@@ -868,7 +868,8 @@ console.log(
       if (input && input.value.trim().toLowerCase() !== q) return; // a busca mudou enquanto o índice carregava
       const nomes = new Set(STATE.compostosFiltrados.map(function (c) { return C.normalizar(c.nome); }));
       const extras = C.buscar(ind.itens, q, { limite: 20 }).filter(function (it) {
-        return !nomes.has(C.normalizar(C.nomeExibido(it)));
+        // Polímero e mistura não têm estrutura única: o PubChem devolveria o 3D do monômero ou de um componente.
+        return !it.tipo && !nomes.has(C.normalizar(C.nomeExibido(it)));
       }).map(function (it) {
         return {
           id: 'cat_' + it.id, chaveOriginal: null, nome: C.nomeExibido(it), formula: it.formula || '', molarMass: '--',

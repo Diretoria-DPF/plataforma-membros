@@ -124,6 +124,24 @@ async function cenario(viewport, theme, capturar) {
       check(r.tem === r.deve, `${rotulo}: ${r.nome}: "Uso em formulação" ${r.tem ? 'aparece' : 'não aparece'} (papel e faixa: ${r.deve})`);
     }
 
+    // Polímero (validação de 04/12/2026): ficha marcada, sem 2D, 3D, Estúdio nem InChIKey; a molécula do monômero tem a
+    // própria ficha, com o próprio nome e CAS.
+    await page.goto(baseUrl + 'modulos/laboratorio/substancias/index.html?id=UNII-5WKN5KL2O8');
+    await page.waitForSelector('#csFicha:not([hidden]) h2');
+    const pol = await page.evaluate(() => ({
+      aviso: (document.getElementById('csSemEstrutura') || {}).textContent || '',
+      estudio: Boolean(document.getElementById('csVer3d')),
+      telas: document.querySelectorAll('#csFicha canvas').length,
+      cabeca: document.querySelector('#csFicha header').textContent,
+      inchikey: [...document.querySelectorAll('#csFicha th')].some((t) => t.textContent === 'InChIKey'),
+    }));
+    check(/Polímero/.test(pol.aviso) && /Polímero/.test(pol.cabeca), `${rotulo}: macrogol (PEG 20000) marcado como polímero`);
+    check(!pol.estudio && pol.telas === 0 && !pol.inchikey, `${rotulo}: polímero sem 2D, 3D, Estúdio nem InChIKey`);
+    await page.goto(baseUrl + 'modulos/laboratorio/substancias/index.html?id=LYCAIKOWRPUZTN-UHFFFAOYSA-N');
+    await page.waitForSelector('#csFicha:not([hidden]) h2');
+    const eg = await page.textContent('#csFicha');
+    check(/ethylene glycol/.test(eg) && /107-21-1/.test(eg) && !/polyethylene glycol|25322-68-3/.test(eg), `${rotulo}: etilenoglicol com o próprio nome e CAS`);
+
     // Estúdio: 3D do pacote local, sem rede externa.
     const id = href.split('catalogo=')[1];
     const externosAntes = app.calls.external.length;

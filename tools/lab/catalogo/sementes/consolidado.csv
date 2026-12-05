@@ -464,7 +464,6 @@ IYIKLHRQXLHMJQ-UHFFFAOYSA-N,2157,farmaco,farmaco,2,eml;atc,amiodarona,DCB,699,Am
 FBPFZTCFMRRESA-KVTDHHQDSA-N,6251,farmaco,farmaco;excipiente;toxicologia,2,eml;atc;excipiente;toxicologia,manitol,DCB,10689,Mannitol,Mannitol,C6H14O6,69-65-8,A06AD16;B05BC01;B05CX04;R05CB16,3OWL53L36A,,Q407646,714,,40
 BYGOPQKDHGXNCD-UHFFFAOYSA-N,26250,farmaco,farmaco,2,eml,ferricianeto de potássio,wikidata,,Potassium ferric hexacyanoferrate,Potassium ferricyanide,C6FeK3N6,,,,,Q408810,,,40
 WSEQXVZVJXJVFP-FQEVSTJZSA-N,146570,farmaco,farmaco;toxicologia,2,eml;atc;toxicologia,escitalopram,DCB,3512,Escitalopram,Escitalopram,C20H21FN2O,128196-01-0,N06AB10,,,Q423757,8410,,40
-CPKVUHPKYQGHMW-UHFFFAOYSA-N,410087,farmaco,farmaco;toxicologia,2,eml;atc;toxicologia,iodopovidona,DCB,4990,Povidone iodine,Povidone-Iodine,C6H9I2NO,25655-41-8,D08AG02;D09AA09;D11AC06;G01AX11;R02AA15;S01AX18,,,Q241516,6831,,39
 VHYCDWMUTMEGQY-UHFFFAOYSA-N,2405,farmaco,farmaco;toxicologia,2,eml;atc;toxicologia,bisoprolol,DCB,1299,Bisoprolol,Bisoprolol,C18H31NO4,66722-44-9,C07AB07,,,Q412515,8316,,38
 MECHNRXZTMCUDQ-RKHKHRCZSA-N,5280793,farmaco,farmaco;toxicologia,2,eml;atc;toxicologia,ergocalciferol,DCB,3477,Ergocalciferol,Ergocalciferol,C28H44O,50-14-6,A11CC01,,CHEBI:28934,Q139200,,pesticida,38
 DQCKKXVULJGBQN-XFWGSAIBSA-N,5360515,farmaco,farmaco;toxicologia,2,eml;atc;toxicologia,naltrexona,DCB,6212,Naltrexone,Naltrexone,C20H23NO4,16590-41-3,N07BB04,,,Q409587,6750,,38
@@ -650,7 +649,6 @@ DBPPRLRVDVJOCL-FQRUVTKNSA-N,77843966,farmaco,farmaco;reagente,2,eml;reagente,Cef
 MYMOFIZGZYHOMD-UHFFFAOYSA-N,977,farmaco,farmaco;reagente;toxicologia,2,eml;reagente;toxicologia,oxigênio,DCB,11121,Oxygen,Oxygen,O2,,,,CHEBI:15379,Q5203615,5054,reagente;oxidante,17
 LUKZNWIVRBCLON-GXOBDPJESA-N,6918155,farmaco,farmaco,2,eml;atc,ciclesonida,DCB,2001,Ciclesonide,Ciclesonide,C32H44O7,126544-47-6,R01AD13;R03BA08,,,Q5119448,,,17
 DHSUYTOATWAVLW-WFVMDLQDSA-N,6435415,farmaco,farmaco,2,eml,,,,cilastatin,Cilastatin,C16H26N2O5S,,,,,Q418201,,,16
-KOUZYZCESNTXJO-UHFFFAOYSA-N,11979494,farmaco,farmaco,2,eml,Podofilina,wikidata,,Podophyllum resin,Podophyllum (resin),C88H92O34,,,,,Q22075831,,,16
 MIWWSGDADVMLTG-UHFFFAOYSA-N,68792,farmaco,farmaco,2,eml;atc,fexinidazol,DCB,4036,Fexinidazole,Fexinidazole,C12H13N3O3S,59729-37-2,P01CA03,,,Q5446115,,,15
 NDCUAPJVLWFHHB-UHNVWZDZSA-N,9835049,farmaco,farmaco,2,eml,,,,avibactam,Avibactam,C7H11N3O6S,,,,,Q15410251,,,15
 JHFNIHVVXRKLEF-DCZLAGFPSA-N,53234134,farmaco,farmaco,2,eml,,,,Ceftolozane,Ceftolozane,C23H30N12O8S2,,,,,Q21011231,,,15
@@ -1211,7 +1209,6 @@ KASDHRXLYQOAKZ-XDSKOBMDSA-N,6509979,farmaco,farmaco,3,atc,pimecrolimo,DCB,7055,p
 PPRRDFIXUUSXRA-UHFFFAOYSA-N,6918248,farmaco,farmaco;toxicologia,3,atc;toxicologia,flibanserina,DCB,4076,flibanserin,Flibanserin,C20H21F3N4O,167933-07-5,G02CX02,,,Q415996,8278,,22
 DTGLZDAWLRGWQN-UHFFFAOYSA-N,6918456,farmaco,farmaco;toxicologia,3,atc;toxicologia,prasugrel,wikidata,,prasugrel,Prasugrel,C20H20FNO3S,150322-43-3,B01AC22,,,Q416232,7995,,22
 OEKWJQXRCDYSHL-FNOIDJSQSA-N,9871419,farmaco,farmaco;toxicologia,3,atc;toxicologia,ticagrelor,DCB,9720,ticagrelor,Ticagrelor,C23H28F2N6O4S,274693-27-5,B01AC24,,,Q420542,8306,,22
-PUSNGFYSTWMJSK-GSZQVNRLSA-N,57503849,farmaco,farmaco,3,atc,hipromelose,DCB,4736,hypromellose,Hydroxypropylmethylcellulose,C56H108O30,9004-65-3,S01KA02,,,Q423846,,,22
 YZPQNHUVIVIUCT-JTJNLBSYSA-F,121494085,farmaco,farmaco,3,atc,sucralfato,DCB,8078,sucralfate,Sucralfate (USAN:USP:INN:BAN:JAN),C12H54Al9O55S8,54182-58-0,A02BX02,,,Q420394,,,22
 NUJGJRNETVAIRJ-UHFFFAOYSA-N,454,farmaco,farmaco;toxicologia,3,atc;toxicologia,octanal,wikidata,,Albumin tannate,Octanal,C8H16O,9006-52-4,A07XA01,,,Q4712794,5147,,21
 GXDALQBWZGODGZ-UHFFFAOYSA-N,2247,farmaco,farmaco;toxicologia,3,atc;toxicologia,astemizol,DCB,904,astemizole,Astemizole,C28H31FN4O,68844-77-9,R06AX11,,,Q423437,6799,,21
@@ -1440,7 +1437,6 @@ KCFYEAOKVJSACF-UHFFFAOYSA-N,131411,farmaco,farmaco,3,atc,Umifenovir,wikidata,,um
 BQSJTQLCZDPROO-UHFFFAOYSA-N,134018,farmaco,farmaco,3,atc,febuxostate,DCB,3821,febuxostat,Febuxostat,C16H16N2O3S,144060-53-7,M04AA03,,,Q417296,,,18
 GYHCTFXIZSNGJT-UHFFFAOYSA-N,216237,farmaco,farmaco;toxicologia,3,atc;toxicologia,tolvaptana,DCB,8765,tolvaptan,Tolvaptan,C26H25ClN2O3,150683-30-0,C03XA01,,,Q426132,8196,,18
 SLRCCWJSBJZJBV-ZQDZILKHSA-N,644020,farmaco,farmaco,3,atc,esparteína,DCB,3535,(−)-sparteine,Sparteine,C15H26N2,90-39-1,C01BA04,,,Q419552,,,18
-ONJQDTZCDSESIW-UHFFFAOYSA-N,656641,farmaco,farmaco,3,atc,polidocanol,DCB,7259,polidocanol,Nonaethylene Glycol Monododecyl Ether,C30H62O10,3055-99-0,C05BB02,,,Q377036,,,18
 XAXMYHMKTCNRRZ-UHFFFAOYSA-N,3033621,farmaco,farmaco,3,atc,cinolazepam,DCB,2109,cinolazepam,Cinolazepam,C18H13ClFN3O2,75696-02-5,N05CD13,,,Q667184,,,18
 WHXMKTBCFHIYNQ-SECBINFHSA-N,3033825,farmaco,farmaco,3,atc,levosimendana,DCB,5291,levosimendan,Levosimendan,C14H12N6O,141505-33-1,C01CX08,,,Q162541,,,18
 MIQPIUSUKVNLNT-UHFFFAOYSA-N,4659569,farmaco,farmaco,3,atc,tolcapona,DCB,8732,tolcapone,Tolcapone,C14H11NO5,134308-13-7,N04BX01,,,Q413840,,,18
@@ -1551,7 +1547,6 @@ IRYJRGCIQBGHIV-UHFFFAOYSA-N,5576,farmaco,farmaco,3,atc,trimetadiona,DCB,8915,tri
 OYTKINVCDFNREN-UHFFFAOYSA-N,5918,farmaco,farmaco,3,atc,amifampridina,DCB,12685,amifampridine,"3,4-Diaminopyridine",C5H7N3,54-96-6,N07XX05,,,Q411707,,,16
 OPNPQXLQERQBBV-UHFFFAOYSA-N,6488,farmaco,farmaco;toxicologia,3,atc;toxicologia,carbromal,DCB,1757,carbromal,Hoggar,C7H13BrN2O2,77-65-6,N05CM04,,,Q382185,4100,,16
 MOYGZHXDRJNJEP-UHFFFAOYSA-N,6729,farmaco,farmaco,3,atc,buclizina,DCB,1503,buclizine,Buclizine,C28H33ClN2,82-95-1,R06AE01,,,Q4859329,,,16
-WHNWPMSKXPGLAX-UHFFFAOYSA-N,6917,farmaco,farmaco,3,atc,N-vinilpirrolidona,wikidata,,polyvinylpolypyrrolidone,N-vinyl-2-pyrrolidone,C6H9NO,25249-54-1,A07BC03,,,Q3003746,,,16
 QYKIQEUNHZKYBP-UHFFFAOYSA-N,8024,farmaco,farmaco,3,atc,Éter divinílico,wikidata,,divinyl ether,Vinyl ether,C4H6O,109-93-3,N01AA02,,,Q4821798,,,16
 NYPYHUZRZVSYKL-ZETCQYMHSA-N,9305,farmaco,farmaco,3,atc,,,,diiodo-L-tyrosine,"3',5'-Diiodo-L-tyrosine",C9H9I2NO3,300-39-0,H03BX01,,,Q410521,,,16
 IHEHEFLXQFOQJO-UHFFFAOYSA-N,9331,farmaco,farmaco,3,atc,piritramida,DCB,7186,piritramide,Piritramide,C27H34N4O,302-41-0,N02AC03,,,Q416439,,,16
@@ -2060,7 +2055,6 @@ BPQMGSKTAYIVFO-UHFFFAOYSA-N,24776445,farmaco,farmaco;toxicologia,3,atc;toxicolog
 GEJDGVNQKABXKG-CFKGEZKQSA-N,24795069,farmaco,farmaco,3,atc,Valbenazina,wikidata,,valbenazine,Valbenazine,C24H38N2O4,1025504-45-3,N07XX13,,,Q27089118,,,11
 RWHUEXWOYVBUCI-ITQXDASVSA-N,25077405,farmaco,farmaco,3,atc,nafarrelina,DCB,6173,nafarelin,Nafarelin,C66H83N17O13,76932-56-4,H01CA02,,,Q3869873,,,11
 BFSMGDJOXZAERB-UHFFFAOYSA-N,44462760,farmaco,farmaco,3,atc,dabrafenibe,DCB,10639,dabrafenib,Dabrafenib,C23H20F3N5O2S2,1195765-45-7,L01XE23,,,Q3011604,,,11
-OKHHGHGGPDJQHR-YMOPUZKJSA-L,44630049,farmaco,farmaco,3,atc,,,,calcium alginate,"calcium;(2S,3S,4S,5S,6R)-6-[(2R,3S,4R,5S,6R)-2-carboxy-6-[(2R,3S,4R,5S,6R)-2-carboxylato-4,5,6-trihydroxyoxan-3-yl]oxy-4,5-dihydroxyoxan-3-yl]oxy-3,4,5-trihydroxyoxane-2-carboxylate",C18H24CaO19,9005-35-0,B02BC08,,,Q2034064,,,11
 NOZIJMHMKORZBA-KJCUYJGMSA-N,49843517,farmaco,farmaco,3,atc,Lusutrombopag,wikidata,,lusutrombopag,Lusutrombopag,C29H32Cl2N2O5S,1110766-97-6,B02BX07,,,Q27265116,,,11
 IIXWYSCJSQVBQM-LLVKDONJSA-N,71731823,farmaco,farmaco,3,atc,lorlatinibe,DCB,12364,lorlatinib,Lorlatinib,C21H19FN6O2,1454846-35-5,L01ED05,,,Q27285820,,,11
 FIBJDTSHOUXTKV-BRHMIFOHSA-N,118856773,farmaco,farmaco,3,atc,lepirudina,DCB,5202,lepirudin,Lepirudin,C287H440N80O111S6,138068-37-8,B01AE02,,,Q3271949,,,11
@@ -2860,7 +2854,6 @@ DUXZAXCGJSBGDW-HXUWFJFHSA-N,9819382,farmaco,farmaco,3,atc,,,,desfesoterodine,Des
 ILSOAHPXYZRFBA-UHFFFAOYSA-N,10089466,farmaco,farmaco,3,atc,,,,enisamium iodide,Enisamium Iodide,C14H15IN2O,201349-37-3,J05AX;J05AX17,,,Q4064289,,,3
 GCUZFFAPBPDIFM-IKXQUJFKSA-M,11564052,farmaco,farmaco,3,atc,,,,indacaterol/glycopyrrolate,Glycopyrrolate; indacaterol maleate,C43H56BrN3O6,1262431-94-6,R03AL04,,,Q20707624,,,3
 GIRQUEZTDUZNPE-GQKVEGPNSA-N,16007392,farmaco,farmaco,3,atc,,,,ezetimibe/atorvastatin,Ezetimibe/atorvastatin,C57H56F3N3O8,,C10BA05,,,Q16992915,,,3
-DGPHKOYFSODERC-UHFFFAOYSA-N,21917773,farmaco,farmaco,3,atc,fosfato de poliestradiol,DCB,4281,polyestradiol phosphate,"13-Methyl-6,7,8,9,11,12,14,15,16,17-decahydrocyclopenta[a]phenanthrene-3,17-diol;phosphoric acid",C18H27O6P,28014-46-2,L02AA02,,,Q7226308,,,3
 ZFHZUGUCWJVEQC-UHFFFAOYSA-M,23671932,farmaco,farmaco,3,atc,iopodato de sódio,DCB,5012,Ipodate sodium,Sodium Ipodate,C12H12I3N2NaO2,1221-56-3,V08AC08,,,Q15409424,,,3
 KUZYSQSABONDME-QRLOMCMNSA-N,25014653,farmaco,farmaco,3,atc,,,,vintafolide,Vintafolide,C86H109N21O26S2,742092-03-1,L01CA06,,,Q7932801,,,3
 IXXFZUPTQVDPPK-ZAWHAJPISA-N,25242512,farmaco,farmaco,3,atc,,,,Solithromycin,Solithromycin,C43H65FN6O10,760981-83-7,J01FA16,,,Q7558263,,,3
@@ -2911,7 +2904,6 @@ XCHHJFVNQPPLJK-UHFFFAOYSA-N,37425,farmaco,farmaco,3,atc,salicilato de imidazol,D
 ZVXNYZWXUADSRV-UHFFFAOYSA-N,51167,farmaco,farmaco,3,atc,octenidina,DCB,6560,octenidine,Octenidine,C36H62N4,71251-02-0,R02AA21,,,Q27285931,,,1
 DNNSSWSSYDEUBZ-OIOBTWANSA-N,66380,farmaco,farmaco,3,atc,,,,krypton-81m,Krypton-81,Kr,15678-91-8,V09EX01,,,Q18880414,,,1
 AHBGXTDRMVNFER-FCHARDOESA-L,71435,farmaco,farmaco,3,atc,,,,strontium chloride sr-89,Unii-5R78837D4A,Cl2Sr,38270-90-5,V10BX01,,,Q27262770,,,1
-SIWVGXQOXWGJCI-UHFFFAOYSA-N,170197,farmaco,farmaco,3,atc,,,,Divinylbenzene-styrenesulfonic acid copolymer,"2-Ethenylbenzene-1-sulfonic acid--1,2-diethenylbenzene (1/1)",C18H18O3S,39389-20-3,V03AE01,,,Q72470253,,,1
 METKIMKYRPQLGS-LBPRGKRZSA-N,175540,farmaco,farmaco,3,atc,,,,esatenolol,Esatenolol,C14H22N2O3,93379-54-5,C07AB11,,,Q24255323,,,1
 BSSIRFLGSWHWDE-UHFFFAOYSA-N,216259,farmaco,farmaco,3,atc,,,,colistimethate sodium,"[2-[17-(1-Hydroxyethyl)-22-[[2-[[3-hydroxy-2-[[2-(6-methyloctanoylamino)-4-(sulfomethylamino)butanoyl]amino]butanoyl]amino]-4-(sulfomethylamino)butanoyl]amino]-5,8-bis(2-methylpropyl)-3,6,9,12,15,18,23-heptaoxo-11,14-bis[2-(sulfomethylamino)ethyl]-1,4,7,10,13,16,19-heptazacyclotricos-2-yl]ethylamino]methanesulfonic acid",C58H110N16O28S5,27010-23-7,J01XB01,,,Q25452548,,,1
 YXRDKMPIGHSVRX-OOJCLDBCSA-N,441290,farmaco,farmaco,3,atc,rocurônio,DCB,7773,rocuronium,Rocuronium,C32H53N2O4+,143558-00-3,M03AC09,,,Q185331,,,1
@@ -2961,7 +2953,7 @@ APKDPOQXVKRLEP-UHFFFAOYSA-L,11578,farmaco,farmaco,3,atc,levulinato de cálcio,DC
 HVZGHKKROPCBDE-UHFFFAOYSA-L,14381,farmaco,farmaco,3,atc,,,,ipodate calcium,Ipodate Calcium,C24H24CaI6N4O4,1151-11-7,V08AC10,,,Q27260819,,,0
 ZWPODSUQWXAZNC-UHFFFAOYSA-N,16576,farmaco,farmaco,3,atc,deptropina,DCB,2772,deptropine,"8-Azabicyclo[3.2.1]octane, 3-[(10,11-dihydro-5H-dibenzo[a,d]cyclohepten-5-yl)oxy]-8-methyl-, endo-",C23H27NO,604-51-3,R06AX16,,,Q5260984,,,0
 AVWWVJUMXRXPNF-UHFFFAOYSA-N,19667,farmaco,farmaco,3,atc,,,,bephenium,Bephenium,C17H22NO+,7181-73-9,P02CX02,,,Q4890905,,,0
-VAZJLPXFVQHDFB-UHFFFAOYSA-N,20977,farmaco,farmaco,3,atc,poliexanida,DCB,7262,Polyhexanide,N-Hexylimidodicarbonimidic diamide,C8H19N5,32289-58-0,D08AC05,,,Q408205,,,0
+VAZJLPXFVQHDFB-UHFFFAOYSA-N,20977,farmaco,farmaco,3,atc,,,,1-(diaminomethylidene)-2-hexylguanidine,N-Hexylimidodicarbonimidic diamide,C8H19N5,32289-58-0,D08AC05,,,Q114905732,,,0
 HLDCSYXMVXILQC-UHFFFAOYSA-N,21720,farmaco,farmaco,3,atc,xenissalato,DCB,9201,biphenamine,Xenysalate,C19H23NO3,3572-52-9,D11AC09,,,Q27263918,,,0
 QMHSXPLYMTVAMK-UHFFFAOYSA-N,22526,farmaco,farmaco,3,atc,,,,pyrvinium (cation),Schembl30383133,C26H28N3+,7187-62-4,P02CX01,,,Q264039,,,0
 JNMWHTHYDQTDQZ-UHFFFAOYSA-N,24087,farmaco,farmaco;toxicologia,3,atc;toxicologia,sulfeto de selênio,DCB,8182,selenium disulfide,Selenium Sulfide,S2Se,7488-56-4,D01AE13,,,Q419375,6367,,0
@@ -3017,7 +3009,6 @@ GUCKKCMJTSNWCU-BQBZGAKWSA-N,210320,farmaco,farmaco,3,atc,ácido espaglúmico,DCB
 RXZMMZZRUPYENV-VROPFNGYSA-N,216457,farmaco,farmaco,3,atc,succinato de solifenacina,DCB,9528,solifenacin succinate,Solifenacin Succinate,C27H32N2O6,242478-38-2,G04BD08,,,Q374826,,,0
 GVEAYVLWDAFXET-XGHATYIMSA-N,441289,farmaco,farmaco,3,atc,pancurônio,wikidata,,pancuronium (cation),Pancuronium,C35H60N2O4+2,16974-53-1,M03AC01,,,Q424297,,,0
 KQSRXDXJGUJRKE-UHFFFAOYSA-L,441373,farmaco,farmaco,3,atc,merbromina,DCB,5676,merbromin,Mercury dibromofluorescein disodium salt,C20H9Br2HgNa2O6,129-16-8,D08AK04,,,Q419070,,,0
-AEMOLEFTQBMNLQ-DTEWXJGMSA-N,441476,farmaco,farmaco;excipiente,3,atc;excipiente,pectina,DCB,6874,pectin,Pectin,C6H10O7,9000-69-5,A07BC01,89NA02M4RX,,Q188154,,,0
 PEJLNXHANOHNSU-UHFFFAOYSA-N,443101,farmaco,farmaco,3,atc,,,,acriflavine,Acriflavine,C27H25ClN6,69235-50-3,R02AA13,,,Q225854,,,0
 FAPWYRCQGJNNSJ-UBKPKTQASA-L,443753,farmaco,farmaco,3,atc,pantotenato de cálcio,DCB,317,calcium pantothenate,Calcium Pantothenate,C18H32CaN2O10,137-08-6,A11HA31;D03AX04,,,Q27261387,,,0
 CODDGSIFXYHHJO-UHFFFAOYSA-L,449355,farmaco,farmaco,3,atc,,,,hematin,Hematin porcine,C34H34FeN4O5,15489-90-4,B06AB01,,,Q27116723,,,0
@@ -3095,7 +3086,6 @@ KSFAMFKTRGJQKV-GXSIVEILSA-N,16134381,farmaco,farmaco,3,atc,nesiritida,DCB,6300,n
 MASNOZXLGMXCHN-GVLKBUBXSA-N,16186314,farmaco,farmaco,3,atc,,,,glucagon,H-His-Ser-Gln-Gly-Thr-Phe-Thr-Ser-Asp-Tyr-Ser-Lys-Tyr-Leu-Asp-Ser-Arg-Arg-Ala-Gln-Asp-Phe-Val-Gln-Trp-Leu-Met-Asn-xiThr-OH,C153H225N43O49S,9007-92-5,H04AA01,,,Q170617,,,0
 BROGCIMRGWLMOO-SJPGHYFNSA-N,16207730,farmaco,farmaco,3,atc,,,,fexapotide,Fexapotide,C90H163N27O25S,,G04CX04,,,Q27272699,,,0
 FDJOLVPMNUYSCM-QJRSUKKJSA-L,16212801,farmaco,farmaco,3,atc,cianocobalamina,DCB,1984,cyanocobalamin,"Cyanocobalamin (B12), analytical standard",C63H88CoN14O14P,68-19-9,B03BA01,,,Q252251,,,0
-DNZMDASEFMLYBU-RNBXVSKKSA-N,16213095,farmaco,farmaco,3,atc,hidroxietilamido,DCB,6930,hydroxyethyl starch,Hydroxyethyl Starch,C22H44O17,9005-27-0,B05AA07,,,Q415775,,,0
 MYGVPKMVGSXPCQ-JEDNCBNOSA-N,16217806,farmaco,farmaco,3,atc,,,,methylmethionine chloride,Vitamin U,C6H14ClNO2S,1115-84-0,A02BX04,,,Q27107348,,,0
 UXRNCOAKURWTIQ-UHFFFAOYSA-L,16683103,farmaco,farmaco,3,atc,bibrocatol,DCB,1246,bibrocathol,Keraform,C6H2BiBr4O3,6915-57-7,S01AX05,,,Q681387,,,0
 HWSISDHAHRVNMT-UHFFFAOYSA-N,16683874,farmaco,farmaco,3,atc,subnitrato de bismuto,DCB,9527,Bismuth subnitrate,Bismuth subnitrate (JP17/USP),BiH2N3O9,1304-85-4,A02BX12,,,Q27114265,,,0
@@ -3112,7 +3102,6 @@ JMUHBNWAORSSBD-ZXSMYVEWSA-N,23725094,farmaco,farmaco,3,atc,mifamurtida,DCB,10668
 YRQNKMKHABXEJZ-UVQQGXFZSA-N,44384985,farmaco,farmaco,3,atc,colagenase,DCB,2565,collagenase clostridium histolyticum,Collagenase from Clostridium histolyticum,C60H100N2,9001-12-1,D03BA02;M09AB02,,,Q5145911,,,0
 VQOXZBDYSJBXMA-VHFLTRTASA-N,44424838,farmaco,farmaco,3,atc,nistatina,DCB,6410,nystatin,Nystatin (Fungicidin),C47H75NO17,1400-61-9,A07AA02;D01AA01;G01AA01,,,Q251005,,,0
 NDAYQJDHGXTBJL-MWWSRJDJSA-N,45267103,farmaco,farmaco,3,atc,gramicidina,DCB,4532,gramicidin D,Gramicidin D,C96H135N19O16,1405-97-6,R02AB30,,,Q418980,,,0
-YLGXILFCIXHCMC-JHGZEJCSSA-N,51063134,farmaco,farmaco;excipiente,3,atc;excipiente,metilcelulose,DCB,5793,methyl cellulose,Methylcellulose (4000 cps),C20H38O11,9004-67-5,A06AC06,P0NTE48364,,Q416312,,,0
 FFTVPQUHLQBXQZ-KVUCHLLUSA-N,51537604,farmaco,farmaco,3,atc,minociclina,DCB,5976,minocycline,"(1S,4aS,11aR,12aS)-3-carbamoyl-10-(dimethylamino)-1-(dimethylazaniumyl)-4a,5,7-trihydroxy-4,6-dioxo-1,4,4a,6,11,11a,12,12a-octahydrotetracen-2-olate",C23H27N3O7,10118-90-8,A01AB23;J01AA08,,,Q415336,,,0
 OASPSZUQLPQSSC-UHFFFAOYSA-M,53384581,farmaco,farmaco,3,atc,borato de fenilmercúrio,DCB,1330,phenylmercuric borate,Phenylmercuric Borate,C12H13BHg2O4,8017-88-7,D08AK02,,,Q27895276,,,0
 AYUMVPHUMFKFPJ-SBAJWEJLSA-N,54681908,farmaco,farmaco,3,atc,,,,sarecycline,Sarecycline,C24H29N3O8,1035654-66-0,J01AA14,,,Q25104592,,,0
@@ -3136,7 +3125,6 @@ FWZTTZUKDVJDCM-CEJAUHOTSA-M,91663255,farmaco,farmaco,3,atc,sacarato de óxido f�
 HCOFYZXVHCYVAU-OTBOHSEESA-N,91885554,farmaco,farmaco,3,atc,,,,sofosbuvir/velpatasvir,Sofosbuvir; velpatasvir,C71H83FN11O17P,,J05AP55,,,Q25110523,,,0
 RTQWWZBSTRGEAV-UHFFFAOYSA-N,92002593,farmaco,farmaco,3,atc,,,,ibritumomab,2-[[2-[Bis(carboxymethyl)amino]-3-[4-(methylcarbamoylamino)phenyl]propyl]-[2-[bis(carboxymethyl)amino]propyl]amino]acetic acid,C24H35N5O11,206181-63-7,V10XX02,,,Q635415,,,0
 KGOIAFZMMLWXLM-UHFFFAOYSA-N,92024769,farmaco,farmaco;excipiente;toxicologia,3,atc;excipiente;toxicologia,caulim,DCB,1685,kaolin,Kaolin,Al2H4O9Si2,1332-58-7,A07BC02,24H4NWX5CO,,Q908663,630,,0
-MSJQCBORNZDNDU-UHFFFAOYSA-D,92043424,farmaco,farmaco;toxicologia,3,atc;toxicologia,,,,Pentosan polysulfate sodium,Elmiron,C29H38Na10O50S9,140207-93-8,C05BA04;G04BX15,,,Q72500089,7294,,0
 CBRJPFGIXUFMTM-WDEREUQCSA-N,118115473,farmaco,farmaco,3,atc,,,,Ritlecitinib,Ritlecitinib,C15H19N5O,1792180-81-4,L04AF08,,,Q120487896,,,0
 FYZPCMFQCNBYCY-WIWKJPBBSA-N,118984462,farmaco,farmaco,3,atc,,,,Insulin degludec,Insulin Degludec,C274H411N65O81S6,844439-96-9,A10AD06;A10AE06,,,Q16252338,,,0
 OGWAVGNOAMXIIM-VTAHJYCESA-N,122173812,farmaco,farmaco;toxicologia,3,atc;toxicologia,,,,albiglutide,Albiglutide,C148H223N39O46,782500-75-8,A10BJ04;A10BX13,,,Q4712362,8282,,0
@@ -3152,7 +3140,6 @@ ACDDWCOYVSUEDX-UHFFFAOYSA-N,168266257,farmaco,farmaco,3,atc,,,,Preotact,"1-[2-Cy
 RCHHVVGSTHAVPF-UHFFFAOYSA-N,168324398,farmaco,farmaco,3,atc,,,,insulin glulisine,Insulin-glulisine,C258H384N64O78S6,207748-29-6,A10AB06,,,Q6042242,,,0
 KAXZSUMEJCIEPK-UHFFFAOYSA-N,177841696,farmaco,farmaco,3,atc,ciclossilicato de zircônio sódico hidratado,DCB,11472,sodium zirconium cyclosilicate,"Silicic acid (H2SiO3), sodium zirconium(4+) salt (3:2:1), hydrate",H6Na2O10Si3Zr,242800-27-7,V03AE10,,,Q17091153,,,0
 XEEYBQQBJWHFJM-UHFFFAOYSA-N,23925,excipiente,excipiente;toxicologia,4,excipiente;toxicologia,ferro,wikidata,,iron,Iron,Fe,7439-89-6,,E1UOL152H7,,Q677,604,,255
-KEAYESYHFKHZAL-UHFFFAOYSA-N,5360545,excipiente,excipiente;toxicologia,4,excipiente;toxicologia,sódio,wikidata,,2-ethylhexyl acrylate-glycidyl methacrylate-2-hydroxyethyl acrylate-vinyl acetate copolymer (for duro-tak 387-2287),Sodium,Na,8047-37-8,,NA,,Q658,687,,188
 HCHKCACWOHOZIP-UHFFFAOYSA-N,23994,excipiente,excipiente;toxicologia,4,excipiente;toxicologia,zinco,wikidata,,zinc,Zinc,Zn,7440-66-6,,J41CSQ7QDS,,Q758,1344,,182
 XUIMIQQOPSSXEZ-UHFFFAOYSA-N,5461123,excipiente,excipiente;toxicologia,4,excipiente;toxicologia,silicona,DCB,7997,silicon,Silicon,Si,7440-21-3,,Z4152N8IUI,,Q670,5033,,179
 QGZKDVFQNNGYKY-UHFFFAOYSA-N,222,excipiente,excipiente;reagente;toxicologia,4,excipiente;reagente;toxicologia,amoníaco,wikidata,,ammonia solution,Ammonia,H3N,8007-57-6,,5138Q19F1X,CHEBI:16134,Q4087,162,reagente;neurotoxina;veneno,118
@@ -3191,12 +3178,11 @@ XUJNEKJLAYXESH-REOHCLBHSA-N,5862,excipiente,excipiente;toxicologia,4,excipiente;
 AYFVYJQAPQTCCC-GBXIJSLDSA-N,6288,excipiente,excipiente;toxicologia,4,excipiente;toxicologia,treonina,DCB,8838,threonine,L-Threonine,C4H9NO3,72-19-5,,2ZD004190S,,Q186521,7797,,61
 IAOZJIPTCAWIRG-QWRGUYRKSA-N,134601,excipiente,excipiente;toxicologia,4,excipiente;toxicologia,aspartamo,DCB,900,aspartame,Aspartame,C14H18N2O5,22839-47-0,,Z0H242BBR1,,Q182040,3915,,60
 ZQPPMHVWECSIRJ-KTKRTIGZSA-N,445639,excipiente,excipiente;reagente;toxicologia,4,excipiente;reagente;toxicologia,ácido oleico,DCB,305,oleic acid,Oleic Acid,C18H34O2,112-80-1,,2UMI9U37CP,CHEBI:16196,Q207688,1240,solvente,60
-LYCAIKOWRPUZTN-UHFFFAOYSA-N,174,excipiente,excipiente;reagente;toxicologia,4,excipiente;reagente;toxicologia,macrogol,DCB,5474,polyethylene glycol 20000,Ethylene Glycol,C2H6O2,25322-68-3,,5WKN5KL2O8,CHEBI:30742,Q194207,5012,solvente;toxina;veneno,59
 BFNBIHQBYMNNAN-UHFFFAOYSA-N,6097028,excipiente,excipiente;toxicologia,4,excipiente;toxicologia,sulfato de amônio,DCB,9840,ammonium sulfate,Ammonium Sulfate,H8N2O4S,7783-20-2,,SU46BAM238,,Q191831,471,,59
 FERIUCNNQQJTOY-UHFFFAOYSA-N,264,excipiente,excipiente;toxicologia,4,excipiente;toxicologia,ácido butírico,DCB,12555,n-butyric acid,Butyric Acid,C4H8O2,107-92-6,,,,Q193213,940,,58
 IPCSVZSSVZVIGE-UHFFFAOYSA-N,985,excipiente,excipiente;toxicologia,4,excipiente;toxicologia,ácido palmítico,DCB,11289,palmitic acid,Palmitic Acid,C16H32O2,57-10-3,,2V16EO95H1,,Q209727,5001,,58
 FEWJPZIEWOKRBE-UHFFFAOYSA-N,875,excipiente,excipiente,4,excipiente,ácido tartárico,DCB,350,tartaric acid,"2,3-Dihydroxybutanedioic Acid",C4H6O6,526-83-0,,W4888I119H,,Q194322,,,57
-QIQXTHQIDYTFRH-UHFFFAOYSA-N,5281,excipiente,excipiente;toxicologia,4,excipiente;toxicologia,ácido esteárico,DCB,182,palmitostearic acid,Stearic Acid,C18H36O2,61790-38-3,,Q8Y7S3B85M,,Q209685,2000,,57
+QIQXTHQIDYTFRH-UHFFFAOYSA-N,5281,excipiente,excipiente;toxicologia,4,excipiente;toxicologia,ácido esteárico,DCB,182,stearic acid,Stearic Acid,C18H36O2,57-11-4,,4ELV7Z65AP,,Q209685,2000,,57
 XEKOWRVHYACXOJ-UHFFFAOYSA-N,8857,excipiente,excipiente;reagente;toxicologia,4,excipiente;reagente;toxicologia,acetato de etila,DCB,9342,ethyl acetate,Ethyl Acetate,C4H8O2,141-78-6,,76845O8NMZ,CHEBI:27750,Q407153,83,solvente,57
 KDYFGRWQOYBRFD-UHFFFAOYSA-N,1110,excipiente,excipiente,4,excipiente,ácido succínico,DCB,11017,succinic acid,Succinic Acid,C4H6O4,110-15-6,,AB6MNQ6J6L,,Q213050,,,56
 CVHZOJJKTDOEJC-UHFFFAOYSA-N,5143,excipiente,excipiente;toxicologia,4,excipiente;toxicologia,sacarina,DCB,7850,saccharin,Saccharin,C7H5NO3S,81-07-2,,FST467XS7D,,Q191381,669,,56
@@ -3282,7 +3268,6 @@ JKQOBWVOAYFWKG-UHFFFAOYSA-N,14802,excipiente,excipiente;toxicologia,4,excipiente
 BNIILDVGGAEEIG-UHFFFAOYSA-L,24203,excipiente,excipiente;toxicologia,4,excipiente;toxicologia,fosfato de sódio dibásico,DCB,207,"sodium phosphate, dibasic, anhydrous","Sodium Phosphate, Dibasic",HNa2O4P,7558-79-4,,22ADO53M6F,,Q418448,376,,28
 YYRMJZQKEFZXMX-UHFFFAOYSA-L,24454,excipiente,excipiente,4,excipiente,fosfato de cálcio monobásico,DCB,202,"calcium phosphate, monobasic, anhydrous",Calcium Dihydrogen Phosphate,CaH4O8P2,7758-23-8,,701EKV9RMN,,Q414673,,,28
 QCDWFXQBSFUVSP-UHFFFAOYSA-N,31236,excipiente,excipiente;reagente;toxicologia,4,excipiente;reagente;toxicologia,fenoxietanol,DCB,3991,phenoxyethanol,Phenoxyethanol,C8H10O2,122-99-6,,HIE492ZZ3T,CHEBI:64275,Q418038,5595,solvente,28
-FSYKKLYZXJSNPZ-UHFFFAOYSA-N,1088,excipiente,excipiente,4,excipiente,sarcosina,wikidata,,coco-betaine,Sarcosine,C3H7NO2,68424-94-2,,03DH2IZ3FY,,Q414157,,,27
 WRMNZCZEMHIOCP-UHFFFAOYSA-N,6054,excipiente,excipiente,4,excipiente,Álcool fenetílico,wikidata,,phenylethyl alcohol,2-Phenylethanol,C8H10O,1321-27-3,,ML9LGA7468,,Q209463,,,27
 HHVIBTZHLRERCL-UHFFFAOYSA-N,6213,excipiente,excipiente,4,excipiente,dimetilsulfona,DCB,12565,Dimethyl Sulfone,Dimethyl Sulfone,C2H6O2S,67-71-0,,,,Q423842,,,27
 SGHZXLIDFTYFHQ-UHFFFAOYSA-L,19700,excipiente,excipiente;toxicologia,4,excipiente;toxicologia,azul brilhante,DCB,11342,fd&c blue no. 1,FD&C Blue No. 1,C37H34N2Na2O9S3,3844-45-9,,H3R47K3TBD,,Q420093,7972,,27
@@ -3316,7 +3301,6 @@ SRSXLGNVWSONIS-UHFFFAOYSA-N,7371,excipiente,excipiente,4,excipiente,ácido benze
 PUPZLCDOIYMWBV-UHFFFAOYSA-N,7896,excipiente,excipiente;toxicologia,4,excipiente;toxicologia,,,,butylene glycol,"1,3-Butanediol",C4H10O2,107-88-0,,3XUS85K0RA,,Q161496,153,,23
 NOEGNKMFWQHSLB-UHFFFAOYSA-N,237332,excipiente,excipiente;reagente;toxicologia,4,excipiente;reagente;toxicologia,hidroximetilfurfural,DCB,12576,5-hydroxymethylfurfural,5-(Hydroxymethyl)furfural,C6H6O3,67-47-0,,,CHEBI:412516,Q414606,7982,indicador,23
 HLIAVLHNDJUHFG-HOTGVXAUSA-N,9810996,excipiente,excipiente;toxicologia,4,excipiente;toxicologia,neotamo,DCB,12583,neotame,Neotame,C20H30N2O5,165450-17-9,,VJ597D52EX,,Q415698,7965,,23
-ASEFUFIKYOCPIJ-UHFFFAOYSA-M,23665884,excipiente,excipiente,4,excipiente,lauriléter sulfato de sódio,wikidata,,sodium laureth-5 sulfate,Sodium laureth sulfate,C14H29NaO5S,9004-82-4,,410Q7WN1BX,,Q412561,,,23
 WXTMDXOMEHJXQO-UHFFFAOYSA-N,3469,excipiente,excipiente,4,excipiente,ácido gentísico,DCB,226,gentisic acid,"2,5-Dihydroxybenzoic acid",C7H6O4,490-79-9,,VP36V95O3T,,Q417831,,,22
 ZTHYODDOHIVTJV-UHFFFAOYSA-N,4947,excipiente,excipiente;toxicologia,4,excipiente;toxicologia,galato de propila,DCB,11402,propyl gallate,Propyl Gallate,C10H12O5,121-79-9,,8D4SNN7V92,,Q608726,591,,22
 FLKPEMZONWLCSK-UHFFFAOYSA-N,6781,excipiente,excipiente;toxicologia,4,excipiente;toxicologia,ftalato de etila,DCB,9828,diethyl phthalate,Diethyl Phthalate,C12H14O4,84-66-2,,UF064M00AF,CHEBI:34698,Q419811,926,neurotoxina;veneno,22
@@ -3406,7 +3390,7 @@ BGTBFNDXYDYBEY-FNORWQNLSA-N,5374527,excipiente,excipiente,4,excipiente,transbeta
 OOYIOIOOWUGAHD-UHFFFAOYSA-L,6433718,excipiente,excipiente,4,excipiente,Floxina B,wikidata,,d&c red no. 28,Acid Red 92,C20H2Br4Cl4Na2O5,18472-87-2,,767IP0Y5NH,,Q3275082,,,11
 UGMCXQCYOVCMTB-UHFFFAOYSA-K,10246924,excipiente,excipiente,4,excipiente,,,,aluminum monostearate,Aluminum Monostearate,C18H37AlO4,7047-84-9,,P9BC99461E,,Q4119955,,,11
 PQLMXFQTAMDXIZ-UHFFFAOYSA-N,7795,excipiente,excipiente,4,excipiente,butirato de isoamila,DCB,11427,Isoamyl butyrate,Isoamyl butyrate,C9H18O2,106-27-4,,,,Q49081089,,,10
-RFVNOJDQRGSOEL-UHFFFAOYSA-N,24762,excipiente,excipiente,4,excipiente,estearato de macrogol 100,DCB,11548,glycol stearate,Glycol monostearate,C20H40O3,111-60-4,,0324G66D0E,,Q5572621,,,10
+RFVNOJDQRGSOEL-UHFFFAOYSA-N,24762,excipiente,excipiente,4,excipiente,monoestearato de etilenoglicol,DCB,6067,glycol stearate,Glycol monostearate,C20H40O3,111-60-4,,0324G66D0E,,Q5572621,,,10
 PESXGULMKCKJCC-UHFFFAOYSA-M,23663626,excipiente,excipiente,4,excipiente,metilparabeno sódico,DCB,9516,methylparaben sodium,Methylparaben Sodium,C8H7NaO3,5026-62-0,,CR6K9C2NHK,,Q3963920,,,10
 AOMZHDJXSYHPKS-UHFFFAOYSA-L,135442942,excipiente,excipiente,4,excipiente,,,,naphthol blue black,"2,7-Naphthalenedisulfonic acid, 4-amino-5-hydroxy-3-(2-(4-nitrophenyl)diazenyl)-6-(2-phenyldiazenyl)-, sodium salt (1:?)",C22H14N6Na2O9S2,1064-48-8,,SZT789770M,,Q470900,,,10
 PJUIMOJAAPLTRJ-UHFFFAOYSA-N,7291,excipiente,excipiente;reagente,4,excipiente;reagente,,,,monothioglycerol,Thioglycerol,C3H8O2S,96-27-5,,AAO1P0WSXJ,CHEBI:74537,Q2745755,,redutor,9
@@ -3446,9 +3430,7 @@ SERHXTVXHNVDKA-UHFFFAOYSA-N,989,excipiente,excipiente,4,excipiente,pantolactona,
 ZWVMLYRJXORSEP-UHFFFAOYSA-N,7823,excipiente,excipiente,4,excipiente,,,,"1,2,6-hexanetriol","1,2,6-Hexanetriol",C6H14O3,106-69-4,,W45XXM0XWE,,Q18018076,,,4
 ONKUXPIBXRRIDU-UHFFFAOYSA-N,8049,excipiente,excipiente,4,excipiente,,,,diethyl sebacate,Diethyl Sebacate,C14H26O4,110-40-7,,I41B9FJK6V,,Q27280379,,,4
 UQDUPQYQJKYHQI-UHFFFAOYSA-N,8139,excipiente,excipiente,4,excipiente,,,,methyl laurate,Methyl Laurate,C13H26O2,111-82-0,,8IPS6BI6KW,,Q27159671,,,4
-UWHCKJMYHZGTIT-UHFFFAOYSA-N,8200,excipiente,excipiente;toxicologia,4,excipiente;toxicologia,macrogol,DCB,5474,polyethylene glycol 200,Tetraethylene Glycol,C8H18O5,25322-68-3,,R95B8J264J,,Q12430182,843,,4
 ZGTMUACCHSMWAC-UHFFFAOYSA-L,8759,excipiente,excipiente;reagente,4,excipiente;reagente,edetato dissódico,DCB,168,edetate disodium anhydrous,Ethylenediaminetetraacetic acid disodium salt,C10H14N2Na2O8,139-33-3,,8NLQ36F6MM,CHEBI:64734,Q4532977,,quelante,4
-NLMKTBGFQGKQEV-UHFFFAOYSA-N,2724259,excipiente,excipiente,4,excipiente,cetete,DCB,1943,ceteth-10,Polyethylene Glycol Cetyl Ether,C56H114O21,9004-95-9,,LF9X1PN3XJ,,Q5065677,,,4
 LDHBWEYLDHLIBQ-UHFFFAOYSA-M,23320441,excipiente,excipiente,4,excipiente,óxido de ferro amarelo,DCB,11246,ferric oxide yellow,C.I. Pigment Yellow 42,FeH3O3,51274-00-1,,EX438O2MRT,,Q27277405,,,4
 IXMINYBUNCWGER-UHFFFAOYSA-M,23679044,excipiente,excipiente,4,excipiente,,,,propylparaben sodium,Propylparaben Sodium,C10H11NaO3,35285-69-9,,625NNB0G9N,,Q3963919,,,4
 DMNFZTKVDDFCQE-WJXNTJCASA-N,53315792,excipiente,excipiente,4,excipiente,celacefato,DCB,1917,cellacefate,Cellulose Acetate Phthalate,C32H34O19,9004-38-0,,F2O5O2OI9F,,Q5058389,,,4
@@ -3471,7 +3453,6 @@ XPJVKCRENWUEJH-UHFFFAOYSA-N,20240,excipiente,excipiente,4,excipiente,isobutilpar
 IVLXQGJVBGMLRR-UHFFFAOYSA-N,22316,excipiente,excipiente,4,excipiente,,,,glycine hydrochloride,Glycine Hydrochloride,C2H6ClNO2,6000-43-7,,225ZLC74HX,,Q27253616,,,2
 ZDQWESQEGGJUCH-UHFFFAOYSA-N,23368,excipiente,excipiente,4,excipiente,,,,diisopropyl adipate,Diisopropyl Adipate,C12H22O4,6938-94-9,,P7E6YFV72X,,Q21705003,,,2
 GFHNAMRJFCEERV-UHFFFAOYSA-L,24643,excipiente,excipiente,4,excipiente,cloreto cobaltoso hexaidratado,DCB,11643,Cobaltous chloride hexahydrate,Cobaltous chloride hexahydrate,Cl2CoH12O6,7791-13-1,,,,Q13365705,,,2
-CXQXSVUQTKDNFP-UHFFFAOYSA-N,24705,excipiente,excipiente,4,excipiente,dimeticona,DCB,3064,dimethicone 350,Octamethyltrisiloxane,C8H24O2Si3,9006-65-9,,2Y53S6ATLU,,Q2013799,,,2
 ULBTUVJTXULMLP-UHFFFAOYSA-N,31278,excipiente,excipiente,4,excipiente,,,,butyl stearate,Butyl Stearate,C22H44O2,123-95-5,,6Y0AI5605C,,Q10442124,,,2
 WHGYBXFWUBPSRW-FOUAGVGXSA-N,444041,excipiente,excipiente,4,excipiente,betaciclodextrina,DCB,1195,betadex,beta-Cyclodextrin,C42H70O35,7585-39-9,,JV039JZZ3A,,Q27077120,,,2
 VILMUCRZVVVJCA-UHFFFAOYSA-M,517347,excipiente,excipiente,4,excipiente,,,,sodium glycolate,Sodium Glycolate,C2H3NaO3,2836-32-0,,B75E535IMI,,Q17320243,,,2
@@ -3509,7 +3490,6 @@ HEBKCHPVOIAQTA-NGQZWQHPSA-N,6912,excipiente,excipiente,4,excipiente,xilitol,DCB,
 SQZCAOHYQSOZCE-UHFFFAOYSA-N,7155,excipiente,excipiente,4,excipiente,ortotolilbiguanida,DCB,10915,o-tolyl biguanide,o-Tolylbiguanide,C9H13N5,93-69-6,,5T9Z06LCV4,,Q27262844,,,0
 XGZOMURMPLSSKQ-UHFFFAOYSA-N,7163,excipiente,excipiente,4,excipiente,,,,stearic diethanolamide,"N,N-Bis(2-hydroxyethyl)octadecanamide",C22H45NO3,93-82-3,,4V4H07OJB9,,Q27260544,,,0
 ILSQBBRAYMWZLQ-UHFFFAOYSA-N,7228,excipiente,excipiente,4,excipiente,,,,diisopropylbenzothiazyl-2-sulfenamide,"N,N-Diisopropyl-2-benzothiazolesulfenamide",C13H18N2S2,95-29-4,,3LH1P5MUK0,,Q27257551,,,0
-PWVUXRBUUYZMKM-UHFFFAOYSA-N,7788,excipiente,excipiente,4,excipiente,,,,diethylene glycol mono- and dipalmitostearate,Diglycol monostearate,C22H44O4,85116-97-8,,94YQ11Y95F,,Q27271713,,,0
 MRBKEAMVRSLQPH-UHFFFAOYSA-N,8456,excipiente,excipiente;toxicologia,4,excipiente;toxicologia,butil-hidroxianisol,DCB,9853,butylated hydroxyanisole,Butylated Hydroxyanisole,C11H16O2,25013-16-5,,REK4960K2U,,Q27145913,3913,,0
 QQBPIHBUCMDKFG-UHFFFAOYSA-N,8691,excipiente,excipiente;toxicologia,4,excipiente;toxicologia,cloridrato de fenazopiridina,DCB,3878,phenazopyridine hydrochloride,Phenazopyridine hydrochloride,C11H12ClN5,136-40-3,,0EWG668W17,CHEBI:71419,Q27139594,,carcinógeno,0
 WHNXAQZPEBNFBC-UHFFFAOYSA-K,8772,excipiente,excipiente,4,excipiente,,,,trisodium hedta,Trisodium N-hydroxyethylethylenediaminetriacetate,C10H15N2Na3O7,7578-42-9,,K3E0U7O8KI,,Q6172548,,,0
@@ -3525,7 +3505,7 @@ LSTDYDRCKUBPDI-UHFFFAOYSA-N,12393,excipiente,excipiente,4,excipiente,acetato de 
 PHMNXPYGVPEQSJ-UHFFFAOYSA-N,13232,excipiente,excipiente,4,excipiente,,,,dimethoxane,Dimethoxane,C8H14O4,828-00-2,,S0859MSI8I,,Q26840787,,,0
 DGQLVPJVXFOQEV-NGOCYOHBSA-N,14749,excipiente,excipiente,4,excipiente,vermelho carmina E120,DCB,11600,Carmine,Carmine,C22H20O13,1390-65-4,,,,Q76000560,,,0
 BHIZVZJETFVJMJ-UHFFFAOYSA-N,14870,excipiente,excipiente,4,excipiente,,,,propylene glycol monolaurate,Propylene Glycol Monolaurate,C15H30O3,27194-74-7,,668Z5835Z3,,Q27283484,,,0
-FKOKUHFZNIUSLW-UHFFFAOYSA-N,14878,excipiente,excipiente,4,excipiente,monoestearato de propilenoglicol,DCB,7456,propylene glycol monopalmitostearate,Propylene Glycol Monostearate,C21H42O3,1323-39-3,,F76354LMGR,,Q27256176,,,0
+FKOKUHFZNIUSLW-UHFFFAOYSA-N,14878,excipiente,excipiente,4,excipiente,monoestearato de propilenoglicol,DCB,7456,propylene glycol monostearate,Propylene Glycol Monostearate,C21H42O3,1323-39-3,,MZM1I680W0,,Q27256176,,,0
 QHZLMUACJMDIAE-UHFFFAOYSA-N,14900,excipiente,excipiente,4,excipiente,,,,glyceryl palmitate,1-Monopalmitin,C19H38O4,26657-96-5,,6Y2XJ05B35,,Q27887716,,,0
 QUEDXNHFTDJVIY-UHFFFAOYSA-N,14986,excipiente,excipiente,4,excipiente,,,,tocopherol,Tocopherols,C28H48O2,1406-66-2,,R0ZB2556P8,,Q27277111,,,0
 ZLWLTDZLUVBSRJ-UHFFFAOYSA-K,16013,excipiente,excipiente,4,excipiente,,,,fd&c yellow no. 5,C.I. Acid Yellow 23,C16H9N4Na3O9S2,477549-79-4,,I753WB2F1M,,,,,0
@@ -3547,20 +3527,17 @@ XKTMIJODWOEBKO-UHFFFAOYSA-M,20803,excipiente,excipiente;reagente;toxicologia,4,e
 XDOFQFKRPWOURC-UHFFFAOYSA-N,21859,excipiente,excipiente,4,excipiente,,,,isostearic acid,16-Methylheptadecanoic Acid,C18H36O2,30399-84-9,,X33R8U0062,,Q27158161,,,0
 YASYEJJMZJALEJ-UHFFFAOYSA-N,22230,excipiente,excipiente,4,excipiente,ácido cítrico monoidratado,DCB,9852,citric acid monohydrate,"2-Hydroxy-1,2,3-propanetricarboxylic acid hydrate (1:1)",C6H10O8,5949-29-1,,2968PHW8QP,,Q27114303,,,0
 NFCRBQADEGXVDL-UHFFFAOYSA-M,22324,excipiente,excipiente,4,excipiente,cloreto de cetilpiridínio monoidratado,DCB,11216,cetylpyridinium chloride,Cetylpyridinium Chloride Monohydrate,C21H40ClNO,6004-24-6,,D9OM4SK49P,,Q27106134,,,0
-QQQMUBLXDAFBRH-UHFFFAOYSA-N,22692,excipiente,excipiente,4,excipiente,,,,c12-15 alkyl lactate,Lauryl Lactate,C15H30O3,93925-36-1,,GC844VRD7E,,Q27278801,,,0
+QQQMUBLXDAFBRH-UHFFFAOYSA-N,22692,excipiente,excipiente,4,excipiente,,,,lauryl lactate,Lauryl Lactate,C15H30O3,6283-92-7,,G5SU0BFK7O,,Q27278801,,,0
 RVSKHYSPNBOJDL-UHFFFAOYSA-N,22851,excipiente,excipiente,4,excipiente,,,,dinoseb-ammonium,Dinoseb ammonium salt,C10H15N3O5,6365-83-9,,B5TNV5E10B,,Q27274407,,,0
 MQRKKLAGBPVXCD-UHFFFAOYSA-L,22879,excipiente,excipiente,4,excipiente,sacarina cálcica hidratada,DCB,9837,saccharin calcium,Calcium saccharin hydrate,C14H10CaN2O7S2,6381-91-5,,5101OP7P2I,,Q126615055,,,0
 QIJRTFXNRTXDIP-JIZZDEOASA-N,23462,excipiente,excipiente,4,excipiente,cloridrato de cisteína monoidratado,DCB,9548,cysteine hydrochloride,L-cysteine hydrochloride hydrate,C3H10ClNO3S,7048-04-6,,ZT934N0X4W,,Q27163159,,,0
 KKBOOQDFOWZSDC-UHFFFAOYSA-N,24091,excipiente,excipiente,4,excipiente,,,,stearamidoethyl diethylamine,Amidoamine S,C24H50N2O,16889-14-8,,25FFJ4209Z,,Q27253955,,,0
 DHRRIBDTHFBPNG-UHFFFAOYSA-L,24644,excipiente,excipiente,4,excipiente,,,,magnesium chloride,Magnesium chloride hexahydrate,Cl2H12MgO6,13778-96-6,,02F3473H9O,,Q19364448,,,0
 VBICKXHEKHSIBG-UHFFFAOYSA-N,24699,excipiente,excipiente,4,excipiente,monoestearato de glicerina,wikidata,,glyceryl 1-stearate,Monostearin,C21H42O4,123-94-4,,258491E1RZ,,Q5572563,,,0
-RVGRUAULSDPKGF-UHFFFAOYSA-N,24751,excipiente,excipiente,4,excipiente,,,,peg/ppg-4/30 copolymer,Crl-8131,C5H10O2,691397-13-4,,6SG11EPD3Z,,Q106040913,,,0
 PASHVRUKOFIRIK-UHFFFAOYSA-L,24928,excipiente,excipiente,4,excipiente,,,,calcium sulfate dihydrate,Calcium Sulfate Dihydrate,CaH4O6S,13397-24-5,,4846Q921YM,,Q30135771,,,0
 WCOXQTXVACYMLM-UHFFFAOYSA-N,25100,excipiente,excipiente,4,excipiente,,,,trihydroxystearin,Trihydroxystearin,C57H110O9,139-44-6,,06YD7896S3,,Q81984794,,,0
 CEZCCHQBSQPRMU-UHFFFAOYSA-L,33258,excipiente,excipiente,4,excipiente,vermelho allura 129,DCB,11499,fd&c red no. 40,E129,C18H14N2Na2O8S2,25956-17-6,,WZB9127XOA,,,,,0
-XBBVURRQGJPTHH-UHFFFAOYSA-N,36797,excipiente,excipiente,4,excipiente,copolímero dos ácidos glicólico e láctico,DCB,11021,Hydroxyacetic acid--2-hydroxypropanoic acid (1/1),Hydroxyacetic acid--2-hydroxypropanoic acid (1/1),C5H10O6,34346-01-5,,,,Q82910706,,,0
 OJDDJQYSKDIXOE-UHFFFAOYSA-N,38049,excipiente,excipiente,4,excipiente,,,,trideceth-10,Tridecyl ethyleneglycol monoether,C15H32O2,24938-91-8,,G624N6MSBA,,Q27256573,,,0
-QYYMDNHUJFIDDQ-UHFFFAOYSA-N,41679,excipiente,excipiente,4,excipiente,,,,methylchloroisothiazolinone/methylisothiazolinone mixture,Kathon,C8H9ClN2O2S2,55965-84-9,,15O9QS218W,,Q26841195,,,0
 XJNUECKWDBNFJV-UHFFFAOYSA-N,42956,excipiente,excipiente,4,excipiente,octanoato cetoarílico,DCB,12817,Cetearyl Ethylhexanoate,Cetearyl Ethylhexanoate,C24H48O2,90411-68-0,,,,Q27251471,,,0
 AXFGWXLCWCNPHP-UHFFFAOYSA-N,60806,excipiente,excipiente,4,excipiente,versetamida,DCB,9124,versetamide,Versetamide,C20H37N5O10,129009-83-2,,N78PI4C683,,Q27284665,,,0
 IFQSXNOEEPCSLW-DKWTVANSSA-N,60960,excipiente,excipiente,4,excipiente,cloridrato de cisteína,DCB,2158,cysteine hydrochloride anhydrous,Cysteine Hydrochloride,C3H8ClNO2S,52-89-1,,A9U1687S1S,,Q27163158,,,0
@@ -3571,31 +3548,24 @@ PODWXQQNRWNDGD-UHFFFAOYSA-L,61475,excipiente,excipiente,4,excipiente,tiossulfato
 LVXHNCUCBXIIPE-UHFFFAOYSA-L,61488,excipiente,excipiente,4,excipiente,fosfato de sódio dibásico monoidratado,DCB,11657,"sodium phosphate, dibasic","Phosphoric acid, disodium salt, hydrate",H3Na2O5P,10140-65-5,,GR686LBA74,,Q27274934,,,0
 CYKLGTUKGYURDP-UHFFFAOYSA-L,61499,excipiente,excipiente,4,excipiente,,,,cupric sulfate,Cupric sulfate monohydrate,CuH2O5S,23254-43-5,,LRX7AJ16DT,,Q27256352,,,0
 QGPQTSCLUYMZHL-UHFFFAOYSA-N,61560,excipiente,excipiente,4,excipiente,óxido de ferro hidratado,DCB,11267,Ferric oxide hydrate,Ferric oxide hydrate,Fe2H2O4,12259-21-1,,,,Q82897274,,,0
-MIDXCONKKJTLDX-UHFFFAOYSA-N,61634,excipiente,excipiente,4,excipiente,marrom caramelo 150a,DCB,11494,caramel,"3,5-Dimethyl-1,2-cyclopentanedione",C7H10O2,8028-89-5,,T9D99G2B1R,,Q126678034,,,0
 FFVVMXXUKCHQFS-UHFFFAOYSA-K,61817,excipiente,excipiente,4,excipiente,amarelo crepúsculo laca de alumínio,DCB,11424,fd&c yellow no. 6 aluminum lake,CI 15985:1,C16H9AlN2O7S2,131311-70-1,,GYP6Z2JR6Q,,Q126677622,,,0
 INHYHTBURMMHBG-UHFFFAOYSA-N,61842,excipiente,excipiente,4,excipiente,azul de indigotina 132 laca de alumínio,DCB,11243,C.I. Pigment Blue 63,C.I. Pigment Blue 63,C16H10AlN2O8S2+3,16521-38-3,,,,,,,0
 ILRKKHJEINIICQ-OOFFSTKBSA-N,62074,excipiente,excipiente,4,excipiente,glicirrizinato de amônio,DCB,10967,Ammonium Glycyrrhizate,Ammonium Glycyrrhizate,C42H65NO16,53956-04-0,,,,Q27155631,,,0
 UITSPQLTFPTHJZ-XTLGRWLVSA-N,62247,excipiente,excipiente,4,excipiente,,,,methyl gluceth-20,"Poly(oxy-1,2-ethanediyl), alpha-hydro-omega-hydroxy-, ether with methyl beta-D-glucopyranoside (4:1)",C15H30O10,68239-42-9,,J3QD0LD11P,,Q82918097,,,0
-CTXGTHVAWRBISV-UHFFFAOYSA-N,62699,excipiente,excipiente,4,excipiente,,,,peg-8 laurate,Polyethylene glycol monolaurate,C14H28O3,9004-81-3,,762O8IWA10,,Q27896017,,,0
 WNWHHMBRJJOGFJ-UHFFFAOYSA-N,62825,excipiente,excipiente,4,excipiente,,,,isostearyl alcohol,Isostearyl Alcohol EX,C18H38O,27458-93-1,,Q613OCQ44Y,,Q27158175,,,0
 BORJONZPSTVSFP-UHFFFAOYSA-N,64676,excipiente,excipiente,4,excipiente,,,,myristyl lactate,Myristyl Lactate,C17H34O3,1323-03-1,,1D822OC34X,,Q27252270,,,0
 BIABMEZBCHDPBV-UHFFFAOYSA-N,65144,excipiente,excipiente,4,excipiente,,,,"dipalmitoylphosphatidylglycerol, dl-",Dipalmitoylphosphatidylglycerol,C38H75O10P,4537-77-3,,VA9U6BR3SB,,Q27888734,,,0
 FVJZSBGHRPJMMA-UHFFFAOYSA-N,65145,excipiente,excipiente,4,excipiente,,,,"distearoylphosphatidylglycerol, dl-",Distearoylphosphatidylglycerol,C42H83O10P,4537-78-4,,4271ZA8WXO,,Q27130594,,,0
-NRJAVPSFFCBXDT-UHFFFAOYSA-N,65146,excipiente,excipiente,4,excipiente,fosfatidilcolina hidrogenada de soja,DCB,11493,hydrogenated soybean phosphatidylcholine,Distearoylphosphatidylcholine,C44H88NO8P,97281-48-6,,QHQ97HF0PY,,Q27277073,,,0
 BVHLGVCQOALMSV-JEDNCBNOSA-N,69568,excipiente,excipiente,4,excipiente,,,,lysine hydrochloride,L-Lysine monohydrochloride,C6H15ClN2O2,10098-89-2,,JNJ23Q2COM,,Q27124123,,,0
 OIZXRZCQJDXPFO-UHFFFAOYSA-N,69968,excipiente,excipiente,4,excipiente,acetato de estearila,DCB,12661,Octadecyl acetate,Octadecyl acetate,C20H40O2,822-23-1,,,,Q27273742,,,0
 OUHCLAKJJGMPSW-UHFFFAOYSA-L,71376,excipiente,excipiente,4,excipiente,,,,magnesium carbonate,Magnesium hydroxycarbonate,CH2MgO4,17968-26-2,,0E53J927NA,,Q27888097,,,0
-LCSKNASZPVZHEG-UHFFFAOYSA-N,71391,excipiente,excipiente,4,excipiente,copolímero de glicolida e lactida,DCB,11020,dl-lactide and glycolide (50:50) copolymer 12000 acid,"1,4-Dioxane-2,5-dione--3,6-dimethyl-1,4-dioxane-2,5-dione (1/1)",C10H12O8,26780-50-7,,WE369X5600,,Q82880390,,,0
 NLJMYIDDQXHKNR-UHFFFAOYSA-K,71474,excipiente,excipiente,4,excipiente,citrato de sódio di-hidratado,DCB,2183,trisodium citrate dihydrate,Sodium Citrate Dihydrate,C6H9Na3O9,6132-04-3,,B22547B95K,,Q22075862,,,0
-ICIDSZQHPUZUHC-UHFFFAOYSA-N,75050,excipiente,excipiente,4,excipiente,éter de macrogol monoestearílico,DCB,10963,steareth-10,Ethylene glycol monooctadecyl ether,C20H42O2,9005-00-9,,FD0913P475,,Q81977843,,,0
-AZLWQVJVINEILY-UHFFFAOYSA-N,76457,excipiente,excipiente,4,excipiente,,,,laureth-2,Laureth-2,C16H34O3,3055-93-4,,D4D38LT1L5,,Q27276087,,,0
 DWHIUNMOTRUVPG-UHFFFAOYSA-N,76459,excipiente,excipiente,4,excipiente,éter heptaetilenoglicol monolaurílico,DCB,12567,Heptaethylene glycol dodecyl ether,Heptaethylene glycol dodecyl ether,C26H54O8,3055-97-8,,,,Q72470379,,,0
 QMHNQZGXPNCMCO-UHFFFAOYSA-N,78090,excipiente,excipiente,4,excipiente,dimetil-hexanamina,DCB,12666,"N,N-Dimethylhexylamine","N,N-Dimethylhexylamine",C8H19N,4385-04-0,,,,Q83069039,,,0
 BJTHMUJCKBTCFR-UHFFFAOYSA-L,79220,excipiente,excipiente,4,excipiente,,,,"sodium 1,2-ethanedisulfonate","Sodium 1,2-Ethanedisulfonate",C2H4Na2O6S2,5325-43-9,,2YZU14UIFP,,Q27255813,,,0
 DZSPMLRDMGJVAT-UHFFFAOYSA-L,80878,excipiente,excipiente,4,excipiente,amarelo de fluoresceína,DCB,11512,Fluorescein dipotassium,Fluorescein dipotassium,C20H10K2O5,6417-85-2,,,,Q126615552,,,0
 ZYIBVBKZZZDFOY-UHFFFAOYSA-N,83511,excipiente,excipiente;reagente,4,excipiente;reagente,vermelho 27,DCB,12644,d&c red no. 27,D&C Red No. 27,C20H4Br4Cl4O5,13473-26-2,,2LRS185U6K,CHEBI:156496,Q27254902,,corante,0
 LKUNXBRZDFMZOK-UHFFFAOYSA-N,92926,excipiente,excipiente,4,excipiente,caprato de glicerila,DCB,11641,1-Decanoylglycerol,1-Decanoylglycerol,C13H26O4,26402-22-2,,,,Q27105050,,,0
-STORWMDPIHOSMF-UHFFFAOYSA-N,93356,excipiente,excipiente,4,excipiente,,,,medium-chain triglycerides,"Glycerides, C8-10",C21H44O7,73398-61-5,,C9H2L21V7U,,Q126615672,,,0
 OVYMWJFNQQOJBU-UHFFFAOYSA-N,94339,excipiente,excipiente,4,excipiente,dicaprilato de propilenoglicol,DCB,11023,propylene glycol dicaprylate,Propylene Glycol Dicaprylate,C19H36O4,7384-98-7,,581437HWX2,,Q27261533,,,0
 NEOZOXKVMDBOSG-UHFFFAOYSA-N,94625,excipiente,excipiente,4,excipiente,,,,isopropyl isostearate,Isopropyl Isostearate,C21H42O2,68171-33-5,,C67IXB9Y7T,,Q27275243,,,0
 IZHVBANLECCAGF-UHFFFAOYSA-N,101269,excipiente,excipiente,4,excipiente,diestearato de glicerila,DCB,11348,glyceryl distearate,"Glyceryl 1,3-distearate",C39H76O5,1323-83-7,,73071MW2KM,,Q27266128,,,0
@@ -3605,10 +3575,8 @@ XAAHAAMILDNBPS-UHFFFAOYSA-L,104805,excipiente,excipiente,4,excipiente,fosfato de
 WSVLPVUVIUVCRA-KPKNDVKVSA-N,104938,excipiente,excipiente,4,excipiente,alfalactose monoidratada,DCB,11253,lactose monohydrate,alpha-Lactose monohydrate,C12H24O12,5989-81-1,,EWQ57Q8I5X,,Q27277391,,,0
 JVTAAEKCZFNVCJ-REOHCLBHSA-N,107689,excipiente,excipiente,4,excipiente,ácido levoláctico,DCB,12556,"lactic acid, l-",L-Lactic Acid,C3H6O3,79-33-4,,F9S9FFU82N,,Q27080955,,,0
 GHHURQMJLARIDK-UHFFFAOYSA-N,109307,excipiente,excipiente,4,excipiente,monocaprilato de propilenoglicol,DCB,11549,propylene glycol monocaprylate,Propylene glycol 1-caprylate,C11H22O3,31565-12-5,,RT9P9S09QI,,Q27290011,,,0
-FETSQPAGYOVAQU-UHFFFAOYSA-N,114690,excipiente,excipiente,4,excipiente,estearato palmitato de glicerila,DCB,11658,glyceryl palmitostearate,Precirol,C37H76O7,8067-32-1,,GSY51O183C,,,,,0
+FETSQPAGYOVAQU-UHFFFAOYSA-N,114690,excipiente,excipiente,4,excipiente,estearato palmitato de glicerila,DCB,11658,Precirol,Precirol,C37H76O7,8067-32-1,,,,,,,0
 NLEBIOOXCVAHBD-QKMCSOCLSA-N,114880,excipiente,excipiente,4,excipiente,,,,n-dodecyl .beta.-d-maltoside,dodecyl beta-D-maltoside,C24H46O11,69227-93-6,,DI107E57B4,,Q27120527,,,0
-PLZJMCNBPWEGNQ-UHFFFAOYSA-N,120393,excipiente,excipiente,4,excipiente,carbômer 980,DCB,9941,carbomer homopolymer type c (allyl pentaerythritol crosslinked),"1,3-Propanediol, 2-(chloromethyl)-2-((2-naphthyloxy)methyl)-",C15H17ClO3,139637-85-7,,4Q93RCW27E,,Q126672718,,,0
-ZUAAPNNKRHMPKG-UHFFFAOYSA-N,121950,excipiente,excipiente,4,excipiente,acetato e succinato de hipromelose,DCB,11599,hypromellose acetate succinate 06081224 (3 mpa.s),Hypromellose Acetate Succinate,C10H22O9,71138-97-1,,6N003M473W,,,,,0
 CTRXDTYTAAKVSM-UHFFFAOYSA-N,123671,excipiente,excipiente,4,excipiente,azul brilhante 133 laca de alumínio,DCB,11513,fd&c blue no. 1 aluminum lake,Brillant blue,C37H36N2O9S3,68921-42-6,,J9EQA3S2JM,,Q27253166,,,0
 UVOXKYYHMDAWNK-UHFFFAOYSA-L,123798,excipiente,excipiente,4,excipiente,verde de clorofilina,DCB,11518,Chlorophyllin,Chlorophyllin,C34H34MgN4O6,15611-43-5,,,,Q26841336,,,0
 KTHDTJVBEPMMGL-GSVOUGTGSA-N,132213,excipiente,excipiente,4,excipiente,,,,n-acetyl-d-alanine,N-acetyl-D-alanine,C5H9NO3,19436-52-3,,IIE41SBQ9L,,,,,0
@@ -3616,9 +3584,6 @@ GZCGUPFRVQAUEE-KVTDHHQDSA-N,161658,excipiente,excipiente,4,excipiente,dextromano
 HELHAJAZNSDZJO-OLXYHTOASA-L,162637,excipiente,excipiente,4,excipiente,tartarato de sódio,DCB,355,sodium tartrate,Sodium Tartrate,C4H4Na2O6,868-18-8,,QTO9JB4MDD,,Q27132338,,,0
 SOQBVABWOPYFQZ-UHFFFAOYSA-N,162651,excipiente,excipiente,4,excipiente,,,,titanium dioxide,Titanium oxide (Ti3O),O2Ti,1344-29-2,,15FIX9V2JP,,Q126600703,,,0
 YYMVPVZYUYQSJE-UHFFFAOYSA-N,168900,excipiente,excipiente,4,excipiente,,,,denatonium benzoate,Denatonium benzoate hydrate,C28H36N2O4,86398-53-0,,4YK5Z54AT2,,Q27260676,,,0
-NPYXBHZQVNRAOF-UHFFFAOYSA-N,174869,excipiente,excipiente,4,excipiente,,,,choleth-24,"2-[[10,13-dimethyl-17-(6-methylheptan-2-yl)-2,3,4,7,8,9,11,12,14,15,16,17-dodecahydro-1H-cyclopenta[a]phenanthren-3-yl]oxy]ethanol",C29H50O2,27321-96-6,,5UE7I54O43,,Q82901724,,,0
-FBYUWRDJOZVEPV-UHFFFAOYSA-N,178372,excipiente,excipiente,4,excipiente,estearato de polioxilglicerídeos,DCB,12742,peg-120 glyceryl stearate,PEG glyceryl stearate,C27H56O8,9011-21-6,,6941286E4I,,Q82904603,,,0
-DXFSRFBWOGMMJP-UHFFFAOYSA-N,181780,excipiente,excipiente,4,excipiente,éter de macrogol monoestearílico 7,DCB,10965,"3,6,9,12,15,18,21-Heptaoxanonatriacontan-1-ol","3,6,9,12,15,18,21-Heptaoxanonatriacontan-1-ol",C32H66O8,66146-84-7,,,,Q83092552,,,0
 DPVHGFAJLZWDOC-PVXXTIHASA-N,181978,excipiente,excipiente,4,excipiente,trealose di-hidratada,DCB,10078,trehalose dihydrate,"Trehalose, dihydrate",C12H26O13,6138-23-4,,7YIN7J07X4,,Q27269028,,,0
 BJEPYKJPYRNKOW-REOHCLBHSA-N,222656,excipiente,excipiente,4,excipiente,,,,"malic acid, l-",L-Malic Acid,C4H6O5,97-67-6,,J3TZF807X5,,Q27104150,,,0
 IELOKBJPULMYRW-UHFFFAOYSA-N,425400,excipiente,excipiente,4,excipiente,hemisuccinato de racealfatocoferol,DCB,11261,d-alpha-Tocopheryl acid succinate,d-alpha-Tocopheryl acid succinate,C33H54O5,17407-37-3,,,,Q126609694,,,0
@@ -3649,10 +3614,6 @@ ZBTUYCUNQBRXOR-UHFFFAOYSA-L,3083938,excipiente,excipiente,4,excipiente,succinato
 WMGSQTMJHBYJMQ-UHFFFAOYSA-N,3084116,excipiente,excipiente,4,excipiente,,,,magnesium aluminum silicate,Magnesium Aluminum Silicate,AlMgO4Si+,1327-43-1,,6M3P64V0NC,,Q72437533,,,0
 VZWGHDYJGOMEKT-UHFFFAOYSA-J,3084150,excipiente,excipiente;reagente,4,excipiente;reagente,pirofosfato tetrassódico decaidratado,DCB,11316,sodium pyrophosphate decahydrate,Sodium pyrophosphate decahydrate,H20Na4O17P2,13472-36-1,,,CHEBI:177382,Q27280945,,quelante,0
 AOTQEWQIODBEAU-HZQGQDIUSA-N,3085029,excipiente,excipiente,4,excipiente,,,,methyl gluceth-10,"Poly(oxy-1,2-ethanediyl), alpha-hydro-omega-hydroxy-, ether with methyl D-glucopyranoside (4:1)",C23H46O14,53026-67-8,,N0MWT4C7WH,,Q82911660,,,0
-ONCLVQFEAFTXMN-UHFFFAOYSA-N,3086206,excipiente,excipiente,4,excipiente,estearato e palmitato de mono e diglicerídeos,DCB,12828,glyceryl mono- and dipalmitostearate,Glyceryl mono and dipalmitostearate,C37H72O5,85251-77-0,,KC98RO82HJ,,,,,0
-ILCOCZBHMDEIAI-UHFFFAOYSA-N,4165923,excipiente,excipiente,4,excipiente,,,,steareth-2,Steareth-2,C22H46O3,16057-43-5,,V56DFE46J5,,Q27291552,,,0
-NMSBTWLFBGNKON-UHFFFAOYSA-N,4303686,excipiente,excipiente,4,excipiente,,,,ceteth-2,Ceteth-2,C20H42O3,5274-61-3,,7H8VAM7778,,Q27268296,,,0
-DFJVHKAPIXJTSC-UHFFFAOYSA-N,4327536,excipiente,excipiente;toxicologia,4,excipiente;toxicologia,hietelose,DCB,4723,hydroxyethyl cellulose,Hydroxyethyl cellulose,C36H70O19,9004-62-0,,T4V6TWG28D,,,578,,0
 LNIZKKFWMDARJV-UHFFFAOYSA-H,5282392,excipiente,excipiente,4,excipiente,,,,calcium citrate,Calcium citrate tetrahydrate,C12H18Ca3O18,5785-44-4,,MLM29U2X85,,Q27284105,,,0
 OSNSWKAZFASRNG-BMZZJELJSA-N,5282499,excipiente,excipiente,4,excipiente,,,,dextrose monohydrate,"D-Glucopyranose, monohydrate",C6H14O7,77029-61-9,,LX22YL083G,,,,,0
 RZRNAYUHWVFMIP-KTKRTIGZSA-N,5283468,excipiente,excipiente,4,excipiente,monoleato de glicerila,DCB,12431,glyceryl monooleate,Glyceryl Monooleate,C21H40O4,25496-72-4,,C4YAD5F5G6,,Q27071132,,,0
@@ -3661,15 +3622,12 @@ GCSPRLPXTPMSTL-IBDNADADSA-N,5360776,excipiente,excipiente,4,excipiente,laurato d
 MZNXRHOLDWQYRX-CBKJUIDTSA-N,5360827,excipiente,excipiente,4,excipiente,,,,sucrose distearate (hlb 5),Saccharose distearate,C48H90O13,27195-16-0,,33X4X4B90S,,Q76305049,,,0
 OKMWKBLSFKFYGZ-UHFFFAOYSA-N,5362585,excipiente,excipiente,4,excipiente,beenato de glicerila,DCB,9862,Glyceryl Monobehenate,Glyceryl Monobehenate,C25H50O4,77538-19-3,,,,Q27273676,,,0
 GYGAZRPDUOHMAF-KHPPLWFESA-N,5363289,excipiente,excipiente,4,excipiente,acetato de oleíla,DCB,12662,Oleyl acetate,Oleyl acetate,C20H38O2,693-80-1,,,,Q27277361,,,0
-MUHFRORXWCGZGE-KTKRTIGZSA-N,5364420,excipiente,excipiente,4,excipiente,,,,peg-5 oleate,Glycol oleate,C20H38O3,9004-96-0,,0240V77G50,,Q27273405,,,0
-YWBLIYFXWVRDAA-MDZDMXLPSA-N,5364434,excipiente,excipiente,4,excipiente,,,,ppg-26 oleate,3-hydroxypropyl (E)-octadec-9-enoate,C21H40O3,31394-71-5,,G6ZWA1Q43P,,Q76305235,,,0
 BMHNFXNMWLKAIM-VDZNHIKYSA-N,5484289,excipiente,excipiente,4,excipiente,dilaurato de sacarose,DCB,11608,Sucrose Dilaurate,Sucrose Dilaurate,C36H66O13,25915-57-5,,,,Q83051151,,,0
 LLSDKQJKOVVTOJ-UHFFFAOYSA-L,6093260,excipiente,excipiente,4,excipiente,cloreto de cálcio di-hidratado,DCB,2370,calcium chloride,"Calcium chloride, dihydrate",CaCl2H4O2,10035-04-8,,M4I0D6VV5M,,Q29207042,,,0
 PYLIXCKOHOHGKQ-UHFFFAOYSA-L,6096963,excipiente,excipiente,4,excipiente,fosfato de sódio dibásico heptaidratado,DCB,211,"sodium phosphate, dibasic, heptahydrate","Phosphoric acid, disodium salt, heptahydrate",H15Na2O11P,7782-85-6,,70WT22SF4B,,Q27265904,,,0
-DPXJVFZANSGRMM-UHFFFAOYSA-N,6328154,excipiente,excipiente,4,excipiente,carmelose sódica,DCB,1777,carboxymethylcellulose sodium,Sodium carboxymethyl cellulose,C8H16NaO8,9004-32-4,,K679OBS311,,Q126610893,,,0
 IIRVGTWONXBBAW-UHFFFAOYSA-M,6336603,excipiente,excipiente,4,excipiente,,,,sodium phosphite,Sodium phosphite,Na2O3P+,13708-85-5,,X65D416703,,Q126672995,,,0
 HDIFHQMREAYYJW-XGXNLDPDSA-N,6433266,excipiente,excipiente,4,excipiente,ricinoleato de glicerila,DCB,9874,glyceryl ricinoleate,Glyceryl Ricinoleate,C21H40O5,1323-38-2,,ZUE0CEL42O,,Q27295893,,,0
-WECGLUPZRHILCT-GSNKCQISSA-N,6436630,excipiente,excipiente,4,excipiente,glicerídeos de óleo de milho,DCB,11617,corn glycerides,Monolinolein,C21H38O4,85536-08-9,,1DAF35W3S2,,Q27145395,,,0
+WECGLUPZRHILCT-GSNKCQISSA-N,6436630,excipiente,excipiente,4,excipiente,,,,glyceryl monolinoleate,Monolinolein,C21H38O4,26545-74-4,,4763AXI84L,,Q27145395,,,0
 WTBFLCSPLLEDEM-JIDRGYQWSA-N,6438639,excipiente,excipiente,4,excipiente,dioleoato de fosfatidilserina,DCB,11025,Dioleoylphosphatidylserine,Dioleoylphosphatidylserine,C42H78NO10P,70614-14-1,,,,Q27127822,,,0
 KDQPSPMLNJTZAL-UHFFFAOYSA-L,6451167,excipiente,excipiente,4,excipiente,fosfato de sódio dibásico di-hidratado,DCB,209,"sodium phosphate, dibasic, dihydrate","Sodium Phosphate, Dibasic, Dihydrate",H5Na2O6P,10028-24-7,,94255I6E2T,,Q27163166,,,0
 QCVRFSPGUWEKFC-ILHSMLOTSA-N,6850776,excipiente,excipiente,4,excipiente,,,,ginger,CID 6850776,C35H52O6,84696-15-1,,C5529G5JPQ,,,,,0
@@ -3677,17 +3635,12 @@ GYNODFLZPXTEPN-UHFFFAOYSA-N,9810617,excipiente,excipiente,4,excipiente,dibeenato
 SXTLQDJHRPXDSB-UHFFFAOYSA-N,9837674,excipiente,excipiente,4,excipiente,nitrato cúprico tri-hidratado,DCB,12842,Copper(II) nitrate trihydrate,Copper(II) nitrate trihydrate,CuH6N2O9,10031-43-3,,,,Q27236183,,,0
 BBNKIRVUCQNAQR-FIFLTTCUSA-N,9890069,excipiente,excipiente,4,excipiente,bisbutilaminofumaril dicetopiperazina,DCB,11602,Fumaryldiketopiperazine,Fumaryldiketopiperazine,C20H28N4O8,294659-59-9,,,,,,,0
 PMLFOMWMYRKZRF-UHFFFAOYSA-M,9916325,excipiente,excipiente,4,excipiente,azul patente,DCB,11344,Patent Blue V sodium,Patent Blue V sodium,C27H31N2NaO7S2,20262-76-4,,,,Q27273425,,,0
-HYXWVUFYXOOASK-UHFFFAOYSA-N,10257450,excipiente,excipiente,4,excipiente,metoxipolietilenoglicol de dimeristato de glicerila,DCB,12801,Dmg-peg 2000,Dmg-peg 2000,C34H66O6,160743-62-4,,,,,,,0
-SJLAFUFWXUJDDR-KTKRTIGZSA-N,10278895,excipiente,excipiente,4,excipiente,oleato de poliglicerila,DCB,11596,polyglyceryl-3 oleate,Polyglyceryl-3 Oleate,C27H52O8,9007-48-1,,XRQ165498B,,,,,0
 SNKAWJBJQDLSFF-NVKMUCNASA-N,10350317,excipiente,excipiente,4,excipiente,dioleato de fosfatidilcolina,DCB,12566,"1,2-dioleoyl-sn-glycero-3-phosphocholine","1,2-Dioleoyl-sn-glycero-3-phosphocholine",C44H84NO8P,4235-95-4,,H026DM5V6U,,Q27144815,,,0
 JNYAEWCLZODPBN-JGWLITMVSA-N,10953859,excipiente,excipiente,4,excipiente,sorbitana anidra,DCB,12373,"1,4-sorbitan","1,4-Sorbitan",C6H12O5,27299-12-3,,AV0YTZ4E6J,,Q59951142,,,0
 LWZFANDGMFTDAV-BURFUSLBSA-N,11046239,excipiente,excipiente,4,excipiente,laurato de sorbitana,DCB,5176,sorbitan monolaurate,Sorbitan monododecanoate,C18H34O6,1338-39-2,,6W9PS8B71J,,,,,0
-HNUQMTZUNUBOLQ-UHFFFAOYSA-N,11707463,excipiente,excipiente,4,excipiente,éter de macrogol monoestearílico 10,DCB,10964,"3,6,9,12,15,18,21,24,27,30-Decaoxaoctatetracontan-1-ol","3,6,9,12,15,18,21,24,27,30-Decaoxaoctatetracontan-1-ol",C38H78O11,13149-86-5,,,,Q81988408,,,0
 ZQWFSIZRQANUDA-WQMSYZFBSA-L,11954337,excipiente,excipiente,4,excipiente,,,,calcium saccharate,Calcium D-saccharate tetrahydrate,C6H16CaO12,5793-89-5,,6AP9J91K4V,,Q27264421,,,0
 LIUKFIPDXXYGSI-UHFFFAOYSA-H,11954338,excipiente,excipiente,4,excipiente,,,,calteridol calcium,Calteridol Calcium,C34H58Ca3N8O14,121915-83-1,,RPH56VWA1A,,Q27288232,,,0
 FGJLAJMGHXGFDE-DGFHWNFOSA-L,12598458,excipiente,excipiente,4,excipiente,,,,sodium tartrate dihydrate,Sodium tartrate dihydrate,C4H8Na2O8,6106-24-7,,DIA7C37AOW,,Q27276410,,,0
-HUQABGDIJUXLRG-UHFFFAOYSA-N,13341681,excipiente,excipiente,4,excipiente,,,,diacetylated monoglycerides,"1,2-Propanediol, 3-(octadecyloxy)-, 2-acetate",C23H46O4,8029-92-3,,5Z17386USF,,Q81981406,,,0
-MGYUQZIGNZFZJS-KTKRTIGZSA-N,13387455,excipiente,excipiente,4,excipiente,,,,oleth-2,Oleth-2,C22H44O3,9004-98-2,,7L6R1SQ6M0,,Q27268502,,,0
 IJCWFDPJFXGQBN-RYNSOKOISA-N,15181202,excipiente,excipiente,4,excipiente,triestearato de sorbitana,DCB,8885,sorbitan tristearate,Sorbitan trioctadecanoate,C60H114O8,26658-19-5,,6LUM696811,,,,,0
 REVZBRXEBPWDRA-UHFFFAOYSA-L,16204528,excipiente,excipiente,4,excipiente,,,,monostearyl citrate,Monostearyl citrate,C24H42O7-2,1323-66-6,,YWW937R1QR,,Q126676329,,,0
 CDMADVZSLOHIFP-UHFFFAOYSA-N,16211214,excipiente,excipiente;toxicologia,4,excipiente;toxicologia,borato de sódio decaidratado,DCB,10051,sodium borate,Borax (B4Na2O7.10H2O),B4H20Na2O17,1303-96-4,,91MBZ8H3QO,,Q126604598,328,,0
@@ -3695,7 +3648,6 @@ WQVSELLRAGBDLX-UHFFFAOYSA-M,16211647,excipiente,excipiente,4,excipiente,,,,methy
 HZRUTVAFDWTKGD-JEDNCBNOSA-N,16211825,excipiente,excipiente,4,excipiente,,,,lysine monohydrate,Lysine Monohydrate,C6H16N2O3,39665-12-8,,F7625B974U,,Q27277752,,,0
 IYFATESGLOUGBX-YVNJGZBMSA-N,16212480,excipiente,excipiente,4,excipiente,palmitato de sorbitana,DCB,6801,sorbitan monopalmitate,Span 40,C22H42O6,26266-57-9,,77K6Z421KU,,Q81978723,,,0
 VTYYLEPIZMXCLO-YTBWXGASSA-L,16213538,excipiente,excipiente,4,excipiente,,,,calcium carbonate,Calcium (13C)Carbonate,CCaO3,287389-46-2,,H0G9379FGK,,Q82475652,,,0
-JLPULHDHAOZNQI-JLOPVYAASA-N,16213884,excipiente,excipiente,4,excipiente,fosfatidilcolina de soja,DCB,12616,soybean phosphatidylcholine,Lecithin,C42H80NO8P,97281-47-5,,1T6N4D9YV6,,Q120301282,,,0
 MIIIXQJBDGSIKL-UHFFFAOYSA-N,16218417,excipiente,excipiente,4,excipiente,ácido morfolinoetanossulfônico monoidratado,DCB,12638,2-(N-Morpholino)ethanesulfonic acid hydrate,2-(N-Morpholino)ethanesulfonic acid hydrate,C6H15NO5S,145224-94-8,,,,Q72488795,,,0
 ZFBYSSBIQZUBBE-UHFFFAOYSA-L,16682938,excipiente,excipiente,4,excipiente,diestearato de alumínio,DCB,11708,Aluminum Distearate,Aluminum Distearate,C36H72AlO5,300-92-5,,,,Q126604622,,,0
 XBIUWALDKXACEA-UHFFFAOYSA-N,16702007,excipiente,excipiente,4,excipiente,acetilacetonato de alumínio,DCB,11490,Aluminum acetylacetonate,Aluminum acetylacetonate,C15H21AlO6,13963-57-0,,,,,,,0
@@ -3705,10 +3657,7 @@ XIBVSCQMDQVPNP-UHFFFAOYSA-N,21960548,excipiente,excipiente,4,excipiente,,,,ethyl
 YNIRKEZIDLCCMC-UHFFFAOYSA-K,21960685,excipiente,excipiente,4,excipiente,,,,"sodium phosphate, tribasic, monohydrate","Sodium Phosphate, Tribasic, Monohydrate",H2Na3O5P,27176-08-5,,J9O85FKF29,,Q27281390,,,0
 BYNVYIUJKRRNNC-UHFFFAOYSA-N,22477175,excipiente,excipiente,4,excipiente,,,,glyceryl dibehenate,Glyceryl Dibehenate,C25H52O5,99880-64-5,,R8WTH25YS2,,Q126605230,,,0
 SMYKVLBUSSNXMV-UHFFFAOYSA-K,22721319,excipiente,excipiente,4,excipiente,algeldrato,DCB,541,algeldrate,"Aluminum hydroxide (Al(OH)3), hydrate",AlH5O4,1330-44-5,,03J11K103C,,,,,0
-ZKAQFYDDTYGBBV-UHFFFAOYSA-L,22833361,excipiente,excipiente,4,excipiente,óleo de melaleuca,DCB,11334,"Oils, Melaleuca","Oils, Melaleuca",C28H60O4P2S4Zn,8022-72-8,,,,Q81981387,,,0
-CRBBOOXGHMTWOC-NPDDRXJXSA-N,22833389,excipiente,excipiente,4,excipiente,polissorbato 60,DCB,7274,polysorbate 60,Polyoxyethylene sorbitan monostearate,C22H42O8,9005-67-8,,CAL22UVI4M,,Q76512247,,,0
 WNVDZDLVUGYYKK-UHFFFAOYSA-K,22833487,excipiente,excipiente,4,excipiente,amarelo de tartrazina laca de alumínio,DCB,11425,fd&c yellow no. 5 aluminum lake,C.I. Pigment Yellow 100,C48H33AlN12O27S6,12225-21-7,,JQ6BLH9FR7,,Q126612784,,,0
-ZCIKSVBTGWDVAI-UHFFFAOYSA-L,23621259,excipiente,excipiente,4,excipiente,,,,sodium cetostearyl sulfate,Sodium Cetostearyl Sulfate,C34H70Na2O8S2,68955-20-4,,7ZBS06BH4B,,,,,0
 FMYOMWCQJXWGEN-WYRLRVFGSA-M,23664054,excipiente,excipiente,4,excipiente,gliceptato de sódio,DCB,4461,gluceptate sodium,Gluceptate Sodium,C7H13NaO8,13007-85-7,,3D49LE7HM2,,Q27257058,,,0
 NGSFWBMYFKHRBD-DKWTVANSSA-M,23664767,excipiente,excipiente,4,excipiente,levolactato de sódio,DCB,12618,"sodium lactate, l-","Sodium Lactate, L-",C3H5NaO3,867-56-1,,P2Y1C6M9PS,,Q27286049,,,0
 AYRVGWHSXIMRAB-UHFFFAOYSA-M,23665404,excipiente,excipiente,4,excipiente,acetato de sódio tri-hidratado,DCB,88,sodium acetate,Sodium Acetate Trihydrate,C2H9NaO5,6131-90-4,,4550K0SC9B,,Q27114798,,,0
@@ -3716,24 +3665,17 @@ STFSJTPVIIDAQX-LTRPLHCISA-M,23665634,excipiente,excipiente,4,excipiente,estearil
 CRPCXAMJWCDHFM-UHFFFAOYSA-M,23666346,excipiente,excipiente,4,excipiente,levopidolato de sódio,DCB,324,sodium pyrrolidone carboxylate,Sodium Pyrrolidone Carboxylate,C5H6NNaO3,54571-67-4,,469OTG57A2,,Q27258924,,,0
 HLWRUJAIJJEZDL-UHFFFAOYSA-M,23669631,excipiente,excipiente,4,excipiente,,,,edetate sodium,EDTA monosodium salt,C10H15N2NaO8,7379-28-4,,MP1J8420LU,,Q27282165,,,0
 VBJGJHBYWREJQD-UHFFFAOYSA-M,23673460,excipiente,excipiente,4,excipiente,fosfato de sódio monobásico di-hidratado,DCB,213,"sodium phosphate, monobasic, dihydrate","Sodium Phosphate, Monobasic, Dihydrate",H6NaO6P,13472-35-0,,5QWK665956,,Q27262757,,,0
-SXHLENDCVBIJFO-UHFFFAOYSA-M,23674622,excipiente,excipiente,4,excipiente,,,,sodium laureth-3 sulfate,Sodium Laureth-3 Sulfate,C18H37NaO7S,13150-00-0,,BPV390UAP0,,Q27274802,,,0
 KYKNRZGSIGMXFH-ZVGUSBNCSA-M,23681127,excipiente,excipiente,4,excipiente,hemitartarato de potássio,DCB,351,potassium bitartrate,Potassium Bitartrate,C4H5KO6,868-14-4,,NPT6P8P3UU,,Q99529366,,,0
-GUQPDKHHVFLXHS-UHFFFAOYSA-M,23682204,excipiente,excipiente,4,excipiente,,,,sodium laureth-2 sulfate,Diethylene glycol monolauryl ether sodium sulfate,C16H33NaO6S,3088-31-1,,ZZQ59TY3KG,,Q26203284,,,0
 NKAAEMMYHLFEFN-ZVGUSBNCSA-M,23684900,excipiente,excipiente,4,excipiente,,,,sodium bitartrate,Sodium bitartrate,C4H5NaO6,526-94-3,,75E63I9H07,,Q123289763,,,0
 YOONYCXIUVPRHM-UHFFFAOYSA-M,23686662,excipiente,excipiente,4,excipiente,,,,disodium lauryl sulfosuccinate,"butanedioic acid, sulfo-, 1-dodecyl ester, disodium salt",C16H29NaO7S,26838-05-1,,P160Q81342,,Q81986125,,,0
 FCZYGJBVLGLYQU-UHFFFAOYSA-M,23691009,excipiente,excipiente,4,excipiente,,,,entsufon sodium,Entsufon Sodium,C20H33NaO6S,2917-94-4,,L6867H5FR4,,Q27282762,,,0
-AYFACLKQYVTXNS-UHFFFAOYSA-M,23693105,excipiente,excipiente,4,excipiente,,,,sodium c10-18 alkanesulfonates,Sodium myristylsulfonate,C14H29NaO3S,54747-73-8,,V1Q1CE5CWQ,,Q81982340,,,0
 WOSBSWKAYVDFBJ-UEIGIMKUSA-M,23706298,excipiente,excipiente,4,excipiente,,,,sodium lauryl fumarate,Sodium lauryl fumarate,C16H27NaO4,68498-23-7,,616H2AC4VH,,Q27263306,,,0
 FMYOMWCQJXWGEN-BMZZJELJSA-M,23707505,excipiente,excipiente,4,excipiente,glicoeptonato de sódio,DCB,11313,"D-gluco-Heptonic acid, sodium salt (1:1), (2xi)-","D-gluco-Heptonic acid, sodium salt (1:1), (2xi)-",C7H13NaO8,31138-65-5,,,,Q72507877,,,0
 FHOBFNOBIIQSOV-UHFFFAOYSA-K,23724862,excipiente,excipiente,4,excipiente,caldiamida sódica,DCB,1656,caldiamide sodium,Caldiamide sodium,C16H28CaN5NaO9,122760-91-2,,1M6415C70M,,Q27252601,,,0
 WSVLPVUVIUVCRA-LEHKWIQMSA-N,23724983,excipiente,excipiente,4,excipiente,maltose monoidratada,DCB,12507,maltose monohydrate,Maltose Hydrate,C12H24O12,6363-53-7,,DM477EE40D,,,,,0
 ZLYYTLMQNBUBHA-NGOJJLSFSA-F,23725031,excipiente,excipiente,4,excipiente,sucrosofato de potássio,DCB,12862,Sucrosofate Potassium,Sucrosofate Potassium,C12H28K8O42S8,73264-44-5,,,,Q27276941,,,0
 AJBKKRFPIWOFAE-UHFFFAOYSA-N,24212194,excipiente,excipiente,4,excipiente,acetato de zinco di-hidratado,DCB,11355,zinc acetate,Zinc Acetate Dihydrate,C2H6O3Zn,5970-45-6,,FM5526K07A,,,,,0
-DRHYTKZTKWDSBJ-UHFFFAOYSA-N,24778708,excipiente,excipiente,4,excipiente,,,,egg phospholipids,"Phosphatidylcholines, egg",C43H86NO8P,97281-44-2,,1Z74184RGV,,,,,0
 SDEURMLKLAEUAY-JFSPZUDSSA-N,24779126,excipiente,excipiente,4,excipiente,dierucato de fosfatidilcolina,DCB,12639,"1,2-Didocos-13-enoyl phoshatidylcholine","1,2-Didocos-13-enoyl phoshatidylcholine",C52H100NO8P,51779-95-4,,,,Q27253299,,,0
-ZZSNKZQZMQGXPY-UHFFFAOYSA-N,24832091,excipiente,excipiente,4,excipiente,etilcelulose,DCB,3677,ethylcellulose,Aquacoat,C20H38O11,9004-57-3,,7Z8S9VYZ4B,,Q126611874,,,0
-HLYBYKZKEKHGKK-UHFFFAOYSA-N,24832109,excipiente,excipiente,4,excipiente,fosfato de acetildiamido,DCB,12571,"Starch, hydrogen phosphate acetate","Starch, hydrogen phosphate acetate",C36H63O29P,68130-14-3,,,,,,,0
-DVROLKBAWTYHHD-UHFFFAOYSA-N,24847848,excipiente,excipiente,4,excipiente,fosfato de hidroxipropildiamido,DCB,11727,Hydroxypropyl distarch phosphate,Hydroxypropyl distarch phosphate,C44H79O35P,53124-00-8,,,,Q126611880,,,0
 VGYXXQRDIVRILX-UHFFFAOYSA-N,25113171,excipiente,excipiente,4,excipiente,amarelo de quinolina laca de alumínio,DCB,11340,d&c yellow no. 10 aluminum lake,C.I. Pigment Yellow 115,C22H21FN6O4S,68814-04-0,,CQ3XH3DET6,,Q27097055,,,0
 OVBJJZOQPCKUOR-UHFFFAOYSA-L,44120005,excipiente,excipiente;reagente,4,excipiente;reagente,edetato dissódico di-hidratado,DCB,173,edetate disodium,Edta disodium,C10H18N2Na2O10,6381-92-6,,7FLD91C86K,CHEBI:64758,Q27133406,,quelante,0
 BZRWCHBEBFPRGF-UHFFFAOYSA-N,44134771,excipiente,excipiente,4,excipiente,,,,hydroxypropyl betadex,"5,10,15,20,25,30,35-Heptakis(hydroxymethyl)-2,4,7,9,12,14,17,19,22,24,27,29,32,34-tetradecaoxaoctacyclo[31.2.2.23,6.28,11.213,16.218,21.223,26.228,31]nonatetracontane-36,37,38,39,40,41,42,43,44,45,46,47,48,49-tetradecol;tetrakis(propan-1-ol)",C54H102O39,94035-02-6,,1I96OHX6EK,,,,,0
@@ -3748,7 +3690,6 @@ NRLNQCOGCKAESA-KWXKLSQISA-N,49785164,excipiente,excipiente,4,excipiente,dimetila
 HLEKLAHSVAPCPF-UHFFFAOYSA-N,52913806,excipiente,excipiente,4,excipiente,etilparabeno sódico,DCB,12835,ethylparaben sodium,SODIUM ETHYL p-HYDROXYBENZOATE,C9H10NaO3,35285-68-8,,Z0D00IVA10,,,,,0
 XLIDPNGFCHXNGX-UHFFFAOYSA-N,56841952,excipiente,excipiente,4,excipiente,,,,aluminum silicate,"Aluminum Silicate, Natural",Al2O5Si,12141-46-7,,T1FAD4SS2M,,,,,0
 NQQIEOGMDRFTDZ-HLRBRJAUSA-N,56843846,excipiente,excipiente,4,excipiente,advantamo monoidratado,DCB,11423,Advantame,Advantame,C24H32N2O8,714229-20-6,,,,Q27258250,,,0
-JQWAHKMIYCERGA-UHFFFAOYSA-N,57369748,excipiente,excipiente,4,excipiente,lecitina de ovo,DCB,5187,Egg yolk phosphatidylcholines,Egg yolk phosphatidylcholines,C35H66NO7P,93685-90-6,,,,,,,0
 ONAIRGOTKJCYEY-XXDXYRHBSA-N,66895039,excipiente,excipiente,4,excipiente,estearato de sacarose,DCB,11616,sucrose stearate,Sucrose Stearate,C30H58O13,37318-31-3,,274KW0O50M,,,,,0
 OHIANNHOPJYTOK-UHFFFAOYSA-N,67042721,excipiente,excipiente,4,excipiente,vermelho de eritrosina laca de alumínio,DCB,11360,"Spiro(isobenzofuran-1(3H),9'-(9H)xanthen)-3-one, 3',6'-dihydroxy-2',4',5',7'-tetraiodo-, aluminum salt (3:2)","Spiro(isobenzofuran-1(3H),9'-(9H)xanthen)-3-one, 3',6'-dihydroxy-2',4',5',7'-tetraiodo-, aluminum salt (3:2)",C20H8AlI4O5,12227-78-0,,,,Q126682545,,,0
 GYYDPBCUIJTIBM-DYOGSRDZSA-N,71571511,excipiente,excipiente,4,excipiente,ágar-ágar,DCB,9547,agar,Agar,C14H24O9,9002-18-0,,89T13OHQ2B,,Q104395435,,,0
@@ -3761,40 +3702,27 @@ QLNOOKSBAYIHQI-XJEPUKKESA-M,72941659,excipiente,excipiente,4,excipiente,dimirist
 UTUUIUQHGDRVPU-UHFFFAOYSA-K,73415751,excipiente,excipiente,4,excipiente,,,,dihydroxyaluminum aminoacetate,"Aluminum, (glycinato-N,O)dihydroxy-, hydrate, (T-4)-",C2H8AlNO5,41354-48-7,,DO250MG0W6,,,,,0
 LECAAGVQUHQAJK-UHFFFAOYSA-N,73415800,excipiente,excipiente;toxicologia,4,excipiente;toxicologia,silicato de cálcio,DCB,7995,calcium silicate,Calcium Silicate,CaH6O8Si2,1344-95-2,,S4255P4G5M,,,705,,0
 DRHZYJAUECRAJM-DWSYSWFDSA-N,73652135,excipiente,excipiente,4,excipiente,saponina 21 da Quillaja saponaria Molina,DCB,12588,qs-21-apiose isomer,qs-21-apiose isomer,C92H148O46,141256-04-4,,,,Q27263339,,,0
-FKYNANCMHCGCCX-UHFFFAOYSA-N,76871819,excipiente,excipiente,4,excipiente,,,,disodium laureth sulfosuccinate,disodium C-[2-[2-[2-(dodecyloxy)ethoxy]ethoxy]ethyl] sulphonatosuccinate,C22H42Na2O10S+2,42016-08-0,,D6DH1DTN7E,,,,,0
 JOMMDNSKWDWPIA-YJTCMNCISA-L,76966745,excipiente,excipiente,4,excipiente,,,,glyceryl stearate se,Glyceryl stearate SE,C99H196KNaO16,,,FCZ5MH785I,,,,,0
 WSDAEVSNKLTIOG-UHFFFAOYSA-N,76971779,excipiente,excipiente,4,excipiente,,,,lauric/myristic diethanololamide,Lauric/myristic diethanololamide,C34H70N2O6,97926-10-8,,KB1BQB7R06,,,,,0
 XDGIUHZTOUFLGK-UHFFFAOYSA-N,78382237,excipiente,excipiente,4,excipiente,dimiristil fosfatidilglicerol de amônio,DCB,12856,"Ammonium 2,3-bis(tetradecanoyloxy)propyl (2,3-dihydroxypropyl) phosphate","Ammonium 2,3-bis(tetradecanoyloxy)propyl (2,3-dihydroxypropyl) phosphate",C34H70NO10P,108321-03-5,,,,,,,0
-PSQFOYNNWBCJMY-UHFFFAOYSA-N,86143697,excipiente,excipiente,4,excipiente,,,,peg-6 isostearate,Peg-3 isostearate,C24H48O5,56002-14-3,,0E2639OTJY,,Q27259406,,,0
 FMGRPEQSMWQKHM-QTNFYWBSSA-N,87090819,excipiente,excipiente,4,excipiente,levoglutamato de sódio monoidratado,DCB,10063,monosodium glutamate hydrate,Sodium Glutamate Monohydrate,C5H11NNaO5,6106-04-3,,W81N5U6R6U,,,,,0
-JVTIXNMXDLQEJE-UHFFFAOYSA-N,91824753,excipiente,excipiente,4,excipiente,carbômer 941,DCB,9327,carbomer homopolymer type a (allyl pentaerythritol crosslinked),Carbomer 941,C42H80O8,9062-04-8,,F68VH75CJC,,,,,0
 NCHJGQKLPRTMAO-XWVZOOPGSA-N,91886584,excipiente,excipiente,4,excipiente,isoestearato de sorbitana,DCB,11264,Sorbitan Isostearate,Sorbitan Isostearate,C24H46O6,71902-01-7,,,,Q27231446,,,0
 SYHCUZIBEFBVNF-UHFFFAOYSA-H,118856509,excipiente,excipiente,4,excipiente,vermelho 27 laca de alumínio,DCB,12399,d&c red no. 27 aluminum lake,D&C Red No. 27 aluminum lake,C60H6Al2Br12Cl12O15,15876-58-1,,ZK64F7XSTX,,,,,0
-DKWXCDCBSHDIJN-UHFFFAOYSA-N,121596024,excipiente,excipiente,4,excipiente,laurato de polioxilglicerídeos,DCB,12485,"2-[2,3-Bis(2-hydroxyethoxy)propoxy]ethanol;dodecanoic acid","2-[2,3-Bis(2-hydroxyethoxy)propoxy]ethanol;dodecanoic acid",C21H44O8,57107-95-6,,,,,,,0
-GJHBWXDMLVECGP-UHFFFAOYSA-N,121596032,excipiente,excipiente,4,excipiente,hidroxiestearato de macrogol 15,DCB,11615,polyoxyl 15 hydroxystearate,Unii-71ymm1X75O,C46H92O19,70142-34-6,,71YMM1X75O,,,,,0
 VNDHXHMRJVTMTK-WZVRVNPQSA-H,131634907,excipiente,excipiente,4,excipiente,éter sulfobutílico sódico betaciclodextrina,DCB,11283,betadex sulfobutyl ether sodium,Betadex Sulfobutyl Ether Sodium,C66H112Na6O53S6,182410-00-0,,2PP9364507,,,,,0
 SDUIIRKPTNAXJI-UHFFFAOYSA-M,131635008,excipiente,excipiente,4,excipiente,,,,sodium bisulfate acetone,Sodium bisulfate acetone,C3H7NaO5S,7546-12-5,,A9IO7TF4S0,,,,,0
 YPWZFSMZSNIVAQ-UHWSPLBMSA-N,131635392,excipiente,excipiente,4,excipiente,,,,hydroxypropyl .gamma.-cyclodextrin,(2-Hydroxypropyl)-gamma-cyclodextrin,C63H110O45,128446-34-4,,P6BYU725IU,,,,,0
 XFKLULFTFNRQOX-UHFFFAOYSA-N,131704329,excipiente,excipiente,4,excipiente,almasilato,DCB,565,magnesium aluminometasilicate type ia,Almasilate,Al2H2MgO9Si2,71205-22-6,,7LVU907546,,,,,0
 VUPGTXAUVMJIEK-UHFFFAOYSA-N,131801039,excipiente,excipiente,4,excipiente,,,,2-(4-styryl-3-sulfophenol)-6-methoxybenzotriazole,6-Methoxy-2-(4-styryl-3-sulfophenol)-2-H-benzotriazole,C21H17N3O4S,1333-65-9,,0MMD46SPU6,,,,,0
-XJFGDLJQUJQUEI-UHFFFAOYSA-N,133082067,excipiente,excipiente,4,excipiente,,,,cocoyl caprylocaprate,"Fatty acids, C8-10, C12-18-alkyl esters",C42H84O4,52623-82-2,,8D9H4QU99H,,,,,0
 BPRJQFIHEGORJE-UHFFFAOYSA-N,134692469,excipiente,excipiente;toxicologia,4,excipiente;toxicologia,dipropilenoglicol,DCB,3130,dipropylene glycol,Dipropylene Glycol,C12H28O6,25265-71-8,,E107L85C40,,,2658,,0
 PZTQVMXMKVTIRC-UHFFFAOYSA-L,135423095,excipiente,excipiente,4,excipiente,,,,d&c red no. 7,"2-Naphthalenecarboxylic acid, 3-hydroxy-4-((4-methyl-2-sulfophenyl)azo)-, calcium salt (1:1)",C18H12CaN2O6S,5281-04-9,,ECW0LZ41X8,,,,,0
 GSEGKBMSKPDICA-UHFFFAOYSA-L,135462879,excipiente,excipiente,4,excipiente,,,,d&c red no. 6 barium lake,"2-Naphthalenecarboxylic acid, 3-hydroxy-4-((4-methyl-2-sulfophenyl)azo)-, barium salt (1:1)",C18H12BaN2O6S,17852-98-1,,K4XZD9W99K,,Q126607016,,,0
 IXLVVLMFPSGVHV-UHFFFAOYSA-H,135800280,excipiente,excipiente,4,excipiente,,,,fd&c blue no. 2 aluminum lake,FD&C Blue No. 2 aluminum lake,C48H24Al2N6O24S6,12227-85-9,,4AQJ3LG584,,,,,0
 ZXLAFEPTYHTFDH-UHFFFAOYSA-H,136075760,excipiente,excipiente,4,excipiente,vermelho de azorrubina 122 laca de alumínio,DCB,11520,Dialuminium tris(4-hydroxy-3-((4-sulphonato-1-naphthyl)azo)naphthalenesulphonate),Dialuminium tris(4-hydroxy-3-((4-sulphonato-1-naphthyl)azo)naphthalenesulphonate),C60H36Al2N6O21S6,84041-67-8,,,,Q126606606,,,0
 VTKMMWSAJLCWSM-UHFFFAOYSA-H,136146352,excipiente,excipiente,4,excipiente,alcloxa,DCB,469,alcloxa,Alcloxa,C4H9Al2ClN4O7,1317-25-5,,18B8O9DQA2,,Q126676864,,,0
-DKGVLECOSNIGFF-UHFFFAOYSA-J,139291139,excipiente,excipiente,4,excipiente,,,,mineral oil,Chondroitinase b,C55H88N7O17P3S-4,8020-83-5,,T5L8T28FGP,,,,,0
 JTWZVKMWOCBJEV-UHFFFAOYSA-N,146160861,excipiente,excipiente,4,excipiente,himetelose,DCB,4725,hymetellose (50 mpa.s),Methyl 2-hydroxyethyl cellulose,C34H66O24,9032-42-2,,0MGW7Q3QG4,,,,,0
-DSKUVPJNJAHKEA-UHFFFAOYSA-N,157903307,excipiente,excipiente,4,excipiente,,,,polyvinyl alcohol graft polyethylene glycol copolymer (3:1; 45000 mw),Ethylene glycol-vinyl alcohol graft copolymer,C4H8O2,121786-16-1,,23ZQ42JZZH,,,,,0
 UGAINNNYBMXBMH-UHFFFAOYSA-N,162623523,excipiente,excipiente,4,excipiente,,,,aluminum silicate pentahydrate,Aluminum silicate pentahydrate,Al2H10O10Si,,,IQ2A4DQ696,,,,,0
-OZAXVNORLZLEOJ-UHFFFAOYSA-N,163358770,excipiente,excipiente,4,excipiente,diestearato de fosfatidiletanolamina carbonilmetoxipolietilenoglicol sódico,DCB,12640,"sodium n-(carbonyl-methoxypolyethylene glycol 2000)-1,2-distearoyl-sn-glycero-3-phosphoethanolamine",CID 163358770,C45H88NNaO11P,247925-28-6,,3L6NN8ZZKU,,,,,0
 QLQXSZZVUVMFHZ-UHFFFAOYSA-L,165411828,excipiente,excipiente;toxicologia,4,excipiente;toxicologia,talco,DCB,8264,talc,Talc,H2Mg3O12Si4,14807-96-6,,7SEV7J4R1U,,,830,,0
 VSCKFFTXWJDVMK-UHFFFAOYSA-N,165411831,excipiente,excipiente,4,excipiente,,,,magnesium aluminum silicate type ic,Magnesium aluminum silicate type IA,AlH2MgO2Si+7,,,XLI9KNX1FT,,,,,0
-DENDBKLJAQIVGF-UHFFFAOYSA-N,167312541,excipiente,excipiente,4,excipiente,,,,glyceryl mono- and dicaprylocaprate,"Glycerides, C8-10 mono-and di-",C290H252N8O72,85536-07-8,,U72Q2I8C85,,,,,0
-ZSCVPEFTSOGWDC-UHFFFAOYSA-N,168009879,excipiente,excipiente,4,excipiente,,,,peg-120 methyl glucose dioleate,CID 168009879,C136H158N26O31,86893-19-8,,YM0K64F20V,,,,,0
-UKOBDYOPMISNGI-UHFFFAOYSA-N,168010184,excipiente,excipiente,4,excipiente,,,,terpene resin,Terpene resin,C69H51N5,9003-74-1,,GR35AH6YDN,,,,,0
-NQIYJKJWNGOVCZ-UHFFFAOYSA-N,168010200,excipiente,excipiente,4,excipiente,glicopiranosídeo cetoestearílico,DCB,11027,C16-18 alkyl glycosides,C16-18 alkyl glycosides,C25H22FN3O4,246159-33-1,,,,Q126614777,,,0
 JKMGLUKSFRLDDN-UHFFFAOYSA-K,171390238,excipiente,excipiente,4,excipiente,vermelho allura 129 laca de alumínio,DCB,11519,fd&c red no. 40 aluminum lake,C.I. Food Red 17:1,C18H13AlN2O8S2,68583-95-9,,6T47AS764T,,,,,0
 CZCBLIIGXOOUTD-UHFFFAOYSA-H,171390272,excipiente,excipiente,4,excipiente,,,,d&c red no. 21 aluminum lake,"Spiro[isobenzofuran-1(3H),9'-[9H]xanthen]-3-one, 2',4',5',7'-tetrabromo-3',6'-dihydroxy-, aluminum salt (3:2)",C60H24Al2Br12O15,15876-39-8,,2M7H5Y5MJP,,,,,0
 VGVCYVQGAQCIRY-UHFFFAOYSA-N,177857501,excipiente,excipiente,4,excipiente,vermelho amaranto laca de alumínio,DCB,11435,C.I.Food Red 9:1,C.I.Food Red 9:1,C20H14AlN2O10S3+3,12227-62-2,,,,,,,0
@@ -3807,6 +3735,7 @@ XLYOFNOQVPJJNP-ZSJDYOACSA-N,24602,reagente,reagente;toxicologia,5,reagente;toxic
 YXFVVABEGXRONW-UHFFFAOYSA-N,1140,reagente,reagente;toxicologia,5,reagente;toxicologia,tolueno,DCB,11079,toluene,Toluene,C7H8,,,,CHEBI:17578,Q15779,131,solvente;neurotoxina;veneno,68
 OFBQJSOFQDEBGM-UHFFFAOYSA-N,8003,reagente,reagente;toxicologia,5,reagente;toxicologia,pentano,wikidata,,pentane,Pentane,C5H12,,,,CHEBI:37830,Q150429,109,solvente,65
 VLKZOEOYAKHREP-UHFFFAOYSA-N,8058,reagente,reagente;toxicologia,5,reagente;toxicologia,hexano,wikidata,,hexane,Hexane,C6H14,,,,CHEBI:29021,Q150440,91,solvente;neurotoxina;veneno,62
+LYCAIKOWRPUZTN-UHFFFAOYSA-N,174,reagente,reagente;toxicologia,5,reagente;toxicologia,etilenoglicol,wikidata,,ethylene glycol,Ethylene Glycol,C2H6O2,107-21-1,,,CHEBI:30742,Q194207,5012,solvente;toxina;veneno,59
 XYFCBTPGUUZFHI-UHFFFAOYSA-N,24404,reagente,reagente;toxicologia,5,reagente;toxicologia,fosfina,wikidata,,phosphane,Phosphine,H3P,,,,CHEBI:30278,Q207877,1233,catalisador;inseticida;pesticida;carcinógeno,57
 XDTMQSROBMDMFD-UHFFFAOYSA-N,8078,reagente,reagente;toxicologia,5,reagente;toxicologia,cicloexano,wikidata,,cyclohexane,Cyclohexane,C6H12,,,,CHEBI:29005,Q211433,60,solvente,55
 ZYGHJZDHTFUPRJ-UHFFFAOYSA-N,323,reagente,reagente,5,reagente,cumarina,DCB,2649,coumarin,Coumarin,C9H6O2,,,,CHEBI:28794,Q111812,,corante,52
@@ -4597,12 +4526,12 @@ LLENVBUPWUQAGL-UHFFFAOYSA-N,10176707,reagente,reagente,5,reagente,,,,"6,8-difluo
 TYBKADJAOBUHAD-UHFFFAOYSA-J,10192145,reagente,reagente,5,reagente,,,,BoBo-1,"3-[Dimethyl-[3-[4-[(E)-(3-methyl-1,3-benzothiazol-2-ylidene)methyl]pyridin-1-ium-1-yl]propyl]azaniumyl]propyl-dimethyl-[3-[4-[(E)-(3-methyl-1,3-benzothiazol-2-ylidene)methyl]pyridin-1-ium-1-yl]propyl]azanium;tetraiodide",C41H54I4N6S2,,,,CHEBI:51878,Q27122907,,corante;fluorocromo,0
 MYLMURYPGCSIQM-UHFFFAOYSA-N,10194069,reagente,reagente,5,reagente,,,,dapoxyl (2-aminoethyl)sulfonamide,Dapoxyl (2-aminoethyl)sulfonamide,C19H22N4O3S,,,,CHEBI:52009,Q27123090,,corante;fluorocromo,0
 SLTZZOSPGYEHBN-UHFFFAOYSA-N,10212300,reagente,reagente,5,reagente,,,,PoPo-3(4+),PoPo-3(4+),C45H58N6O2+4,,,,CHEBI:52888,Q27123669,,corante;fluorocromo,0
-IDLISIVVYLGCKO-UHFFFAOYSA-N,10229054,reagente,reagente,5,reagente,,,,"6-carboxy-4',5'-dichloro-2',7'-dimethoxyfluorescein","6-Carboxy-4',5'-dichloro-2',7'-dimethoxyfluorescein",C23H14Cl2O9,,,,CHEBI:52654,Q27123534,,corante;fluorocromo,0
 PCHJSUWPFVWCPO-UHFFFAOYSA-N,23985,toxicologia,toxicologia,6,toxicologia,ouro,wikidata,,"gold, elemental",Gold,Au,,,,,Q897,2125,,277
 BQCADISMDOOEFD-UHFFFAOYSA-N,23954,toxicologia,toxicologia,6,toxicologia,prata,wikidata,,silver nanoparticles,Silver,Ag,,,,,Q1090,7715,,239
 RYGMFSIKBFXOCR-UHFFFAOYSA-N,23978,toxicologia,toxicologia,6,toxicologia,cobre,wikidata,,"copper, elemental",Copper,Cu,,,,,Q753,1622,,232
 XAGFODPZIPBFFR-UHFFFAOYSA-N,5359268,toxicologia,toxicologia,6,toxicologia,alumínio,wikidata,,"aluminum, elemental",Aluminum,Al,,,,,Q663,507,,211
 WABPQHHGFIMREM-UHFFFAOYSA-N,5352425,toxicologia,toxicologia,6,toxicologia,chumbo,wikidata,,lead(0),Lead,Pb,,,,CHEBI:27889,Q708,,neurotoxina;veneno,194
+KEAYESYHFKHZAL-UHFFFAOYSA-N,5360545,toxicologia,toxicologia,6,toxicologia,sódio,wikidata,,sodium,Sodium,Na,7440-23-5,,,,Q658,687,,188
 QSHDDOUJBYECFT-UHFFFAOYSA-N,23931,toxicologia,toxicologia,6,toxicologia,mercúrio,wikidata,,mercury(0),Mercury,Hg,,,,CHEBI:16170,Q925,1208,neurotoxina;veneno,187
 ATBAMAFKBVZNFJ-UHFFFAOYSA-N,5460467,toxicologia,toxicologia,6,toxicologia,berílio,wikidata,,beryllium atom,Beryllium,Be,,,,CHEBI:30501,Q569,512,carcinógeno,183
 GKAOGPIIYCISHV-UHFFFAOYSA-N,23935,toxicologia,toxicologia,6,toxicologia,néon,wikidata,,"neon, elemental",Neon,Ne,,,,,Q654,7916,,182
@@ -5297,4 +5226,3 @@ DPJCXCZTLWNFOH-UHFFFAOYSA-N,6946,toxicologia,toxicologia,6,toxicologia,2-Nitroan
 KMTRUDSVKNLOMY-UHFFFAOYSA-N,7303,toxicologia,toxicologia,6,toxicologia,,,,"1,3-dioxolan-2-one",Ethylene carbonate,C3H4O3,,,,,Q421145,6803,,20
 LALRXNPLTWZJIJ-UHFFFAOYSA-N,7357,toxicologia,toxicologia,6,toxicologia,,,,triethylboron,Triethylborane,C6H15B,,,,,Q421149,897,,20
 XYLMUPLGERFSHI-UHFFFAOYSA-N,7407,toxicologia,toxicologia,6,toxicologia,,,,alpha-methyl styrene,Alpha-Methylstyrene,C9H10,,,,,Q414195,196,,20
-CZGCEKJOLUNIFY-UHFFFAOYSA-N,7474,toxicologia,toxicologia,6,toxicologia,4-Nitroclorobenzeno,wikidata,,1-chloro-4-nitrobenzene,1-Chloro-4-nitrobenzene,C6H4ClNO2,,,,,Q4637187,1666,,20

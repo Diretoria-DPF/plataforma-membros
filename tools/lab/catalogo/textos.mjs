@@ -59,6 +59,7 @@ export function fatosDaFicha(f) {
     iupac: f.nome?.iupac || null,
     sinonimos: (f.nome?.sinonimos || []).slice(0, 5),
     familias: f.familias,
+    tipo: f.tipo, // 'polimero' | 'mistura' (sem estrutura única); ausente nas moléculas, que mantêm o hash
     formula: f.estrutura?.formula || null,
     massa_molar_g_mol: f.calculadas?.massa_molar?.v ?? null,
     atc: f.farmacologia?.atc?.v,
@@ -88,7 +89,8 @@ Responda só com JSON válido, neste formato:
 - resumo: 2 ou 3 frases: o que é a substância, a que classe pertence e para que é usada (pelos fatos).
 - farmacologia: 1 ou 2 frases sobre classe e mecanismo, só se os fatos trazem mecanismo, classes ou ATC; senão null.
 - seguranca: 1 ou 2 frases sobre riscos e cuidados, só se há GHS, toxicidade ou antídoto nos fatos; senão null.
-- formulacao: 1 frase sobre o papel em formulações e as vias de uso, só se os fatos trazem formulacao; senão null.`;
+- formulacao: 1 frase sobre o papel em formulações e as vias de uso, só se os fatos trazem formulacao; senão null.
+- Se os fatos trazem tipo "polimero" ou "mistura", diga que é um polímero (ou uma mistura) sem estrutura única e não descreva uma molécula.`;
 
 /** Números de um texto, com vírgula decimal normalizada para ponto ("151,16" → "151.16"). */
 const numeros = (t) => String(t || '').replace(/(\d),(\d)/g, '$1.$2').match(/\d+(?:\.\d+)?/g) || [];
