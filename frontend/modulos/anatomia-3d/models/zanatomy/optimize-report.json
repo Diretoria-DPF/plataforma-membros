@@ -5,20 +5,20 @@
       "nodeCount": 413,
       "lod0": {
         "path": "articular.glb",
-        "bytes": 1305940,
-        "triangles": 206164,
-        "jsonBytes": 339608,
-        "binBytes": 966304,
+        "bytes": 1317992,
+        "triangles": 217604,
+        "jsonBytes": 340064,
+        "binBytes": 977900,
         "ratio": 1,
         "error": 0.01,
         "overBudget": false
       },
       "lod1": {
         "path": "articular.lod1.glb",
-        "bytes": 636612,
-        "triangles": 55283,
-        "jsonBytes": 339388,
-        "binBytes": 297196,
+        "bytes": 649528,
+        "triangles": 58143,
+        "jsonBytes": 340344,
+        "binBytes": 309156,
         "ratio": 0.25,
         "error": 0.01,
         "overBudget": false
@@ -53,9 +53,9 @@
       "nodeCount": 70,
       "lod0": {
         "path": "digestorio.glb",
-        "bytes": 1068164,
+        "bytes": 1068232,
         "triangles": 225874,
-        "jsonBytes": 81420,
+        "jsonBytes": 81488,
         "binBytes": 986716,
         "ratio": 1,
         "error": 0.01,
@@ -63,34 +63,10 @@
       },
       "lod1": {
         "path": "digestorio.lod1.glb",
-        "bytes": 365220,
+        "bytes": 365288,
         "triangles": 57817,
-        "jsonBytes": 80908,
+        "jsonBytes": 80976,
         "binBytes": 284284,
-        "ratio": 0.25,
-        "error": 0.01,
-        "overBudget": false
-      }
-    },
-    {
-      "name": "endocrino",
-      "nodeCount": 6,
-      "lod0": {
-        "path": "endocrino.glb",
-        "bytes": 60508,
-        "triangles": 10796,
-        "jsonBytes": 8252,
-        "binBytes": 52228,
-        "ratio": 1,
-        "error": 0.01,
-        "overBudget": false
-      },
-      "lod1": {
-        "path": "endocrino.lod1.glb",
-        "bytes": 23380,
-        "triangles": 2796,
-        "jsonBytes": 8216,
-        "binBytes": 15136,
         "ratio": 0.25,
         "error": 0.01,
         "overBudget": false
@@ -101,9 +77,9 @@
       "nodeCount": 281,
       "lod0": {
         "path": "esqueletico.glb",
-        "bytes": 2441884,
+        "bytes": 2441960,
         "triangles": 429594,
-        "jsonBytes": 358884,
+        "jsonBytes": 358960,
         "binBytes": 2082972,
         "ratio": 1,
         "error": 0.01,
@@ -111,34 +87,10 @@
       },
       "lod1": {
         "path": "esqueletico.lod1.glb",
-        "bytes": 1012080,
+        "bytes": 1012156,
         "triangles": 114676,
-        "jsonBytes": 356896,
+        "jsonBytes": 356972,
         "binBytes": 655156,
-        "ratio": 0.25,
-        "error": 0.01,
-        "overBudget": false
-      }
-    },
-    {
-      "name": "linfatico",
-      "nodeCount": 163,
-      "lod0": {
-        "path": "linfatico.glb",
-        "bytes": 500032,
-        "triangles": 93242,
-        "jsonBytes": 147788,
-        "binBytes": 352216,
-        "ratio": 1,
-        "error": 0.01,
-        "overBudget": false
-      },
-      "lod1": {
-        "path": "linfatico.lod1.glb",
-        "bytes": 303408,
-        "triangles": 29902,
-        "jsonBytes": 154372,
-        "binBytes": 149008,
         "ratio": 0.25,
         "error": 0.01,
         "overBudget": false
@@ -187,30 +139,6 @@
         "triangles": 91564,
         "jsonBytes": 132620,
         "binBytes": 433984,
-        "ratio": 0.25,
-        "error": 0.01,
-        "overBudget": false
-      }
-    },
-    {
-      "name": "reprodutor",
-      "nodeCount": 4,
-      "lod0": {
-        "path": "reprodutor.glb",
-        "bytes": 18300,
-        "triangles": 2880,
-        "jsonBytes": 5196,
-        "binBytes": 13076,
-        "ratio": 1,
-        "error": 0.01,
-        "overBudget": false
-      },
-      "lod1": {
-        "path": "reprodutor.lod1.glb",
-        "bytes": 11060,
-        "triangles": 1050,
-        "jsonBytes": 5276,
-        "binBytes": 5756,
         "ratio": 0.25,
         "error": 0.01,
         "overBudget": false
