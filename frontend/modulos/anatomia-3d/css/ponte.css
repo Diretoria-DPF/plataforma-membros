@@ -37,3 +37,8 @@
 .ponte-fontes ul { margin: 0; padding-left: 18px; font-size: 13px; color: var(--laift-muted); }
 @media (prefers-reduced-motion: no-preference) { .ponte-barra { transition: width .3s ease; } }
 .ponte-titulo { margin: 0; font-size: 20px; line-height: 1.15; color: var(--laift-text); overflow-wrap: anywhere; }
+.ponte-atomico-fig { margin: 8px 0 0; display: flex; flex-direction: column; gap: 8px; }
+.ponte-atomico-tela { width: 100%; aspect-ratio: 1 / 1; max-height: 420px; background: #0b1220; border-radius: var(--laift-radius-md); touch-action: none; cursor: grab; }
+.ponte-atomico-tela:focus-visible { outline: 3px solid var(--module-accent); outline-offset: 2px; }
+.ponte-atomico-fig figcaption { font-size: 13px; color: var(--laift-muted); line-height: 1.45; }
+.ponte-atomico-fig figcaption strong { color: var(--laift-text); }

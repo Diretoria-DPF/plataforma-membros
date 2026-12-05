@@ -12,6 +12,9 @@
  */
 import { EVENTS } from '../core/bus.js';
 import { montarCaso, coresDoCaso, chavesComAlvo, buscar, ikDoHash, TONS } from '../core/ponte-core.js';
+import { criarVisorAtomico } from '../ui/visor-atomico.js';
+
+const METODO = { 'X-ray diffraction': 'difração de raios X', 'Electron Microscopy': 'criomicroscopia eletrônica', 'Solution NMR': 'RMN em solução', 'Solid-state NMR': 'RMN de estado sólido', 'Electron Crystallography': 'cristalografia eletrônica', 'Neutron Diffraction': 'difração de nêutrons' };
 
 const ETAPAS = ['Substância', 'Alvos', 'Células', 'Órgãos'];
 
@@ -20,11 +23,14 @@ export function createPonteMode({ bus, fetchJson, base, indiceLab, mostrarCamada
   let ponte = null, chembl = null, itens = [], ctx = null;
   let caso = null, etapa = 0, acesos = [];
   let raiz = null, offHash = null;
+  let estruturas = null, visor = null, alvoAberto = null;
+  const pacotes = new Map();
 
   async function carregar() {
     if (ponte) return;
     const [p, c, ind] = await Promise.all([fetchJson(`${base}ponte.json`), fetchJson(`${base}ponte-chembl.json`), fetchJson(indiceLab)]);
     ponte = p; chembl = c;
+    try { estruturas = await fetchJson(`${base}estruturas/indice.json`); } catch { estruturas = null; } // escala nano é opcional
     const com = chavesComAlvo(ponte, chembl);
     itens = ind.itens.filter((l) => com.has(l[0])).map((l) => ({ ik: l[0], nome: l[1] || l[2], en: l[2] || '' }))
       .sort((a, b) => a.nome.localeCompare(b.nome, 'pt'));
@@ -63,6 +69,7 @@ export function createPonteMode({ bus, fetchJson, base, indiceLab, mostrarCamada
   function selecionar(ik) {
     if (!ponte || !chavesComAlvo(ponte, chembl).has(ik)) { status('Esta substância ainda não tem alvo conhecido no corpo.'); return; }
     caso = montarCaso(ik, ponte, chembl);
+    alvoAberto = null;
     caso.nome = nomeDe(ik);
     etapa = 1;
     desenhar();
@@ -83,6 +90,53 @@ export function createPonteMode({ bus, fetchJson, base, indiceLab, mostrarCamada
     ]);
   }
 
+  function fecharVisor() { if (visor) visor.destruir(); visor = null; }
+
+  function nomeLigante(l) {
+    const noCat = l.ik && itens.find((i) => i.ik === l.ik);
+    return noCat ? noCat.nome : `ligante ${l.id}`; // nome químico do PDB vem em inglês: só o código, ou o nome do catálogo
+  }
+
+  async function abrirAtomico(a) {
+    if (alvoAberto === a.u) { alvoAberto = null; fecharVisor(); desenhar(); return; }
+    alvoAberto = a.u;
+    desenhar();
+    const caixa = raiz?.querySelector('[data-ponte-atomico]');
+    if (!caixa) return;
+    const est = estruturas.itens[a.u];
+    caixa.append(h('p', { className: 'ponte-status', text: 'Carregando a estrutura…' }));
+    let pac = pacotes.get(est.k);
+    try {
+      if (!pac) { pac = await fetchJson(`${base}estruturas/${String(est.k).padStart(2, '0')}.json`); pacotes.set(est.k, pac); }
+    } catch { window.LaiftDom.clear(caixa); caixa.append(h('p', { className: 'ponte-vazio', text: 'A estrutura não carregou. Tente de novo.' })); return; }
+    const mol = pac.mol[a.u];
+    window.LaiftDom.clear(caixa);
+    if (!mol || alvoAberto !== a.u) { if (!mol) caixa.append(h('p', { className: 'ponte-vazio', text: 'Sem coordenadas para esta proteína.' })); return; }
+    fecharVisor();
+    const tela = h('canvas', { className: 'ponte-atomico-tela', tabindex: '0', role: 'img', 'aria-label': `Estrutura atômica de ${a.g}: cadeia da proteína em cores do início (azul) ao fim (vermelho)${mol.e ? ' e ligante em bolas e varetas' : ''}. Arraste ou use as setas para girar.` });
+    const ligs = (est.lg || []).map((i) => estruturas.ligantes[i]).filter(Boolean);
+    const daSubst = ligs.some((l) => l.ik === caso.ik);
+    const reduzido = () => window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const giro = h('button', { type: 'button', className: 'ponte-ver', 'aria-pressed': 'false', text: 'Girar sozinho' });
+    const res = est.s.r ? ` · resolução ${String(est.s.r).replace('.', ',')} Å` : '';
+    caixa.append(h('figure', { className: 'ponte-atomico-fig' }, [
+      tela,
+      h('figcaption', {}, [
+        h('strong', { text: `${a.g} · PDB ${est.s.pdb.toUpperCase()}` }),
+        h('span', { text: ` · ${METODO[est.s.m] || 'estrutura experimental'}${res}` }),
+        h('br'),
+        mol.e ? h('span', { text: `Ligante nesta estrutura: ${(mol.lc || []).map((c) => nomeLigante(ligs.find((l) => l.id === c) || { id: c })).join(', ')}.` }) : h('span', { text: 'Esta estrutura não traz ligante.' }),
+        ligs.length ? h('span', { text: daSubst ? ` ${caso.nome} aparece ligado a este alvo em estruturas do PDB.` : '' }) : null,
+        h('br'),
+        h('small', { text: 'Fonte: Protein Data Bank (wwPDB, CC0), via PDBe. Cores da cadeia: azul no início, vermelho no fim.' })
+      ]),
+      giro
+    ]));
+    visor = criarVisorAtomico(tela, mol, { reduzido });
+    giro.addEventListener('click', () => { const on = visor.alternarGiro(); giro.setAttribute('aria-pressed', on ? 'true' : 'false'); giro.textContent = on ? 'Parar giro' : 'Girar sozinho'; });
+    status(`${a.g}: ${visor.residuos} aminoácidos${visor.atomosLigante ? ` e ${visor.atomosLigante} átomos de ligante` : ''} no visor.`);
+  }
+
   function conteudoEtapa() {
     if (!caso) return h('p', { className: 'ponte-vazio', text: 'Busque uma substância do catálogo do Laboratório para ver onde ela age no corpo.' });
     if (etapa === 0) {
@@ -90,8 +144,12 @@ export function createPonteMode({ bus, fetchJson, base, indiceLab, mostrarCamada
     }
     if (etapa === 1) {
       // Nome da proteína em PT (proteinas-pt.json); sem tradução, só o símbolo do gene e o código UniProt (nunca o inglês).
-      return h('ul', { className: 'ponte-lista' }, caso.alvos.map((a) => linha(a.p ? `${a.g} · ${a.p}` : `${a.g} (UniProt ${a.u})`,
-        a.acoes.map((x) => `${x.pt} (${x.fonte})`).join('; '), null)));
+      const lista = h('ul', { className: 'ponte-lista' }, caso.alvos.map((a) => {
+        const est = estruturas?.itens?.[a.u];
+        const ver = est ? h('button', { type: 'button', className: 'ponte-ver', 'aria-expanded': alvoAberto === a.u ? 'true' : 'false', onClick: () => abrirAtomico(a), text: alvoAberto === a.u ? 'Fechar estrutura' : 'Ver estrutura atômica' }) : null;
+        return linha(a.p ? `${a.g} · ${a.p}` : `${a.g} (UniProt ${a.u})`, a.acoes.map((x) => `${x.pt} (${x.fonte})`).join('; '), null, ver);
+      }));
+      return h('div', {}, [lista, h('div', { className: 'ponte-atomico', dataset: { ponteAtomico: '' } })]);
     }
     if (etapa === 2) {
       if (!caso.celulas.length) return h('p', { className: 'ponte-vazio', text: 'O Human Protein Atlas não mostra expressão específica destes alvos em tipos celulares.' });
@@ -108,6 +166,7 @@ export function createPonteMode({ bus, fetchJson, base, indiceLab, mostrarCamada
 
   function desenhar() {
     if (!raiz) return;
+    fecharVisor();
     window.LaiftDom.clear(raiz);
     const n = caso ? [1, caso.alvos.length, caso.celulas.length, caso.orgaos.length] : [0, 0, 0, 0];
     const resumo = h('div', { className: 'ponte-resumo' }, [
@@ -160,6 +219,8 @@ export function createPonteMode({ bus, fetchJson, base, indiceLab, mostrarCamada
 
   function exit() {
     apagar();
+    fecharVisor();
+    alvoAberto = null;
     if (offHash) offHash();
     offHash = null;
     raiz = null;

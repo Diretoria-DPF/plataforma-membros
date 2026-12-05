@@ -674,6 +674,7 @@ async function boot() {
       sid,
       names: { pt: labelFor(sid), en: raw.names.en || '', la: raw.names.la || '' },
       nameAssisted: raw.nameSource === 'assistida',
+      esquematico: !!raw.esquematico,
       system: raw.system,
       layer: (rec && rec.layer) || raw.layer,
       side: raw.side,

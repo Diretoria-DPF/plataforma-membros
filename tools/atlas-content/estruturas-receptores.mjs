@@ -122,7 +122,12 @@ const el = (s) => (s.length > 1 ? s[0] + s.slice(1).toLowerCase() : s);
 export async function gerar({ cache: dir, coordenadas = true }) {
   fs.mkdirSync(dir, { recursive: true });
   const rec = JSON.parse(fs.readFileSync(RECEPTOMA, 'utf8'));
-  const alvos = rec.itens.filter((i) => i.p);
+  // Alvos da ponte que não são receptores (enzimas, transportadores: ex. COX-1 do AAS) também ganham estrutura.
+  const arqPonte = path.join(path.dirname(RECEPTOMA), 'ponte.json');
+  const noRec = new Set(rec.itens.map((i) => i.u));
+  const extras = fs.existsSync(arqPonte) ? JSON.parse(fs.readFileSync(arqPonte, 'utf8')).alvos.filter((a) => !noRec.has(a.u)).map((a) => ({ u: a.u, g: a.g })) : [];
+  const todos = [...rec.itens, ...extras];
+  const alvos = [...rec.itens.filter((i) => i.p), ...extras];
   const cBest = await emLote('mappings/best_structures', alvos.map((i) => i.u), lerCache(path.join(dir, 'best.json'), {}), path.join(dir, 'best.json'));
 
   const topo = new Map();
@@ -152,7 +157,7 @@ export async function gerar({ cache: dir, coordenadas = true }) {
 
   const pacotes = [];
   let n = 0;
-  for (const i of rec.itens) {
+  for (const i of todos) {
     delete i.s; delete i.lg; delete i.k;
     const top = topo.get(i.u);
     if (!top) continue;
@@ -168,13 +173,17 @@ export async function gerar({ cache: dir, coordenadas = true }) {
   rec.fontes.pdb = { nome: 'Protein Data Bank (wwPDB), via PDBe/EMBL-EBI', licenca: 'CC0 1.0', url: 'https://www.ebi.ac.uk/pdbe/', evidencia: 'https://www.rcsb.org/pages/usage-policy', pedido: 'atribuir os autores de cada estrutura e o PDB' };
   Object.assign(rec.legenda, { s: 'melhor estrutura humana (PDBe: cobertura e resolução)', lg: 'ligantes observados nas até 10 melhores estruturas (índices em ligantes)', k: 'pacote de coordenadas em estruturas/NN.json' });
   fs.writeFileSync(RECEPTOMA, JSON.stringify(rec));
+  // Índice de todas as estruturas (receptores e demais alvos): UniProt → melhor estrutura, ligantes e pacote.
+  fs.mkdirSync(DIR_EST, { recursive: true });
+  const indice = { v: 1, fonte: rec.fontes.pdb, ligantes, itens: Object.fromEntries(todos.filter((i) => i.s).map((i) => [i.u, { g: i.g, s: i.s, k: i.k, lg: i.lg }])) };
+  fs.writeFileSync(path.join(DIR_EST, 'indice.json'), JSON.stringify(indice));
 
   if (!coordenadas) return { rec, comCoord: 0 };
   const dirCif = path.join(dir, 'cif');
   fs.mkdirSync(dirCif, { recursive: true });
   fs.mkdirSync(DIR_EST, { recursive: true });
   let comCoord = 0;
-  for (const i of rec.itens) {
+  for (const i of todos) {
     if (!i.s) continue;
     const arq = path.join(dirCif, `${i.s.pdb}.cif`);
     if (!fs.existsSync(arq)) {

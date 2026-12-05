@@ -142,6 +142,10 @@ export function createInfoCard(container, { onAction = () => {}, tts = false, is
     }
 
     titleZone.appendChild(nameContainer);
+    // Peça modelada pela LAIFT onde nenhuma fonte aberta tem o órgão (forma e posição aproximadas).
+    if (entry.esquematico) {
+      titleZone.appendChild(h('p', { className: 'atlas-card-esquema', text: 'Modelo esquemático da LAIFT: forma e posição aproximadas.' }));
+    }
 
     // Selos de sistema (cor da camada) e lado
     const subtitle = h('div', { className: 'atlas-card-subtitle' });
