@@ -7,7 +7,7 @@
       "system": "articular",
       "lod": "lod0",
       "sex": "U",
-      "bytes": 1317992,
+      "bytes": 1306052,
       "triangles": 217604,
       "bbox": {
         "min": [
@@ -448,7 +448,7 @@
       "system": "articular",
       "lod": "lod1",
       "sex": "U",
-      "bytes": 649480,
+      "bytes": 649572,
       "triangles": 58143,
       "bbox": {
         "min": [
@@ -2491,7 +2491,7 @@
       "system": "endocrino",
       "lod": "lod0",
       "sex": "U",
-      "bytes": 79484,
+      "bytes": 79252,
       "triangles": 13676,
       "bbox": {
         "min": [
@@ -2529,7 +2529,7 @@
       "system": "endocrino",
       "lod": "lod1",
       "sex": "U",
-      "bytes": 35064,
+      "bytes": 35096,
       "triangles": 4016,
       "bbox": {
         "min": [
@@ -5359,7 +5359,7 @@
       "system": "reprodutor",
       "lod": "lod0",
       "sex": "U",
-      "bytes": 19472,
+      "bytes": 18936,
       "triangles": 2880,
       "bbox": {
         "min": [
@@ -5391,16 +5391,16 @@
       "system": "reprodutor",
       "lod": "lod1",
       "sex": "U",
-      "bytes": 10636,
-      "triangles": 938,
+      "bytes": 10608,
+      "triangles": 936,
       "bbox": {
         "min": [
           -0.0349044179792323,
           0.7474234849214554,
-          0.038939257475742214
+          0.038823018890436364
         ],
         "max": [
-          0.03490331616361036,
+          0.034904475721231926,
           0.7984234802424908,
           0.07253278168767875
         ]
