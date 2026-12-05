@@ -639,6 +639,54 @@
       }
     },
     {
+      "name": "spinal-cord-female",
+      "nodeCount": 29,
+      "lod0": {
+        "path": "spinal-cord-female.glb",
+        "bytes": 1168272,
+        "triangles": 288912,
+        "jsonBytes": 35956,
+        "binBytes": 1132288,
+        "ratio": 1,
+        "error": 0.01,
+        "overBudget": false
+      },
+      "lod1": {
+        "path": "spinal-cord-female.lod1.glb",
+        "bytes": 367460,
+        "triangles": 72209,
+        "jsonBytes": 35776,
+        "binBytes": 331656,
+        "ratio": 0.25,
+        "error": 0.01,
+        "overBudget": false
+      }
+    },
+    {
+      "name": "spinal-cord-male",
+      "nodeCount": 30,
+      "lod0": {
+        "path": "spinal-cord-male.glb",
+        "bytes": 123936,
+        "triangles": 16358,
+        "jsonBytes": 36696,
+        "binBytes": 87212,
+        "ratio": 1,
+        "error": 0.01,
+        "overBudget": false
+      },
+      "lod1": {
+        "path": "spinal-cord-male.lod1.glb",
+        "bytes": 65564,
+        "triangles": 4094,
+        "jsonBytes": 36436,
+        "binBytes": 29100,
+        "ratio": 0.25,
+        "error": 0.01,
+        "overBudget": false
+      }
+    },
+    {
       "name": "ureter-left-female",
       "nodeCount": 16,
       "lod0": {

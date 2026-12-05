@@ -44,7 +44,7 @@ Assets (22):
 "Human Reference Atlas 3D Reference Object Library (CC BY 4.0),
 humanatlas.io" — texto completo em `CC-BY-4.0.txt`.
 
-Assets (63):
+Assets (67):
 - `models/hra/heart-male.glb` — versão `assets` — <https://cdn.humanatlas.io/digital-objects/ref-organ/heart-male/v1.3/assets/3d-vh-m-heart.glb>
 - `models/hra/heart-male.lod1.glb` — versão `assets` — <https://cdn.humanatlas.io/digital-objects/ref-organ/heart-male/v1.3/assets/3d-vh-m-heart.glb>
 - `models/hra/heart-female.glb` — versão `assets` — <https://cdn.humanatlas.io/digital-objects/ref-organ/heart-female/v1.3/assets/3d-vh-f-heart.glb>
@@ -108,3 +108,7 @@ Assets (63):
 - `models/hra/adipose-female.lod1.glb` — versão `assets` — <https://cdn.humanatlas.io/digital-objects/ref-organ/adipose-female/v1.0/assets/3d-vh-f-adipose.glb>
 - `models/hra/adipose-male.glb` — versão `assets` — <https://cdn.humanatlas.io/digital-objects/ref-organ/adipose-male/v1.0/assets/3d-vh-m-adipose.glb>
 - `models/hra/adipose-male.lod1.glb` — versão `assets` — <https://cdn.humanatlas.io/digital-objects/ref-organ/adipose-male/v1.0/assets/3d-vh-m-adipose.glb>
+- `models/hra/spinal-cord-male.glb` — versão `assets` — <https://cdn.humanatlas.io/digital-objects/ref-organ/spinal-cord-male/v1.1/assets/3d-vh-m-spinal-cord.glb>
+- `models/hra/spinal-cord-male.lod1.glb` — versão `assets` — <https://cdn.humanatlas.io/digital-objects/ref-organ/spinal-cord-male/v1.1/assets/3d-vh-m-spinal-cord.glb>
+- `models/hra/spinal-cord-female.glb` — versão `assets` — <https://cdn.humanatlas.io/digital-objects/ref-organ/spinal-cord-female/v1.1/assets/3d-vh-f-spinal-cord.glb>
+- `models/hra/spinal-cord-female.lod1.glb` — versão `assets` — <https://cdn.humanatlas.io/digital-objects/ref-organ/spinal-cord-female/v1.1/assets/3d-vh-f-spinal-cord.glb>
