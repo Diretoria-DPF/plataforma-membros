@@ -166,5 +166,61 @@
     "sex": "female",
     "system": "linfatico",
     "layer": "linfatico"
+  },
+  {
+    "key": "kidney-left-male",
+    "labelMatch": "left kidney",
+    "sex": "male",
+    "system": "urinario",
+    "layer": "visceras"
+  },
+  {
+    "key": "kidney-right-male",
+    "labelMatch": "right kidney",
+    "sex": "male",
+    "system": "urinario",
+    "layer": "visceras"
+  },
+  {
+    "key": "renal-pelvis-left-male",
+    "labelMatch": "left renal pelvis",
+    "sex": "male",
+    "system": "urinario",
+    "layer": "visceras"
+  },
+  {
+    "key": "renal-pelvis-right-male",
+    "labelMatch": "right renal pelvis",
+    "sex": "male",
+    "system": "urinario",
+    "layer": "visceras"
+  },
+  {
+    "key": "ureter-left-male",
+    "labelMatch": "left ureter",
+    "sex": "male",
+    "system": "urinario",
+    "layer": "visceras"
+  },
+  {
+    "key": "ureter-right-male",
+    "labelMatch": "right ureter",
+    "sex": "male",
+    "system": "urinario",
+    "layer": "visceras"
+  },
+  {
+    "key": "adipose-female",
+    "labelMatch": "adipose",
+    "sex": "female",
+    "system": "tegumentar",
+    "layer": "pele"
+  },
+  {
+    "key": "adipose-male",
+    "labelMatch": "adipose",
+    "sex": "male",
+    "system": "tegumentar",
+    "layer": "pele"
   }
 ]

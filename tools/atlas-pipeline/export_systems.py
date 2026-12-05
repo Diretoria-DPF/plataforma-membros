@@ -37,6 +37,7 @@ import json
 import os
 import re
 import sys
+import atexit
 import unicodedata
 
 import bpy
@@ -72,6 +73,7 @@ def parse_args():
         "systems": None,
         "systems_map": None,
         "list_collections": False,
+        "excluir": None,
     }
     i = 0
     while i < len(argv):
@@ -84,6 +86,9 @@ def parse_args():
             i += 2
         elif tok == "--systems-map":
             args["systems_map"] = argv[i + 1]
+            i += 2
+        elif tok == "--excluir":
+            args["excluir"] = argv[i + 1]
             i += 2
         elif tok == "--list-collections":
             args["list_collections"] = True
@@ -99,11 +104,47 @@ def slugify(name):
     return re.sub(r"[^a-z0-9]+", "_", ascii_only.lower()).strip("_")
 
 
+# Exclusões por licença (exclusoes-licenca.json, --excluir): nomes exatos e materiais.
+EXCLUIR_NOMES = set()
+EXCLUIR_MATERIAIS = set()
+EXCLUIDOS = []
+
+
+def _resumo_exclusoes():
+    if EXCLUIDOS:
+        print(f"Exclusões por licença: {len(EXCLUIDOS)} objeto(s) fora da exportação (ex.: {', '.join(EXCLUIDOS[:8])})")
+
+
+atexit.register(_resumo_exclusoes)
+
+
+def carregar_exclusoes(caminho):
+    if not caminho:
+        return
+    with open(caminho, encoding="utf-8") as f:
+        d = json.load(f)
+    EXCLUIR_NOMES.update(d.get("nomes", []))
+    EXCLUIR_MATERIAIS.update(d.get("materiais", []))
+
+
+def excluido_por_licenca(obj):
+    if obj.name in EXCLUIR_NOMES:
+        return True
+    for slot in getattr(obj, "material_slots", []):
+        if slot.material and slot.material.name in EXCLUIR_MATERIAIS:
+            return True
+    return False
+
+
 def is_exportable_object(obj):
     """Objetos de texto/rótulo/empty sem malha não interessam ao motor 3D."""
     if obj.type in {"FONT", "EMPTY", "CAMERA", "LIGHT", "ARMATURE"}:
         return False
     if obj.type != "MESH":
+        return False
+    if excluido_por_licenca(obj):
+        if obj.name not in EXCLUIDOS:
+            EXCLUIDOS.append(obj.name)
         return False
     name_lower = obj.name.lower()
     if "label" in name_lower or "text" in name_lower or "pointer" in name_lower:
@@ -240,12 +281,121 @@ def export_system(system_id, collection_names, out_dir, systems_map_layer):
     return out_path
 
 
+# ---- Órgãos que nenhuma fonte aberta tem (decisão da Diretoria, 05/12/2026: modelagem própria) ----
+# Formas esquemáticas posicionadas pela caixa de estruturas vizinhas do próprio Z-Anatomy, com a marca
+# obj["esquematico"] = True (a tela mostra que é esquema). Medidas médias do adulto (Gray's Anatomy, 42ª ed.).
+from mathutils import Matrix, Vector  # noqa: E402
+
+CURVAS_INCLUIR = {"Oesophagus"}  # curvas do Z-Anatomy que viram malha na exportação (o esôfago é modelado como curva)
+
+
+def _caixa(nome):
+    obj = bpy.data.objects.get(nome)
+    if obj is None or obj.type != "MESH":
+        return None
+    pts = [obj.matrix_world @ Vector(c) for c in obj.bound_box]
+    mn = Vector((min(p.x for p in pts), min(p.y for p in pts), min(p.z for p in pts)))
+    mx = Vector((max(p.x for p in pts), max(p.y for p in pts), max(p.z for p in pts)))
+    return mn, mx
+
+
+def _colecao(nome):
+    col = bpy.data.collections.get(nome)
+    if col is None:
+        col = bpy.data.collections.new(nome)
+        bpy.context.scene.collection.children.link(col)
+    return col
+
+
+def _elipsoide(nome, centro, raios, colecao):
+    malha = bpy.data.meshes.new(nome)
+    import bmesh
+    bm = bmesh.new()
+    bmesh.ops.create_uvsphere(bm, u_segments=24, v_segments=16, radius=1.0)
+    for v in bm.verts:
+        v.co.x *= raios[0]; v.co.y *= raios[1]; v.co.z *= raios[2]
+    bm.to_mesh(malha); bm.free()
+    obj = bpy.data.objects.new(nome, malha)
+    obj.location = centro
+    obj["esquematico"] = True
+    colecao.objects.link(obj)
+    return obj
+
+
+def curvas_para_malha():
+    """Converte em malha as curvas pedidas (o exportador glTF só leva malhas)."""
+    grafo = bpy.context.evaluated_depsgraph_get()
+    for nome in CURVAS_INCLUIR:
+        obj = bpy.data.objects.get(nome)
+        if obj is None or obj.type != "CURVE":
+            print(f"AVISO: curva '{nome}' não encontrada")
+            continue
+        malha = bpy.data.meshes.new_from_object(obj.evaluated_get(grafo))
+        novo = bpy.data.objects.new(nome + " (malha)", malha)
+        novo.matrix_world = obj.matrix_world.copy()
+        for col in obj.users_collection:
+            col.objects.link(novo)
+        novo.name = nome  # o nome some do objeto curva (fica 'Oesophagus.001'); a malha herda o nome anatômico
+        obj.name = nome + " (curva)"
+        print(f"Curva convertida em malha: {nome} ({len(malha.vertices)} vértices)")
+
+
+def criar_esquematicos():
+    criados = []
+    # Terceiros molares: cópia do segundo molar deslocada pela distância entre o 1º e o 2º molar.
+    for arc in ("Upper", "Lower"):
+        for lado in ("l", "r"):
+            seg = bpy.data.objects.get(f"{arc} second molar tooth.{lado}")
+            pri = _caixa(f"{arc} first molar tooth.{lado}")
+            sc = _caixa(f"{arc} second molar tooth.{lado}")
+            if seg is None or pri is None or sc is None:
+                print(f"AVISO: molares {arc}.{lado} não encontrados")
+                continue
+            delta = (sc[0] + sc[1]) / 2 - (pri[0] + pri[1]) / 2
+            novo = seg.copy()
+            novo.name = f"{arc} third molar tooth.{lado}"
+            novo.parent = None
+            novo.matrix_world = Matrix.Translation(delta) @ seg.matrix_world
+            novo["esquematico"] = True
+            for col in seg.users_collection:
+                col.objects.link(novo)
+            criados.append(novo.name)
+    # Paratireoides: 4 corpos de ~6 x 4 x 2 mm na face posterior dos lobos da tireoide.
+    tir = _caixa("Thyroid gland")
+    if tir:
+        mn, mx = tir
+        col = bpy.data.objects["Thyroid gland"].users_collection[0]
+        larg = (mx.x - mn.x) / 2
+        for pos, fy in (("Superior", 0.72), ("Inferior", 0.25)):
+            for lado, sx in (("l", 1), ("r", -1)):
+                c = Vector((sx * larg * 0.6, mn.y + (mx.y - mn.y) * fy, mn.z + 0.0025))
+                criados.append(_elipsoide(f"{pos} parathyroid gland.{lado}", c, (0.0025, 0.003, 0.0012), col).name)
+    # Testículos e epidídimos (sistema reprodutor masculino; o Z-Anatomy não tem genitais externos):
+    # testículo ~4,5 x 2,5 x 3 cm, na bolsa escrotal, abaixo da sínfise púbica.
+    sinf = _caixa("Pubic symphysis")
+    if sinf:
+        mn, mx = sinf
+        col = _colecao("LAIFT reprodutor esquemático")
+        cz = (mn.z + mx.z) / 2 + 0.01
+        for lado, sx in (("l", 1), ("r", -1)):
+            c = Vector((sx * 0.022, mn.y - 0.065, cz))
+            criados.append(_elipsoide(f"Testis.{lado}", c, (0.0125, 0.022, 0.015), col).name)
+            ce = Vector((sx * 0.03, mn.y - 0.06, cz - 0.012))
+            criados.append(_elipsoide(f"Epididymis.{lado}", ce, (0.005, 0.024, 0.006), col).name)
+    print(f"Órgãos esquemáticos criados: {len(criados)} ({', '.join(criados)})")
+
+
 def main():
     args = parse_args()
 
     if args["list_collections"]:
         list_collections_and_exit()
         return
+
+    carregar_exclusoes(args["excluir"])
+    if args["out_dir"]:
+        curvas_para_malha()
+        criar_esquematicos()
 
     if not args["out_dir"]:
         print("Uso: blender -b Startup.blend --python export_systems.py -- --out-dir <dir> [--systems a,b] [--systems-map map.json]")

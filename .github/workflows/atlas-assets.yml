@@ -158,7 +158,7 @@ jobs:
           SYS_ARGS=""
           if [ "${{ steps.params.outputs.systems }}" != "all" ]; then SYS_ARGS="--systems ${{ steps.params.outputs.systems }}"; fi
           work/blender/blender -b work/raw/Z-Anatomy/Startup.blend --python export_systems.py -- \
-            --out-dir work/raw/export $MAP_ARGS $SYS_ARGS
+            --out-dir work/raw/export $MAP_ARGS $SYS_ARGS --excluir exclusoes-licenca.json
 
       - name: Otimizar GLBs do Z-Anatomy (LOD0/LOD1, meshopt)
         if: steps.params.outputs.mode == 'export'

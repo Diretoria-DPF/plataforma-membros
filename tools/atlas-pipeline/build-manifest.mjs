@@ -294,6 +294,7 @@ async function main() {
             side: n.extras.side || extractSide(n.name) || null,
             bbox: n.bbox,
             source: 'zanatomy',
+            ...(n.extras.esquematico ? { esquematico: true } : {}),
           });
         }
       }
