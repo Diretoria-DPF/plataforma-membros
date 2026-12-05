@@ -1,0 +1,3 @@
+# Extrator de dados (docs/PLANO_EXTRATOR.md). Versões fixas; licenças em THIRD_PARTY_LICENSES.md.
+scrapling[fetchers]==0.5.2
+playwright==1.65.3

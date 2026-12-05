@@ -334,7 +334,8 @@ module.exports = async function atlas() {
       return window.__atlasInternals.store.get().selectedSid;
     });
     check(linked === 'za:liver', `link #sid=za:liver seleciona o fígado (veio ${linked})`);
-    await app.page.waitForTimeout(1000); // gravação da sessão tem 500 ms de atraso
+    // A gravação da sessão tem 500 ms de atraso e pode demorar mais com a máquina carregada: espera o fígado estar salvo.
+    await frame.waitForFunction(() => { try { return /za:liver/.test(localStorage.getItem('atlas.session.v1') || ''); } catch (e) { return false; } }, null, { timeout: 10000 }).catch(() => {});
     // Simula uma nova visita (o "Continuar" é oferecido uma vez por aba).
     await frame.evaluate(() => {
       try { sessionStorage.removeItem('atlas.resumeOffered'); } catch (e) { /* */ }

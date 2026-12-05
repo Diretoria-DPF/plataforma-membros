@@ -119,6 +119,20 @@ Para usar um modelo só, ponha o mesmo valor nas duas vars `GROQ_MODEL_*`.
 Cotas diárias por papel e o disjuntor global (3.000 chamadas/dia) ficam em
 `worker/src/constants.js` (`AI_QUOTAS`, `AI_GLOBAL_DAILY_MAX`).
 
+## Portão de testes (nada sobe sem validação)
+
+Pedido da Diretoria em 01/12/2026. Os dois deploys de produção chamam os **mesmos workflows de teste dos PRs** e rodam de
+novo no commit exato que vai para o ar; qualquer falha **bloqueia** a publicação:
+
+| Deploy | Testes antes de publicar | Depois de publicar |
+|---|---|---|
+| Front (`deploy-frontend-cloudflare.yml`) | unitários do front e do Atlas; e2e `csp` e `smoke`; `worker-test.yml` (Worker, migrações SQL, unitários, ferramentas de banco); `e2e-modulos.yml` (módulos); `atlas-e2e.yml` (Atlas) | `tools/ci/smoke.mjs` no site e na API do ambiente |
+| Worker (`deploy-worker.yml`) | `worker-test.yml` inteiro + `npm test` da Worker | `tools/ci/smoke.mjs` em laift.com.br e api.laift.com.br |
+
+Os três workflows de teste aceitam `workflow_call`; o grupo de concorrência inclui o nome do workflow que chamou, para a
+execução de um deploy não cancelar a de um PR. O teste `frontend/scripts/portao-deploy.test.mjs` falha se o portão for
+removido. Publicar à mão (Actions → Run workflow) passa pelo mesmo portão.
+
 ## 4. Deploy do Worker
 
 ### Publicação automática (recomendada, sem terminal)
@@ -347,12 +361,58 @@ O site é um PWA: `frontend/manifest.webmanifest`, ícones em `frontend/icons/`
 - **Instalar:** Android/Chrome → menu → *Instalar app*. iPhone/Safari →
   *Compartilhar* → *Adicionar à Tela de Início*.
 - **O que o service worker faz:** só o shell estático do próprio site, com
-  *rede primeiro e cache de reserva*; abre a tela inicial mesmo offline. Nunca
-  intercepta a API (outra origem), `POST`, `Range`, o próprio `sw.js` nem o
-  Atlas 3D (que tem service worker próprio). Nada autenticado fica em cache.
+  *rede primeiro e cache de reserva*. Nunca intercepta a API (outra origem),
+  `POST`, `Range`, o próprio `sw.js` nem o Atlas 3D (que tem service worker
+  próprio). Nada autenticado fica em cache.
+- **Quando a página cai (tela de falha, `frontend/erro.html`):**
+  - Ordem, numa navegação sem rede, ou com 5xx do site:
+    1. a cópia da própria página, se estiver no cache;
+    2. para o Início (`/`, mesmo com `?query`), a casca do app, que funciona offline;
+    3. a tela de falha da LAIFT;
+    4. a casca do app.
+  - O 5xx **nunca** é gravado no cache. A troca acontece só na entrega.
+  - Um 503 de manutenção proposital passa como veio se trouxer o cabeçalho
+    `X-LAIFT-Manutencao`.
+    - Hoje nada envia esse cabeçalho; ele fica reservado.
+    - Para uma página de manutenção, envie-o pela regra de resposta do
+      Cloudflare ou pelo Worker de manutenção.
+  - A tela de falha muda o texto quando o aparelho está sem internet e
+    recarrega sozinha quando a conexão volta.
+  - Um 404 tem página própria (`404.html`) e passa direto.
+  - Quem nunca abriu o site (ainda sem service worker) vê as **páginas de erro
+    personalizadas do Cloudflare**, que mostram a mesma tela da LAIFT.
+    - O build gera `dist/cf-erro-500.html` e `dist/cf-erro-1000.html` a partir de
+      `erro.html` e `erro.css` (`scripts/build-cf-erro.js`). As páginas são
+      autossuficientes: CSS embutido, selo em data: URI e nenhum script. Cada uma
+      leva o marcador `::CLOUDFLARE_ERROR_500S_BOX::` ou `::CLOUDFLARE_ERROR_1000S_BOX::`.
+    - O workflow `cloudflare-paginas-erro.yml` (só sob demanda) aponta
+      `500_errors` e `1000_errors` da zona para `/cf-erro-500` e `/cf-erro-1000`.
+    - **Exige plano pago.** No plano Free da zona `laift.com.br` a API responde
+      1219 ("Please upgrade"), conferido em 03/12/2026 com um token com a
+      permissão certa. Hoje as páginas ficam publicadas, mas o Cloudflare segue
+      com as telas dele nos erros que ele mesmo gera. Ao passar a zona para Pro
+      ou acima, rode o workflow uma vez (e de novo quando a tela de erro mudar).
+    - O token precisa da permissão **Zona → Páginas personalizadas → Editar** na
+      zona `laift.com.br`. Use o segredo `CLOUDFLARE_PAGES_TOKEN` ou acrescente a
+      permissão ao `CLOUDFLARE_API_TOKEN`. Para achar a zona, o token também
+      precisa de **Zona → Zona → Ler**; sem ela, crie o segredo `CLOUDFLARE_ZONE_ID`.
+- **Cuidado com `.html` no PRECACHE:** o Cloudflare responde `/x.html` com 307
+  para `/x` (`html_handling` padrão). Uma resposta redirecionada entregue a uma
+  navegação vira erro de rede. Por isso:
+  - no PRECACHE, página entra pela URL limpa (`'erro'`, não `'erro.html'`);
+  - a instalação grava com `fetch` + `cache.put` sem o sinal de redirect
+    (`semRedirecao`).
+
+  O teste `scripts/erro-pagina.test.mjs` recusa `.html` no PRECACHE. O e2e
+  `paginas-erro` roda o `sw.js` de verdade com o 307 imitado.
+
+  Num servidor local sem URL limpa (fora do harness e do `wrangler dev`), o
+  `/erro` dá 404 e o service worker cai na casca do Início. Em produção, o
+  `/erro` existe.
 - **Atualizações:** quem está online recebe a versão nova no carregamento
   seguinte. Para descartar os caches antigos de todo mundo, suba a versão em
-  `frontend/sw.js` (`CACHE_NAME = CACHE_PREFIX + 'v2'`); na ativação os
+  `frontend/sw.js` (`CACHE_NAME = CACHE_PREFIX + 'vN'`) **e** em
+  `frontend/index.html` (`data-app-version="vN"`). Na ativação, os
   `laift-shell-*` antigos são apagados.
 - **Desligar em emergência:** publique um `frontend/sw.js` que se desregistra
   e apaga os caches. Os navegadores conferem o `sw.js` a cada navegação

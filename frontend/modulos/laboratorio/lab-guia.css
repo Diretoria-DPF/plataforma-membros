@@ -258,6 +258,7 @@ html[data-theme="light"] .lmt-fora { color: #991b1b; }
 .lab-atalho { display: inline-flex; align-items: center; min-height: 44px; padding: 0 14px; border: 1px solid #546e7a; border-radius: 6px; color: #b0bec5; font-size: 0.85rem; text-decoration: none; }
 .lab-atalho:hover, .lab-atalho:focus-visible { background: #546e7a; color: #fff; }
 html[data-theme="light"] .lab-atalho { color: var(--laift-text); border-color: var(--laift-border-strong); }
+html[data-theme="light"] .lab-atalho:hover, html[data-theme="light"] .lab-atalho:focus-visible { color: #fff; }
 
 /* ---------- Janela baixa em retrato (altura útil abaixo de 540 px): a janela rola em vez de espremer a bancada ----------
    Com a faixa e o cabeçalho, a grade ficava com ~10 px. Agora a grade tem altura própria e a barra inferior
@@ -302,6 +303,7 @@ html[data-theme="light"] .mission-box .panel-section-header h3 { color: #065f46;
 /* Tema claro: textos pensados para o fundo escuro (neon, #cbd5e1) ficavam quase invisíveis sobre o painel claro. */
 html[data-theme="light"] #molIupac,
 html[data-theme="light"] #molThermic,
+html[data-theme="light"] #molDensity,
 html[data-theme="light"] .data-val-mono { color: var(--laift-text, #1f2937) !important; }
 html[data-theme="light"] #molFormula { color: #854d0e !important; }
 html[data-theme="light"] #molWeight { color: #065f46 !important; }

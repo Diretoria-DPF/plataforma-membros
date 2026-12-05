@@ -30,6 +30,9 @@
 const { startApp, check } = require('./harness');
 const mirror = require('./cdn-mirror');
 
+// Com adulterar.ativo, o espelho serve o .wasm com 1 byte trocado: o SRI do .wasm (LAIFT_RDKIT_OPCOES) tem de recusar.
+const adulterar = { ativo: false };
+
 async function instrument(app, pkgs) {
   const violations = [];
   await app.context.exposeBinding('__e2eCspReport', (source, v) => {
@@ -50,6 +53,11 @@ async function instrument(app, pkgs) {
     const url = route.request().url();
     const file = mirror.resolveCdnUrl(pkgs, url);
     if (!file) return route.abort();
+    if (adulterar.ativo && /\.wasm$/.test(url)) {
+      const body = Buffer.from(file.body);
+      body[body.length - 1] ^= 0xff;
+      return route.fulfill({ status: 200, contentType: file.contentType, body, headers: { 'Access-Control-Allow-Origin': '*', 'Cache-Control': 'no-store' } });
+    }
     return route.fulfill({ status: 200, contentType: file.contentType, body: file.body, headers: { 'Access-Control-Allow-Origin': '*' } });
   });
   return violations;
@@ -75,14 +83,14 @@ module.exports = async function rdkit() {
     await studio.waitForLoadState('load').catch(() => {});
 
     // Mesmo contrato que studio.js usa em carregarRDKitSobDemanda(): aguarda
-    // window.__rdkitReady e chama initFn com o locateFile de LAIFT_RDKIT_DIST.
+    // window.__rdkitReady e chama initFn com LAIFT_RDKIT_OPCOES() (locateFile + .wasm com SRI).
     const resultado = await studio.evaluate(() => {
       return Promise.race([
         (window.__rdkitReady || Promise.resolve(null)).then(function (initFn) {
           if (typeof initFn !== 'function') {
             return { ok: false, motivo: 'initRDKitModule indisponível (window.__rdkitReady resolveu null)', bloqueadoPelaCsp: window.LAIFT_RDKIT_BLOQUEADO_PELA_CSP === true };
           }
-          return initFn({ locateFile: function (f) { return window.LAIFT_RDKIT_DIST + f; } }).then(function (mod) {
+          return initFn(window.LAIFT_RDKIT_OPCOES()).then(function (mod) {
             const mol = mod.get_mol('CCO');
             if (!mol) return { ok: false, motivo: "get_mol('CCO') devolveu null" };
             const desc = JSON.parse(mol.get_descriptors());
@@ -94,6 +102,17 @@ module.exports = async function rdkit() {
     });
 
     check(!!(resultado && resultado.ok), 'RDKit inicializa no Estúdio sob a CSP real e get_mol/get_descriptors funcionam' + (resultado && !resultado.ok ? ': ' + resultado.motivo : ''));
+
+    // Prova negativa: .wasm adulterado no CDN é recusado pelo SRI e o RDKit não sobe (o Estúdio cai no modo sem RDKit).
+    adulterar.ativo = true;
+    const avisos = [];
+    studio.page().on('console', (m) => { if (/\.wasm recusado/.test(m.text())) avisos.push(m.text()); });
+    const adulterado = await studio.evaluate(() => Promise.race([
+      window.__rdkitReady.then((initFn) => initFn(window.LAIFT_RDKIT_OPCOES()).then(() => 'instanciou')),
+      new Promise((r) => setTimeout(() => r('recusou'), 8000)),
+    ]));
+    adulterar.ativo = false;
+    check(adulterado === 'recusou' && avisos.length > 0, `.wasm adulterado é recusado pelo SRI (${adulterado}; avisos: ${avisos.length})`);
     if (resultado && resultado.ok) {
       // Etanol (C2H6O): massa exata ≈ 46.0419 — prova que é cálculo de
       // verdade do RDKit, não a estimativa heurística de fallback.

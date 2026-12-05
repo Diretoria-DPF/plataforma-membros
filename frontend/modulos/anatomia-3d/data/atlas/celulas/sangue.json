@@ -1,0 +1,196 @@
+{
+  "sistema": "sangue",
+  "titulo": "Sangue e hematopoese",
+  "descricao": "Primeiro sistema do Atlas celular (decisão do dono de 01/12/2026). Hierarquia da medula óssea às células maduras. Cada tipo celular aponta para o termo da Cell Ontology (CL), conferido na EBI (OLS) em 01/12/2026, e cada organela para o termo da Gene Ontology (GO). Texto próprio, em português. Estado: rascunho até a revisão do farmacêutico.",
+  "revisao": { "status": "rascunho", "revisor": null, "conferidoEm": "2026-12-01", "conferencia": "IDs CL e GO confirmados na EBI OLS; textos a conferir nas obras citadas" },
+  "organelas": [
+    { "id": "nucleo", "nome": "Núcleo", "go": "GO:0005634" },
+    { "id": "mitocondria", "nome": "Mitocôndria", "go": "GO:0005739" },
+    { "id": "ribossomo", "nome": "Ribossomos", "go": "GO:0005840" },
+    { "id": "rer", "nome": "Retículo endoplasmático", "go": "GO:0005783" },
+    { "id": "golgi", "nome": "Complexo de Golgi", "go": "GO:0005794" },
+    { "id": "lisossomo", "nome": "Lisossomo", "go": "GO:0005764" },
+    { "id": "granulo_especifico", "nome": "Grânulo específico (secundário)", "go": "GO:0042581" },
+    { "id": "granulo_azurofilo", "nome": "Grânulo azurófilo (primário)", "go": "GO:0042582" },
+    { "id": "hemoglobina", "nome": "Complexo da hemoglobina", "go": "GO:0005833" },
+    { "id": "citoesqueleto", "nome": "Citoesqueleto", "go": "GO:0005856" },
+    { "id": "membrana", "nome": "Membrana plasmática", "go": "GO:0005886" }
+  ],
+  "celulas": [
+    {
+      "id": "celula_tronco", "nome": "Célula-tronco hematopoética", "cl": "CL:0000037", "clRotulo": "hematopoietic stem cell",
+      "pai": null, "local": "medula óssea", "madura": false,
+      "resumo": "Célula rara da medula que se renova e dá origem a todas as células do sangue.",
+      "organelas": ["nucleo", "mitocondria", "ribossomo"],
+      "fontes": [{ "obraId": "hoffbrand", "tema": "Hematopoese" }, { "obraId": "zago", "tema": "Hematopoese e células-tronco" }]
+    },
+    {
+      "id": "progenitor_mieloide", "nome": "Progenitor mieloide comum", "cl": "CL:0000049", "clRotulo": "common myeloid progenitor",
+      "pai": "celula_tronco", "local": "medula óssea", "madura": false,
+      "resumo": "Origina as hemácias, as plaquetas, os granulócitos e os monócitos.",
+      "organelas": ["nucleo", "ribossomo"],
+      "fontes": [{ "obraId": "hoffbrand", "tema": "Hematopoese" }]
+    },
+    {
+      "id": "progenitor_linfoide", "nome": "Progenitor linfoide comum", "cl": "CL:0000051", "clRotulo": "common lymphoid progenitor",
+      "pai": "celula_tronco", "local": "medula óssea", "madura": false,
+      "resumo": "Origina os linfócitos B, T e as células NK.",
+      "organelas": ["nucleo", "ribossomo"],
+      "fontes": [{ "obraId": "hoffbrand", "tema": "Hematopoese" }, { "obraId": "abbas", "tema": "Desenvolvimento dos linfócitos" }]
+    },
+    {
+      "id": "progenitor_megacariocito_eritroide", "nome": "Progenitor megacariócito-eritroide", "cl": "CL:0000050", "clRotulo": "megakaryocyte-erythroid progenitor cell",
+      "pai": "progenitor_mieloide", "local": "medula óssea", "madura": false,
+      "resumo": "Ramo que leva às hemácias e às plaquetas.",
+      "organelas": ["nucleo", "ribossomo"],
+      "fontes": [{ "obraId": "hoffbrand", "tema": "Hematopoese" }]
+    },
+    {
+      "id": "progenitor_granulocito_monocito", "nome": "Progenitor granulócito-monócito", "cl": "CL:0000557", "clRotulo": "granulocyte monocyte progenitor cell",
+      "pai": "progenitor_mieloide", "local": "medula óssea", "madura": false,
+      "resumo": "Ramo que leva aos neutrófilos, eosinófilos, basófilos e monócitos.",
+      "organelas": ["nucleo", "ribossomo"],
+      "fontes": [{ "obraId": "hoffbrand", "tema": "Hematopoese" }]
+    },
+    {
+      "id": "proeritroblasto", "nome": "Proeritroblasto", "cl": "CL:0000547", "clRotulo": "proerythroblast",
+      "pai": "progenitor_megacariocito_eritroide", "local": "medula óssea", "madura": false,
+      "resumo": "Primeira célula reconhecível da linhagem vermelha; ao amadurecer, acumula hemoglobina e o núcleo encolhe até ser expulso.",
+      "organelas": ["nucleo", "ribossomo", "mitocondria"],
+      "fontes": [{ "obraId": "hoffbrand", "tema": "Eritropoese" }, { "obraId": "junqueira", "tema": "Hemocitopoese" }]
+    },
+    {
+      "id": "reticulocito", "nome": "Reticulócito", "cl": "CL:0000558", "clRotulo": "reticulocyte",
+      "pai": "proeritroblasto", "local": "medula óssea e sangue", "madura": false,
+      "resumo": "Hemácia jovem, já sem núcleo, com restos de ribossomos; a contagem mostra quanto a medula está produzindo.",
+      "organelas": ["ribossomo", "hemoglobina", "membrana"],
+      "fontes": [{ "obraId": "hoffbrand", "tema": "Eritropoese" }],
+      "ausentes": ["nucleo", "nucleolo"],
+      "ausentesNota": "O reticulócito já expulsou o núcleo; ainda guarda ribossomos (RNA residual), que somem em 1 a 2 dias no sangue.",
+      "ausentesFonte": { "obraId": "hoffbrand", "tema": "Eritropoese e reticulócitos" }
+    },
+    {
+      "id": "hemacia", "nome": "Hemácia (eritrócito)", "cl": "CL:0000232", "clRotulo": "erythrocyte",
+      "pai": "reticulocito", "local": "sangue", "madura": true,
+      "resumo": "Disco bicôncavo, sem núcleo e sem mitocôndrias, cheio de hemoglobina: leva oxigênio dos pulmões aos tecidos e traz parte do gás carbônico.",
+      "organelas": ["hemoglobina", "citoesqueleto", "membrana"],
+      "funcoes": ["transporte de oxigênio", "transporte de parte do CO₂", "tamponamento do pH (hemoglobina)"],
+      "fontes": [{ "obraId": "hoffbrand", "tema": "Eritrócitos e hemoglobina" }, { "obraId": "guyton", "tema": "Hemácias, anemia e policitemia" }],
+      "ausentes": ["nucleo", "nucleolo", "mitocondria", "ribossomo", "rer", "rel", "golgi", "lisossomo", "peroxissomo", "centrossomo", "vesicula"],
+      "ausentesNota": "A hemácia madura perde o núcleo e as organelas na maturação: é uma bolsa de hemoglobina com membrana e citoesqueleto.",
+      "ausentesFonte": { "obraId": "hoffbrand", "tema": "Eritrócitos e hemoglobina" }
+    },
+    {
+      "id": "megacariocito", "nome": "Megacariócito", "cl": "CL:0000556", "clRotulo": "megakaryocyte",
+      "pai": "progenitor_megacariocito_eritroide", "local": "medula óssea", "madura": false,
+      "resumo": "Célula gigante, de núcleo com vários lobos, que fragmenta o próprio citoplasma para liberar as plaquetas.",
+      "organelas": ["nucleo", "rer", "golgi", "mitocondria"],
+      "fontes": [{ "obraId": "hoffbrand", "tema": "Plaquetas e megacariócitos" }]
+    },
+    {
+      "id": "plaqueta", "nome": "Plaqueta", "cl": "CL:0000233", "clRotulo": "platelet",
+      "pai": "megacariocito", "local": "sangue", "madura": true,
+      "resumo": "Fragmento de citoplasma sem núcleo que tampa a lesão do vaso e inicia a coagulação.",
+      "organelas": ["mitocondria", "citoesqueleto", "membrana"],
+      "funcoes": ["adesão e agregação no vaso lesado", "liberação de grânulos", "superfície para a coagulação"],
+      "fontes": [{ "obraId": "hoffbrand", "tema": "Plaquetas, coagulação e hemostasia" }, { "obraId": "guyton", "tema": "Hemostasia e coagulação" }],
+      "ausentes": ["nucleo", "nucleolo"],
+      "ausentesNota": "A plaqueta é um fragmento do citoplasma do megacariócito: não tem núcleo, mas tem mitocôndrias, grânulos e citoesqueleto.",
+      "ausentesFonte": { "obraId": "hoffbrand", "tema": "Plaquetas e megacariócitos" }
+    },
+    {
+      "id": "mieloblasto", "nome": "Mieloblasto", "cl": "CL:0000835", "clRotulo": "myeloblast",
+      "pai": "progenitor_granulocito_monocito", "local": "medula óssea", "madura": false,
+      "resumo": "Precursor dos granulócitos; ao amadurecer, ganha grânulos e o núcleo se segmenta.",
+      "organelas": ["nucleo", "ribossomo", "granulo_azurofilo"],
+      "fontes": [{ "obraId": "hoffbrand", "tema": "Granulopoese" }]
+    },
+    {
+      "id": "neutrofilo", "nome": "Neutrófilo", "cl": "CL:0000775", "clRotulo": "neutrophil",
+      "pai": "mieloblasto", "local": "sangue e tecidos", "madura": true,
+      "resumo": "Granulócito de núcleo em lobos; é o primeiro a chegar a uma infecção bacteriana e fagocita os microrganismos.",
+      "organelas": ["nucleo", "granulo_azurofilo", "granulo_especifico", "citoesqueleto"],
+      "funcoes": ["fagocitose de bactérias", "liberação de enzimas e espécies reativas de oxigênio"],
+      "fontes": [{ "obraId": "hoffbrand", "tema": "Leucócitos: granulócitos" }, { "obraId": "abbas", "tema": "Imunidade inata" }]
+    },
+    {
+      "id": "eosinofilo", "nome": "Eosinófilo", "cl": "CL:0000771", "clRotulo": "eosinophil",
+      "pai": "mieloblasto", "local": "sangue e tecidos", "madura": true,
+      "resumo": "Granulócito de grânulos que coram em laranja pela eosina; atua contra parasitas e nas alergias.",
+      "organelas": ["nucleo", "granulo_especifico"],
+      "funcoes": ["defesa contra helmintos", "participação em reações alérgicas"],
+      "fontes": [{ "obraId": "hoffbrand", "tema": "Leucócitos: granulócitos" }]
+    },
+    {
+      "id": "basofilo", "nome": "Basófilo", "cl": "CL:0000767", "clRotulo": "basophil",
+      "pai": "mieloblasto", "local": "sangue", "madura": true,
+      "resumo": "O granulócito mais raro no sangue; os grânulos escuros guardam histamina e heparina.",
+      "organelas": ["nucleo", "granulo_especifico"],
+      "funcoes": ["liberação de histamina", "participação em reações alérgicas"],
+      "fontes": [{ "obraId": "hoffbrand", "tema": "Leucócitos: granulócitos" }]
+    },
+    {
+      "id": "monocito", "nome": "Monócito", "cl": "CL:0000576", "clRotulo": "monocyte",
+      "pai": "progenitor_granulocito_monocito", "local": "sangue", "madura": true,
+      "resumo": "O maior leucócito do sangue, de núcleo em forma de rim; sai para os tecidos e vira macrófago ou célula dendrítica.",
+      "organelas": ["nucleo", "lisossomo", "golgi", "mitocondria"],
+      "funcoes": ["fagocitose", "origem de macrófagos e células dendríticas"],
+      "fontes": [{ "obraId": "hoffbrand", "tema": "Leucócitos: monócitos" }]
+    },
+    {
+      "id": "macrofago", "nome": "Macrófago", "cl": "CL:0000235", "clRotulo": "macrophage",
+      "pai": "monocito", "local": "tecidos", "madura": true,
+      "resumo": "Monócito que entrou no tecido: fagocita restos celulares e microrganismos e apresenta antígenos aos linfócitos T.",
+      "organelas": ["nucleo", "lisossomo", "golgi"],
+      "funcoes": ["fagocitose", "apresentação de antígenos", "remoção de hemácias velhas no baço"],
+      "fontes": [{ "obraId": "abbas", "tema": "Fagócitos" }]
+    },
+    {
+      "id": "celula_dendritica", "nome": "Célula dendrítica", "cl": "CL:0000451", "clRotulo": "dendritic cell",
+      "pai": "monocito", "local": "tecidos e linfonodos", "madura": true,
+      "resumo": "Célula de longos prolongamentos que captura antígenos e os leva aos linfonodos para ativar os linfócitos T.",
+      "organelas": ["nucleo", "lisossomo"],
+      "funcoes": ["apresentação de antígenos"],
+      "fontes": [{ "obraId": "abbas", "tema": "Células apresentadoras de antígenos" }]
+    },
+    {
+      "id": "linfocito", "nome": "Linfócito", "cl": "CL:0000542", "clRotulo": "lymphocyte",
+      "pai": "progenitor_linfoide", "local": "sangue e órgãos linfoides", "madura": true,
+      "resumo": "Célula pequena de núcleo grande e redondo; responsável pela imunidade específica e pela memória imunológica.",
+      "organelas": ["nucleo", "ribossomo"],
+      "fontes": [{ "obraId": "hoffbrand", "tema": "Linfócitos" }, { "obraId": "abbas", "tema": "Células do sistema imune" }]
+    },
+    {
+      "id": "linfocito_b", "nome": "Linfócito B", "cl": "CL:0000236", "clRotulo": "B cell",
+      "pai": "linfocito", "local": "medula, sangue e órgãos linfoides", "madura": true,
+      "resumo": "Reconhece o antígeno pelo receptor de superfície e, ativado, vira plasmócito produtor de anticorpos.",
+      "organelas": ["nucleo", "ribossomo"],
+      "funcoes": ["reconhecimento de antígenos", "origem dos plasmócitos", "memória imunológica"],
+      "fontes": [{ "obraId": "abbas", "tema": "Ativação dos linfócitos B" }]
+    },
+    {
+      "id": "plasmocito", "nome": "Plasmócito", "cl": "CL:0000786", "clRotulo": "plasma cell",
+      "pai": "linfocito_b", "local": "medula e tecidos", "madura": true,
+      "resumo": "Fábrica de anticorpos: retículo endoplasmático rugoso e Golgi muito desenvolvidos.",
+      "organelas": ["nucleo", "rer", "golgi"],
+      "funcoes": ["secreção de anticorpos"],
+      "fontes": [{ "obraId": "abbas", "tema": "Produção de anticorpos" }, { "obraId": "junqueira", "tema": "Células do tecido conjuntivo" }]
+    },
+    {
+      "id": "linfocito_t", "nome": "Linfócito T", "cl": "CL:0000084", "clRotulo": "T cell",
+      "pai": "linfocito", "local": "timo, sangue e órgãos linfoides", "madura": true,
+      "resumo": "Amadurece no timo; reconhece antígenos apresentados por outras células e coordena (T auxiliar) ou executa (T citotóxico) a resposta.",
+      "organelas": ["nucleo", "ribossomo"],
+      "funcoes": ["coordenação da resposta imune", "destruição de células infectadas"],
+      "fontes": [{ "obraId": "abbas", "tema": "Linfócitos T" }]
+    },
+    {
+      "id": "celula_nk", "nome": "Célula NK (natural killer)", "cl": "CL:0000623", "clRotulo": "natural killer cell",
+      "pai": "progenitor_linfoide", "local": "sangue e tecidos", "madura": true,
+      "resumo": "Linfócito da imunidade inata que destrói células infectadas por vírus e células tumorais sem ativação prévia.",
+      "organelas": ["nucleo", "granulo_azurofilo"],
+      "funcoes": ["destruição de células infectadas e tumorais"],
+      "fontes": [{ "obraId": "abbas", "tema": "Imunidade inata: células NK" }]
+    }
+  ]
+}

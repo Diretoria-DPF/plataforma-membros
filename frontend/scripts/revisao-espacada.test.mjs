@@ -306,7 +306,7 @@ test('pacotes sob demanda: o pacote "revisao" vem antes das telas e da Guia; o p
   assertAntes('revisao', 'modulos/shared/quiz-errors.js', 'modulos/shared/revisao-espacada.js');
   assertAntes('lia', 'assistant-next.js', 'assistant.js');
   ['aprender2', 'inicio3'].forEach((pacote) => assert.deepEqual(Lazy.REQUIRES[pacote], ['revisao'], pacote));
-  assert.deepEqual(Lazy.OPTIONAL_REQUIRES.lia, ['revisao'], 'a Guia só usa a revisão se ela chegar');
+  assert.deepEqual(Lazy.OPTIONAL_REQUIRES.lia, ['revisao', 'emblema'], 'a Guia só usa a revisão e o emblema de espera se eles chegarem');
   [Lazy.REQUIRES, Lazy.OPTIONAL_REQUIRES].forEach((mapa) => Object.keys(mapa).forEach((pacote) => mapa[pacote].forEach((dep) => assert.ok(Lazy.BUNDLES[dep], `${dep} não existe`))));
 });
 

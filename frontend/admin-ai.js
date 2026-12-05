@@ -781,6 +781,8 @@
     }
     if (allowed('content.review')) loadPending(false);
     if (allowed('assistant.feedback.moderate')) loadSatAll(7);
+    // Extrator de dados (X3; admin-extrator.js, mesmo pacote "admin"): cartão próprio no fim do painel, só para o admin.
+    if (window.LaiftAdminExtrator) window.LaiftAdminExtrator.load(window.App);
   }
 
   /** Capacidade da pessoa logada (roles-ui.js). Sem o módulo (testes antigos): como antes, tudo. */
@@ -815,6 +817,7 @@
   /** Logout/expiração: descarta respostas pendentes, limpa o exibido e zera os filtros da Satisfação. */
   function reset() {
     generation++;
+    if (window.LaiftAdminExtrator) window.LaiftAdminExtrator.reset();
     healthBusy = false;
     setKbBusy(false);
     var btn = $('btn-admin-ai-health');

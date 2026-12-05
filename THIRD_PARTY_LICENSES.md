@@ -17,8 +17,8 @@ Itens marcados com "confirmar" não foram verificados em arquivo do projeto.
 | SmilesDrawer | 2.3.0 | MIT | `frontend/modulos/laboratorio/vendor/smiles-drawer-2.3.0/` | `LICENSE.md` do pacote; SRI idêntico ao do CDN |
 | OpenChemLib (build `full`, 3,1 MB) | 8.6.0 | BSD-3-Clause | `frontend/modulos/laboratorio/vendor/openchemlib/` | `LICENSE` do pacote; SRI idêntico ao do CDN |
 | html5-qrcode | 2.3.8 | Apache-2.0 | `frontend/modulos/fiscal/vendor/html5-qrcode/` | `LICENSE` do pacote; SRI idêntico ao do CDN |
-| Draco decoder (Google) | — | Apache-2.0 | `.../vendor/draco/` | confirmar |
-| meshoptimizer decoder | — | MIT | `.../vendor/three/libs/meshopt_decoder.module.js` | confirmar |
+| Draco decoder (Google) | — | Apache-2.0 | `.../vendor/draco/` | página do projeto google/draco (01/12/2026) |
+| meshoptimizer decoder | — | MIT | `.../vendor/three/libs/meshopt_decoder.module.js` | cabeçalho do arquivo |
 
 ## Carregadas por CDN (jsDelivr) com versão fixa e SRI
 | Biblioteca | Versão | Licença | Verificação |
@@ -34,13 +34,17 @@ binário no histórico do git). Ele é carregado sob demanda só no Estúdio
 ## Back-end (Worker)
 | Pacote | Versão | Licença |
 |---|---|---|
-| @neondatabase/serverless | 0.10.4 | MIT |
+| @neondatabase/serverless | 1.2.1 | MIT |
 | pacotes `pg-*` e `postgres-*` (transitivos) | — | MIT / ISC |
 
 ## Somente desenvolvimento (não distribuídas ao usuário final)
 terser (BSD-2-Clause), wrangler (MIT/Apache-2.0), jest (MIT),
 ajv (MIT), axe-core (MPL-2.0), jsqr (Apache-2.0), @gltf-transform/core (MIT),
 Playwright (Apache-2.0). Licenças a confirmar no `package-lock.json`.
+
+Extrator de dados (`tools/extrator/`, roda na máquina da Diretoria e no GitHub Actions; não vai para o site):
+Scrapling 0.5.2 (BSD-3-Clause), curl_cffi (MIT), lxml (BSD-3-Clause), Playwright para Python (Apache-2.0),
+poppler-utils/pdftotext (GPL-2.0, executado como programa externo, não distribuído). Versões em `tools/extrator/requirements.txt`.
 
 ## Dados e modelos
 Ver [NOTICE.md](NOTICE.md), seção 2 (Z-Anatomy CC BY-SA 4.0, HRA CC BY 4.0,

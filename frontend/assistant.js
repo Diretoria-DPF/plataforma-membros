@@ -17,7 +17,7 @@
     'navigate:panel-admin-feedback', 'navigate:panel-admin-fiscal', 'navigate:panel-admin-library', 'navigate:panel-admin-proposals', 'navigate:panel-admin-reports',
     'navigate:panel-admin-tasks', 'navigate:panel-admin-users', 'navigate:panel-events', 'navigate:panel-home', 'navigate:panel-learn',
     'navigate:panel-library', 'navigate:panel-messages', 'navigate:panel-orgchart', 'navigate:panel-profile', 'navigate:panel-proposals', 'navigate:panel-selection',
-    'navigate:panel-tasks', 'open_credential:credential', 'open_library:search', 'open_module:anatomia', 'open_module:clinica', 'open_module:farmaco', 'open_module:lab', 'open_module:toxico',
+    'navigate:panel-tasks', 'open_credential:credential', 'open_library:search', 'open_module:anatomia', 'open_module:bulario', 'open_module:clinica', 'open_module:farmaco', 'open_module:lab', 'open_module:laminas', 'open_module:mapa', 'open_module:saude', 'open_module:toxico',
   ];
   var MAX_ACTIONS = 4;
   var MAX_SUGGESTIONS = 3;
@@ -401,7 +401,7 @@
     ui.log.setAttribute('aria-busy', busy ? 'true' : 'false');
     var typing = ui.log.querySelector('.lia-typing');
     if (busy && !typing) {
-      ui.log.appendChild(el(ui.doc, 'p', 'lia-typing', label || 'Guia está digitando…'));
+      ui.log.appendChild(((typingLib() && typingLib().aviso) || el)(ui.doc, 'p', 'lia-typing', label || 'Guia está digitando…'));
       scrollToEnd();
     } else if (!busy && typing) {
       typing.remove();

@@ -165,9 +165,9 @@ test('epiglote e cartilagem tireóidea ficam no sistema respiratório (sem dupli
 // ------------------------------------------------------------ créditos -----
 console.log('créditos (ATL-05)');
 
-test('Créditos citam as licenças NC e a sem informação, sem afirmar uma só licença para tudo', () => {
+test('Créditos registram a retirada das peças NC e sem licença, sem afirmar uma só licença para tudo', () => {
   const src = fs.readFileSync(path.resolve(here, '../../modulos/anatomia-3d/js/ui/credits.js'), 'utf8');
-  for (const must of ['CC BY-NC 4.0', 'CC BY-NC-SA 4.0', 'não informa a licença', 'CC BY-SA 2.1', 'CC BY 4.0', 'Lissie Cowley', 'Universidade de Dundee']) {
+  for (const must of ['Retirados do Atlas', 'CC BY-NC 4.0', 'CC BY-NC-SA 4.0', 'não informa a licença', 'CC BY-SA 2.1', 'CC BY 4.0', 'Lissie Cowley', 'Universidade de Dundee', 'Modelos esquemáticos da LAIFT']) {
     assert.ok(src.includes(must), `falta: ${must}`);
   }
   assert.ok(!/sob a mesma licença/.test(src));
@@ -181,3 +181,13 @@ test('código sem uso fora do dist: css/style.css foi removido e nada o referenc
 
 if (failures) { console.error(`\n${failures} falha(s)`); process.exit(1); }
 console.log('\ntodos os testes passaram');
+
+test('peças retiradas por licença não voltam numa nova exportação', () => {
+  const s = JSON.parse(fs.readFileSync(path.resolve(here, '../../modulos/anatomia-3d/data/atlas/generated/structures.json'), 'utf8'));
+  const sids = new Set(s.map((e) => e.sid));
+  for (const r of ['kidney', 'renal-pelvis', 'cochlea', 'vestibule']) {
+    for (const l of ['l', 'r']) assert.ok(!sids.has(`za:${r}-${l}`), `za:${r}-${l} voltou ao 3D`);
+  }
+  const exc = JSON.parse(fs.readFileSync(path.resolve(here, '../../../tools/atlas-pipeline/exclusoes-licenca.json'), 'utf8'));
+  assert.ok(JSON.stringify(exc).includes('Brain-Inner'), 'lista de exclusão sem os materiais do cérebro');
+});

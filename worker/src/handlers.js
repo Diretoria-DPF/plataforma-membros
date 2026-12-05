@@ -42,6 +42,7 @@ import * as MessageService from './services/messageService.js';
 // Fase 2 — Dados & Presença (docs/PLANO_FASES_2_3_4.md, Contrato 2)
 import * as LearningService from './services/learningService.js';
 import * as EngagementService from './services/engagementService.js';
+import * as LabBoletimService from './services/labBoletimService.js';
 import * as AttendanceService from './services/attendanceService.js';
 import * as AttendanceOverview from './services/attendanceOverviewService.js';
 // Fase 3 — IA (Groq) e clínica virtual
@@ -78,6 +79,7 @@ import * as RolesService from './services/rolesService.js';
 // Analytics de produto mínimo (DAT-01; sql/040)
 import * as UsageStatsService from './services/usageStatsService.js';
 import * as ClientErrorService from './services/clientErrorService.js';
+import * as ExtratorService from './services/extratorService.js';
 // Destaques da Liga (bloco "Na Liga" da Início; sql/048; flag highlights_enabled)
 import * as HighlightsService from './services/highlightsService.js';
 // Mentoria entre membros (ROL-04; sql/039; flag mentoring_enabled)
@@ -272,6 +274,19 @@ export const API_REGISTRY = {
   apiAdminDashboard: (sql, env, [sessionToken]) => runWithSession(sql, env, sessionToken, (identity) => AdminService.dashboard(sql, identity)),
   // OPS-08: erros do navegador, agregados e sem PII (publica; nunca falha para o cliente).
   apiLogClientError: (sql, env, [input]) => run(sql, () => ClientErrorService.logClientError(sql, env, asInput(input))),
+  // Extrator de dados, X3 (docs/PLANO_EXTRATOR.md): painel do admin e as três ações do Actions (token próprio, sem sessão).
+  apiAdminExtratorPainel: (sql, env, [sessionToken]) => runWithSession(sql, env, sessionToken, (identity) => ExtratorService.painel(sql, env, identity)),
+  apiAdminExtratorAdicionarChave: (sql, env, [sessionToken, input]) => runWithSession(sql, env, sessionToken, (identity) => ExtratorService.adicionarChave(sql, env, identity, asInput(input))),
+  apiAdminExtratorAlterarChave: (sql, env, [sessionToken, input]) => runWithSession(sql, env, sessionToken, (identity) => ExtratorService.alterarChave(sql, identity, asInput(input))),
+  apiAdminExtratorPedir: (sql, env, [sessionToken, input]) => runWithSession(sql, env, sessionToken, (identity) => ExtratorService.pedirColeta(sql, identity, asInput(input))),
+  apiAdminExtratorCancelar: (sql, env, [sessionToken, input]) => runWithSession(sql, env, sessionToken, (identity) => ExtratorService.cancelarPedido(sql, identity, asInput(input))),
+  apiExtratorPendentes: (sql, env, [token]) => run(sql, () => ExtratorService.pendentes(sql, env, token)),
+  apiExtratorFila: (sql, env, [token]) => run(sql, () => ExtratorService.fila(sql, env, token)),
+  apiExtratorResultado: (sql, env, [token, input]) => run(sql, () => ExtratorService.resultado(sql, env, token, asInput(input))),
+  apiExtratorEstado: (sql, env, [token, input]) => run(sql, () => ExtratorService.estado(sql, env, token, asInput(input))),
+  apiExtratorIndexar: (sql, env, [token, input]) => run(sql, () => ExtratorService.indexar(sql, env, token, asInput(input))),
+  apiExtratorN8nPedir: (sql, env, [token, input]) => run(sql, () => ExtratorService.n8nPedir(sql, env, token, asInput(input))),
+  apiExtratorN8nStatus: (sql, env, [token, input]) => run(sql, () => ExtratorService.n8nStatus(sql, env, token, asInput(input))),
   apiAdminClientErrors: (sql, env, [sessionToken, input]) => runWithSession(sql, env, sessionToken, (identity) => ClientErrorService.adminList(sql, identity, asInput(input))),
   apiAdminUsageStats: (sql, env, [sessionToken]) => runWithSession(sql, env, sessionToken, (identity) => UsageStatsService.usageStats(sql, identity)),
   apiAdminListUsers: (sql, env, [sessionToken, input]) => runWithSession(sql, env, sessionToken, (identity) => AdminService.listUsers(sql, identity, input || {})),
@@ -347,6 +362,10 @@ export const API_REGISTRY = {
   // Retorno pessoal (ENG-01/02/03, docs/engajamento.md): sequência, meta diária e última atividade; nada é público.
   apiLearnGetEngagement: (sql, env, [sessionToken]) => runWithSession(sql, env, sessionToken, (identity) => EngagementService.getEngagement(sql, identity)),
   apiLearnSetDailyGoal: (sql, env, [sessionToken, input]) => runWithSession(sql, env, sessionToken, (identity) => EngagementService.setDailyGoal(sql, identity, asInput(input))),
+  // Desempenho do Laboratório na conta (migração 055, flag lab_boletim_conta_enabled): só a própria pessoa; mescla por máximo.
+  apiLearnLabBoletimGet: (sql, env, [sessionToken]) => runWithSession(sql, env, sessionToken, (identity) => LabBoletimService.getMine(sql, identity)),
+  apiLearnLabBoletimSync: (sql, env, [sessionToken, input]) => runWithSession(sql, env, sessionToken, (identity) => LabBoletimService.sync(sql, identity, asInput(input))),
+  apiLearnLabBoletimClear: (sql, env, [sessionToken]) => runWithSession(sql, env, sessionToken, (identity) => LabBoletimService.clear(sql, identity)),
   apiLearnRecordLabFormulation: (sql, env, [sessionToken, input]) => runWithSession(sql, env, sessionToken, (identity, cid) => LearningService.recordLabFormulation(sql, identity, asInput(input), cid)),
   apiLearnGetMyAttendanceQr: (sql, env, [sessionToken, input]) => runWithSession(sql, env, sessionToken, (identity) => AttendanceService.getMyAttendanceQr(env, identity, asInput(input))),
   apiAdminAttendanceListEvents: (sql, env, [sessionToken]) => runWithSession(sql, env, sessionToken, (identity) => AttendanceService.listEvents(sql, identity)),

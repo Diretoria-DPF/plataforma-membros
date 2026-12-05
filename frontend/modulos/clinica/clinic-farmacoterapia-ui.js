@@ -171,7 +171,7 @@
       raiz.appendChild(el('p', 'pw-mini', 'O plano libera depois de você confirmar a tabela PW, para não entregar a resposta.'));
       return;
     }
-    raiz.appendChild(el('p', 'pw-mini', PW.STATUS + ' · Fonte: ' + PW.FONTE_PLANO));
+    raiz.appendChild(el('p', 'pw-mini', 'Fonte: ' + PW.FONTE_PLANO));
     var probs = PW.problemas(caso);
     var dev = st.plano.confirmado ? PW.avaliarPlano(caso, st.plano.linhas.map(function (l) {
       return { objetivo: marcadasDe(l.objetivo), intervencao: marcadasDe(l.intervencao), monitoramento: marcadasDe(l.monitoramento) };
@@ -251,7 +251,7 @@
 
   function init() {
     var fonte = byId('pwFonte');
-    if (fonte) fonte.textContent = PW.STATUS + ' · Fonte: ' + PW.FONTE;
+    if (fonte) fonte.textContent = 'Fonte: ' + PW.FONTE;
     var aviso = byId('pwAvisoPlano');
     if (aviso) aviso.textContent = PW.AVISO_PLANO;
     render();

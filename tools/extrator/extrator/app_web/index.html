@@ -1,0 +1,67 @@
+<!doctype html>
+<!--
+  Plataforma de Membros LAIFT
+  © 2026 Daniel Pires Francisco. Todos os direitos reservados.
+  Licença proprietária: ver LICENSE na raiz do repositório.
+-->
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Extrator LAIFT</title>
+  <link rel="stylesheet" href="app.css">
+</head>
+<body>
+  <header class="topo">
+    <h1>Extrator LAIFT</h1>
+    <p id="versao" class="mudo">Verificando versão…</p>
+  </header>
+  <nav class="etapas" aria-label="Etapas">
+    <button type="button" data-etapa="chaves" aria-current="step"><b>1</b> Chaves <small id="ndChaves">–</small></button>
+    <button type="button" data-etapa="pedido"><b>2</b> Pedido <small id="ndPedido">–</small></button>
+    <button type="button" data-etapa="rodar"><b>3</b> Rodar <small id="ndRodar">–</small></button>
+    <button type="button" data-etapa="painel"><b>4</b> Coletas <small id="ndPainel">–</small></button>
+  </nav>
+  <main>
+    <section id="chaves" class="etapa">
+      <h2>1. Chaves dos serviços</h2>
+      <p class="mudo">Cada chave fica no cofre do sistema desta máquina (nunca em arquivo nem no repositório). A tela mostra só os 4 últimos caracteres. Sem conta no serviço? Use "Criar conta e chave".</p>
+      <div id="listaServicos" class="grade"></div>
+    </section>
+    <section id="pedido" class="etapa" hidden>
+      <h2>2. O que coletar</h2>
+      <form id="formPedido" class="cartao">
+        <label for="colecao">Coleção</label>
+        <select id="colecao" required></select>
+        <label for="urls">Endereços (um por linha; vazio = fontes da coleção)</label>
+        <textarea id="urls" rows="5" placeholder="https://www.gov.br/…"></textarea>
+        <div class="linha2">
+          <div><label for="limite">Máximo de páginas</label><input id="limite" type="number" min="1" max="500" value="20"></div>
+          <div class="marca"><input id="agente" type="checkbox"><label for="agente">Agente navegador (a IA escolhe os próximos links)</label></div>
+        </div>
+        <button type="submit" class="principal">Continuar para rodar</button>
+      </form>
+    </section>
+    <section id="rodar" class="etapa" hidden>
+      <h2>3. Rodar</h2>
+      <p id="resumoPedido" class="mudo"></p>
+      <div class="linha2">
+        <button type="button" id="btAqui" class="principal">Rodar nesta máquina</button>
+        <button type="button" id="btNuvem">Rodar na nuvem (GitHub Actions)</button>
+      </div>
+      <div id="progresso" class="cartao" hidden>
+        <div class="barra" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span id="barraFill"></span></div>
+        <p id="contagem" aria-live="polite"></p>
+        <pre id="log" tabindex="0" aria-label="Registro da coleta"></pre>
+      </div>
+      <div id="nuvem" class="cartao" hidden><h3>Execuções na nuvem</h3><ul id="listaNuvem"></ul></div>
+    </section>
+    <section id="painel" class="etapa" hidden>
+      <h2>4. Coletas guardadas</h2>
+      <div id="listaColetas" class="grade"></div>
+    </section>
+  </main>
+  <p id="aviso" role="status" aria-live="polite" class="aviso" hidden></p>
+  <script src="app.js"></script>
+</body>
+</html>

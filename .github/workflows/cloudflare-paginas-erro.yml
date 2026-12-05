@@ -1,0 +1,81 @@
+name: Cloudflare - páginas de erro da LAIFT
+
+# Liga as páginas de erro personalizadas do Cloudflare (zona laift.com.br) às telas da LAIFT geradas no build
+# (frontend/scripts/build-cf-erro.js → /cf-erro-500 e /cf-erro-1000). Cobre quem nunca abriu o site e por isso ainda
+# não tem o service worker com a tela de falha: erros 5xx e 1xxx que o próprio Cloudflare gera.
+#
+# SÓ SOB DEMANDA (Actions → este workflow → Run workflow). Páginas personalizadas de 5xx/1xxx exigem plano pago da
+# zona: no plano Free a API responde 1219 ("Please upgrade"), conferido em 03/12/2026. Por isso não roda mais depois de
+# cada publicação (falharia sempre). Ao mudar o plano para Pro ou acima, rode uma vez; o Cloudflare guarda uma cópia da
+# página, então rode de novo quando a tela de erro mudar.
+# Token: CLOUDFLARE_PAGES_TOKEN (se existir) ou CLOUDFLARE_API_TOKEN, com a permissão
+# "Zona → Páginas personalizadas (Custom Pages) → Editar" na zona laift.com.br. Opcional: CLOUDFLARE_ZONE_ID
+# (senão a zona é procurada pelo nome, o que pede "Zona → Zona → Ler"). Ver docs/DEPLOYMENT.md, "Páginas de erro".
+
+on:
+  workflow_dispatch: {}
+
+permissions:
+  contents: read
+
+concurrency:
+  group: cloudflare-paginas-erro
+  cancel-in-progress: false
+
+jobs:
+  configurar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      SITE: https://laift.com.br
+      ZONA: laift.com.br
+    steps:
+      - name: Confere se as páginas estão publicadas (com o marcador do Cloudflare)
+        run: |
+          for tipo in 500 1000; do
+            corpo="$(curl -fsSL --retry 3 --retry-delay 10 "$SITE/cf-erro-$tipo")" || { echo "::error::$SITE/cf-erro-$tipo não respondeu 200."; exit 1; }
+            marcador="::CLOUDFLARE_ERROR_${tipo}S_BOX::"
+            printf '%s' "$corpo" | grep -qF "$marcador" || { echo "::error::$SITE/cf-erro-$tipo sem o marcador $marcador."; exit 1; }
+            echo "OK: $SITE/cf-erro-$tipo"
+          done
+
+      - name: Token e zona
+        env:
+          RAW_PAGES: ${{ secrets.CLOUDFLARE_PAGES_TOKEN }}
+          RAW_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          RAW_ZONE: ${{ secrets.CLOUDFLARE_ZONE_ID }}
+        run: |
+          RAW="${RAW_PAGES:-$RAW_TOKEN}"
+          TOKEN=$(printf '%s' "$RAW" | tr -d "\"'\r" | tr -s '[:space:]' '\n' | grep -E '^[A-Za-z0-9_-]{35,80}$' | head -n1 || true)
+          if [ -z "$TOKEN" ]; then echo "::error::Falta um token da Cloudflare (CLOUDFLARE_PAGES_TOKEN ou CLOUDFLARE_API_TOKEN)."; exit 1; fi
+          echo "::add-mask::$TOKEN"
+          echo "CF_TOKEN=$TOKEN" >> "$GITHUB_ENV"
+          ZONE=$(printf '%s' "$RAW_ZONE" | tr -d "\"'[:space:]")
+          if [ -z "$ZONE" ]; then
+            ZONE=$(curl -s -H "Authorization: Bearer $TOKEN" "https://api.cloudflare.com/client/v4/zones?name=$ZONA" | jq -r '.result[0].id // empty')
+          fi
+          if [ -z "$ZONE" ]; then
+            echo "::error::Não achei a zona $ZONA. Dê ao token a permissão 'Zona → Zona → Ler' ou crie o segredo CLOUDFLARE_ZONE_ID."
+            exit 1
+          fi
+          echo "CF_ZONE=$ZONE" >> "$GITHUB_ENV"
+
+      - name: Aponta as páginas de erro do Cloudflare para as telas da LAIFT
+        run: |
+          falhou=0
+          for par in "500_errors:500" "1000_errors:1000"; do
+            id="${par%%:*}"; tipo="${par##*:}"
+            resp=$(curl -s -X PUT "https://api.cloudflare.com/client/v4/zones/$CF_ZONE/custom_pages/$id" \
+              -H "Authorization: Bearer $CF_TOKEN" -H 'Content-Type: application/json' \
+              --data "{\"url\":\"$SITE/cf-erro-$tipo\",\"state\":\"customized\"}")
+            if [ "$(printf '%s' "$resp" | jq -r '.success')" = "true" ]; then
+              echo "OK: $id → $SITE/cf-erro-$tipo"
+            else
+              falhou=1
+              echo "::error::$id: $(printf '%s' "$resp" | jq -c '.errors')"
+            fi
+          done
+          if [ "$falhou" = "1" ]; then
+            echo "::error::Autorização (10000/9109): dê ao token a permissão 'Zona → Páginas personalizadas → Editar' (ou crie CLOUDFLARE_PAGES_TOKEN). Plano (1219, 'Please upgrade'): páginas de 5xx/1xxx exigem o plano Pro ou acima na zona."
+            exit 1
+          fi

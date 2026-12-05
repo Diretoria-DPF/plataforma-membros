@@ -25,6 +25,7 @@
 import * as THREE from '../../vendor/three/three.module.js';
 import { LAYER_IDS } from '../core/contracts.js';
 import { isFasciaSid } from './fascia-rules.js';
+import { HRA_SID_RE, HRA_OFFSETS, hraOffsetFor } from './hra-offsets.js';
 
 // ============================================================================
 // Heurística sistema → camada (aproximação documentada: o Registry não lê
@@ -185,19 +186,12 @@ export function layerOrderOfKey(materialKey) {
   return LAYER_ORDER[base.startsWith('vasos') ? 'vasos' : base] || 0;
 }
 
-/**
- * Órgãos do HRA (sids "za:vh-*", nós "VH_M_*"/"VH_F_*") chegam no referencial
- * do corpo de referência do HRA, deslocado 0,81 m para baixo em relação ao
- * Z-Anatomy. Medido com as próprias malhas (mesma escala, mesmo eixo): topo
- * da face diafragmática do fígado y = 0,43 → 1,24; coração 0,42–0,52 →
- * 1,23–1,33. TODO(pipeline): aplicar em tools/atlas-pipeline e remover daqui.
- */
-export const HRA_SID_RE = /^za:vh-/;
-const HRA_TO_ZANATOMY_OFFSET = Object.freeze([0, 0.81, 0]);
+/** Órgãos do HRA: deslocamentos por origem em hra-offsets.js (medidas e justificativa lá). */
+export { HRA_SID_RE, HRA_OFFSETS, hraOffsetFor };
 
-export function alignHraNode(node) {
+export function alignHraNode(node, offset = HRA_OFFSETS.masculino) {
   if (node.userData.hraAligned) return;
-  const delta = new THREE.Vector3(...HRA_TO_ZANATOMY_OFFSET);
+  const delta = new THREE.Vector3(...offset);
   if (node.parent) {
     // Deslocamento em coordenadas de mundo → espaço local do pai.
     const parentInv = new THREE.Matrix4().copy(node.parent.matrixWorld).invert();

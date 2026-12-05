@@ -1,0 +1,943 @@
+origem,nome,cas,motivo
+atc,abatacept,332348-12-6,sem CID no PubChem
+atc,abciximab,143653-53-6,sem CID no PubChem
+atc,abetimus,169147-32-4,sem CID no PubChem
+atc,adalimumab,331731-18-1,sem CID no PubChem
+atc,ado-trastuzumab emtansine,1018448-65-1,sem CID no PubChem
+atc,afelimomab,156227-98-4,sem CID no PubChem
+atc,aflibercept,845771-78-0,sem CID no PubChem
+atc,aldesleukin,85898-30-2,sem CID no PubChem
+atc,alefacept,222535-22-0,sem CID no PubChem
+atc,alemtuzumab,216503-57-0,sem CID no PubChem
+atc,alginic acid,9005-32-7,sem CID no PubChem
+atc,alglucerase,143003-46-7,sem CID no PubChem
+atc,alglucosidase alfa,420784-05-0,sem CID no PubChem
+atc,alirocumab,1245916-14-6,sem CID no PubChem
+atc,alteplase,105857-23-6,sem CID no PubChem
+atc,amino acid,65072-01-7,sem CID no PubChem
+atc,anakinra,143090-92-0,sem CID no PubChem
+atc,ancestim,163545-26-4,sem CID no PubChem
+atc,ancrod,9046-56-4,sem CID no PubChem
+atc,andexanet alfa,1262449-58-0,sem CID no PubChem
+atc,anistreplase,81669-57-0,sem CID no PubChem
+atc,asfotase alfa,1174277-80-5,sem CID no PubChem
+atc,Asparaginase,9015-68-3,sem CID no PubChem
+atc,atezolizumab,1380723-44-3,sem CID no PubChem
+atc,avacincaptad pegol,1613641-69-2,sem CID no PubChem
+atc,avelumab,1537032-82-8,sem CID no PubChem
+atc,balugrastim,527698-09-5,sem CID no PubChem
+atc,basiliximab,179045-86-4,sem CID no PubChem
+atc,batroxobin,9039-61-6,sem CID no PubChem
+atc,becaplermin,165101-51-9,sem CID no PubChem
+atc,begelomab,1403744-56-8,sem CID no PubChem
+atc,belatacept,706808-37-9,sem CID no PubChem
+atc,belimumab,356547-88-1,sem CID no PubChem
+atc,bemiparin,91449-79-5,sem CID no PubChem
+atc,benralizumab,1044511-01-4,sem CID no PubChem
+atc,beremagene geperpavec,2241888-62-8,sem CID no PubChem
+atc,bevacizumab,216974-75-3,sem CID no PubChem
+atc,bezlotoxumab,1246264-45-8,sem CID no PubChem
+atc,blinatumomab,853426-35-4,sem CID no PubChem
+atc,brentuximab vedotin,914088-09-8,sem CID no PubChem
+atc,briakinumab,339308-60-0,sem CID no PubChem
+atc,brodalumab,1174395-19-7,sem CID no PubChem
+atc,Burosumab,1610833-03-8,sem CID no PubChem
+atc,cadexomer iodine,94820-09-4,sem CID no PubChem
+atc,canakinumab,914613-48-2,sem CID no PubChem
+atc,caplacizumab,915810-67-2,sem CID no PubChem
+atc,capromab,145464-28-4,sem CID no PubChem
+atc,Cascara,8015-89-2,sem CID no PubChem
+atc,castor oil,8001-79-4,sem CID no PubChem
+atc,catridecacog,606138-08-3,sem CID no PubChem
+atc,catumaxomab,509077-98-9,sem CID no PubChem
+atc,cerliponase alfa,151662-36-1,sem CID no PubChem
+atc,certolizumab pegol,428863-50-7,sem CID no PubChem
+atc,cetrimide,8044-71-1,sem CID no PubChem
+atc,cetuximab,205923-56-4,sem CID no PubChem
+atc,cholinesterase,9001-08-5,sem CID no PubChem
+atc,chymopapain,9001-09-6,sem CID no PubChem
+atc,chymotrypsin,9004-07-3,sem CID no PubChem
+atc,coagulation factor IX,9001-28-9,sem CID no PubChem
+atc,coagulation factor ix recombinant human,181054-95-5,sem CID no PubChem
+atc,coal tar,8007-45-2,sem CID no PubChem
+atc,cod liver oil,8001-69-2,sem CID no PubChem
+atc,collagen,9007-34-5,sem CID no PubChem
+atc,conestat alfa,80295-38-1,sem CID no PubChem
+atc,corifollitropin alfa,195962-23-3,sem CID no PubChem
+atc,creosote,8021-39-4,sem CID no PubChem
+atc,crofelemer,148465-45-6,sem CID no PubChem
+atc,daclizumab,152923-56-3,sem CID no PubChem
+atc,danaparoid,308068-55-5,sem CID no PubChem
+atc,daratumumab,945721-28-8,sem CID no PubChem
+atc,darbepoetin alfa,209810-58-2,sem CID no PubChem
+atc,defibrotide,83712-60-1,sem CID no PubChem
+atc,Delandistrogene moxeparvovec,2305040-16-6,sem CID no PubChem
+atc,denileukin diftitox,173146-27-5,sem CID no PubChem
+atc,denosumab,615258-40-7,sem CID no PubChem
+atc,Dextran 70,9004-54-0,sem CID no PubChem
+atc,dextranomer,56087-11-7,sem CID no PubChem
+atc,dibotermin alfa,246539-15-1,sem CID no PubChem
+atc,dinutuximab,1363687-32-4,sem CID no PubChem
+atc,Drisapersen,1251830-50-8,sem CID no PubChem
+atc,drotrecogin alfa,98530-76-8,sem CID no PubChem
+atc,dulaglutide,923950-08-7,sem CID no PubChem
+atc,dupilumab,1190264-60-8,sem CID no PubChem
+atc,durvalumab,1428935-60-7,sem CID no PubChem
+atc,eculizumab,219685-50-4,sem CID no PubChem
+atc,edrecolomab,156586-89-9,sem CID no PubChem
+atc,efalizumab,214745-43-4,sem CID no PubChem
+atc,elosulfase alfa,9025-60-9,sem CID no PubChem
+atc,elotuzumab,915296-00-3,sem CID no PubChem
+atc,emapalumab,1709815-23-5,sem CID no PubChem
+atc,emicizumab,1610943-06-0,sem CID no PubChem
+atc,empegfilgrastim,1192706-53-8,sem CID no PubChem
+atc,enoxaparin sodium,679809-58-6,sem CID no PubChem
+atc,eplontersen,1637600-16-8,sem CID no PubChem
+atc,epoetin beta,122312-54-3,sem CID no PubChem
+atc,epoetin theta,762263-14-9,sem CID no PubChem
+atc,eptotermin alfa,129805-33-0,sem CID no PubChem
+atc,erenumab,1582205-90-0,sem CID no PubChem
+atc,etanercept,185243-69-0,sem CID no PubChem
+atc,eteplirsen,1173755-55-9,sem CID no PubChem
+atc,ethiodized oil,8008-53-5,sem CID no PubChem
+atc,Ethulose,9004-58-4,sem CID no PubChem
+atc,evolocumab,1256937-27-5,sem CID no PubChem
+atc,ferumoxsil,171544-35-7,sem CID no PubChem
+atc,fibrinolysin,9001-90-5,sem CID no PubChem
+atc,filgrastim,121181-53-1,sem CID no PubChem
+atc,follitropin alpha,56832-30-5,sem CID no PubChem
+atc,galcanezumab,1578199-75-3,sem CID no PubChem
+atc,galsulfase,552858-79-4,sem CID no PubChem
+atc,Gam-COVID-Vac,2541629-85-8,sem CID no PubChem
+atc,gelatin,9000-70-8,sem CID no PubChem
+atc,gemtuzumab ozogamicin,220578-59-6,sem CID no PubChem
+atc,glybera,929881-05-0,sem CID no PubChem
+atc,golimumab,476181-74-5,sem CID no PubChem
+atc,guar gum,9000-30-0,sem CID no PubChem
+atc,gum karaya,9000-36-6,sem CID no PubChem
+atc,guselkumab,1350289-85-8,sem CID no PubChem
+atc,heparin,9041-08-1,sem CID no PubChem
+atc,human fibrinogen,9001-32-5,sem CID no PubChem
+atc,human serum albumin,9006-53-5,sem CID no PubChem
+atc,Hyaluronan sodium,9067-32-7,sem CID no PubChem
+atc,hyaluronidase (ovine),488712-31-8,sem CID no PubChem
+atc,ibalizumab,680188-33-4,sem CID no PubChem
+atc,ichtasol,12542-33-5,sem CID no PubChem
+atc,Idarucizumab,1362509-93-0,sem CID no PubChem
+atc,idursulfase,50936-59-9,sem CID no PubChem
+atc,imiglucerase,154248-97-2,sem CID no PubChem
+atc,inclisiran,1639324-58-5,sem CID no PubChem
+atc,indium (111In) imciromab,126132-83-0,sem CID no PubChem
+atc,indium (111In) satumomab pendetide,144058-40-2,sem CID no PubChem
+atc,infliximab,170277-31-3,sem CID no PubChem
+atc,inotuzumab ozogamicin,635715-01-4,sem CID no PubChem
+atc,interferon,9008-11-1,sem CID no PubChem
+atc,"interferon Alfa-2a, recombinant",77907-69-8,sem CID no PubChem
+atc,interferon alfa-n1,74899-72-2,sem CID no PubChem
+atc,interferon alfacon-1,118390-30-0,sem CID no PubChem
+atc,interferon beta-1a,145258-61-3,sem CID no PubChem
+atc,interferon beta-1b,145155-23-3,sem CID no PubChem
+atc,interferon gamma-1b,82115-62-6,sem CID no PubChem
+atc,ipilimumab,477202-00-9,sem CID no PubChem
+atc,ixekizumab,1143503-69-8,sem CID no PubChem
+atc,kallidinogenase,9001-01-8,sem CID no PubChem
+atc,lanadelumab,1426055-14-2,sem CID no PubChem
+atc,laronidase,210589-09-6,sem CID no PubChem
+atc,lavender oil,8000-28-0,sem CID no PubChem
+atc,lenograstim,135968-09-1,sem CID no PubChem
+atc,lipegfilgrastim,1117844-87-7,sem CID no PubChem
+atc,liquid paraffin,8012-95-1,sem CID no PubChem
+atc,lumasiran,1834610-13-7,sem CID no PubChem
+atc,lutropin alfa,152923-57-4,sem CID no PubChem
+atc,mecasermin,68562-41-4,sem CID no PubChem
+atc,menotropin,61489-71-2,sem CID no PubChem
+atc,mepolizumab,196078-29-2,sem CID no PubChem
+atc,Methoxy polyethylene glycol-epoetin beta,677324-53-7,sem CID no PubChem
+atc,metreleptin,186018-45-1,sem CID no PubChem
+atc,mogamulizumab,1159266-37-1,sem CID no PubChem
+atc,molgramostim,99283-10-0,sem CID no PubChem
+atc,moroctocog alfa,284036-24-4,sem CID no PubChem
+atc,Motavizumab,677010-34-3,sem CID no PubChem
+atc,muromonab,140608-64-6,sem CID no PubChem
+atc,nadroparin,9041-08-1,sem CID no PubChem
+atc,natalizumab,189261-10-7,sem CID no PubChem
+atc,Nebacumab,138661-01-5,sem CID no PubChem
+atc,necitumumab,906805-06-9,sem CID no PubChem
+atc,nivolumab,946414-94-4,sem CID no PubChem
+atc,obiltoxaximab,1351337-07-9,sem CID no PubChem
+atc,obinutuzumab,949142-50-1,sem CID no PubChem
+atc,ocrelizumab,637334-45-3,sem CID no PubChem
+atc,ocriplasmin,1048016-09-6,sem CID no PubChem
+atc,ofatumumab,679818-59-8,sem CID no PubChem
+atc,olaratumab,1024603-93-7,sem CID no PubChem
+atc,omalizumab,242138-07-4,sem CID no PubChem
+atc,opium,8008-60-4,sem CID no PubChem
+atc,oprelvekin,145941-26-0,sem CID no PubChem
+atc,paclitaxel poliglumex,263351-82-2,sem CID no PubChem
+atc,palifermin,162394-19-6,sem CID no PubChem
+atc,palivizumab,188039-54-5,sem CID no PubChem
+atc,panitumumab,339177-26-3,sem CID no PubChem
+atc,papazole,59947-86-3,sem CID no PubChem
+atc,parnaparin,91449-79-5,sem CID no PubChem
+atc,patiromer,1260643-52-4,sem CID no PubChem
+atc,patisiran,1420706-45-1,sem CID no PubChem
+atc,pegaspargase,130167-69-0,sem CID no PubChem
+atc,pegfilgrastim,208265-92-3,sem CID no PubChem
+atc,peginesatide,913976-27-9,sem CID no PubChem
+atc,peginterferon alfa-2a,198153-51-4,sem CID no PubChem
+atc,peginterferon alfa-2b,215647-85-1,sem CID no PubChem
+atc,peginterferon beta-1a,1211327-92-2,sem CID no PubChem
+atc,pegloticase,885051-90-1,sem CID no PubChem
+atc,pegvisomant,218620-50-9,sem CID no PubChem
+atc,pepsin,9001-75-6,sem CID no PubChem
+atc,pertuzumab,380610-27-5,sem CID no PubChem
+atc,Pfizer–BioNTech COVID-19 vaccine,2417899-77-3,sem CID no PubChem
+atc,Policosanol,142583-61-7,sem CID no PubChem
+atc,polycarbophil calcium,9003-97-8,sem CID no PubChem
+atc,polydimethylsiloxane,63148-62-9,sem CID no PubChem
+atc,polyethylene glycol,25322-68-3,sem CID no PubChem
+atc,prostaglandins,11000-26-3,sem CID no PubChem
+atc,protamine,9012-00-4,sem CID no PubChem
+atc,radium ra-223 dichloride,444811-40-9,sem CID no PubChem
+atc,ramucirumab,947687-13-0,sem CID no PubChem
+atc,ranibizumab,347396-82-1,sem CID no PubChem
+atc,rasburicase,134774-45-1,sem CID no PubChem
+atc,raxibacumab,565451-13-0,sem CID no PubChem
+atc,reslizumab,241473-69-8,sem CID no PubChem
+atc,reteplase,133652-38-7,sem CID no PubChem
+atc,reviparin,9041-08-1,sem CID no PubChem
+atc,rilonacept,501081-76-1,sem CID no PubChem
+atc,rituximab,174722-31-7,sem CID no PubChem
+atc,romiplostim,267639-76-9,sem CID no PubChem
+atc,romosozumab,909395-70-6,sem CID no PubChem
+atc,sacrosidase,85897-35-4,sem CID no PubChem
+atc,sarilumab,1189541-98-7,sem CID no PubChem
+atc,Saruplase,99149-95-8,sem CID no PubChem
+atc,sebelipase alfa,1276027-63-4,sem CID no PubChem
+atc,siltuximab,541502-14-1,sem CID no PubChem
+atc,sinecatechins,188265-33-0,sem CID no PubChem
+atc,sipuleucel-T,917381-47-6,sem CID no PubChem
+atc,sirukumab,1194585-53-9,sem CID no PubChem
+atc,sulglicotide,54182-59-1,sem CID no PubChem
+atc,syrup of ipecac,8012-96-2,sem CID no PubChem
+atc,taliglucerase alfa,37228-64-1,sem CID no PubChem
+atc,talimogene laherparepvec,1187560-31-1,sem CID no PubChem
+atc,tasonermin,94948-59-1,sem CID no PubChem
+atc,technetium (99mTc) sulesomab,167747-19-5,sem CID no PubChem
+atc,technetium (99mTc) tilmanocept,1262984-82-6,sem CID no PubChem
+atc,Technetium (99mTc) votumumab,148189-70-2,sem CID no PubChem
+atc,tenecteplase,191588-94-0,sem CID no PubChem
+atc,thyroid-stimulating hormone,9002-71-5,sem CID no PubChem
+atc,thyrotropin alfa,194100-83-9,sem CID no PubChem
+atc,tildrakizumab,1326244-10-3,sem CID no PubChem
+atc,tinzaparin,9041-08-1,sem CID no PubChem
+atc,tocilizumab,375823-41-9,sem CID no PubChem
+atc,tositumomab,192391-48-3,sem CID no PubChem
+atc,trastuzumab,180288-69-1,sem CID no PubChem
+atc,trypsin,9002-07-7,sem CID no PubChem
+atc,ustekinumab,815610-63-0,sem CID no PubChem
+atc,vedolizumab,943609-66-3,sem CID no PubChem
+atc,velaglucerase alfa,884604-91-5,sem CID no PubChem
+atc,verteporfin,129497-78-5,sem CID no PubChem
+eml,Adalimumab,,sem CID no PubChem
+eml,Alcohol based hand rub,,sem CID no PubChem
+eml,Alteplase,,sem CID no PubChem
+eml,Amodiaquine - sulfadoxine,,sem CID no PubChem
+eml,Ansuvimab,,sem CID no PubChem
+eml,Anti-rabies virus monoclonal antibodies,,sem CID no PubChem
+eml,Artesunate - sulfadoxine,,sem CID no PubChem
+eml,Asparaginase,,sem CID no PubChem
+eml,Atezolizumab,,sem CID no PubChem
+eml,Atoltivimab,,sem CID no PubChem
+eml,Beractant,,sem CID no PubChem
+eml,Bevacizumab,,sem CID no PubChem
+eml,Blinatumomab,,sem CID no PubChem
+eml,Calamine,,sem CID no PubChem
+eml,Cemiplimab,,sem CID no PubChem
+eml,Certolizumab pegol,,sem CID no PubChem
+eml,Coal tar,,sem CID no PubChem
+eml,Condoms,,sem CID no PubChem
+eml,Copper-containing intrauterine device,,sem CID no PubChem
+eml,Cryoprecipitate,,sem CID no PubChem
+eml,Cryoprecipitate,,sem CID no PubChem
+eml,Dalteparin,,sem CID no PubChem
+eml,Darbepoetin alfa,,sem CID no PubChem
+eml,Dextran 70,,sem CID no PubChem
+eml,Diaphragms,,sem CID no PubChem
+eml,Dulaglutide,,sem CID no PubChem
+eml,Emicizumab,,sem CID no PubChem
+eml,Enoxaparin,,sem CID no PubChem
+eml,Epoetin beta,,sem CID no PubChem
+eml,Epoetin theta,,sem CID no PubChem
+eml,Erythropoiesis-stimulating agents,,sem CID no PubChem
+eml,Etanercept,,sem CID no PubChem
+eml,Etonogestrel-releasing implant,,sem CID no PubChem
+eml,Filgrastim,,sem CID no PubChem
+eml,Fresh-frozen plasma,,sem CID no PubChem
+eml,Glass ionomer cement,,sem CID no PubChem
+eml,Glatiramer acetate,,sem CID no PubChem
+eml,Golimumab,,sem CID no PubChem
+eml,Infliximab,,sem CID no PubChem
+eml,Ivermectin,,sem CID no PubChem
+eml,Levonorgestrel-releasing implant,,sem CID no PubChem
+eml,maftivimab,,sem CID no PubChem
+eml,Medicines for COVID-19,,sem CID no PubChem
+eml,Methoxy polyethylene glycol-epoetin beta,,sem CID no PubChem
+eml,Multiple micronutrient powder,,sem CID no PubChem
+eml,Multiple micronutrient supplement,,sem CID no PubChem
+eml,Nadroparin,,sem CID no PubChem
+eml,Nicotine replacement therapy,,sem CID no PubChem
+eml,Nivolumab,,sem CID no PubChem
+eml,odesivimab,,sem CID no PubChem
+eml,Oral rehydration salts,,sem CID no PubChem
+eml,Oral rehydration salts - zinc sulfate,,sem CID no PubChem
+eml,Pancreatic enzymes,,sem CID no PubChem
+eml,Pegaspargase,,sem CID no PubChem
+eml,Pegfilgrastim,,sem CID no PubChem
+eml,Pembrolizumab,,sem CID no PubChem
+eml,Platelets,,sem CID no PubChem
+eml,Polygeline,,sem CID no PubChem
+eml,Polymyxin B,,sem CID no PubChem
+eml,Porcatant alfa,,sem CID no PubChem
+eml,Progesterone vaginal ring,,sem CID no PubChem
+eml,Protamine sulfate,,sem CID no PubChem
+eml,Rasburicase,,sem CID no PubChem
+eml,Ready to use therapeutic food,,sem CID no PubChem
+eml,Realgar-indigo naturalis formulation,,sem CID no PubChem
+eml,Red blood cells,,sem CID no PubChem
+eml,Resin-based composite,,sem CID no PubChem
+eml,Resin-based composite,,sem CID no PubChem
+eml,Rituximab,,sem CID no PubChem
+eml,Streptokinase,,sem CID no PubChem
+eml,"Sunscreen, broad-spectrum",,sem CID no PubChem
+eml,Trastuzumab,,sem CID no PubChem
+eml,Ustekinumab,,sem CID no PubChem
+eml,Whole blood,,sem CID no PubChem
+excipiente,acacia,9000-01-5,sem CID no PubChem
+excipiente,acetato de celulose,9004-35-7,sem CID no PubChem
+excipiente,acetato de polivinila,9003-20-7,sem CID no PubChem
+excipiente,acetato de vinila,,sem CID no PubChem
+excipiente,ácido hidroxetilpiperazinaetanossulfônico,,sem CID no PubChem
+excipiente,acrylic acid-2-ethylhexyl acrylate-2-hydroxyethyl acrylate-vinyl acetate copolymer (for duro-tak 87-2070),50862-46-9,sem CID no PubChem
+excipiente,albumin human,9048-46-8,sem CID no PubChem
+excipiente,álcool de lanolina,8027-33-6,sem CID no PubChem
+excipiente,álcool de lanolina acetilada,61788-49-6,sem CID no PubChem
+excipiente,alginic acid,9005-32-7,sem CID no PubChem
+excipiente,almond oil,8007-69-0,sem CID no PubChem
+excipiente,aluminum starch octenylsuccinate,9087-61-0,sem CID no PubChem
+excipiente,amidoctenilsuccinato de alumínio,9087-61-0,sem CID no PubChem
+excipiente,amidoctenilsuccinato de sódio,66829-29-6,sem CID no PubChem
+excipiente,ammonio methacrylate copolymer type a,33434-24-1,sem CID no PubChem
+excipiente,ammonio methacrylate copolymer type b,33434-24-1,sem CID no PubChem
+excipiente,anise,84775-42-8,sem CID no PubChem
+excipiente,anise oil,8007-70-3,sem CID no PubChem
+excipiente,apricot kernel oil peg-6 esters,,sem CID no PubChem
+excipiente,beef tallow,61789-97-7,sem CID no PubChem
+excipiente,benzoin resin,9000-05-9,sem CID no PubChem
+excipiente,black currant,68606-81-5,sem CID no PubChem
+excipiente,brown iron oxide,52357-70-7,sem CID no PubChem
+excipiente,butyl ester of methyl vinyl ether/maleic anhydride copolymer (125000 mw),25119-68-0,sem CID no PubChem
+excipiente,butyl methacrylate and methyl methacrylate copolymer (3:1; 150000 mw),25608-33-7,sem CID no PubChem
+excipiente,calcium polycarbophil,126040-58-2,sem CID no PubChem
+excipiente,canada balsam,8007-47-4,sem CID no PubChem
+excipiente,candelilla wax,8006-44-8,sem CID no PubChem
+excipiente,caprilocaprato de polioxilglicerídeos,412040-88-1,sem CID no PubChem
+excipiente,caprylic/capric/succinic triglyceride,97708-73-1,sem CID no PubChem
+excipiente,caprylocaproyl polyoxylglycerides 8,361459-38-3,sem CID no PubChem
+excipiente,carbomer copolymer type a (allyl pentaerythritol crosslinked),9007-20-9,sem CID no PubChem
+excipiente,carbomer copolymer type b (allyl pentaerythritol crosslinked),138789-85-2,sem CID no PubChem
+excipiente,carbomer copolymer type c (allyl pentaerythritol crosslinked),146701-61-3,sem CID no PubChem
+excipiente,carbomer homopolymer,9007-20-9,sem CID no PubChem
+excipiente,carbomer homopolymer type b (allyl pentaerythritol crosslinked),9007-20-9,sem CID no PubChem
+excipiente,carbomer homopolymer type b (allyl pentaerythritol or allyl sucrose crosslinked),57916-92-4,sem CID no PubChem
+excipiente,carbomer homopolymer type b (allyl sucrose crosslinked),9007-20-9,sem CID no PubChem
+excipiente,carboxymethylcellulose,9000-11-7,sem CID no PubChem
+excipiente,carboxymethylcellulose calcium,9050-04-8,sem CID no PubChem
+excipiente,carmelose,9000-11-7,sem CID no PubChem
+excipiente,carnauba wax,8015-86-9,sem CID no PubChem
+excipiente,carrageenan,773852-40-7,sem CID no PubChem
+excipiente,carrageenan calcium,9049-05-2,sem CID no PubChem
+excipiente,carrageenan sodium,12698-90-7,sem CID no PubChem
+excipiente,castor oil,8001-79-4,sem CID no PubChem
+excipiente,"cellaburate (mw 65000, 17% butyryl, 30% acetyl)",9004-36-8,sem CID no PubChem
+excipiente,cellulose acetate,9004-35-7,sem CID no PubChem
+excipiente,"cellulose, oxidized",9032-53-5,sem CID no PubChem
+excipiente,celulose microcristalina silicificada,,sem CID no PubChem
+excipiente,cera microcristalina,63231-60-7,sem CID no PubChem
+excipiente,ceteareth-12,68439-49-6,sem CID no PubChem
+excipiente,ceteareth-15,68439-49-6,sem CID no PubChem
+excipiente,ceteareth-30,68439-49-6,sem CID no PubChem
+excipiente,cetostearyl alcohol,67762-27-0,sem CID no PubChem
+excipiente,cetyl esters wax,,sem CID no PubChem
+excipiente,cherry,,sem CID no PubChem
+excipiente,chondrus crispus,,sem CID no PubChem
+excipiente,cinnamon,,sem CID no PubChem
+excipiente,cinnamon oil,8015-91-6,sem CID no PubChem
+excipiente,citrus sinensis flower oil,8008-57-9,sem CID no PubChem
+excipiente,clove oil,8015-97-2,sem CID no PubChem
+excipiente,coco diethanolamide,61791-31-9,sem CID no PubChem
+excipiente,coco monoethanolamide,68140-00-1,sem CID no PubChem
+excipiente,cocoa,,sem CID no PubChem
+excipiente,cocoa butter,8002-31-1,sem CID no PubChem
+excipiente,cococaprilocaprato,,sem CID no PubChem
+excipiente,coconut acid,67701-05-7,sem CID no PubChem
+excipiente,coconut oil,8001-31-8,sem CID no PubChem
+excipiente,coffee bean,,sem CID no PubChem
+excipiente,cola nut,68916-19-8,sem CID no PubChem
+excipiente,copolímero de acetato de vinila e etileno,24937-78-8,sem CID no PubChem
+excipiente,copolímero de acetato e ftalato de vinila,34481-48-6,sem CID no PubChem
+excipiente,copolímero de ácido acrílico e divinilbenzeno,9052-45-3,sem CID no PubChem
+excipiente,copolímero de ácido metacrílico e acrilato de etila,25212-88-8,sem CID no PubChem
+excipiente,copolímero de ácido metacrílico e metacrilato de metila,25086-15-1,sem CID no PubChem
+excipiente,copolímero de ácido metacrílico e metacrilato de metila (1:2),,sem CID no PubChem
+excipiente,copolímero de acrilamida e acriloildimetiltaurato de sódio,38193-60-1,sem CID no PubChem
+excipiente,copolímero de acrilato de etila e metacrilato de metila (2:1),9010-88-2,sem CID no PubChem
+excipiente,"copolímero de acrilato de etila, metacrilato de cloreto de trimetilamônio de etila e metacrilato de metila",33434-24-1,sem CID no PubChem
+excipiente,copolímero de acriloildimetiltaurato de sódio e acrilato de hidroxietila,111286-86-3,sem CID no PubChem
+excipiente,copolímero de álcool polivinílico e macrogol,96734-39-3,sem CID no PubChem
+excipiente,copolímero de dimetacrilato de etilenoglicol e metacrilato de metila,25777-71-3,sem CID no PubChem
+excipiente,copolímero de maleato de monobutila e metoxieteno,25119-68-0,sem CID no PubChem
+excipiente,copolímero de maleato de monoetila e metoxieteno,25087-06-3,sem CID no PubChem
+excipiente,"copolímero de metacrilato de butila, metacrilato de dimetilaminoetila e metacrilato de metila",24938-16-7,sem CID no PubChem
+excipiente,"copolímero de polietilenoglicol, acetato de polivinila e polivinilcaprolactama",936030-92-1,sem CID no PubChem
+excipiente,"copolímero em bloco de estireno, isopreno e estireno",700836-36-8,sem CID no PubChem
+excipiente,copovidone k25-31,25086-89-9,sem CID no PubChem
+excipiente,coriander oil,8008-52-4,sem CID no PubChem
+excipiente,corn oil,8001-30-7,sem CID no PubChem
+excipiente,corn syrup,8029-43-4,sem CID no PubChem
+excipiente,cottonseed oil,68308-51-0,sem CID no PubChem
+excipiente,croscarmellose,,sem CID no PubChem
+excipiente,croscarmellose sodium,74811-65-7,sem CID no PubChem
+excipiente,croscarmelose sódica,74811-65-7,sem CID no PubChem
+excipiente,crospolímero de dimeticona,213629-14-2,sem CID no PubChem
+excipiente,crospovidona,9003-39-8,sem CID no PubChem
+excipiente,crospovidone,9003-39-8,sem CID no PubChem
+excipiente,cyclomethicone,69430-24-6,sem CID no PubChem
+excipiente,d&c red no. 30 aluminum lake,1342-90-1,sem CID no PubChem
+excipiente,d&c yellow no. 10,8004-92-0,sem CID no PubChem
+excipiente,desacilmonofosforil lipídio A de Salmonella minnesota,,sem CID no PubChem
+excipiente,detosu/triethylene glycol/triethylene glycol polyglycolide copolymer,,sem CID no PubChem
+excipiente,dextran 40,9004-54-0,sem CID no PubChem
+excipiente,dextrates,,sem CID no PubChem
+excipiente,dextratos,39404-33-6,sem CID no PubChem
+excipiente,diatomaceous earth,61790-53-2,sem CID no PubChem
+excipiente,dicaprilocaprato de propilenoglicol,,sem CID no PubChem
+excipiente,diestearato de glicerila,1323-83-7,sem CID no PubChem
+excipiente,diestearato de polipropilenoglicol 20 metilglicopiranosídeo,93821-74-0,sem CID no PubChem
+excipiente,dimethicone 100,9006-65-9,sem CID no PubChem
+excipiente,dimethicone 12500,9006-65-9,sem CID no PubChem
+excipiente,dimethicone 20,9006-65-9,sem CID no PubChem
+excipiente,dimethicone 200,9006-65-9,sem CID no PubChem
+excipiente,dimethiconol/trimethylsiloxysilicate crosspolymer (40/60 w/w; 1000000 pa.s),,sem CID no PubChem
+excipiente,dimethylaminoethyl methacrylate - butyl methacrylate - methyl methacrylate copolymer,24938-16-7,sem CID no PubChem
+excipiente,disodium cocoamphodiacetate,68650-39-5,sem CID no PubChem
+excipiente,ditetradecilmetoxipolietilenoglicolacetamida,1849616-42-7,sem CID no PubChem
+excipiente,dl-lactide homopolymer 14000 acid,26680-10-4,sem CID no PubChem
+excipiente,estearato de macrogol 30,,sem CID no PubChem
+excipiente,estearato e palmitato de mono e diglicerídeos,85251-77-0,sem CID no PubChem
+excipiente,ésteres de ácidos graxos de cera montan,73138-45-1,sem CID no PubChem
+excipiente,ésteres etílicos dos ácidos graxos do óleo de papoula iodados,8002-46-8,sem CID no PubChem
+excipiente,ésteres glicerílicos de rosina hidrogenados,65997-13-9,sem CID no PubChem
+excipiente,éter polipropilenoglicol monoestearílico,25231-21-4,sem CID no PubChem
+excipiente,éter sulfobutílico sódico betaciclodextrina,182410-00-0,sem CID no PubChem
+excipiente,ethyl acrylate and methyl methacrylate copolymer (2:1; 600000 mw),9010-88-2,sem CID no PubChem
+excipiente,ethyl acrylate and methyl methacrylate copolymer (2:1; 750000 mw),9010-88-2,sem CID no PubChem
+excipiente,ethyl acrylate and methyl methacrylate copolymer dispersion (2:1; 750000 mw 30% aqueous),9010-88-2,sem CID no PubChem
+excipiente,ethyl acrylate and methyl methacrylate copolymer dispersion (2:1; 750000 mw 40% aqueous),9010-88-2,sem CID no PubChem
+excipiente,ethylene-vinyl acetate copolymer (28% vinyl acetate),24937-78-8,sem CID no PubChem
+excipiente,ethylene-vinyl acetate copolymer (9% vinylacetate),24937-78-8,sem CID no PubChem
+excipiente,etilcarmelose,37205-99-5,sem CID no PubChem
+excipiente,eucalyptus oil,8000-48-4,sem CID no PubChem
+excipiente,fosfato de alumínio terc-hidratado,1117729-44-8,sem CID no PubChem
+excipiente,fração insaponificável do óleo de abacate,,sem CID no PubChem
+excipiente,fração insaponificável do óleo de soja,,sem CID no PubChem
+excipiente,gelatin,9000-70-8,sem CID no PubChem
+excipiente,gellan gum (low acyl),71010-52-1,sem CID no PubChem
+excipiente,glicerídeos de ácidos graxos saturados,,sem CID no PubChem
+excipiente,glicerídeos de óleo de milho,85536-08-9,sem CID no PubChem
+excipiente,glicofurol,31692-85-0,sem CID no PubChem
+excipiente,glyceryl monocaprylocaprate,91052-46-9,sem CID no PubChem
+excipiente,glyceryl oleate,37220-82-9,sem CID no PubChem
+excipiente,glyceryl stearate/peg-100 stearate,84750-06-1,sem CID no PubChem
+excipiente,glycol cetearate,,sem CID no PubChem
+excipiente,goma adragante,9000-65-1,sem CID no PubChem
+excipiente,goma gelana,71010-52-1,sem CID no PubChem
+excipiente,goma guar,39421-75-5,sem CID no PubChem
+excipiente,guar gum,9000-30-0,sem CID no PubChem
+excipiente,hard fat,,sem CID no PubChem
+excipiente,hialuronidase humana recombinante,757971-58-7,sem CID no PubChem
+excipiente,hidroxiestearato de macrogol 15,70142-34-6,sem CID no PubChem
+excipiente,hidroxipropilbetaciclodextrina,128446-35-5,sem CID no PubChem
+excipiente,high density polyethylene,9002-88-4,sem CID no PubChem
+excipiente,high fructose corn syrup,,sem CID no PubChem
+excipiente,hiprolose de baixa substituição,,sem CID no PubChem
+excipiente,hydrogenated castor oil,8001-78-3,sem CID no PubChem
+excipiente,hydrogenated coconut oil,84836-98-6,sem CID no PubChem
+excipiente,hydrogenated cottonseed oil,68334-00-9,sem CID no PubChem
+excipiente,hydrogenated palm oil,68514-74-9,sem CID no PubChem
+excipiente,hydrogenated soybean lecithin,308068-11-3,sem CID no PubChem
+excipiente,hydrogenated soybean oil,8016-70-4,sem CID no PubChem
+excipiente,hydrogenated starch hydrolysate,68425-17-2,sem CID no PubChem
+excipiente,hydroxyethyl cellulose (100 mpa.s at 2%),,sem CID no PubChem
+excipiente,hydroxyethyl ethylcellulose,9004-58-4,sem CID no PubChem
+excipiente,hydroxymethyl cellulose,37353-59-6,sem CID no PubChem
+excipiente,hydroxypropyl cellulose,9004-64-2,sem CID no PubChem
+excipiente,hydroxypropyl cellulose (110000 wamw),9004-64-2,sem CID no PubChem
+excipiente,hydroxypropyl cellulose (160000 wamw),9004-64-2,sem CID no PubChem
+excipiente,hydroxypropyl cellulose (1600000 wamw),9004-64-2,sem CID no PubChem
+excipiente,hydroxypropyl cellulose (20000 wamw),9004-64-2,sem CID no PubChem
+excipiente,hydroxypropyl cellulose (430000 wamw),9004-64-2,sem CID no PubChem
+excipiente,hydroxypropyl cellulose (45000 wamw),9004-64-2,sem CID no PubChem
+excipiente,hydroxypropyl cellulose (650000 wamw),9004-64-2,sem CID no PubChem
+excipiente,hydroxypropyl cellulose (70000 wamw),9004-64-2,sem CID no PubChem
+excipiente,hydroxypropyl cellulose (90000 wamw),9004-64-2,sem CID no PubChem
+excipiente,hypromellose,9004-65-3,sem CID no PubChem
+excipiente,hypromellose 2208 (100 mpa.s),9004-65-3,sem CID no PubChem
+excipiente,hypromellose 2208 (100000 mpa.s),9004-65-3,sem CID no PubChem
+excipiente,hypromellose 2208 (1500 mpa.s),9004-65-3,sem CID no PubChem
+excipiente,hypromellose 2208 (15000 mpa.s),9004-65-3,sem CID no PubChem
+excipiente,hypromellose 2208 (200000 mpa.s),9004-65-3,sem CID no PubChem
+excipiente,hypromellose 2208 (3 mpa.s),9004-65-3,sem CID no PubChem
+excipiente,hypromellose 2208 (35000 mpa.s),9004-65-3,sem CID no PubChem
+excipiente,hypromellose 2208 (4 mpa.s),9004-65-3,sem CID no PubChem
+excipiente,hypromellose 2208 (4000 mpa.s),9004-65-3,sem CID no PubChem
+excipiente,hypromellose 2906 (4 mpa.s),9004-65-3,sem CID no PubChem
+excipiente,hypromellose 2906 (4000 mpa.s),9004-65-3,sem CID no PubChem
+excipiente,hypromellose 2906 (50 mpa.s),9004-65-3,sem CID no PubChem
+excipiente,hypromellose 2910 (10000 mpa.s),9004-65-3,sem CID no PubChem
+excipiente,hypromellose 2910 (15 mpa.s),9004-65-3,sem CID no PubChem
+excipiente,hypromellose 2910 (15000 mpa.s),9004-65-3,sem CID no PubChem
+excipiente,hypromellose 2910 (3 mpa.s),9004-65-3,sem CID no PubChem
+excipiente,hypromellose 2910 (4000 mpa.s),9004-65-3,sem CID no PubChem
+excipiente,hypromellose 2910 (5 mpa.s),9004-65-3,sem CID no PubChem
+excipiente,hypromellose 2910 (6 mpa.s),9004-65-3,sem CID no PubChem
+excipiente,icodextrin,337376-15-5,sem CID no PubChem
+excipiente,iso-hexadecano,60908-77-2,sem CID no PubChem
+excipiente,kollicoat sr 30d,9003-20-7,sem CID no PubChem
+excipiente,kollidon sr,264876-68-8,sem CID no PubChem
+excipiente,lanolin,8020-84-6,sem CID no PubChem
+excipiente,lanolin alcohols,8027-33-6,sem CID no PubChem
+excipiente,lanolin oil,70321-63-0,sem CID no PubChem
+excipiente,laranja urucum 160b,1393-63-1,sem CID no PubChem
+excipiente,laureth-23,9002-92-0,sem CID no PubChem
+excipiente,laureth-4,9002-92-0,sem CID no PubChem
+excipiente,lauroyl peg-32 glycerides,121548-04-7,sem CID no PubChem
+excipiente,lavender oil,8000-28-0,sem CID no PubChem
+excipiente,lecitina,8002-43-5,sem CID no PubChem
+excipiente,"lemon oil, cold pressed",8008-56-8,sem CID no PubChem
+excipiente,light mineral oil,92062-35-6,sem CID no PubChem
+excipiente,"lime oil, cold pressed",8008-26-2,sem CID no PubChem
+excipiente,liquefied petroleum gas,102767-64-6,sem CID no PubChem
+excipiente,liquid petroleum,8002-05-9,sem CID no PubChem
+excipiente,locust bean gum,9000-40-2,sem CID no PubChem
+excipiente,low-substituted hydroxypropyl cellulose,9004-64-2,sem CID no PubChem
+excipiente,low-substituted hydroxypropyl cellulose (11% hydroxypropyl; 100000 mw),9004-64-2,sem CID no PubChem
+excipiente,low-substituted hydroxypropyl cellulose (11% hydroxypropyl; 120000 mw),9004-64-2,sem CID no PubChem
+excipiente,low-substituted hydroxypropyl cellulose (11% hydroxypropyl; 130000 mw),9004-64-2,sem CID no PubChem
+excipiente,low-substituted hydroxypropyl cellulose (11% hydroxypropyl; 140000 mw),9004-64-2,sem CID no PubChem
+excipiente,low-substituted hydroxypropyl cellulose (8% hydroxypropyl; 120000 mw),9004-64-2,sem CID no PubChem
+excipiente,low-substituted hydroxypropyl cellulose (8% hydroxypropyl: 140000 mw),9004-64-2,sem CID no PubChem
+excipiente,maltitol líquido,,sem CID no PubChem
+excipiente,maltodextrin,9050-36-6,sem CID no PubChem
+excipiente,maltodextrina,9050-36-6,sem CID no PubChem
+excipiente,marrom caramelo 150a,8028-89-5,sem CID no PubChem
+excipiente,methacrylic acid - ethyl acrylate copolymer (1:1) type a,25212-88-8,sem CID no PubChem
+excipiente,methacrylic acid - methyl methacrylate copolymer (1:1),25086-15-1,sem CID no PubChem
+excipiente,methacrylic acid - methyl methacrylate copolymer (1:2),25086-15-1,sem CID no PubChem
+excipiente,methylcellulose,9004-67-5,sem CID no PubChem
+excipiente,methylcellulose (15 mpa.s),9004-67-5,sem CID no PubChem
+excipiente,methylcellulose (400 mpa.s),9004-67-5,sem CID no PubChem
+excipiente,methylcellulose (4000 mpa.s),9004-67-5,sem CID no PubChem
+excipiente,metoxipolietilenopropilcarbamato de dimiristilglicerila,1019000-64-6,sem CID no PubChem
+excipiente,microcrystalline cellulose,9004-34-6,sem CID no PubChem
+excipiente,microcrystalline wax,8063-08-9,sem CID no PubChem
+excipiente,milk protein concentrate,,sem CID no PubChem
+excipiente,modified corn starch (1-octenyl succinic anhydride),,sem CID no PubChem
+excipiente,monocaprilato de propilenoglicol,31565-12-5,sem CID no PubChem
+excipiente,monocaprilocaprato de glicerila,,sem CID no PubChem
+excipiente,montan wax,8002-53-7,sem CID no PubChem
+excipiente,noncrystallizing sorbitol solution,,sem CID no PubChem
+excipiente,nonoxynol-40,26027-38-3,sem CID no PubChem
+excipiente,nutmeg oil,8008-45-5,sem CID no PubChem
+excipiente,octoxynol-40,9036-19-5,sem CID no PubChem
+excipiente,oleato de poliglicerila,9007-48-1,sem CID no PubChem
+excipiente,óleo de algodão hidrogenado,68334-00-9,sem CID no PubChem
+excipiente,óleo de amêndoas,8007-69-0,sem CID no PubChem
+excipiente,óleo de amendoim,8002-03-7,sem CID no PubChem
+excipiente,óleo de coco,8001-31-8,sem CID no PubChem
+excipiente,óleo de colza,8002-13-9,sem CID no PubChem
+excipiente,óleo de colza hidrogenado,84681-71-0,sem CID no PubChem
+excipiente,óleo de cravo,8000-34-8,sem CID no PubChem
+excipiente,óleo de eucalipto,84625-32-1,sem CID no PubChem
+excipiente,óleo de gergelim,8008-74-0,sem CID no PubChem
+excipiente,óleo de girassol,8001-21-6,sem CID no PubChem
+excipiente,óleo de laranja,68647-72-3,sem CID no PubChem
+excipiente,óleo de lavanda,8000-28-0,sem CID no PubChem
+excipiente,óleo de limão,8008-56-8,sem CID no PubChem
+excipiente,óleo de menta arvensis,68917-18-0,sem CID no PubChem
+excipiente,óleo de menta piperita,84082-70-2,sem CID no PubChem
+excipiente,óleo de milho,8001-30-7,sem CID no PubChem
+excipiente,óleo de oliva,8001-25-0,sem CID no PubChem
+excipiente,óleo de rícino etoxilado,61791-12-6,sem CID no PubChem
+excipiente,óleo de soja,8001-22-7,sem CID no PubChem
+excipiente,oleth-20,9004-98-2,sem CID no PubChem
+excipiente,olive oil,8001-25-0,sem CID no PubChem
+excipiente,opacode ns-78-17821 wb black,,sem CID no PubChem
+excipiente,opacode s-1-1666 red,,sem CID no PubChem
+excipiente,opacode s-1-17822 black,,sem CID no PubChem
+excipiente,opacode s-1-17823 black,,sem CID no PubChem
+excipiente,opacode s-1-8115 black,,sem CID no PubChem
+excipiente,opadry 03b14436 pink,,sem CID no PubChem
+excipiente,opadry 03b28796 white,,sem CID no PubChem
+excipiente,opadry 03b57519 grey,,sem CID no PubChem
+excipiente,opadry 03f82726 yellow,,sem CID no PubChem
+excipiente,opadry 04f58804 white,,sem CID no PubChem
+excipiente,opadry 12b58900 white,,sem CID no PubChem
+excipiente,opadry 85f19250 clear,,sem CID no PubChem
+excipiente,opadry amb 80w68912 white,,sem CID no PubChem
+excipiente,opadry ii 33g11938 green,,sem CID no PubChem
+excipiente,opadry ii 33g28707 white,,sem CID no PubChem
+excipiente,opadry ii 85f15642 red,,sem CID no PubChem
+excipiente,opadry ii 85f18378 white,,sem CID no PubChem
+excipiente,opadry ii 85f18422 white,,sem CID no PubChem
+excipiente,opadry ii 85g94065 pink,,sem CID no PubChem
+excipiente,opadry ii red 85g94101,,sem CID no PubChem
+excipiente,opadry ii y-22-7719 white,,sem CID no PubChem
+excipiente,opadry ii y-30-18037 white,,sem CID no PubChem
+excipiente,opadry oy-s-29019 clear,,sem CID no PubChem
+excipiente,opadry ys-1-12726a yellow,,sem CID no PubChem
+excipiente,opadry ys-1-17274a beige,,sem CID no PubChem
+excipiente,opadry ys-1-19025-a clear,,sem CID no PubChem
+excipiente,opadry ys-1-7040 white,,sem CID no PubChem
+excipiente,orange juice,,sem CID no PubChem
+excipiente,orange oil terpeneless,68606-94-0,sem CID no PubChem
+excipiente,"orange oil, cold pressed",8008-57-9,sem CID no PubChem
+excipiente,orange peel,,sem CID no PubChem
+excipiente,palm oil,8002-75-3,sem CID no PubChem
+excipiente,paraffin,8002-74-2,sem CID no PubChem
+excipiente,parafina,8002-74-2,sem CID no PubChem
+excipiente,peanut oil,8002-03-7,sem CID no PubChem
+excipiente,peg-20 methyl glucose sesquistearate,72175-39-4,sem CID no PubChem
+excipiente,peg-20 sorbitan isostearate,66794-58-9,sem CID no PubChem
+excipiente,peg-25 propylene glycol stearate,,sem CID no PubChem
+excipiente,peg-40 castor oil,61791-12-6,sem CID no PubChem
+excipiente,peg-40 sorbitan diisostearate,58205-96-2,sem CID no PubChem
+excipiente,peg-60 hydrogenated castor oil,61788-85-0,sem CID no PubChem
+excipiente,peg-7 linoleoyl glycerides,,sem CID no PubChem
+excipiente,peg-75 lanolin,61790-81-6,sem CID no PubChem
+excipiente,peg/ppg-18/18 dimethicone,68937-55-3,sem CID no PubChem
+excipiente,pegoxol 7 stearate,,sem CID no PubChem
+excipiente,peppermint oil,8006-90-4,sem CID no PubChem
+excipiente,petrolatum,8027-32-5,sem CID no PubChem
+excipiente,pine needle oil (pinus sylvestris),8023-99-2,sem CID no PubChem
+excipiente,pineapple,,sem CID no PubChem
+excipiente,plasacryl t20,862778-65-2,sem CID no PubChem
+excipiente,polacrilin,50602-21-6,sem CID no PubChem
+excipiente,polacrilin potassium,65405-55-2,sem CID no PubChem
+excipiente,polacrilina potássica,65405-55-2,sem CID no PubChem
+excipiente,poli-isobutileno,9003-27-4,sem CID no PubChem
+excipiente,poliacrilato de etil-hexila,9003-77-4,sem CID no PubChem
+excipiente,poliacrilato de metila,9003-21-8,sem CID no PubChem
+excipiente,poliacrilato de sódio,9003-04-7,sem CID no PubChem
+excipiente,policaprolactona,24980-41-4,sem CID no PubChem
+excipiente,polidextrose,68424-04-4,sem CID no PubChem
+excipiente,polidimetilsiloxano,9016-00-6,sem CID no PubChem
+excipiente,polietileno,9002-88-4,sem CID no PubChem
+excipiente,polilactida,26680-10-4,sem CID no PubChem
+excipiente,polipropileno,9003-07-0,sem CID no PubChem
+excipiente,polissacarídeos de soja,68513-95-1,sem CID no PubChem
+excipiente,poly(methyl acrylate-co-methyl methacrylate-co-methacrylic acid 7:3:1; 280000 mw),26936-24-3,sem CID no PubChem
+excipiente,polyacrylic acid (250000 mw),9003-01-4,sem CID no PubChem
+excipiente,polybutene (1400 mw),9003-29-6,sem CID no PubChem
+excipiente,polycarbophil,9003-97-8,sem CID no PubChem
+excipiente,polydextrose,68424-04-4,sem CID no PubChem
+excipiente,polyethylene glycol 1000,25322-68-3,sem CID no PubChem
+excipiente,polyethylene glycol 1450,25322-68-3,sem CID no PubChem
+excipiente,polyethylene glycol 1600,25322-68-3,sem CID no PubChem
+excipiente,polyethylene glycol 300,25322-68-3,sem CID no PubChem
+excipiente,polyethylene glycol 3000,25322-68-3,sem CID no PubChem
+excipiente,polyethylene glycol 3350,25322-68-3,sem CID no PubChem
+excipiente,polyethylene glycol 3500,25322-68-3,sem CID no PubChem
+excipiente,polyethylene glycol 400,25322-68-3,sem CID no PubChem
+excipiente,polyethylene glycol 4000,25322-68-3,sem CID no PubChem
+excipiente,polyethylene glycol 4500,25322-68-3,sem CID no PubChem
+excipiente,polyethylene glycol 600,25322-68-3,sem CID no PubChem
+excipiente,polyethylene glycol 6000,25322-68-3,sem CID no PubChem
+excipiente,polyethylene glycol 8000,25322-68-3,sem CID no PubChem
+excipiente,polyethylene glycol 900,25322-68-3,sem CID no PubChem
+excipiente,polyethylene glycol monomethyl ether 350,9004-74-4,sem CID no PubChem
+excipiente,polyethylene oxide 100000,25322-68-3,sem CID no PubChem
+excipiente,polyethylene oxide 1000000,25322-68-3,sem CID no PubChem
+excipiente,polyethylene oxide 200000,25322-68-3,sem CID no PubChem
+excipiente,polyethylene oxide 2000000,25322-68-3,sem CID no PubChem
+excipiente,polyethylene oxide 4000000,25322-68-3,sem CID no PubChem
+excipiente,polyethylene oxide 5000000,25322-68-3,sem CID no PubChem
+excipiente,polyethylene oxide 600000,25322-68-3,sem CID no PubChem
+excipiente,polyethylene oxide 7000000,25322-68-3,sem CID no PubChem
+excipiente,polyethylene oxide 900000,25322-68-3,sem CID no PubChem
+excipiente,polyisobutylene (1100000 mw),9003-27-4,sem CID no PubChem
+excipiente,polyisobutylene (55000 mw),9003-27-4,sem CID no PubChem
+excipiente,polylactide,26680-10-4,sem CID no PubChem
+excipiente,polyoxyl 20 cetostearyl ether,68439-49-6,sem CID no PubChem
+excipiente,polyoxyl 35 castor oil,61791-12-6,sem CID no PubChem
+excipiente,polyoxyl 40 hydrogenated castor oil,61788-85-0,sem CID no PubChem
+excipiente,polyoxyl 40 stearate type i,,sem CID no PubChem
+excipiente,polypropylene glycol 11 stearyl ether,25231-21-4,sem CID no PubChem
+excipiente,polypropylene glycol 15 stearyl ether,25231-21-4,sem CID no PubChem
+excipiente,polyquaternium-7 (70/30 acrylamide/dadmac; 1600000 mw),26590-05-6,sem CID no PubChem
+excipiente,polysorbate 20,9005-64-5,sem CID no PubChem
+excipiente,polysorbate 40,9005-66-7,sem CID no PubChem
+excipiente,polysorbate 80,9005-65-6,sem CID no PubChem
+excipiente,polystyrene sulfonic acid,9002-23-7,sem CID no PubChem
+excipiente,polyvinyl acetate,9003-20-7,sem CID no PubChem
+excipiente,polyvinyl acetate phthalate,34481-48-6,sem CID no PubChem
+excipiente,polyvinyl alcohol,9002-89-5,sem CID no PubChem
+excipiente,polyvinyl alcohol (94000 mw),9002-89-5,sem CID no PubChem
+excipiente,polyvinyl alcohol/polyvinyl acetate copolymer (8:1; 18000 mw),9002-89-5,sem CID no PubChem
+excipiente,povidone,9003-39-8,sem CID no PubChem
+excipiente,povidone k12,9003-39-8,sem CID no PubChem
+excipiente,povidone k15,9003-39-8,sem CID no PubChem
+excipiente,povidone k17,9003-39-8,sem CID no PubChem
+excipiente,povidone k25,9003-39-8,sem CID no PubChem
+excipiente,povidone k30,9003-39-8,sem CID no PubChem
+excipiente,povidone k90,9003-39-8,sem CID no PubChem
+excipiente,powdered cellulose,9004-34-6,sem CID no PubChem
+excipiente,ppg-12/smdi copolymer,9042-82-4,sem CID no PubChem
+excipiente,ppg-20 methyl glucose ether distearate,93821-74-0,sem CID no PubChem
+excipiente,propylene glycol alginate,9005-37-2,sem CID no PubChem
+excipiente,prosolv odt,2379319-82-9,sem CID no PubChem
+excipiente,protamine sulfate,9009-65-8,sem CID no PubChem
+excipiente,pullulan,9057-02-7,sem CID no PubChem
+excipiente,pululano,9057-02-7,sem CID no PubChem
+excipiente,raspberry juice,8027-46-1,sem CID no PubChem
+excipiente,rosin,8050-09-7,sem CID no PubChem
+excipiente,safflower oil,8001-23-8,sem CID no PubChem
+excipiente,sassafras oil,8006-80-2,sem CID no PubChem
+excipiente,sesame oil,8008-74-0,sem CID no PubChem
+excipiente,shea butter,194043-92-0,sem CID no PubChem
+excipiente,shellac,9000-59-3,sem CID no PubChem
+excipiente,sílica coloidal hidratada,63231-67-4,sem CID no PubChem
+excipiente,sílica coloidal hidrofóbica,,sem CID no PubChem
+excipiente,silica dimethyl silylate,68611-44-9,sem CID no PubChem
+excipiente,sílica metilada trimetilada,238094-36-5,sem CID no PubChem
+excipiente,"silicified microcrystalline cellulose (125 .micro.m, high-density)",212693-81-7,sem CID no PubChem
+excipiente,silicified microcrystalline cellulose (125 .micro.m),212693-81-7,sem CID no PubChem
+excipiente,silicified microcrystalline cellulose (50 .micro.m),212693-81-7,sem CID no PubChem
+excipiente,silicified microcrystalline cellulose (65 .micro.m),212693-81-7,sem CID no PubChem
+excipiente,sodium alginate,9005-38-3,sem CID no PubChem
+excipiente,sodium cocoyl isethionate,61789-32-0,sem CID no PubChem
+excipiente,sodium hyaluronate,9067-32-7,sem CID no PubChem
+excipiente,sodium methyl cocoyl taurate,61791-42-2,sem CID no PubChem
+excipiente,sodium polymetaphosphate,68915-31-1,sem CID no PubChem
+excipiente,sodium polystyrene sulfonate,9080-79-9,sem CID no PubChem
+excipiente,sodium starch glycolate type a,9063-38-1,sem CID no PubChem
+excipiente,sodium starch glycolate type b,9063-38-1,sem CID no PubChem
+excipiente,"sodium tallowate, beef",8052-48-0,sem CID no PubChem
+excipiente,sorbitan,12441-09-7,sem CID no PubChem
+excipiente,soybean,68513-95-1,sem CID no PubChem
+excipiente,soybean lecithin,8030-76-0,sem CID no PubChem
+excipiente,soybean oil,8001-22-7,sem CID no PubChem
+excipiente,spearmint,,sem CID no PubChem
+excipiente,spearmint oil,8008-79-5,sem CID no PubChem
+excipiente,spermaceti,61790-17-8,sem CID no PubChem
+excipiente,"starch, corn",9005-25-8,sem CID no PubChem
+excipiente,"starch, potato",9005-25-8,sem CID no PubChem
+excipiente,"starch, rice",9005-25-8,sem CID no PubChem
+excipiente,"starch, tapioca",9005-25-8,sem CID no PubChem
+excipiente,"starch, wheat",9005-25-8,sem CID no PubChem
+excipiente,strawberry,,sem CID no PubChem
+excipiente,styrene/isoprene/styrene block copolymer,700836-36-8,sem CID no PubChem
+excipiente,synthetic beeswax,,sem CID no PubChem
+excipiente,tragacanth,9000-65-1,sem CID no PubChem
+excipiente,triglicerídeos de cadeia média,438544-49-1,sem CID no PubChem
+excipiente,trimethylsilyl treated dimethiconol/trimethylsiloxysilicate crosspolymer (35/65 w/w; 50000000 pa.s),,sem CID no PubChem
+excipiente,trimethylsilyl treated dimethiconol/trimethylsiloxysilicate crosspolymer (40/60 w/w; 5000000 pa.s),,sem CID no PubChem
+excipiente,trimethylsilyl treated dimethiconol/trimethylsiloxysilicate crosspolymer (45/55 w/w; 100000 pa.s),,sem CID no PubChem
+excipiente,tyloxapol,25301-02-4,sem CID no PubChem
+excipiente,vermelho de ponceau 124 laca de alumínio,15876-47-8,sem CID no PubChem
+excipiente,vitamin e polyethylene glycol succinate,9002-96-4,sem CID no PubChem
+excipiente,white petrolatum,8009-03-8,sem CID no PubChem
+excipiente,white wax,8006-40-4,sem CID no PubChem
+excipiente,xanthan gum,11138-66-2,sem CID no PubChem
+excipiente,yellow wax,8033-51-0,sem CID no PubChem
+excipiente,zein,9010-66-6,sem CID no PubChem
+reagente,(CS)2Ir(μ-Cl)2Ir(CS)2,,sem CID no PubChem
+reagente,"1,3-dichloro-7-hydroxy-9,9-dimethyl-9H-acridin-2-one",,sem CID no PubChem
+reagente,2-dodecylresorufin,,sem CID no PubChem
+reagente,"2,2'-[(2-azanidyl-2-oxoethyl)imino]diacetate(3−)",,sem CID no PubChem
+reagente,"2,6-dichloroindophenol",,sem CID no PubChem
+reagente,4-(2-hydroxy-5-methylphenylazo)acetanilide,,sem CID no PubChem
+reagente,4-(phenylazo)aniline,,sem CID no PubChem
+reagente,"4-amino-5-hydroxy-3-[(p-nitrophenyl)azo]-6-(phenylazo)-naphthalene-2,7-disulfonate",,sem CID no PubChem
+reagente,"5-[(4,6-diamino-1,3,5-triazin-2-yl)amino]-4-hydroxy-3-[(2-sulfophenyl)diazenyl]naphthalene-2,7-disulfonic acid",,sem CID no PubChem
+reagente,6-carboxyrhodamine 6G,,sem CID no PubChem
+reagente,9-(2-carboxyethyl)-10-methylanthracene endoperoxide,,sem CID no PubChem
+reagente,acid fuchsin,,sem CID no PubChem
+reagente,acridine red 3B free base,,sem CID no PubChem
+reagente,alcian yellow cation,,sem CID no PubChem
+reagente,Alexa Fluor 480,,sem CID no PubChem
+reagente,Alexa Fluor 480(3−),,sem CID no PubChem
+reagente,Alexa Fluor 488 meta-isomer,,sem CID no PubChem
+reagente,Alexa Fluor 488 meta-isomer(2−),,sem CID no PubChem
+reagente,Alexa Fluor 488 para-isomer,,sem CID no PubChem
+reagente,Alexa Fluor 488 para-isomer(2−),,sem CID no PubChem
+reagente,alkali blue 4B,,sem CID no PubChem
+reagente,alkali Blue G,,sem CID no PubChem
+reagente,Amido Black 10B,,sem CID no PubChem
+reagente,Amido Black 10B (acid form),,sem CID no PubChem
+reagente,astropectenol B,,sem CID no PubChem
+reagente,ATTO 520-2,,sem CID no PubChem
+reagente,ATTO 520-2(1+),,sem CID no PubChem
+reagente,azure A,,sem CID no PubChem
+reagente,azure B,,sem CID no PubChem
+reagente,azure C,,sem CID no PubChem
+reagente,brazilein,,sem CID no PubChem
+reagente,brilliant cresyl blue,,sem CID no PubChem
+reagente,calcium orange,,sem CID no PubChem
+reagente,CaMn4O5 cluster,,sem CID no PubChem
+reagente,Celestin blue B,,sem CID no PubChem
+reagente,cis-decalin,,sem CID no PubChem
+reagente,Congo corinth,,sem CID no PubChem
+reagente,Congo corinth (acid form),,sem CID no PubChem
+reagente,cresyl violet,,sem CID no PubChem
+reagente,cresyl violet perchlorate,,sem CID no PubChem
+reagente,Disperse Red 1,,sem CID no PubChem
+reagente,DY-615,,sem CID no PubChem
+reagente,ethyl nile blue A,,sem CID no PubChem
+reagente,ethylmagnesium chloride,,sem CID no PubChem
+reagente,fast yellow,,sem CID no PubChem
+reagente,FINO2,,sem CID no PubChem
+reagente,Gallamin blue,,sem CID no PubChem
+reagente,Gallamin blue(1+),,sem CID no PubChem
+reagente,gallocyanin,,sem CID no PubChem
+reagente,gallocyanin(1+),,sem CID no PubChem
+reagente,Hoffman's violet,,sem CID no PubChem
+reagente,Hoffman's violet free base,,sem CID no PubChem
+reagente,lissamine fast yellow (acid form),,sem CID no PubChem
+reagente,magenta II,,sem CID no PubChem
+reagente,magnesium octaethylporphyrin,,sem CID no PubChem
+reagente,magnesium orange G,,sem CID no PubChem
+reagente,magnesium orange G(2−),,sem CID no PubChem
+reagente,magnesium tetraphenylporphyrin,,sem CID no PubChem
+reagente,methyl red,,sem CID no PubChem
+reagente,Milling yellow 3G (free acid),,sem CID no PubChem
+reagente,mycothiol,,sem CID no PubChem
+reagente,myo-inositol hexakisphosphate,,sem CID no PubChem
+reagente,naphthalene blue black CS,,sem CID no PubChem
+reagente,naphthalene blue black CS (acid form),,sem CID no PubChem
+reagente,nile blue A,,sem CID no PubChem
+reagente,nile blue perchlorate,,sem CID no PubChem
+reagente,nitrilotriacetate(•4−),,sem CID no PubChem
+reagente,orange G,,sem CID no PubChem
+reagente,oxazine-170(1+),,sem CID no PubChem
+reagente,oxazine-750,,sem CID no PubChem
+reagente,p-nitrophenyl phenyl phosphonate,,sem CID no PubChem
+reagente,"palladium(II)-5,10,15,20-tetrakis-(2,3,4,5,6-pentafluorphenyl)-porphyrin",,sem CID no PubChem
+reagente,phenylmagnesium bromide,,sem CID no PubChem
+reagente,"platinum(II) 5,10,15,20-tetrakis-(2,3,4,5,6-pentafluorophenyl)porphyrin",,sem CID no PubChem
+reagente,platinum(II) octaethylporphyrin,,sem CID no PubChem
+reagente,Pontamine sky blue 5B,,sem CID no PubChem
+reagente,Pontamine sky blue 5B (acid form),,sem CID no PubChem
+reagente,procion red MX-5B,,sem CID no PubChem
+reagente,procion yellow MX-4R,,sem CID no PubChem
+reagente,pyridinium chlorochromate,,sem CID no PubChem
+reagente,remazole black-GR,,sem CID no PubChem
+reagente,remazole black-GR (4−),,sem CID no PubChem
+reagente,remazole orange-3R,,sem CID no PubChem
+reagente,remazole orange-3R(2−),,sem CID no PubChem
+reagente,rhodamine 110,,sem CID no PubChem
+reagente,rhodamine 110(1+),,sem CID no PubChem
+reagente,rhodamine 6G,,sem CID no PubChem
+reagente,rhodamine 6G(1+),,sem CID no PubChem
+reagente,rosanilin,,sem CID no PubChem
+reagente,rosanilin free base,,sem CID no PubChem
+reagente,Sirius red 4B,,sem CID no PubChem
+reagente,Sirius red 4B (acid form),,sem CID no PubChem
+reagente,Sirius scarlet GG,,sem CID no PubChem
+reagente,Sirius scarlet GG (acid form),,sem CID no PubChem
+reagente,Sudan I,,sem CID no PubChem
+reagente,sulforhodamine G,,sem CID no PubChem
+reagente,sulforhodamine G anion,,sem CID no PubChem
+reagente,tartrazine,,sem CID no PubChem
+reagente,tetrathiomolybdate(2−),,sem CID no PubChem
+reagente,thionine,,sem CID no PubChem
+reagente,thionine acetate,,sem CID no PubChem
+reagente,thionine cation,,sem CID no PubChem
+reagente,tolonium chloride,,sem CID no PubChem
+reagente,trans-decalin,,sem CID no PubChem
+reagente,trypan blue,,sem CID no PubChem
+reagente,trypan blue sulfonic acid,,sem CID no PubChem
+reagente,vanadium oxytrichloride,,sem CID no PubChem
+reagente,water blue,,sem CID no PubChem
+reagente,zinc octaethylporphyrin,,sem CID no PubChem
+reagente,zinc tetramesitylporphyrin,,sem CID no PubChem
+reagente,zinc tetraphenylporphyrin,,sem CID no PubChem
+rename,acetato de glatirâmer,147245-92-9,sem CID no PubChem
+rename,alcatrão mineral,8007-45-2,sem CID no PubChem
+rename,alfadornase,143831-71-4,sem CID no PubChem
+rename,alfaelosulfase,9025-60-9,sem CID no PubChem
+rename,alfainterferona,74899-72-2,sem CID no PubChem
+rename,alfataliglicerase,37228-64-1,sem CID no PubChem
+rename,alfavelaglicerase,884604-91-5,sem CID no PubChem
+rename,beta-agalsidase,,sem CID no PubChem
+rename,cloridrato de protamina,119370-86-4,sem CID no PubChem
+rename,cloridrato de sevelâmer,152751-57-0,sem CID no PubChem
+rename,enoxaparina sódica,679809-58-6,sem CID no PubChem
+rename,espiramicina,8025-81-8,sem CID no PubChem
+rename,fator de von Willebrand,,sem CID no PubChem
+rename,fator IX de coagulação,9001-28-9,sem CID no PubChem
+rename,fator VII de coagulação,9001-25-6,sem CID no PubChem
+rename,fator VIII de coagulação,9001-27-8,sem CID no PubChem
+rename,fator XIII de coagulação,9013-56-3,sem CID no PubChem
+rename,ferripolimaltose,79173-09-4,sem CID no PubChem
+rename,fibrinogênio,9001-32-5,sem CID no PubChem
+rename,filgrastim,121181-53-1,sem CID no PubChem
+rename,fosfato de cálcio tribásico,12167-74-7,sem CID no PubChem
+rename,galsulfase,552858-79-4,sem CID no PubChem
+rename,hipromelose,9004-65-3,sem CID no PubChem
+rename,idursulfase,50936-59-9,sem CID no PubChem
+rename,imiglucerase,154248-97-2,sem CID no PubChem
+rename,ivermectina,70288-86-7,sem CID no PubChem
+rename,laronidase,210589-09-6,sem CID no PubChem
+rename,pamidronato dissódico,057248-88-1,sem CID no PubChem
+rename,sacarato de óxido férrico,8047-67-4,sem CID no PubChem
+rename,sacubitril valsartana sódica hidratada,936623-90-4,sem CID no PubChem
+rename,somatropina,12629-01-5,sem CID no PubChem
+rename,sulfato de polimixina B,1405-20-5,sem CID no PubChem
+toxicologia,"(5s,8s)-3-(2,5-dimethylphenyl)-4-hydroxy-8-methoxy-1-azaspiro[4.5]dec-3-en-2-one",,sem CID no PubChem
+toxicologia,(E)-acetamiprid,,sem CID no PubChem
+toxicologia,(Z)-thiacloprid,,sem CID no PubChem
+toxicologia,"1,4-cineole",,sem CID no PubChem
+toxicologia,3-methyl-4'-dimethylaminoazobenzene,,sem CID no PubChem
+toxicologia,"4,4'-diaminoazobenzene",,sem CID no PubChem
+toxicologia,benquitrione,,sem CID no PubChem
+toxicologia,bicyclopyrone,,sem CID no PubChem
+toxicologia,buprofezin,,sem CID no PubChem
+toxicologia,cercosporin,,sem CID no PubChem
+toxicologia,chlordimeform,,sem CID no PubChem
+toxicologia,DAS869,,sem CID no PubChem
+toxicologia,destosyl pyrazolate,,sem CID no PubChem
+toxicologia,fenargimine,,sem CID no PubChem
+toxicologia,ferric yersiniabactin,,sem CID no PubChem
+toxicologia,flufenform,,sem CID no PubChem
+toxicologia,flupropamid,,sem CID no PubChem
+toxicologia,flupyropen,,sem CID no PubChem
+toxicologia,grasshopper ketone,,sem CID no PubChem
+toxicologia,kasugamycin,,sem CID no PubChem
+toxicologia,MT-2153,,sem CID no PubChem
+toxicologia,Pontamine sky blue 5B,,sem CID no PubChem
+toxicologia,Pontamine sky blue 5B (acid form),,sem CID no PubChem
+toxicologia,pynflanilide,,sem CID no PubChem
+toxicologia,pyrasulfotole,,sem CID no PubChem
+toxicologia,rosanilin,,sem CID no PubChem
+toxicologia,rosanilin free base,,sem CID no PubChem
+toxicologia,Sirius red 4B,,sem CID no PubChem
+toxicologia,Sirius red 4B (acid form),,sem CID no PubChem
+toxicologia,spirotetramat,,sem CID no PubChem
+toxicologia,topramezone,,sem CID no PubChem
+toxicologia,triflumizole,,sem CID no PubChem
+toxicologia,trypan blue,,sem CID no PubChem
+toxicologia,α-santalenoic acid,,sem CID no PubChem
+toxicologia,β-hexachlorocyclohexane,,sem CID no PubChem
+toxicologia,γ-hexachlorocyclohexane,,sem CID no PubChem
+atc,pembrolizumab,1374853-91-4,CID sem InChIKey

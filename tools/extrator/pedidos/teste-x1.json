@@ -1,0 +1,25 @@
+{
+  "_leia": "Pedido de aceite da X1: uma página do governo (gov.br), uma API aberta (ChEBI) e um artigo de acesso aberto (API da Europe PMC). Mudar um pedido numa branch roda .github/workflows/extrator.yml.",
+  "pedido": 3,
+  "colecao": "normas",
+  "fonte": "gov-br",
+  "urls": [
+    "https://www.gov.br/saude/pt-br/composicao/sectics/rename"
+  ],
+  "extras": [
+    {
+      "colecao": "substancias",
+      "fonte": "chebi",
+      "urls": [
+        "https://www.ebi.ac.uk/chebi/backend/api/public/compound/CHEBI:46195/"
+      ]
+    },
+    {
+      "colecao": "literatura",
+      "fonte": "europepmc",
+      "urls": [
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=PMCID:PMC6295917&resultType=core&format=json"
+      ]
+    }
+  ]
+}

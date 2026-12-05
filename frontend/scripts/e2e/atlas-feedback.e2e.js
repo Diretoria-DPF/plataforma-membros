@@ -106,7 +106,7 @@ module.exports = async function atlasFeedback() {
       };
     }, sid);
     await frame.evaluate(() => { try { indexedDB.deleteDatabase('LAIFT_Study_DB'); } catch (e) { /* */ } });
-    const kidney = await selectAndRead('za:kidney-r');
+    const kidney = await selectAndRead('za:vh-m-kidney-capsule-r');
     check(kidney.name && kidney.system === 'Urinário' && kidney.side === 'Direito' && kidney.more,
       `peek mostra nome, sistema, lado e "Ver mais" (${JSON.stringify(kidney)})`);
     check(kidney.isNew, `1ª abertura mostra o chip "Novo" (${kidney.isNew})`);
@@ -116,7 +116,7 @@ module.exports = async function atlasFeedback() {
     const state = await frame.evaluate(() => document.getElementById('atlas-sheet').dataset.sheetState);
     check(state === 'half', `"Ver mais" abre a ficha (painel em "${state}")`);
     await selectAndRead('za:liver');
-    const again = await selectAndRead('za:kidney-r');
+    const again = await selectAndRead('za:vh-m-kidney-capsule-r');
     check(!again.isNew, '"Novo" não aparece na segunda abertura');
     // Voltar do celular: tela cheia → metade; depois limpa a seleção.
     await frame.evaluate(() => window.AtlasSheet.snapFull());

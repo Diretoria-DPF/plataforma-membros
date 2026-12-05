@@ -284,16 +284,17 @@
   var FRAME_TIMEOUT_MS = 12000;
   var frameStates = {};
 
-  /** Pasta do módulo (ex.: /modulos/quiz/): o iframe carregou "o módulo" se a página dele está nessa pasta. */
-  function moduleDir(mod) {
-    try { return new URL(mod.path, window.location.href).pathname.replace(/[^/]*$/, ''); } catch (e) { return ''; }
+  /** Pasta de um caminho (ex.: /modulos/quiz/): o iframe carregou "o módulo" se a página está em modulos/. */
+  function dirOf(path) {
+    try { return new URL(path, window.location.href).pathname.replace(/[^/]*$/, ''); } catch (e) { return ''; }
   }
 
   function frameShowsModule(frame, mod) {
     try {
       var loc = frame.contentWindow && frame.contentWindow.location;
       if (!loc || loc.protocol === 'chrome-error:') return false;
-      return loc.pathname.indexOf(moduleDir(mod)) === 0;
+      // Página do módulo ou de um submódulo (Microscópio > Lâminas): qualquer página de modulos/.
+      return loc.pathname.indexOf(dirOf('modulos/')) === 0;
     } catch (e) { return false; } // página de erro do navegador (outra origem) ou sem acesso
   }
 
@@ -312,6 +313,7 @@
       st.overlay.setAttribute('aria-busy', 'true');
       st.overlay.appendChild(A.text('p', 'Carregando o módulo…', { className: 'learn-frame-state-text' }));
       if (window.LaiftStates) st.overlay.appendChild(window.LaiftStates.createSkeleton(document, 3));
+      mostrarEmblema(st);
     } else if (status === 'error') {
       st.overlay.removeAttribute('aria-busy');
       st.overlay.appendChild(A.text('p', message, { className: 'learn-frame-state-text' }));
@@ -320,6 +322,19 @@
       st.overlay.removeAttribute('aria-busy');
     }
     syncFrameStates();
+  }
+
+  /** Emblema animado da LAIFT no carregamento (pacote "emblema", sob demanda): entra no lugar do esqueleto. */
+  function mostrarEmblema(st) {
+    if (!window.LaiftLazy) return;
+    window.LaiftLazy.load('emblema').then(function () {
+      return window.LaiftEmblema ? window.LaiftEmblema.preparar(document) : null;
+    }).then(function (svg) {
+      if (!svg || st.status !== 'loading' || st.overlay.querySelector('.learn-frame-emblema')) return;
+      var esqueleto = st.overlay.querySelector('.skeleton');
+      if (esqueleto) esqueleto.parentNode.removeChild(esqueleto);
+      st.overlay.insertBefore(window.LaiftEmblema.criar(document, { classe: 'learn-frame-emblema' }), st.overlay.firstChild);
+    }).catch(function () { /* sem rede: fica o esqueleto */ });
   }
 
   function frameErrorMessage() {

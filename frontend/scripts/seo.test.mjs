@@ -147,9 +147,9 @@ test('build.js copia robots.txt, sitemap.xml e llms.txt para o dist', () => {
   }
 });
 
-// Páginas de primeiro nível geradas/tratadas fora do sitemap-fonte: index (é "/"), 404 (nunca indexável),
+// Páginas de primeiro nível geradas/tratadas fora do sitemap-fonte: index (é "/"), 404 e erro (telas de erro, nunca indexáveis),
 // blog e biblioteca (o build escreve /blog, os posts e /biblioteca entre marcadores no sitemap do dist).
-const FORA_DO_SITEMAP_FONTE = new Set(['index.html', '404.html', 'blog.html', 'biblioteca.html']);
+const FORA_DO_SITEMAP_FONTE = new Set(['index.html', '404.html', 'erro.html', 'blog.html', 'biblioteca.html']);
 
 test('sitemap.xml (fonte): toda página pública de primeiro nível está listada', () => {
   const sitemap = read('sitemap.xml');
@@ -182,9 +182,9 @@ test('termos e privacidade: Open Graph e Twitter Card completos', () => {
   }
 });
 
-test('_headers: HSTS de 7 dias sem includeSubDomains/preload, COOP e sem CORP', () => {
+test('_headers: HSTS de 1 ano sem includeSubDomains/preload, COOP e sem CORP', () => {
   const geral = /^\/\*\r?\n((?:[ \t]+.*\r?\n?)+)/m.exec(read('_headers'))?.[1] ?? '';
-  assert.match(geral, /Strict-Transport-Security: max-age=2592000\s*$/m);
+  assert.match(geral, /Strict-Transport-Security: max-age=31536000\s*$/m);
   assert.ok(!/includeSubDomains|preload/i.test(geral), 'HSTS sem includeSubDomains/preload nesta etapa');
   assert.match(geral, /Cross-Origin-Opener-Policy: same-origin-allow-popups/);
   assert.ok(!/Cross-Origin-Resource-Policy/i.test(geral), 'sem CORP no site');

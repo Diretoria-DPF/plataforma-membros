@@ -8,7 +8,7 @@ import { API_REGISTRY } from '../src/handlers.js';
 import { makeEnv, makeSql } from './helpers/mockEnv.js';
 
 describe('handlers.js — API_REGISTRY (allowlist)', () => {
-  test('contém exatamente as 175 ações públicas esperadas, nem mais nem menos', () => {
+  test('contém exatamente as 178 ações públicas esperadas, nem mais nem menos', () => {
     const expected = [
       'apiRegister', 'apiConfirmEmail', 'apiLogin', 'apiRequestPasswordReset', 'apiValidateResetToken',
       'apiConfirmPasswordReset', 'apiLogout', 'apiTouchSession', 'apiGetMyProfile', 'apiUpdateMyProfile', 'apiUpdateMyPreferences',
@@ -38,7 +38,7 @@ describe('handlers.js — API_REGISTRY (allowlist)', () => {
     ];
     // Fase 2 — Dados & Presença (aprendizagem e presença)
     expected.push(
-      'apiLearnGetMyStats', 'apiLearnGetWeakTopics', 'apiLearnGetEngagement', 'apiLearnSetDailyGoal', 'apiLearnSubmitQuizAttempt', 'apiLearnRecordLabFormulation', 'apiLearnGetMyAttendanceQr',
+      'apiLearnGetMyStats', 'apiLearnGetWeakTopics', 'apiLearnGetEngagement', 'apiLearnSetDailyGoal', 'apiLearnLabBoletimGet', 'apiLearnLabBoletimSync', 'apiLearnLabBoletimClear', 'apiLearnSubmitQuizAttempt', 'apiLearnRecordLabFormulation', 'apiLearnGetMyAttendanceQr',
       'apiAdminAttendanceListEvents', 'apiAdminAttendanceCheckIn', 'apiAdminAttendanceSearch',
       'apiAdminAttendanceExportCsv', 'apiAdminAttendanceBadges', 'apiAdminAttendanceOverview', 'apiAdminAttendanceSheet'
     );
@@ -99,6 +99,8 @@ describe('handlers.js — API_REGISTRY (allowlist)', () => {
     );
     // Destaques da Liga (highlightsService.js; sql/048)
     expected.push('apiListHighlights', 'apiAdminListHighlights', 'apiAdminSaveHighlight', 'apiAdminSetHighlightActive', 'apiAdminReorderHighlights', 'apiAdminDeleteHighlight');
+    // Extrator de dados, X3 (extratorService.js; sql/061): painel do admin e ações do Actions com token próprio
+    expected.push('apiAdminExtratorPainel', 'apiAdminExtratorAdicionarChave', 'apiAdminExtratorAlterarChave', 'apiAdminExtratorPedir', 'apiAdminExtratorCancelar', 'apiExtratorPendentes', 'apiExtratorFila', 'apiExtratorResultado', 'apiExtratorEstado', 'apiExtratorIndexar', 'apiExtratorN8nPedir', 'apiExtratorN8nStatus');
     // Mentoria entre membros (mentoringService.js; sql/039)
     expected.push('apiMentoringOverview', 'apiMentoringListMentors', 'apiMentoringSetAvailability', 'apiMentoringRequest', 'apiMentoringRespond', 'apiMentoringEnd', 'apiMentoringSetShare', 'apiMentoringGetMenteeProgress');
     // Agentes de IA (ADR 0007; alfa)

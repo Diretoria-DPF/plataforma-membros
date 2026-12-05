@@ -1,0 +1,218 @@
+/*
+ * Plataforma de Membros LAIFT
+ * © 2026 Daniel Pires Francisco. Todos os direitos reservados.
+ * Licença proprietária: ver LICENSE na raiz do repositório.
+ */
+/* Leiaute v3 do Laboratório (01/12/2026): mais espaço entre as opções e todas as funções à vista em qualquer tela.
+   - o processo em passos numerados: 1 vidraria, 2 reagente, 3 quantidade, 4 adicionar (painel Reagentes) e
+     5 condições da reação (barra da bancada, logo abaixo do béquer: calor, frio, alvo, agitação e limpeza);
+   - o catálogo de reagentes ocupa a altura que sobra no painel, em vez de 155 px fixos;
+   - no computador, o cabeçalho divide a linha com a faixa da missão (antes eram duas faixas, 170 px).
+   Carregado depois de style.css e lab-guia.css. */
+
+/* ---------- Passos numerados ---------- */
+.lab-passo-n {
+  display: inline-flex; align-items: center; justify-content: center; flex: 0 0 22px;
+  width: 22px; height: 22px; margin-right: 8px; border-radius: 50%;
+  background: #0369a1; color: #fff; font: 800 0.75rem/1 var(--font-ui, sans-serif); letter-spacing: 0;
+}
+.control-group > label, .control-group > div > label { display: block; margin-bottom: 6px; line-height: 1.6; }
+.control-group > label .lab-passo-n, .control-group > div > label .lab-passo-n { vertical-align: middle; }
+.lab-rotulo-passo, .bc-rotulo { display: flex; align-items: center; margin-bottom: 6px; line-height: 1.25; }
+.lab-rotulo-passo, .bc-rotulo {
+  font-size: 0.75rem; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase;
+  color: var(--text-secondary, #94a3b8);
+}
+html[data-theme="light"] .lab-rotulo-passo, html[data-theme="light"] .bc-rotulo { color: var(--laift-muted, #475569); }
+
+/* ---------- Grade: respiro entre os painéis ---------- */
+.main-grid { gap: 12px; padding: 12px; }
+.panel { padding: 14px; }
+.panel-header-sticky { margin-bottom: 12px; }
+
+/* ---------- Painel Reagentes: coluna com o catálogo flexível ---------- */
+.controls-scroll { display: flex; flex-direction: column; gap: 12px; padding-right: 6px; }
+.controls-scroll > .control-group, .controls-scroll > .btn-row { margin: 0; }
+/* O grupo do catálogo cresce com o espaço livre; a altura mínima cobre o rótulo (até 2 linhas) e ~3 reagentes */
+.controls-scroll > .control-group:has(#catalogContainer) { flex: 1 1 0; min-height: 190px; }
+#catalogContainer.reagent-catalog { flex: 1 1 0; max-height: none; min-height: 0; }
+.controls-scroll > .compact-row { flex-direction: row; align-items: flex-start; gap: 12px; flex-wrap: wrap; }
+.controls-scroll > .compact-row > div { flex: 1 1 130px !important; min-width: 0; }
+.controls-scroll > .lab-rotulo-passo { margin: 0 0 -8px; }
+.lab-linha-adicionar { gap: 8px; flex-wrap: nowrap; }
+.lab-linha-adicionar .btn { white-space: nowrap; letter-spacing: 0; padding-left: 6px; padding-right: 6px; }
+#qtdAjuda { margin-top: 4px; line-height: 1.3; white-space: normal; }
+
+/* ---------- Vidraria: tamanho-base por tela (--vw/--vh) vezes a proporção da peça (--kw/--kh, posta pelo script) ----------
+   Antes a troca de vidraria gravava px fixos (até 230x260) e o béquer passava da cena no celular. */
+.glass-vessel { --vw: 190px; --vh: 230px; }
+@media (max-width: 1023px) { .glass-vessel { --vw: 155px; --vh: 195px; } }
+@media (min-width: 640px) and (max-width: 1023px) and (min-height: 600px) { .glass-vessel { --vw: 170px; --vh: 210px; } }
+@media (min-width: 1600px) { .glass-vessel { --vw: 220px; --vh: 270px; } }
+@media (orientation: landscape) and (max-height: 540px) and (max-width: 1023px) { .glass-vessel { --vw: 92px; --vh: 104px; } }
+.vessel-beaker, .vessel-flask {
+  width: calc(var(--vw) * var(--kw, 1)) !important;
+  height: calc(var(--vh) * var(--kh, 1)) !important;
+}
+
+/* ---------- Bancada: cena (béquer) em cima, barra de condições embaixo ---------- */
+.visual-stage { justify-content: stretch; align-items: stretch; container: bancada / inline-size; }
+.bancada-cena {
+  position: relative; flex: 1 1 auto; min-height: 0; width: 100%; overflow: hidden;
+  display: flex; flex-direction: column; justify-content: flex-end; align-items: center;
+  container: cena / size;
+}
+/* Cena baixa (celular, tablet deitado): bancada fina, vidraria menor e painel de leituras em coluna à direita */
+@container cena (max-height: 340px) {
+  .bench { height: 30px; }
+  .tripod { bottom: 28px; width: 120px; height: 16px; }
+  .glassware-zone { bottom: 44px; }
+  .glass-vessel { --vw: 112px; --vh: 136px; }
+  .flame-effect { bottom: 24px; transform: translateX(-50%) scale(0.7); transform-origin: bottom; }
+  .ice-aura-effect { bottom: 40px; width: 120px; }
+  .thermo-column { left: 8px; bottom: 44px; }
+  .thermo-stick { height: 70px; }
+  .signature { display: none; }
+  /* Preceptor em ícone (o nome segue no texto e no title) */
+  #labChatWidgetBtn { bottom: 40px; width: 44px; height: 44px; padding: 0; justify-content: center; border-radius: 50%; }
+  #labChatWidgetBtn span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .hud-overlay { top: 6px; left: auto; right: 6px; width: 104px; flex-direction: column; gap: 2px; display: flex; }
+  .hud-card { padding: 1px 6px; min-width: 0; text-align: left; }
+  .hud-card .hud-label, .hud-card .hud-val { font-size: 0.75rem; letter-spacing: 0; line-height: 1.15; }
+}
+@container cena (max-width: 520px) {
+  #labChatWidgetBtn { width: 44px; height: 44px; padding: 0; justify-content: center; border-radius: 50%; }
+  #labChatWidgetBtn span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+}
+@container cena (max-height: 160px) {
+  /* Leituras em uma linha cada (rótulo e valor), à direita; a vidraria vai um pouco para a esquerda */
+  .hud-overlay { width: 156px; gap: 1px; }
+  .hud-card { display: flex; justify-content: space-between; gap: 6px; padding: 0 6px; }
+  .glassware-zone, .tripod, .flame-effect, .ice-aura-effect { left: 36% !important; }
+  .glass-vessel { --vw: 72px !important; --vh: 80px !important; }
+  .glassware-zone { bottom: 30px !important; }
+  .thermo-stick { height: 44px; }
+  .thermo-column { bottom: 30px; }
+}
+@container cena (max-height: 220px) {
+  .glass-vessel { --vw: 92px; --vh: 104px; }
+  .bench { height: 22px; }
+  .tripod { bottom: 20px; width: 96px; height: 12px; }
+  .glassware-zone { bottom: 32px; }
+}
+.bancada-controles {
+  flex: 0 0 auto; position: relative; z-index: 50;
+  display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; padding: 10px 12px 12px;
+  background: var(--panel-bg, #0b1224); border-top: 1px solid var(--border-active, #334155);
+}
+html[data-theme="light"] .bancada-controles { background: var(--laift-surface, #fff); color: var(--laift-text, #0f172a); }
+.bc-rotulo { flex: 0 0 auto; margin: 0; }
+.bc-grupo { display: flex; align-items: center; gap: 8px; min-width: 0; }
+.bc-termico { flex: 1 1 340px; }
+.bc-alvo { flex: 1 1 220px; }
+.bc-extra { flex: 1 1 230px; }
+.bc-grupo .btn { flex: 1 1 0; margin: 0; white-space: nowrap; }
+#tempAlvo { flex: 0 0 76px; width: 76px; }
+#heatSlider { flex: 1 1 90px; min-width: 90px; min-height: 44px; }
+.visual-stage.focus-active .bancada-controles { display: none; }
+
+/* Tablet: a bancada (com a barra de condições) fica com mais altura que a análise */
+@media (min-width: 640px) and (max-width: 1023px) and (min-height: 600px) {
+  .main-grid, .main-grid[data-mobile-view] { grid-template-rows: minmax(0, 1.8fr) minmax(0, 1fr); }
+}
+/* Tablet deitado ou notebook pequeno (900 a 1023 px de largura, até 759 px de altura): as três colunas lado a lado,
+   como no computador; empilhar a bancada e a análise deixava as duas com pouca altura */
+@media (min-width: 900px) and (max-width: 1023px) and (min-height: 600px) and (max-height: 759px) {
+  .main-grid, .main-grid[data-mobile-view] { grid-template-columns: 290px minmax(0, 1fr) 290px; grid-template-rows: minmax(0, 1fr); }
+  .main-grid[data-mobile-view] #viewReagentes { grid-column: 1; grid-row: 1; }
+  .main-grid[data-mobile-view] #viewBancada { grid-column: 2; grid-row: 1; }
+  .main-grid[data-mobile-view] #viewAnalise { grid-column: 3; grid-row: 1; }
+}
+/* Bancada larga (computador grande): tudo numa linha */
+@container bancada (min-width: 1100px) {
+  .bc-termico, .bc-alvo, .bc-extra { flex: 1 1 auto; }
+}
+/* Bancada estreita (celular, paisagem): duas linhas, "Agitador" e "Limpar" em ícone (o nome segue no texto e no title) */
+@container bancada (max-width: 560px) {
+  .bancada-controles { gap: 8px; padding: 8px; }
+  .bc-rotulo { flex: 1 0 100%; }
+  .bc-termico { flex: 1 0 100%; }
+  .bc-alvo { flex: 1 1 0; }
+  .bc-extra { flex: 0 0 auto; }
+  .bc-grupo .btn { padding-left: 4px; padding-right: 4px; letter-spacing: 0; font-size: 0.75rem; white-space: normal; line-height: 1.1; }
+  .bc-extra .btn { font-size: 0; flex: 0 0 48px; width: 48px; }
+  .bc-extra .btn::before { content: attr(data-ico); font-size: 1.15rem; line-height: 1; }
+  #tempAlvo { flex-basis: 68px; width: 68px; }
+  #heatSlider { min-width: 70px; }
+}
+/* Muito baixa (paisagem do celular): sem o rótulo, para a cena manter altura */
+@media (orientation: landscape) and (max-height: 540px) and (max-width: 1023px) {
+  .bc-rotulo { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .bancada-controles { padding: 4px 6px; gap: 4px 6px; }
+  /* Sem roteiro, o aviso genérico da Guia sai da faixa (a cena precisa da altura); com roteiro, aparece */
+  .faixa-missao:has(#btnSairRoteiro[hidden]) .faixa-balao { display: none; }
+  .main-grid { gap: 4px; padding: 0; }
+  .panel { padding: 8px; }
+  .controls-scroll { gap: 8px; }
+  .controls-scroll > .control-group:has(#catalogContainer) { min-height: 136px; }
+}
+
+/* ---------- Celular em retrato: topo mais baixo ---------- */
+@media (max-width: 1023px) and (orientation: portrait) {
+  .lab-header .header-left { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .lab-header { justify-content: flex-start; min-height: 0 !important; padding: 6px 8px !important; }
+  .lab-header .header-right { width: 100%; justify-content: flex-start; gap: 6px; }
+  .main-grid { padding: 8px; }
+  .faixa-missao { padding: 6px 10px; gap: 6px; }
+  .faixa-topo { gap: 6px; }
+  /* Sem roteiro em andamento, a descrição da missão fica na aba Missões; a Guia e os botões seguem na faixa */
+  .faixa-missao:has(#btnSairRoteiro[hidden]) .faixa-passo { display: none; }
+  .faixa-ajuda #ajudaSwitch { font-size: 0; }
+  .faixa-ajuda #ajudaSwitch::before { font-size: 0.8rem; content: "Ajuda: desligada"; }
+  .faixa-ajuda #ajudaSwitch[aria-checked="true"]::before { content: "Ajuda: ligada"; }
+}
+@media (max-width: 1023px) and (orientation: portrait) and (max-width: 420px) {
+  .lab-header .manual-btn { flex: 1 1 0; padding-left: 4px; padding-right: 4px; font-size: 0.75rem; }
+}
+
+/* ---------- Computador e tablet deitado: cabeçalho e faixa da missão na mesma linha ---------- */
+@media (min-width: 1024px), (min-width: 900px) and (min-height: 600px) and (orientation: landscape) {
+  body.cockpit-locked {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    grid-template-rows: auto minmax(0, 1fr);
+  }
+  /* Faixa em grade: missão e objetivo à esquerda, ajuda à direita, Guia embaixo */
+  .faixa-missao {
+    grid-column: 1; grid-row: 1; padding: 8px 16px; border-bottom: 1px solid var(--border-active, #334155);
+    display: grid; grid-template-columns: minmax(0, 1fr) auto; column-gap: 16px; row-gap: 6px; align-items: center;
+  }
+  .faixa-missao .faixa-topo { display: contents; }
+  .faixa-missao .faixa-quem { grid-column: 1; grid-row: 1; }
+  .faixa-missao .faixa-ajuda { grid-column: 2; grid-row: 1 / span 2; }
+  .faixa-missao .faixa-passo { grid-column: 1; grid-row: 2; }
+  .faixa-missao > progress, .faixa-missao .faixa-balao, .faixa-missao .faixa-acoes { grid-column: 1 / -1; }
+  .faixa-missao:has(.faixa-passo:empty) .faixa-ajuda { grid-row: 1; }
+  .controls-scroll > .compact-row { flex-wrap: nowrap; }
+  /* O painel já tem nome (aria-label); o título visual sai para o catálogo ganhar altura */
+  .panel-controls .panel-header-sticky { display: none; }
+  /* A unidade já está no rótulo; a explicação segue para o leitor de tela (aria-describedby) */
+  #qtdAjuda { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .lab-header {
+    grid-column: 2; grid-row: 1; align-self: stretch; height: auto !important; max-height: none !important;
+    padding: 8px 16px !important; border-bottom: 1px solid var(--border-active, #334155);
+    background: var(--laift-surface-alt, #0f172a);
+  }
+  html[data-theme="light"] .lab-header { background: var(--laift-surface-alt, #f1f5f9); }
+  /* O nome do módulo já está na barra da plataforma; o título fica para o leitor de tela */
+  .lab-header .header-left { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .lab-header .header-right { gap: 8px; flex-wrap: nowrap; }
+  .main-grid, .lab-motor-tela { grid-column: 1 / -1; grid-row: 2; }
+  html.lab-sem-guia .lab-header { grid-column: 1 / -1; }
+}
+@media (min-width: 1200px) {
+  .main-grid { grid-template-columns: 330px minmax(0, 1fr) var(--lab-painel-dir, 320px); }
+}
+@media (min-width: 1600px) {
+  .main-grid { grid-template-columns: 360px minmax(0, 1fr) var(--lab-painel-dir, 360px); gap: 16px; padding: 16px; }
+}

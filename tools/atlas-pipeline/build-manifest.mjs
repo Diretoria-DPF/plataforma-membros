@@ -93,11 +93,24 @@ function slugify(name) {
     .replace(/^-+|-+$/g, '');
 }
 
-/** Extrai o lado (l/r) de um nome de nó no estilo Blender/Z-Anatomy (Femur.L, Femur_R, femur.l). */
+/**
+ * Extrai o lado (l/r) de um nome de nó no estilo Blender/Z-Anatomy (Femur.L, Femur_R, femur.l).
+ * Encéfalo do Allen no HRA ("Allen_*_L"): o modelo vem espelhado em relação ao corpo — em 141 de 141 pares, o
+ * "_L" fica no lado direito do corpo (−x), ao contrário dos órgãos VH_* e do Z-Anatomy (+x = esquerda). O lado
+ * do sid segue a posição no corpo, então o do Allen é trocado.
+ */
 function extractSide(nodeName) {
   const m = nodeName.match(/[._]([LlRr])$/);
   if (!m) return null;
   return m[1].toLowerCase();
+}
+
+/** Lado final do nó (extras.side ou sufixo do nome), com a troca do Allen descrita acima. */
+function ladoDe(nodeName, extras = {}) {
+  const lado = extras.side || extractSide(nodeName);
+  if (!lado) return lado;
+  const allen = /^Allen_/i.test(nodeName) || /^Allen_/i.test(extras.englishName || '');
+  return allen ? (lado === 'l' ? 'r' : 'l') : lado;
 }
 
 /** Nome "base" do nó sem o sufixo de lado. */
@@ -118,7 +131,7 @@ function deriveSid(nodeName, extras) {
   if (extraObj.fmaId) {
     return `fma:${extraObj.fmaId}`;
   }
-  const side = extraObj.side || extractSide(nodeName);
+  const side = ladoDe(nodeName, extraObj);
   const base = stripSide(nodeName);
   const slug = slugify(extraObj.englishName || base);
   return side ? `za:${slug}-${side}` : `za:${slug}`;
@@ -200,6 +213,11 @@ async function inspectGlb(io, filePath) {
       const extras = node.getExtras() || {};
       const name = node.getName() || '(sem nome)';
       const sid = deriveSid(name, extras);
+      if (!/^(fma:[0-9]+|za:[a-z0-9]+(-[a-z0-9]+)*)$/.test(sid)) {
+        // Nome sem nenhuma letra latina (ex.: só símbolos) não gera sid válido: fica fora, com aviso.
+        console.warn(`AVISO: nó "${name}" em ${path.basename(filePath)} sem sid válido (${sid}) — ignorado.`);
+        continue;
+      }
       const nodeBbox = bboxToPlain(getBounds(node));
       fileBbox = mergeBbox(fileBbox, nodeBbox);
       nodes.push({ name, extras, sid, bbox: nodeBbox });
@@ -291,9 +309,10 @@ async function main() {
             system: key,
             layer: entry.layer,
             parentCollection: n.extras.collection || key,
-            side: n.extras.side || extractSide(n.name) || null,
+            side: ladoDe(n.name, n.extras) || null,
             bbox: n.bbox,
             source: 'zanatomy',
+            ...(n.extras.esquematico ? { esquematico: true } : {}),
           });
         }
       }
@@ -345,7 +364,7 @@ async function main() {
             system: entry.system,
             layer: entry.layer || 'visceras',
             parentCollection: entry.organId || key,
-            side: n.extras.side || extractSide(n.name) || null,
+            side: ladoDe(n.name, n.extras) || null,
             bbox: n.bbox,
             source: 'hra',
           });

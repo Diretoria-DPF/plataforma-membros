@@ -64,12 +64,29 @@ function loadPlaywright() {
   throw new Error('Playwright não encontrado. Instale (npm i -D playwright) ou defina PLAYWRIGHT_MODULE.');
 }
 
-function startStaticServer() {
+/**
+ * @param {object} [opts]
+ * @param {boolean} [opts.cf307]  imita o Cloudflare (html_handling auto-trailing-slash): /x.html responde 307 para /x
+ *   (e /index.html para /). Pega service worker que guarda resposta redirecionada.
+ * @param {Object<string, number>} [opts.status]  caminho → status (ex.: { '/__e2e/503': 503 }) com corpo HTML simples.
+ * @param {string} [opts.host]  endereço de escuta (padrão 127.0.0.1; 'localhost' para testes com service worker).
+ */
+function startStaticServer(opts = {}) {
   if (!fs.existsSync(path.join(DIST, 'index.html'))) {
     throw new Error('frontend/dist/ não existe — rode `npm run build` antes dos testes E2E.');
   }
   const server = http.createServer((req, res) => {
     const urlPath = decodeURIComponent(req.url.split('?')[0]);
+    if (opts.status && opts.status[urlPath]) {
+      res.writeHead(opts.status[urlPath], { 'Content-Type': 'text/html; charset=utf-8' });
+      res.end('<!doctype html><title>Erro do servidor</title><h1>Erro do servidor</h1>');
+      return;
+    }
+    if (opts.cf307 && /\.html$/.test(urlPath) && !/(^|\/)404\.html$/.test(urlPath)) {
+      res.writeHead(307, { Location: urlPath === '/index.html' ? '/' : urlPath.replace(/\.html$/, '') });
+      res.end();
+      return;
+    }
     let filePath = path.join(DIST, urlPath === '/' ? '/index.html' : urlPath);
     if (!filePath.startsWith(DIST)) { res.writeHead(403); res.end(); return; }
     // URLs limpas (/liga, /blog/post): o Cloudflare serve o .html correspondente; o servidor local imita.
@@ -97,7 +114,7 @@ function startStaticServer() {
       res.end(responseBody);
     });
   });
-  return new Promise((resolve) => server.listen(0, '127.0.0.1', () => resolve(server)));
+  return new Promise((resolve) => server.listen(0, opts.host || '127.0.0.1', () => resolve(server)));
 }
 
 /**
@@ -217,7 +234,9 @@ async function startApp(opts = {}) {
   // ou as chaves que quiserem (js/core/flags.js lê window.__atlasFlags).
   // O Service Worker (flag `offline`) fica desligado nos cenários: ele atenderia
   // os arquivos do atlas antes das rotas dos testes. Só atlas-offline o liga.
-  const atlasFlags = Object.assign({ offline: false, quizSetup: false }, opts.atlasFlags !== undefined ? opts.atlasFlags : { onboarding: false, hints: false });
+  // `listaSem3D` desligada: o Chromium dos testes desenha por software (SwiftShader) e cairia no modo lista (MOB-11);
+  // só atlas-sem-3d a liga.
+  const atlasFlags = Object.assign({ offline: false, quizSetup: false, listaSem3D: false }, opts.atlasFlags !== undefined ? opts.atlasFlags : { onboarding: false, hints: false });
   await context.addInitScript((flags) => { window.__atlasFlags = flags; }, atlasFlags);
   if (!opts.firstLogin) {
     // Onboarding visto antes do app carregar (o script só lê o storage ao entrar).

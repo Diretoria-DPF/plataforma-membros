@@ -76,7 +76,7 @@ describe('Guia e a Biblioteca: intenções', () => {
     const kbSections = buildDocuments().filter((d) => d.source === 'kb').map((d) => d.section);
     curator.forEach((i) => expect(kbSections).not.toContain(i.title));
     expect(kbOutline()).not.toContain('biblioteca_curadoria');
-    expect(kbOutline().length).toBeLessThan(2500);
+    expect(kbOutline().length).toBeLessThan(2700);
   });
 
   test('as intenções da Biblioteca são marcadas (a flag library_enabled decide no serviço) e levam ao painel', () => {

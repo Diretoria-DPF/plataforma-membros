@@ -1,436 +1,1508 @@
 {
-  "za:epididimo-m": {
-    "ids": {
-      "wikidata": "Q173253",
-      "mesh": "D004822",
-      "icd10": [
-        "N45"
-      ]
-    },
-    "summary_pt": "Estrutura tubular convoluta apostada ao testículo onde os espermatozoides adquirem motilidade e maturação funcional. Função: Maturação e armazenamento de espermatozoides",
-    "sources": [
-      {
-        "field": "summary_pt",
-        "type": "other",
-        "ref": "bio-database.js (o-bala-vip, curadoria LAIFT)",
-        "license": "proprietary-laift"
-      },
-      {
-        "field": "clinical",
-        "type": "other",
-        "ref": "bio-database.js (o-bala-vip, curadoria LAIFT)",
-        "license": "proprietary-laift"
-      }
-    ],
-    "review": {
-      "status": "legacy-unverified"
-    },
-    "clinical": [
-      "Epididimite"
-    ]
+ "za:epididimo-m": {
+  "ids": {
+   "wikidata": "Q173253",
+   "mesh": "D004822",
+   "icd10": [
+    "N45"
+   ]
   },
-  "za:ovarios-f": {
-    "ids": {
-      "wikidata": "Q172290",
-      "mesh": "D010053",
-      "icd10": [
-        "N83",
-        "C56",
-        "E28",
-        "E28.2",
-        "N83.2"
-      ],
-      "ta2": "A09.1.01.001"
-    },
-    "summary_pt": "Gônadas femininas pares onde ocorrem a oogênese folicular mensal e a ovulação cíclica; produzem estrogênio e progesterona. Função: Oogênese e produção hormonal",
-    "sources": [
-      {
-        "field": "summary_pt",
-        "type": "other",
-        "ref": "bio-database.js (o-bala-vip, curadoria LAIFT)",
-        "license": "proprietary-laift"
-      },
-      {
-        "field": "anatomy.vascularization",
-        "type": "other",
-        "ref": "bio-database.js (o-bala-vip, curadoria LAIFT)",
-        "license": "proprietary-laift"
-      },
-      {
-        "field": "anatomy.innervation",
-        "type": "other",
-        "ref": "bio-database.js (o-bala-vip, curadoria LAIFT)",
-        "license": "proprietary-laift"
-      },
-      {
-        "field": "clinical",
-        "type": "other",
-        "ref": "bio-database.js (o-bala-vip, curadoria LAIFT)",
-        "license": "proprietary-laift"
-      }
-    ],
-    "review": {
-      "status": "legacy-unverified"
-    },
-    "anatomy": {
-      "vascularization": "Arterial: a. ovariana (aorta) + a. uterina; Venosa: plexo uterovarianas → v. ovariana direita → VCI; v. ovariana esquerda → v. renal; Linfática: linfonodos para-aórticos",
-      "innervation": "Simpática: T10-T11 (dolorosa); Parassimpática: NC X"
-    },
-    "clinical": [
-      "SOP",
-      "Câncer de ovário",
-      "Cisto ovariano"
-    ]
+  "summary_pt": "Estrutura tubular convoluta apostada ao testículo onde os espermatozoides adquirem motilidade e maturação funcional. Função: Maturação e armazenamento de espermatozoides",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "bio-database.js (o-bala-vip, curadoria LAIFT)",
+    "license": "proprietary-laift"
+   },
+   {
+    "field": "clinical",
+    "type": "other",
+    "ref": "bio-database.js (o-bala-vip, curadoria LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "legacy-unverified"
   },
-  "za:penis-corpos-cavernosos-m": {
-    "ids": {
-      "wikidata": "Q1455226",
-      "mesh": "D010413",
-      "icd10": [
-        "N48",
-        "F52",
-        "F52.2",
-        "N48.3",
-        "N47"
-      ]
-    },
-    "summary_pt": "Órgão copulador masculino dotado de tecido erétil vascular dependente de liberação de óxido nítrico e GMPc. Função: Cópula e condução de urina",
-    "sources": [
-      {
-        "field": "summary_pt",
-        "type": "other",
-        "ref": "bio-database.js (o-bala-vip, curadoria LAIFT)",
-        "license": "proprietary-laift"
-      },
-      {
-        "field": "anatomy.vascularization",
-        "type": "other",
-        "ref": "bio-database.js (o-bala-vip, curadoria LAIFT)",
-        "license": "proprietary-laift"
-      },
-      {
-        "field": "clinical",
-        "type": "other",
-        "ref": "bio-database.js (o-bala-vip, curadoria LAIFT)",
-        "license": "proprietary-laift"
-      }
-    ],
-    "review": {
-      "status": "legacy-unverified"
-    },
-    "anatomy": {
-      "vascularization": "Arterial: a. dorsal do pênis, a. profunda do pênis, a. bulbar; Venosa: v. dorsal profunda do pênis; Linfática: linfonodos inguinais superficiais e profundos"
-    },
-    "clinical": [
-      "Disfunção erétil",
-      "Priapismo",
-      "Fimose"
-    ]
-  },
-  "za:placenta-orgao-gestacional-transitorio": {
-    "ids": {
-      "wikidata": "Q170205",
-      "mesh": "D010920",
-      "icd10": [
-        "O43-O46",
-        "P02.2",
-        "O14",
-        "O44",
-        "O45"
-      ]
-    },
-    "summary_pt": "Órgão fetomaterno temporário que assegura trocas gasosas, nutrição, descarte de excretas e secreção de hCG. Função: Trocas metabólicas e endócrinas fetomaternas",
-    "sources": [
-      {
-        "field": "summary_pt",
-        "type": "other",
-        "ref": "bio-database.js (o-bala-vip, curadoria LAIFT)",
-        "license": "proprietary-laift"
-      },
-      {
-        "field": "anatomy.vascularization",
-        "type": "other",
-        "ref": "bio-database.js (o-bala-vip, curadoria LAIFT)",
-        "license": "proprietary-laift"
-      },
-      {
-        "field": "clinical",
-        "type": "other",
-        "ref": "bio-database.js (o-bala-vip, curadoria LAIFT)",
-        "license": "proprietary-laift"
-      }
-    ],
-    "review": {
-      "status": "legacy-unverified"
-    },
-    "anatomy": {
-      "vascularization": "Arterial: aa. espiraladas (uterinas maternais); Venosa: veias uterinas maternas; Linfática: ausente"
-    },
-    "clinical": [
-      "Pré-eclâmpsia",
-      "Placenta prévia",
-      "Descolamento prematuro"
-    ]
-  },
-  "za:prostata-m": {
-    "ids": {
-      "wikidata": "Q9620",
-      "mesh": "D011467",
-      "icd10": [
-        "N40",
-        "C61",
-        "N41"
-      ]
-    },
-    "summary_pt": "Glândula fibro-muscular subvesical que secreta líquido prostático alcalino contendo PSA e zinco. Função: Secreção de líquido seminal",
-    "sources": [
-      {
-        "field": "summary_pt",
-        "type": "other",
-        "ref": "bio-database.js (o-bala-vip, curadoria LAIFT)",
-        "license": "proprietary-laift"
-      },
-      {
-        "field": "anatomy.vascularization",
-        "type": "other",
-        "ref": "bio-database.js (o-bala-vip, curadoria LAIFT)",
-        "license": "proprietary-laift"
-      },
-      {
-        "field": "anatomy.innervation",
-        "type": "other",
-        "ref": "bio-database.js (o-bala-vip, curadoria LAIFT)",
-        "license": "proprietary-laift"
-      },
-      {
-        "field": "clinical",
-        "type": "other",
-        "ref": "bio-database.js (o-bala-vip, curadoria LAIFT)",
-        "license": "proprietary-laift"
-      }
-    ],
-    "review": {
-      "status": "legacy-unverified"
-    },
-    "anatomy": {
-      "vascularization": "Arterial: a. vesical inferior, a. retal média; Venosa: plexo prostático → vv. ilíacas internas; Linfática: linfonodos ilíacos internos",
-      "innervation": "Simpática: T11-L2 (ejaculação); Parassimpática: S2-S4 (secreção)"
-    },
-    "clinical": [
-      "Hiperplasia prostática benigna",
-      "Câncer de próstata",
-      "Prostatite"
-    ]
-  },
-  "za:testiculos-tubulos-seminiferos-m": {
-    "ids": {
-      "wikidata": "Q9384",
-      "mesh": "D013737",
-      "icd10": [
-        "N43-N45",
-        "C62",
-        "E29",
-        "I86.1"
-      ],
-      "ta2": "A09.3.01.001"
-    },
-    "summary_pt": "Gônadas masculinas contendo túbulos seminíferos onde ocorre a espermatogênese contínua sob ação do FSH; células de Leydig produzem testosterona sob LH. Função: Espermatogênese e produção de testosterona",
-    "sources": [
-      {
-        "field": "summary_pt",
-        "type": "other",
-        "ref": "bio-database.js (o-bala-vip, curadoria LAIFT)",
-        "license": "proprietary-laift"
-      },
-      {
-        "field": "anatomy.vascularization",
-        "type": "other",
-        "ref": "bio-database.js (o-bala-vip, curadoria LAIFT)",
-        "license": "proprietary-laift"
-      },
-      {
-        "field": "anatomy.innervation",
-        "type": "other",
-        "ref": "bio-database.js (o-bala-vip, curadoria LAIFT)",
-        "license": "proprietary-laift"
-      },
-      {
-        "field": "clinical",
-        "type": "other",
-        "ref": "bio-database.js (o-bala-vip, curadoria LAIFT)",
-        "license": "proprietary-laift"
-      }
-    ],
-    "review": {
-      "status": "legacy-unverified"
-    },
-    "anatomy": {
-      "vascularization": "Arterial: a. testicular (aorta abdominal); Venosa: plexo pampiniforme → v. testicular; Linfática: linfonodos para-aórticos lombares",
-      "innervation": "Simpática: T10-T11"
-    },
-    "clinical": [
-      "Câncer de testículo",
-      "Hipogonadismo",
-      "Varicocele"
-    ]
-  },
-  "za:tubas-uterinas-f": {
-    "ids": {
-      "wikidata": "Q216931",
-      "mesh": "D005187",
-      "icd10": [
-        "N70-N73",
-        "N83.5",
-        "O00",
-        "N70"
-      ]
-    },
-    "summary_pt": "Condutos pares dotados de epitélio ciliado que captam o oócito secundário e servem de sítio à fertilização. Função: Transporte do oócito e fertilização",
-    "sources": [
-      {
-        "field": "summary_pt",
-        "type": "other",
-        "ref": "bio-database.js (o-bala-vip, curadoria LAIFT)",
-        "license": "proprietary-laift"
-      },
-      {
-        "field": "clinical",
-        "type": "other",
-        "ref": "bio-database.js (o-bala-vip, curadoria LAIFT)",
-        "license": "proprietary-laift"
-      }
-    ],
-    "review": {
-      "status": "legacy-unverified"
-    },
-    "clinical": [
-      "Gravidez ectópica",
-      "Salpingite"
-    ]
-  },
-  "za:utero-f": {
-    "ids": {
-      "wikidata": "Q9612",
-      "mesh": "D014599",
-      "icd10": [
-        "N80-N98",
-        "C53-C55",
-        "D25",
-        "N80",
-        "C54.1",
-        "N80.0"
-      ],
-      "ta2": "A09.1.03.001"
-    },
-    "summary_pt": "Órgão muscular oco piriforme revestido por endométrio dinâmico onde se processa a nidação e o parto. Função: Nidação, gestação e parto",
-    "sources": [
-      {
-        "field": "summary_pt",
-        "type": "other",
-        "ref": "bio-database.js (o-bala-vip, curadoria LAIFT)",
-        "license": "proprietary-laift"
-      },
-      {
-        "field": "anatomy.vascularization",
-        "type": "other",
-        "ref": "bio-database.js (o-bala-vip, curadoria LAIFT)",
-        "license": "proprietary-laift"
-      },
-      {
-        "field": "anatomy.innervation",
-        "type": "other",
-        "ref": "bio-database.js (o-bala-vip, curadoria LAIFT)",
-        "license": "proprietary-laift"
-      },
-      {
-        "field": "clinical",
-        "type": "other",
-        "ref": "bio-database.js (o-bala-vip, curadoria LAIFT)",
-        "license": "proprietary-laift"
-      }
-    ],
-    "review": {
-      "status": "legacy-unverified"
-    },
-    "anatomy": {
-      "vascularization": "Arterial: a. uterina (ilíaca interna) + a. ovariana; Venosa: plexo uterino → vv. ilíacas internas; Linfática: linfonodos ilíacos internos, para-aórticos e inguinais superficiais",
-      "innervation": "Simpática: T10-L1 (contração); Parassimpática: S2-S4"
-    },
-    "clinical": [
-      "Mioma uterino",
-      "Endometriose",
-      "Câncer de endométrio",
-      "Adenomiose"
-    ]
-  },
-  "za:vagina-f": {
-    "ids": {
-      "wikidata": "Q165199",
-      "mesh": "D014621",
-      "icd10": [
-        "N76-N77",
-        "C52",
-        "N76.0",
-        "B37.3"
-      ],
-      "ta2": "A09.1.04.001"
-    },
-    "summary_pt": "Tubo musculomembranoso distensível de cópula e canal de parto com ecossistema ácido mantido por lactobacilos. Função: Cópula, canal de parto, fluxo menstrual",
-    "sources": [
-      {
-        "field": "summary_pt",
-        "type": "other",
-        "ref": "bio-database.js (o-bala-vip, curadoria LAIFT)",
-        "license": "proprietary-laift"
-      },
-      {
-        "field": "clinical",
-        "type": "other",
-        "ref": "bio-database.js (o-bala-vip, curadoria LAIFT)",
-        "license": "proprietary-laift"
-      }
-    ],
-    "review": {
-      "status": "legacy-unverified"
-    },
-    "clinical": [
-      "Vaginose bacteriana",
-      "Candidíase vaginal",
-      "Câncer de vagina"
-    ]
-  },
-  "za:vulva-clitoris-f": {
-    "ids": {
-      "wikidata": "Q178395",
-      "mesh": "D014845",
-      "icd10": [
-        "N76",
-        "N90-N94",
-        "N76.0-N76.1",
-        "C51"
-      ]
-    },
-    "summary_pt": "Conjunto genital externo feminino ricamente inervado contendo corpos eréteis e orifícios uretral e vaginal. Função: Proteção, prazer sexual, micção",
-    "sources": [
-      {
-        "field": "summary_pt",
-        "type": "other",
-        "ref": "bio-database.js (o-bala-vip, curadoria LAIFT)",
-        "license": "proprietary-laift"
-      },
-      {
-        "field": "clinical",
-        "type": "other",
-        "ref": "bio-database.js (o-bala-vip, curadoria LAIFT)",
-        "license": "proprietary-laift"
-      }
-    ],
-    "review": {
-      "status": "legacy-unverified"
-    },
-    "clinical": [
-      "Vulvovaginite",
-      "Câncer de vulva"
-    ]
+  "clinical": [
+   "Epididimite"
+  ]
+ },
+ "za:epididymis-l": {
+  "ids": {},
+  "summary_pt": "Epidídimo: uma estrutura do sistema reprodutor, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-05"
   }
+ },
+ "za:epididymis-r": {
+  "ids": {},
+  "summary_pt": "Epidídimo: uma estrutura do sistema reprodutor, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-05"
+  }
+ },
+ "za:ovarios-f": {
+  "ids": {
+   "wikidata": "Q172290",
+   "mesh": "D010053",
+   "icd10": [
+    "N83",
+    "C56",
+    "E28",
+    "E28.2",
+    "N83.2"
+   ],
+   "ta2": "A09.1.01.001"
+  },
+  "summary_pt": "Gônadas femininas pares onde ocorrem a oogênese folicular mensal e a ovulação cíclica; produzem estrogênio e progesterona. Função: Oogênese e produção hormonal",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "bio-database.js (o-bala-vip, curadoria LAIFT)",
+    "license": "proprietary-laift"
+   },
+   {
+    "field": "anatomy.vascularization",
+    "type": "other",
+    "ref": "bio-database.js (o-bala-vip, curadoria LAIFT)",
+    "license": "proprietary-laift"
+   },
+   {
+    "field": "anatomy.innervation",
+    "type": "other",
+    "ref": "bio-database.js (o-bala-vip, curadoria LAIFT)",
+    "license": "proprietary-laift"
+   },
+   {
+    "field": "clinical",
+    "type": "other",
+    "ref": "bio-database.js (o-bala-vip, curadoria LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "legacy-unverified"
+  },
+  "anatomy": {
+   "vascularization": "Arterial: a. ovariana (aorta) + a. uterina; Venosa: plexo uterovarianas → v. ovariana direita → VCI; v. ovariana esquerda → v. renal; Linfática: linfonodos para-aórticos",
+   "innervation": "Simpática: T10-T11 (dolorosa); Parassimpática: NC X"
+  },
+  "clinical": [
+   "SOP",
+   "Câncer de ovário",
+   "Cisto ovariano"
+  ]
+ },
+ "za:penis-corpos-cavernosos-m": {
+  "ids": {
+   "wikidata": "Q1455226",
+   "mesh": "D010413",
+   "icd10": [
+    "N48",
+    "F52",
+    "F52.2",
+    "N48.3",
+    "N47"
+   ]
+  },
+  "summary_pt": "Órgão copulador masculino dotado de tecido erétil vascular dependente de liberação de óxido nítrico e GMPc. Função: Cópula e condução de urina",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "bio-database.js (o-bala-vip, curadoria LAIFT)",
+    "license": "proprietary-laift"
+   },
+   {
+    "field": "anatomy.vascularization",
+    "type": "other",
+    "ref": "bio-database.js (o-bala-vip, curadoria LAIFT)",
+    "license": "proprietary-laift"
+   },
+   {
+    "field": "clinical",
+    "type": "other",
+    "ref": "bio-database.js (o-bala-vip, curadoria LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "legacy-unverified"
+  },
+  "anatomy": {
+   "vascularization": "Arterial: a. dorsal do pênis, a. profunda do pênis, a. bulbar; Venosa: v. dorsal profunda do pênis; Linfática: linfonodos inguinais superficiais e profundos"
+  },
+  "clinical": [
+   "Disfunção erétil",
+   "Priapismo",
+   "Fimose"
+  ]
+ },
+ "za:placenta-orgao-gestacional-transitorio": {
+  "ids": {
+   "wikidata": "Q170205",
+   "mesh": "D010920",
+   "icd10": [
+    "O43-O46",
+    "P02.2",
+    "O14",
+    "O44",
+    "O45"
+   ]
+  },
+  "summary_pt": "Órgão fetomaterno temporário que assegura trocas gasosas, nutrição, descarte de excretas e secreção de hCG. Função: Trocas metabólicas e endócrinas fetomaternas",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "bio-database.js (o-bala-vip, curadoria LAIFT)",
+    "license": "proprietary-laift"
+   },
+   {
+    "field": "anatomy.vascularization",
+    "type": "other",
+    "ref": "bio-database.js (o-bala-vip, curadoria LAIFT)",
+    "license": "proprietary-laift"
+   },
+   {
+    "field": "clinical",
+    "type": "other",
+    "ref": "bio-database.js (o-bala-vip, curadoria LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "legacy-unverified"
+  },
+  "anatomy": {
+   "vascularization": "Arterial: aa. espiraladas (uterinas maternais); Venosa: veias uterinas maternas; Linfática: ausente"
+  },
+  "clinical": [
+   "Pré-eclâmpsia",
+   "Placenta prévia",
+   "Descolamento prematuro"
+  ]
+ },
+ "za:prostata-m": {
+  "ids": {
+   "wikidata": "Q9620",
+   "mesh": "D011467",
+   "icd10": [
+    "N40",
+    "C61",
+    "N41"
+   ]
+  },
+  "summary_pt": "Glândula fibro-muscular subvesical que secreta líquido prostático alcalino contendo PSA e zinco. Função: Secreção de líquido seminal",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "bio-database.js (o-bala-vip, curadoria LAIFT)",
+    "license": "proprietary-laift"
+   },
+   {
+    "field": "anatomy.vascularization",
+    "type": "other",
+    "ref": "bio-database.js (o-bala-vip, curadoria LAIFT)",
+    "license": "proprietary-laift"
+   },
+   {
+    "field": "anatomy.innervation",
+    "type": "other",
+    "ref": "bio-database.js (o-bala-vip, curadoria LAIFT)",
+    "license": "proprietary-laift"
+   },
+   {
+    "field": "clinical",
+    "type": "other",
+    "ref": "bio-database.js (o-bala-vip, curadoria LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "legacy-unverified"
+  },
+  "anatomy": {
+   "vascularization": "Arterial: a. vesical inferior, a. retal média; Venosa: plexo prostático → vv. ilíacas internas; Linfática: linfonodos ilíacos internos",
+   "innervation": "Simpática: T11-L2 (ejaculação); Parassimpática: S2-S4 (secreção)"
+  },
+  "clinical": [
+   "Hiperplasia prostática benigna",
+   "Câncer de próstata",
+   "Prostatite"
+  ]
+ },
+ "za:testiculos-tubulos-seminiferos-m": {
+  "ids": {
+   "wikidata": "Q9384",
+   "mesh": "D013737",
+   "icd10": [
+    "N43-N45",
+    "C62",
+    "E29",
+    "I86.1"
+   ],
+   "ta2": "A09.3.01.001"
+  },
+  "summary_pt": "Gônadas masculinas contendo túbulos seminíferos onde ocorre a espermatogênese contínua sob ação do FSH; células de Leydig produzem testosterona sob LH. Função: Espermatogênese e produção de testosterona",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "bio-database.js (o-bala-vip, curadoria LAIFT)",
+    "license": "proprietary-laift"
+   },
+   {
+    "field": "anatomy.vascularization",
+    "type": "other",
+    "ref": "bio-database.js (o-bala-vip, curadoria LAIFT)",
+    "license": "proprietary-laift"
+   },
+   {
+    "field": "anatomy.innervation",
+    "type": "other",
+    "ref": "bio-database.js (o-bala-vip, curadoria LAIFT)",
+    "license": "proprietary-laift"
+   },
+   {
+    "field": "clinical",
+    "type": "other",
+    "ref": "bio-database.js (o-bala-vip, curadoria LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "legacy-unverified"
+  },
+  "anatomy": {
+   "vascularization": "Arterial: a. testicular (aorta abdominal); Venosa: plexo pampiniforme → v. testicular; Linfática: linfonodos para-aórticos lombares",
+   "innervation": "Simpática: T10-T11"
+  },
+  "clinical": [
+   "Câncer de testículo",
+   "Hipogonadismo",
+   "Varicocele"
+  ]
+ },
+ "za:testis-l": {
+  "ids": {},
+  "summary_pt": "Testículo: uma estrutura do sistema reprodutor, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-05"
+  }
+ },
+ "za:testis-r": {
+  "ids": {},
+  "summary_pt": "Testículo: uma estrutura do sistema reprodutor, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-05"
+  }
+ },
+ "za:tubas-uterinas-f": {
+  "ids": {
+   "wikidata": "Q216931",
+   "mesh": "D005187",
+   "icd10": [
+    "N70-N73",
+    "N83.5",
+    "O00",
+    "N70"
+   ]
+  },
+  "summary_pt": "Condutos pares dotados de epitélio ciliado que captam o oócito secundário e servem de sítio à fertilização. Função: Transporte do oócito e fertilização",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "bio-database.js (o-bala-vip, curadoria LAIFT)",
+    "license": "proprietary-laift"
+   },
+   {
+    "field": "clinical",
+    "type": "other",
+    "ref": "bio-database.js (o-bala-vip, curadoria LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "legacy-unverified"
+  },
+  "clinical": [
+   "Gravidez ectópica",
+   "Salpingite"
+  ]
+ },
+ "za:utero-f": {
+  "ids": {
+   "wikidata": "Q9612",
+   "mesh": "D014599",
+   "icd10": [
+    "N80-N98",
+    "C53-C55",
+    "D25",
+    "N80",
+    "C54.1",
+    "N80.0"
+   ],
+   "ta2": "A09.1.03.001"
+  },
+  "summary_pt": "Órgão muscular oco piriforme revestido por endométrio dinâmico onde se processa a nidação e o parto. Função: Nidação, gestação e parto",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "bio-database.js (o-bala-vip, curadoria LAIFT)",
+    "license": "proprietary-laift"
+   },
+   {
+    "field": "anatomy.vascularization",
+    "type": "other",
+    "ref": "bio-database.js (o-bala-vip, curadoria LAIFT)",
+    "license": "proprietary-laift"
+   },
+   {
+    "field": "anatomy.innervation",
+    "type": "other",
+    "ref": "bio-database.js (o-bala-vip, curadoria LAIFT)",
+    "license": "proprietary-laift"
+   },
+   {
+    "field": "clinical",
+    "type": "other",
+    "ref": "bio-database.js (o-bala-vip, curadoria LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "legacy-unverified"
+  },
+  "anatomy": {
+   "vascularization": "Arterial: a. uterina (ilíaca interna) + a. ovariana; Venosa: plexo uterino → vv. ilíacas internas; Linfática: linfonodos ilíacos internos, para-aórticos e inguinais superficiais",
+   "innervation": "Simpática: T10-L1 (contração); Parassimpática: S2-S4"
+  },
+  "clinical": [
+   "Mioma uterino",
+   "Endometriose",
+   "Câncer de endométrio",
+   "Adenomiose"
+  ]
+ },
+ "za:vagina-f": {
+  "ids": {
+   "wikidata": "Q165199",
+   "mesh": "D014621",
+   "icd10": [
+    "N76-N77",
+    "C52",
+    "N76.0",
+    "B37.3"
+   ],
+   "ta2": "A09.1.04.001"
+  },
+  "summary_pt": "Tubo musculomembranoso distensível de cópula e canal de parto com ecossistema ácido mantido por lactobacilos. Função: Cópula, canal de parto, fluxo menstrual",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "bio-database.js (o-bala-vip, curadoria LAIFT)",
+    "license": "proprietary-laift"
+   },
+   {
+    "field": "clinical",
+    "type": "other",
+    "ref": "bio-database.js (o-bala-vip, curadoria LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "legacy-unverified"
+  },
+  "clinical": [
+   "Vaginose bacteriana",
+   "Candidíase vaginal",
+   "Câncer de vagina"
+  ]
+ },
+ "za:vh-f-abdominal-ostium-of-uterine-tube": {
+  "ids": {},
+  "summary_pt": "Óstio abdominal da tuba uterina: uma estrutura do sistema reprodutor. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-05"
+  }
+ },
+ "za:vh-f-amnion": {
+  "ids": {},
+  "summary_pt": "Âmnio: uma estrutura do sistema reprodutor. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-05"
+  }
+ },
+ "za:vh-f-ampulla-of-uterine-tube-l": {
+  "ids": {},
+  "summary_pt": "Ampola da tuba uterina: uma estrutura do sistema reprodutor, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-05"
+  }
+ },
+ "za:vh-f-ampulla-of-uterine-tube-r": {
+  "ids": {},
+  "summary_pt": "Ampola da tuba uterina: uma estrutura do sistema reprodutor, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-05"
+  }
+ },
+ "za:vh-f-anterior-wall-of-uterus": {
+  "ids": {},
+  "summary_pt": "Parede anterior do útero: uma estrutura do sistema reprodutor. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-05"
+  }
+ },
+ "za:vh-f-areola-l": {
+  "ids": {},
+  "summary_pt": "Aréola: uma estrutura do sistema reprodutor, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-05"
+  }
+ },
+ "za:vh-f-areola-r": {
+  "ids": {},
+  "summary_pt": "Aréola: uma estrutura do sistema reprodutor, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-05"
+  }
+ },
+ "za:vh-f-areolar-tubercles-l": {
+  "ids": {},
+  "summary_pt": "Tubérculos areolares: uma estrutura do sistema reprodutor, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-05"
+  }
+ },
+ "za:vh-f-areolar-tubercles-r": {
+  "ids": {},
+  "summary_pt": "Tubérculos areolares: uma estrutura do sistema reprodutor, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-05"
+  }
+ },
+ "za:vh-f-basal-plate": {
+  "ids": {},
+  "summary_pt": "Placa basal: uma estrutura do sistema reprodutor. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-05"
+  }
+ },
+ "za:vh-f-body-of-uterus": {
+  "ids": {},
+  "summary_pt": "Corpo do útero: uma estrutura do sistema reprodutor. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-05"
+  }
+ },
+ "za:vh-f-cervicovaginal-junction": {
+  "ids": {},
+  "summary_pt": "Junção cervicovaginal: uma estrutura do sistema reprodutor. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-05"
+  }
+ },
+ "za:vh-f-cervix": {
+  "ids": {},
+  "summary_pt": "Colo do útero: uma estrutura do sistema reprodutor. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-05"
+  }
+ },
+ "za:vh-f-chorionic-plate": {
+  "ids": {},
+  "summary_pt": "Placa coriônica: uma estrutura do sistema reprodutor. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-05"
+  }
+ },
+ "za:vh-f-cornua": {
+  "ids": {},
+  "summary_pt": "Cornos uterinos: uma estrutura do sistema reprodutor. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-05"
+  }
+ },
+ "za:vh-f-external-cervical-os": {
+  "ids": {},
+  "summary_pt": "Óstio externo do colo do útero: uma estrutura do sistema reprodutor. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-05"
+  }
+ },
+ "za:vh-f-fat-l": {
+  "ids": {},
+  "summary_pt": "Tecido adiposo: uma estrutura do sistema reprodutor, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-05"
+  }
+ },
+ "za:vh-f-fat-r": {
+  "ids": {},
+  "summary_pt": "Tecido adiposo: uma estrutura do sistema reprodutor, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-05"
+  }
+ },
+ "za:vh-f-fibria-of-uterine-tube-l": {
+  "ids": {},
+  "summary_pt": "Fímbrias da tuba uterina: uma estrutura do sistema reprodutor, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-05"
+  }
+ },
+ "za:vh-f-fibria-of-uterine-tube-r": {
+  "ids": {},
+  "summary_pt": "Fímbrias da tuba uterina: uma estrutura do sistema reprodutor, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-05"
+  }
+ },
+ "za:vh-f-fundus-of-uterus": {
+  "ids": {},
+  "summary_pt": "Fundo do útero: uma estrutura do sistema reprodutor. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-05"
+  }
+ },
+ "za:vh-f-internal-cervical-os": {
+  "ids": {},
+  "summary_pt": "Óstio interno do colo do útero: uma estrutura do sistema reprodutor. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-05"
+  }
+ },
+ "za:vh-f-isthmus-of-fallopian-tube-l": {
+  "ids": {},
+  "summary_pt": "Istmo da tuba uterina: uma estrutura do sistema reprodutor, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-05"
+  }
+ },
+ "za:vh-f-isthmus-of-fallopian-tube-r": {
+  "ids": {},
+  "summary_pt": "Istmo da tuba uterina: uma estrutura do sistema reprodutor, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-05"
+  }
+ },
+ "za:vh-f-left-ovary": {
+  "ids": {},
+  "summary_pt": "Ovário esquerdo: uma estrutura do sistema reprodutor. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-05"
+  }
+ },
+ "za:vh-f-lower-uterine-segment": {
+  "ids": {},
+  "summary_pt": "Segmento uterino inferior: uma estrutura do sistema reprodutor. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-05"
+  }
+ },
+ "za:vh-f-main-lactiferous-ducts-l": {
+  "ids": {},
+  "summary_pt": "Ductos lactíferos principais: uma estrutura do sistema reprodutor, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-05"
+  }
+ },
+ "za:vh-f-main-lactiferous-ducts-r": {
+  "ids": {},
+  "summary_pt": "Ductos lactíferos principais: uma estrutura do sistema reprodutor, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-05"
+  }
+ },
+ "za:vh-f-main-lactiferous-sinuses-l": {
+  "ids": {},
+  "summary_pt": "Seios lactíferos principais: uma estrutura do sistema reprodutor, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-05"
+  }
+ },
+ "za:vh-f-main-lactiferous-sinuses-r": {
+  "ids": {},
+  "summary_pt": "Seios lactíferos principais: uma estrutura do sistema reprodutor, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-05"
+  }
+ },
+ "za:vh-f-mammary-lobes-l": {
+  "ids": {},
+  "summary_pt": "Lobos da glândula mamária: uma estrutura do sistema reprodutor, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-05"
+  }
+ },
+ "za:vh-f-mammary-lobes-r": {
+  "ids": {},
+  "summary_pt": "Lobos da glândula mamária: uma estrutura do sistema reprodutor, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-05"
+  }
+ },
+ "za:vh-f-nipple-l": {
+  "ids": {},
+  "summary_pt": "Papila mamária: uma estrutura do sistema reprodutor, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-05"
+  }
+ },
+ "za:vh-f-nipple-r": {
+  "ids": {},
+  "summary_pt": "Papila mamária: uma estrutura do sistema reprodutor, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-05"
+  }
+ },
+ "za:vh-f-placenta-vessels": {
+  "ids": {},
+  "summary_pt": "Vasos da placenta: uma estrutura do sistema reprodutor. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-05"
+  }
+ },
+ "za:vh-f-posterior-wall-of-uterus": {
+  "ids": {},
+  "summary_pt": "Parede posterior do útero: uma estrutura do sistema reprodutor. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-05"
+  }
+ },
+ "za:vh-f-right-ovary": {
+  "ids": {},
+  "summary_pt": "Ovário direito: uma estrutura do sistema reprodutor. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-05"
+  }
+ },
+ "za:vh-f-suspensory-ligaments-l": {
+  "ids": {},
+  "summary_pt": "Ligamentos suspensores da mama: uma estrutura do sistema reprodutor, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-05"
+  }
+ },
+ "za:vh-f-suspensory-ligaments-r": {
+  "ids": {},
+  "summary_pt": "Ligamentos suspensores da mama: uma estrutura do sistema reprodutor, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-05"
+  }
+ },
+ "za:vh-f-umbilical-artery-1": {
+  "ids": {},
+  "summary_pt": "Artéria umbilical 1: uma artéria do sistema reprodutor. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-05"
+  }
+ },
+ "za:vh-f-umbilical-artery-2": {
+  "ids": {},
+  "summary_pt": "Artéria umbilical 2: uma artéria do sistema reprodutor. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-05"
+  }
+ },
+ "za:vh-f-umbilical-cord": {
+  "ids": {},
+  "summary_pt": "Cordão umbilical: uma estrutura do sistema reprodutor. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-05"
+  }
+ },
+ "za:vh-f-umbilical-vein": {
+  "ids": {},
+  "summary_pt": "Veia umbilical: uma veia do sistema reprodutor. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-05"
+  }
+ },
+ "za:vh-f-uterine-tube-infundibulum-l": {
+  "ids": {},
+  "summary_pt": "Infundíbulo da tuba uterina: uma estrutura do sistema reprodutor, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-05"
+  }
+ },
+ "za:vh-f-uterine-tube-infundibulum-r": {
+  "ids": {},
+  "summary_pt": "Infundíbulo da tuba uterina: uma estrutura do sistema reprodutor, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-05"
+  }
+ },
+ "za:vh-m-anterior-fibromuscular-stroma-l": {
+  "ids": {},
+  "summary_pt": "Estroma fibromuscular anterior: um músculo do sistema reprodutor, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-05"
+  }
+ },
+ "za:vh-m-anterior-fibromuscular-stroma-r": {
+  "ids": {},
+  "summary_pt": "Estroma fibromuscular anterior: um músculo do sistema reprodutor, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-05"
+  }
+ },
+ "za:vh-m-apex-of-prostate": {
+  "ids": {},
+  "summary_pt": "Ápice da próstata: uma estrutura do sistema reprodutor. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-05"
+  }
+ },
+ "za:vh-m-base-of-prostate": {
+  "ids": {},
+  "summary_pt": "Base da próstata: uma estrutura do sistema reprodutor. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-05"
+  }
+ },
+ "za:vh-m-central-zone-of-prostate-l": {
+  "ids": {},
+  "summary_pt": "Zona central da próstata: uma estrutura do sistema reprodutor, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-05"
+  }
+ },
+ "za:vh-m-central-zone-of-prostate-r": {
+  "ids": {},
+  "summary_pt": "Zona central da próstata: uma estrutura do sistema reprodutor, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-05"
+  }
+ },
+ "za:vh-m-ejaculatory-duct": {
+  "ids": {},
+  "summary_pt": "Ducto ejaculatório: uma estrutura do sistema reprodutor. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-05"
+  }
+ },
+ "za:vh-m-peripheral-zone-of-prostate-l": {
+  "ids": {},
+  "summary_pt": "Zona periférica da próstata: uma estrutura do sistema reprodutor, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-05"
+  }
+ },
+ "za:vh-m-peripheral-zone-of-prostate-r": {
+  "ids": {},
+  "summary_pt": "Zona periférica da próstata: uma estrutura do sistema reprodutor, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-05"
+  }
+ },
+ "za:vh-m-prostate-duct-l": {
+  "ids": {},
+  "summary_pt": "Ducto prostático: uma estrutura do sistema reprodutor, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-05"
+  }
+ },
+ "za:vh-m-prostate-duct-r": {
+  "ids": {},
+  "summary_pt": "Ducto prostático: uma estrutura do sistema reprodutor, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-05"
+  }
+ },
+ "za:vh-m-prostatic-utricle": {
+  "ids": {},
+  "summary_pt": "Utrículo prostático: uma estrutura do sistema reprodutor. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-05"
+  }
+ },
+ "za:vh-m-seminal-colliculus": {
+  "ids": {},
+  "summary_pt": "Colículo seminal: uma região do encéfalo do sistema reprodutor. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-05"
+  }
+ },
+ "za:vh-m-seminal-vesicle": {
+  "ids": {},
+  "summary_pt": "Glândula seminal: uma estrutura do sistema reprodutor. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-05"
+  }
+ },
+ "za:vh-m-transition-zone-of-prostate-l": {
+  "ids": {},
+  "summary_pt": "Zona de transição da próstata: uma estrutura do sistema reprodutor, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-05"
+  }
+ },
+ "za:vh-m-transition-zone-of-prostate-r": {
+  "ids": {},
+  "summary_pt": "Zona de transição da próstata: uma estrutura do sistema reprodutor, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-05"
+  }
+ },
+ "za:vh-m-vas-deferens-l": {
+  "ids": {},
+  "summary_pt": "Ducto deferente: uma estrutura do sistema reprodutor, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-05"
+  }
+ },
+ "za:vh-m-vas-deferens-r": {
+  "ids": {},
+  "summary_pt": "Ducto deferente: uma estrutura do sistema reprodutor, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-05"
+  }
+ },
+ "za:vulva-clitoris-f": {
+  "ids": {
+   "wikidata": "Q178395",
+   "mesh": "D014845",
+   "icd10": [
+    "N76",
+    "N90-N94",
+    "N76.0-N76.1",
+    "C51"
+   ]
+  },
+  "summary_pt": "Conjunto genital externo feminino ricamente inervado contendo corpos eréteis e orifícios uretral e vaginal. Função: Proteção, prazer sexual, micção",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "bio-database.js (o-bala-vip, curadoria LAIFT)",
+    "license": "proprietary-laift"
+   },
+   {
+    "field": "clinical",
+    "type": "other",
+    "ref": "bio-database.js (o-bala-vip, curadoria LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "legacy-unverified"
+  },
+  "clinical": [
+   "Vulvovaginite",
+   "Câncer de vulva"
+  ]
+ }
 }

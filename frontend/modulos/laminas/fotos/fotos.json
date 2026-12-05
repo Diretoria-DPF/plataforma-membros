@@ -1,0 +1,110 @@
+{
+ "versao": 1,
+ "fonte": "Wikimedia Commons (licença conferida na API do Commons por arquivo)",
+ "baixadoEm": "2026-12-02",
+ "fotos": [
+  {
+   "id": "epitelio-colunar-caliciforme",
+   "arquivo": "File:Epithelial Tissues Brush Border in Simple Columnar Epithelium (27854453998).jpg",
+   "legenda": "Epitélio simples colunar do intestino: células altas com o núcleo perto da base, borda em escova no topo e células caliciformes claras, produtoras de muco.",
+   "aumento": "400x",
+   "arquivoLocal": "lamina-03.webp",
+   "autor": "Berkshire Community College Bioscience Image Library",
+   "licenca": "CC0",
+   "licencaUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Epithelial_Tissues_Brush_Border_in_Simple_Columnar_Epithelium_%2827854453998%29.jpg",
+   "fonte": "Wikimedia Commons",
+   "alteracoes": "reduzida e convertida para WebP pela LAIFT"
+  },
+  {
+   "id": "musculo-liso",
+   "arquivo": "File:Muscle Tissue Smooth (41894249891).jpg",
+   "legenda": "Músculo liso: células fusiformes, sem estrias, cada uma com um núcleo alongado no centro.",
+   "aumento": "400x",
+   "arquivoLocal": "lamina-05.webp",
+   "autor": "Berkshire Community College Bioscience Image Library",
+   "licenca": "CC0",
+   "licencaUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Muscle_Tissue_Smooth_%2841894249891%29.jpg",
+   "fonte": "Wikimedia Commons",
+   "alteracoes": "reduzida e convertida para WebP pela LAIFT"
+  },
+  {
+   "id": "musculo-estriado-esqueletico",
+   "arquivo": "File:Muscle Tissue Skeletal Muscle Fibers (41241952644).jpg",
+   "legenda": "Músculo estriado esquelético em corte longitudinal: fibras longas e paralelas, com estrias transversais e núcleos na periferia.",
+   "aumento": "200x",
+   "arquivoLocal": "lamina-04.webp",
+   "autor": "Berkshire Community College Bioscience Image Library",
+   "licenca": "CC0",
+   "licencaUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Muscle_Tissue_Skeletal_Muscle_Fibers_%2841241952644%29.jpg",
+   "fonte": "Wikimedia Commons",
+   "alteracoes": "reduzida e convertida para WebP pela LAIFT"
+  },
+  {
+   "id": "tecido-nervoso",
+   "arquivo": "File:Nervous Tissue Spinal Cord Motor Neuron (41850850692).jpg",
+   "legenda": "Neurônio motor da medula espinhal: corpo celular grande com vários prolongamentos, núcleo claro com nucléolo, e núcleos pequenos de células da glia ao redor.",
+   "aumento": "400x",
+   "arquivoLocal": "lamina-02.webp",
+   "autor": "Berkshire Community College Bioscience Image Library",
+   "licenca": "CC0",
+   "licencaUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Nervous_Tissue_Spinal_Cord_Motor_Neuron_%2841850850692%29.jpg",
+   "fonte": "Wikimedia Commons",
+   "alteracoes": "reduzida e convertida para WebP pela LAIFT"
+  },
+  {
+   "id": "sangue-periferico",
+   "arquivo": "File:Connective Tissue Human Blood Leukocyte Survey (26921278147).jpg",
+   "legenda": "Esfregaço de sangue periférico: muitas hemácias sem núcleo e alguns leucócitos de núcleo roxo.",
+   "aumento": "400x",
+   "arquivoLocal": "lamina-01.webp",
+   "autor": "Berkshire Community College Bioscience Image Library",
+   "licenca": "CC0",
+   "licencaUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Connective_Tissue_Human_Blood_Leukocyte_Survey_%2826921278147%29.jpg",
+   "fonte": "Wikimedia Commons",
+   "alteracoes": "reduzida e convertida para WebP pela LAIFT",
+   "coloracao": "Hematoxilina-eosina"
+  },
+  {
+   "id": "musculo-estriado-cardiaco",
+   "arquivo": "File:Glanzstreifen.jpg",
+   "legenda": "Músculo estriado cardíaco em corte longitudinal: fibras ramificadas com estrias, núcleo central e, no detalhe ampliado, um disco intercalar (linha transversal) unindo duas células.",
+   "arquivoLocal": "lamina-06.webp",
+   "autor": "Dr. S. Girod, Anton Becker",
+   "licenca": "CC BY 2.5",
+   "licencaUrl": "https://creativecommons.org/licenses/by/2.5/",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Glanzstreifen.jpg",
+   "fonte": "Wikimedia Commons",
+   "alteracoes": "convertida para WebP pela LAIFT"
+  },
+  {
+   "id": "epitelio-estratificado",
+   "arquivo": "File:Epidermis, papillary dermis and reticular dermis.png",
+   "legenda": "Pele: epiderme de epitélio estratificado pavimentoso queratinizado, com camadas de células que se achatam em direção à superfície e a camada córnea (queratina) no topo, sobre a derme.",
+   "coloracao": "Hematoxilina-eosina",
+   "arquivoLocal": "lamina-07.webp",
+   "autor": "Kilbad; obra derivada de Mikael Häggström",
+   "licenca": "CC0",
+   "licencaUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Epidermis,_papillary_dermis_and_reticular_dermis.png",
+   "fonte": "Wikimedia Commons",
+   "alteracoes": "recortada (sem os rótulos), convertida para WebP pela LAIFT"
+  },
+  {
+   "id": "epitelio-simples-pavimentoso",
+   "arquivo": "File:Normal lung Alveoli (3678762542).jpg",
+   "legenda": "Pulmão: alvéolos separados por paredes muito finas, revestidas por epitélio simples pavimentoso (células achatadas, de núcleo alongado), por onde passam os gases.",
+   "arquivoLocal": "lamina-08.webp",
+   "autor": "Yale Rosen",
+   "licenca": "CC BY-SA 2.0",
+   "licencaUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Normal_lung_Alveoli_%283678762542%29.jpg",
+   "fonte": "Wikimedia Commons",
+   "alteracoes": "convertida para WebP pela LAIFT"
+  }
+ ]
+}

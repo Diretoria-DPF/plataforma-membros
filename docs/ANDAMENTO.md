@@ -2,6 +2,36 @@
 
 **Atualizado em 2026-10-08.** Para retomar: leia as seções "Atualização de 2026-10-08" e "Atualização de 2026-10-08 (rodada 2)" (logo antes de "Pull requests"), depois `docs/AMBIENTES.md` (runbook de ativação) e `docs/riscos-residuais.md`. O plano completo, com DoD e rollback por fase, está em `C:\Users\Administrador\.claude\plans\c-users-administrador-desktop-an-lise-c-merry-reddy.md`.
 
+## Atualização de 2026-12-01: auditoria do ambiente e compatibilidade com o driver do Neon 1.x
+- Estado conferido (testes, banco, flags, CI, PRs e ramos) e pontos de continuidade em `docs/AUDITORIA_2026-12-01.md`.
+- **O PR #263 (Neon 1.2.1) quebraria 6 consultas em produção**; corrigido com `worker/src/dbQuery.js` (`queryText`), compatível
+  com as duas versões. Depois de mesclar, pedir `@dependabot rebase` no #263.
+- No mesmo PR (#265): desempenho do Laboratório na conta (flag `lab_boletim_conta_enabled`), quiz do Lâminas no desempenho
+  (migração 059 **já aplicada** em produção em 01/12, com backup `backup-pre-059-2026-12-01`), atalhos do app instalado (MOB-08) e e2e de tema estável.
+- Ainda no #265: "Reportar erro" no Bulário e no Lâminas, Bulário sem avisos de rascunho, Atlas em lista sem 3D (MOB-11,
+  flag `listaSem3D`) e a minuta jurídica de certificados e desempenho do Laboratório. Detalhes em `docs/AUDITORIA_2026-12-01.md`.
+
+## Atualização de 2026-11-29: módulos nativos e Farmacoterapia (PW) na Clínica
+- **O que entrou:**
+  - **Clínica Virtual:** aba "Farmacoterapia (PW)" com a tabela PW (Cipolle/Strand/Morley) e o plano de cuidado por caixas de
+    seleção, com devolutiva. Arquivos: `modulos/clinica/clinic-farmacoterapia*.js`. O gabarito está no campo
+    `farmacoterapia` dos 8 casos de `patients.js`, em **rascunho** (`revisado_por: null`), e a PW não muda a nota do
+    preceptor.
+  - **Quatro módulos nativos** com pasta própria: `modulos/bulario/`, `saude/`, `laminas/` e `mapa/`, sobre a base comum
+    `modulos/shared/laift-modulo.{css,js}`.
+  - **Catálogo** com 9 módulos, mais arte e cor em `home-v3.js` e `learn-v2.js`, contexto em `assistant-hints.js` e blocos
+    em `_headers`.
+  - **Testes:** `scripts/clinic-farmacoterapia.test.mjs`, `scripts/modulos-nativos.test.mjs` e `e2e/modulos-nativos.e2e.js`.
+- **Origem:** a lógica foi portada do repositório `dpf-saude-treino` (TypeScript) para JS no padrão da plataforma. Não há
+  cópia do app aqui; uma versão anterior com cópia (`modulos/treino/`) foi removida por decisão do dono.
+- **Ponto de retorno:** ramo `backup/antes-modulos-29-11`.
+- **Pendências:**
+  - revisão do farmacêutico (gabarito PW, plano de cuidado, bulário) e docente (lâminas e organelas);
+  - desempenho dos módulos novos na conta (`apiLearnGetMyStats`, `learning_attempts`);
+  - textos só em PT;
+  - teste de tema em `e2e/fase2` instável.
+- **Continuidade entre todas as frentes:** `Diretoria-DPF/dpf-labs` → `docs/central/CENTRAL.md` e `COMO-CONTINUAR.md`.
+
 ## Em uma frase
 A UX v2 (fases A a E), a Guia viva, o RAG, o feedback e a moderação foram **mesclados na `main` pela #38 em 2026-10-08 (10:38 UTC)**, atrás de feature flags, e o Worker e o site foram publicados. **O banco de produção ainda precisa do runbook de `docs/AMBIENTES.md`** (backup Neon, migrações 020–022 e 024, reindexação e, por último, a 023). Até lá os recursos novos ficam inertes: a migração 023 só liga as flags da renovação quando for aplicada, e ela não religa o que um admin já desligou.
 

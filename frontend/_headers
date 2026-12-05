@@ -14,10 +14,9 @@
 #
 # HSTS sobe por degraus de propósito: se algo estiver errado no HTTPS do domínio,
 # o navegador esquece rápido. Escalonamento (cada passo só depois de uma semana
-# sem incidente): 7 dias (604800, passado) -> 30 dias (2592000, atual) -> 1 ano (31536000)
-# -> só então includeSubDomains (apenas depois de listar os subdomínios com HTTPS
-# válido) e, por último, preload. Hoje: 30 dias, sem includeSubDomains
-# e sem preload.
+# sem incidente): 7 dias (604800, passado) -> 30 dias (2592000, passado) -> 1 ano (31536000,
+# atual desde 04/12/2026) -> só então includeSubDomains (apenas depois de listar os subdomínios
+# com HTTPS válido) e, por último, preload. Hoje: 1 ano, sem includeSubDomains e sem preload.
 #
 # Cross-Origin-Opener-Policy same-origin-allow-popups isola a janela do site de
 # páginas que a abram, sem quebrar popups que o próprio site abre.
@@ -40,8 +39,18 @@ https://:name.:subdomain.workers.dev/*
 https://:version.:name.:subdomain.workers.dev/*
   X-Robots-Tag: noindex, nofollow
 
+# Tela de falha (servida pelo service worker; nunca é conteúdo para buscadores).
+/erro
+  X-Robots-Tag: noindex
+
+/erro.html
+  X-Robots-Tag: noindex
+
+/cf-erro-*
+  X-Robots-Tag: noindex
+
 /*
-  Strict-Transport-Security: max-age=2592000
+  Strict-Transport-Security: max-age=31536000
   Cross-Origin-Opener-Policy: same-origin-allow-popups
   X-Content-Type-Options: nosniff
   Referrer-Policy: strict-origin-when-cross-origin
@@ -89,7 +98,11 @@ https://:version.:name.:subdomain.workers.dev/*
   ! Content-Security-Policy
   Content-Security-Policy: frame-ancestors 'self' https://dpflabs.com https://www.dpflabs.com
 
-# Lâminas e célula (módulo nativo; roda só no navegador)
+# Microscópio e o submódulo Lâminas e célula (módulos nativos; rodam só no navegador)
+/modulos/microscopio/*
+  ! Content-Security-Policy
+  Content-Security-Policy: frame-ancestors 'self' https://dpflabs.com https://www.dpflabs.com
+
 /modulos/laminas/*
   ! Content-Security-Policy
   Content-Security-Policy: frame-ancestors 'self' https://dpflabs.com https://www.dpflabs.com
@@ -124,6 +137,17 @@ https://:version.:name.:subdomain.workers.dev/*
 /biblioteca/index.json
   ! Cache-Control
   Cache-Control: public, max-age=300
+
+# MOB-05: ícones do app e a marca (PNG sem versão no nome): 1 dia de cache e, depois, a cópia antiga serve por até
+# 7 dias enquanto a nova é buscada. Trocar a imagem chega a todos em até 1 dia, sem precisar de hash no nome.
+/icons/*
+  Cache-Control: public, max-age=86400, stale-while-revalidate=604800
+
+/modulos/cracha/*.png
+  Cache-Control: public, max-age=86400, stale-while-revalidate=604800
+
+/modulos/cracha/*.webp
+  Cache-Control: public, max-age=86400, stale-while-revalidate=604800
 
 # MOB-09: cache longo e imutável SÓ onde a versão está no próprio caminho (a pasta traz o número da
 # versão e o <script> confere o hash por SRI): trocar de versão = trocar de URL. Nada do shell

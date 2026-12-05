@@ -1,0 +1,3 @@
+# Aplicativo local do extrator (extrator/app.py): cofre do sistema para as chaves (Keychain, Gerenciador de Credenciais
+# do Windows, Secret Service do Linux). keyring: licença MIT. Versão fixa.
+keyring==25.6.0

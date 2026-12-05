@@ -225,11 +225,17 @@ async function runTests() {
   // histology.cells: [] e uma fonte hra-asctb para esse sid sem preencher
   // summary_pt, reprovando o schema. O comportamento correto é nem incluir
   // o sid no conteúdo (nada de fato para mostrar).
-  console.log('7d. Verificando que asctbEntry.cells vazio não gera registro/summary_pt vazio (za:encefalo)...');
+  // Nova política (detalhamento universal): TODA estrutura ganha uma ficha auto-draft com resumo estruturado
+  // montado só dos metadados. O bug original continua guardado: nada de summary_pt vazio nem histology.cells: [].
+  console.log('7d. Verificando que asctbEntry.cells vazio gera ficha estruturada sem histology vazia (za:encefalo)...');
   const nervosoContent = loadJson(path.join(contentDir, 'nervoso.json'));
-  assert.ok(!nervosoContent || !nervosoContent['za:encefalo'],
-    'za:encefalo (asctb cells: []) não deve gerar registro de conteúdo');
-  console.log('  ✓ asctbEntry sem células reais não vaza um registro com summary_pt vazio');
+  const encefalo = nervosoContent && nervosoContent['za:encefalo'];
+  assert.ok(encefalo, 'za:encefalo deve ter ficha (detalhamento universal)');
+  assert.ok(encefalo.summary_pt && encefalo.summary_pt.trim().length > 0, 'za:encefalo deve ter summary_pt não-vazio');
+  assert.ok(!encefalo.histology, 'za:encefalo (asctb cells: []) não deve ter bloco histology vazio');
+  assert.strictEqual(encefalo.review.status, 'auto-draft', 'ficha estruturada é auto-draft');
+  assert.ok(encefalo.sources.some((s) => s.field === 'summary_pt'), 'summary_pt deve ter fonte');
+  console.log('  ✓ ficha estruturada criada, sem histology vazia e com fonte do resumo');
 
   // Step 8: Check review status
   console.log('8. Verificando review status...');

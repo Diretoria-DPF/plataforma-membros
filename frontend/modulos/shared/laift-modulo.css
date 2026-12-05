@@ -47,6 +47,7 @@ body {
 .lm-btn { background: var(--module-accent); color: var(--module-on-accent); border: 1px solid var(--module-accent); }
 .lm-btn-sec { background: var(--laift-surface); color: var(--laift-text); border: 1px solid var(--laift-border-strong); }
 .lm-btn-sec[aria-pressed="true"] { background: var(--module-accent-soft); border-color: var(--module-accent); box-shadow: inset 0 -3px 0 var(--module-accent); }
+.lm-reportar { margin-top: 0.75rem; font-size: 0.875rem; }
 .lm-btn-perigo { background: var(--laift-danger); color: var(--laift-on-danger); border: 1px solid var(--laift-danger); }
 .lm-btn:focus-visible, .lm-btn-sec:focus-visible, .lm-btn-perigo:focus-visible, a:focus-visible, summary:focus-visible,
 input:focus-visible, select:focus-visible, [tabindex]:focus-visible { outline: 3px solid var(--laift-focus-color); outline-offset: 2px; }

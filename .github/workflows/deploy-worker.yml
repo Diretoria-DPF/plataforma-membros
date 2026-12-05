@@ -29,14 +29,20 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  # PORTÃO DE TESTES (pedido da Diretoria, 01/12/2026): os mesmos testes dos PRs (Worker, migrações SQL,
+  # unitários e ferramentas de banco) rodam de novo no commit que será publicado. Falhou, não publica.
+  validacao:
+    uses: ./.github/workflows/worker-test.yml
+
   deploy:
+    needs: validacao
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
 
       - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
         with:
-          node-version: '20'
+          node-version: '22'
           cache: npm
           cache-dependency-path: worker/package-lock.json
 
@@ -97,3 +103,11 @@ jobs:
             exit 0
           fi
           printf '%s' "$GROQ_API_KEYS" | tr -d '\r' | npx wrangler secret put GROQ_API_KEYS
+
+      # Confere a produção logo depois de publicar: site no ar, CSP presente e a API respondendo. Tenta por ~2 min
+      # porque a Cloudflare leva alguns segundos para propagar a versão nova. Falhou = o deploy fica vermelho.
+      - name: Teste de fumaça da produção
+        env:
+          SMOKE_SITE_URL: https://laift.com.br
+          SMOKE_API_URL: https://api.laift.com.br
+        run: node tools/ci/smoke.mjs --retry 6 --delay 20

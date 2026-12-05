@@ -1,0 +1,757 @@
+{
+ "versao": 1,
+ "fonte": "Acevedo A, Merino A, Alférez S, Molina Á, Boldú L, Rodellar J. A dataset of microscopic peripheral blood cell images for development of automatic recognition systems. Data in Brief. 2020;30:105474. doi:10.1016/j.dib.2020.105474",
+ "conjunto": "https://data.mendeley.com/datasets/snkd93bnjr/1",
+ "doi": "10.17632/snkd93bnjr.1",
+ "equipamento": "Analisador CellaVision DM96 (microscópio digital automático), Hospital Clínic de Barcelona",
+ "coloracao": "May Grünwald-Giemsa",
+ "licenca": "CC BY 4.0",
+ "licencaUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "alteracoes": "selecionadas e convertidas para WebP pela LAIFT, sem outras mudanças",
+ "fotos": [
+  {
+   "arquivo": "pbc-001.webp",
+   "tipo": "basofilo",
+   "original": "basophil/BA_162483.jpg"
+  },
+  {
+   "arquivo": "pbc-002.webp",
+   "tipo": "monocito",
+   "original": "monocyte/MO_836146.jpg"
+  },
+  {
+   "arquivo": "pbc-003.webp",
+   "tipo": "linfocito",
+   "original": "lymphocyte/LY_807924.jpg"
+  },
+  {
+   "arquivo": "pbc-004.webp",
+   "tipo": "eosinofilo",
+   "original": "eosinophil/EO_557988.jpg"
+  },
+  {
+   "arquivo": "pbc-005.webp",
+   "tipo": "basofilo",
+   "original": "basophil/BA_824897.jpg"
+  },
+  {
+   "arquivo": "pbc-006.webp",
+   "tipo": "linfocito",
+   "original": "lymphocyte/LY_404823.jpg"
+  },
+  {
+   "arquivo": "pbc-007.webp",
+   "tipo": "eosinofilo",
+   "original": "eosinophil/EO_590420.jpg"
+  },
+  {
+   "arquivo": "pbc-008.webp",
+   "tipo": "plaqueta",
+   "original": "platelet/PLATELET_838278.jpg"
+  },
+  {
+   "arquivo": "pbc-009.webp",
+   "tipo": "plaqueta",
+   "original": "platelet/PLATELET_144282.jpg"
+  },
+  {
+   "arquivo": "pbc-010.webp",
+   "tipo": "linfocito",
+   "original": "lymphocyte/LY_819068.jpg"
+  },
+  {
+   "arquivo": "pbc-011.webp",
+   "tipo": "monocito",
+   "original": "monocyte/MO_64499.jpg"
+  },
+  {
+   "arquivo": "pbc-012.webp",
+   "tipo": "plaqueta",
+   "original": "platelet/PLATELET_471856.jpg"
+  },
+  {
+   "arquivo": "pbc-013.webp",
+   "tipo": "linfocito",
+   "original": "lymphocyte/LY_516086.jpg"
+  },
+  {
+   "arquivo": "pbc-014.webp",
+   "tipo": "neutrofilo",
+   "original": "neutrophil/BNE_605529.jpg",
+   "subtipo": "bastonete"
+  },
+  {
+   "arquivo": "pbc-015.webp",
+   "tipo": "eosinofilo",
+   "original": "eosinophil/EO_298423.jpg"
+  },
+  {
+   "arquivo": "pbc-016.webp",
+   "tipo": "neutrofilo",
+   "original": "neutrophil/SNE_226132.jpg",
+   "subtipo": "segmentado"
+  },
+  {
+   "arquivo": "pbc-017.webp",
+   "tipo": "monocito",
+   "original": "monocyte/MO_634461.jpg"
+  },
+  {
+   "arquivo": "pbc-018.webp",
+   "tipo": "plaqueta",
+   "original": "platelet/PLATELET_964050.jpg"
+  },
+  {
+   "arquivo": "pbc-019.webp",
+   "tipo": "basofilo",
+   "original": "basophil/BA_830535.jpg"
+  },
+  {
+   "arquivo": "pbc-020.webp",
+   "tipo": "basofilo",
+   "original": "basophil/BA_84086.jpg"
+  },
+  {
+   "arquivo": "pbc-021.webp",
+   "tipo": "linfocito",
+   "original": "lymphocyte/LY_755997.jpg"
+  },
+  {
+   "arquivo": "pbc-022.webp",
+   "tipo": "neutrofilo",
+   "original": "neutrophil/SNE_394861.jpg",
+   "subtipo": "segmentado"
+  },
+  {
+   "arquivo": "pbc-023.webp",
+   "tipo": "basofilo",
+   "original": "basophil/BA_91996.jpg"
+  },
+  {
+   "arquivo": "pbc-024.webp",
+   "tipo": "monocito",
+   "original": "monocyte/MO_781541.jpg"
+  },
+  {
+   "arquivo": "pbc-025.webp",
+   "tipo": "plaqueta",
+   "original": "platelet/PLATELET_392709.jpg"
+  },
+  {
+   "arquivo": "pbc-026.webp",
+   "tipo": "basofilo",
+   "original": "basophil/BA_631580.jpg"
+  },
+  {
+   "arquivo": "pbc-027.webp",
+   "tipo": "monocito",
+   "original": "monocyte/MO_762412.jpg"
+  },
+  {
+   "arquivo": "pbc-028.webp",
+   "tipo": "eosinofilo",
+   "original": "eosinophil/EO_10781.jpg"
+  },
+  {
+   "arquivo": "pbc-029.webp",
+   "tipo": "linfocito",
+   "original": "lymphocyte/LY_717775.jpg"
+  },
+  {
+   "arquivo": "pbc-030.webp",
+   "tipo": "plaqueta",
+   "original": "platelet/PLATELET_31079.jpg"
+  },
+  {
+   "arquivo": "pbc-031.webp",
+   "tipo": "monocito",
+   "original": "monocyte/MO_498472.jpg"
+  },
+  {
+   "arquivo": "pbc-032.webp",
+   "tipo": "monocito",
+   "original": "monocyte/MO_664187.jpg"
+  },
+  {
+   "arquivo": "pbc-033.webp",
+   "tipo": "eosinofilo",
+   "original": "eosinophil/EO_848307.jpg"
+  },
+  {
+   "arquivo": "pbc-034.webp",
+   "tipo": "linfocito",
+   "original": "lymphocyte/LY_230548.jpg"
+  },
+  {
+   "arquivo": "pbc-035.webp",
+   "tipo": "neutrofilo",
+   "original": "neutrophil/SNE_82483.jpg",
+   "subtipo": "segmentado"
+  },
+  {
+   "arquivo": "pbc-036.webp",
+   "tipo": "plaqueta",
+   "original": "platelet/PLATELET_163319.jpg"
+  },
+  {
+   "arquivo": "pbc-037.webp",
+   "tipo": "eosinofilo",
+   "original": "eosinophil/EO_512539.jpg"
+  },
+  {
+   "arquivo": "pbc-038.webp",
+   "tipo": "neutrofilo",
+   "original": "neutrophil/BNE_801234.jpg",
+   "subtipo": "bastonete"
+  },
+  {
+   "arquivo": "pbc-039.webp",
+   "tipo": "basofilo",
+   "original": "basophil/BA_725408.jpg"
+  },
+  {
+   "arquivo": "pbc-040.webp",
+   "tipo": "eosinofilo",
+   "original": "eosinophil/EO_754156.jpg"
+  },
+  {
+   "arquivo": "pbc-041.webp",
+   "tipo": "plaqueta",
+   "original": "platelet/PLATELET_524417.jpg"
+  },
+  {
+   "arquivo": "pbc-042.webp",
+   "tipo": "eosinofilo",
+   "original": "eosinophil/EO_968484.jpg"
+  },
+  {
+   "arquivo": "pbc-043.webp",
+   "tipo": "plaqueta",
+   "original": "platelet/PLATELET_494297.jpg"
+  },
+  {
+   "arquivo": "pbc-044.webp",
+   "tipo": "neutrofilo",
+   "original": "neutrophil/SNE_422423.jpg",
+   "subtipo": "segmentado"
+  },
+  {
+   "arquivo": "pbc-045.webp",
+   "tipo": "monocito",
+   "original": "monocyte/MO_963471.jpg"
+  },
+  {
+   "arquivo": "pbc-046.webp",
+   "tipo": "neutrofilo",
+   "original": "neutrophil/BNE_453088.jpg",
+   "subtipo": "bastonete"
+  },
+  {
+   "arquivo": "pbc-047.webp",
+   "tipo": "linfocito",
+   "original": "lymphocyte/LY_541663.jpg"
+  },
+  {
+   "arquivo": "pbc-048.webp",
+   "tipo": "linfocito",
+   "original": "lymphocyte/LY_524589.jpg"
+  },
+  {
+   "arquivo": "pbc-049.webp",
+   "tipo": "neutrofilo",
+   "original": "neutrophil/BNE_415268.jpg",
+   "subtipo": "bastonete"
+  },
+  {
+   "arquivo": "pbc-050.webp",
+   "tipo": "monocito",
+   "original": "monocyte/MO_183392.jpg"
+  },
+  {
+   "arquivo": "pbc-051.webp",
+   "tipo": "basofilo",
+   "original": "basophil/BA_656750.jpg"
+  },
+  {
+   "arquivo": "pbc-052.webp",
+   "tipo": "neutrofilo",
+   "original": "neutrophil/BNE_854984.jpg",
+   "subtipo": "bastonete"
+  },
+  {
+   "arquivo": "pbc-053.webp",
+   "tipo": "plaqueta",
+   "original": "platelet/PLATELET_842599.jpg"
+  },
+  {
+   "arquivo": "pbc-054.webp",
+   "tipo": "eosinofilo",
+   "original": "eosinophil/EO_496972.jpg"
+  },
+  {
+   "arquivo": "pbc-055.webp",
+   "tipo": "neutrofilo",
+   "original": "neutrophil/BNE_2506.jpg",
+   "subtipo": "bastonete"
+  },
+  {
+   "arquivo": "pbc-056.webp",
+   "tipo": "neutrofilo",
+   "original": "neutrophil/BNE_424457.jpg",
+   "subtipo": "bastonete"
+  },
+  {
+   "arquivo": "pbc-057.webp",
+   "tipo": "plaqueta",
+   "original": "platelet/PLATELET_909700.jpg"
+  },
+  {
+   "arquivo": "pbc-058.webp",
+   "tipo": "plaqueta",
+   "original": "platelet/PLATELET_45290.jpg"
+  },
+  {
+   "arquivo": "pbc-059.webp",
+   "tipo": "eosinofilo",
+   "original": "eosinophil/EO_575404.jpg"
+  },
+  {
+   "arquivo": "pbc-060.webp",
+   "tipo": "eosinofilo",
+   "original": "eosinophil/EO_453795.jpg"
+  },
+  {
+   "arquivo": "pbc-061.webp",
+   "tipo": "neutrofilo",
+   "original": "neutrophil/BNE_856701.jpg",
+   "subtipo": "bastonete"
+  },
+  {
+   "arquivo": "pbc-062.webp",
+   "tipo": "eosinofilo",
+   "original": "eosinophil/EO_134305.jpg"
+  },
+  {
+   "arquivo": "pbc-063.webp",
+   "tipo": "linfocito",
+   "original": "lymphocyte/LY_530877.jpg"
+  },
+  {
+   "arquivo": "pbc-064.webp",
+   "tipo": "basofilo",
+   "original": "basophil/BA_854946.jpg"
+  },
+  {
+   "arquivo": "pbc-065.webp",
+   "tipo": "neutrofilo",
+   "original": "neutrophil/BNE_125774.jpg",
+   "subtipo": "bastonete"
+  },
+  {
+   "arquivo": "pbc-066.webp",
+   "tipo": "basofilo",
+   "original": "basophil/BA_89223.jpg"
+  },
+  {
+   "arquivo": "pbc-067.webp",
+   "tipo": "plaqueta",
+   "original": "platelet/PLATELET_922666.jpg"
+  },
+  {
+   "arquivo": "pbc-068.webp",
+   "tipo": "linfocito",
+   "original": "lymphocyte/LY_65844.jpg"
+  },
+  {
+   "arquivo": "pbc-069.webp",
+   "tipo": "linfocito",
+   "original": "lymphocyte/LY_415354.jpg"
+  },
+  {
+   "arquivo": "pbc-070.webp",
+   "tipo": "linfocito",
+   "original": "lymphocyte/LY_823713.jpg"
+  },
+  {
+   "arquivo": "pbc-071.webp",
+   "tipo": "monocito",
+   "original": "monocyte/MO_595256.jpg"
+  },
+  {
+   "arquivo": "pbc-072.webp",
+   "tipo": "basofilo",
+   "original": "basophil/BA_475530.jpg"
+  },
+  {
+   "arquivo": "pbc-073.webp",
+   "tipo": "monocito",
+   "original": "monocyte/MO_18963.jpg"
+  },
+  {
+   "arquivo": "pbc-074.webp",
+   "tipo": "plaqueta",
+   "original": "platelet/PLATELET_382518.jpg"
+  },
+  {
+   "arquivo": "pbc-075.webp",
+   "tipo": "eosinofilo",
+   "original": "eosinophil/EO_201623.jpg"
+  },
+  {
+   "arquivo": "pbc-076.webp",
+   "tipo": "plaqueta",
+   "original": "platelet/PLATELET_984573.jpg"
+  },
+  {
+   "arquivo": "pbc-077.webp",
+   "tipo": "monocito",
+   "original": "monocyte/MO_461013.jpg"
+  },
+  {
+   "arquivo": "pbc-078.webp",
+   "tipo": "monocito",
+   "original": "monocyte/MO_194219.jpg"
+  },
+  {
+   "arquivo": "pbc-079.webp",
+   "tipo": "linfocito",
+   "original": "lymphocyte/LY_817702.jpg"
+  },
+  {
+   "arquivo": "pbc-080.webp",
+   "tipo": "plaqueta",
+   "original": "platelet/PLATELET_290766.jpg"
+  },
+  {
+   "arquivo": "pbc-081.webp",
+   "tipo": "eosinofilo",
+   "original": "eosinophil/EO_625983.jpg"
+  },
+  {
+   "arquivo": "pbc-082.webp",
+   "tipo": "eosinofilo",
+   "original": "eosinophil/EO_603252.jpg"
+  },
+  {
+   "arquivo": "pbc-083.webp",
+   "tipo": "neutrofilo",
+   "original": "neutrophil/BNE_119250.jpg",
+   "subtipo": "bastonete"
+  },
+  {
+   "arquivo": "pbc-084.webp",
+   "tipo": "basofilo",
+   "original": "basophil/BA_860031.jpg"
+  },
+  {
+   "arquivo": "pbc-085.webp",
+   "tipo": "eosinofilo",
+   "original": "eosinophil/EO_949966.jpg"
+  },
+  {
+   "arquivo": "pbc-086.webp",
+   "tipo": "basofilo",
+   "original": "basophil/BA_555744.jpg"
+  },
+  {
+   "arquivo": "pbc-087.webp",
+   "tipo": "plaqueta",
+   "original": "platelet/PLATELET_76611.jpg"
+  },
+  {
+   "arquivo": "pbc-088.webp",
+   "tipo": "monocito",
+   "original": "monocyte/MO_353833.jpg"
+  },
+  {
+   "arquivo": "pbc-089.webp",
+   "tipo": "basofilo",
+   "original": "basophil/BA_59580.jpg"
+  },
+  {
+   "arquivo": "pbc-090.webp",
+   "tipo": "basofilo",
+   "original": "basophil/BA_875554.jpg"
+  },
+  {
+   "arquivo": "pbc-091.webp",
+   "tipo": "plaqueta",
+   "original": "platelet/PLATELET_499850.jpg"
+  },
+  {
+   "arquivo": "pbc-092.webp",
+   "tipo": "plaqueta",
+   "original": "platelet/PLATELET_809212.jpg"
+  },
+  {
+   "arquivo": "pbc-093.webp",
+   "tipo": "eosinofilo",
+   "original": "eosinophil/EO_818751.jpg"
+  },
+  {
+   "arquivo": "pbc-094.webp",
+   "tipo": "monocito",
+   "original": "monocyte/MO_889160.jpg"
+  },
+  {
+   "arquivo": "pbc-095.webp",
+   "tipo": "linfocito",
+   "original": "lymphocyte/LY_100275.jpg"
+  },
+  {
+   "arquivo": "pbc-096.webp",
+   "tipo": "neutrofilo",
+   "original": "neutrophil/BNE_6074.jpg",
+   "subtipo": "bastonete"
+  },
+  {
+   "arquivo": "pbc-097.webp",
+   "tipo": "neutrofilo",
+   "original": "neutrophil/SNE_530476.jpg",
+   "subtipo": "segmentado"
+  },
+  {
+   "arquivo": "pbc-098.webp",
+   "tipo": "eosinofilo",
+   "original": "eosinophil/EO_372511.jpg"
+  },
+  {
+   "arquivo": "pbc-099.webp",
+   "tipo": "monocito",
+   "original": "monocyte/MO_289893.jpg"
+  },
+  {
+   "arquivo": "pbc-100.webp",
+   "tipo": "plaqueta",
+   "original": "platelet/PLATELET_416432.jpg"
+  },
+  {
+   "arquivo": "pbc-101.webp",
+   "tipo": "eosinofilo",
+   "original": "eosinophil/EO_574965.jpg"
+  },
+  {
+   "arquivo": "pbc-102.webp",
+   "tipo": "plaqueta",
+   "original": "platelet/PLATELET_583391.jpg"
+  },
+  {
+   "arquivo": "pbc-103.webp",
+   "tipo": "eosinofilo",
+   "original": "eosinophil/EO_86072.jpg"
+  },
+  {
+   "arquivo": "pbc-104.webp",
+   "tipo": "linfocito",
+   "original": "lymphocyte/LY_442318.jpg"
+  },
+  {
+   "arquivo": "pbc-105.webp",
+   "tipo": "linfocito",
+   "original": "lymphocyte/LY_538573.jpg"
+  },
+  {
+   "arquivo": "pbc-106.webp",
+   "tipo": "eosinofilo",
+   "original": "eosinophil/EO_148818.jpg"
+  },
+  {
+   "arquivo": "pbc-107.webp",
+   "tipo": "linfocito",
+   "original": "lymphocyte/LY_759072.jpg"
+  },
+  {
+   "arquivo": "pbc-108.webp",
+   "tipo": "plaqueta",
+   "original": "platelet/PLATELET_717572.jpg"
+  },
+  {
+   "arquivo": "pbc-109.webp",
+   "tipo": "monocito",
+   "original": "monocyte/MO_246145.jpg"
+  },
+  {
+   "arquivo": "pbc-110.webp",
+   "tipo": "basofilo",
+   "original": "basophil/BA_400768.jpg"
+  },
+  {
+   "arquivo": "pbc-111.webp",
+   "tipo": "eosinofilo",
+   "original": "eosinophil/EO_854185.jpg"
+  },
+  {
+   "arquivo": "pbc-112.webp",
+   "tipo": "basofilo",
+   "original": "basophil/BA_177799.jpg"
+  },
+  {
+   "arquivo": "pbc-113.webp",
+   "tipo": "monocito",
+   "original": "monocyte/MO_362677.jpg"
+  },
+  {
+   "arquivo": "pbc-114.webp",
+   "tipo": "monocito",
+   "original": "monocyte/MO_723738.jpg"
+  },
+  {
+   "arquivo": "pbc-115.webp",
+   "tipo": "linfocito",
+   "original": "lymphocyte/LY_618017.jpg"
+  },
+  {
+   "arquivo": "pbc-116.webp",
+   "tipo": "neutrofilo",
+   "original": "neutrophil/BNE_77701.jpg",
+   "subtipo": "bastonete"
+  },
+  {
+   "arquivo": "pbc-117.webp",
+   "tipo": "linfocito",
+   "original": "lymphocyte/LY_267543.jpg"
+  },
+  {
+   "arquivo": "pbc-118.webp",
+   "tipo": "monocito",
+   "original": "monocyte/MO_6230.jpg"
+  },
+  {
+   "arquivo": "pbc-119.webp",
+   "tipo": "basofilo",
+   "original": "basophil/BA_615482.jpg"
+  },
+  {
+   "arquivo": "pbc-120.webp",
+   "tipo": "neutrofilo",
+   "original": "neutrophil/BNE_37587.jpg",
+   "subtipo": "bastonete"
+  },
+  {
+   "arquivo": "pbc-121.webp",
+   "tipo": "monocito",
+   "original": "monocyte/MO_642375.jpg"
+  },
+  {
+   "arquivo": "pbc-122.webp",
+   "tipo": "basofilo",
+   "original": "basophil/BA_815713.jpg"
+  },
+  {
+   "arquivo": "pbc-123.webp",
+   "tipo": "monocito",
+   "original": "monocyte/MO_435631.jpg"
+  },
+  {
+   "arquivo": "pbc-124.webp",
+   "tipo": "eosinofilo",
+   "original": "eosinophil/EO_929592.jpg"
+  },
+  {
+   "arquivo": "pbc-125.webp",
+   "tipo": "linfocito",
+   "original": "lymphocyte/LY_54448.jpg"
+  },
+  {
+   "arquivo": "pbc-126.webp",
+   "tipo": "basofilo",
+   "original": "basophil/BA_280715.jpg"
+  },
+  {
+   "arquivo": "pbc-127.webp",
+   "tipo": "plaqueta",
+   "original": "platelet/PLATELET_468203.jpg"
+  },
+  {
+   "arquivo": "pbc-128.webp",
+   "tipo": "linfocito",
+   "original": "lymphocyte/LY_79706.jpg"
+  },
+  {
+   "arquivo": "pbc-129.webp",
+   "tipo": "neutrofilo",
+   "original": "neutrophil/BNE_270322.jpg",
+   "subtipo": "bastonete"
+  },
+  {
+   "arquivo": "pbc-130.webp",
+   "tipo": "eosinofilo",
+   "original": "eosinophil/EO_940110.jpg"
+  },
+  {
+   "arquivo": "pbc-131.webp",
+   "tipo": "neutrofilo",
+   "original": "neutrophil/SNE_415544.jpg",
+   "subtipo": "segmentado"
+  },
+  {
+   "arquivo": "pbc-132.webp",
+   "tipo": "basofilo",
+   "original": "basophil/BA_126424.jpg"
+  },
+  {
+   "arquivo": "pbc-133.webp",
+   "tipo": "neutrofilo",
+   "original": "neutrophil/SNE_305469.jpg",
+   "subtipo": "segmentado"
+  },
+  {
+   "arquivo": "pbc-134.webp",
+   "tipo": "neutrofilo",
+   "original": "neutrophil/SNE_635288.jpg",
+   "subtipo": "segmentado"
+  },
+  {
+   "arquivo": "pbc-135.webp",
+   "tipo": "basofilo",
+   "original": "basophil/BA_602661.jpg"
+  },
+  {
+   "arquivo": "pbc-136.webp",
+   "tipo": "basofilo",
+   "original": "basophil/BA_733311.jpg"
+  },
+  {
+   "arquivo": "pbc-137.webp",
+   "tipo": "linfocito",
+   "original": "lymphocyte/LY_338197.jpg"
+  },
+  {
+   "arquivo": "pbc-138.webp",
+   "tipo": "linfocito",
+   "original": "lymphocyte/LY_69669.jpg"
+  },
+  {
+   "arquivo": "pbc-139.webp",
+   "tipo": "monocito",
+   "original": "monocyte/MO_330695.jpg"
+  },
+  {
+   "arquivo": "pbc-140.webp",
+   "tipo": "basofilo",
+   "original": "basophil/BA_601585.jpg"
+  },
+  {
+   "arquivo": "pbc-141.webp",
+   "tipo": "neutrofilo",
+   "original": "neutrophil/SNE_716633.jpg",
+   "subtipo": "segmentado"
+  },
+  {
+   "arquivo": "pbc-142.webp",
+   "tipo": "monocito",
+   "original": "monocyte/MO_153038.jpg"
+  },
+  {
+   "arquivo": "pbc-143.webp",
+   "tipo": "plaqueta",
+   "original": "platelet/PLATELET_504471.jpg"
+  },
+  {
+   "arquivo": "pbc-144.webp",
+   "tipo": "neutrofilo",
+   "original": "neutrophil/BNE_179980.jpg",
+   "subtipo": "bastonete"
+  }
+ ]
+}

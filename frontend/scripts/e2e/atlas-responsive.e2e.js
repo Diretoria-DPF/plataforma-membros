@@ -182,7 +182,7 @@ module.exports = async function atlasResponsive() {
   const newContext = browser.newContext.bind(browser);
   browser.newContext = async (o) => {
     const c = await newContext(o);
-    await c.addInitScript(() => { if (!window.__atlasFlags) window.__atlasFlags = { onboarding: false, hints: false }; });
+    await c.addInitScript(() => { if (!window.__atlasFlags) window.__atlasFlags = { onboarding: false, hints: false, listaSem3D: false }; });
     return c;
   };
   const bucket = { violations: [], errors: [] };

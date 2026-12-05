@@ -6,6 +6,7 @@
  * estatísticas de desempenho.
  */
 
+import { SOFTWARE_RENDERERS } from '../ui/lista-sem-3d-regras.js';
 import * as THREE from '../../vendor/three/three.module.js';
 import { TIERS, detectTier, pixelRatioFor, createFrameMonitor, nextLowerTier } from './quality.js';
 import { on, emit, EVENTS } from '../core/bus.js';
@@ -32,6 +33,30 @@ export function hasWebGL2(doc = (typeof document !== 'undefined' ? document : nu
   try {
     const canvas = doc.createElement('canvas');
     return !!(canvas.getContext && canvas.getContext('webgl2'));
+  } catch (e) {
+    return false;
+  }
+}
+
+export { SOFTWARE_RENDERERS };
+
+/**
+ * MOB-11: o navegador desenha o 3D por software (sem GPU)? Acontece com aceleração desligada, máquina virtual ou
+ * driver bloqueado: o Atlas fica lento a ponto de travar. Lê o nome do renderizador (WEBGL_debug_renderer_info) e
+ * procura os renderizadores de software conhecidos. Sem a extensão ou fora do navegador, responde false (na dúvida,
+ * tenta o 3D).
+ * @param {Document} [doc]
+ * @returns {boolean}
+ */
+export function isSoftwareRenderer(doc = (typeof document !== 'undefined' ? document : null)) {
+  if (!doc) return false;
+  try {
+    const gl = doc.createElement('canvas').getContext('webgl2');
+    const ext = gl && gl.getExtension('WEBGL_debug_renderer_info');
+    const name = ext ? String(gl.getParameter(ext.UNMASKED_RENDERER_WEBGL) || '') : '';
+    const lose = gl && gl.getExtension('WEBGL_lose_context');
+    if (lose) lose.loseContext(); // devolve o contexto de teste na hora (o navegador limita quantos ficam abertos)
+    return SOFTWARE_RENDERERS.test(name);
   } catch (e) {
     return false;
   }

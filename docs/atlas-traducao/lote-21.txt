@@ -1,0 +1,101 @@
+Abdominal ostium of uterine tube
+Amnion
+Ampulla of uterine tube
+Anterior fibromuscular stroma
+Anterior wall of uterus
+Apex of prostate
+Areola
+Areolar tubercles
+Basal plate
+Base of prostate
+Body of uterus
+Central zone of prostate
+Cervicovaginal junction
+Cervix
+Chorionic plate
+Cornua
+Ejaculatory duct
+External cervical os
+Fat
+Fibria of uterine tube
+Fundus of uterus
+Internal cervical os
+Isthmus of fallopian tube
+Left ovary
+Left ureter
+Lower uterine segment
+Main lactiferous ducts
+Main lactiferous sinuses
+Major calyx L a
+Major calyx L b
+Major calyx L c
+Major calyx L d
+Major calyx R a
+Major calyx R b
+Major calyx R c
+Mammary lobes
+Minor calyx L a
+Minor calyx L b
+Minor calyx L c
+Minor calyx L d
+Minor calyx L e
+Minor calyx L f
+Minor calyx L g
+Minor calyx L h
+Minor calyx L i
+Minor calyx L j
+Minor calyx R a
+Minor calyx R b
+Minor calyx R c
+Minor calyx R d
+Minor calyx R e
+Minor calyx R f
+Minor calyx R g
+Minor calyx R h
+Minor calyx R i
+Minor calyx R j
+Nipple
+Peripheral zone of prostate
+Placenta vessels
+Posterior wall of uterus
+Prostate duct
+Prostatic utricle
+Renal papilla R a
+Renal papilla R b
+Renal papilla R c
+Renal papilla R d
+Renal papilla R e
+Renal papilla R f
+Renal papilla R g
+Renal papilla R h
+Renal papilla R i
+Renal papilla R j
+Renal pyramid R a
+Renal pyramid R b
+Renal pyramid R c
+Renal pyramid R d
+Renal pyramid R e
+Renal pyramid R f
+Renal pyramid R g
+Renal pyramid R h
+Renal pyramid R i
+Renal pyramid R j
+Right ovary
+Right ureter
+Seminal colliculus
+Seminal vesicle
+Suspensory ligaments
+Transition zone of prostate
+Umbilical artery 1
+Umbilical artery 2
+Umbilical cord
+Umbilical vein
+Uterine tube infundibulum
+Vas deferens
+Yao afferent lymphatic vessel
+Yao blood vasculature
+Yao capsule of lymph node
+Yao efferent lymph node
+Yao follicles
+Yao medulla of lymph node
+Yao paracortex

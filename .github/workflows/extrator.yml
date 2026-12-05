@@ -1,0 +1,177 @@
+name: Extrator de dados (coletas)
+
+# Extrator e bot de pesquisa da plataforma (docs/PLANO_EXTRATOR.md, X1). Roda os pedidos de coleta (tools/extrator/pedidos/
+# *.json) com o rodízio de chaves de IA e guarda o resultado compacto (coletas/<coleção>/<fonte>/<AAAA-MM>/*.jsonl.gz).
+# Gatilhos: sob demanda (um pedido avulso), semanal (todos os pedidos com "agenda": "semanal") e push numa branch que muda
+# um pedido. A pasta coletas/ não entra no Git: vai para o cache (retomada), para o artefato da execução e, com os
+# segredos configurados, para o Cloudflare R2 e o Google Drive (X2: `restaurar` antes, `sincronizar` depois e, no
+# primeiro agendamento do mês, `limpar` lotes com mais de 12 meses). Destino sem segredo fica desligado, sem erro.
+# Chaves: GROQ_API_KEYS, OPENROUTER_API_KEYS, GEMINI_API_KEYS, CLOUDFLARE_AI_TOKEN + CLOUDFLARE_ACCOUNT_ID (várias por
+# variável). Nunca vão para o log.
+
+on:
+  workflow_dispatch:
+    inputs:
+      colecao:
+        description: Coleção (tools/extrator/colecoes/<nome>.json)
+        default: normas
+      urls:
+        description: URLs separadas por vírgula ou espaço (vazio = fontes da coleção)
+        default: ''
+      limite:
+        description: Máximo de páginas nesta execução
+        default: '50'
+      apenas_fila:
+        description: Só a fila do painel (o n8n dispara assim; sem coleta avulsa)
+        default: 'false'
+  schedule:
+    - cron: '43 7 * * 1'      # semanal: pedidos com "agenda": "semanal"
+    - cron: '17 */3 * * *'    # a cada 3 h: fila do painel admin (X3); sai em segundos quando a fila está vazia
+  push:
+    branches-ignore: [main]
+    paths: [tools/extrator/pedidos/**]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: extrator-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  coletar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    env:
+      EXTRATOR_DADOS: ${{ github.workspace }}/coletas
+      EXTRATOR_CACHE: ${{ github.workspace }}/.cache/extrator
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.12'
+      - name: Há trabalho? (no agendamento de 3 h, só segue se a fila do painel tiver pedido)
+        id: fila
+        working-directory: tools/extrator
+        env:
+          EXTRATOR_TOKEN: ${{ secrets.EXTRATOR_TOKEN }}
+        run: |
+          if [ "${{ github.event.schedule }}" = "17 */3 * * *" ]; then
+            n=$(python -m extrator painel --contar)
+            echo "pedidos na fila do painel: $n"
+            if [ "$n" -gt 0 ]; then echo "seguir=true" >> "$GITHUB_OUTPUT"; else echo "seguir=false" >> "$GITHUB_OUTPUT"; fi
+          else
+            echo "seguir=true" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Dependências (Scrapling, Playwright, pdftotext)
+        if: steps.fila.outputs.seguir == 'true'
+        working-directory: tools/extrator
+        run: |
+          pip install -q -r requirements.txt
+          sudo apt-get install -y -qq poppler-utils >/dev/null
+      - name: Restaura cache e coletas anteriores
+        if: steps.fila.outputs.seguir == 'true'
+        uses: actions/cache/restore@5a3ec84eff668545956fd18022155c47e93e2684 # v4
+        with:
+          path: |
+            .cache/extrator
+            coletas
+          key: extrator-v2-${{ github.run_id }}
+          restore-keys: extrator-v2-
+      - name: Restaura do R2/Drive o que faltar (retomada sem coletar de novo)
+        if: steps.fila.outputs.seguir == 'true'
+        working-directory: tools/extrator
+        env:
+          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          R2_BUCKET: ${{ secrets.R2_BUCKET }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          GOOGLE_DRIVE_CLIENT_ID: ${{ secrets.GOOGLE_DRIVE_CLIENT_ID }}
+          GOOGLE_DRIVE_CLIENT_SECRET: ${{ secrets.GOOGLE_DRIVE_CLIENT_SECRET }}
+          GOOGLE_DRIVE_REFRESH_TOKEN: ${{ secrets.GOOGLE_DRIVE_REFRESH_TOKEN }}
+        run: python -m extrator restaurar
+      - name: Modelos gratuitos disponíveis (rodízio de chaves)
+        if: steps.fila.outputs.seguir == 'true'
+        working-directory: tools/extrator
+        env:
+          GROQ_API_KEYS: ${{ secrets.GROQ_API_KEYS }}
+          OPENROUTER_API_KEYS: ${{ secrets.OPENROUTER_API_KEYS }}
+          GEMINI_API_KEYS: ${{ secrets.GEMINI_API_KEYS }}
+          CLOUDFLARE_AI_TOKEN: ${{ secrets.CLOUDFLARE_AI_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: python -m extrator modelos | tee modelos.json
+      - name: Coleta
+        if: steps.fila.outputs.seguir == 'true'
+        working-directory: tools/extrator
+        env:
+          GROQ_API_KEYS: ${{ secrets.GROQ_API_KEYS }}
+          OPENROUTER_API_KEYS: ${{ secrets.OPENROUTER_API_KEYS }}
+          GEMINI_API_KEYS: ${{ secrets.GEMINI_API_KEYS }}
+          CLOUDFLARE_AI_TOKEN: ${{ secrets.CLOUDFLARE_AI_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          COLECAO: ${{ inputs.colecao }}
+          URLS: ${{ inputs.urls }}
+          LIMITE: ${{ inputs.limite }}
+        run: |
+          if [ "${{ github.event.schedule }}" = "17 */3 * * *" ]; then
+            echo "agendamento da fila do painel: sem pedidos de arquivo"
+          elif [ "${{ inputs.apenas_fila }}" = "true" ]; then
+            echo "disparo só da fila do painel (n8n)"
+          elif [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            python -c "import json,os,re; u=[x for x in re.split(r'[\s,]+', os.environ.get('URLS','')) if x]; json.dump({'colecao': os.environ['COLECAO'], **({'urls': u} if u else {}), 'limite': int(os.environ.get('LIMITE') or 50)}, open('pedido-avulso.json','w'))"
+            python -m extrator coletar pedido-avulso.json
+          else
+            for p in pedidos/*.json; do
+              if [ "${{ github.event_name }}" = "schedule" ] && ! grep -q '"agenda": *"semanal"' "$p"; then continue; fi
+              echo "::group::$p"; python -m extrator coletar "$p" || echo "::warning::pedido $p com falhas"; echo "::endgroup::"
+            done
+          fi
+          python -m extrator status | tee status.json
+          { echo '## Extrator: coleções'; echo; echo '```json'; cat status.json; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+      - name: Fila do painel admin (pedidos e chaves cadastrados pela Diretoria)
+        if: steps.fila.outputs.seguir == 'true'
+        working-directory: tools/extrator
+        env:
+          EXTRATOR_TOKEN: ${{ secrets.EXTRATOR_TOKEN }}
+          GROQ_API_KEYS: ${{ secrets.GROQ_API_KEYS }}
+          OPENROUTER_API_KEYS: ${{ secrets.OPENROUTER_API_KEYS }}
+          GEMINI_API_KEYS: ${{ secrets.GEMINI_API_KEYS }}
+          CLOUDFLARE_AI_TOKEN: ${{ secrets.CLOUDFLARE_AI_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: python -m extrator painel
+      - name: Leva as coletas para a Guia (pacotes por módulo; só licença aberta e texto de IA aprovado)
+        if: steps.fila.outputs.seguir == 'true'
+        working-directory: tools/extrator
+        env:
+          EXTRATOR_TOKEN: ${{ secrets.EXTRATOR_TOKEN }}
+        run: python -m extrator promover
+      - name: Envia ao R2/Drive só o que mudou (e limpa lotes antigos no 1º agendamento do mês)
+        if: always() && steps.fila.outputs.seguir == 'true'
+        working-directory: tools/extrator
+        env:
+          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          R2_BUCKET: ${{ secrets.R2_BUCKET }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          GOOGLE_DRIVE_CLIENT_ID: ${{ secrets.GOOGLE_DRIVE_CLIENT_ID }}
+          GOOGLE_DRIVE_CLIENT_SECRET: ${{ secrets.GOOGLE_DRIVE_CLIENT_SECRET }}
+          GOOGLE_DRIVE_REFRESH_TOKEN: ${{ secrets.GOOGLE_DRIVE_REFRESH_TOKEN }}
+        run: |
+          if [ "${{ github.event_name }}" = "schedule" ] && [ "$(date -u +%d)" -le 7 ]; then python -m extrator limpar --meses 12; fi
+          python -m extrator sincronizar
+      - name: Salva cache e coletas (mesmo com falha)
+        if: always() && steps.fila.outputs.seguir == 'true'
+        uses: actions/cache/save@5a3ec84eff668545956fd18022155c47e93e2684 # v4
+        with:
+          path: |
+            .cache/extrator
+            coletas
+          key: extrator-v2-${{ github.run_id }}
+      - name: Coletas como artefato da execução
+        if: always() && steps.fila.outputs.seguir == 'true'
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: coletas-${{ github.run_id }}
+          path: coletas
+          retention-days: 30
+          if-no-files-found: ignore

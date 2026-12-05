@@ -300,7 +300,7 @@ async function memberTour(pkgs) {
     await cracha.waitForTimeout(300);
     await cracha.close();
 
-    for (const pageName of ['404.html', 'termos.html', 'privacidade.html']) {
+    for (const pageName of ['404.html', 'erro.html', 'termos.html', 'privacidade.html', 'licencas.html']) {
       const pg = await app.context.newPage();
       await pg.goto(app.baseUrl + pageName);
       await pg.waitForTimeout(200);

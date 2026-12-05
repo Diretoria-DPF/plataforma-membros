@@ -34,6 +34,7 @@ const bootData = fullData.map((s) => ({
   side: s.side,
   // Nome PT (tools/atlas-content/names-pt.mjs) — só quando existe.
   ...(s.namePt ? { namePt: s.namePt } : {}),
+  ...(s.esquematico ? { esquematico: true } : {}), // órgão modelado pela LAIFT: a ficha avisa
 }));
 
 // Minify JSON (no spaces, no newlines)

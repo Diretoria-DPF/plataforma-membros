@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <!-- Content-Security-Policy (Fase 4, Onda 2 — docs/SECURITY.md). Sem 'unsafe-inline'/'unsafe-eval' em script-src; ajuste connect-src/img-src junto com a URL da Worker/R2. -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; worker-src 'none'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0f6f62">
+  <link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <title>Créditos e licenças — Plataforma de Membros LAIFT</title>
+  <meta name="description" content="Créditos e licenças da plataforma da LAIFT, Liga Acadêmica Interdisciplinar de Farmacologia e Toxicologia: imagens, modelos 3D, dados e bibliotecas de terceiros.">
+  <link rel="canonical" href="https://laift.com.br/licencas">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:title" content="Créditos e licenças — Plataforma de Membros LAIFT">
+  <meta property="og:description" content="Créditos e licenças da plataforma da LAIFT, Liga Acadêmica Interdisciplinar de Farmacologia e Toxicologia: imagens, modelos 3D, dados e bibliotecas de terceiros.">
+  <meta property="og:url" content="https://laift.com.br/licencas">
+  <meta property="og:image" content="https://laift.com.br/blog/og-default.jpg">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Créditos e licenças — Plataforma de Membros LAIFT">
+  <meta name="twitter:description" content="Créditos e licenças da plataforma da LAIFT, Liga Acadêmica Interdisciplinar de Farmacologia e Toxicologia: imagens, modelos 3D, dados e bibliotecas de terceiros.">
+  <link rel="stylesheet" href="modulos/shared/laift-tokens.css">
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    .legal-shell { max-width: 760px; margin: 0 auto; padding: 32px 20px 80px; position: relative; z-index: 1; }
+    .legal-shell h1 { font-size: 28px; }
+    .legal-shell h2 { margin-top: 32px; font-size: 20px; }
+    .legal-shell h2.legal-sub { margin-top: 22px; font-size: 16px; }
+    .legal-shell p, .legal-shell li { line-height: 1.6; color: var(--text); }
+    .legal-shell ul { padding-left: 20px; }
+    .legal-shell .back-link { display: inline-block; margin-bottom: 18px; }
+    .legal-shell .version { color: var(--muted); font-size: 13px; margin-top: -8px; }
+    .legal-shell hr { border: 0; border-top: 1px solid var(--border); margin: 32px 0; }
+    .legal-shell .lic-indice ul { display: flex; flex-wrap: wrap; gap: 8px 16px; padding: 0; list-style: none; }
+    .legal-shell .lic-indice a { display: inline-flex; align-items: center; min-height: 44px; }
+    .legal-shell .lic-lista { list-style: none; padding: 0; display: grid; gap: 12px; }
+    .legal-shell .lic-item { border: 1px solid var(--border); border-radius: 12px; padding: 14px 16px; background: var(--surface, transparent); }
+    .legal-shell .lic-item h3 { margin: 0 0 8px; font-size: 17px; }
+    .legal-shell .lic-versao { color: var(--muted); font-size: 13px; font-weight: 500; }
+    .legal-shell .lic-item dl { margin: 0; display: grid; grid-template-columns: max-content 1fr; gap: 4px 12px; }
+    .legal-shell .lic-item dt { font-weight: 600; color: var(--muted); }
+    .legal-shell .lic-item dd { margin: 0; overflow-wrap: anywhere; }
+    @media (max-width: 520px) { .legal-shell .lic-item dl { grid-template-columns: 1fr; } .legal-shell .lic-item dd { margin-bottom: 6px; } }
+  </style>
+</head>
+<body>
+  <div class="leaf-field" id="leaf-field" aria-hidden="true"></div>
+  <main class="legal-shell">
+    <a class="back-link link-btn" href="./" data-history-back>&larr; Voltar</a>
+    <span class="brand-pill">Plataforma de Membros LAIFT</span>
+    <h1>Créditos e licenças</h1>
+    <p>A plataforma usa imagens, modelos 3D, dados e software de terceiros. Esta página lista cada um, a licença ou os termos que se aplicam e como o crédito aparece. O conteúdo próprio da LAIFT está protegido conforme os <a href="/termos">Termos de Uso</a>.</p>
+    <!-- licencas:inicio -->
+    <nav class="lic-indice" aria-label="Seções desta página"><ul>
+      <li><a href="#imagens-modelos">Imagens e modelos 3D</a></li>
+      <li><a href="#textos-dados">Textos, ontologias e bases de dados</a></li>
+      <li><a href="#servicos">Serviços consultados ao vivo</a></li>
+      <li><a href="#bibliotecas">Bibliotecas de código</a></li>
+    </ul></nav>
+    <h2 id="imagens-modelos">Imagens e modelos 3D</h2>
+    <p>Fotos e modelos de terceiros aparecem com crédito no próprio lugar onde são exibidos.</p>
+    <ul class="lic-lista">
+      <li class="lic-item">
+        <h3><a href="https://www.proteinatlas.org/" rel="noopener noreferrer" target="_blank">Human Protein Atlas</a></h3>
+        <dl>
+          <dt>Licença</dt><dd><a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener noreferrer" target="_blank">CC BY 4.0</a></dd>
+          <dt>Onde usamos</dt><dd>Fotos de microscopia na aba Células do sangue do módulo Lâminas e célula (recortadas e reduzidas pela LAIFT).</dd>
+          <dt>Crédito</dt><dd>Na legenda de cada foto: &quot;Crédito da imagem: Human Protein Atlas&quot;, anticorpo, link direto para a imagem na versão 26 do atlas e licença. Citação: Uhlén M. et al. Tissue-based map of the human proteome. Science, 2015. DOI 10.1126/science.1260419.</dd>
+        </dl>
+      </li>
+      <li class="lic-item">
+        <h3><a href="https://data.mendeley.com/datasets/snkd93bnjr/1" rel="noopener noreferrer" target="_blank">Acervo PBC de células do sangue (Acevedo et al., Hospital Clínic de Barcelona)</a></h3>
+        <dl>
+          <dt>Licença</dt><dd><a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener noreferrer" target="_blank">CC BY 4.0</a></dd>
+          <dt>Onde usamos</dt><dd>Fotos reais de células do sangue (analisador digital CellaVision DM96, coloração May Grünwald-Giemsa) no módulo Microscópio. 144 fotos selecionadas e convertidas para WebP pela LAIFT, sem outras mudanças.</dd>
+          <dt>Crédito</dt><dd>Na legenda da foto: equipamento, coloração, autores, link do acervo e licença. Citação: Acevedo A. et al. A dataset of microscopic peripheral blood cell images for development of automatic recognition systems. Data in Brief, 2020. DOI 10.1016/j.dib.2020.105474.</dd>
+        </dl>
+      </li>
+      <li class="lic-item">
+        <h3><a href="https://commons.wikimedia.org/wiki/Category:Berkshire_Community_College_Bioscience_Image_Library" rel="noopener noreferrer" target="_blank">Berkshire Community College Bioscience Image Library (via Wikimedia Commons)</a></h3>
+        <dl>
+          <dt>Licença</dt><dd><a href="https://creativecommons.org/publicdomain/zero/1.0/" rel="noopener noreferrer" target="_blank">CC0 1.0 (domínio público)</a></dd>
+          <dt>Onde usamos</dt><dd>Fotos reais de microscopia (epitélio colunar, músculo liso, músculo esquelético, neurônio motor e esfregaço de sangue) no módulo Lâminas. Reduzidas e convertidas para WebP pela LAIFT.</dd>
+          <dt>Crédito</dt><dd>Na legenda da foto: autor, link da página do arquivo no Commons e licença.</dd>
+        </dl>
+      </li>
+      <li class="lic-item">
+        <h3><a href="https://commons.wikimedia.org/wiki/File:Glanzstreifen.jpg" rel="noopener noreferrer" target="_blank">Dr. S. Girod e Anton Becker (via Wikimedia Commons)</a></h3>
+        <dl>
+          <dt>Licença</dt><dd><a href="https://creativecommons.org/licenses/by/2.5/" rel="noopener noreferrer" target="_blank">CC BY 2.5</a></dd>
+          <dt>Onde usamos</dt><dd>Foto real do músculo estriado cardíaco (discos intercalares) no módulo Lâminas. Convertida para WebP pela LAIFT.</dd>
+          <dt>Crédito</dt><dd>Na legenda da foto: autores, link da página do arquivo no Commons e licença.</dd>
+        </dl>
+      </li>
+      <li class="lic-item">
+        <h3><a href="https://commons.wikimedia.org/wiki/File:Epidermis,_papillary_dermis_and_reticular_dermis.png" rel="noopener noreferrer" target="_blank">Kilbad e Mikael Häggström (via Wikimedia Commons)</a></h3>
+        <dl>
+          <dt>Licença</dt><dd><a href="https://creativecommons.org/publicdomain/zero/1.0/" rel="noopener noreferrer" target="_blank">CC0 1.0 (domínio público)</a></dd>
+          <dt>Onde usamos</dt><dd>Foto real da pele (epitélio estratificado pavimentoso queratinizado, H&amp;E) no módulo Lâminas. Recortada sem os rótulos e convertida para WebP pela LAIFT.</dd>
+          <dt>Crédito</dt><dd>Na legenda da foto: autores, link da página do arquivo no Commons e licença.</dd>
+        </dl>
+      </li>
+      <li class="lic-item">
+        <h3><a href="https://commons.wikimedia.org/wiki/File:Normal_lung_Alveoli_(3678762542).jpg" rel="noopener noreferrer" target="_blank">Yale Rosen (via Wikimedia Commons)</a></h3>
+        <dl>
+          <dt>Licença</dt><dd><a href="https://creativecommons.org/licenses/by-sa/2.0/" rel="noopener noreferrer" target="_blank">CC BY-SA 2.0</a></dd>
+          <dt>Onde usamos</dt><dd>Foto real dos alvéolos pulmonares (epitélio simples pavimentoso) no módulo Lâminas. Convertida para WebP pela LAIFT; a versão convertida segue a mesma licença.</dd>
+          <dt>Crédito</dt><dd>Na legenda da foto: autor, link da página do arquivo no Commons e licença.</dd>
+        </dl>
+      </li>
+      <li class="lic-item">
+        <h3><a href="https://commons.wikimedia.org/" rel="noopener noreferrer" target="_blank">Fotos de parasitologia, urinálise e microbiologia (via Wikimedia Commons)</a></h3>
+        <dl>
+          <dt>Licença</dt><dd><a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener noreferrer" target="_blank">CC BY 4.0, CC BY-SA 4.0, CC BY-SA 3.0, CC BY 2.0, CC0 e domínio público, por arquivo</a></dd>
+          <dt>Onde usamos</dt><dd>Fotos reais no Microscópio (parasitologia, urinálise e microbiologia): Ajay Kumar Chaurasiya (ovos de Ascaris e Enterobius, cilindros, oxalato de cálcio e piócitos), Joel Mills (ovo de ancilostomídeo), Rian Kabir (cilindro hemático), Dr Graham Beards (P. falciparum em anel) CDC/PHIL (ovo de Schistosoma mansoni, domínio público), Dr Graham Beards (estafilococos, E. coli, gonococo e Candida no Gram), Ajay Kumar Chaurasiya (BAAR e estreptococos), Lance Wheeler (cristais de cistina), Doruk Salancı (fosfato triplo), Y tambe (efeito citopático), Stefan Walkowski (cisto de Entamoeba), Mediocreclementine (levedura na urina, CC0) e NIAID (SARS-CoV-2 na microscopia eletrônica, CC BY 2.0). Reduzidas e convertidas para WebP pela LAIFT; as versões convertidas das obras CC BY-SA seguem a mesma licença.</dd>
+          <dt>Crédito</dt><dd>Na legenda da foto: autor e licença; o link da página do arquivo aparece depois da resposta.</dd>
+        </dl>
+      </li>
+      <li class="lic-item">
+        <h3><a href="https://github.com/Z-Anatomy/Models-of-human-anatomy" rel="noopener noreferrer" target="_blank">Z-Anatomy (Lluís Vinent)</a></h3>
+        <dl>
+          <dt>Licença</dt><dd><a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener noreferrer" target="_blank">CC BY-SA 4.0</a></dd>
+          <dt>Onde usamos</dt><dd>Modelos 3D dos sistemas do corpo no Atlas 3D. As versões adaptadas (mais leves) seguem a mesma licença.</dd>
+          <dt>Crédito</dt><dd>Painel de créditos do Atlas 3D.</dd>
+        </dl>
+      </li>
+      <li class="lic-item">
+        <h3><a href="https://humanatlas.io/" rel="noopener noreferrer" target="_blank">Human Reference Atlas (HuBMAP)</a></h3>
+        <dl>
+          <dt>Licença</dt><dd><a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener noreferrer" target="_blank">CC BY 4.0</a></dd>
+          <dt>Onde usamos</dt><dd>Modelos 3D de órgãos no Atlas 3D.</dd>
+          <dt>Crédito</dt><dd>Painel de créditos do Atlas 3D: &quot;Human Reference Atlas 3D Reference Object Library (CC BY 4.0), humanatlas.io&quot;.</dd>
+        </dl>
+      </li>
+    </ul>
+    <h2 id="textos-dados">Textos, ontologias e bases de dados</h2>
+    <p>Termos científicos e identificadores vêm de bases abertas; os textos explicativos são próprios da LAIFT, salvo indicação.</p>
+    <ul class="lic-lista">
+      <li class="lic-item">
+        <h3><a href="https://pt.wikipedia.org/" rel="noopener noreferrer" target="_blank">Wikipédia em português</a></h3>
+        <dl>
+          <dt>Licença</dt><dd><a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener noreferrer" target="_blank">CC BY-SA 4.0</a></dd>
+          <dt>Onde usamos</dt><dd>Textos de parte das fichas do Atlas 3D, adaptados. Os trechos derivados seguem a mesma licença.</dd>
+          <dt>Crédito</dt><dd>Fonte indicada na ficha.</dd>
+        </dl>
+      </li>
+      <li class="lic-item">
+        <h3><a href="https://www.wikidata.org/" rel="noopener noreferrer" target="_blank">Wikidata</a></h3>
+        <dl>
+          <dt>Licença</dt><dd><a href="https://creativecommons.org/publicdomain/zero/1.0/" rel="noopener noreferrer" target="_blank">CC0 1.0 (domínio público)</a></dd>
+          <dt>Onde usamos</dt><dd>Dados de apoio do Atlas 3D e número CAS no Laboratório.</dd>
+          <dt>Crédito</dt><dd>Não exige crédito; citado aqui por boa prática.</dd>
+        </dl>
+      </li>
+      <li class="lic-item">
+        <h3><a href="https://obophenotype.github.io/cell-ontology/" rel="noopener noreferrer" target="_blank">Cell Ontology</a></h3>
+        <dl>
+          <dt>Licença</dt><dd><a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener noreferrer" target="_blank">CC BY 4.0</a></dd>
+          <dt>Onde usamos</dt><dd>Nomes e identificadores dos tipos celulares na aba Células do sangue.</dd>
+          <dt>Crédito</dt><dd>Rodapé de créditos da ficha de cada célula, com o termo e o link.</dd>
+        </dl>
+      </li>
+      <li class="lic-item">
+        <h3><a href="https://geneontology.org/" rel="noopener noreferrer" target="_blank">Gene Ontology</a></h3>
+        <dl>
+          <dt>Licença</dt><dd><a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener noreferrer" target="_blank">CC BY 4.0</a></dd>
+          <dt>Onde usamos</dt><dd>Organelas e estruturas celulares na aba Células do sangue.</dd>
+          <dt>Crédito</dt><dd>Rodapé de créditos da ficha de cada célula.</dd>
+        </dl>
+      </li>
+      <li class="lic-item">
+        <h3><a href="https://www.ebi.ac.uk/chebi/" rel="noopener noreferrer" target="_blank">ChEBI (EMBL-EBI)</a></h3>
+        <dl>
+          <dt>Licença</dt><dd><a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener noreferrer" target="_blank">CC BY 4.0</a></dd>
+          <dt>Onde usamos</dt><dd>Papel biológico de substâncias no Quiz e no Laboratório; conferência das estruturas das reações químicas.</dd>
+          <dt>Crédito</dt><dd>Citação pedida pelo ChEBI: Malik A. et al. ChEBI: re-engineered for a sustainable future. Nucleic Acids Research, 2025. DOI 10.1093/nar/gkaf1271.</dd>
+        </dl>
+      </li>
+      <li class="lic-item">
+        <h3><a href="https://www.ebi.ac.uk/chembl/" rel="noopener noreferrer" target="_blank">ChEMBL (EMBL-EBI)</a></h3>
+        <dl>
+          <dt>Licença</dt><dd><a href="https://creativecommons.org/licenses/by-sa/3.0/" rel="noopener noreferrer" target="_blank">CC BY-SA 3.0</a></dd>
+          <dt>Onde usamos</dt><dd>Atividades biológicas de moléculas no Estúdio 3D.</dd>
+          <dt>Crédito</dt><dd>Citação: Zdrazil B. et al. The ChEMBL Database in 2023. Nucleic Acids Research, 2024. DOI 10.1093/nar/gkad1004.</dd>
+        </dl>
+      </li>
+      <li class="lic-item">
+        <h3><a href="https://www.ebi.ac.uk/unichem/" rel="noopener noreferrer" target="_blank">UniChem (EMBL-EBI)</a></h3>
+        <dl>
+          <dt>Termos</dt><dd><a href="https://www.ebi.ac.uk/about/terms-of-use" rel="noopener noreferrer" target="_blank">Termos de uso da fonte</a></dd>
+          <dt>Onde usamos</dt><dd>Identificadores cruzados de moléculas no Estúdio 3D.</dd>
+          <dt>Crédito</dt><dd>Segue os termos de uso do EMBL-EBI, que pedem atribuição conforme a boa prática científica.</dd>
+        </dl>
+      </li>
+    </ul>
+    <h2 id="servicos">Serviços consultados ao vivo</h2>
+    <p>Consultas feitas na hora, pelo navegador ou pelo servidor da plataforma. Valem os termos de uso de cada serviço.</p>
+    <ul class="lic-lista">
+      <li class="lic-item">
+        <h3><a href="https://pubchem.ncbi.nlm.nih.gov/" rel="noopener noreferrer" target="_blank">PubChem (NCBI/NIH)</a></h3>
+        <dl>
+          <dt>Termos</dt><dd><a href="https://www.ncbi.nlm.nih.gov/home/about/policies/" rel="noopener noreferrer" target="_blank">Termos de uso da fonte</a></dd>
+          <dt>Onde usamos</dt><dd>Nomes, estruturas e propriedades de substâncias no Laboratório, no Quiz e no Estúdio 3D.</dd>
+        </dl>
+      </li>
+      <li class="lic-item">
+        <h3><a href="https://cactus.nci.nih.gov/" rel="noopener noreferrer" target="_blank">Chemical Identifier Resolver (NCI/CADD)</a></h3>
+        <dl>
+          <dt>Termos</dt><dd><a href="https://cactus.nci.nih.gov/" rel="noopener noreferrer" target="_blank">Termos de uso da fonte</a></dd>
+          <dt>Onde usamos</dt><dd>Estrutura e imagem de reserva de substâncias no Laboratório e no Estúdio 3D.</dd>
+        </dl>
+      </li>
+      <li class="lic-item">
+        <h3><a href="https://lhncbc.nlm.nih.gov/RxNav/" rel="noopener noreferrer" target="_blank">RxNav e RxClass (NLM)</a></h3>
+        <dl>
+          <dt>Termos</dt><dd><a href="https://lhncbc.nlm.nih.gov/RxNav/TermsofService.html" rel="noopener noreferrer" target="_blank">Termos de uso da fonte</a></dd>
+          <dt>Onde usamos</dt><dd>Classe terapêutica e identificadores de fármacos no Quiz.</dd>
+        </dl>
+      </li>
+      <li class="lic-item">
+        <h3><a href="https://open.fda.gov/" rel="noopener noreferrer" target="_blank">openFDA</a></h3>
+        <dl>
+          <dt>Termos</dt><dd><a href="https://open.fda.gov/terms/" rel="noopener noreferrer" target="_blank">Termos de uso da fonte</a></dd>
+          <dt>Onde usamos</dt><dd>Alertas de segurança no módulo Toxicologia.</dd>
+        </dl>
+      </li>
+      <li class="lic-item">
+        <h3><a href="https://www.rcsb.org/" rel="noopener noreferrer" target="_blank">RCSB Protein Data Bank</a></h3>
+        <dl>
+          <dt>Termos</dt><dd><a href="https://www.rcsb.org/pages/usage-policy" rel="noopener noreferrer" target="_blank">Termos de uso da fonte</a></dd>
+          <dt>Onde usamos</dt><dd>Estruturas de proteínas no Atlas 3D.</dd>
+        </dl>
+      </li>
+      <li class="lic-item">
+        <h3><a href="https://europepmc.org/" rel="noopener noreferrer" target="_blank">Europe PMC</a></h3>
+        <dl>
+          <dt>Termos</dt><dd><a href="https://europepmc.org/Copyright" rel="noopener noreferrer" target="_blank">Termos de uso da fonte</a></dd>
+          <dt>Onde usamos</dt><dd>Metadados de artigos na Biblioteca LAIFT.</dd>
+        </dl>
+      </li>
+      <li class="lic-item">
+        <h3><a href="https://openalex.org/" rel="noopener noreferrer" target="_blank">OpenAlex</a></h3>
+        <dl>
+          <dt>Termos</dt><dd><a href="https://openalex.org/" rel="noopener noreferrer" target="_blank">Termos de uso da fonte</a></dd>
+          <dt>Onde usamos</dt><dd>Metadados de artigos na Biblioteca LAIFT.</dd>
+        </dl>
+      </li>
+      <li class="lic-item">
+        <h3><a href="https://www.crossref.org/" rel="noopener noreferrer" target="_blank">Crossref</a></h3>
+        <dl>
+          <dt>Termos</dt><dd><a href="https://www.crossref.org/documentation/retrieve-metadata/rest-api/" rel="noopener noreferrer" target="_blank">Termos de uso da fonte</a></dd>
+          <dt>Onde usamos</dt><dd>Metadados de artigos (DOI) na Biblioteca LAIFT.</dd>
+        </dl>
+      </li>
+    </ul>
+    <h2 id="bibliotecas">Bibliotecas de código</h2>
+    <p>Software livre que vai junto com o site. Os avisos de licença completos acompanham cada pacote.</p>
+    <ul class="lic-lista">
+      <li class="lic-item">
+        <h3><a href="https://threejs.org/" rel="noopener noreferrer" target="_blank">three.js</a> <span class="lic-versao">0.186.1</span></h3>
+        <dl>
+          <dt>Licença</dt><dd><a href="https://opensource.org/license/mit" rel="noopener noreferrer" target="_blank">MIT</a></dd>
+          <dt>Onde usamos</dt><dd>Atlas 3D.</dd>
+        </dl>
+      </li>
+      <li class="lic-item">
+        <h3><a href="https://github.com/google/draco" rel="noopener noreferrer" target="_blank">Draco (Google)</a></h3>
+        <dl>
+          <dt>Licença</dt><dd><a href="https://www.apache.org/licenses/LICENSE-2.0" rel="noopener noreferrer" target="_blank">Apache-2.0</a></dd>
+          <dt>Onde usamos</dt><dd>Descompactação dos modelos do Atlas 3D.</dd>
+        </dl>
+      </li>
+      <li class="lic-item">
+        <h3><a href="https://github.com/zeux/meshoptimizer" rel="noopener noreferrer" target="_blank">meshoptimizer (Arseny Kapoulkine)</a></h3>
+        <dl>
+          <dt>Licença</dt><dd><a href="https://opensource.org/license/mit" rel="noopener noreferrer" target="_blank">MIT</a></dd>
+          <dt>Onde usamos</dt><dd>Descompactação dos modelos do Atlas 3D.</dd>
+        </dl>
+      </li>
+      <li class="lic-item">
+        <h3><a href="https://3dmol.org/" rel="noopener noreferrer" target="_blank">3Dmol.js</a> <span class="lic-versao">2.5.5</span></h3>
+        <dl>
+          <dt>Licença</dt><dd><a href="https://opensource.org/license/bsd-3-clause" rel="noopener noreferrer" target="_blank">BSD-3-Clause</a></dd>
+          <dt>Onde usamos</dt><dd>Moléculas em 3D no Atlas, no Laboratório, no Estúdio 3D e nas Reações químicas.</dd>
+        </dl>
+      </li>
+      <li class="lic-item">
+        <h3><a href="https://www.chartjs.org/" rel="noopener noreferrer" target="_blank">Chart.js</a> <span class="lic-versao">4.5.1</span></h3>
+        <dl>
+          <dt>Licença</dt><dd><a href="https://opensource.org/license/mit" rel="noopener noreferrer" target="_blank">MIT</a></dd>
+          <dt>Onde usamos</dt><dd>Gráficos de farmacocinética no Atlas 3D.</dd>
+        </dl>
+      </li>
+      <li class="lic-item">
+        <h3><a href="https://github.com/reymond-group/smilesDrawer" rel="noopener noreferrer" target="_blank">SmilesDrawer</a> <span class="lic-versao">2.1.7 e 2.3.0</span></h3>
+        <dl>
+          <dt>Licença</dt><dd><a href="https://opensource.org/license/mit" rel="noopener noreferrer" target="_blank">MIT</a></dd>
+          <dt>Onde usamos</dt><dd>Estruturas 2D no Laboratório e no Quiz.</dd>
+        </dl>
+      </li>
+      <li class="lic-item">
+        <h3><a href="https://github.com/cheminfo/openchemlib-js" rel="noopener noreferrer" target="_blank">OpenChemLib</a> <span class="lic-versao">8.6.0</span></h3>
+        <dl>
+          <dt>Licença</dt><dd><a href="https://opensource.org/license/bsd-3-clause" rel="noopener noreferrer" target="_blank">BSD-3-Clause</a></dd>
+          <dt>Onde usamos</dt><dd>Edição de moléculas no Estúdio 3D; cálculo dos modelos 3D das Reações químicas.</dd>
+        </dl>
+      </li>
+      <li class="lic-item">
+        <h3><a href="https://www.rdkit.org/" rel="noopener noreferrer" target="_blank">RDKit (MinimalLib)</a> <span class="lic-versao">2026.3.6</span></h3>
+        <dl>
+          <dt>Licença</dt><dd><a href="https://opensource.org/license/bsd-3-clause" rel="noopener noreferrer" target="_blank">BSD-3-Clause</a></dd>
+          <dt>Onde usamos</dt><dd>Química no Estúdio 3D; desenhos e grupos funcionais das Reações químicas.</dd>
+        </dl>
+      </li>
+      <li class="lic-item">
+        <h3><a href="https://github.com/mebjas/html5-qrcode" rel="noopener noreferrer" target="_blank">html5-qrcode</a> <span class="lic-versao">2.3.8</span></h3>
+        <dl>
+          <dt>Licença</dt><dd><a href="https://www.apache.org/licenses/LICENSE-2.0" rel="noopener noreferrer" target="_blank">Apache-2.0</a></dd>
+          <dt>Onde usamos</dt><dd>Leitura de QR code no terminal de presença.</dd>
+        </dl>
+      </li>
+      <li class="lic-item">
+        <h3><a href="https://github.com/kazuhikoarase/qrcode-generator" rel="noopener noreferrer" target="_blank">qrcode-generator (Kazuhiko Arase)</a></h3>
+        <dl>
+          <dt>Licença</dt><dd><a href="https://opensource.org/license/mit" rel="noopener noreferrer" target="_blank">MIT</a></dd>
+          <dt>Onde usamos</dt><dd>QR code do crachá.</dd>
+        </dl>
+      </li>
+      <li class="lic-item">
+        <h3><a href="https://github.com/neondatabase/serverless" rel="noopener noreferrer" target="_blank">@neondatabase/serverless</a> <span class="lic-versao">1.2.1</span></h3>
+        <dl>
+          <dt>Licença</dt><dd><a href="https://opensource.org/license/mit" rel="noopener noreferrer" target="_blank">MIT</a></dd>
+          <dt>Onde usamos</dt><dd>Conexão do servidor da plataforma com o banco de dados.</dd>
+        </dl>
+      </li>
+    </ul>
+    <h2 id="obras">Obras de referência</h2>
+    <p>Livros e artigos usados como referência são citados em cada ficha (autor, título e edição). Os textos da plataforma são escritos pela LAIFT; as obras são citadas, não copiadas.</p>
+    <p class="version">Lista atualizada em 01/12/2026. Encontrou um crédito faltando ou errado? Avise a administração da liga.</p>
+    <!-- licencas:fim -->
+  </main>
+  <script src="static-page.js" defer></script>
+</body>
+</html>

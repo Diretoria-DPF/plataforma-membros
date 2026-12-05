@@ -202,7 +202,7 @@ function annotateSide(document) {
 // de fato lê (deriveSid + structures.json) — ver grep feito antes de escrever
 // esta lista, para não quebrar nada silenciosamente:
 //   fmaId, side, englishName (deriveSid) e latinName, collection (structures).
-const NODE_EXTRAS_ALLOWLIST = ['system', 'layer', 'englishName', 'side', 'fmaId', 'latinName', 'collection'];
+const NODE_EXTRAS_ALLOWLIST = ['system', 'layer', 'englishName', 'side', 'fmaId', 'latinName', 'collection', 'esquematico'];
 
 /**
  * Remove QUALQUER extra (custom property) que não esteja em

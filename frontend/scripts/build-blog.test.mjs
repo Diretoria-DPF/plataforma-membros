@@ -209,6 +209,7 @@ test('o rodapé público tem os links da LAIFT na ordem do contrato, com caminho
     ['/blog.html', 'Blog'],
     ['/termos.html', 'Termos de Uso'],
     ['/privacidade.html', 'Privacidade'],
+    ['/licencas.html', 'Créditos e licenças'],
   ]);
   assert.ok(trechoDoRodape(html).includes('UNINASSAU – Centro Universitário Maurício de Nassau · Salvador, Bahia'));
 });

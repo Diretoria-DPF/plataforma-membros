@@ -35,7 +35,7 @@ export function plainFacts(entry, { systemLabel = '', layerLabel = '', sideLabel
 
 const SIDE_LABEL = { l: 'Esquerdo', L: 'Esquerdo', r: 'Direito', R: 'Direito' };
 
-export function createInfoCard(container, { onAction = () => {}, tts = false, isPinned = null } = {}) {
+export function createInfoCard(container, { onAction = () => {}, tts = false, isPinned = null, sem3d = false } = {}) {
   const { h, setHtml, clear: clearEl, safeUrl } = window.LaiftDom;
 
   let currentEntry = null;
@@ -108,8 +108,8 @@ export function createInfoCard(container, { onAction = () => {}, tts = false, is
     contentBox.root.appendChild(contentBox.contentArea);
 
     // Ações rápidas (sempre visíveis)
-    const actions = renderActions(entry);
-    contentBox.root.appendChild(actions);
+    // Sem 3D (MOB-11, modo lista): não há corpo para isolar, ocultar ou focar.
+    if (!sem3d) contentBox.root.appendChild(renderActions(entry));
 
     // Voltar / anterior / próxima (PR 3.1.8/3.1.9)
     if (entry.nav) contentBox.root.appendChild(renderNav(entry));
@@ -142,6 +142,10 @@ export function createInfoCard(container, { onAction = () => {}, tts = false, is
     }
 
     titleZone.appendChild(nameContainer);
+    // Peça modelada pela LAIFT onde nenhuma fonte aberta tem o órgão (forma e posição aproximadas).
+    if (entry.esquematico) {
+      titleZone.appendChild(h('p', { className: 'atlas-card-esquema', text: 'Modelo esquemático da LAIFT: forma e posição aproximadas.' }));
+    }
 
     // Selos de sistema (cor da camada) e lado
     const subtitle = h('div', { className: 'atlas-card-subtitle' });
@@ -393,12 +397,12 @@ export function createInfoCard(container, { onAction = () => {}, tts = false, is
     });
     box.appendChild(dl);
     const shortcuts = h('div', { className: 'atlas-card-shortcuts', role: 'group', 'aria-label': 'Atalhos' });
-    [['focus', 'Ver no corpo']].forEach(([action, label]) => {
+    (sem3d ? [] : [['focus', 'Ver no corpo']]).forEach(([action, label]) => {
       const btn = h('button', { type: 'button', className: 'atlas-card-shortcut', text: label });
       btn.addEventListener('click', () => onAction({ action, sid: entry.sid }));
       shortcuts.appendChild(btn);
     });
-    box.appendChild(shortcuts);
+    if (shortcuts.childNodes.length) box.appendChild(shortcuts);
     return box;
   }
 

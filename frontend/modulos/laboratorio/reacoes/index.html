@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <!-- CSP do módulo: só a própria origem. Os desenhos vêm prontos (desenhos/<id>.json), sem RDKit no navegador. -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; worker-src 'none'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <!-- Identidade da Plataforma de Membros (redireciona ao login se aberto fora dela) -->
+  <script src="../../shared/laift-identity.js"></script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex">
+  <title>Reações químicas · LAIFT</title>
+  <link rel="stylesheet" href="../../shared/laift-tokens.css">
+  <link rel="stylesheet" href="../../shared/laift-dialog.css">
+  <link rel="stylesheet" href="../../shared/laift-modulo.css">
+  <link rel="stylesheet" href="reacoes.css">
+</head>
+<body>
+  <main id="lm-app" class="lm-app" aria-live="polite">
+    <p class="lm-mini">Carregando as reações…</p>
+  </main>
+  <script src="../../shared/laift-dialog.js"></script>
+  <script src="../../shared/laift-review-seal.js"></script>
+  <script src="../../shared/laift-modulo.js"></script>
+  <script src="reacoes-dados.js"></script>
+  <script src="reacoes-3d.js"></script>
+  <script src="reacoes-ui.js"></script>
+</body>
+</html>

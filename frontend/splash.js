@@ -74,7 +74,7 @@
     inner.className = 'splash-inner';
     var logo = doc.createElement('img');
     logo.className = 'splash-logo';
-    logo.setAttribute('src', 'modulos/cracha/laift-marca.png');
+    logo.setAttribute('src', 'modulos/cracha/laift-marca-336.png');
     logo.setAttribute('alt', '');
     logo.setAttribute('width', '96');
     logo.setAttribute('height', '96');
@@ -122,6 +122,26 @@
     function onReady() {
       win.setTimeout(leave, remainingMs(shownAt, Date.now(), reduced));
     }
+
+    // Emblema animado da LAIFT (pacote "emblema", sob demanda, fora do shell): quando o desenho chega e a abertura
+    // ainda está na tela, troca o selo estático e os ícones por ele (o emblema já traz cálice, folhas e moléculas).
+    function trocarPorEmblema() {
+      if (closed || !win.LaiftLazy) return;
+      win.LaiftLazy.load('emblema').then(function () {
+        return win.LaiftEmblema ? win.LaiftEmblema.preparar(doc) : null;
+      }).then(function (svg) {
+        if (!svg || closed) return;
+        var inner = node.querySelector('.splash-inner');
+        var logo = node.querySelector('.splash-logo');
+        var icons = node.querySelector('.splash-icons');
+        if (!inner || !logo) return;
+        inner.replaceChild(win.LaiftEmblema.criar(doc, { classe: 'splash-emblema' }), logo);
+        if (icons) icons.parentNode.removeChild(icons);
+      }).catch(function () { /* sem rede: fica o selo estático */ });
+    }
+    // splash.js roda antes de lazy-bundles.js (ambos defer): sem o carregador ainda, espera o DOMContentLoaded.
+    if (win.LaiftLazy) trocarPorEmblema();
+    else doc.addEventListener('DOMContentLoaded', trocarPorEmblema);
 
     doc.addEventListener(READY_EVENT, onReady);
     if (win.__laiftReady === true) onReady();

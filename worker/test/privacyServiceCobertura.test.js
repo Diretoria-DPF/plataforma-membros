@@ -84,6 +84,8 @@ const EXCECOES = {
   'events.created_by': INSTITUCIONAL,
   'event_registrations.checked_in_by': INSTITUCIONAL,
   'tasks.created_by': INSTITUCIONAL,
+  'extrator_chaves.criada_por': INSTITUCIONAL + ' (chave de API da Liga cadastrada no painel do extrator)',
+  'extrator_pedidos.pedido_por': INSTITUCIONAL + ' (pedido de coleta feito no painel do extrator)',
   'clinical_cases.created_by': INSTITUCIONAL,
   'clinical_cases.reviewed_by': INSTITUCIONAL,
   'clinical_cases.clinical_reviewed_by': INSTITUCIONAL,

@@ -1,0 +1,3767 @@
+cid,nome_en,hsdb
+6,"1-chloro-2,4-dinitrobenzene",5306
+11,"1,2-dichloroethane",65
+13,"1,2,4-trichlorobenzene",1105
+33,chloroacetaldehyde,2521
+66,"2,5-dichlorophenol",4287
+144,5-hydroxytryptophan,4295
+174,ethylene glycol,5012
+176,acetic acid,40
+177,acetaldehyde,230
+178,acetamide,4006
+179,acetoin,974
+180,acetone,41
+196,adipic acid,188
+204,allantoin,7490
+222,ammonia,162
+227,anthranilic acid,1321
+237,quinacrine,3253
+240,benzaldehyde,388
+241,benzene,35
+243,benzoic acid,704
+244,benzyl alcohol,46
+247,betaine,7467
+260,hydrogen bromide,570
+261,butyraldehyde,2798
+262,"2,3-butanediol",1505
+263,n-butyl alcohol,48
+264,n-butyric acid,940
+273,cadaverine,7866
+280,carbon dioxide,516
+281,carbon monoxide,903
+284,formic acid,1646
+289,catechol,1436
+297,methane,167
+299,kepone,1558
+300,chloroacetic acid,939
+311,citric acid,911
+313,hydrogen chloride,545
+335,o-cresol,1813
+338,salicylic acid,672
+342,m-cresol,1815
+356,n-octane,108
+370,gallic acid,2117
+379,octanoic acid,821
+398,2-nitropropane,1134
+402,hydrogen sulfide,576
+403,4-aminophenol,2640
+444,bupropion,6988
+449,mevalonic acid,7681
+454,octylaldehyde,5147
+460,o-methoxyphenol,4241
+525,malic acid,1202
+527,propionaldehyde,1193
+533,hydrogen selenide,548
+612,lactic acid,800
+650,diacetyl,297
+670,dihydroxyacetone,7513
+674,dimethylamine,933
+679,dimethyl sulfoxide,80
+681,dopamine,3068
+700,2-aminoethanol,531
+702,ethanol,82
+712,formaldehyde,164
+727,hexachlorocyclohexanes,1606
+753,glycerin,492
+757,hydroxyacetic acid,5227
+768,hydrogen cyanide,165
+783,hydrogen,5026
+784,hydrogen peroxide,547
+785,hydroquinone,577
+787,hydroxylamine,579
+795,imidazole,8449
+807,"iodine, elemental",34
+864,alpha-lipoic acid,7818
+867,malonic acid,8437
+878,methyl mercaptan,813
+887,methanol,93
+896,melatonin,7509
+931,naphthalene,184
+935,"nickel, elemental",1096
+936,nicotinamide,1237
+938,nicotinic acid,3134
+944,nitric acid,1665
+947,"nitrogen, elemental",5060
+948,nitrous oxide,504
+949,"n,n-dimethylaniline",1179
+957,1-octanol,700
+962,water,8183
+971,oxalic acid,1100
+977,oxygen,5054
+978,4-aminobenzoic acid,6840
+980,4-nitrophenol,1157
+985,palmitic acid,5001
+991,parathion,197
+992,pentachlorophenol,894
+995,phenanthrene,2166
+996,phenol,113
+999,phenylacetic acid,5010
+1001,2-phenylethylamine,3526
+1004,phosphoric acid,1187
+1017,phthalic acid,1339
+1030,propylene glycol,174
+1031,n-propanol,115
+1032,propionic acid,1192
+1045,putrescine,7865
+1049,pyridine,118
+1057,pyrogallic acid,794
+1068,dimethyl sulfide,356
+1089,selenic acid,675
+1118,sulfuric acid,1811
+1119,sulfur dioxide,228
+1123,taurine,8167
+1130,vitamin b1,220
+1133,mercaptoacetic acid,2702
+1140,toluene,131
+1146,trimethylamine,808
+1176,urea,163
+1183,vanillin,1027
+1254,menthol,593
+1322,"1,2-dimethylhydrazine",4039
+1388,"1-methyl-4-phenyl-1,2,3,6-tetrahydropyridine",6942
+1474,"2,2'-bipyridine",5423
+1483,"2,4,6-tribromophenol",5584
+1486,"2,4-d",202
+1489,"4-(2,4-dichlorophenoxy)butyric acid",6603
+1493,"2,4-dinitrophenol",529
+1530,"2-amino-1-methyl-6-phenylimidazo[4,5-b]pyridine",7768
+1567,2-mercaptoethanol,5199
+1614,"3,4-methylenedioxyamphetamine",7593
+1615,"3,4-methylenedioxymethamphetamine",6929
+1639,amitrole,2953
+1674,3-methylcholanthrene,2942
+1678,3-nitropropionic acid,4147
+1688,4-chlorodiazepam,6958
+1727,4-aminopyridine,6037
+1732,3-methyl-4-chlorophenol,5198
+1752,4-nonylphenol,5359
+1775,phenytoin,3160
+1923,8-hydroxyquinoline,4073
+1982,acephate,6549
+1983,acetaminophen,3001
+1988,acetochlor,6550
+1990,acetohydroxamic acid,3585
+2031,adiphenine,3282
+2078,alachlor,1014
+2082,albendazole,7444
+2083,albuterol,7206
+2088,alendronic acid,7990
+2092,alfuzosin,7290
+2116,dl-alpha-tocopherol,8261
+2118,alprazolam,7207
+2123,altretamine,7559
+2124,aluminum fluoride,600
+2130,amantadine,3202
+2140,diatrizoate,4042
+2141,amifostine,7560
+2145,aminoglutethimide,7494
+2153,theophylline,3399
+2160,amitriptyline,3007
+2162,amlodipine,7079
+2164,amobarbital,3286
+2165,amodiaquine,7457
+2179,amsacrine,7087
+2187,anastrozole,7462
+2197,anisindione,3205
+2200,antazoline,6506
+2244,acetylsalicylic acid,652
+2247,astemizole,6799
+2249,atenolol,6526
+2256,atrazine,413
+2265,azathioprine,7084
+2266,"1,7-heptanedicarboxylic acid",7659
+2267,azelastine,7991
+2268,azinphosmethyl,1171
+2286,bisphenol a diglycidyl ether,331
+2314,bendiocarb,3918
+2315,bendroflumethiazide,3293
+2319,benfluralin,407
+2328,bentazon,3430
+2331,benzamide,6360
+2336,benzo(a)pyrene,2554
+2337,benzocaine,7225
+2343,benzthiazide,3296
+2345,benzyl benzoate,208
+2347,butyl benzyl phthalate,2107
+2355,5-methoxypsoralen,3466
+2365,beta-propiolactone,811
+2375,bicalutamide,7655
+2381,biperiden,7639
+2391,bisacodyl,3016
+2405,bisoprolol,8316
+2406,bithionol,6380
+2450,bronopol,7195
+2478,busulfan,7605
+2479,butabarbital,3018
+2481,butalbital,7853
+2513,dimethylarsenic acid,360
+2519,caffeine,36
+2520,verapamil,3928
+2537,camphor,37
+2541,candesartan,7520
+2554,carbamazepine,3019
+2566,carbofuran,1530
+2576,carisoprodol,3021
+2578,carmustine,7761
+2585,carvedilol,7044
+2662,celecoxib,7038
+2678,cetirizine,7739
+2682,1-hexadecanol,2643
+2707,chloral hydrate,222
+2708,chlorambucil,3026
+2719,chloroquine,3029
+2720,chlorothiazide,3030
+2723,chloroxylenol,7427
+2725,chlorpheniramine,3032
+2726,chlorpromazine,3033
+2728,chlorpropham,981
+2730,chlorpyrifos,389
+2732,chlorthalidone,3035
+2754,cilostazol,8312
+2758,cineole,991
+2764,ciprofloxacin,6987
+2770,platinous chloride,6340
+2771,citalopram,7042
+2788,clioquinol,6843
+2789,clobazam,8343
+2801,clomipramine,7746
+2802,clonazepam,3265
+2803,clonidine,3040
+2809,clorazepate,3041
+2871,coumaphos,249
+2879,p-cresol,1814
+2895,cyclobenzaprine,8305
+2907,cyclophosphamide,3047
+2910,cyclothiazide,3310
+2912,cypermethrin,6600
+2913,cyproheptadine,3048
+2950,"1,8-dihydroxyanthraquinone",7764
+2955,dapsone,5073
+2968,decamethonium,3221
+2969,decanoic acid,2751
+2972,deferiprone,8335
+3007,amphetamine,3287
+3009,eflornithine,7923
+3016,diazepam,3057
+3017,diazinon,303
+3023,dibenzothiophene,7409
+3024,dibromomethane,1334
+3026,dibutyl phthalate,922
+3030,dicamba,311
+3031,dichlobenil,312
+3033,diclofenac,7234
+3035,dde,1625
+3036,ddt,200
+3037,dichlorophene,6033
+3039,dichlorvos,319
+3073,diisopropyl methylphosphonate,6864
+3080,dimercaprol,4004
+3082,dimethoate,1586
+3086,dimethyl dicarbonate,8117
+3092,"3,5-dinitro-o-toluamide",7192
+3100,diphenhydramine,3066
+3102,benzophenone,6809
+3117,disulfiram,3317
+3118,disulfoton,379
+3120,diuron,382
+3121,valproic acid,3582
+3152,donepezil,7743
+3155,dothiepin,7181
+3158,doxepin,3069
+3168,droperidol,3320
+3220,emodin,7093
+3224,endosulfan,390
+3226,enflurane,7909
+3278,ethacrynic acid,2136
+3283,diethyl ether,70
+3286,ethion,399
+3289,ethoprop,1715
+3291,ethosuximide,1119
+3292,ethotoin,3580
+3295,ethoxzolamide,3268
+3301,ethylenediamine,535
+3314,eugenol,210
+3324,famciclovir,8121
+3331,"2-phenyl-1,3-propanediol dicarbamate",7525
+3337,fenfluramine,3080
+3339,fenofibrate,7736
+3345,fentanyl,3329
+3346,fenthion,1403
+3347,fenvalerate,6640
+3348,fexofenadine,7486
+3352,fipronil,7051
+3365,fluconazole,7420
+3366,flucytosine,3082
+3372,fluphenazine,3334
+3374,flumequine,7034
+3380,flunitrazepam,6960
+3385,fluorouracil,3228
+3393,flurazepam,3085
+3410,formoterol,7287
+3415,foscarnet,8122
+3440,furosemide,3086
+3444,bromuconazole,7419
+3446,gabapentin,7364
+3463,gemfibrozil,7735
+3467,gentamicin,3087
+3485,glutaraldehyde,949
+3487,glutethimide,3088
+3496,glyphosate,3432
+3503,gossypol,7872
+3516,guaifenesin,3089
+3520,guanidine,7603
+3559,haloperidol,3093
+3562,"2-bromo-2-chloro-1,1,1-trifluoroethane",6753
+3564,harmaline,7645
+3589,heptachlor,554
+3598,hexachlorophene,224
+3607,hexetidine,7828
+3610,hexylresorcinol,566
+3639,hydrochlorothiazide,3096
+3647,hydroflumethiazide,3340
+3657,hydroxyurea,6887
+3658,hydroxyzine,3098
+3672,ibuprofen,3099
+3675,phenelzine,8127
+3676,lidocaine,3350
+3677,mephentermine,2172
+3690,ifosfamide,7023
+3715,indomethacin,3101
+3724,iodixanol,8076
+3739,iodipamide,8066
+3742,ioxaglate,8077
+3749,irbesartan,8215
+3763,isoflurane,8057
+3767,isoniazid,1647
+3776,isopropanol,116
+3821,ketamine,2180
+3827,ketotifen,7283
+3830,kinetin,7429
+3840,kojic acid,7664
+3869,labetalol,6537
+3878,lamotrigine,7526
+3893,dodecanoic acid,6814
+3899,leflunomide,7289
+3902,letrozole,7461
+3947,lofepramine,7184
+3950,lomustine,6519
+3955,loperamide,8344
+3957,loratadine,3578
+3961,losartan,7043
+4004,malathion,665
+4020,mazindol,3112
+4030,mebendazole,3232
+4033,mechlorethamine,5083
+4046,mefloquine,6853
+4054,memantine,7327
+4058,meperidine,3116
+4060,mephenytoin,3581
+4064,meprobamate,3117
+4075,mesalamine,7512
+4076,"3,4,5-trimethoxyphenethylamine",7503
+4093,methacrylic acid,2649
+4095,methadone,3119
+4096,methamidophos,1593
+4101,methenamine,563
+4107,methocarbamol,3122
+4109,methomyl,1736
+4114,8-methoxypsoralen,2505
+4115,methoxychlor,1173
+4121,methyclothiazide,3363
+4130,methyl parathion,1168
+4156,methyl methanesulfonate,5103
+4158,methylphenidate,3126
+4162,methyprylon,3128
+4168,metoclopramide,7841
+4169,metolachlor,6706
+4171,metoprolol,6531
+4173,metronidazole,3129
+4174,metyrapone,2500
+4184,mianserin,7182
+4192,midazolam,6751
+4195,midodrine,7854
+4211,mitotane,3240
+4235,moclobemide,7180
+4236,modafinil,7585
+4266,muscimol,6036
+4276,myristicin,3516
+4284,deet,1582
+4420,naled,1148
+4421,nalidixic acid,3241
+4449,nefazodone,8411
+4456,neostigmine,3921
+4463,nevirapine,7164
+4472,nialamide,7698
+4485,nifedipine,7775
+4510,nitroglycerin,30
+4528,nomifensine,7702
+4539,norfloxacin,8029
+4542,norgestrel,3595
+4543,nortriptyline,3371
+4567,nylidrin,3137
+4583,ofloxacin,8030
+4594,omeprazole,3575
+4595,ondansetron,8304
+4614,oxaprozin,7586
+4616,oxazepam,3140
+4618,oxydemeton-methyl,1718
+4632,2-hydroxy-4-methoxybenzophenone,4503
+4636,oxymetazoline,3143
+4652,fenclonine,7747
+4654,p-fluorophenylalanine,7748
+4679,pantoprazole,7292
+4680,papaverine,3147
+4684,4-chlorophenol,1414
+4685,dichlorobenzene,6372
+4690,chlormethazole,3436
+4696,patulin,3522
+4723,pemoline,3148
+4735,pentamidine,7474
+4737,pentobarbital,3151
+4748,perphenazine,3379
+4753,phenacemide,3380
+4754,phenacetin,3152
+4763,phenobarbital,3157
+4764,phenolphthalein,4161
+4767,phenothrin,3922
+4768,phenoxybenzamine,4005
+4771,phentermine,3158
+4781,phenylbutazone,3159
+4790,phorate,1183
+4793,phosalone,4050
+4807,o-phthalaldehyde,8456
+4825,pimpinellin,8481
+4828,pindolol,6539
+4829,pioglitazone,7322
+4837,piperazine,1093
+4843,piracetam,7529
+4870,polythiazide,850
+4873,potassium chloride,1252
+4875,potassium iodide,5040
+4904,pridinol,2684
+4906,prilocaine,3386
+4908,primaquine,6516
+4909,primidone,3169
+4911,probenecid,3387
+4915,procarbazine,3250
+4917,prochlorperazine,3171
+4919,procyclidine,7678
+4926,promazine,3172
+4927,promethazine,3173
+4928,prometon,1519
+4929,prometryne,4060
+4931,propachlor,1200
+4932,propafenone,7929
+4933,propanil,1226
+4936,propargite,1528
+4937,propazine,1400
+4943,propofol,7123
+4944,propoxur,603
+4947,propyl gallate,591
+4970,protopine,3527
+4992,pyrilamine,5187
+4993,pyrimethamine,8042
+5002,quetiapine,7557
+5029,rabeprazole,7321
+5035,raloxifene,7460
+5053,resmethrin,1516
+5054,resorcinol,722
+5071,rimantadine,7438
+5073,risperidone,7580
+5090,rofecoxib,7262
+5095,ropinirole,8252
+5125,tribufos,668
+5143,saccharin,669
+5144,safrole,2653
+5152,salmeterol,7315
+5193,secobarbital,3182
+5198,semustine,7760
+5206,sevoflurane,8059
+5210,sibutramine,7209
+5216,simazine,1765
+5234,sodium chloride,6368
+5235,sodium fluoride,1766
+5237,fluoroacetic acid,2082
+5240,iodoacetic acid,4008
+5245,risedronic acid,7326
+5281,stearic acid,2000
+5311,vorinostat,7930
+5322,sulfacytine,3272
+5327,sulfamethazine,4157
+5328,sulfamethizole,4379
+5329,sulfamethoxazole,3186
+5338,sulfaquinoxaline,7440
+5340,sulfathiazole,4380
+5344,sulfisoxazole,797
+5358,sumatriptan,7742
+5383,tebuthiuron,6863
+5392,temephos,956
+5405,terfenadine,6508
+5419,tetrahydrozoline,7471
+5426,thalidomide,3586
+5429,"3,7-dimethylxanthine",7332
+5430,thiabendazole,2027
+5447,thiodiglycol,7482
+5452,thioridazine,3189
+5453,thiotepa,3258
+5455,thiram,863
+5479,tinidazole,7362
+5533,trazodone,7048
+5541,triacetin,585
+5543,triallate,1780
+5546,triamterene,3405
+5556,triazolam,6759
+5558,bromoform,2517
+5560,trichlormethiazide,3406
+5561,tris(2-chloroethyl)amine,6395
+5564,triclosan,7194
+5566,trifluoperazine,3195
+5569,trifluralin,1003
+5570,trigonelline,7684
+5572,trihexyphenidyl,3196
+5574,trimeprazine,3197
+5578,trimethoprim,6781
+5583,trimetrexate,6545
+5587,tripelennamine,5191
+5641,ethyl carbamate,2555
+5646,usnic acid,7170
+5656,venlafaxine,6699
+5665,vigabatrin,8395
+5694,pirinixic acid,8056
+5727,zinc chloride,1050
+5734,zonisamide,7293
+5743,dexamethasone,3053
+5746,mitomycin c,3239
+5754,hydrocortisone,3339
+5755,prednisolone,3385
+5756,estriol,3590
+5757,estradiol,3589
+5759,"2,3,6-trichlorobenzoic acid",6487
+5761,lsd,3920
+5770,reserpine,213
+5773,cephaloridine,3023
+5775,phentolamine,3382
+5780,d-sorbitol,801
+5790,floxuridine,3227
+5793,d(+)-glucose,489
+5794,piperonyl butoxide,1755
+5801,2-aminophenol,4246
+5816,epinephrine,4289
+5819,levothyroxine,3108
+5826,dextroamphetamine,3055
+5828,4-aminophenol hydrochloride,2151
+5831,carbachol chloride,6373
+5833,spironolactone,3184
+5853,trichlorfon,881
+5857,lynestrenol,7899
+5862,cysteine,2109
+5865,prednisone,3168
+5870,estrone,3324
+5875,paramethasone,3376
+5876,fluprednisolone,3335
+5878,oxandrolone,3373
+5889,"dibenz(a,h)anthracene",5097
+5897,2-acetylaminofluorene,4077
+5905,idoxuridine,7479
+5910,pilocarpine,3163
+5921,n-nitrosodiethylamine,4001
+5931,n-methyl-4-aminophenol,4320
+5936,diisopropyl fluorophosphate,2133
+5943,carbon tetrachloride,53
+5944,cantharidine,2181
+5954,benz(a)anthracene,4003
+5959,chloramphenicol,3027
+5960,(l)-aspartic acid,1430
+5961,glutamine,8165
+5962,l-lysine,2108
+5965,demecarium bromide,2168
+5971,allyl isothiocyanate,617
+5976,"1,1-dimethylhydrazine",528
+5978,vincristine,3199
+5983,physostigmine,3161
+5991,ethinylestradiol,3587
+5994,progesterone,3389
+5997,cholesterol,7106
+6001,"7,12-dimethylbenz(a)anthracene",2938
+6005,apomorphine,3289
+6010,17-methyltestosterone,3365
+6011,dromostanolone,3319
+6013,testosterone,3398
+6018,tetrabenazine,8412
+6024,cephalothin,3024
+6032,kanamycin a,3107
+6035,bromodeoxyuridine,7477
+6041,phenylephrine,3383
+6046,n-nitrosomorpholine,4308
+6047,levodopa,3348
+6049,ethylenediamine tetraacetic acid,809
+6051,aniline yellow,2137
+6058,cysteamine,7353
+6061,methylhydrazine,1172
+6089,"n,n-dimethyltryptamine",8017
+6093,niridazole,7480
+6098,cloxacillin,3042
+6099,methylene blue,1405
+6101,p-toluenesulfonic acid,2026
+6104,aurothioglucose,7174
+6106,l-leucine,7799
+6108,4-nitrobenzoic acid,2140
+6113,ethyl methanesulfonate,4007
+6115,aniline,43
+6124,n-nitrosodimethylamine,1667
+6128,androstenedione,7335
+6129,carbaryl,952
+6137,(l)-methionine,4317
+6140,(l)-phenylalanine,1825
+6143,"phenol,3(1-methylethyl)-,methylcarbamate",6376
+6144,tetrasodium edta,5003
+6163,diethylsulfate,1636
+6167,colchicine,3044
+6184,hexaldehyde,560
+6199,psoralen,3528
+6209,choline chloride,984
+6212,chloroform,56
+6214,hexachloroethane,2033
+6227,bromoacetic acid,7627
+6228,"n,n-dimethylformamide",78
+6230,norethindrone,3370
+6231,norethynodrel,2951
+6234,cycloserine,3218
+6235,triaziquone,7306
+6251,d-mannitol,714
+6253,cytarabine,3049
+6256,trifluridine,8126
+6264,"1-fluoro-2,4-dinitrobenzene",4342
+6265,dimethrin,6860
+6269,p-toluenesulfonamide,5203
+6270,4-aminopropiophenone,7963
+6274,(l)-histidine,1810
+6276,n-pentyl alcohol,111
+6277,cobaltous acetate,997
+6278,"1,1,1-trichloroethane",157
+6282,sodium sulfobromophthalein,2183
+6287,l-valine,7800
+6288,l-threonine,7797
+6291,mestranol,3588
+6292,methaqualone,3120
+6294,ddd,285
+6295,perthane,4009
+6305,(l)-tryptophan,4142
+6306,l-isoleucine,7798
+6307,quinethazone,3392
+6318,p-chlorobenzoic acid,6019
+6322,(l)-arginine,1429
+6323,methyl bromide,779
+6324,ethane,941
+6325,ethylene,168
+6326,acetylene,166
+6327,methyl chloride,883
+6328,methyl iodide,1336
+6329,methylamine,810
+6332,ethyl bromide,532
+6333,bromochloromethane,2520
+6334,propane,1672
+6335,1-propyne,2508
+6336,myclobutanil,6708
+6337,ethyl chloride,533
+6338,vinyl chloride,169
+6339,vinyl fluoride,807
+6341,ethylamine,803
+6342,acetonitrile,42
+6343,ethyl mercaptan,814
+6344,dichloromethane,66
+6345,difluoromethane,8300
+6348,carbon disulfide,52
+6351,cyclopropane,812
+6354,ethylene oxide,170
+6356,boron trifluoride,325
+6359,bromodichloromethane,4160
+6360,isobutane,608
+6363,isopropylamine,804
+6364,isopropyl mercaptan,625
+6365,dichloroethane,6877
+6366,"1,1-dichloroethylene",1995
+6367,acetyl chloride,662
+6368,"1,1-difluoroethane",5205
+6369,"1,1-difluoroethene",5206
+6370,dichlorofluoromethane,142
+6371,phosgene,796
+6372,chlorodifluoromethane,143
+6373,trifluoromethane,5207
+6375,nitromethane,106
+6376,methyldichlorosilane,1167
+6377,propyleneimine,739
+6378,"1,2-propylene oxide",173
+6379,tetramethylammonium chloride,7987
+6382,dibromodifluoromethane,1335
+6384,bromotrifluoromethane,141
+6385,tert-butylamine,5209
+6386,t-butyl alcohol,50
+6387,t-butyl mercaptan,1611
+6388,"1-chloro-1,1-difluoroethane",2881
+6389,trichlorofluoromethane,138
+6391,dichlorodifluoromethane,139
+6392,chlorotrifluoromethane,140
+6393,tetrafluoromethane,1327
+6394,tetramethyl lead,1677
+6395,methanesulfonic acid,5004
+6396,tetramethylsilane,7759
+6397,trimethylchlorosilane,1009
+6398,dimethyldichlorosilane,361
+6399,methyltrichlorosilane,840
+6401,"1,2-dibromo-1,1-dichloroethane",2777
+6403,"2,2-dimethylbutane",75
+6405,2-methyl-2-butanol,5005
+6406,acetone cyanohydrin,971
+6407,chloral,2557
+6410,tert-butyl hydroperoxide,837
+6413,trichlorovinylsilane,891
+6416,"3,3-dimethyl-2-butanone",5210
+6417,"2,2-dimethylpropanoic acid",5211
+6418,dalapon,4010
+6419,pentachloroethane,2034
+6421,trichloroacetic acid,1779
+6422,trifluoroacetic acid,7508
+6423,chloropicrin,977
+6426,"1,1,1,2-tetrachloro-2,2-difluoroethane",1092
+6427,"1,1,2,2-tetrachloro-1,2-difluoroethane",144
+6428,"1,1,2-trichloro-1,2,2-trifluoroethane",145
+6429,"1,2-dichloro-1,1,2,2-tetrafluoroethane",146
+6430,chloropentafluoroethane,147
+6431,perfluoroethane,7870
+6432,octafluoropropane,8074
+6435,alloxantin,2081
+6446,fluoxymesterone,3333
+6463,benzilic acid,7709
+6464,aprobarbital,3290
+6466,gibberellic acid,712
+6468,phencyclidine,6472
+6476,methsuximide,3124
+6488,carbromal,4100
+6491,"5,5-dimethylhydantoin",5216
+6492,dicyclopentadiene,321
+6496,vinyl sulfone,2028
+6497,dimethyl sulfate,932
+6500,tabun,6378
+6502,"1,1,1-tris(hydroxymethyl)ethane",5217
+6505,acetyl tributyl citrate,656
+6506,triethyl citrate,729
+6511,tetraethyl lead,841
+6517,ethyl silicate,534
+6518,pentaerythritol tetranitrate,6313
+6521,cyclohexanone peroxide,281
+6527,tri-o-cresyl phosphate,4084
+6528,p-cresyl diphenyl phosphate,2558
+6529,tri-p-cresyl phosphate,2559
+6538,"tris(2,3-dichloropropyl) phosphate",2914
+6540,tris(2-butoxyethyl) phosphate,2564
+6542,amiton,6379
+6543,menazon,1561
+6544,isophorone,619
+6549,linalool,645
+6556,isopentane,618
+6557,natural rubber,6772
+6558,isobutylamine,612
+6559,2-methylpropanenitrile,5221
+6560,isobutyl alcohol,49
+6561,isobutyraldehyde,614
+6564,"1,2-dichloropropane",1102
+6565,"2,3-dichloro-1-propene",5222
+6566,2-chloro-1-propanol,5223
+6568,sec-butyl alcohol,674
+6569,methyl ethyl ketone,99
+6570,methyl vinyl ketone,716
+6571,1-chloro-2-propanone,1070
+6572,2-hydroxypropanenitrile,5225
+6573,"1,1-dichloropropane",5131
+6574,"1,1,2-trichloroethane",1412
+6575,trichloroethylene,133
+6577,chloroacetyl chloride,973
+6579,acrylamide,191
+6580,chloroacetamide,7449
+6581,acrylic acid,1421
+6582,n-methylacetamide,94
+6584,methyl acetate,95
+6585,peracetic acid,1106
+6587,nitroethane,105
+6588,"1,1,2,2-tetrabromoethane",1600
+6590,isobutyric acid,5228
+6591,"1,1,2,2-tetrachloroethane",123
+6597,dichloroacetic acid,6894
+6613,d-pantothenic acid,1020
+6616,camphene,900
+6618,"2,2',6,6'-tetrabromobisphenol a",5232
+6619,"2,2',6,6'-tetrachlorobisphenol a",2921
+6620,bisphenol c,8092
+6621,sulphenone,1544
+6623,bisphenol a,513
+6624,dimite,1569
+6625,"4,4'-dichlorodiphenyl sulfone",5233
+6626,bisphenol s,8087
+6627,dichlorodiphenylsilane,316
+6629,cumene hydroperoxide,254
+6641,dicumyl peroxide,320
+6645,methyl p-methylbenzenesulfonate,2025
+6649,"p,p'-oxybis(benzenesulfonyl hydrazide)",5237
+6654,alpha-pinene,720
+6658,methyl methacrylate,195
+6669,musk ketone,7694
+6670,2-amino-1-naphthalenesulfonic acid,5239
+6675,taurocholic acid,832
+6681,"1-amino-2,4-dibromoanthraquinone",5241
+6693,naphthalic anhydride,7371
+6694,rhodamine b,5244
+6702,1-amino-2-methylanthraquinone,4101
+6719,diphacinone,2788
+6720,pentachloronitrobenzene,1749
+6731,d & c yellow no. 11,8052
+6732,pindone,1756
+6733,valone,7118
+6734,acenaphthene,2659
+6739,"1,2-dimethyl-3-nitrobenzene",8023
+6741,methylprednisolone,3127
+6753,musk ambrette,7693
+6758,rotenone,1762
+6763,"9,10-phenanthrenedione",4489
+6777,dicyclohexyl phthalate,5246
+6780,anthraquinone,2074
+6781,diethyl phthalate,926
+6782,diisobutyl phthalate,5247
+6794,diquat dibromide,1700
+6799,chlorohydroxy benzophenone,2765
+6808,"1,2,3,6-tetrahydrophthalimide",5006
+6810,tetrahydrophthalic anhydride,846
+6811,phthalic anhydride,4012
+6818,2-ethylhexyl butyl phthalate,5251
+6824,c.i. food yellow 10,1041
+6834,brompheniramine,3017
+6838,n-nitrosodiphenylamine,2875
+6849,1-nitronaphthalene,2887
+6853,fluorene,2165
+6854,carbazole,2164
+6860,methylmercury cation,3930
+6862,1-naphthaleneacetic acid,2038
+6877,ethyl anthranilate,404
+6883,isosorbide dinitrate,3417
+6895,"1,2,3-trichlorobenzene",1502
+6896,"2,6-xylidine",2094
+6899,"2,6-dichlorophenol",4240
+6900,choline bitartrate,983
+6901,"hexachloro-1,3-butadiene",2870
+6909,trichloroisocyanuric acid,885
+6913,"2,4,6-trimethylaniline",2694
+6914,"2,4,6-trichlorophenol",4013
+6916,diethylcarbamoyl chloride,2657
+6924,toluenesulfonamide,5816
+6942,2-aminobenzamide,5261
+6944,mononitrotoluenes,6301
+6945,1-chloro-2-nitrobenzene,1322
+6946,2-nitroaniline,1132
+6947,2-nitrophenol,1133
+6948,"2,3,5-triiodobenzoic acid",7575
+6953,"2-chloro-1,3,5-trinitrobenzene",5262
+6954,picric acid,2040
+6966,pyromellitic dianhydride,6950
+6977,"1,4-dichloro-2-nitrobenzene",8024
+6989,thymol,866
+6992,o-xylyl bromide,2192
+6996,o-chlorobenzaldehyde,2727
+6998,2-hydroxybenzaldehyde,721
+7000,o-anisidine,2073
+7002,1-methylnaphthalene,5268
+7003,1-chloronaphthalene,5269
+7005,1-naphthol,2650
+7017,o-phenylphenol,1753
+7026,"2,4,6-tris(dimethylaminomethyl)phenol",8201
+7028,pseudoephedrine,3177
+7029,diethylpropion,3059
+7040,"2,6-toluene diisocyanate",5272
+7044,decahydronaphthalene,287
+7047,quinoline,121
+7048,2-nitroanisole,5186
+7055,2-methylnaphthalene,5274
+7056,2-chloronaphthalene,4014
+7057,2-naphthylamine,1131
+7061,"n,n-diethylaniline",1639
+7069,"3,3'-dimethoxybenzidine-4,4'-diisocyanate",4103
+7070,"3,3'-dichlorobenzidine",1632
+7092,methyl coumarin,4360
+7095,biphenyl,530
+7099,proflavine,7071
+7102,4-biphenylamine,1325
+7104,3-hydroxy-2-naphthalenecarboxylic acid,5278
+7111,benzidine,948
+7127,methyleugenol,4504
+7150,methyl benzoate,5283
+7153,mecoprop,1738
+7158,"2,4,5-tp",686
+7159,thioquinox,1761
+7173,"2,4-d isopropyl ester",1634
+7175,propylparaben,203
+7179,bis(4-chlorobenzoyl) peroxide,2772
+7184,butylparaben,286
+7187,dibenzoyl peroxide,372
+7197,dihydrosafrole,2939
+7198,dimethyl hexahydroterephthalate,5284
+7204,2-methyl-4-chlorophenoxyacetic acid,1127
+7206,"2,4-d butyl ester",1633
+7207,2-methyl-4-chlorophenoxybutyric acid,1737
+7216,sulfallate,1538
+7220,"1,2,3-benzotriazole",4143
+7237,2-xylene,134
+7239,"1,2-dichlorobenzene",521
+7240,2-chloroaniline,2045
+7242,2-aminotoluene,2042
+7243,o-phenylenediamine,2893
+7244,2-bromophenol,7648
+7245,2-chlorophenol,1415
+7247,"1,2,4-trimethylbenzene",5293
+7249,"3,4-dimethylphenol",5294
+7252,"2-methyl-1,4-benzenediamine",6251
+7255,3-chloro-p-toluidine,2060
+7257,"3,4-dichloroaniline",1319
+7258,"3,4-dichlorophenol",4247
+7260,5-chloro-o-toluidine,2062
+7261,"toluene-2,4-diamine",2849
+7262,"2,5-dichloroaniline",5295
+7267,"2,5-dimethylphenol",5296
+7270,"1,2,4,5-tetrachlorobenzene",2733
+7271,"2,4,5-trichlorophenol",4067
+7274,allyl methacrylate,5297
+7276,"styrene-7,8-oxide",2646
+7282,3-methylpentane,5300
+7285,"1,2,3-trichloropropane",1340
+7288,3-pentanone,5301
+7289,"1,3-dichloro-2-propanol",5302
+7292,2-butanone oxime,8043
+7294,methyl acrylate,194
+7295,methyl chloroacetate,5303
+7302,butyrolactone,4290
+7303,"1,3-dioxolan-2-one",6803
+7305,soman,6764
+7311,"2,4-di-tert-butylphenol",8453
+7328,dichlofenthion,1576
+7343,ethyl methacrylate,1332
+7344,ethyl lactate,412
+7347,bis(dimethylthiocarbamoyl) sulfide,2902
+7352,isobutyl methacrylate,5312
+7354,n-butyl methacrylate,289
+7357,triethylboron,897
+7360,tetrahydrofurfuryl alcohol,5314
+7361,furfuryl alcohol,711
+7362,furfural,542
+7366,t-butylbenzene,5315
+7372,phenyltrichlorosilane,1039
+7390,4-t-butyltoluene,5008
+7393,p-tert-butylphenol,8434
+7394,1-chloro-4-(trifluoromethyl)benzene,4251
+7406,isopropylbenzene,172
+7407,alpha-methyl styrene,196
+7410,acetophenone,969
+7412,benzoyl chloride,383
+7416,nitrobenzene,104
+7422,3-nitrotoluene,2937
+7423,3-nitroaniline,2570
+7430,"2,6-dichloro-4-nitroaniline",1570
+7434,"1,3,5-trinitrobenzene",6005
+7439,carvone,707
+7443,"3,4-dichloronitrobenzene",4252
+7444,5-nitro-o-toluidine,4144
+7447,5-nitro-o-anisidine,4104
+7452,"1,3-dinitrobenzene",4017
+7456,methylparaben,1184
+7463,p-cymene,5128
+7468,4-acetylaniline,2711
+7471,dimethyl-4-toluidine,8202
+7472,"n,n-dimethyl-p-benzenediamine",5330
+7473,4-nitrotoluene,1158
+7474,1-chloro-4-nitrobenzene,1666
+7475,4-nitroaniline,1156
+7476,4-acetylanisole,8319
+7489,terephthalic acid,834
+7492,"1,4-dinitrobenzene",4485
+7498,benzyl bromide,369
+7500,ethylbenzene,84
+7501,styrene,171
+7502,4-vinylpyridine,1509
+7503,benzyl chloride,368
+7504,benzylamine,2795
+7505,benzonitrile,45
+7509,benzyl mercaptan,2105
+7513,phenylmagnesium chloride,5336
+7516,phenylhydrazine,1117
+7521,2-vinylpyridine,1508
+7526,n-nitrosopiperidine,5115
+7529,3-vinyltoluene,8450
+7533,cyclamate,275
+7540,triphenyl phosphite,2571
+7543,"4,4'-methylenebis(2-chloroaniline)",2629
+7547,triclocarban,5009
+7550,pyridostigmine bromide,3924
+7551,barban,1514
+7559,methyl phenylacetate,8384
+7560,fenuron,6639
+7564,p-aminodiphenylamine,2178
+7567,bis(p-(dimethylamino)phenyl)methane,2856
+7570,"4,4'-methylenediphenyl diisocyanate",2630
+7577,"4,4'-diaminodiphenylmethane",2541
+7579,bis(4-aminophenyl) ether,1316
+7580,"1,1'-methylenebisbenzene",5141
+7582,dicyclohexylamine,4018
+7583,diphenyl ether,934
+7586,diglycidyl resorcinol ether,4166
+7590,ethyl phenylacetate,8382
+7591,ethyl n-phenylcarbamate,5344
+7594,"n,n'-diphenylguanidine",5345
+7597,diphenyl carbonate,5346
+7603,n-ethyl-3-methylaniline,5347
+7607,"3,4-dichlorophenyl isocyanate",5348
+7610,m-cresidine,7097
+7612,"1,3-cyclopentadiene",2514
+7616,tripropylamine,2097
+7617,triallylamine,2904
+7618,triethanolamine,893
+7622,tributylamine,877
+7626,beta-nitrostyrene,8046
+7628,boric acid,1432
+7636,2-ethylhexyl acrylate,1121
+7639,chlorbenside,1535
+7667,beta-bromostyrene,1969
+7668,n-propylbenzene,5353
+7670,n-ethylaniline,5354
+7672,phenyl isocyanate,5356
+7675,2-pyridineethanol,5357
+7678,phenyl 2-propanone,8385
+7693,4-chlorophenyl isocyanate,1331
+7699,benzonatate,7933
+7705,n-butylbenzene,7211
+7710,dihydro-5-pentyl-2(3h)-furanone,5360
+7720,2-ethyl-1-hexanol,1118
+7721,p-xylyl bromide,2193
+7725,4-methylbenzaldehyde,5361
+7728,2-methyl-5-ethylpyridine,5137
+7732,p-anisidine,1603
+7734,"1,4-diethylbenzene",4083
+7735,"1,4-cyclohexanedimethanol",5364
+7753,"1,3-dimethylamylamine",8164
+7757,methyl acetoacetate,1083
+7758,sec-butyl acetate,673
+7761,diethyl malonate,8438
+7762,ethyl n-butyrate,406
+7764,ethyl cyanoacetate,2769
+7766,diethyl carbonate,925
+7767,n-methyldiethanolamine,6804
+7768,caprolactam,187
+7769,diisopropyl peroxydicarbonate,349
+7771,"2,4-dimethylphenol",4253
+7773,dilauroyl peroxide,352
+7789,12-hydroxyoctadecanoic acid,5368
+7794,citronellal,594
+7798,butyric anhydride,5369
+7802,3-heptanone,1816
+7807,4-bromoaniline,2194
+7808,4-bromophenol,7650
+7809,4-xylene,136
+7812,4-chloroaniline,2047
+7813,4-aminotoluene,2044
+7814,"1,4-benzenediamine",2518
+7819,isobutyl acrylate,610
+7825,2-cyanoethyl acrylate,5372
+7827,2-ethoxyethyl acrylate,5373
+7834,1-butene oxide,2855
+7835,epichlorohydrin,39
+7836,glycidyl acrylate,5376
+7837,glycidyl methacrylate,494
+7839,ethylene dibromide,536
+7840,1-bromopropane,1068
+7841,allyl bromide,622
+7843,n-butane,944
+7844,1-butene,179
+7845,"1,3-butadiene",181
+7847,acrolein,177
+7848,propyl mercaptan,1037
+7849,1-bromo-2-chloroethane,6121
+7850,allyl chloride,178
+7852,propylamine,5162
+7853,allylamine,2065
+7854,propionitrile,117
+7855,acrylonitrile,176
+7856,chloroacetonitrile,6317
+7857,glycolonitrile,2123
+7858,allyl alcohol,192
+7859,propargyl alcohol,6054
+7860,glyoxal,497
+7861,vinyl methyl ether,1033
+7863,acetaldehyde oxime,2662
+7864,chloromethyl methyl ether,908
+7865,methyl formate,232
+7867,allyltrichlorosilane,2715
+7870,"2-methyl-2,4-pentanediol",1126
+7871,sarin,6382
+7873,tetraethyl pyrophosphate,842
+7885,trichloropentylsilane,887
+7892,2-methylpentane,1125
+7895,2-pentanone,158
+7896,"1,3-butanediol",153
+7897,acetaldol,2663
+7900,1-methoxy-2-hydroxypropane,1016
+7902,2-dimethylaminoethanol,1329
+7903,1-nitropropane,2526
+7904,vinyl acetate,190
+7909,methyl isobutyl ketone,148
+7912,diisopropylamine,931
+7914,isopropyl ether,624
+7915,isopropyl acetate,159
+7918,acetic anhydride,233
+7923,maleic anhydride,183
+7924,propylene carbonate,6806
+7929,3-xylene,135
+7932,3-chloroaniline,2046
+7933,3-chlorophenol,1413
+7934,3-aminotoluene,2043
+7935,"1,3-benzenediamine",5384
+7937,"2,6-lutidine",79
+7944,bis(2-chloro-1-methylethyl) ether,503
+7946,1-methoxy-2-propyl acetate,8443
+7947,"1,3,5-trimethylbenzene",92
+7948,"3,5-dimethylphenol",5385
+7950,"1,3,5-trichlorobenzene",132
+7953,"2,4,6-collidine",57
+7954,cyanuric chloride,2905
+7955,melamine,2648
+7956,cyanuric acid,2818
+7958,diisobutyl ketone,527
+7963,4-methylpyridine,5386
+7964,chlorobenzene,55
+7965,cyclohexylamine,918
+7966,cyclohexanol,61
+7969,thiophenol,5387
+7970,3-methylpyridine,4254
+7975,2-methylpyridine,101
+7977,2-chloropyridine,8442
+7991,n-pentanoic acid,5390
+7997,n-propyl acetate,161
+8003,n-pentane,109
+8004,pentene,5157
+8007,n-butylamine,515
+8008,butanenitrile,5013
+8010,malononitrile,2523
+8012,1-butyl mercaptan,290
+8016,2-methylaminoethanol,1128
+8019,2-methoxyethanol,97
+8020,methylal,1820
+8021,diethylamine,524
+8022,ethyl isocyanate,6318
+8023,vinyl ethyl ether,8404
+8025,ethyl formate,943
+8026,ethyl nitrite,416
+8028,tetrahydrofuran,125
+8029,furan,89
+8030,thiophene,130
+8033,"bis(1,1-dimethylethyl)peroxide",1326
+8034,5-methyl-2-hexanone,2885
+8038,isobutyl acetate,609
+8040,diacetyl peroxide,298
+8042,isopropyl myristate,626
+8051,2-heptanone,1122
+8053,isoamyl nitrite,606
+8054,methyl cellosolve acetate,156
+8058,n-hexane,91
+8062,succinonitrile,7190
+8063,pentanal,851
+8064,"1,4-butanediol",1112
+8066,"1,4-butynediol",2004
+8067,n-amyl mercaptan,468
+8068,butylmethylamine,2748
+8074,2-chloroethyl vinyl ether,1330
+8076,ethylene glycol monoethyl ether,54
+8078,cyclohexane,60
+8079,cyclohexene,1624
+8081,"1,3,5-trioxane",3416
+8082,piperidine,114
+8083,morpholine,102
+8085,diisobutylamine,5543
+8086,diisopropanolamine,338
+8087,"2,2'-dihydroxydi-n-propyl ether",2854
+8093,2-octanone,5545
+8094,heptanoic acid,5546
+8095,ethylene glycol monoethyl ether acetate,539
+8102,1-hexylamine,8444
+8103,1-hexanol,565
+8105,"1,5-pentanediol",6807
+8108,butyl vinyl ether,6384
+8110,n-butyl isocyanate,5548
+8111,diethylenetriamine,525
+8112,aminoethyl ethanolamine,2067
+8113,diethanolamine,924
+8114,dipropyl ether,5163
+8115,bis(2-chloroethyl) ether,502
+8117,diethylene glycol,69
+8119,hexamethyleneimine,562
+8128,adiponitrile,627
+8129,1-heptanol,1077
+8130,n-heptanal,6026
+8133,ethylene glycol mono-n-butyl ether,538
+8134,diethylene glycol monomethyl ether,96
+8141,n-nonane,107
+8144,1-octanethiol,5552
+8148,dibutylamine,310
+8157,octadecyltrichlorosilane,7783
+8158,nonanoic acid,5554
+8160,ethylene glycol monobutyl ether acetate,435
+8163,2-undecanone,7431
+8165,2-(2-ethoxyethoxy)ethyl acetate,5555
+8171,"1,2-bis(2-chloroethoxy)ethane",5400
+8172,triethylene glycol,898
+8174,1-decanol,1072
+8175,decaldehyde,288
+8177,diethylene glycol mono-n-butyl ether,333
+8179,diethylene glycol diethyl ether,68
+8182,n-dodecane,5133
+8184,1-undecanol,1089
+8193,1-dodecanol,1075
+8195,1-dodecanethiol,1074
+8196,lethane 384,1517
+8197,tetraethylenepentamine,5171
+8200,tetraethylene glycol,843
+8207,1-tridecanol,5574
+8209,1-tetradecanol,5168
+8215,docosanoic acid,5578
+8221,1-octadecanol,1082
+8222,n-eicosane,8350
+8223,ergotamine,4076
+8226,methylergonovine,3364
+8247,n(1)-acetylphenylhydrazine,7235
+8252,propylene,175
+8254,dimethyl ether,354
+8255,isobutylene,613
+8260,trichloroethylsilane,884
+8264,dimefox,1775
+8268,dicofol,631
+8271,methylphenobarbital,3579
+8272,bromophenol blue,7728
+8273,bromocresol purple,7729
+8275,talbutal,3397
+8280,paramethadione,3245
+8285,pentaerythritol,872
+8289,triphenyl phosphate,2536
+8292,fensulfothion,1580
+8294,linalyl acetate,644
+8295,tris(2-chloroethyl) phosphate,2577
+8297,ethoate-methyl,1711
+8301,tetrafluoroethylene,844
+8305,tetradifon,1773
+8313,dichloral urea,1521
+8330,tecnazene,1772
+8331,bulan,1420
+8341,2-aminoanthraquinone,4088
+8342,dichlone,313
+8343,bis(2-ethylhexyl) phthalate,339
+8346,di-n-octyl phthalate,1345
+8363,benzyl salicylate,8387
+8369,maltol,8320
+8370,hexachlorobenzene,1724
+8376,"2,4,6-trinitrotoluene",1146
+8378,neomycin,3242
+8393,isolan,31
+8411,"3,3'-dimethoxybenzidine",1627
+8413,"3,3'-dimethylbenzidine",1640
+8418,anthracene,702
+8425,o-benzyl-p-chlorophenol,5179
+8434,ethylparaben,938
+8438,piperonal,581
+8441,dimethyl terephthalate,2580
+8442,piperonyl sulfoxide,1746
+8445,p-cresidine,4107
+8449,"2,4-dichlorophenol",1139
+8456,butylated hydroxyanisole,3913
+8460,"tris(2,6-xylenyl)phosphate",3910
+8461,"2,4-dinitrotoluene",1144
+8467,ethyl vanillin,945
+8470,trimethyl borate,5589
+8471,triethylamine,896
+8472,trimethyl phosphite,1007
+8479,sulfanilic acid,5590
+8486,2-amino-5-nitrothiazole,4022
+8489,1-chloro-3-nitrobenzene,1323
+8490,cyclonite,2079
+8492,1-amino-2-chloro-4-nitrobenzene,5405
+8496,isophthalic acid,2090
+8497,3-nitrobenzoic acid,6028
+8512,1-hydroxyanthraquinone,7145
+8518,"2,4,6-trinitrobenzoic acid",1010
+8530,"1,4-naphthoquinone",2037
+8540,"2,4-dinitro-6-cyclohexylphenol",6046
+8554,dimethyl phthalate,1641
+8569,"2,2'-dihydroxy-4-methoxybenzophenone",8474
+8570,"2,2'-dihydroxy-4,4'-dimethoxybenzophenone",8473
+8571,benzophenone-2,8386
+8572,"2,4-dihydroxybenzophenone",5617
+8576,"2,2',4,4',6,6'-hexanitrodiphenylamine",2873
+8577,ammonium picrate,2070
+8578,fd&c yellow no. 4,8010
+8606,captan,951
+8607,folpet,2651
+8617,indole-3-butyric acid,7214
+8620,pentachlorothiophenol,6124
+8635,methyl anthranilate,1008
+8640,1-naphthylamine,1080
+8657,"1,2-diethylbenzene",4081
+8663,2-naphthol,6812
+8679,"2-naphthylamine, n-phenyl-",2888
+8680,sec-butylbenzene,7212
+8686,erbon,1707
+8693,dipropyl isocinchomeronate,6947
+8696,cobalt bis(2-ethylhexanoate),5621
+8697,2-ethylhexanoic acid,5649
+8711,methyl 2-cyanoacrylate,1207
+8717,"2,4,5-trimethylaniline",2908
+8722,ziram,1788
+8738,n-butyl lactate,7905
+8755,tetradecylbenzyldimethylammonium chloride,5627
+8758,nitrilotriacetic acid,2853
+8765,"4,4'-thiobisbenzenamine",5074
+8769,ethyldiethanolamine,7674
+8776,nithiazide,7098
+8779,pentasodium pentetate,5629
+8783,tris(2-chloroethyl) phosphite,2584
+8795,n-(2-aminoethyl)piperazine,5630
+8800,monuron,1036
+8809,aramite,1529
+8814,"4-(1,1,3,3-tetramethylbutyl)phenol",5411
+8815,1-methoxy-4-(2-propenyl)benzene,5412
+8816,cetylpyridinium bromide,6859
+8817,"pyridine, 2-methyl-5-vinyl",6325
+8820,"acetic acid, cyano-, hydrazide",2701
+8821,ethyl acrylate,193
+8830,dibutyl succinate,1563
+8831,diisobutyl adipate,345
+8842,citronellol,6805
+8846,n-butyl acrylate,305
+8850,trichloropropylsilane,889
+8851,t-octyl mercaptan,6319
+8853,dodecamethylpentasiloxane,8419
+8855,n-butyryl chloride,6016
+8857,ethyl acetate,83
+8858,mesityl oxide,1195
+8864,"1,3-diethylbenzene",4082
+8872,n-hexyl methacrylate,5418
+8879,diallyl diglycol carbonate,5638
+8881,"1,3-dichloropropane",5482
+8892,hexanoic acid,6813
+8900,n-heptane,90
+8902,dipropylamine,2644
+8906,n-dodecyl methacrylate,5417
+8907,isopropyl palmitate,2647
+8908,n-hexyl acetate,5641
+8909,dibutyl ether,306
+8914,1-nonanol,5145
+8929,sodium cyanide,734
+9006,dichloromethylphenylsilane,5650
+9013,dulcin,8048
+9015,4-methoxyphenol,4258
+9032,potassium cyanide,1245
+9033,ethyleneimine,540
+9037,schradan,1744
+9051,dydrogesterone,3321
+9106,"dibenzo(a,i)pyrene",4027
+9108,"dibenzo(a,h)pyrene",4028
+9117,benzo(ghi)perylene,6177
+9119,"dibenzo(a,l)pyrene",4029
+9126,"dibenzo(a,e)pyrene",4030
+9128,benzo(e)pyrene,4031
+9131,"indeno(1,2,3-cd)pyrene",5101
+9135,benzo(c)chrysene,4032
+9140,benzo(g)chrysene,4033
+9142,perylene,6767
+9144,benzo(ghi)fluoranthene,8433
+9152,benzo(j)fluoranthene,4034
+9153,benzo(b)fluoranthene,4035
+9154,fluoranthene,5486
+9158,benzo(k)fluoranthene,6012
+9161,acenaphthylene,2661
+9169,"dibenzo(b,k)chrysene",2159
+9171,chrysene,2810
+9177,"dibenz(a,j)acridine",4036
+9181,benz(c)acridine,5094
+9183,"dibenz(a,h)acridine",4038
+9195,benzo(a)fluorene,8435
+9213,"dibenz(b,f)[1,4]oxazepine",7598
+9216,dibenzo-p-dioxin,4112
+9223,benzofuran,4173
+9250,cyclobutane,58
+9253,cyclopentane,62
+9257,"1h-1,2,4-triazole",7860
+9265,cycloheptane,59
+9268,cyclododecane,5557
+9275,bis(2-ethylhexyl) phosphate,341
+9290,calcium gluconate,994
+9294,(l)-ephedrine,3072
+9298,ronnel,667
+9300,ruelene,1547
+9317,lead acetate,1404
+9321,hydrazine,544
+9324,chlormadinone acetate,3591
+9330,benactyzine,3292
+9334,nitrogen mustard n-oxide hydrochloride,5106
+9351,hydralazine hydrochloride,434
+9359,stibine,785
+9385,"2,2-dichloro-1,1,1-trifluoroethane",6752
+9388,perfluorooctylsulfonyl fluoride,5561
+9395,paraoxon,6044
+9397,perfluorotributylamine,7103
+9411,bromacil,1522
+9415,monocrotaline,3513
+9433,aminophylline,221
+9444,azacitidine,6879
+9477,trichloronate,1719
+9492,"2,5-dinitrophenol",6304
+9502,linuron,1733
+9507,nicarbazin,7466
+9550,diazomethane,1628
+9554,perfluorooctanoic acid,7137
+9560,mevinphos,777
+9609,"1,1'-thiobisethane",5563
+9623,carbonyl difluoride,6010
+9625,bromochlorodifluoromethane,6784
+9631,"dichloro-1,1,2-trifluoroethane",6876
+9632,"1-chloro-1,1,2,2-tetrafluoroethane",6872
+9633,pentafluoroethane,6755
+9635,"1,1,1-trichloro-2,2,2-trifluoroethane",6501
+9638,perfluorobutane,7868
+9639,perfluoro-n-hexane,7871
+9651,galantamine,7361
+9681,methysergide,3237
+9731,4-fluoroaniline,2691
+9737,ethylene fluorohydrin,6389
+9738,mipafox,1585
+9756,nickel acetate,1029
+9775,"1,1-dichloro-1,2,2,2-tetrafluoroethane",5564
+9782,betamethasone,3015
+9864,cyanamide,1550
+9868,"1,1,1-trifluoroethane",8301
+9870,methyl fluorosulfonate,4375
+9880,cyproterone acetate,3592
+9904,nandrolone,3368
+9959,methyl fluoroacetate,8462
+9999,cyanogen,2130
+10007,chlorphentermine,3303
+10026,n-amyl nitrite,8468
+10039,carbonyl sulfide,6127
+10040,thiophosgene,861
+10041,"2,2-dimethylpropane",110
+10045,pinacolyl alcohol,7711
+10083,pipradrol,8016
+10084,tris(p-aminophenyl)methanol,6128
+10100,(d)-propoxyphene,3175
+10107,chlorofenvinphos,1540
+10110,propiolic acid,7857
+10112,calcium carbonate,927
+10129,dihydropinene,5664
+10163,lucidin,7146
+10176,cholanthrene,2809
+10178,tetryl,2857
+10198,(+)-retronecine,3567
+10208,chrysophanic acid,8483
+10212,imperatorin,3497
+10228,osthole,8479
+10234,binapacryl,1518
+10235,cytisine,3560
+10285,4-methylquinoline,7153
+10292,"2,4'-biphenyldiamine",2869
+10297,phenylpropanolamine,6485
+10322,piperonyl alcohol,8494
+10340,sodium carbonate,5018
+10341,2(5h)-furanone,8151
+10372,chlorothion,979
+10405,dibutyl ketone,921
+10413,4-hydroxybutanoic acid,6927
+10439,2-aminopyridine,2068
+10442,"1,3-propanediol",8263
+10452,"1,4-dithiane",7426
+10461,bis(2-chloroethyl)sulfide,336
+10472,1-tetracosanol,5674
+10474,potassium silver cyanide,6053
+10475,silver cyanide,6058
+10476,cyanogen bromide,708
+10477,cyanogen chloride,917
+10478,cyanogen iodide,6328
+10481,"guanidine, mononitrate",5671
+10482,acetyl bromide,663
+10509,tetranitromethane,852
+10522,chlorobenzilate,1617
+10541,trimethyl phosphate,5090
+10543,tetramethylolphosphonium hydroxide,2924
+10553,amylene,2072
+10555,1-chloro-2-methyl-1-propene,2928
+10560,sec-butyl mercaptan,1610
+10563,barium carbonate,950
+10564,cadmium carbonate,1612
+10565,cobaltous carbonate,999
+10567,"1,1-dichloroacetone",7624
+10589,ferrous oxalate,463
+10607,podofilox,7238
+10608,d&c yellow no. 8,8007
+10624,psilocybine,7365
+10631,medroxyprogesterone,3114
+10658,isopsoralen,3554
+10667,"1,2-naphthoquinone",2036
+10686,"1,2,3-trimethylbenzene",7551
+10687,"2,3-dimethylphenol",5676
+10698,"2,4,6-trimethylphenol",5677
+10703,o-cymene,3427
+10707,"1,2-dinitrobenzene",4486
+10722,2-methylbenzaldehyde,7690
+10739,"1,1-diphenylhydrazine",2916
+10757,2-chloroacetophenone,972
+10788,dazomet,1642
+10791,sodium sesquicarbonate,769
+10800,"4,6-dinitro-o-cresol",1596
+10812,m-cymene,3428
+10813,crimidine,2812
+10824,m-anisidine,7816
+10836,d-methamphetamine,3359
+10848,ethylbis(2-chloroethyl)amine,6392
+10850,tricaprylin,7829
+10868,dicyclohexylcarbodiimide,8049
+10897,"1,2-dibromoethylene",5680
+10899,1-chloropropane,5681
+10900,"1,2-dichloroethylene",149
+10902,"1,2-ethanedithiol",2828
+10903,ethyl methyl ether,414
+10908,tert-butyl acetate,835
+10911,dodecamethylcyclohexasiloxane,7723
+10912,hexadecamethylheptasiloxane,8420
+10913,decamethylcyclopentasiloxane,5683
+10917,l-carnitine,7588
+10923,lewisite,6393
+10927,n-butylamide,5684
+10941,"1,3-benzenediamine dihydrochloride",6237
+10942,"1,3-benzenediamine sulfate",6245
+10943,"1,3-dichlorobenzene",522
+10963,3-chloropropanonitrile,6042
+10967,bis(chloromethyl) ether,501
+10968,ethyl thiocyanate,6394
+10977,n-amyl chloride,1071
+10986,cadmium acetate,280
+10989,di-iso-amyl ether,2773
+10998,cobaltous formate,237
+11005,myristic acid,5686
+11006,n-hexadecane,6854
+11008,n-dotriacontane,8362
+11011,trichloroacetonitrile,7618
+11025,lead tetraacetate,640
+11029,magnesium carbonate,211
+11040,methyl lactate,5687
+11045,picryl sulfonic acid,7856
+11054,lucanthone hydrochloride,7095
+11057,gentian violet,4366
+11079,naphazoline hydrochloride,2174
+11089,trimellitic anhydride,4299
+11121,xylyl bromide,2021
+11123,"2,4-dichloroaniline",5428
+11124,methyl propionate,5688
+11125,lithium carbonate,3351
+11130,triethylamine hydrochloride,5689
+11137,3-nitrophenol,1337
+11146,tristearin,5690
+11164,glycidol,1819
+11167,methyl isothiocyanate,6396
+11168,methyl thiocyanate,5691
+11169,octamethylcyclotetrasiloxane,6131
+11171,octadecamethyloctasiloxane,8421
+11178,zinc stearate,212
+11192,zinc acetate,1043
+11205,tetrabromomethane,2032
+11207,methanesulfonyl fluoride,6397
+11230,4-terpineol,8264
+11232,tri-m-cresyl phosphate,4085
+11236,semicarbazide hydrochloride,5197
+11239,3-methyl-1-butene,5696
+11240,2-methyl-1-butene,5695
+11243,"1,2-dichloropropene",6175
+11245,dichloropropene,6293
+11248,ferrous carbonate,458
+11251,methyl isopropyl ketone,7915
+11254,"1,2:3,4-diepoxybutane",4046
+11294,malachite green,1406
+11312,"2,6-dinitrophenol",6306
+11328,"1,6-dimethylnaphthalene",6024
+11334,"2,3-dichlorophenol",4264
+11335,"2,6-dimethylphenol",5697
+11349,3-hydroxyflavone,7572
+11357,2-ethylaniline,5698
+11362,adamsite,7599
+11368,isoxsuprine hydrochloride,3106
+11369,"2,6-diethylaniline",5699
+11430,potassium carbonate,1262
+11442,allethrins,1511
+11443,"2,4-toluene diisocyanate",874
+11463,terpinolene,5702
+11497,3-chlorophenoxyacetic acid,3943
+11534,bromoacetonitrile,8050
+11535,"1,2-butadiene",5705
+11552,3-methylbutanal,628
+11563,3-bromophenol,7649
+11568,3-aminophenol,2586
+11571,"3,5-dichlorophenol",4265
+11575,iodobenzene,7859
+11583,2-hexanone,543
+11585,mercuric potassium cyanide,1267
+11591,mercuric cyanide,1209
+11596,n-butyl carbamate,5498
+11597,1-hexene,1079
+11599,"1,4-hexadiene",5708
+11610,1-heptene,1078
+11615,mercuric thiocyanate,1224
+11616,lead thiocyanate,641
+11617,allyl sulfide,7333
+11635,n-octadecane,8348
+11636,n-heptacosane,8357
+11641,vinyl bromide,1030
+11648,dimethylselenide,7900
+11715,bromoacetone,315
+11722,methyl carbamate,2587
+11723,"n,n-dimethylethylamine",5712
+11726,manganese carbonate,790
+11727,lead carbonate,1649
+11742,"phenol, 4-(1-methyl-1-phenethyl)-",8089
+11747,"2,3-pentanedione",8326
+11761,"2,3-dinitrotoluene",5499
+11769,5-nitroacenaphthene,4092
+11772,trinitro-meta-cresol,8403
+11775,triphenylamine,2098
+11813,"2,6-dinitrotoluene",2931
+11814,"1-chloro-2,6-dinitrobenzene",5432
+11817,trinitroanisole,8402
+11830,8-nitroquinoline,5092
+11839,"2,4,6-tribromoanisole",7814
+11844,"2,3-dichloroaniline",5433
+11847,"2,6-dibromophenol",7652
+11852,pentabromophenol,5500
+11855,pentachlorobenzene,2863
+11859,"3,4,5-trichlorophenol",6292
+11872,"4-methyl-2,6-dinitrophenol",5434
+11883,"3,4-dinitrotoluene",5501
+11899,"2,4-dichloronitrobenzene",4267
+11904,2-vinyltoluene,8457
+11905,alpha-bromo-o-chlorotoluene,2678
+11955,benzhydrazide,2737
+11957,n-methyl-n-nitrosobenzenamine,5072
+11966,t-butyl peroxy benzoate,2891
+11969,2-chlorophenoxyacetic acid,3942
+11975,"2,4-diaminoanisole dihydrochloride",6240
+11976,"2,4-diaminoanisole",4130
+11977,n-ethyl-n-nitrosourethane,7862
+11990,"1,2-benzenediamine dihydrochloride",6232
+11996,"2-methyl-1,4-benzenediamine dihydrochloride",6252
+12001,n-nitroso-n-methylurethane,5113
+12005,"2,4-dibromophenol",7651
+12008,3-methyl-6-chlorophenol,7107
+12017,"1,2-dichlorobutane",5717
+12021,dimethyl carbonate,6928
+12035,n-acetylcysteine,3003
+12049,2-ethyl butylamine,2749
+12067,"3,5-dinitrotoluene",6463
+12075,"2,5-dinitrotoluene",5504
+12099,m-xylyl bromide,2191
+12105,3-methylbenzaldehyde,7691
+12111,bisphenol f,8091
+12130,n-nitrosodi-n-propylamine,5108
+12146,cyclohexyl acetate,2820
+12161,4-vinyltoluene,6503
+12173,terephthaldehyde,8458
+12180,methyl n-butyrate,5721
+12205,"1,4-diaminobenzene dihydrochloride",5436
+12210,6-methyl-3-heptanone,2841
+12223,"1,2-difluoroethane",6786
+12228,methyl isocyanate,1165
+12231,methyl nitrite,7197
+12232,dimethyl disulfide,6400
+12259,ethyl nitrate,415
+12281,"3,5-dichloroaniline",5437
+12287,3-chloropyridine,8485
+12288,4-chloropyridine,8486
+12306,propyl carbamate,2588
+12307,n-propyl nitrate,7198
+12332,hexanamide,5509
+12348,n-amyl acetate,5126
+12374,"1,6-hexanediol",6488
+12375,ethylene glycol diethyl ether,71
+12388,n-tridecane,5727
+12389,n-tetradecane,5728
+12391,n-pentadecane,5729
+12398,n-heptadecane,8347
+12401,n-nonadecane,8349
+12403,n-heneicosane,8351
+12404,1-eicosanol,5731
+12405,n-docosane,8352
+12406,n-pentacosane,8355
+12407,n-hexacosane,8356
+12408,n-octacosane,8358
+12409,n-nonacosane,8359
+12410,n-hentriacontane,8361
+12411,n-tritriacontane,8363
+12412,n-hexatriacontane,8364
+12414,selenourea,6040
+12418,tetrachloroethanes,6829
+12448,magenta base,2955
+12500,beta-methyl styrene,6504
+12512,ethyl tert-butyl ether,7867
+12519,phenylphosphine,7199
+12523,phytane,8346
+12525,manganous acetate,5734
+12534,n-tricosane,8353
+12535,n-triacontane,8360
+12541,thiometon,6405
+12542,fluoroacetamide,2880
+12560,erythromycin,3074
+12568,acetyl benzoyl peroxide,968
+12572,dimetilan,1726
+12586,"1,3-dioxolane",5737
+12592,n-tetracosane,8354
+12598,butaperazine,3297
+12620,1-docosanol,5739
+12643,m-(1-ethylpropyl)phenyl methylcarbamate,2589
+12661,acetyl ketene,2063
+12664,cyanuric fluoride,6406
+12668,"1,5,9-cyclododecatriene",6481
+12670,methylmagnesium chloride,5740
+12671,methyl phosphonic dichloride,6329
+12682,tetramethyl silicate,5511
+12699,n-nitroso-n-methylurea,5112
+12703,"n,n-diethylacetamide",5513
+12712,tributyl borate,4271
+12713,2-ethylhexyl methacrylate,5440
+12720,1-buten-3-yne,5743
+12722,"1,1,1,3,3,3-hexafluoropropane",8302
+12734,"1,3-diisopropylcarbodiimide",8051
+12738,distearyl thiodipropionate,5746
+12749,2-methylimidazole,7756
+12793,phenylphosphate,8430
+12898,tolylfluanid,6739
+12901,phosmet,1734
+12902,"2,4,6-tris(1,1-dimethylethyl)phenol",7727
+12932,bensulide,393
+12958,dimethyl methylphosphonate,2590
+12960,hexaethyltetraphosphate,558
+12962,n-methyl-n-formylhydrazine,3510
+12967,n-nitroso-n-ethylurea,5111
+12974,methacrylic anhydride,6407
+12979,caprylyl peroxide,2752
+12982,1-bromo-2-fluoroethane,6788
+12983,1-chloro-2-fluoroethane,6787
+12995,ethylene glycol monovinyl ether,7104
+13002,glycidaldehyde,5100
+13032,n-isopropylaniline,6133
+13076,"9,10-dimethylanthracene",4324
+13081,carbophenothion,958
+13109,levonorgestrel,6483
+13129,"1,1,1,2-tetrafluoroethane",6756
+13132,"1,1-dichloro-1,2,2-trifluoroethane",6873
+13140,acrylyl chloride,6330
+13147,chromium (ii) oxalate,989
+13165,2-hydroxyethyl acrylate,1123
+13192,hexamethylene diisocyanate,6134
+13195,4-methylimidazole,7757
+13205,"2,6-diaminotoluene",4131
+13214,p-nitrophenol sodium salt,2592
+13263,ametryne,1710
+13342,vinblastine,3263
+13343,cobaltous citrate,235
+13360,2-hydroxyethyl methacrylate,5442
+13362,n-nitroso-n-butylurea,5121
+13387,1-methyl-2-pyrrolidinone,5022
+13428,"2,3,4,5-tetrachloronitrobenzene",4286
+13450,terbutryne,1525
+13505,diphenoxylate,3067
+13514,"1,1,1-trichloroacetone",7625
+13521,3-(triethoxysilyl)propylamine,5767
+13524,acethion,2666
+13526,demeton-s-methyl,6410
+13528,methacryloyl chloride,6331
+13542,"n,n-dibutylnitrosoamine",5107
+13543,n-(hydroxymethyl)acrylamide,4361
+13550,n-propyl acrylate,5443
+13551,isopropyl methanesulfonate,5519
+13556,"1,3-dichloro-2-butene",1500
+13571,hexyltrichlorosilane,2005
+13583,dodecylamine,2645
+13586,"3,4-epoxy-1-butene",5520
+13591,n-nitrosopyrrolidine,5116
+13618,"2,3,6-trichlorophenol",5773
+13676,fonofos,1717
+13709,methidathion,1594
+13721,methyl trithion,1545
+13765,ethylestrenol,3327
+13769,testolactone,3255
+13783,dessin,1527
+13814,norbormide,1743
+13830,triethoxysilane,6332
+13836,chlormequat chloride,1541
+13904,desmetryne,1729
+13940,endosulfan sulfate,6180
+14012,chromium(iii) acetate,985
+14013,ammonium bicarbonate,491
+14052,ethambutol,3078
+14074,1-aziridineethanol,2860
+14085,p-chlorostyrene,3451
+14119,mobam,1515
+14199,barium lithol red,5523
+14210,omethoate,6715
+14215,pebulate,856
+14223,n-nitrosodiethanolamine,4180
+14227,tri-n-octylamine,5786
+14232,n-methoxymethylamine,5787
+14257,n-undecane,5791
+14300,"pyridine, 4-nitro-, 1-oxide",6415
+14304,ethylphenyldichlorosilane,443
+14322,metolcarb,6416
+14337,cycloate,1712
+14385,"3,3',4',5-tetrachlorosalicylanilide",7730
+14410,decabromodiphenyl ether,2911
+14421,aflatoxins,3411
+14676,methdilazine hydrochloride,5192
+14687,ethynodiol,7897
+14710,ethidium bromide,7297
+14716,diphenyl-2-ethylhexyl phosphate,370
+14766,sodium aluminate,5023
+14767,beryl,2959
+14770,gallium arsenide,4376
+14771,arsenic pentoxide,429
+14773,barium peroxide,396
+14775,beryllium oxide,1607
+14778,calcium oxide,1615
+14779,calcium peroxide,965
+14780,calcium phosphide,963
+14783,cadmium sulfide,1614
+14786,cobaltous oxide,239
+14787,chromium trihydroxide,5796
+14792,magnesium oxide,1652
+14793,lead(iv) oxide,4335
+14794,antimony trioxide,436
+14797,potassium hydroxide,1234
+14798,sodium hydroxide,229
+14802,molybdenum trioxide,1661
+14803,sodium peroxide,763
+14804,sodium sulfide,772
+14807,strontium peroxide,788
+14808,thorium dioxide,6364
+14811,tungsten trioxide,5800
+14814,vanadium pentoxide,1024
+14815,uranium oxysulfate,1019
+14817,phosphorus sulfide,1251
+14818,phosphorus sesquisulfide,1257
+14820,strontium sulfide,12
+14827,lead(ii) oxide,638
+14828,ferrous sulfide,5803
+14832,cobalt monosulfide,5448
+14833,hematite,2964
+14834,lead hydroxide carbonate,5701
+14840,"2,4-d, propylene glycol butyl ether ester",3426
+14846,2-methoxy-1-propanol,7722
+14855,4-chloro-2-methylphenol,5841
+14896,beta-pinene,5615
+14899,isodecyl acrylate,615
+14905,m-chlorostyrene,3452
+14906,o-chlorostyrene,3450
+14915,chromic trioxide,518
+14917,hydrogen fluoride,546
+14923,ammonium hydroxide,5125
+14935,ammonium bifluoride,480
+14940,manganous oxide,1259
+14957,antimycin a,6417
+14969,vancomycin,3262
+14993,trifenmorph,1785
+14994,dinoterb,1598
+15103,selenium methionine,3564
+15122,"1,4-dichloro-2-butene",6008
+15209,flurandrenolide,3084
+15286,1-propoxy-2-propanol,6482
+15331,daminozide,1769
+15337,mercuric acetate,1244
+15374,"1,2-diethylhydrazine",5099
+15376,vincamine,7150
+15381,3-quinuclidinol,7710
+15413,methyl t-butyl ether,5847
+15415,malaoxon,4047
+15442,"1,2-dichloro-1,1-difluoroethane",6758
+15450,isooctyl alcohol,6486
+15459,metaxalone,3236
+15478,digoxigenin,7108
+15531,bromoxynil,1523
+15533,bromoxynil octanoate,7308
+15553,clopyralid,6593
+15586,"1,1-dichloro-1-fluoroethane",6757
+15589,diethyldichlorosilane,4276
+15600,n-decane,63
+15615,3-(dimethylamino)-propanenitrile,5029
+15625,"2,3,7,8-tetrachlorodibenzo-p-dioxin",4151
+15628,isopropyl carbamate,2596
+15629,monolinuron,5030
+15661,ethyltrimethyl lead,5672
+15662,diethyldimethyl lead,5853
+15663,methyltriethyl lead,5854
+15666,ammonium thiocyanate,701
+15706,ethyldichlorosilane,4048
+15735,"4,4'-methylenebis(n-methylaniline)",2631
+15787,nitrofen,1578
+15797,2-hydroxy-4-(octyloxy)benzophenone,5858
+15910,chlorothalonil,1546
+15939,paraquat,1668
+15965,picloram,1151
+15969,swep,1770
+15979,pristane,8345
+15997,"2,4-d, butoxypropyl ester",3424
+16002,"2,4-d butoxyethyl ester",6307
+16034,phenyl methylcarbamate,2598
+16043,t-butylhydroquinone,838
+16073,chlorbufam,1739
+16078,delta 9-tetrahydrocannabinol,6471
+16115,chloroxuron,980
+16116,siduron,1764
+16180,"2,4-d, dimethylamine",2599
+16181,butylate,1714
+16183,"2,6-dichlorobenzamide",2728
+16238,2-isopropylnaphthalene,5863
+16247,aminocarb,561
+16248,methiocarb,782
+16322,aroclor 1221,6353
+16402,hexamethylene diamine,189
+16421,epn,4049
+16422,bromophos,6573
+16475,"3,3'-dicarboxybenzidine",2738
+16562,fluometuron,1721
+16565,"1,3-epoxybutane",1656
+16584,pentachloropyridine,5867
+16606,cresyl glycidyl ether,251
+16622,eticyclidine,7635
+16637,n-isopropylacrylamide,5868
+16638,n-propyl methacrylate,5455
+16653,molinate,873
+16680,"2,2-dimethyltrimethylene acrylate",5456
+16681,cadmium stearate,5529
+16686,pentac,1557
+16692,octachloronaphthalene,5457
+16696,ethylmercuric phosphate,6424
+16704,diglycidyl ether,342
+16720,"1,5-naphthalenediamine",4118
+16726,dichloroisocyanuric acid,5897
+16774,trimethoate,2844
+16782,peroxyacetyl nitrate,7552
+16787,m-(1-methylbutyl)phenyl methylcarbamate,2601
+16811,dimethylamine dicamba,7312
+16850,fluorescein,2128
+16887,fast green fcf,7973
+16918,"3,3'-dihydroxybenzidine",4051
+16929,10-methylbenz(a)anthracene,4052
+16930,9-methylbenz(a)anthracene,4053
+16932,1-methylpyrene,2162
+16933,8-methylbenz(a)anthracene,4054
+16945,mirex,1659
+16987,"1-chloro-2,4-dinitronaphthalene",5530
+16990,"2,3,5,6-tetrachloropyridine",5874
+17016,"2,3,6-trimethylphenol",5876
+17023,cadmium 2-ethylhexanoate,6140
+17026,12-methylbenz(a)anthracene,4055
+17038,captafol,340
+17041,acetoxon,2030
+17047,c.i. pigment red 3,4357
+17050,2-(diethylamino)ethyl acrylate,5460
+17095,1-tridecene,1088
+17100,alpha-terpineol,5316
+17109,oxythioquinox,1740
+17142,triglycidyl isocyanurate,7188
+17151,tetrahydrofurfuryl methacrylate,5461
+17168,dicapthon,1564
+17190,disperse blue 1,4200
+17215,trimethoxy silane,6320
+17235,hexadecyl methacrylate,5883
+17312,dibutyl phenyl phosphate,2604
+17318,trimethoxysilylpropyl methacrylate,5468
+17345,formothion,1587
+17347,7-methylbenz(a)anthracene,4056
+17349,"2,4,5-t butoxyethanol ester",6290
+17351,tetradecyl methacrylate,5885
+17358,sulfur hexafluoride,825
+17386,pentadecylamine,6426
+17432,etridiazole,1709
+17434,mecarbam,1579
+17435,phenthoate,1708
+17520,"1,2-benzisothiazoline-3-one",8271
+17522,cyanophos,6427
+17531,azinphos ethyl,411
+17532,"p,p'-ddms",2829
+17563,"3,5-xylyl methylcarbamate",6748
+17564,butacarb,2799
+17571,"phosphonothioic acid, methyl-, o-(4-nitrophenyl) o-phenyl ester",6428
+17581,chloroneb,1542
+17593,"2,3-diaminotoluene",6077
+17596,cyclotetramethylenetetranitramine,5893
+17604,2-chlorobenzalmalononitrile,4346
+17607,sulfuryl fluoride,828
+17612,"phosphonothioic acid, methyl-, o-ethyl o-(4-(methylthio)phenyl) ester",6429
+17693,cypromid,1556
+17717,endothion,1706
+17719,"1,3-bis(1-isocyanato-1-methylethyl)benzene",7724
+17721,"1,4-bis(alpha-(t-butyldioxy)isopropyl)benzene",5895
+17722,diethyl ((diethanolamino)methyl)phosphonate,5896
+17778,c.i. pigment red 4,7720
+17818,5-amino-o-cresol,7152
+17822,chlorotetrafluoroethane,6875
+17857,isophorone diamine,4058
+17869,"n,n-dimethylaminoethyl methacrylate",5464
+17888,diacetone acrylamide,4278
+18052,allyl chloroformate,621
+18087,clopidol,7907
+18141,dimethylmagnesium,362
+18150,2-chloromethyl tetrahydrofuran,2114
+18171,diammonium citrate,300
+18177,dichloroacetonitrile,6861
+18204,bis (2-dimethylaminoethyl) ether,7903
+18283,stavudine,7338
+18381,dicloxacillin,3222
+18430,epibromohydrin,2717
+18502,cyclohexylisocyanate,8037
+18523,chloromethyl ethyl ether,2805
+18529,"1,2,5,6,9,10-hexabromocyclododecane",6110
+18555,"2,3-dichloronitrobenzene",4279
+18616,copper(ii) nitrate,264
+18617,dibromoacetonitrile,6862
+18621,dimethyl p-(methylthio)phenyl phosphate,1589
+18633,cobaltous succinate,1985
+18635,4-thiapentanal,8499
+18636,octachlorodibenzo-p-dioxin,6480
+18688,"2,4,4,4-tetrachloro-1-butanol",6144
+18692,"2,2-bis(bromomethyl)-1,3-propanediol",4184
+18725,tris(2-ethylhexyl) trimellitate,6145
+18728,"1,2-dibromo-4-(1,2-dibromoethyl)cyclohexane",6146
+18746,nickel carbonate,1662
+18752,asulam,6556
+18771,dithianon,1583
+18932,2-methylpyrene,2161
+18981,c.i. pigment orange 5,7721
+18996,piperalin,7058
+19090,megestrol,3233
+19092,sesquimustard,8400
+19232,chlorofluorazole,2764
+19309,dimethylhydroxy furanone,8322
+19402,chlorophacinone,6432
+19427,5-methylchrysene,6979
+19463,diethylhydroxylamine,6819
+19519,chlordene,2800
+19520,nonachlor,6770
+19527,fenetylline,8315
+19645,distearyl pentaerythritol diphosphite,7257
+19649,streptomycin,1768
+19700,brilliant blue,7972
+19736,trixylyl phosphate,6094
+19841,o-chlorophenyl methylcarbamate,2609
+19855,2-ethylbutyl acrylate,6103
+19988,sulisobenzone,7422
+20011,n-(3-chloroallyl)hexaminium chloride,6820
+20040,"2,6-dinitro-4-octylphenol",3903
+20056,phosacetim,6436
+20083,2-octanol,5601
+20279,cladribine,7564
+20431,d&c green no. 5,8005
+20568,dodecyltrichlorosilane,387
+20678,n-nitrosomethylvinylamine,5110
+20803,c.i. acid green 3,6366
+20965,bromophos-ethyl,6574
+20966,ochratoxin b,3438
+20997,ochratoxin c,3439
+21152,trisodium nitrilotriacetate,1013
+21202,methylene bis(4-cyclohexylisocyanate),7189
+21223,fd&c green no. 2,8009
+21268,1'-hydroxysafrole,3492
+21307,carboxin,1532
+21330,oxycarboxin,1747
+21350,piprotal,6439
+21354,octyltrichlorosilane,1998
+21355,nonyltrichlorosilane,1999
+21379,"2-methoxy-1,4-benzenediamine",6250
+21480,"dibenzo(a,e)fluoranthene",6989
+21492,hydroxyethyl carbamate,2611
+21534,ammonium thioglycolate,7167
+21648,raspberry ketone,8163
+21694,1-nitropyrene,6980
+21803,chlorpyrifos-methyl,6981
+21921,ethylenediamine dihydroiodide,440
+21954,maleic hydrazide,1162
+22094,chloropropylate,1732
+22184,hexadecyltrichlorosilane,557
+22188,terbacil,1418
+22197,ferrous lactate,462
+22206,terbuthylazine,6148
+22273,iron cacodylate,2156
+22311,limonene,1809
+22318,gold sodium thiomalate,7173
+22521,alpha-methylstyrene dimer,6149
+22563,desethyl atrazine,2672
+22830,citrus red 2,2948
+22856,"2,5-diaminotoluene sulfate",2179
+22933,"1,2-propanediol dinitrate",6823
+22947,"1,3-dimethylol-5,5-dimethylhydantoin",7488
+22960,c.i. acid red 114,5180
+22985,ammonium nitrate,475
+22988,manganese gluconate,1225
+23056,bz,7533
+23284,"2,2,4-trimethyl-1,3-pentanediol diisobutyrate",8097
+23392,2-(chloromethyl)pyridine hydrochloride,4120
+23394,3-(chloromethyl)pyridine hydrochloride,4121
+23467,di-n-dodecyl phosphate,2614
+23558,didecyl dimethyl ammonium chloride,7611
+23576,trimethaphan,7676
+23717,propaphos,7134
+23892,"3,3'-diaminobenzidine tetrahydrochloride",5079
+23924,"iridium, elemental",7067
+23925,"iron, elemental",604
+23930,"manganese, elemental",550
+23931,"mercury, elemental",1208
+23932,molybdenum,5032
+23935,"neon, elemental",7916
+23937,"osmium, elemental",7329
+23938,"palladium, elemental",6768
+23939,platinum,6479
+23940,"plutonium, radioactive",6465
+23948,rhodium,2534
+23951,"samarium, elemental",7863
+23953,silane,6351
+23954,silver nanoparticles,7715
+23956,tantalum,2533
+23957,"technetium, elemental",7542
+23960,"thorium, elemental",864
+23963,titanium,868
+23964,"tungsten, elemental",5036
+23966,"americium, radioactive",7383
+23968,"argon, elemental",7902
+23969,arsine,510
+23973,"cadmium, elemental",282
+23976,"chromium, elemental",910
+23978,"copper, elemental",1622
+23982,"gadolinium, elemental",7536
+23984,germanium tetrahydride,7911
+23985,"gold, elemental",2125
+23987,helium,553
+23989,"uranium, elemental",2553
+23990,"vanadium, elemental",1022
+23993,"yttrium, elemental",7405
+23994,"zinc, elemental",1344
+23995,"zirconium, elemental",2528
+23997,"californium, radioactive",7386
+24007,selenium dioxide,677
+24008,lead sulfate,6308
+24009,lead phosphate,2637
+24011,selenium sulfide,679
+24012,aluminum chloride,607
+24014,copper(ii) chloride,259
+24066,zalcitabine,7156
+24085,mercuric chloride,33
+24087,selenium disulfide,6367
+24121,6-nitrochrysene,7770
+24142,butyltrichlorosilane,283
+24193,titanium tetrachloride,870
+24203,disodium hydrogen phosphate,376
+24227,dichloroacetylene,7200
+24237,zirconium acetate,2529
+24243,trisodium phosphate,583
+24261,crystalline silica,7168
+24267,monofluorophosphoric acid,1186
+24268,sodium nitrate,726
+24273,vanadium tetrachloride,1025
+24290,palladium(2+) chloride,4362
+24293,cesium chloride,7149
+24294,antimony pentachloride,444
+24380,ferric chloride,449
+24385,nickel chloride,860
+24386,thionyl chloride,859
+24387,phosphorus trichloride,1031
+24393,ferrous sulfate,465
+24402,ammonium dihydrogen phosphate,1229
+24404,phosphine,1233
+24408,bromine,514
+24414,barium sulfate,5041
+24424,zinc sulfate,1063
+24425,chromic acid,6769
+24434,potassium nitrate,1227
+24436,sodium sulfate,5042
+24437,sodium sulfite,5043
+24450,dipotassium phosphate,935
+24458,ferrous chloride,459
+24459,lead chloride,6309
+24460,lead chromate,1650
+24462,copper(ii) sulfate,916
+24463,"copper(ii) sulfate, pentahydrate",2968
+24464,lead tungstate,643
+24470,silver nitrate,685
+24482,ammonium sulfamate,703
+24488,sodium chromate,2962
+24489,sodium hydrosulfite,746
+24502,potassium dichromate,1238
+24504,calcium hypochlorite,914
+24517,zinc hydrosulfite,1055
+24518,zinc nitrate,1056
+24524,fluorine,541
+24526,chlorine,206
+24529,nitrous acid,7801
+24530,hydrazoic acid,7858
+24532,lithium amide,649
+24540,diammonium hydrogen phosphate,301
+24544,mercuric sulfate,1247
+24545,mercurous sulfate,1206
+24547,fluorine monoxide,2525
+24549,lead fluoride,6288
+24550,stannous fluoride,783
+24551,zinc fluoride,1052
+24552,ferric fluoride,450
+24553,nitrogen trifluoride,1113
+24554,antimony trifluoride,438
+24555,sulfur tetrafluoride,6339
+24557,antimony pentafluoride,442
+24558,selenium hexafluoride,676
+24559,tellurium hexafluoride,2535
+24560,uranium hexafluoride,4501
+24563,silver iodide,2930
+24568,sodium alum,2686
+24570,arsenic trichloride,422
+24571,arsenic trifluoride,421
+24572,lead arsenate,1648
+24580,manganese sulfate,2187
+24586,nickel sulfate,1114
+24587,barium permanganate,397
+24588,beryllium chloride,357
+24589,beryllium fluoride,355
+24593,copper(i) bromide,270
+24594,bromine trifluoride,7483
+24595,ammonium chromate,482
+24597,potassium chromate,1249
+24599,strontium chromate,2546
+24600,ammonium dichromate,481
+24602,deuterium oxide,8190
+24606,bromine pentafluoride,7484
+24610,cobaltous bromide,998
+24611,copper(ii) bromide,257
+24614,phosphorus tribromide,1217
+24615,antimony tribromide,441
+24618,calcium hypophosphite,987
+24630,antimony triiodide,437
+24637,chlorine trifluoride,970
+24639,ammonium perchlorate,474
+24641,strontium chlorate,786
+24642,thallous chloride,6066
+24646,chlorine monoxide,8498
+24647,selenium oxychloride,678
+24648,sulfuryl chloride,827
+24656,ammonium hypophosphite,477
+24681,oleum,1236
+24682,sulfur trioxide,6338
+24685,isopropyl phenylcarbamate,602
+24712,lignosulfuric acid,8461
+24722,systox,201
+24723,isosystox,6201
+24726,"trans-1,3-dichloropropene",1504
+24730,triisopropanolamine,5593
+24744,betanal,1402
+24764,hexamethyldisiloxane,5378
+24773,polyethylene glycol nonylphenyl ether,6825
+24798,barium nitrate,401
+24807,sulfur monochloride,826
+24811,trichlorosilane,890
+24812,indium trichloride,6973
+24813,phosphorus oxychloride,784
+24814,antimony trichloride,439
+24815,iridium tetrachloride,6342
+24816,silicon tetrachloride,683
+24817,zirconium tetrachloride,2531
+24819,phosphorus pentachloride,1205
+24820,cobaltous fluoride,236
+24823,ozone,717
+24824,"tritium, radioactive",6467
+24825,nickel fluoride,1826
+24826,ferric sulfate,6311
+24829,mercurous bromide,1221
+24840,magnesium perchlorate,661
+24841,hydrogen iodide,2155
+24842,hydrazine sulfate,5086
+24848,strontium nitrate,787
+24850,aluminum sulfate,5067
+24856,"alum, potassium",2685
+24857,"radon, radioactive",6369
+24861,ferric orthophosphate,453
+24862,iron sodium pyrophosphate,455
+24863,ferrous ammonium sulfate,456
+24864,mercuric nitrate,1161
+24870,chlorine dioxide,517
+24871,chromium (ii) chloride,988
+24874,sec-butylamine,6312
+24877,ferric pyrophosphate,454
+24883,"1,3-dichloropropene",1109
+24924,lead nitrate,637
+24930,chromium (iii) sulfate,2543
+24931,lead iodide,636
+24934,sodium selenite,768
+24935,sodium tellurite,6441
+24938,ferrous arsenate,457
+24943,magnesium arsenate,655
+24947,cadmium chloride,278
+24958,potassium sulfite,5052
+24959,calcium permanganate,966
+24962,cadmium sulfate,274
+24963,calcium nitrate,967
+24965,cobaltous sulfate,240
+24978,calcium chlorate,253
+25000,cobaltous nitrate,238
+25041,ammonium sulfite,1426
+25059,"2,2-dibromo-3-nitrilopropionamide",6982
+25130,copper(ii) arsenite,4071
+25134,boron tribromide,327
+25135,boron trichloride,326
+25136,barium chromate,6190
+25142,1-methyl-2-benzylhydrazine,5124
+25146,dialifor,1559
+25154,cadmium nitrate,276
+25204,barium chloride,2633
+25206,zinc chlorate,1049
+25223,clortermine,3306
+25249,stanozolol,3185
+25251,ferric nitrate,451
+25352,nitrogen tetroxide,1067
+25353,sulfur dichloride,798
+25408,sodium dichromate,737
+25418,n-nitrosomethylethylamine,5109
+25423,chloramine,4293
+25429,carbendazim,6581
+25466,zinc potassium chromate,1060
+25477,chrysotile asbestos,2966
+25489,lithium peroxide,2012
+25514,ammonium bromide,207
+25516,ammonium fluoride,6287
+25517,ammonium chloride,483
+25519,diammonium sulfide,470
+25523,tricalcium silicate,880
+25550,"2,3,5-trimethylphenylmethylcarbamate",6978
+25644,"1,6-hexanediol diacrylate",6109
+25670,terbufos,6444
+25674,(l)-ethionine,5080
+25736,nickel nitrate,1829
+25750,phosphamidon,1754
+25811,n-nitrososarcosine,5117
+25879,beryllium hydroxide,350
+25912,chlorbromuron,1536
+25914,butylethylamine,7532
+25960,sodium selenate,6370
+26010,gallium trichloride,6445
+26031,platinum tetrachloride,6346
+26039,nickel carbonyl,1663
+26040,iron pentacarbonyl,6347
+26041,pyrithione zinc,4498
+26042,titanium dioxide,869
+26052,sodium tungstate,5057
+26053,aluminum nitrate,574
+26059,barium chlorate,405
+26077,beryllium sulfate,347
+26089,zinc chromate,6188
+26108,methylenedianiline dihydrochloride,4347
+26111,dechlorane plus,7450
+26126,beryllium nitrate,1431
+26127,beryllium phosphate,348
+26158,nickel perchlorate,1190
+26176,tri-(2-chloroisopropyl) phosphate,8112
+26177,"tris(1,3-dichloro-2-propyl) phosphate",4364
+26229,4-chlorophenoxyacetic acid,3944
+26251,zirconium nitrate,1066
+26264,calcium chromate,248
+26293,thorium nitrate,865
+26323,s-propyl chlorothioformate,6155
+26398,cobaltous sulfamate,1986
+26399,zinc dichromate,1045
+26423,"3,4,3',4'-tetrachloroazobenzene",8053
+26533,tiletamine,7638
+26597,lovozal,1750
+26627,lithium chromate,650
+26633,zinc diethyldithiocarbamate,2907
+26665,"2,3,4,6-tetrabromophenol",7654
+26710,ferbam,1645
+26758,selegiline hydrochloride,7183
+26793,zirconium disulfate,2530
+27324,"toluene-2,6-diamine, dihydrochloride",6194
+27375,chlortoluron,2760
+27423,trimethylolpropane triacrylate,8054
+27441,"2,7-dimethylpyrene",2160
+27447,cephalexin,3022
+27455,nickel ammonium sulfate,1241
+27506,nickel formate,1191
+27567,zinc chromate hydroxide,6189
+27582,trichlorophenol,6295
+27769,"1,4-benzenediamine sulfate",6256
+27880,iron (3+) nta,1306
+27924,12-o-tetradecanoylphorbol-13-acetate,3542
+27982,ethephon,2618
+28003,2-(diisopropylamino)ethyl methacrylate,6090
+28015,sodium hydrosulfide,5165
+28019,potassium metabisulfite,5062
+28116,zinc silicofluoride,2550
+28118,fluoboric acid,2083
+28127,sodium silicofluoride,770
+28145,ammonium silicofluoride,472
+28202,potassium peroxide,2020
+28204,calusterone,3210
+28292,edifenphos,6623
+28558,3-(methylamino)-(dl)-alanine,3461
+28777,n-(cyclohexylthio)phthalimide,7259
+28780,benomyl,1655
+28860,"2,2-dinitropropyl acrylate",6112
+28935,iodofenphos,1568
+28936,bromopropylate,1731
+29078,lead chromate oxide,6185
+29307,isoxathion,6692
+29393,oryzalin,6858
+29402,"tris(2,5-xylenyl)phosphate",3909
+29430,dioctyl peroxide,955
+29575,"1,2,3,7,8,9-hexachlorodibenzo-p-dioxin",6866
+29732,oxadiazon,6936
+29910,"1,2,3,4-tetrachloronaphthalene",4283
+30318,osmium tetroxide,719
+30323,daunorubicin,5095
+30479,metribuzin,6844
+30487,phendimetrazine,3381
+30541,padimate o,7169
+30545,6-bromobenzo(a)pyrene,1983
+30684,fosthietan,6449
+30692,2-(thiocyanomethylthio)benzothiazole,6450
+30709,leptophos,2621
+30773,cyanazine,6842
+30856,mercuric oxide,1265
+30859,chlorthiophos,6451
+31070,fenamiphos,6452
+31116,ergocristine,8380
+31170,indium phosphide,6935
+31186,"3,9-dinitrofluoranthene",7090
+31199,bomyl,1588
+31200,fenitrothion,1590
+31209,alpha-amyl cinnamaldehyde,8003
+31215,triethyl phosphite,895
+31222,"1,2-diphenylhydrazine",2882
+31225,2-phenylethyl propionate,7428
+31234,3-phenylpropanol,8266
+31236,2-phenoxyethanol,5595
+31239,cetylpyridinium chloride,38
+31241,2-ethylhexaldehyde,5142
+31244,p-anisaldehyde,2641
+31246,dipropyl ketone,7908
+31248,succinoyl peroxide,793
+31250,dilauryl thiodipropionate,353
+31253,myrcene,1258
+31261,acetyl acetone,2064
+31263,propionic anhydride,1215
+31264,paraldehyde,3375
+31268,pyrrolidine,120
+31271,di-n-octyl adipate,366
+31272,n-butyl acetate,152
+31275,"1,4-dioxane",81
+31276,isoamyl acetate,1818
+31289,nonanal,7229
+31292,stearic acid amide,723
+31295,urea nitrate,1021
+31296,chlorodibromomethane,2763
+31297,methanesulfonyl chloride,5605
+31298,tetramethylolphosphonium chloride,2923
+31301,"1,2-dibromotetrafluoroethane",6785
+31307,triamcinolone,3194
+31335,"3-bromo-1-chloro-5,5-dimethylhydantoin",5608
+31337,"2-hydroxymethyl-2-nitro-1,3-propanediol",6810
+31343,butonate,1595
+31344,neopentyl glycol,8424
+31347,sulfolane,122
+31356,"tris(2,3-dibromo-1-propyl) phosphate",2581
+31357,tributyl phosphate,1678
+31368,methylacrylonitrile,5613
+31369,"2-chloro-1,3-butadiene",1618
+31370,"2-propanol, 1-chloro-",1341
+31373,tetrachloroethylene,124
+31374,"n,n-dimethylacetamide",74
+31378,fludrocortisone,3332
+31391,zinc phenolsulfonate,2551
+31398,n-chlorosuccinimide,5407
+31404,"2,6-di-t-butyl-p-cresol",1147
+31416,d&c green no. 6,8006
+31423,pyrene,4023
+31586,estradiol mustard,7075
+31645,pirimicarb,7005
+31657,oxamyl,6453
+31677,butachlor,6865
+31703,doxorubicin,3070
+31721,4-methoxyamphetamine,7594
+31896,zinc permanganate,1057
+31899,formetanate hydrochloride,2619
+31957,pirimiphos-ethyl,6454
+32184,triazophos,6455
+32490,propamocarb,8426
+32739,chlormephos,6456
+32791,"zinc o,o-bisisodecyl dithiophosphate",6158
+32872,isofenphos,6983
+32898,isodecyl alcohol,616
+33032,glutamic acid,490
+33036,dexchlorpheniramine,3054
+33121,hexabromocyclododecane,7695
+33133,"tris(3,5-xylenyl)phosphate",3912
+33255,cefazolin,3213
+33263,"2-(2h-benzotriazol-2-yl)-4,6-di-tert-pentylphenol",8417
+33286,diallyldimethylammonium chloride,7258
+33344,5-chloro-2-methyl-4-isothiazolin-3-one,8270
+33360,ethofumesate,7451
+33446,lead thiosulfate,642
+33500,profluralin,3923
+33528,octhilinone,6713
+33557,sodium azide,695
+33565,triforine,6743
+33599,diisodecyl phthalate,930
+33613,amoxicillin,3204
+33624,timolol,6533
+33661,tris(isopropylphenyl)phosphate,6794
+33741,tramadol,7047
+34007,vanadyl sulfate,1026
+34023,hydroxypropyl methacrylate,597
+34140,"bis(2,4-dichlorophenyl)ether",2835
+34148,isopropylphenyl diphenyl phosphate,6795
+34149,bis(isopropylphenyl) phenyl phosphate,6796
+34192,thiobencarb,6846
+34312,oxcarbazepine,7524
+34457,prednimustine,6882
+34466,octachlorostyrene,6203
+34468,dinitramine,6617
+34526,pirimiphos-methyl,6984
+34697,isodecyl diphenyl phosphate,6797
+34763,isodecyl methacrylate,5065
+34766,ethiofencarb,7140
+34777,isophthalaldehyde,8459
+35370,zidovudine,6515
+35409,methacryloyloxyethyl isocyanate,6350
+36159,pentabromodiphenyl ethers,7109
+36183,ethylene bis(tetrabromophthalimide),7255
+36294,tobramycin,3259
+36314,taxol,6839
+36392,fluchloralin,3919
+36400,aroclor 1248,6356
+36565,butralin,7355
+36573,acesulfame,3914
+36613,"2,7-dichlorodibenzo-p-dioxin",4124
+36679,isoproturon,6689
+36879,butocarboxim,6580
+37123,diflubenzuron,6611
+37125,sulprofos,6735
+37175,imazalil,6672
+37542,ribavirin,6513
+37718,rhodamine wt,8427
+37768,amikacin,3583
+37829,dichlormid,8428
+37840,"1,2-bis(2,4,6-tribromophenoxy)ethane",6099
+37995,etrimfos,6630
+38018,aroclor 1260,1822
+38037,aroclor 1016,6352
+38078,glyphosate isopropylamine salt,3433
+38283,cyphenothrin,8429
+38479,pendimethalin,6721
+38779,profenofos,6992
+38824,chromium (iii) chromate,2961
+38853,methyldopa,218
+39147,nadolol,6532
+39184,"1,6-dinitropyrene",7874
+39185,"1,8-dinitropyrene",7873
+39186,diltiazem,6528
+39223,isazofos,6684
+39230,bifenox,6567
+39385,triadimefon,6857
+39527,cadmium (2+) nta,1304
+39676,vinclozolin,6747
+39793,vx,6459
+39800,methylisothiazolinone,8200
+39929,"2,3,7,8-tetrachlorodibenzofuran",4306
+39965,hexazinone,6670
+39985,dichlorfop-methyl,6607
+40024,deoxynivalenol,7245
+40087,thidiazuron,7734
+40326,permethrin,6790
+40470,aroclor 1254,6357
+40585,deltamethrin,6604
+40619,cobalt (2+) nitrilotriacetic acid,1310
+40622,lead (2+) nta,1303
+40632,pirfenidone,8340
+40813,pyriminil,6460
+40818,ethylene glycol dinitrate,537
+40839,vindesine,6961
+40896,mefluidide,6698
+40973,desogestrel,3593
+41206,"3,3',5,5'-tetramethylbenzidine",4331
+41368,triadimenol,7733
+41381,ethalfluralin,7545
+41428,triclopyr,7060
+41478,tetrakis(hydroxymethyl)phosphonium sulfate,4215
+41693,sufentanil,6760
+41867,epirubicin,6962
+42113,desflurane,8058
+42128,"2,3,4,7,8-pentachlorodibenzofuran",7178
+42295,hymenoxone,3495
+42540,"1,2,3,6,7,8-hexachlorodibenzo-p-dioxin",4154
+42586,metalaxyl,7061
+42981,laurocapram,7660
+43234,propiconazole,6731
+43815,paroxetine,7175
+44072,acifluorfen-sodium,6551
+44093,captopril,6527
+44111,"1,4-benzenediamine ethanedioate",6249
+44374,6-nitrobenzo[a]pyrene,8186
+44465,bromethalin,6570
+45452,o-mustard,8398
+47289,4-(n-nitrosomethylamino)-1-(3-pyridyl)-1-butanone,7771
+47326,fenpropathrin,6636
+47491,chlorsulfuron,6847
+47576,ketoconazole,7447
+47696,bis(t-butylphenyl) phenyl phosphate,6798
+47759,furathiocarb,6664
+47866,cyromazine,6602
+47898,flutolanil,6658
+48132,tralomethrin,6740
+48890,pentachlorodibenzo-p-dioxin,6869
+49901,hydramethylnon,6673
+50108,isosulfan blue,8071
+50163,iron (2+) nta,1305
+50256,traseolide,8418
+50465,fluroxypyr,6655
+50516,fluvalinate,6659
+50958,1-nitrobenzo[a]pyrene,8187
+50961,3-nitrobenzo[a]pyrene,8188
+50980,flucythrinate,6647
+51040,avobenzone,7423
+51082,novantrone,6543
+51263,alfentanil,6789
+51556,fomesafen,6660
+51605,fenoxycarb,6635
+52997,sulfometuron-methyl,7732
+53232,lovastatin,6534
+53462,"2-amino-3-methylimidazo(4,5-f)quinoline",7085
+53597,glufosinate-ammonium,6666
+54454,simvastatin,7208
+54687,pravastatin,8368
+54738,imazapyr,6676
+54740,imazethapyr,6678
+54778,dimethazone,6614
+54841,atomoxetine,7352
+54891,quinapril hydrochloride,7046
+55004,bromochloroacetonitrile,7617
+55245,mifepristone,6841
+55283,itraconazole,7839
+55466,gadopentetate dimeglumine,7548
+56052,ractopamine,7441
+56160,chlorimuron-ethyl,6850
+56208,sarafloxacin,7035
+56339,fosphenytoin,7523
+56959,ranolazine,7924
+57469,imiquimod,8129
+59227,rotigotine,8254
+60018,"3,7-dinitrofluoranthene",7089
+60172,adefovir,8079
+60198,exemestane,7463
+60606,clopidogrel,7430
+60613,cidofovir,7115
+60648,tiagabine,7527
+60700,topotecan,8213
+60714,gadoteridol,7549
+60750,gemcitabine,7567
+60753,ibutilide,7926
+60768,enadoline,7677
+60795,aripiprazole,7320
+60815,remifentanil,8377
+60823,atorvastatin,7039
+60825,lamivudine,7155
+60835,duloxetine,7368
+60838,irinotecan,7607
+60846,valsartan,7519
+60854,ziprasidone,7745
+60855,zanamivir,7437
+60877,emtricitabine,7337
+60947,tirofiban,7323
+60953,capecitabine,7656
+60961,adenosine,7774
+60966,tetramethylammonium hydroxide,8160
+60984,methyl bromoacetate,8463
+60987,cyclohexyltrichlorosilane,7784
+61012,"2-(n,n-diethylamino)ethyl methacrylate",5365
+61021,metaldehyde,1735
+61022,diisooctyl adipate,5813
+61106,trifluoroacetyl chloride,8401
+61109,perfluoroisobutylene,7708
+61198,diethylene glycol dinitrate,7831
+61247,tert-amyl methyl ether,7869
+61249,2-hydroxypropyl acrylate,7913
+61250,n-amyl nitrate,8467
+61286,"2,4-d 2-ethylhexyl ester",7309
+61437,nitrogen chloride,8469
+61477,ferric arsenate,448
+61483,cyclohexenyltrichlorosilane,7795
+61534,nickel hydroxide,1827
+61546,magnesium phosphide,7779
+61547,sodium phosphide,7781
+61565,erionite,7765
+61585,celestolide,8415
+61600,lead azide,7832
+61632,"1,2-bis(chloromethoxy)ethane",7105
+61697,bromine chloride,7820
+61726,potassium dithionite,7778
+61745,magnesium peroxide,7986
+61789,lead styphnate,7833
+61818,mannitol hexanitrate,7834
+61828,"1-bromo-3-chloro-5,5-dimethylhydantoin",7489
+61938,butoxycarboxim,7138
+61948,"1,2-dibromo-2,4-dicyanobutane",7313
+61996,3-methylfentanil,8379
+62010,"4,4-dimethyl oxazolidine",8295
+62037,dichlorprop-butotyl,8432
+62067,mefluidide-diolamine,8431
+62097,3-iodo-2-propynyl butylcarbamate,7314
+62134,4-nitropyrene,7769
+62155,thiodicarb,6940
+62156,carfentanil,8376
+62204,"trans-1,3-pentadiene",6139
+62258,cathinone,7996
+62274,"2-amino-3,4-dimethylimidazo[4,5-f]quinoline",7766
+62275,"2-amino-3,8-dimethylimidazo[4,5-f]quinoxaline",7767
+62324,propionyl chloride,8374
+62329,musk xylene,7692
+62389,benzyladenine,7667
+62436,rolicyclidine,7636
+62478,bis(trichloromethyl) sulfone,7126
+62586,disulfur decafluoride,7922
+62648,ammonium peroxydisulfate,7985
+62684,"vanadic acid, ammonium salt",6038
+62695,trans-2-butene,5723
+62714,lithium hydride,549
+62738,diiodomethyl p-tolyl sulfone,8033
+62750,cesium hydroxide,7906
+62751,tenocyclidine,7637
+62773,heptenophos,6668
+62781,mepiquat chloride,7059
+62805,"2-amino-9h-pyrido(2,3-b)indole (a-alpha-c)",7086
+62827,3-(trimethoxysilyl)propyl dimethyl octadecyl ammonium chloride,8296
+62857,fluoxetine hydrochloride,6633
+62882,propranolol hydrochloride,3176
+62978,doxazosin mesylate,7082
+64139,efavirenz,7163
+64142,nelfinavir mesylate,7159
+64505,cyclosarin,7597
+64685,borneol,946
+64945,ursolic acid,7685
+65016,amprenavir,7157
+65028,oseltamivir,7433
+65492,iopamidol,8075
+65575,cedrol,8265
+65582,phosgene oxime,7600
+65628,bendamustine,7763
+65999,telmisartan,7590
+66051,peroxyformic acid,7861
+66166,bisphenol b,8086
+66265,dexfenfluramine,7356
+66373,"iridium, radioactive",7396
+66852,phenylmagnesium bromide,8383
+67180,acetoxime,8484
+67184,n-bromosuccinimide,8381
+67215,leucomalachite green,8047
+67296,nonylphenol,1032
+67542,perfluorohexanoic acid,8299
+67645,perfluamine,7102
+67734,perfluorohexanesulfonic acid,8274
+67815,perfluorobutanesulfonic acid,8294
+67818,perfluoroheptanoic acid,8293
+67821,perfluoro-n-nonanoic acid,8040
+67940,"1,1,1,2,3,3,3-heptafluoropropane",7830
+68079,isopimpinellin,8477
+68081,isoimperatorin,8496
+68289,sesamol,8495
+68546,prazosin hydrochloride,3298
+68552,guanadrel sulfate,6536
+68617,sertraline,7037
+68873,drospirenone,7896
+68911,artemether,7456
+69610,methylphosphonyl difluoride,7668
+69785,perfluorooctanesulfonamide,8039
+71158,acamprosate,7358
+71188,enrofloxacin,6952
+71329,dofetilide,7927
+71360,iloperidone,8207
+71384,dexrazoxane,7319
+71485,sucralose,7964
+71645,2-hydroxy-4-methoxy-4'-methylbenzophenone,8475
+71674,avilamycin,7029
+71905,olaquindox,7025
+72300,magnolol,7686
+72322,coptisine,8323
+72385,nonoxynol-9,8094
+72493,oleandomycin,7442
+73281,nicosulfuron,7950
+73282,triasulfuron,8436
+73659,maslinic acid,8099
+73672,isoxaben,6691
+73864,bisphenol af,8090
+74483,perfluorooctane sulfonic acid,7099
+75103,"2-methyl-1,3-propanediol",7267
+75810,methylimidazoleacetic acid,8464
+76168,2-chlorodiazepam,6959
+76452,tris(nonylphenyl)phosphite,8276
+77797,sulfluramid,7100
+77992,frovatriptan,7363
+77999,rosiglitazone,7555
+78370,4-chlorobutyryl chloride,7299
+80801,tribromobisphenol a,8093
+81530,ethyl cyanoacrylate,7910
+82146,bexarotene,7453
+82238,iodobromine,8460
+83975,tetramethrin,6738
+84029,clarithromycin,8055
+84098,isoxaflutole,7275
+85689,hexahydrophthalic anhydride,7912
+85875,"4-methyl-2,5-dimethoxyamphetamine",7595
+86102,tebuconazole,7448
+86132,cyproconazole,7706
+86137,imazamox,7013
+86173,difenoconazole,8370
+86222,carfentrazone-ethyl,7253
+86240,"2,3-dihydroperfluoropentane",8303
+86298,dimethomorph,6915
+86354,tebufenpyrad,7271
+86356,fenazaquin,7948
+86367,cyprodinil,7019
+86398,fludioxonil,8246
+86412,acibenzolar-s-methyl,7021
+86426,sulfosulfuron,7942
+86429,flufenacet,7011
+86453,cloransulam-methyl,7009
+86469,copper(ii) phosphate,267
+88054,perfluorobutyl ethylene,7917
+89440,tonalide,7515
+89594,nicotine,1107
+91497,galaxolide,7514
+91550,glycidamide,7804
+91590,"1,3,5-triazine-2,4-diamine, n-cyclopropyl-n'-(1,1-dimethylethyl)-6-(methylthio)-",8441
+91655,chlorethoxyfos,7131
+91664,tolclofos-methyl,8440
+91688,"4,5-dichloro-2-octyl-3-isothiazolone",8454
+91699,triflumizole,8369
+91731,fluazinam,7264
+91739,quinclorac,8447
+91741,hexaflumuron,7049
+91744,dimethenamid,8451
+91751,prosulfuron,8445
+91752,cadusafos,7139
+91753,pyriproxyfen,7053
+91754,pyridaben,7052
+91757,dithiopyr,8446
+91758,fosthiazate,7961
+91759,flumetsulam,8439
+91766,flufenoxuron,7959
+91770,imazapic,7955
+91773,tebufenozide,7050
+91776,thiazopyr,7015
+91778,chlorfenapyr,7464
+91779,rimsulfuron,7947
+92431,clodinafop-propargyl,7007
+92433,imazosulfuron,8448
+92629,propylene glycol mono-t-butyl ether,7295
+92722,argatroban,8488
+92727,lopinavir,8138
+92839,propylene glycol phenyl ether,8185
+92873,bromophthalein magenta e,7731
+93315,acequinocyl,7265
+93357,alphacypermethrin,6554
+93379,forchlorfenuron,7983
+93516,tebupirimfos,7136
+93539,flazasulfuron,7957
+93541,novaluron,7004
+93542,fluthiacet-methyl,7270
+101525,primisulfuron-methyl,7062
+102124,chlorosarin,7671
+103474,diisooctyl phosphate,2783
+104150,ethyl butylacetylaminopropionate,8318
+104730,"cobalt, elemental",519
+104741,fulvestrant,7658
+104752,tritium oxide,8189
+104760,"yttrium, radioactive",7406
+104769,esmolol hydrochloride,6530
+104799,fotemustine,7762
+104926,cyfluthrin,6599
+105010,methoxyfenozide,7936
+107720,indoxacarb,7280
+107738,propionyl-l-carnitine,7589
+108104,sphondin,8482
+108177,hexachloronaphthalene,2509
+110635,tadalafil,7303
+114878,halowax 1013,3934
+114994,halofenozide,7949
+115237,paliperidone,8148
+117291,bis(2-ethyhexyl) tetrabromophthalate,8216
+117971,diisopropylnaphthalene,5066
+118193,4-methylcyclohexanemethanol,8182
+119034,asiatic acid,7662
+119570,pramipexole,8253
+119607,valdecoxib,7302
+121892,ezogabine,8171
+122087,zoxamide,7278
+123325,potassium metaborate,7988
+123591,fullerenes,7714
+123622,imiprothrin,7003
+123628,glufosfamide,7024
+125017,desvenlafaxine,7993
+125098,picaridin,7374
+125835,"3-(4-(1,1-dimethylheptyl)-2-hydroxyphenyl)cyclohexanol",8001
+126941,methotrexate,3123
+127151,reboxetine,7701
+128563,salvinorin a,7640
+129211,tamsulosin,7744
+131204,dexpanthenol,296
+131536,fosamprenavir,7340
+134601,aspartame,3915
+134780,pomalidomide,8222
+137994,"1-piperidinyloxy, 4-hydroxy-2,2,6,6-tetramethyl",8014
+145068,nitric oxide,1246
+145326,sodium metaborate,5045
+145742,(l)-proline,1210
+145983,chlorosoman,7672
+146382,terephthalylidene dicamphor sulfonic acid,8476
+146570,escitalopram,8410
+148121,pralatrexate,7786
+148124,docetaxel,6965
+148192,atazanavir,7339
+149096,levofloxacin,8028
+150311,ezetimibe,7737
+150610,ertapenem,8020
+151080,1-methylcyclopropene,7517
+152946,moxifloxacin,8026
+153920,amicarbazone,7576
+153921,gadodiamide,7547
+153974,etoxazole,7277
+155948,atractylenolide iii,8108
+156391,naproxen,3369
+156419,cinacalcet,7318
+157355,lactitol,7970
+158333,t-butylphenyl diphenyl phosphate,6102
+158781,olmesartan,8214
+159762,sodium percarbonate,8161
+160506,desoxypipradrol,8015
+160883,butylscopolamine,7642
+162263,potassium sulfide,1204
+163091,asenapine,8061
+163659,mithramycin,3238
+164209,pentetate zinc trisodium,7432
+164676,tanshinone ii,8104
+164826,copper(ii) hydroxide,262
+164827,copper(ii) oxide,266
+165914,cupric sulfide,5805
+166710,strontium phosphide,7782
+167155,zinc borate,1046
+167693,trimethylsilyldiazomethane,8011
+168842,endothall,391
+168924,lanthanum carbonate,7758
+169132,isophorone diisocyanate,6337
+169371,aminopterin,6374
+170012,blasticidin-s,6569
+170325,agent ql,7670
+171548,biotin,346
+175967,mesotrione,7250
+176870,erlotinib,8082
+176879,bifenazate,7002
+177863,spirodiclofen,7940
+180081,dizocilpine,7641
+180089,cyhalofop-butyl,7272
+186907,aflatoxin b1,3453
+192197,hexestrol,2149
+197060,ibogaine,8180
+197701,dinotefuran,7465
+205586,anabasine,3462
+208898,dronedarone,7928
+208902,ramelteon,7787
+208908,lapatinib,8209
+210326,pinoxaden,7884
+213012,aminopyralid,7939
+213013,boscalid,7499
+213029,"n,n-diethyl-2-(4-methylbenzyloxy)ethylamine hydrochloride",7282
+213031,fenhexamid,7273
+213032,famoxadone,7266
+213039,darunavir,7788
+213046,lurasidone,8228
+214348,deferasirox,7844
+216210,dabigatran,8062
+216237,tolvaptan,8196
+216239,sorafenib,8173
+216326,lenalidomide,8220
+219061,sodium hydrogen difluoride,5820
+221493,cholic acid,982
+222285,erythritol,7968
+224478,lithium fluoride,651
+231496,2-phenyl-1-chloroethane,8375
+237332,5-hydroxymethyl-2-furfuraldehyde,7982
+243274,etocrylene,7218
+246728,3-octanone,5371
+248886,"tris(3,4-xylenyl)phosphate",3911
+249266,aroclor 1232,6354
+253877,potassium bromide,5044
+253881,sodium bromide,5039
+259846,lupeol,7687
+259898,leurosine,3506
+285666,hycanthone mesylate,7094
+304599,fusarenon x,3486
+334704,marmesin,8478
+345512,acronycine,7073
+387447,bortezomib,7666
+392622,ritonavir,7160
+409301,methylmercuric chloride,7785
+410087,povidone-iodine,6831
+433294,lithium chloride,4281
+439196,"1,4-dithiothreitol",8422
+439202,(l)-canavanine,3471
+439213,glucosamine,7469
+439260,norepinephrine,7772
+439302,oxytocin,2182
+439378,theanine,8166
+439501,ouabain,3519
+439693,pentostatin,6547
+440907,pr-toxin,7247
+440917,(d)-limonene,4186
+440936,arbutin,7661
+440995,lactose,7962
+441071,strychnine,2001
+441074,quinidine,225
+441130,meropenem,8019
+441145,monensin,7031
+441203,trans-diamminedichloroplatinum,3940
+441207,digitoxin,215
+441243,saquinavir,7161
+441307,acebutolol hydrochloride,6524
+441314,miglitol,8022
+441325,amiodarone hydrochloride,6525
+441326,quinidine sulfate,5515
+441338,zolpidem tartrate,7045
+441384,abacavir sulfate,7154
+441386,delavirdine mesylate,7162
+441401,linezolid,7478
+441542,phalloidin,3524
+441852,convallatoxin,3475
+441871,scilliroside,6733
+441934,notoginsenoside r1,8111
+442009,carnosol,7680
+442021,brucine,307
+442070,phorbol,4328
+442495,pulegone,8146
+442530,ochratoxin a,4305
+442736,heliotridine,3491
+442741,jacobine,3500
+443031,bispyribac,7945
+443059,spinosyn-a,7006
+443162,(l)-alpha-terpineol,2683
+443495,sodium arsenite,693
+443629,validamycin a,6745
+443872,eplerenone,7522
+443884,ergonovine,4075
+444013,gadoversetamide,7550
+444266,maleic acid,666
+444679,ergosterol,395
+444795,all-trans-retinoic acid,2169
+444972,fumaric acid,710
+445070,farnesol,445
+445154,resveratrol,7571
+445354,vitamin a,815
+445434,microcystin-lr,7751
+445639,oleic acid,1240
+445643,tacrolimus,8195
+445858,ferulic acid,7663
+446156,cerivastatin,7357
+446157,rosuvastatin,7317
+446220,cocaine,6469
+446512,okadaic acid,7243
+446598,clindamycin,3037
+447043,azithromycin,7205
+447466,(e)-crotonaldehyde,2871
+448537,diethylstilbestrol,3060
+448812,eptifibatide,8313
+449093,zeatin,7689
+449171,alitretinoin,7186
+449809,ferrous oxide,464
+451706,chlorozotocin,6880
+452548,teniposide,6546
+454216,valrubicin,7288
+457193,dactinomycin,3220
+460612,melphalan,3234
+468595,posaconazole,7421
+479503,shikonin,8100
+489181,efinaconazole,8341
+493570,riboflavin,817
+493591,maltitol,7971
+516859,ammonium metavanadate,6310
+516875,potassium permanganate,1218
+516892,sodium bicarbonate,697
+516900,potassium perchlorate,1222
+516902,sodium chlorate,732
+516910,potassium nitrite,1216
+516951,monopotassium dihydrogen phosphate,5046
+517055,sodium benzoate,696
+517072,sodium perborate,1676
+517111,ammonium carbonate,6305
+517202,sodium dichloroisocyanurate,4235
+517277,chromium (iii) oxide,1619
+518696,ferric oxide,452
+518710,vanadium trioxide,5799
+519623,lead dimethyldithiocarbamate,2886
+519829,ethyl tellurac,4123
+520263,diphenyl cresyl phosphate,6096
+522251,carbanolate,2803
+522524,endrin aldehyde,6181
+522606,sodium perchlorate,5038
+522684,tungsten hexafluoride,8038
+522689,potassium fluoride,7481
+524223,trichloronaphthalene,4325
+533728,sodium diethyldithiocarbamate,4091
+560193,vamidothion,6746
+590836,diisononyl phthalate,4491
+637090,crotonic acid,2814
+637511,cinnamaldehyde,209
+637531,isobornyl acetate,8452
+637566,geraniol,484
+637568,dimethyl fumarate,7725
+637796,isosafrole,2862
+638072,squalene,8242
+638144,diethyl fumarate,5722
+638186,"trans-1,2-dichloroethylene",6361
+639661,hexene,5143
+642197,"1,4-dichloro-trans-2-butene",1501
+643460,sorbic acid,590
+643684,ricinoleic acid,5634
+643820,nerol,8262
+643833,"cis-1,2-dichloroethylene",5656
+644209,etorphine,7601
+644241,nilotinib,7842
+656671,sodium metabisulfite,378
+656958,tiamulin,7026
+657237,fludarabine,6964
+657298,propyl thiouracil,3390
+667467,chlorprothixene,2808
+667490,mercaptopurine,3235
+676454,1-phenyl-2-thiourea,4105
+689043,caffeic acid,7088
+697993,2-mercaptobenzothiazole,4025
+736366,alpha-naphthylthiourea,1512
+853433,isoeugenol,8044
+854019,cotinine,7805
+904857,isobornyl methacrylate,6088
+941651,thiothixene,3402
+969472,eszopiclone,7472
+969491,dieldrin,322
+969516,curcumin,4334
+1268142,nootkatone,8272
+1269845,2-thiouracil,2954
+1548943,capsaicin,954
+1548972,fluvastatin,8366
+1549018,jasmone,8273
+2723593,1-acetyl-2-thiourea,6034
+2723601,thioguanine,2504
+2723650,ethylene thiourea,1643
+2723789,1-amino-2-thiourea,6050
+2723790,thiourea,1401
+2723800,c.i. basic red 2,2723
+2723810,sodium formate,744
+2723822,sodium formaldehyde bisulfite,5766
+2723949,thioacetamide,1318
+2724103,cupferron,4109
+2724165,boron trifluoride dimethyl etherate,6326
+2724251,ferric hexacyanoferrate,7127
+2724354,succimer,6783
+2724360,aflatoxin b2,3454
+2724361,aflatoxin g1,3455
+2724362,aflatoxin g2,3456
+2724385,digoxin,214
+2733487,fumonisin b1,7077
+2733526,tamoxifen,6782
+2734669,zinc cyanide,1051
+2735101,nicotine sulfate,805
+2735111,sodium palmitate,759
+2735122,potassium formate,5707
+2761171,ethionamide,7473
+3000502,capreomycin,3211
+3000540,lincomycin,3109
+3000605,ethylenebisdithiocarbamic acid,6060
+3000715,thiopental,7791
+3001055,ranitidine,3925
+3002190,telithromycin,7359
+3007857,zinc oxide,5024
+3010818,telaprevir,8125
+3014024,benzalkonium chloride compounds,234
+3028194,"lithium, elemental",647
+3032297,nabam,1170
+3032354,"1,2-bis(2-chlorophenyl) hydrazine",5753
+3032536,cobaltous chloride,1000
+3032541,sodium aluminum phosphate,691
+3032552,nitrogen dioxide,718
+3032581,maneb,4063
+3032791,thiophanate methyl,6937
+3033659,dinitropyrene,7091
+3033817,dolasetron,7565
+3033859,calcium hydride,8095
+3033968,gestodene,3594
+3034010,orlistat,7556
+3034023,dexoxadrol,7675
+3034034,quinine,2501
+3034285,azoxystrobin,7017
+3034287,nitenpyram,8491
+3034368,mancozeb,6792
+3034396,mitragynine,7901
+3034400,heptabromodiphenyl ethers,7113
+3034748,anatoxin a,7750
+3034828,isomalt,7969
+3036505,ospemifene,8281
+3052776,rasagiline,7699
+3081361,vandetanib,8198
+3081362,telavancin,8194
+3085092,salinomycin,7032
+3086051,subtilisins,7921
+3255932,sodium methacrylate,6085
+3391107,quinoxyfen,7946
+3417419,4-amino-2-nitrophenol,4089
+3423265,sodium lauryl sulfate,1315
+3672772,2-butanone peroxide,4181
+4124402,hypophosphorous acid,8373
+4311764,sodium borohydride,699
+4327536,hydroxyethylcellulose,578
+4369359,sitagliptin,7516
+4380970,triacetone triperoxide,7835
+4921319,"4,6-dinitro-2-aminophenol",4319
+5111791,"4-nitro-1,2-diaminobenzene",2895
+5280343,quercetin,3529
+5280363,prostaglandin f2alpha,3315
+5280389,sterigmatocystin,3540
+5280440,tylosin,7022
+5280443,apigenin,7573
+5280448,calycosin,8109
+5280450,linoleic acid,5200
+5280453,"1,25-dihydroxycholecalciferol",3482
+5280489,beta-carotene,3264
+5280794,stigmasterol,7683
+5280795,cholecalciferol,820
+5280863,kaempferol,7703
+5280906,senecionine,3535
+5280954,rescinnamine,2176
+5280965,amphotericin b,3008
+5280970,"cis-1,3-dichloropropene",1503
+5281004,budesonide,8279
+5281034,oxymetholone,3374
+5281037,eprosartan,7521
+5281045,pyrethrin i,6302
+5281069,clemastine fumarate,6507
+5281077,ethchlorvynol,3079
+5281078,mycophenolate mofetil,7436
+5281081,entacapone,8251
+5281104,paricalcitol,7360
+5281116,erucic acid,5015
+5281149,falcarinol,7070
+5281167,3-hexenol,8267
+5281224,astaxanthine,7468
+5281228,capsanthin,7977
+5281233,crocin,8211
+5281303,azadirachtin,7372
+5281547,cinerin i,6837
+5281548,cinerin ii,6838
+5281555,pyrethrin ii,6303
+5281612,diosmetin,8101
+5281650,mangostin,8103
+5281672,myricetin,7682
+5281735,lasiocarpine,6062
+5281743,retrorsine,3530
+5281744,riddelliine,7147
+5281750,seneciphylline,5188
+5281752,senkirkine,3536
+5281855,ellagic acid,7574
+5281873,cyhalothrin,6791
+5281929,methyl jasmonate,8131
+5282108,alpha-ionone,8268
+5282198,s-hydroprene,8317
+5282227,metofluthrin,7885
+5282253,domoic acid,7242
+5282379,13-cis-retinoic acid,3929
+5282443,triprolidine,6316
+5282448,fondaparinux,7845
+5282452,pitavastatin,8367
+5282521,tilmicosin,7446
+5284357,"cadmium, bis(diethyldithiocarbamato)-",2941
+5284359,calcium chloride,923
+5284371,codeine,3043
+5284373,cyclosporin a,6881
+5284376,diallate,1566
+5284401,improsulfan hydrochloride,7072
+5284406,lead subacetate,1651
+5284430,nicotine hydrochloride,1261
+5284433,nivalenol,3517
+5284461,t-2 toxin,3544
+5284462,tetrachlorvinphos,4066
+5284469,toxaphene,1616
+5284483,zinc dibutyldithiocarbamate,2906
+5284484,zineb,1787
+5284499,oleyl alcohol,6484
+5284513,acitretin,7187
+5284569,hydrocodone,3097
+5284570,hydromorphone,3341
+5284583,levetiracetam,7528
+5284594,nalmefene,6761
+5284595,nalorphine,3278
+5284596,naloxone,3279
+5284603,oxycodone,3142
+5284604,oxymorphone,8060
+5284616,sirolimus,7284
+5284627,topiramate,7531
+5287573,cis-2-butene,5704
+5288826,morphine,2134
+5310966,varenicline,7591
+5311017,benzphetamine,3294
+5311051,clobetasol,7994
+5311071,dihydrotachysterol,3314
+5311101,fluticasone,7740
+5311128,goserelin,7606
+5311333,ciguatoxin,7241
+5311497,vinorelbine,7665
+5323714,furazolidone,7036
+5329102,sunitinib,7932
+5354133,"ricinoleic acid, methyl ester",5636
+5354495,"antimony, elemental",508
+5354618,"cesium, elemental",7040
+5355130,octinoxate,7459
+5355457,"barium, elemental",4481
+5359268,"aluminum, elemental",507
+5359272,levorphanol,3349
+5359327,"strontium, elemental",2545
+5359464,"thallium, elemental",4496
+5359967,"indium, elemental",6972
+5360316,calcium bromide,8493
+5360373,bleomycin,3208
+5360515,naltrexone,6750
+5360545,sodium,687
+5360696,dextromethorphan,3056
+5360835,gallium,6956
+5362119,lisinopril,6852
+5362124,benazepril,7081
+5362129,ramipril,8393
+5362456,desomorphine,8070
+5362487,"sulfur, elemental",5166
+5363265,gossyplure,7613
+5364079,cymoxanil,6914
+5365247,zimeldine,7697
+5366415,sodium methyldithiocarbamate,1767
+5366546,methoprene,6926
+5371560,dicrotophos,1637
+5371562,monocrotophos,1591
+5372405,propetamphos,6985
+5373773,cinoxate,7424
+5388906,bedaquiline,8217
+5388937,quinupristin,8067
+5388962,enalapril,6529
+5408233,salutaridine,8325
+5460341,"calcium, elemental",273
+5460467,"beryllium, elemental",512
+5461123,"silicon, elemental",5033
+5462222,"potassium, elemental",698
+5462224,"magnesium, elemental",654
+5462306,oripavine,8324
+5462309,"phosphorus, elemental",1169
+5462310,carbon,5037
+5462311,"boron, elemental",4482
+5462328,heroin,6473
+5462355,indinavir sulfate,7158
+5462814,"1,1'-azobis(formamide)",1097
+5484727,trandolapril,8392
+5486204,"strontium, radioactive",7403
+5486971,pregabalin,7530
+5488548,alvimopan,7704
+5489265,butylated triphenyl phosphate,7130
+5493444,aliskiren,7843
+5497163,triolein,5594
+5702062,guanabenz acetate,6535
+5821911,thiamethoxam,7938
+5899068,kava kava,8145
+6093184,barium cyanide,403
+6093189,nickel cyanide,1185
+6093192,calcium cyanide,242
+6093208,calcium hydroxide,919
+6093286,barium hydroxide,1605
+6097028,ammonium sulfate,471
+6101499,nickel bis(dibutyldithiocarbamate),2950
+6102852,gadobutrol,8231
+6112114,kresoxim-methyl,7020
+6125184,diflufenzopyr,7010
+6321405,isoborneol,2843
+6321416,cefuroxime axetil,8150
+6323289,dalfopristin,8068
+6324647,batrachotoxin,8425
+6326970,selenium compounds,6909
+6327182,"tellurium, elemental",2532
+6327654,diethyl hydrogen phosphite,2591
+6328179,phosphonic difluoride,2782
+6328657,ceftiofur,7445
+6337008,halloysite,8119
+6398764,tenofovir disoproxil fumarate,7165
+6419978,aminoxyscopolamine hydrobromide,6105
+6426889,potassium chlorate,1110
+6432052,ferumoxytol,8247
+6432077,uranium oxyfluoride,4506
+6432115,"1,4-dichloro-cis-2-butene",5832
+6432705,copper(i) iodide,271
+6433506,calcium sorbate,587
+6433516,simethicone,3906
+6433556,bongkrekic acid,8497
+6433563,taxine,3541
+6435894,fusarin c,7078
+6435908,butylene,5127
+6436598,lantadene a,3503
+6442842,bifenthrin,6568
+6445540,ixabepilone,7738
+6451142,prothioconazole,7893
+6451164,rilpivirine,8153
+6475943,pseudolaric acid b,8110
+6531516,pigment blue 15,2925
+6537497,chlorinated paraffins,4214
+6537506,octabromodiphenyl ethers,7110
+6537961,triticonazole,7944
+6540478,norgestimate,7898
+6604200,nitrofurantoin,3135
+6917698,cisapride,3571
+6917864,artesunic acid,7458
+6918037,gadoterate meglumine,8230
+6918204,gadobenate dimeglumine,7546
+6918248,flibanserin,8278
+6918289,temsirolimus,7931
+6918314,vilazodone,8197
+6918456,prasugrel,7995
+6918670,ingenol mebutate,8308
+6918840,stevia,7966
+7045767,acetyl-l-carnitine,7587
+7568320,goitrin,7068
+9543442,alpha-amanitin,3458
+9552079,chlorhexidine,7196
+9568069,mephosfolan,6411
+9568614,esomeprazole,8158
+9570071,aldicarb,1510
+9571107,gemifloxacin,8027
+9576037,pymetrozine,7054
+9576412,fenpyroximate,7943
+9793941,calcium dithionite,7777
+9794739,lead(ii) sulfide,639
+9810996,neotame,7965
+9811704,acarbose,7984
+9816930,cadmium bromide,279
+9828343,milbemectin,7604
+9832750,doramectin,7452
+9833931,zinc sulfide,5802
+9834513,flonicamid,7937
+9838022,tapentadol,8309
+9839306,prallethrin,8169
+9853053,lomitapide,8218
+9854012,cangrelor,8489
+9862076,cyazofamid,7505
+9871419,ticagrelor,8306
+9875401,rivaroxaban,8149
+9877911,"radium, radioactive",2146
+9882105,treosulfan,6963
+9907219,triphenyltin hydroxide,1784
+9907412,spiromesifen,7882
+9920327,abamectin,6941
+9926791,tofacitinib,8311
+9964072,ammonium fluoborate,6286
+9966051,vortioxetine,8250
+9989226,aluminum oxide,506
+10045570,1-[2-(4-morpholinyl)ethyl]-3-(1-naphthoyl) indole,8000
+10096344,linagliptin,8204
+10113978,pazopanib,8210
+10176082,aluminum hydroxide,575
+10182969,apixaban,8223
+10197697,cadmium oxide,1613
+10219726,ferrocene,2878
+10219853,sodium tetraborate,5025
+10238657,amisulbrom,8031
+10255083,carminic acid,912
+10280735,edoxaban,8406
+10313134,manganese chloride,2154
+10324367,boceprevir,8081
+10339178,carboplatin,6957
+10342051,esfenvalerate,6625
+10382701,1-pentyl-3-(1-naphthoyl) indole,7998
+10421208,zinc bromide,1047
+10441651,ammonium bisulfite,486
+10471670,1-butyl-3-(1-naphthoyl) indole,7999
+10909430,bacitracin,6418
+10931629,"alpha, beta-thujone",8144
+10942334,sodium methoxide,755
+10985889,decabromodiphenyl ethane,8416
+11022444,mercury fulminate,6051
+11028658,hexabromodiphenyl ethers,7111
+11048796,fluoxastrobin,7880
+11064683,ferrous citrate,460
+11073337,boron oxide,1609
+11091168,orthosulfamuron,7888
+11097730,cyclanilide,7018
+11099499,dicerium trioxide,5828
+11105289,palytoxin,8132
+11159021,fluopicolide,7886
+11174599,tetrodotoxin,3543
+11193251,flubendiamide,7883
+11243969,saxagliptin,8199
+11271640,chlorantraniliprole,7877
+11292824,mandipropamid,7878
+11378442,potassium cyanate,1757
+11409499,mesosulfuron-methyl,7889
+11419598,foramsulfuron,7894
+11425923,dihydrotanshinone i,8105
+11450633,alogliptin,8203
+11488729,pyridalyl,7892
+11499245,tavaborole,8342
+11524680,diisononyl hexahydrophthalate,8098
+11534837,tefluthrin,7135
+11541511,oleandrin,3518
+11556911,tembotrione,7881
+11561674,apremilast,8221
+11597698,lisdexamfetamine,8277
+11625818,idelalisib,8408
+11649137,gymnodimine,7754
+11658860,lorcaserin,8128
+11664966,trifloxystrobin,7276
+11693711,pyrasulfotole,7879
+11700495,florasulam,7941
+11784975,penoxsulam,7887
+11954021,chlordane,802
+11957628,nicotine tartrate,806
+11969548,rubratoxin b,3533
+11979385,zirconium picramate,1994
+12056759,propoxycarbazone-sodium,7891
+12056760,flucarbazone-sodium,7890
+12223744,triaminoguanidine nitrate,7166
+12310946,isodrin,6049
+12310947,aldrin,199
+12358480,endrin,198
+12585494,ethylphosphonyl difluoride,7669
+12598180,lead fluoroborate,1991
+12613538,n-nitrosonornicotine,5114
+12886773,cadmium tetrafluoroborate,277
+12940701,kadethrin,6693
+13090915,basic nickel(ii) carbonate,6154
+13218777,hexythiazox,6671
+13218779,isobornyl thiocyanoacetate,1727
+13633097,dimethenamid-p,7935
+13652278,diammonium l-(+)-tartrate,2502
+13785700,oxychlordane,6771
+13879901,zinc naphthenate,7855
+14217092,nodularin,7749
+15559699,heptachlor epoxide,6182
+15560077,lantadene b,3504
+15571694,diacetoxyscirpenol,7244
+15655387,methylneodecanamide,7953
+15724263,dibenzyldichlorosilane,7802
+16119814,caspofungin,7476
+16126812,aluminum phosphide,6035
+16129617,cosyntropin,3307
+16129719,punicalagin,8106
+16130199,enfuvirtide,7341
+16130295,aprotinin,7502
+16132265,corticotropin,7773
+16132294,avoparcin,7030
+16133850,teriparatide,7367
+16134956,liraglutide,8205
+16135415,ziconotide,7609
+16136245,degarelix,7817
+16139605,teduglutide,8337
+16158208,linaclotide,8224
+16211214,borax,328
+16211460,ammonium chloroplatinate,2069
+16212360,sodium fluoroacetate,743
+16212386,polymethylene polyphenyl isocyanate,2011
+16213126,hydroxypropyl acrylate,596
+16667669,auranofin,7172
+16682730,phenylmercuric acetate,1670
+16682828,tributyltin methacrylate,7310
+16684434,thimerosal,7151
+16685273,antimony trisulfide,1604
+16693908,aluminum sodium fluoride,1548
+16723172,sulfoxaflor,8245
+17747875,aminocyclopyrachlor,7981
+18346908,copper (i) oxide,1549
+20055408,alitame,7825
+20111961,"3,4-methylenedioxypyrovalerone",7980
+20715017,iron sorbitol citrate,1967
+21226249,uranyl acetate,1017
+21593892,azaspiracid,7435
+21871923,nickel iodide,1828
+22150757,chromyl chloride,990
+22385430,cadmium mercury sulfide,5827
+22494421,"zinc o,o-diisooctyl dithiophosphate",6161
+22731621,copper chloride hydroxide,5815
+22833475,tetrabromodiphenyl ether,7112
+23424236,trichloroethanes,6475
+23616740,ferrous gluconate,461
+23661868,sodium 2-naphthalenesulfonate,8397
+23662384,sodium diacetate,736
+23662387,potassium dimethyldithiocarbamate,7307
+23663317,lithium ferrosilicon,1990
+23663539,"pentachlorophenol, sodium salt",761
+23663620,potassium bisulfite,1263
+23665760,sodium hypochlorite,748
+23665763,sodium bisulfite,724
+23667548,sodium ascorbate,694
+23667635,sodium m-periodate,7298
+23667639,dikegulac sodium,8032
+23668193,sodium nitrite,757
+23668195,sodium bromate,2185
+23668197,sodium chlorite,733
+23668827,sodium lauryl sulfoacetate,7256
+23672064,sodium dihydrogen phosphate,738
+23672589,iothalamate,8078
+23673458,sodium permanganate,762
+23673461,potassium bromate,1253
+23675242,sodium hypophosphite,6032
+23676225,"estrogenic substances, conjugated",3076
+23676745,potassium sorbate,1230
+23677927,lithium perfluorooctane sulfonate,7254
+23681054,sodium cresylate,5139
+23683938,sodium erythorbate,741
+23687338,sodium ricinoleate,4280
+23689119,monosodium glutamate,580
+23690424,sodium phenylacetate,5581
+23690431,"sodium 2,4-dichlorophenoxyethyl sulfate",2522
+23714733,potassium hypophosphite,1228
+23716429,potassium ricinoleate,2167
+23721629,sodium dehydroacetate,4236
+23724781,methylscopolamine,5420
+24181102,sodium formaldehydesulfoxylate,5648
+24728635,"2,5-dimethoxy-4-(n)-propylthiophenethylamine",7554
+24776445,vismodegib,8130
+24812758,canagliflozin,8284
+24826799,ponatinib,8184
+24864132,oxymatrine,8102
+24873435,simeprevir,8227
+25074887,cetrorelix,7696
+25077993,histrelin,7657
+25113606,zinc phosphide,1059
+25137844,cevimeline,7286
+25199732,trinickel disulfide,2965
+25246088,vernolate,1028
+25265910,cicutoxin,3472
+42611257,vemurafenib,8143
+42628600,cylindrospermopsin,7752
+44144410,bertrandite,2958
+44144477,urushiol,7485
+44152182,ecallantide,8225
+44475014,hydroxocobalamin,3342
+45266826,mephedrone,7979
+45375808,sofosbuvir,8226
+45588096,exenatide,7789
+45789647,methylone,7997
+46173004,zirconium ammonium fluoride,1993
+46893156,emamectin,7577
+54670067,l-ascorbic acid,818
+54671008,raltegravir,8124
+54675810,erythorbic acid,584
+54676038,dicumarol,3223
+54676537,acenocoumarol,3201
+54676884,difenacoum,6609
+54677470,meloxicam,7741
+54678486,warfarin,1786
+54678504,coumatetralyl,1725
+54680085,bromadiolone,6458
+54680660,ascorbyl palmitate,418
+54680676,brodifacoum,3916
+54680692,phenprocoumon,3248
+54682461,tipranavir,8083
+54682651,coumachlor,7116
+54689800,coumafuryl,7117
+54698175,flocoumafen,6643
+54726191,dolutegravir,8152
+56828182,zirconium potassium fluoride,2019
+56840805,sodium phosphoaluminate,764
+56840838,copper orthophosphate,246
+56840856,rubratoxin a,3532
+56841530,rcs-4,8389
+56841539,aristolochic acids,7179
+56842199,"lead, radioactive",7412
+56842205,"uranium, radioactive",7404
+56955933,calcium cyanamide,1328
+56959087,naloxegol,8338
+57350325,indium tin oxide,8168
+57501498,xlr-11,8372
+70693500,plecanatide,8405
+71306834,interferon alfa-2b,8134
+71311066,diiron monophosphide,5797
+71460273,maitotoxin,7753
+71586775,montmorillonite,8118
+71586776,copper naphthenate,245
+71719125,u-47700,8388
+73049652,gadofosveset trisodium,8232
+73415800,calcium silicate,705
+73415808,antimony potassium tartrate,1428
+73422990,dichloropropane-dichloropropene mixture,6298
+73442840,deutetrabenazine,8414
+73557531,c.i. sulphur black 1,5692
+76957522,hydroxysenkirkine,3493
+76960928,acid black 52,4205
+76970240,dipotassium endothall,7311
+76972338,isatidine,3499
+86287517,1-nitroguanidine,5693
+86287518,imidacloprid,7373
+86287519,clothianidin,7281
+87468080,methylcyclohexanol,2910
+88473196,nitrophenols,6296
+90479350,disodium octaborate,7707
+91754427,gadoxetate disodium,8233
+92024769,kaolin,630
+92043144,uranyl nitrate,1018
+92043424,elmiron,7294
+101008927,mgk 264,1745
+118984355,ferric ammonium citrate,446
+118984394,calcitonin,3209
+122173812,albiglutide,8282
+127053480,virginiamycin,7033
+129627662,chromite,2963
+131633415,amosite asbestos,2957
+131634194,tremolite asbestos,4212
+131634794,ammonium pentaborate,1425
+131842327,mica,2539
+132988485,saxitoxin dihydrochloride,3557
+134159040,"gadolinium, radioactive",7538
+134159042,"neptunium, radioactive",7414
+134611616,"samarium, radioactive",7876
+134692469,dipropylene glycol,2658
+135398508,entecavir,7334
+135398513,acyclovir,6511
+135398658,folic acid,2002
+135398735,rifampin,3181
+135398737,clozapine,6478
+135398739,dideoxyinosine,6548
+135398740,ganciclovir,6512
+135398742,valacyclovir,8084
+135398744,sildenafil,7305
+135398745,olanzapine,8155
+135398747,2-pam,8490
+135398748,penciclovir,8123
+135400189,vardenafil,7304
+135401907,allopurinol,3004
+135403648,leucovorin,6544
+135403805,carbadox,7028
+135406868,nitrotriazolone,8399
+135408793,"1,2,3-benzotriazin-4-(1h)-one",5270
+135409400,anagrelide,7325
+135410875,pemetrexed,7316
+135413535,valganciclovir,8085
+135415867,azilsartan,8208
+135436526,n-methyl-n'-nitro-n-nitrosoguanidine,5104
+135491830,sethoxydim,7342
+136163663,ponceau mx,2947
+136469009,clethodim,7960
+138394069,c.i. pigment red 104,4211
+138394846,c.i. pigment yellow 34,5825
+138756680,copper (ii) hydroxide sulfate,5668
+156614055,trichloro(dichlorophenyl)silanes,6348
+156614068,dinocap,1597
+156614170,"phosphorus, radioactive",7398
+165411828,talc,830
+172866199,carbon black,953
+173000778,zirconium oxychloride,730

@@ -11,7 +11,7 @@
  */
 const { startApp, check } = require('./harness');
 
-const SIDS = ['za:left-ventricle', 'za:kidney-l', 'za:urinary-bladder'];
+const SIDS = ['za:left-ventricle', 'za:vh-m-kidney-capsule-l', 'za:urinary-bladder'];
 
 async function ready(frame) {
   await frame.waitForFunction(() => { const I = window.__atlasInternals; return !!I && I.store.get().loadedSystems.includes('esqueletico'); }, null, { timeout: 60000 });
@@ -57,7 +57,7 @@ module.exports = async function atlasEstudo() {
   // Link compartilhado: abre a plataforma direto na estrutura
   const app2 = await startApp({ role: 'member', viewport: { width: 1280, height: 800 } });
   try {
-    await app2.page.goto(`${app2.baseUrl}#atlas=za:kidney-l`);
+    await app2.page.goto(`${app2.baseUrl}#atlas=za:vh-m-kidney-capsule-l`);
     await app2.page.fill('#login-email', app2.ctx.profile.email);
     await app2.page.fill('#login-password', 'senha-de-teste-123');
     await app2.page.click('#form-login button[type=submit]');
@@ -65,8 +65,8 @@ module.exports = async function atlasEstudo() {
     const el = await app2.page.waitForSelector('.learn-frame:not(.hidden)', { timeout: 20000 });
     const frame = await el.contentFrame();
     await ready(frame);
-    await frame.waitForFunction(() => window.__atlasInternals.store.get().selectedSid === 'za:kidney-l', null, { timeout: 20000 }).catch(() => {});
-    check(await frame.evaluate(() => window.__atlasInternals.store.get().selectedSid) === 'za:kidney-l', 'link #atlas=za:kidney-l: o atlas abre direto no rim');
+    await frame.waitForFunction(() => window.__atlasInternals.store.get().selectedSid === 'za:vh-m-kidney-capsule-l', null, { timeout: 20000 }).catch(() => {});
+    check(await frame.evaluate(() => window.__atlasInternals.store.get().selectedSid) === 'za:vh-m-kidney-capsule-l', 'link #atlas=za:vh-m-kidney-capsule-l: o atlas abre direto no rim');
     check(await app2.page.evaluate(() => !/atlas=/.test(window.location.hash)), 'o hash do link é limpo depois de usado');
     check(app2.errors.length === 0, 'atlas-estudo (link): sem erros de JavaScript' + (app2.errors.length ? ': ' + app2.errors.join(' | ') : ''));
   } finally { await app2.close(); }

@@ -15,9 +15,12 @@
  *   2. orçamento de tokens/dia do Groq: estourado, o Groq não é chamado;
  *   3. Groq (modelo rápido/inteligente por recurso, regra em ai/config.js; a Guia do membro sobe para o
  *      inteligente quando há folga de tokens, ver pickTier);
- *   4. NVIDIA como reserva se o Groq está fora OU o orçamento acabou, quando
+ *   4. Workers AI como reserva se o Groq está fora OU o orçamento acabou, quando a
+ *      flag `workersai_fallback` está ligada (binding AI da Cloudflare, teto próprio
+ *      de neurons; ai/providers/workersai.js);
+ *      depois, NVIDIA como reserva, quando
  *      a flag `nvidia_fallback` está ligada e o provedor configurado (o
- *      orçamento é do Groq: a NVIDIA não entra nele);
+ *      orçamento é do Groq: as reservas não entram nele);
  *   5. último recurso: resposta aproximada do cache (marcada `degraded`).
  *
  * Cada chamada alimenta ai_metrics_daily. Erros de IA têm texto fixo
@@ -28,6 +31,7 @@ import { enforceRateLimit } from '../security.js';
 import * as Groq from './groqClient.js';
 import * as Pool from './providers/poolClient.js';
 import { nvidiaProvider } from './providers/nvidia.js';
+import * as WorkersAi from './providers/workersai.js';
 import { FEATURE_CONFIG, resolveModel } from './config.js';
 import { AiUnavailableError, AI_MESSAGES } from './errors.js';
 import * as Cache from './semanticCache.js';
@@ -36,6 +40,7 @@ import { isEnabled } from '../services/featureFlagService.js';
 
 export const FLAG_ORCHESTRATOR = 'use_orchestrator';
 export const FLAG_NVIDIA_FALLBACK = 'nvidia_fallback';
+export const FLAG_WORKERSAI_FALLBACK = 'workersai_fallback';
 
 /** Qualquer falha ao ler a flag cai no caminho antigo: a IA nunca depende do orquestrador para funcionar. */
 export async function orchestratorEnabled(sql, identity) {
@@ -80,6 +85,16 @@ async function tryNvidia(sql, env, identity, req, feature) {
   try {
     if (!nvidiaReady(env, feature) || !(await isEnabled(sql, FLAG_NVIDIA_FALLBACK, identity))) return null;
     return await Pool.complete(nvidiaProvider, env, sql, req);
+  } catch (err) {
+    return null;
+  }
+}
+
+/** Workers AI como reserva; qualquer problema (flag ilegível, teto, timeout) vira "sem reserva". */
+async function tryWorkersAi(sql, env, identity, req) {
+  try {
+    if (!WorkersAi.configured(env) || !(await isEnabled(sql, FLAG_WORKERSAI_FALLBACK, identity))) return null;
+    return await WorkersAi.complete(env, req);
   } catch (err) {
     return null;
   }
@@ -154,6 +169,7 @@ export async function complete(sql, env, identity, req, opts) {
   }
 
   // 4. Reserva: só quando o problema é de disponibilidade (não de saída inválida).
+  if (!result && failure && failure.aiUnavailable) result = await tryWorkersAi(sql, env, identity, tracked);
   if (!result && failure && failure.aiUnavailable) result = await tryNvidia(sql, env, identity, tracked, feature);
   if (result) return recordSuccess(sql, req, options, result, seen.rateLimited);
 

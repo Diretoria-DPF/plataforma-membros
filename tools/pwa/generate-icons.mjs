@@ -46,7 +46,26 @@ async function render({ file, size, scale, background, opaque }) {
   return file;
 }
 
+// MOB-05: a marca exibida na interface (splash 96 px, blog 112 px, hero da Liga 168 px) vem de uma cópia de 336 px
+// (2x o maior tamanho na tela) em paleta: dezenas de KB no lugar dos 285 KB do original de 500 px, que fica para o
+// crachá, o og:image e o logo dos dados estruturados.
+const MARCAS = [{ file: 'laift-marca-336.png', size: 336 }];
+const MARCA_DIR = path.dirname(SOURCE);
+
+async function renderMarca({ file, size }) {
+  await sharp(SOURCE).resize(size, size, { fit: 'contain', background: TRANSPARENT })
+    .png({ palette: true, quality: 90, compressionLevel: 9, effort: 10 })
+    .toFile(path.join(MARCA_DIR, file));
+  return file;
+}
+
 fs.mkdirSync(OUT_DIR, { recursive: true });
-for (const icon of ICONS) {
-  console.log('gerado', await render(icon));
+const soMarcas = process.argv.includes('--so-marcas');
+if (!soMarcas) {
+  for (const icon of ICONS) {
+    console.log('gerado', await render(icon));
+  }
+}
+for (const marca of MARCAS) {
+  console.log('gerado', await renderMarca(marca));
 }

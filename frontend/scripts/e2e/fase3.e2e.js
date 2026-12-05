@@ -256,7 +256,9 @@ module.exports = async function fase3() {
     const genInput = (lastCall(app, 'apiLearnClinicalGenerateCase') || { args: [] }).args[1];
     check(genInput && genInput.topic === 'Intoxicação por organofosforado', 'geração vai para apiLearnClinicalGenerateCase com o tema');
     check(dialogs.some((m) => m.includes('Novo paciente admitido')) && !dialogs.some((m) => /revis/i.test(m)), 'caso gerado abre sem qualquer aviso de revisão (regra do dono)');
-    check(!/revisad|rascunho|✔/i.test(await clinic.textContent('body')), 'tela do leito sem texto de revisado/rascunho');
+    const leito = await clinic.textContent('body');
+    const achado = /.{0,60}(revisad|rascunho|✔).{0,60}/i.exec(leito);
+    check(!achado, `tela do leito sem texto de revisado/rascunho${achado ? ' (achou: ' + achado[0].replace(/\s+/g, ' ') + ')' : ''}`);
 
     // ---- Acervo ----
     await clinic.click('#btnReturnToBeds');
@@ -318,7 +320,7 @@ module.exports = async function fase3() {
     const synth = await lab.evaluate(() => window.LabPreceptorEngine.processarMensagem('Como sintetizar cafeína?', null, null, false));
     const synthInput = (lastCall(app, 'apiLearnLabPreceptor') || { args: [] }).args[1];
     check(synthInput && synthInput.synthesisTerm === 'cafeina', 'pedido de síntese manda o termo; o cache é do servidor');
-    check(synth.includes('acervo coletivo'), 'resposta do cache do servidor é identificada como tal');
+    check(synth.includes('acervo coletivo'), `resposta do cache do servidor é identificada como tal (${String(synth).slice(0, 160)})`);
     const labCalls = () => app.calls.worker.filter((c) => c.action === 'apiLearnLabPreceptor').length;
     const callsBeforeLocal = labCalls();
     const local = await lab.evaluate(() => window.LabPreceptorEngine.processarMensagem('Como sintetizar aspirina?', null, null, false));

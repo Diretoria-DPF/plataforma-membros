@@ -10,6 +10,7 @@
  */
 import * as C from '../constants.js';
 import * as S from '../security.js';
+import { queryText } from '../dbQuery.js';
 import * as E from '../errors.js';
 import * as Logging from '../logging.js';
 // Moderação da Guia (ADR 0004): regras puras, juiz por LLM e flag.
@@ -88,7 +89,7 @@ export async function listReports(sql, identity, input) {
   const limitIdx = params.length + 1;
   const offsetIdx = params.length + 2;
 
-  const rows = await sql(
+  const rows = await queryText(sql,
     `SELECT r.id AS id, r.category AS category, r.details AS details, r.evidence_excerpt AS evidence_excerpt,
             r.status AS status, r.created_at AS created_at, r.resolved_at AS resolved_at, r.resolution_note AS resolution_note,
             rep.full_name AS reporter_name, rep.username AS reporter_username,
@@ -100,7 +101,7 @@ export async function listReports(sql, identity, input) {
      ORDER BY r.created_at DESC LIMIT $${limitIdx} OFFSET $${offsetIdx}`,
     params.concat([pageSize, offset])
   );
-  const countRows = await sql(`SELECT count(*) AS total FROM profile_reports r ${whereClause}`, params);
+  const countRows = await queryText(sql, `SELECT count(*) AS total FROM profile_reports r ${whereClause}`, params);
 
   // Quem denunciou só aparece para o admin; o moderador decide pelo conteúdo da denúncia (ADR 0010).
   const showReporter = identity.role === C.ROLES.ADMIN;

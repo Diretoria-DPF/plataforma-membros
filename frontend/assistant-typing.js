@@ -127,7 +127,21 @@
     };
   }
 
+  /**
+   * Aviso de espera ("Guia está digitando…"), com o emblema animado da LAIFT ao lado quando o pacote do emblema já
+   * carregou (lazy-bundles: emblema). Mesma assinatura do el() de assistant.js; texto por textContent.
+   */
+  function aviso(doc, tag, className, text) {
+    var node = doc.createElement(tag);
+    node.className = className;
+    node.textContent = text;
+    var emblema = root.LaiftEmblema;
+    if (emblema) node.insertBefore(emblema.criar(doc, { classe: 'lia-typing-emblema', selo: false }), node.firstChild);
+    return node;
+  }
+
   var api = {
+    aviso: aviso,
     CHARS_PER_SECOND: CHARS_PER_SECOND,
     MAX_MS: MAX_MS,
     durationFor: durationFor,

@@ -47,7 +47,7 @@
     { titulo: 'Processo seletivo', texto: 'Inscrições abertas para entrar na Liga.', href: '/processo-seletivo', icone: 'bemvindo' },
   ];
   var LINKS = [
-    ['Termos', '/termos'], ['Privacidade', '/privacidade'], ['Blog', '/blog'],
+    ['Termos', '/termos'], ['Privacidade', '/privacidade'], ['Créditos e licenças', '/licencas'], ['Blog', '/blog'],
     ['Processo seletivo', '/processo-seletivo'], ['Biblioteca', '/biblioteca'], ['Conheça a LAIFT', '/liga'],
   ];
 

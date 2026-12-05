@@ -380,6 +380,28 @@ describe('guardrail de saída', () => {
   });
 });
 
+describe('trechos das coletas do extrator (X4)', () => {
+  const TRECHO = { id: 'k1', source: 'coleta/substancias/chebi/0a/0a11aa22', section: 'Atropina (chebi)', content: 'Atropina: antagonista competitivo dos receptores muscarínicos ("Atropine is a muscarinic antagonist."). Fonte: chebi; licença: CC BY 4.0', url: 'https://www.ebi.ac.uk/chebi/CHEBI:16684', score: 0.9 };
+  const comColeta = () => world({ flags: [...ON, 'library_enabled'], extra: [['FROM kb_chunks', [TRECHO]]] });
+
+  test('no módulo de estudo, o trecho entra no prompt como fonte citável e a resposta cita a origem sem o texto', async () => {
+    global.fetch = jest.fn(async () => groqReply('A atropina compete com a acetilcolina no receptor muscarínico [1].'));
+    const res = await invoke(comColeta(), ask(QUESTION, { context: { module: 'farmacologia' } }), MEMBER, { memoryProvider: async () => ({ used: false, items: [] }) });
+    const prompt = sentBody().messages[0].content;
+    expect(prompt).toContain('Atropine is a muscarinic antagonist.');
+    expect(prompt).toContain('Coleta do extrator');
+    expect(res.sources).toEqual([expect.objectContaining({ ref: 1, title: 'Atropina (chebi)', url: 'https://www.ebi.ac.uk/chebi/CHEBI:16684' })]);
+    expect(res.sources[0].trecho).toBeUndefined();
+  });
+
+  test('sem módulo de estudo, a base das coletas nem é consultada', async () => {
+    global.fetch = jest.fn(async () => groqReply(REPLY));
+    const sql = comColeta();
+    await invoke(sql, ask(QUESTION), MEMBER, { memoryProvider: async () => ({ used: false, items: [] }) });
+    expect(callsMatching(sql, 'FROM kb_chunks')).toHaveLength(0);
+  });
+});
+
 describe('fontes da Biblioteca', () => {
   const withLibrary = (extra) => world({ flags: [...ON, 'library_enabled'], library: [ARTICLE], ...extra });
 

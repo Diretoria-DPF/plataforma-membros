@@ -47,6 +47,15 @@ async function ensureAxe(page) {
 }
 
 /**
+ * Espera a tela de abertura (splash.js) sair. Ela fica no mínimo 900 ms e some por um timer, não por animação: num
+ * runner lento o fluxo chega ao axe com a splash ainda na frente (ou no fade de saída), e o axe mede o contraste do
+ * texto dela misturado ao fundo. O teto é o SAFETY_MS da splash (4 s) com folga.
+ */
+async function waitSplashGone(page) {
+  await page.waitForFunction(() => !document.querySelector('.splash'), null, { timeout: 6000 }).catch(() => {});
+}
+
+/**
  * Espera as animações finitas em andamento (ex.: panel-enter, fade de 280 ms ao abrir uma seção).
  * Durante o fade a opacidade é parcial e o axe calcula contraste com o texto misturado ao fundo,
  * dando um falso positivo. Animações infinitas (respiração da Guia, partículas) não são esperadas.
@@ -74,6 +83,7 @@ async function axeGate(page, where, { enforce = true } = {}) {
     return [];
   }
   await ensureAxe(page);
+  await waitSplashGone(page);
   await waitFiniteAnimations(page);
   const found = await page.evaluate(runAxeInPage, WCAG_TAGS);
   const blocking = found.filter((v) => BLOCKING_IMPACTS.has(v.impact));

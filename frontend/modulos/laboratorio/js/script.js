@@ -6,9 +6,7 @@
 (function() {
   'use strict';
 
-  // =========================================================================
   // 1. SISTEMA DE TELEMETRIA E DIAGNÓSTICO
-  // =========================================================================
   const relatorioErros = [];
   window.addEventListener('error', function(e) {
     relatorioErros.push(`[ERRO] ${e.message} (Linha: ${e.lineno})`);
@@ -21,9 +19,7 @@
     }
   });
 
-  // =========================================================================
   // 2. SISTEMA DE ÁUDIO SINTÉTICO (Web Audio API)
-  // =========================================================================
   let audioCtx = null;
   function initAudio() {
     if (!audioCtx) {
@@ -72,9 +68,7 @@
     }
   }
 
-  // =========================================================================
   // 3. TABELAS FÍSICO-QUÍMICAS E GATEWAYS
-  // =========================================================================
   // Registro de formulações: agora pela ponte da plataforma
   // (window.LaiftApi → apiLearnRecordLabFormulation), não mais pelo Apps Script.
   const h = LaiftDom.h;
@@ -135,15 +129,11 @@
 
   const PRECIP_TABLE = LQ.PRECIP_TABLE;
 
-  // =========================================================================
   // 4. MOTOR DE BANCO DE DADOS LOCAL (IndexedDB)
-  // =========================================================================
   // Cache local em IndexedDB: js/lab-cache-local.js (extraído na O3, mesmo comportamento).
   const DB_CACHE = window.LabCacheLocal.criarCacheLocal(window.indexedDB || null);
 
-  // =========================================================================
   // 5. ESTADO GLOBAL DO LABORATÓRIO
-  // =========================================================================
   const sys = {
     maxVol: 250,
     vol: 0,
@@ -262,9 +252,7 @@
     return vendorCarga[nome];
   }
 
-  // =========================================================================
   // 6. VISUALIZADOR 2D HÍBRIDO & 3D (BLINDADO CONTRA ERRO NO 3DMOL)
-  // =========================================================================
   function initSmilesDrawer() {
     try {
       if (typeof SmilesDrawer !== 'undefined' && !smilesDrawerInstance) {
@@ -409,7 +397,9 @@
     ctx.fillText(sTrunc, canvas.width / 2, 128);
   }
 
+  let geracaoImagem = 0; // o erro de uma imagem antiga não troca a imagem da molécula atual
   function carregarImagemExterna(smiles, nomeExibicao, pubchemQuery, formula, peso) {
+    const geracao = ++geracaoImagem;
     const canvas = document.getElementById('moleculeCanvas');
     const imgEl = document.getElementById('moleculeImg');
     const termo = pubchemQuery || nomeExibicao || smiles;
@@ -424,7 +414,9 @@
       const urlPubChem = `https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/${encodeURIComponent(termo)}/PNG?image_size=280x150`;
 
       imgEl.onerror = function() {
+        if (geracao !== geracaoImagem) return;
         imgEl.onerror = function() {
+          if (geracao !== geracaoImagem) return;
           imgEl.style.display = 'none';
           imgEl.removeAttribute('data-active');
           if (canvas && modoVisualizacao === '2D') canvas.style.display = 'block';
@@ -499,9 +491,16 @@
     }
   }
 
+  // Só o pedido mais recente desenha: com o SmilesDrawer ainda baixando, um pedido antigo que esperava podia rodar
+  // depois do atual e deixar na tela a estrutura da molécula anterior.
+  let pedidoEstrutura = 0;
   function desenharEstruturaSmiles(smiles, nomeExibicao, pubchemQuery, formula, peso) {
-    if (smiles && smiles !== '--' && typeof SmilesDrawer === 'undefined' && !vendorFim.smiles) {
-      carregarVendor('smiles').then(() => desenharEstruturaSmiles(smiles, nomeExibicao, pubchemQuery, formula, peso));
+    const pedido = ++pedidoEstrutura;
+    // Misturas e sais (SMILES com ".") não usam o SmilesDrawer: vão direto para a imagem, sem esperar a biblioteca.
+    if (smiles && smiles !== '--' && !smiles.includes('.') && typeof SmilesDrawer === 'undefined' && !vendorFim.smiles) {
+      carregarVendor('smiles').then(() => {
+        if (pedido === pedidoEstrutura) desenharEstruturaSmiles(smiles, nomeExibicao, pubchemQuery, formula, peso);
+      });
       return;
     }
     const canvas = document.getElementById('moleculeCanvas');
@@ -526,11 +525,13 @@
     if (placeholder) placeholder.style.display = 'none';
 
     let desenhouComSucesso = false;
+    let reservaPedida = false; // o erro do SmilesDrawer já pede a imagem de reserva; não pedir de novo abaixo
 
     if (typeof SmilesDrawer !== 'undefined' && !smiles.includes('.')) {
       try {
         initSmilesDrawer();
         SmilesDrawer.parse(smiles, function(tree) {
+          if (pedido !== pedidoEstrutura) return;
           if (modoVisualizacao === '2D') {
             canvas.style.display = 'block';
             if (imgEl) {
@@ -541,14 +542,15 @@
           smilesDrawerInstance.draw(tree, 'moleculeCanvas', 'dark', false);
           desenhouComSucesso = true;
         }, function() {
-          carregarImagemExterna(smiles, nomeExibicao, pubchemQuery, formula, peso);
+          reservaPedida = true;
+          if (pedido === pedidoEstrutura) carregarImagemExterna(smiles, nomeExibicao, pubchemQuery, formula, peso);
         });
       } catch (err) {
         console.warn('[SmilesDrawer] Erro:', err);
       }
     }
 
-    if (!desenhouComSucesso) {
+    if (!desenhouComSucesso && !reservaPedida) {
       carregarImagemExterna(smiles, nomeExibicao, pubchemQuery, formula, peso);
     }
 
@@ -653,9 +655,7 @@
 
   window.atualizarInspecaoMolecular = atualizarInspecaoMolecular;
 
-  // =========================================================================
   // 7. DOSSIÊ TÉCNICO MULTIBASES (PUBCHEM / CHEBI / WIKIDATA)
-  // =========================================================================
   window.abrirDossieCompostoAtual = async function() {
     const btn = document.getElementById('btnDossieLab');
     const nome = (btn ? btn.getAttribute('data-composto') : null) || compostoAtualParaDossie;
@@ -759,9 +759,7 @@
     }
   }
 
-  // =========================================================================
   // 8. VERIFICAÇÃO UNIFICADA DE SÍNTESE E REAÇÕES
-  // =========================================================================
   // Andamento por reação (reagente limitante, tempo simulado e faixa de temperatura: ver lab-quimica.js).
   const sinteseEstado = new Map();
   const sinteseAviso = new Map();
@@ -830,9 +828,7 @@
     return mudou;
   }
 
-  // =========================================================================
   // 9. CHAT DO PRECEPTOR COM IA
-  // =========================================================================
   window.toggleLabChat = function() {
     const drawer = document.getElementById('labChatDrawer');
     if (drawer) {
@@ -948,9 +944,7 @@
     }
   }
 
-  // =========================================================================
   // 10. SISTEMA DE MISSÕES E ROTEIROS PRÁTICOS
-  // =========================================================================
   // Missões e progresso: js/lab-missoes.js (extraído na O3, mesmo comportamento).
   const missoes = window.LabMissoes.MISSOES;
   const leituraMissao = () => window.LabMissoes.leituraDaBancada(sys, calcularpH, reacoesCatalogadas);
@@ -1005,9 +999,7 @@
     }
   }
 
-  // =========================================================================
   // 11. SEGURANÇA, RESET E CONTROLE DE VIDRARIA
-  // =========================================================================
   function dispararAlerta(titulo, msg) {
     if (window.pararAdicao) window.pararAdicao();
     window.setModoTermico('ambiente');
@@ -1100,29 +1092,30 @@
     if (!sel || !vessel) return;
 
     const v = sel.value;
+    // Proporção da vidraria (--kw/--kh) sobre o tamanho-base da tela (lab-leiaute.css)
     vessel.className = 'glass-vessel';
     sys.isClosed = false;
 
     if (v === 'tubo_20') {
       sys.maxVol = 20;
       vessel.classList.add('vessel-beaker');
-      vessel.style.width = '55px';
-      vessel.style.height = '180px';
+      vessel.style.setProperty('--kw', '0.29');
+      vessel.style.setProperty('--kh', '0.78');
     } else if (v === 'becker_250') {
       sys.maxVol = 250;
       vessel.classList.add('vessel-beaker');
-      vessel.style.width = '190px';
-      vessel.style.height = '230px';
+      vessel.style.setProperty('--kw', '1');
+      vessel.style.setProperty('--kh', '1');
     } else if (v === 'becker_1000') {
       sys.maxVol = 1000;
       vessel.classList.add('vessel-beaker');
-      vessel.style.width = '230px';
-      vessel.style.height = '260px';
+      vessel.style.setProperty('--kw', '1.21');
+      vessel.style.setProperty('--kh', '1.13');
     } else if (v === 'erlen_250') {
       sys.maxVol = 250;
       vessel.classList.add('vessel-flask');
-      vessel.style.width = '190px';
-      vessel.style.height = '230px';
+      vessel.style.setProperty('--kw', '1');
+      vessel.style.setProperty('--kh', '1');
       sys.isClosed = true;
     }
 
@@ -1132,9 +1125,7 @@
     log(`Vidraria em uso: ${v.replace(/_/g,' ')} (${sys.maxVol} mL)`, 'log-info');
   }
 
-  // =========================================================================
   // 12. ANIMAÇÃO DE ADIÇÃO E DESPEJO
-  // =========================================================================
   function animarDespejo(modo) {
     const zone = document.getElementById('glasswareZone');
     if (!zone) return;
@@ -1213,9 +1204,7 @@
     pararAnimacaoJato();
   }
 
-  // =========================================================================
   // 13. CINÉTICA REACIONAL, EQUILÍBRIO E FENÔMENOS DE BANCADA
-  // =========================================================================
   function processarCarga(reag, qtdAdd) {
     if (qtdAdd <= 0 || sys.shattered) return;
     reagentesAdicionados.add(reag);
@@ -1343,9 +1332,7 @@
     }
   }
 
-  // =========================================================================
   // 14. pH, RENDERIZAÇÃO DA BANCADA E HUD ANALÍTICO
-  // =========================================================================
   function calcularpH() {
     return LQ.calcularPH(sys.especies, sys.vol);
   }
@@ -1500,9 +1487,7 @@
     log('Curva de titulação/pH resetada.');
   }
 
-  // =========================================================================
   // 15. LOOP TÉRMICO E CONTROLES FÍSICOS
-  // =========================================================================
   window.setVelocidade = function(v) {
     velocidadeTempo = v;
     document.querySelectorAll('.btn-time').forEach(b => b.classList.remove('active-btn'));
@@ -1609,9 +1594,7 @@
     guiaAtualizar();
   }
 
-  // =========================================================================
   // 16. CATÁLOGO DE REAGENTES DINÂMICO
-  // =========================================================================
   function construirCatalogo() {
     const grupos = [
       ['💊 Precursores & Síntese Farmacêutica', [
@@ -1728,9 +1711,7 @@
     }
   }
 
-  // =========================================================================
   // 17. CONTROLES DE INTERFACE, MODAIS E EXPORTAÇÃO GLOBAL
-  // =========================================================================
   // Unidade da quantidade conforme o reagente selecionado (g, mL).
   function atualizarUnidadeQuantidade() {
     const el = document.getElementById('qtdUnidade');
@@ -1822,9 +1803,9 @@
   window.consultarDadosPubChem = consultarDadosPubChem;
   window.catalogarFormulacaoNoBanco = catalogarFormulacaoNoBanco;
 
-  // =========================================================================
   // 18. INTEGRAÇÃO BIDIRECIONAL COM O ESTÚDIO 3D (BROADCASTCHANNEL, IFRAME & LOCALSTORAGE)
-  // =========================================================================
+
+  window.abrirReacoes = function() { window.location.href = 'reacoes/index.html'; };
 
   window.abrirStudio = function() {
     const modal = document.getElementById('studioIframeModal');
@@ -1918,9 +1899,7 @@
     }
   });
 
-  // =========================================================================
   // 19. LIGAÇÕES DE INTERFACE (sem handlers inline — preparo da CSP)
-  // =========================================================================
   window.fecharDossieLab = function() {
     const modal = document.getElementById('dossieLabModal');
     if (modal) modal.style.display = 'none';
@@ -1930,7 +1909,7 @@
   // (ver ../shared/safe-dom.js). O chat do preceptor (lab-preceptor.js)
   // entra com enviarDuvidaRapida/limparChatPreceptor.
   LaiftDom.delegateActions(document, [
-    'toggleLabFullscreen', 'abrirStudio', 'fecharStudio', 'abrirManual', 'fecharManual',
+    'toggleLabFullscreen', 'abrirStudio', 'abrirReacoes', 'fecharStudio', 'abrirManual', 'fecharManual',
     'iniciarAdicao', 'pararAdicao', 'desfazerAcao', 'setModoTermico', 'toggleAgitador',
     'resetarLaboratorio', 'toggleLabChat', 'toggleFoco', 'switchRightTab', 'setModoVisualizacao',
     'abrirDossieCompostoAtual', 'fecharDossieLab', 'limparCurvaPH', 'limparRegistro',
@@ -1980,9 +1959,7 @@
     if (drawer && drawer.style.display === 'flex') drawer.style.display = 'none';
   });
 
-  // =========================================================================
   // 20. INICIALIZAÇÃO SEQUENCIAL
-  // =========================================================================
   construirCatalogo();
   atualizarUnidadeQuantidade();
   resetarLaboratorio();
@@ -2028,7 +2005,11 @@
   }
   initSmilesDrawer();
 
+  // Redesenho de segurança do reagente inicial. Só vale se nada foi desenhado depois de agendado: antes ele passava por
+  // cima da molécula que a pessoa (ou o teste) abriu nesses 150 ms.
+  const pedidoNoBoot = pedidoEstrutura;
   setTimeout(() => {
+    if (pedidoEstrutura !== pedidoNoBoot) return;
     const sel = getSelectedReagent();
     if (sel) atualizarInspecaoMolecular(sel);
   }, 150);
@@ -2038,5 +2019,8 @@
   log('Bancada pronta. Escolha um reagente, informe a quantidade e toque em Adicionar.', 'log-info');
   const faixaBoot = document.getElementById('faixaBoot');
   if (faixaBoot) faixaBoot.remove();
+  // Painel do processo (painel/lab-processo.js): depois da abertura, fora da carga inicial; só lê o estado.
+  window.labInfoEspecie = infoDaEspecie;
+  setTimeout(() => { const s = document.createElement('script'); s.src = 'painel/lab-processo.js'; document.head.appendChild(s); }, 600);
 
 })();

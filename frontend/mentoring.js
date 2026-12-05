@@ -17,7 +17,7 @@
     mentee: { pending: 'Aguardando resposta', active: 'Mentoria ativa', declined: 'Pedido recusado', ended: 'Encerrada' },
     mentor: { pending: 'Pedido recebido', active: 'Mentoria ativa', declined: 'Pedido recusado por você', ended: 'Encerrada' },
   };
-  var MODULE_LABELS = { farmacologia: 'Farmacologia', toxicologia: 'Toxicologia', clinica: 'Clínica', laboratorio: 'Laboratório', anatomia: 'Anatomia' };
+  var MODULE_LABELS = { farmacologia: 'Farmacologia', toxicologia: 'Toxicologia', clinica: 'Clínica', laboratorio: 'Laboratório', anatomia: 'Anatomia', laminas: 'Microscópio' };
   var NO_CONNECTION_HINT = 'Para conversar, conecte-se com esta pessoa em Mensagens (pedido por nome de usuário).';
   var busy = false;
   var wired = false;

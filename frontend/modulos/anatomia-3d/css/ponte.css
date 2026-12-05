@@ -1,0 +1,44 @@
+/*
+ * Plataforma de Membros LAIFT
+ * © 2026 Daniel Pires Francisco. Todos os direitos reservados.
+ * Licença proprietária: ver LICENSE na raiz do repositório.
+ */
+/* ponte.css — modo Substâncias (js/modes/ponte.js): resumo em números, busca, trilha de etapas e listas com nível.
+   Só lê as variáveis --laift-* e --module-accent (tema claro e escuro vêm dos tokens). Alvos de toque de 44 px. */
+.ponte { display: flex; flex-direction: column; gap: 10px; }
+.ponte-resumo { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; }
+.ponte-resumo div { background: var(--laift-surface-alt); border-radius: var(--laift-radius-sm); padding: 8px 6px; text-align: center; }
+.ponte-resumo b { display: block; font-size: 22px; line-height: 1.1; color: var(--laift-text); }
+.ponte-resumo span { font-size: 13px; color: var(--laift-muted); }
+.ponte-rotulo { font-weight: 600; font-size: 14px; color: var(--laift-text); }
+.ponte-busca { min-height: var(--laift-touch, 44px); font-size: 16px; padding: 8px 12px; border: 1px solid var(--laift-border); border-radius: var(--laift-radius-sm); background: var(--laift-bg); color: var(--laift-text); width: 100%; }
+.ponte-resultados { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 4px; }
+.ponte-opcao { width: 100%; min-height: var(--laift-touch, 44px); text-align: left; padding: 8px 12px; border: 1px solid var(--laift-border); border-radius: var(--laift-radius-sm); background: var(--laift-surface); color: var(--laift-text); font: inherit; cursor: pointer; }
+.ponte-opcao:hover, .ponte-opcao:focus-visible { border-color: var(--module-accent); }
+.ponte-trilha { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 4px; }
+.ponte-trilha button { min-height: var(--laift-touch, 44px); border: 1px solid var(--laift-border); border-radius: var(--laift-radius-sm); background: var(--laift-surface); color: var(--laift-text); font-weight:600;font-size:13px;line-height:1.2;font-family:inherit; cursor: pointer; padding: 4px; display: flex; flex-direction: column; align-items: center; justify-content: center; }
+.ponte-trilha button small { font-weight: 400; font-size: 12px; color: var(--laift-muted); }
+.ponte-trilha button[aria-current="step"] { background: var(--module-accent); border-color: var(--module-accent); color: #fff; }
+.ponte-trilha button[aria-current="step"] small { color: #fff; }
+.ponte-trilha button:disabled { opacity: .5; cursor: default; }
+.ponte-lista { list-style: none; margin: 0; padding: 0; }
+.ponte-linha { display: flex; align-items: center; gap: 10px; padding: 8px 0; border-bottom: 1px solid var(--laift-border); }
+.ponte-linha-txt { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px; }
+.ponte-nome { color: var(--laift-text); overflow-wrap: anywhere; }
+.ponte-linha small, .ponte-ik, .ponte-sem3d { color: var(--laift-muted); font-size: 13px; overflow-wrap: anywhere; }
+.ponte-barra { display: block; height: 6px; border-radius: 3px; background: var(--module-accent); }
+.ponte-ver { min-height: var(--laift-touch, 44px); padding: 6px 12px; border: 1px solid var(--module-accent); border-radius: var(--laift-radius-sm); background: transparent; color: var(--laift-text); font-weight:600;font-size:13px;font-family:inherit; cursor: pointer; white-space: nowrap; }
+.ponte-vazio { color: var(--laift-muted); margin: 0; }
+.ponte-legenda { font-size: 13px; color: var(--laift-muted); margin: 0; display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.ponte-tom { display: inline-flex; align-items: center; gap: 4px; }
+.ponte-tom::before { content: ""; width: 12px; height: 12px; border-radius: 3px; background: var(--tom); }
+.ponte-status { font-size: 13px; color: var(--laift-muted); margin: 0; min-height: 1.2em; }
+.ponte-fontes summary { min-height: var(--laift-touch, 44px); display: flex; align-items: center; cursor: pointer; font-weight: 600; color: var(--laift-text); }
+.ponte-fontes ul { margin: 0; padding-left: 18px; font-size: 13px; color: var(--laift-muted); }
+@media (prefers-reduced-motion: no-preference) { .ponte-barra { transition: width .3s ease; } }
+.ponte-titulo { margin: 0; font-size: 20px; line-height: 1.15; color: var(--laift-text); overflow-wrap: anywhere; }
+.ponte-atomico-fig { margin: 8px 0 0; display: flex; flex-direction: column; gap: 8px; }
+.ponte-atomico-tela { width: 100%; aspect-ratio: 1 / 1; max-height: 420px; background: #0b1220; border-radius: var(--laift-radius-md); touch-action: none; cursor: grab; }
+.ponte-atomico-tela:focus-visible { outline: 3px solid var(--module-accent); outline-offset: 2px; }
+.ponte-atomico-fig figcaption { font-size: 13px; color: var(--laift-muted); line-height: 1.45; }
+.ponte-atomico-fig figcaption strong { color: var(--laift-text); }

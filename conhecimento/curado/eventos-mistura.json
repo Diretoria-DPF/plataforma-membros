@@ -1,0 +1,455 @@
+{
+ "versao": 1,
+ "nota": "Regras gerais do que acontece ao misturar classes de substâncias; cada regra aponta as reações do banco do Laboratório que a exemplificam.",
+ "eventos": [
+  {
+   "id": "metal-alcalino-agua",
+   "a": [
+    "metal alcalino (grupo 1)"
+   ],
+   "b": [
+    "água"
+   ],
+   "oQueAcontece": "O metal reduz a água: forma o hidróxido do metal e libera gás hidrogênio. A violência cresce do lítio ao césio.",
+   "produtos": "hidróxido (base forte) + H2",
+   "sinais": "efervescência; o metal se move na superfície; com potássio e mais pesados o H2 pode inflamar",
+   "energia": "muito exotérmica",
+   "seguranca": "usar pequenas quantidades, protetor facial; nunca em recipiente fechado",
+   "exemplo": "2 Na + 2 H2O -> 2 NaOH + H2",
+   "reacoesDoBanco": [],
+   "fontes": [
+    "lee (química descritiva do grupo correspondente; conferir capítulo e página no exemplar)"
+   ],
+   "conferir": true
+  },
+  {
+   "id": "metal-alcalinoterroso-agua",
+   "a": [
+    "metal alcalinoterroso (grupo 2)"
+   ],
+   "b": [
+    "água"
+   ],
+   "oQueAcontece": "Cálcio, estrôncio e bário reagem com água fria; magnésio só com água quente ou vapor; berílio não reage.",
+   "produtos": "hidróxido + H2",
+   "sinais": "efervescência mais lenta que a dos alcalinos",
+   "energia": "exotérmica",
+   "seguranca": "—",
+   "exemplo": "Ca + 2 H2O -> Ca(OH)2 + H2",
+   "reacoesDoBanco": [],
+   "fontes": [
+    "lee (química descritiva do grupo correspondente; conferir capítulo e página no exemplar)"
+   ],
+   "conferir": true
+  },
+  {
+   "id": "metal-ativo-acido",
+   "a": [
+    "metal mais ativo que o hidrogênio (ex.: Mg, Zn, Fe)"
+   ],
+   "b": [
+    "ácido não oxidante (HCl, H2SO4 diluído)"
+   ],
+   "oQueAcontece": "O metal é oxidado e o H+ do ácido é reduzido a gás hidrogênio (série de reatividade).",
+   "produtos": "sal do metal + H2",
+   "sinais": "efervescência; o metal se dissolve",
+   "energia": "exotérmica",
+   "seguranca": "H2 inflamável: ventilação",
+   "exemplo": "Zn + 2 HCl -> ZnCl2 + H2",
+   "reacoesDoBanco": [],
+   "fontes": [
+    "lee (química descritiva do grupo correspondente; conferir capítulo e página no exemplar)"
+   ],
+   "conferir": true
+  },
+  {
+   "id": "metal-sal-deslocamento",
+   "a": [
+    "metal mais reativo"
+   ],
+   "b": [
+    "solução de sal de metal menos reativo"
+   ],
+   "oQueAcontece": "Oxirredução por deslocamento: o metal mais reativo passa à solução e o menos reativo se deposita.",
+   "produtos": "sal do metal mais reativo + metal menos reativo",
+   "sinais": "depósito metálico; muda a cor da solução",
+   "energia": "exotérmica",
+   "seguranca": "—",
+   "exemplo": "Zn + CuSO4 -> ZnSO4 + Cu",
+   "reacoesDoBanco": [
+    "zinco-sulfato-cobre"
+   ],
+   "fontes": [
+    "lee (química descritiva do grupo correspondente; conferir capítulo e página no exemplar)",
+    "lab: reacoes-dados.js (zinco-sulfato-cobre)"
+   ],
+   "conferir": true
+  },
+  {
+   "id": "metal-nao-metal",
+   "a": [
+    "metal"
+   ],
+   "b": [
+    "não metal (halogênio, O, S)"
+   ],
+   "oQueAcontece": "Diferença grande de eletronegatividade (acima de ~1,7 na escala de Pauling): elétrons passam do metal ao não metal e forma-se composto iônico.",
+   "produtos": "sal iônico (haleto, óxido, sulfeto)",
+   "sinais": "chama, brilho ou fumaça; sólido cristalino",
+   "energia": "exotérmica",
+   "seguranca": "halogênios são tóxicos e corrosivos",
+   "exemplo": "2 Na + Cl2 -> 2 NaCl",
+   "reacoesDoBanco": [],
+   "fontes": [
+    "lee (química descritiva do grupo correspondente; conferir capítulo e página no exemplar)"
+   ],
+   "conferir": true
+  },
+  {
+   "id": "nao-metal-nao-metal",
+   "a": [
+    "não metal"
+   ],
+   "b": [
+    "não metal"
+   ],
+   "oQueAcontece": "Diferença pequena de eletronegatividade: os átomos compartilham elétrons e formam molécula covalente (polar se a diferença for intermediária).",
+   "produtos": "composto molecular (ex.: H2O, CH4, HCl, NH3)",
+   "sinais": "depende do caso; muitas precisam de energia de ativação (faísca, calor, catalisador)",
+   "energia": "variável",
+   "seguranca": "misturas H2/O2 e H2/Cl2 são explosivas",
+   "exemplo": "2 H2 + O2 -> 2 H2O",
+   "reacoesDoBanco": [
+    "combustao-metano"
+   ],
+   "fontes": [
+    "lee (química descritiva do grupo correspondente; conferir capítulo e página no exemplar)",
+    "lab: reacoes-dados.js (combustao-metano)"
+   ],
+   "conferir": true
+  },
+  {
+   "id": "oxido-metalico-agua",
+   "a": [
+    "óxido de metal (básico)"
+   ],
+   "b": [
+    "água"
+   ],
+   "oQueAcontece": "Óxidos de metais alcalinos e alcalinoterrosos reagem com água e formam bases.",
+   "produtos": "hidróxido",
+   "sinais": "aquecimento (cal virgem + água)",
+   "energia": "exotérmica",
+   "seguranca": "CaO + água aquece muito",
+   "exemplo": "CaO + H2O -> Ca(OH)2",
+   "reacoesDoBanco": [],
+   "fontes": [
+    "lee (química descritiva do grupo correspondente; conferir capítulo e página no exemplar)"
+   ],
+   "conferir": true
+  },
+  {
+   "id": "oxido-nao-metal-agua",
+   "a": [
+    "óxido de não metal (ácido)"
+   ],
+   "b": [
+    "água"
+   ],
+   "oQueAcontece": "Óxidos de não metais formam ácidos com água (origem da chuva ácida).",
+   "produtos": "oxoácido",
+   "sinais": "pH cai",
+   "energia": "exotérmica (SO3 muito)",
+   "seguranca": "SO3 + água: névoa ácida",
+   "exemplo": "SO3 + H2O -> H2SO4; CO2 + H2O <=> H2CO3",
+   "reacoesDoBanco": [],
+   "fontes": [
+    "lee (química descritiva do grupo correspondente; conferir capítulo e página no exemplar)"
+   ],
+   "conferir": true
+  },
+  {
+   "id": "acido-base",
+   "a": [
+    "ácido"
+   ],
+   "b": [
+    "base (hidróxido)"
+   ],
+   "oQueAcontece": "Neutralização: H+ + OH- formam água; sobra o sal dos íons restantes.",
+   "produtos": "sal + água",
+   "sinais": "aquecimento; mudança de cor do indicador; pH vai a ~7 (ácido forte + base forte)",
+   "energia": "exotérmica (~ -57 kJ por mol de água, ácido e base fortes; conferir)",
+   "seguranca": "diluir sempre o ácido na água, nunca o contrário",
+   "exemplo": "HCl + NaOH -> NaCl + H2O",
+   "reacoesDoBanco": [
+    "neutralizacao-hcl-naoh",
+    "cloridrato-lidocaina"
+   ],
+   "fontes": [
+    "lee (química descritiva do grupo correspondente; conferir capítulo e página no exemplar)",
+    "lab: reacoes-dados.js (neutralizacao-hcl-naoh, cloridrato-lidocaina)"
+   ],
+   "conferir": true
+  },
+  {
+   "id": "acido-carbonato",
+   "a": [
+    "ácido"
+   ],
+   "b": [
+    "carbonato ou bicarbonato"
+   ],
+   "oQueAcontece": "O ácido protona o carbonato; o ácido carbônico formado se decompõe em CO2 e água.",
+   "produtos": "sal + CO2 + água",
+   "sinais": "efervescência (CO2)",
+   "energia": "levemente endo ou exotérmica",
+   "seguranca": "espuma pode transbordar",
+   "exemplo": "NaHCO3 + HCl -> NaCl + H2O + CO2",
+   "reacoesDoBanco": [
+    "bicarbonato-hcl"
+   ],
+   "fontes": [
+    "lee (química descritiva do grupo correspondente; conferir capítulo e página no exemplar)",
+    "lab: reacoes-dados.js (bicarbonato-hcl)"
+   ],
+   "conferir": true
+  },
+  {
+   "id": "dupla-troca-precipitado",
+   "a": [
+    "solução de sal"
+   ],
+   "b": [
+    "solução de outro sal"
+   ],
+   "oQueAcontece": "Se a combinação cruzada dos íons forma um sal pouco solúvel, ele precipita (regras de solubilidade).",
+   "produtos": "precipitado + sal solúvel",
+   "sinais": "turvação e sólido colorido ou branco",
+   "energia": "pequena",
+   "seguranca": "alguns precipitados são tóxicos (sais de chumbo, bário)",
+   "exemplo": "AgNO3 + NaCl -> AgCl(s) + NaNO3",
+   "reacoesDoBanco": [
+    "precipitacao-agcl"
+   ],
+   "fontes": [
+    "lee (química descritiva do grupo correspondente; conferir capítulo e página no exemplar)",
+    "lab: reacoes-dados.js (precipitacao-agcl)"
+   ],
+   "conferir": true
+  },
+  {
+   "id": "oxidante-redutor",
+   "a": [
+    "oxidante forte (KMnO4, K2Cr2O7, H2O2)"
+   ],
+   "b": [
+    "redutor (Fe2+, álcoois, compostos orgânicos)"
+   ],
+   "oQueAcontece": "Transferência de elétrons; a cor do oxidante muda ao ser reduzido (ex.: permanganato violeta -> Mn2+ quase incolor em meio ácido).",
+   "produtos": "espécies reduzidas e oxidadas",
+   "sinais": "mudança de cor; calor",
+   "energia": "exotérmica",
+   "seguranca": "oxidantes fortes + orgânicos podem inflamar",
+   "exemplo": "MnO4- + 5 Fe2+ + 8 H+ -> Mn2+ + 5 Fe3+ + 4 H2O",
+   "reacoesDoBanco": [
+    "permanganato-ferro",
+    "oxidacao-etanal"
+   ],
+   "fontes": [
+    "lee (química descritiva do grupo correspondente; conferir capítulo e página no exemplar)",
+    "lab: reacoes-dados.js (permanganato-ferro, oxidacao-etanal)"
+   ],
+   "conferir": true
+  },
+  {
+   "id": "combustao",
+   "a": [
+    "combustível orgânico"
+   ],
+   "b": [
+    "oxigênio"
+   ],
+   "oQueAcontece": "Oxidação completa a CO2 e água (com pouco O2: CO e fuligem).",
+   "produtos": "CO2 + H2O",
+   "sinais": "chama, calor, luz",
+   "energia": "muito exotérmica",
+   "seguranca": "CO é tóxico; ventilação",
+   "exemplo": "CH4 + 2 O2 -> CO2 + 2 H2O",
+   "reacoesDoBanco": [
+    "combustao-metano"
+   ],
+   "fontes": [
+    "lee (química descritiva do grupo correspondente; conferir capítulo e página no exemplar)",
+    "lab: reacoes-dados.js (combustao-metano)"
+   ],
+   "conferir": true
+  },
+  {
+   "id": "ion-metalico-ligante",
+   "a": [
+    "íon de metal de transição (Cu2+, Fe3+, Co2+)"
+   ],
+   "b": [
+    "ligante (NH3, H2O, CN-, EDTA)"
+   ],
+   "oQueAcontece": "O ligante doa pares de elétrons ao metal e forma complexo de coordenação, em geral colorido.",
+   "produtos": "complexo",
+   "sinais": "mudança de cor (ex.: Cu2+ azul-claro -> azul intenso com amônia)",
+   "energia": "pequena",
+   "seguranca": "cianeto é muito tóxico",
+   "exemplo": "[Cu(H2O)6]2+ + 4 NH3 -> [Cu(NH3)4(H2O)2]2+ + 4 H2O",
+   "reacoesDoBanco": [
+    "complexo-tetra-amin-cobre"
+   ],
+   "fontes": [
+    "lee (química descritiva do grupo correspondente; conferir capítulo e página no exemplar)",
+    "lab: reacoes-dados.js (complexo-tetra-amin-cobre)"
+   ],
+   "conferir": true
+  },
+  {
+   "id": "acido-alcool",
+   "a": [
+    "ácido carboxílico"
+   ],
+   "b": [
+    "álcool"
+   ],
+   "oQueAcontece": "Esterificação de Fischer: catalisada por ácido, reversível; retirar a água desloca para o éster.",
+   "produtos": "éster + água",
+   "sinais": "odor frutado",
+   "energia": "pequena",
+   "seguranca": "ácido sulfúrico concentrado como catalisador é corrosivo",
+   "exemplo": "CH3COOH + C2H5OH <=> CH3COOC2H5 + H2O",
+   "reacoesDoBanco": [
+    "esterificacao-fischer"
+   ],
+   "fontes": [
+    "solomons (reação correspondente; conferir capítulo no exemplar)",
+    "lab: reacoes-dados.js (esterificacao-fischer)"
+   ],
+   "conferir": true
+  },
+  {
+   "id": "anidrido-fenol-amina",
+   "a": [
+    "anidrido ou haleto de acila"
+   ],
+   "b": [
+    "álcool, fenol ou amina"
+   ],
+   "oQueAcontece": "Acilação: o nucleófilo ataca a carbonila e forma éster ou amida (base da síntese do AAS e do paracetamol).",
+   "produtos": "éster ou amida + ácido",
+   "sinais": "aquecimento; cristalização do produto",
+   "energia": "exotérmica",
+   "seguranca": "anidrido e haleto de acila são corrosivos",
+   "exemplo": "ácido salicílico + anidrido acético -> AAS + ácido acético",
+   "reacoesDoBanco": [
+    "sintese-aas",
+    "sintese-paracetamol",
+    "amida-cloreto-acila"
+   ],
+   "fontes": [
+    "solomons (reação correspondente; conferir capítulo no exemplar)",
+    "lab: reacoes-dados.js (sintese-aas, sintese-paracetamol, amida-cloreto-acila)"
+   ],
+   "conferir": true
+  },
+  {
+   "id": "ester-base",
+   "a": [
+    "éster"
+   ],
+   "b": [
+    "base forte em água"
+   ],
+   "oQueAcontece": "Saponificação: hidrólise irreversível do éster; forma o sal do ácido e o álcool.",
+   "produtos": "carboxilato + álcool",
+   "sinais": "a fase oleosa some; com gorduras forma sabão",
+   "energia": "exotérmica",
+   "seguranca": "—",
+   "exemplo": "CH3COOC2H5 + NaOH -> CH3COONa + C2H5OH",
+   "reacoesDoBanco": [
+    "saponificacao-acetato-etila",
+    "saponificacao-triglicerideo"
+   ],
+   "fontes": [
+    "solomons (reação correspondente; conferir capítulo no exemplar)",
+    "lab: reacoes-dados.js (saponificacao-acetato-etila, saponificacao-triglicerideo)"
+   ],
+   "conferir": true
+  },
+  {
+   "id": "alceno-halogenio",
+   "a": [
+    "alceno"
+   ],
+   "b": [
+    "Br2 ou Cl2"
+   ],
+   "oQueAcontece": "Adição à dupla ligação; o bromo perde a cor (teste de insaturação).",
+   "produtos": "di-haleto vicinal",
+   "sinais": "descoramento da solução de bromo",
+   "energia": "exotérmica",
+   "seguranca": "bromo é tóxico e corrosivo",
+   "exemplo": "CH2=CH2 + Br2 -> BrCH2CH2Br",
+   "reacoesDoBanco": [
+    "bromacao-eteno"
+   ],
+   "fontes": [
+    "solomons (reação correspondente; conferir capítulo no exemplar)",
+    "lab: reacoes-dados.js (bromacao-eteno)"
+   ],
+   "conferir": true
+  },
+  {
+   "id": "aromatico-eletrofilo",
+   "a": [
+    "anel aromático"
+   ],
+   "b": [
+    "eletrófilo forte (NO2+, Br+ com catalisador, acílio)"
+   ],
+   "oQueAcontece": "Substituição eletrofílica aromática: o anel troca um H pelo eletrófilo e mantém a aromaticidade.",
+   "produtos": "aromático substituído",
+   "sinais": "mudança de cor; HBr ou água como subproduto",
+   "energia": "exotérmica",
+   "seguranca": "mistura sulfonítrica é muito corrosiva",
+   "exemplo": "C6H6 + HNO3 -(H2SO4)-> C6H5NO2 + H2O",
+   "reacoesDoBanco": [
+    "nitracao-benzeno",
+    "bromacao-benzeno",
+    "friedel-crafts-acilacao"
+   ],
+   "fontes": [
+    "solomons (reação correspondente; conferir capítulo no exemplar)",
+    "lab: reacoes-dados.js (nitracao-benzeno, bromacao-benzeno, friedel-crafts-acilacao)"
+   ],
+   "conferir": true
+  },
+  {
+   "id": "carbonila-amina",
+   "a": [
+    "aldeído ou cetona"
+   ],
+   "b": [
+    "amina primária"
+   ],
+   "oQueAcontece": "Adição seguida de perda de água: forma imina (base de Schiff), reversível em água ácida.",
+   "produtos": "imina + água",
+   "sinais": "—",
+   "energia": "pequena",
+   "seguranca": "—",
+   "exemplo": "R-CHO + R'-NH2 <=> R-CH=N-R' + H2O",
+   "reacoesDoBanco": [
+    "formacao-imina"
+   ],
+   "fontes": [
+    "solomons (reação correspondente; conferir capítulo no exemplar)",
+    "lab: reacoes-dados.js (formacao-imina)"
+   ],
+   "conferir": true
+  }
+ ]
+}

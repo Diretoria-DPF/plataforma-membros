@@ -41,7 +41,7 @@ test('as trilhas passam na validação contra structures.json', () => {
 });
 
 test('as estruturas das trilhas pertencem ao sistema declarado e não usam modelos com licença NC', () => {
-  const NC = /kidney|renal-pelvis|cochlea|vestibule/;
+  const NC = /^za:(kidney|renal-pelvis|cochlea|vestibule)-[lr]$/; // peças do Z-Anatomy retiradas (o rim do HRA é za:vh-*)
   for (const t of data.trilhas) {
     for (const sid of t.passos) {
       assert.ok(index.get(sid).system, `${sid} sem sistema`);

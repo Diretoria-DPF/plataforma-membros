@@ -7,9 +7,12 @@ on:
   # build e e2e, ~8 min) quando a PR não toca o Atlas nem o front.
   pull_request:
   workflow_dispatch: {}
+  # Também é chamado pelos deploys (deploy-frontend-cloudflare.yml, deploy-worker.yml): nada vai para o ar sem
+  # estes testes passarem no código exato que será publicado.
+  workflow_call: {}
 # Um push novo na mesma PR cancela a execução anterior (poupa minutos do GitHub Actions no repositório privado).
 concurrency:
-  group: atlas-e2e-${{ github.ref }}
+  group: atlas-e2e-${{ github.workflow }}-${{ github.ref }}
   cancel-in-progress: true
 
 jobs:

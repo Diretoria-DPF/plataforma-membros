@@ -87,6 +87,9 @@ jobs:
           fi
 
       - name: Discover (metadados das fontes — Z-Anatomy, HRA, Blender)
+        env:
+          # Versão conferida do Z-Anatomy; atualizar só depois de revisar o que mudou no upstream.
+          ZANATOMY_REF: 38649f4193adbe58e426ccac5670b8c4dde474ec
         run: node discover.mjs --out out/discovery.json
 
       - name: Ler valores do discovery (sha do Z-Anatomy, versão do Blender)
@@ -110,7 +113,7 @@ jobs:
 
       - name: Cache do Blender
         id: cache-blender
-        uses: actions/cache@0057852bfaa89a56745cba8c7296529d2fc39830 # v4
+        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
         with:
           path: tools/atlas-pipeline/work/blender
           key: blender-${{ steps.discovery.outputs.blender_version }}-${{ steps.discovery.outputs.blender_tarball }}
@@ -125,7 +128,7 @@ jobs:
 
       - name: Cache do Z-Anatomy.zip
         id: cache-zanatomy
-        uses: actions/cache@0057852bfaa89a56745cba8c7296529d2fc39830 # v4
+        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
         with:
           path: tools/atlas-pipeline/work/raw/Z-Anatomy.zip
           key: zanatomy-${{ steps.discovery.outputs.zanatomy_ref }}
@@ -154,8 +157,10 @@ jobs:
           if [ -f systems-map.json ]; then MAP_ARGS="--systems-map systems-map.json"; fi
           SYS_ARGS=""
           if [ "${{ steps.params.outputs.systems }}" != "all" ]; then SYS_ARGS="--systems ${{ steps.params.outputs.systems }}"; fi
-          work/blender/blender -b work/raw/Z-Anatomy/Startup.blend --python export_systems.py -- \
-            --out-dir work/raw/export $MAP_ARGS $SYS_ARGS
+          # --python-exit-code 1: erro no script derruba o passo (antes, uma exceção saía com código 0 e o
+          # commit seguia sem os sistemas que faltaram).
+          work/blender/blender -b work/raw/Z-Anatomy/Startup.blend --python-exit-code 1 --python export_systems.py -- \
+            --out-dir work/raw/export $MAP_ARGS $SYS_ARGS --excluir exclusoes-licenca.json
 
       - name: Otimizar GLBs do Z-Anatomy (LOD0/LOD1, meshopt)
         if: steps.params.outputs.mode == 'export'
@@ -212,7 +217,7 @@ jobs:
             --structures out/structures.json
 
       - name: Enviar artefato (manifesto, GLBs, relatórios, log do discover)
-        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: atlas-assets-${{ github.run_number }}
           path: |

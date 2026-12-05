@@ -15,11 +15,11 @@
     "gen:agents": "node scripts/gen-agent-registry.mjs"
   },
   "dependencies": {
-    "@neondatabase/serverless": "^0.10.4"
+    "@neondatabase/serverless": "^1.2.1"
   },
   "devDependencies": {
     "@electric-sql/pglite": "^0.5.8",
     "jest": "^29.7.0",
-    "wrangler": "4.86.0"
+    "wrangler": "4.170.0"
   }
 }

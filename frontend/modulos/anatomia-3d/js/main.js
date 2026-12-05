@@ -16,7 +16,8 @@ import { on, off, emit, EVENTS } from './core/bus.js';
 import { get as storeGet, set as storeSet, subscribe as storeSubscribe } from './core/store.js';
 import { LAYERS, SYSTEMS, MODES, DEFAULT_MODE } from './core/contracts.js';
 
-import { createRenderer, hasWebGL2 } from './engine/renderer.js';
+import { createRenderer, hasWebGL2, isSoftwareRenderer } from './engine/renderer.js';
+import { motivoListaSem3D, startListaSem3D } from './ui/lista-sem-3d.js';
 import { createCameraRig } from './engine/camera-rig.js';
 import { createControls, toNdc } from './engine/controls.js';
 import { createAssetLoader } from './engine/assets.js';
@@ -292,10 +293,10 @@ async function createContentStore() {
   };
 }
 
-// Nomes crus do HRA vêm como "VH_M_papillary_muscle_of_heart_anterior":
+// Nomes crus do HRA vêm como "VH_M_papillary_muscle_of_heart_anterior" ou "Allen_thalamus":
 // sem o prefixo do doador e com espaços, a busca e os rótulos ficam legíveis.
 function prettifyName(raw) {
-  const name = String(raw || '').replace(/^VH_[MF]_/, '').replace(/_/g, ' ').replace(/\s+/g, ' ').trim();
+  const name = String(raw || '').replace(/^(VH_[MF]|Allen)_/, '').replace(/_/g, ' ').replace(/\s+/g, ' ').trim();
   return name ? name.charAt(0).toUpperCase() + name.slice(1) : '';
 }
 
@@ -328,6 +329,17 @@ async function boot() {
   const bus = { on, off, emit, EVENTS };
   const storeApi = { get: storeGet, set: storeSet, subscribe: storeSubscribe };
 
+  // MOB-11: sem WebGL 2 ou com 3D por software, abre em lista (busca, navegador e fichas), sem tocar no WebGL.
+  const tabStorage = (() => { try { return window.sessionStorage; } catch (e) { return null; } })();
+  const motivoLista = motivoListaSem3D({
+    flag: ATLAS_FLAGS.listaSem3D, temWebGL2: hasWebGL2(), porSoftware: () => isSoftwareRenderer(), storage: tabStorage,
+  });
+  if (motivoLista) {
+    const contentStoreLista = await createContentStore();
+    startListaSem3D({ motivo: motivoLista, contentStore: contentStoreLista, bus, store: storeApi, tts: ATLAS_FLAGS.tts, storage: tabStorage });
+    emit('atlas:ready', { sem3d: motivoLista });
+    return;
+  }
   if (!hasWebGL2()) {
     throw new AtlasBootError(
       'Este aparelho ou navegador não tem WebGL 2, necessário para o 3D.',
@@ -662,6 +674,7 @@ async function boot() {
       sid,
       names: { pt: labelFor(sid), en: raw.names.en || '', la: raw.names.la || '' },
       nameAssisted: raw.nameSource === 'assistida',
+      esquematico: !!raw.esquematico,
       system: raw.system,
       layer: (rec && rec.layer) || raw.layer,
       side: raw.side,
@@ -762,15 +775,17 @@ async function boot() {
 
   // ---- Carregamento de sistemas ----
   const loading = new Set();
-  // opts.variant 'hra': o órgão detalhado do HRA do sistema (ver
-  // js/engine/assets.js findAsset) — só quando uma estrutura "za:vh-*" é pedida.
+  // opts.variant 'hra': os órgãos detalhados do HRA do sistema (ver js/engine/assets.js findHraAssets). Com
+  // organs 'auto', só os que substituem peças retiradas ou preenchem lacunas (rim, encéfalo, medula, órgãos
+  // reprodutores), carregados junto com o sistema; sem, todos — quando uma estrutura do HRA é pedida.
   async function loadSystem(systemId, opts = {}) {
-    const key = opts.variant === 'hra' ? `${systemId}#hra` : systemId;
-    if (assetLoader.isLoaded(systemId, opts) || loading.has(key)) return;
+    const key = opts.variant === 'hra' ? `${systemId}#hra${opts.organs === 'auto' ? ':auto' : ''}` : systemId;
+    if ((!opts.variant && assetLoader.isLoaded(systemId, opts)) || loading.has(key)) return;
     loading.add(key);
     try {
       // assets.js já acrescenta o sistema a store.loadedSystems (sem repetir).
-      await assetLoader.loadSystem(systemId, opts);
+      const r = await assetLoader.loadSystem(systemId, opts);
+      if (!opts.variant && r) loadSystem(systemId, { variant: 'hra', organs: 'auto' }); // sem esperar: o corpo já aparece
     } catch (e) {
       if (!opts.variant) storeSet({ unavailableSystems: [...storeGet().unavailableSystems, systemId] });
     } finally {
@@ -857,8 +872,8 @@ async function boot() {
   async function revealAndFocus(sid, { focus = true } = {}) {
     const entry = contentStore.getEntry(sid);
     await Promise.all(systemsToLoad(sid, entry).filter((sys) => !assetLoader.isLoaded(sys)).map((sys) => loadSystem(sys)));
-    // Estrutura do órgão detalhado do HRA ("za:vh-*"): carrega esse arquivo também.
-    if (entry && entry.system && /^za:vh-/.test(sid) && !assetLoader.isLoaded(entry.system, { variant: 'hra' })) {
+    // Estrutura do órgão detalhado do HRA ("za:vh-*", "za:allen-*"): carrega esses arquivos também.
+    if (entry && entry.system && /^za:(vh|allen)-/.test(sid) && !registry.getBySid(sid)) {
       await loadSystem(entry.system, { variant: 'hra' });
     }
     if (storeGet().selectedSid !== sid) return; // o usuário já escolheu outra
@@ -1097,6 +1112,7 @@ async function boot() {
       });
     }),
     farmacologia: () => import('./modes/pharmacology.js').then((m) => m.createPharmacologyMode({ bus, loadCompounds: () => fetchJson(`${CONTENT_BASE}compounds.json`), loadScenario: () => fetchJson(`${CONTENT_BASE}scenarios/crise-colinergica.json`) })),
+    substancias: () => import('./modes/ponte.js').then((m) => m.createPonteMode({ bus, fetchJson, base: CONTENT_BASE, indiceLab: '../laboratorio/catalogo/indice.json', mostrarCamada: showLayer })),
     moleculas: () => import('./modes/molecules.js').then((m) => m.createMoleculesMode({ bus, loadProteins: () => fetchJson(`${CONTENT_BASE}proteins.json`) })),
     estudo: () => import('./modes/study.js').then(async (m) => {
       const studyStore = (await getStudyStore()) || (await import('./modes/study-store.js')).createStudyStore();
@@ -1235,6 +1251,11 @@ async function boot() {
   }
 
   function openFromHash() {
+    // Link da ficha do Laboratório: #ponte=<InChIKey> abre o modo Substâncias (ele mesmo lê a chave do hash).
+    if (/(^#|&)ponte=/.test(window.location.hash)) {
+      if (storeGet().mode !== 'substancias') window.AtlasShell.setMode('substancias');
+      return true;
+    }
     const link = parseAtlasHash(window.location.hash);
     if (!link.sid || !contentStore.getEntry(link.sid)) return false;
     if (link.view) emit(EVENTS.VIEW_PRESET, { name: link.view });

@@ -13,6 +13,8 @@
   <link rel="stylesheet" href="../shared/laift-tokens.css">
   <link rel="stylesheet" href="style.css">
   <link rel="stylesheet" href="lab-guia.css">
+  <link rel="stylesheet" href="lab-leiaute.css">
+  <link rel="stylesheet" href="painel/lab-processo.css">
 
   <!-- Identidade da Plataforma de Membros (redireciona ao login se aberto fora dela e aplica o tema antes da
        primeira pintura: por isso é o único script síncrono, e pequeno). -->
@@ -107,7 +109,7 @@
 
       <div class="controls-scroll">
         <div class="control-group">
-          <label for="vidrariaSelect">Vidraria de Reação:</label>
+          <label for="vidrariaSelect"><span class="lab-passo-n" aria-hidden="true">1</span> Vidraria de reação</label>
           <select id="vidrariaSelect" data-action-change="trocarVidraria">
             <option value="becker_250" selected>Béquer Graduado (250 mL)</option>
             <option value="erlen_250">Erlenmeyer com Rolha (250 mL - Fechado)</option>
@@ -117,7 +119,7 @@
         </div>
 
         <div class="control-group">
-          <label>Catálogo de Precursores & Fármacos:</label>
+          <label id="catalogRotulo"><span class="lab-passo-n" aria-hidden="true">2</span> Reagente (precursores e fármacos)</label>
           <div id="catalogContainer" class="reagent-catalog" aria-busy="true">
             <div class="lab-esqueleto" id="catalogEsqueleto" role="status">
               <span class="lab-esqueleto-msg">Carregando catálogo...</span>
@@ -129,12 +131,12 @@
 
         <div class="control-group compact-row">
           <div style="flex: 1;">
-            <label for="qtdInput">Quantidade (<span id="qtdUnidade">escolha um reagente</span>):</label>
+            <label for="qtdInput"><span class="lab-passo-n" aria-hidden="true">3</span> Quantidade (<span id="qtdUnidade">escolha um reagente</span>)</label>
             <input type="number" id="qtdInput" value="10" min="0.1" step="0.5" aria-describedby="qtdAjuda">
             <small id="qtdAjuda" class="sub-label">g para sólidos; mL para líquidos e soluções.</small>
           </div>
           <div style="flex: 1.4;">
-            <label for="modoAdd">Modo:</label>
+            <label for="modoAdd">Modo de adição</label>
             <select id="modoAdd">
               <option value="gota">Gota a Gota</option>
               <option value="jato">Jato Contínuo</option>
@@ -143,101 +145,102 @@
           </div>
         </div>
 
-        <div class="btn-row">
+        <span class="lab-rotulo-passo"><span class="lab-passo-n" aria-hidden="true">4</span> Adicione à vidraria</span>
+        <div class="btn-row lab-linha-adicionar">
           <button class="btn btn-play" id="btnStartAdd" data-action="iniciarAdicao">▶ Adicionar</button>
           <button class="btn btn-stop" data-action="pararAdicao">⏸ Pausar</button>
           <button class="btn btn-clear" data-action="desfazerAcao">↩ Desfazer</button>
         </div>
 
-        <hr class="panel-divider">
-
-        <div class="control-group">
-          <label>Controle Térmico:</label>
-          <div class="btn-row">
-            <button class="btn btn-fire" id="btnHeat" data-action="setModoTermico" data-arg="aquecendo">🔥 Aquecer</button>
-            <button class="btn btn-ice" id="btnCool" data-action="setModoTermico" data-arg="resfriando">❄️ Banho Gelo</button>
-            <button class="btn btn-lock" id="btnThermostat" data-action="setModoTermico" data-arg="termostato">🎯 Alvo</button>
-          </div>
-        </div>
-
-        <div class="control-group compact-row" style="align-items: center;">
-          <input type="number" id="tempAlvo" value="25" style="width: 65px;" title="Temperatura alvo (°C)" aria-label="Temperatura alvo em graus Celsius">
-          <span class="sub-label">°C Alvo</span>
-          <input type="range" id="heatSlider" min="1" max="10" value="5" data-action-input="ajustarPotenciaChama" title="Intensidade da Chama" style="flex: 1;">
-        </div>
-
-        <div class="btn-row" style="margin-top: 6px;">
-          <button class="btn btn-play" id="btnAgitador" data-action="toggleAgitador">🌪️ Agitador</button>
-          <button class="btn btn-reset" data-action="resetarLaboratorio">🔄 Limpar</button>
-        </div>
       </div>
     </aside>
 
     <!-- 2. PAINEL CENTRAL: VIDRARIA & PALCO -->
     <section class="visual-stage" id="viewBancada">
-      
-      <!-- HUD Superior -->
-      <div class="hud-overlay">
-        <div class="hud-card">
-          <div class="hud-label">Temperatura</div>
-          <div class="hud-val" id="hudTemp">25.0 °C</div>
-        </div>
-        <div class="hud-card">
-          <div class="hud-label">Pressão</div>
-          <div class="hud-val" id="hudPress">1.00 atm <span id="pressWarn" class="press-warning"></span></div>
-        </div>
-        <div class="hud-card">
-          <div class="hud-label">pH</div>
-          <div class="hud-val" id="hudPH">7.00</div>
-        </div>
-        <div class="hud-card">
-          <div class="hud-label">Volume</div>
-          <div class="hud-val" id="volDisplay">0.0 / 250 mL</div>
-        </div>
-      </div>
-
-      <!-- Termômetro -->
-      <div class="thermo-column">
-        <div class="thermo-stick">
-          <div class="thermo-fill-bar" id="thermoFill"></div>
-        </div>
-        <div class="thermo-bulb-circle" id="thermoBulb"></div>
-      </div>
-
-      <!-- Vidraria -->
-      <div class="glassware-zone" id="glasswareZone" data-action="toggleFoco" role="button" tabindex="0" aria-label="Alternar foco na vidraria">
-        <div class="glass-vessel vessel-beaker" id="vessel">
-          <div class="stopper-cap" id="stopperCap"></div>
-          <div class="content-fill">
-            <div class="liquid-layer" id="liquidLayer"></div>
-            <div class="precipitate-layer" id="precipLayer"></div>
-            <div class="freeze-overlay" id="freezeOverlay"></div>
-            <div class="bubble-overlay" id="bubbleOverlay"></div>
-            <div class="gas-halo" id="gasHalo"></div>
-            <div class="agitador" id="agitadorFisico"></div>
+      <div class="bancada-cena">
+        
+        <!-- HUD Superior -->
+        <div class="hud-overlay">
+          <div class="hud-card">
+            <div class="hud-label">Temperatura</div>
+            <div class="hud-val" id="hudTemp">25.0 °C</div>
+          </div>
+          <div class="hud-card">
+            <div class="hud-label">Pressão</div>
+            <div class="hud-val" id="hudPress">1.00 atm <span id="pressWarn" class="press-warning"></span></div>
+          </div>
+          <div class="hud-card">
+            <div class="hud-label">pH</div>
+            <div class="hud-val" id="hudPH">7.00</div>
+          </div>
+          <div class="hud-card">
+            <div class="hud-label">Volume</div>
+            <div class="hud-val" id="volDisplay">0.0 / 250 mL</div>
           </div>
         </div>
+
+        <!-- Termômetro -->
+        <div class="thermo-column">
+          <div class="thermo-stick">
+            <div class="thermo-fill-bar" id="thermoFill"></div>
+          </div>
+          <div class="thermo-bulb-circle" id="thermoBulb"></div>
+        </div>
+
+        <!-- Vidraria -->
+        <div class="glassware-zone" id="glasswareZone" data-action="toggleFoco" role="button" tabindex="0" aria-label="Alternar foco na vidraria">
+          <div class="glass-vessel vessel-beaker" id="vessel">
+            <div class="stopper-cap" id="stopperCap"></div>
+            <div class="content-fill">
+              <div class="liquid-layer" id="liquidLayer"></div>
+              <div class="precipitate-layer" id="precipLayer"></div>
+              <div class="freeze-overlay" id="freezeOverlay"></div>
+              <div class="bubble-overlay" id="bubbleOverlay"></div>
+              <div class="gas-halo" id="gasHalo"></div>
+              <div class="agitador" id="agitadorFisico"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Efeitos Físicos -->
+        <div class="flame-effect" id="flameFX">
+          <div class="flame-core"></div>
+          <div class="flame-base"></div>
+        </div>
+        <div class="ice-aura-effect" id="iceFX"></div>
+
+        <!-- Estrutura da Bancada -->
+        <div class="tripod"></div>
+        <div class="bench"></div>
+
+        <!-- Botão Preceptor -->
+        <button id="labChatWidgetBtn" data-action="toggleLabChat" title="Perguntar ao Preceptor da bancada">
+          💬 <span>Preceptor de Bancada</span>
+        </button>
+
+        <div class="signature desktop-only">LAIFT • SISTEMA DE SÍNTESE</div>
+
+        <button class="btn-close-focus" id="btnCloseFocus" data-action="toggleFoco">✕ Sair do Foco</button>
       </div>
 
-      <!-- Efeitos Físicos -->
-      <div class="flame-effect" id="flameFX">
-        <div class="flame-core"></div>
-        <div class="flame-base"></div>
+      <!-- Controles da bancada: calor, frio, alvo de temperatura, agitação e limpeza (ao lado do que eles mudam) -->
+      <div class="bancada-controles" id="bancadaControles" role="group" aria-labelledby="bancadaControlesRotulo">
+        <span class="bc-rotulo" id="bancadaControlesRotulo"><span class="lab-passo-n" aria-hidden="true">5</span> Condições da reação</span>
+        <div class="bc-grupo bc-termico">
+          <button class="btn btn-fire" id="btnHeat" data-action="setModoTermico" data-arg="aquecendo" data-ico="🔥">🔥 Aquecer</button>
+          <button class="btn btn-ice" id="btnCool" data-action="setModoTermico" data-arg="resfriando" data-ico="❄️">❄️ Banho Gelo</button>
+          <button class="btn btn-lock" id="btnThermostat" data-action="setModoTermico" data-arg="termostato" data-ico="🎯">🎯 Alvo</button>
+        </div>
+        <div class="bc-grupo bc-alvo">
+          <input type="number" id="tempAlvo" value="25" title="Temperatura alvo (°C)" aria-label="Temperatura alvo em graus Celsius">
+          <span class="sub-label">°C</span>
+          <input type="range" id="heatSlider" min="1" max="10" value="5" data-action-input="ajustarPotenciaChama" title="Intensidade da chama" aria-label="Intensidade da chama">
+        </div>
+        <div class="bc-grupo bc-extra">
+          <button class="btn btn-play" id="btnAgitador" data-action="toggleAgitador" data-ico="🌪️" title="Ligar ou desligar o agitador magnético">🌪️ Agitador</button>
+          <button class="btn btn-reset" data-action="resetarLaboratorio" data-ico="🔄" title="Esvaziar a vidraria e recomeçar">🔄 Limpar</button>
+        </div>
       </div>
-      <div class="ice-aura-effect" id="iceFX"></div>
-
-      <!-- Estrutura da Bancada -->
-      <div class="tripod"></div>
-      <div class="bench"></div>
-
-      <!-- Botão Preceptor -->
-      <button id="labChatWidgetBtn" data-action="toggleLabChat" title="Perguntar ao Preceptor da bancada">
-        💬 <span>Preceptor de Bancada</span>
-      </button>
-
-      <div class="signature desktop-only">LAIFT • SISTEMA DE SÍNTESE</div>
-
-      <button class="btn-close-focus" id="btnCloseFocus" data-action="toggleFoco">✕ Sair do Foco</button>
     </section>
 
     <!-- 3. PAINEL DIREITO: ABAS DE ANÁLISE -->
@@ -246,7 +249,7 @@
       <div class="right-tab-bar" role="tablist" aria-label="Painéis de análise">
         <button class="rtab-btn active" data-tab="tabMol" data-action="switchRightTab" data-arg="tabMol">🔬 Molécula</button>
         <button class="rtab-btn" data-tab="tabPH" data-action="switchRightTab" data-arg="tabPH">📈 Curva pH</button>
-        <button class="rtab-btn" data-tab="tabLog" data-action="switchRightTab" data-arg="tabLog">📋 Vaso/Log</button>
+        <button class="rtab-btn" data-tab="tabLog" data-action="switchRightTab" data-arg="tabLog">🧪 Processo</button>
         <button class="rtab-btn" data-tab="tabMissao" data-action="switchRightTab" data-arg="tabMissao">🎯 Missões</button>
       </div>
 
@@ -302,6 +305,9 @@
               <button class="btn btn-clear btn-dossie-full" id="btnDossieLab" data-action="abrirDossieCompostoAtual">
                 📋 Abrir Dossiê Farmacêutico Completo
               </button>
+              <button class="btn btn-clear btn-dossie-full" id="btnOpenReacoes" data-action="abrirReacoes" title="Reações químicas passo a passo: estruturas, grupos funcionais e etapas">
+                ⚗️ Reações químicas passo a passo
+              </button>
             </div>
           </div>
         </div>
@@ -323,11 +329,11 @@
         <div class="rtab-pane" id="tabLog">
           <div class="panel" style="height: 100%; display: flex; flex-direction: column;">
             <div class="panel-section-header">
-              <h3><span class="icon-dot"></span> Espécies Ativas</h3>
+              <h3><span class="icon-dot"></span> Processo da reação</h3>
               <button class="btn btn-clear" data-action="limparRegistro">Limpar</button>
             </div>
             <div id="speciesTags" style="margin-bottom: 8px; min-height: 26px;"></div>
-            <div class="log-stream" id="logStream" role="log" aria-live="polite" aria-label="Registro da bancada" style="flex: 1; overflow-y: auto;"></div>
+            <div class="log-stream" id="logStream" role="log" aria-live="polite" aria-label="Registro da bancada" tabindex="0" style="flex: 1; overflow-y: auto;"></div>
           </div>
         </div>
 

@@ -123,6 +123,21 @@
     return card;
   }
 
+  /**
+   * Com lab_boletim_conta_enabled ligada, mescla no aparelho o desempenho guardado na conta (por máximo, LabBoletim.mesclar)
+   * antes de desenhar. Nunca rejeita: sem sessão, flag desligada ou falha de rede, segue só com o aparelho.
+   */
+  function puxarLabDaConta(win) {
+    var app = win.App;
+    if (!app || typeof app.callLearningApi !== 'function' || !win.LabBoletim || typeof win.LabBoletim.mesclar !== 'function') return Promise.resolve();
+    return Promise.resolve(app.callLearningApi('apiLearnLabBoletimGet')).then(function (res) {
+      if (!res || !res.success || !res.enabled) return;
+      var arm = null;
+      try { arm = win.localStorage; } catch (e) { arm = null; }
+      if (arm) win.LabBoletim.salvar(arm, win.LabBoletim.mesclar(win.LabBoletim.ler(arm), res.competencias));
+    }, function () {});
+  }
+
   /** Fonte do Laboratório: rubrica em dados + contadores do aparelho (LabBoletim, do mesmo pacote). */
   function fonteLab(win) {
     return {
@@ -132,6 +147,8 @@
         return win.fetch(RUBRICA_LAB, { credentials: 'same-origin' }).then(function (r) {
           if (!r.ok) throw new Error('rubrica indisponível');
           return r.json();
+        }).then(function (trilha) {
+          return puxarLabDaConta(win).then(function () { return trilha; });
         }).then(function (trilha) {
           var B = win.LabBoletim;
           var arm = null;
@@ -143,7 +160,7 @@
     };
   }
 
-  var api = { NIVEIS: NIVEIS, CARD_ID: CARD_ID, RUBRICA_LAB: RUBRICA_LAB, registrarFonte: registrarFonte, normalizarPainel: normalizarPainel, desenharFonte: desenharFonte, mount: mount, fonteLab: fonteLab, fontes: function () { return fontes.slice(); }, reset: function () { fontes = []; } };
+  var api = { NIVEIS: NIVEIS, CARD_ID: CARD_ID, RUBRICA_LAB: RUBRICA_LAB, registrarFonte: registrarFonte, normalizarPainel: normalizarPainel, desenharFonte: desenharFonte, mount: mount, fonteLab: fonteLab, puxarLabDaConta: puxarLabDaConta, fontes: function () { return fontes.slice(); }, reset: function () { fontes = []; } };
 
   if (typeof module !== 'undefined' && module.exports) { module.exports = api; return; }
   if (root.LabBoletim) registrarFonte(fonteLab(root));

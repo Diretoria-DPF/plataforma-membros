@@ -1165,6 +1165,8 @@
   // ===========================================================================
   // Entrada no aplicativo autenticado
   // ===========================================================================
+  var SHORTCUT_PANELS = { aprender: 'panel-learn', eventos: 'panel-events', mensagens: 'panel-messages', biblioteca: 'panel-library' };
+
   function enterApp() {
     document.getElementById('public-shell').classList.add('hidden');
     document.getElementById('app-root').classList.remove('hidden');
@@ -1197,6 +1199,13 @@
     if (atlasLink && window.LaiftLearning && typeof window.LaiftLearning.openAtlasLink === 'function') {
       showPanel('panel-learn');
       window.LaiftLearning.openAtlasLink(atlasLink[1]);
+      try { history.replaceState(null, '', window.location.pathname + window.location.search); } catch (e) { /* ignora */ }
+    }
+    // Atalhos do PWA (MOB-08): #tela=<nome> abre a tela visível ao papel e limpa o hash.
+    var telaLink = /^#tela=([a-z]{1,20})$/.exec(window.location.hash || '');
+    if (telaLink) {
+      var telaPainel = SHORTCUT_PANELS[telaLink[1]];
+      if (telaPainel && getVisiblePanelOrder().indexOf(telaPainel) !== -1) showPanel(telaPainel);
       try { history.replaceState(null, '', window.location.pathname + window.location.search); } catch (e) { /* ignora */ }
     }
     loadProfileAndPreferences();

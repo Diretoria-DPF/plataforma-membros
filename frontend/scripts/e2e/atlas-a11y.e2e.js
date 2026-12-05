@@ -203,7 +203,8 @@ async function reducedMotion(browser, baseUrl) {
 /** Apresentação aberta e dica na tela (flags reais ligadas). */
 async function onboardingAndHint(browser, baseUrl) {
   const context = await browser.newContext({ viewport: { width: 390, height: 844 }, bypassCSP: true, isMobile: true, hasTouch: true });
-  await context.addInitScript(() => { window.__atlasFlags = {}; }); // padrão real: tudo ligado
+  // Padrão real (tudo ligado), menos o modo lista: o Chromium dos testes desenha por software e abriria em lista (MOB-11).
+  await context.addInitScript(() => { window.__atlasFlags = { listaSem3D: false }; });
   try {
     const page = await context.newPage();
     await context.route(`${baseUrl}e2e-a11y-host.html`, (route) =>
@@ -239,7 +240,7 @@ module.exports = async function atlasA11y() {
   const newContext = browser.newContext.bind(browser);
   browser.newContext = async (o) => {
     const c = await newContext(o);
-    await c.addInitScript(() => { if (!window.__atlasFlags) window.__atlasFlags = { onboarding: false, hints: false }; });
+    await c.addInitScript(() => { if (!window.__atlasFlags) window.__atlasFlags = { onboarding: false, hints: false, listaSem3D: false }; });
     return c;
   };
   try {

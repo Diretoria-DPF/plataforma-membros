@@ -1,11 +1,240 @@
 [
-  { "key": "heart-male", "labelMatch": "heart", "sex": "male", "system": "cardiovascular", "layer": "visceras" },
-  { "key": "heart-female", "labelMatch": "heart", "sex": "female", "system": "cardiovascular", "layer": "visceras" },
-  { "key": "liver-male", "labelMatch": "liver", "sex": "male", "system": "digestorio", "layer": "visceras" },
-  { "key": "liver-female", "labelMatch": "liver", "sex": "female", "system": "digestorio", "layer": "visceras" },
-  { "key": "kidney-left-female", "labelMatch": "left kidney", "sex": "female", "system": "urinario", "layer": "visceras" },
-  { "key": "pancreas-female", "labelMatch": "pancreas", "sex": "female", "system": "digestorio", "layer": "visceras" },
-  { "key": "brain-female", "labelMatch": "brain", "sex": "female", "system": "nervoso", "layer": "nervos" },
-  { "key": "lung-female", "labelMatch": "lung", "sex": "female", "system": "respiratorio", "layer": "visceras" },
-  { "key": "skin-female", "labelMatch": "skin", "sex": "female", "system": "tegumentar", "layer": "pele" }
+  {
+    "key": "heart-male",
+    "labelMatch": "heart",
+    "sex": "male",
+    "system": "cardiovascular",
+    "layer": "visceras"
+  },
+  {
+    "key": "heart-female",
+    "labelMatch": "heart",
+    "sex": "female",
+    "system": "cardiovascular",
+    "layer": "visceras"
+  },
+  {
+    "key": "liver-male",
+    "labelMatch": "liver",
+    "sex": "male",
+    "system": "digestorio",
+    "layer": "visceras"
+  },
+  {
+    "key": "liver-female",
+    "labelMatch": "liver",
+    "sex": "female",
+    "system": "digestorio",
+    "layer": "visceras"
+  },
+  {
+    "key": "kidney-left-female",
+    "labelMatch": "left kidney",
+    "sex": "female",
+    "system": "urinario",
+    "layer": "visceras"
+  },
+  {
+    "key": "pancreas-female",
+    "labelMatch": "pancreas",
+    "sex": "female",
+    "system": "digestorio",
+    "layer": "visceras"
+  },
+  {
+    "key": "brain-female",
+    "labelMatch": "brain",
+    "sex": "female",
+    "system": "nervoso",
+    "layer": "nervos"
+  },
+  {
+    "key": "lung-female",
+    "labelMatch": "lung",
+    "sex": "female",
+    "system": "respiratorio",
+    "layer": "visceras"
+  },
+  {
+    "key": "skin-female",
+    "labelMatch": "skin",
+    "sex": "female",
+    "system": "tegumentar",
+    "layer": "pele"
+  },
+  {
+    "key": "uterus-female",
+    "labelMatch": "uterus",
+    "sex": "female",
+    "system": "reprodutor",
+    "layer": "visceras"
+  },
+  {
+    "key": "ovary-left-female",
+    "labelMatch": "left ovary",
+    "sex": "female",
+    "system": "reprodutor",
+    "layer": "visceras"
+  },
+  {
+    "key": "ovary-right-female",
+    "labelMatch": "right ovary",
+    "sex": "female",
+    "system": "reprodutor",
+    "layer": "visceras"
+  },
+  {
+    "key": "fallopian-tube-left-female",
+    "labelMatch": "left fallopian tube",
+    "sex": "female",
+    "system": "reprodutor",
+    "layer": "visceras"
+  },
+  {
+    "key": "fallopian-tube-right-female",
+    "labelMatch": "right fallopian tube",
+    "sex": "female",
+    "system": "reprodutor",
+    "layer": "visceras"
+  },
+  {
+    "key": "placenta-female",
+    "labelMatch": "placenta",
+    "sex": "female",
+    "system": "reprodutor",
+    "layer": "visceras"
+  },
+  {
+    "key": "mammary-gland-left-female",
+    "labelMatch": "left mammary gland",
+    "sex": "female",
+    "system": "reprodutor",
+    "layer": "visceras"
+  },
+  {
+    "key": "mammary-gland-right-female",
+    "labelMatch": "right mammary gland",
+    "sex": "female",
+    "system": "reprodutor",
+    "layer": "visceras"
+  },
+  {
+    "key": "prostate-male",
+    "labelMatch": "prostate",
+    "sex": "male",
+    "system": "reprodutor",
+    "layer": "visceras"
+  },
+  {
+    "key": "kidney-right-female",
+    "labelMatch": "right kidney",
+    "sex": "female",
+    "system": "urinario",
+    "layer": "visceras"
+  },
+  {
+    "key": "renal-pelvis-left-female",
+    "labelMatch": "left renal pelvis",
+    "sex": "female",
+    "system": "urinario",
+    "layer": "visceras"
+  },
+  {
+    "key": "renal-pelvis-right-female",
+    "labelMatch": "right renal pelvis",
+    "sex": "female",
+    "system": "urinario",
+    "layer": "visceras"
+  },
+  {
+    "key": "ureter-left-female",
+    "labelMatch": "left ureter",
+    "sex": "female",
+    "system": "urinario",
+    "layer": "visceras"
+  },
+  {
+    "key": "ureter-right-female",
+    "labelMatch": "right ureter",
+    "sex": "female",
+    "system": "urinario",
+    "layer": "visceras"
+  },
+  {
+    "key": "lymph-node-female",
+    "labelMatch": "lymph node",
+    "sex": "female",
+    "system": "linfatico",
+    "layer": "linfatico"
+  },
+  {
+    "key": "kidney-left-male",
+    "labelMatch": "left kidney",
+    "sex": "male",
+    "system": "urinario",
+    "layer": "visceras"
+  },
+  {
+    "key": "kidney-right-male",
+    "labelMatch": "right kidney",
+    "sex": "male",
+    "system": "urinario",
+    "layer": "visceras"
+  },
+  {
+    "key": "renal-pelvis-left-male",
+    "labelMatch": "left renal pelvis",
+    "sex": "male",
+    "system": "urinario",
+    "layer": "visceras"
+  },
+  {
+    "key": "renal-pelvis-right-male",
+    "labelMatch": "right renal pelvis",
+    "sex": "male",
+    "system": "urinario",
+    "layer": "visceras"
+  },
+  {
+    "key": "ureter-left-male",
+    "labelMatch": "left ureter",
+    "sex": "male",
+    "system": "urinario",
+    "layer": "visceras"
+  },
+  {
+    "key": "ureter-right-male",
+    "labelMatch": "right ureter",
+    "sex": "male",
+    "system": "urinario",
+    "layer": "visceras"
+  },
+  {
+    "key": "adipose-female",
+    "labelMatch": "adipose",
+    "sex": "female",
+    "system": "tegumentar",
+    "layer": "pele"
+  },
+  {
+    "key": "adipose-male",
+    "labelMatch": "adipose",
+    "sex": "male",
+    "system": "tegumentar",
+    "layer": "pele"
+  },
+  {
+    "key": "spinal-cord-male",
+    "labelMatch": "spinal cord",
+    "sex": "male",
+    "system": "nervoso",
+    "layer": "nervos"
+  },
+  {
+    "key": "spinal-cord-female",
+    "labelMatch": "spinal cord",
+    "sex": "female",
+    "system": "nervoso",
+    "layer": "nervos"
+  }
 ]

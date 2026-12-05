@@ -515,7 +515,7 @@ ${linhaEquacao}
     try {
       const resposta = await this.consultarPreceptorRemoto(msgUsuario, sys, calcularpH, agitadorAtivo, termoSintese);
       this.ultimaRespostaDegradada = resposta.degraded === true;
-      return resposta.texto;
+      return resposta.cached ? resposta.texto + '\n\n*(Do acervo coletivo)*' : resposta.texto;
     } catch (erro) {
       console.warn('[Preceptor] IA indisponível; mostrando parâmetros locais.');
       const temp = sys && typeof sys.temp === 'number' ? sys.temp.toFixed(1) : '25.0';

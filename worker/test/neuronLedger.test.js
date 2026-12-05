@@ -49,7 +49,7 @@ describe('livro-caixa: uma chave por dia, valor JSON {total, visitor}', () => {
     const env = { HOT_CACHE: memoryKv() };
     await recordNeurons(env, 100, null, T0);
     await recordNeurons(env, 20, 'visitor', at(T0, 1));
-    expect(JSON.parse(env.HOT_CACHE.store.get('neurons:2026-10-12'))).toEqual({ total: 120, visitor: 20 });
+    expect(JSON.parse(env.HOT_CACHE.store.get('neurons:2026-10-12'))).toEqual({ total: 120, visitor: 20, reserva: 0 });
     expect([...env.HOT_CACHE.store.keys()]).toEqual(['neurons:2026-10-12']);
     expect(await neuronsToday(env, null, at(T0, 2))).toBe(120);
     expect(await neuronsToday(env, 'visitor', at(T0, 2))).toBe(20);
