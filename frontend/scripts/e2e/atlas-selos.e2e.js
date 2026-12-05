@@ -14,7 +14,7 @@
  */
 const { startApp, check } = require('./harness');
 
-const FAKE_STATUS = { v: 1, r: ['za:kidney-l', 'za:kidney-r'], e: ['za:urinary-bladder'], l: [], g: [] };
+const FAKE_STATUS = { v: 1, r: ['za:vh-m-kidney-capsule-l', 'za:vh-m-kidney-capsule-r'], e: ['za:urinary-bladder'], l: [], g: [] };
 
 async function runAt(viewport) {
   const label = `${viewport.width}×${viewport.height}`;
@@ -72,7 +72,7 @@ async function runAt(viewport) {
     check(!/revisad|rascunho|auto-?draft|autom[aá]tic|antigo|por IA|aguardando|sem descri/i.test(cardInfo.text), `${label}: ficha sem texto de revisão (${(cardInfo.text.match(/.{0,30}(revisad|rascunho|auto-?draft|autom[aá]tic|antigo|por IA|aguardando|sem descri).{0,30}/i) || [cardInfo.text.slice(0, 60)])[0]})`);
     check(contentReqs.some((u) => /content\/cardiovascular\.json/.test(u)), `${label}: abrir a ficha baixa só o arquivo do sistema dela`);
     // M4: Meu estudo mostra o progresso nas fichas completas (abriu o rim → 1 de 2).
-    await frame.evaluate(() => { const I = window.__atlasInternals; I.bus.emit(I.bus.EVENTS.STRUCTURE_SELECT, { sid: 'za:kidney-l', source: 'search' }); });
+    await frame.evaluate(() => { const I = window.__atlasInternals; I.bus.emit(I.bus.EVENTS.STRUCTURE_SELECT, { sid: 'za:vh-m-kidney-capsule-l', source: 'search' }); });
     await frame.waitForTimeout(400);
     await frame.evaluate(() => window.AtlasShell.setMode('estudo'));
     await frame.waitForSelector('.study-reviewed', { timeout: 10000 }).catch(() => {});

@@ -44,14 +44,14 @@ import path from 'node:path';
 const here = path.dirname(fileURLToPath(import.meta.url));
 const ATLAS = path.resolve(here, '../../modulos/anatomia-3d/data/atlas');
 
-// Mesma translação de js/engine/registry.js (alignHraNode): os órgãos do
-// HRA ("za:vh-*") estão 0,81 m abaixo do corpo Z-Anatomy no arquivo.
-export const HRA_SID_RE = /^za:vh-/;
-export const HRA_TO_ZANATOMY_OFFSET = Object.freeze([0, 0.81, 0]);
+// Mesma translação de js/engine/registry-helpers.js (hraOffsetFor): os órgãos do HRA ("za:vh-*", "za:allen-*")
+// estão abaixo (e, no corpo feminino e no encéfalo, atrás) do corpo Z-Anatomy no arquivo.
+import { HRA_SID_RE, hraOffsetFor } from '../../modulos/anatomia-3d/js/engine/hra-offsets.js';
+export { HRA_SID_RE };
 
 function normName(s) {
   return String(s || '')
-    .replace(/^VH_[MF]_/, '')
+    .replace(/^(VH_[MF]|Allen)_/, '')
     .replace(/_/g, ' ')
     .replace(/\s+/g, ' ')
     .trim()
@@ -63,7 +63,8 @@ export function centerOf(structure) {
   const { min, max } = structure.bbox;
   const c = [0, 1, 2].map((i) => (min[i] + max[i]) / 2);
   if (HRA_SID_RE.test(structure.sid)) {
-    for (let i = 0; i < 3; i++) c[i] += HRA_TO_ZANATOMY_OFFSET[i];
+    const off = hraOffsetFor(structure.sid, structure.parentCollection);
+    for (let i = 0; i < 3; i++) c[i] += off[i];
   }
   return c;
 }

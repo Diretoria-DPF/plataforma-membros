@@ -93,11 +93,18 @@ function slugify(name) {
     .replace(/^-+|-+$/g, '');
 }
 
-/** Extrai o lado (l/r) de um nome de nó no estilo Blender/Z-Anatomy (Femur.L, Femur_R, femur.l). */
+/**
+ * Extrai o lado (l/r) de um nome de nó no estilo Blender/Z-Anatomy (Femur.L, Femur_R, femur.l).
+ * Encéfalo do Allen no HRA ("Allen_*_L"): o modelo vem espelhado em relação ao corpo — em 141 de 141 pares, o
+ * "_L" fica no lado direito do corpo (−x), ao contrário dos órgãos VH_* e do Z-Anatomy (+x = esquerda). O lado
+ * do sid segue a posição no corpo, então o do Allen é trocado.
+ */
 function extractSide(nodeName) {
   const m = nodeName.match(/[._]([LlRr])$/);
   if (!m) return null;
-  return m[1].toLowerCase();
+  const lado = m[1].toLowerCase();
+  if (/^Allen_/i.test(nodeName)) return lado === 'l' ? 'r' : 'l';
+  return lado;
 }
 
 /** Nome "base" do nó sem o sufixo de lado. */

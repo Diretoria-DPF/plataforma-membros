@@ -1,10 +1,26 @@
 # Atlas 3D — licenças dos modelos: assuntos pendentes
 
-> **Status: só registro.** Por decisão do dono (2026-10-13), **nada foi aplicado
+> **Status: em parte aplicado (ver 2026-12-05).** Antes: só registro. Por decisão do dono (2026-10-13), **nada foi aplicado
 > nos modelos nem na tela de Créditos**. Este arquivo existe para que as
 > atribuições e substituições possam ser feitas no futuro, sem refazer a
 > auditoria. Origem: relatório "ATLAS — Licenças dos modelos — 2026-10-13"
 > (auditoria técnica somente leitura; **não é parecer jurídico**).
+
+## Atualização 2026-12-05 (troca das peças NC)
+
+Decisão do dono (05/12/2026): trocar o que é NC ou sem licença. Feito:
+
+- `tools/atlas-pipeline/exclusoes-licenca.json` lista o que fica fora de toda
+  exportação: `Kidney.l/.r`, `Renal pelvis.l/.r`, `Cochlea.l/.r`, `Vestibule.l/.r`
+  e os materiais `Brain-Inner`, `White matter` e `Brain` (183 objetos no total).
+  O teste `onda0-dados.test.mjs` falha se algum desses sids voltar.
+- Rim e pelve renal: HRA (CC BY 4.0), feminino e masculino, esquerdo e direito.
+  Quiz, compostos e ponte apontam para as partes do HRA; `sid-aliases.json`
+  leva os links antigos (`za:kidney-l` etc.) para as novas.
+- Encéfalo: modelo do Allen Institute no HRA (`za:allen-*`), já presente.
+- Cóclea e vestíbulo: sem alternativa aberta; as fichas continuam (lista "sem 3D").
+- Tela de Créditos: registra a retirada e as fontes que substituíram.
+- Pendente: `body.glb` (modelo de reserva) segue sem origem documentada.
 
 ## Atualização 2026-11-04 (Onda 0)
 
@@ -128,9 +144,9 @@ Nenhum item abaixo foi feito. Marque quando for.
 
 - [ ] Parecer jurídico sobre uso comercial de CC BY-NC / BY-NC-SA e sobre
   "contribuição por acessos maiores" (P3).
-- [ ] Decidir e executar uma das opções 1–4 para **Kidney, Renal pelvis,
-  Cochlea, Vestibule** (e os suspeitos de menor grau, se a origem for confirmada).
-- [ ] Resolver os **174 nós de cérebro** (substituir pelo HRA, remover ou obter
+- [x] Decidir e executar uma das opções 1–4 para **Kidney, Renal pelvis,
+  Cochlea, Vestibule** (05/12/2026: opção 2 para o rim, retirada da orelha interna) (e os suspeitos de menor grau, se a origem for confirmada).
+- [x] Resolver os **174 nós de cérebro** (05/12/2026: retirados; encéfalo do Allen/HRA) (substituir pelo HRA, remover ou obter
   licença por escrito).
 - [ ] Documentar (ou substituir/remover) a origem do **`body.glb`**.
 - [ ] Corrigir a **tela de Créditos**, `ATTRIBUTION.md`, `NOTICE.md` e
@@ -142,7 +158,7 @@ Nenhum item abaixo foi feito. Marque quando for.
   resposta no repositório.
 - [ ] Reexportar os GLBs (e os LOD1), regenerar o manifest, as fichas e o
   quiz, e rodar `atlas:validate` e as suítes e2e do Atlas.
-- [ ] Conferir que a flag/lista de exclusão do pipeline impede a volta dos nós
+- [x] Conferir que a flag/lista de exclusão do pipeline impede a volta dos nós
   removidos em uma nova exportação.
 
 ## 6. O que a auditoria não conseguiu verificar

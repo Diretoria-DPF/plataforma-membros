@@ -45,7 +45,7 @@
 
   "za:conchas-nasais": { "name": "Inferior nasal concha bone" },
   "za:mucosa-olfatoria": { "name": "Ethmoid bone" },
-  "za:lamina-crivosa-do-etmoide": { "name": "Allen olfactory bulb" },
+  "za:lamina-crivosa-do-etmoide": { "name": "olfactory bulb" },
   "za:snc-veias-jugulares": { "name": "Thalamus" },
 
   "za:fundo-de-saco-conjuntival": { "name": "Cornea", "offset": [0, -0.012, -0.004], "note": "fundo de saco conjuntival inferior" },
@@ -85,7 +85,7 @@
   "za:plexo-capilar-dermico": { "name": "Humerus", "offset": [-0.039, 0.03, 0] },
   "za:veias-cutaneas": { "name": "Humerus", "offset": [-0.025, -0.05, 0.02], "note": "veia cefálica" },
 
-  "za:fundo-vaginal": { "name": "Urinary bladder", "offset": [0, -0.015, -0.055], "note": "fórnice vaginal (o modelo não tem órgãos reprodutores)" },
+  "za:fundo-vaginal": { "name": "cervicovaginal junction", "note": "fórnice vaginal" },
   "za:mucosa": { "name": "Urinary bladder", "offset": [0, -0.035, -0.05] },
   "za:veias-vaginais": { "name": "Urinary bladder", "offset": [0.035, -0.01, -0.06], "note": "veias ilíacas internas" },
   "za:plexo-uterovaginal": { "name": "Urinary bladder", "offset": [0, 0.03, -0.06] },
@@ -110,7 +110,7 @@
   "za:esophagus-wave": { "name": "Juxta-oesophageal nodes" },
   "za:stomach-entry": { "name": "Stomach" },
 
-  "za:glomerular-filter": { "name": "Kidney" },
+  "za:glomerular-filter": { "name": "outer cortex of kidney" },
   "za:tubular-reabsorption": { "name": "Renal pelvis" },
 
   "za:ventilation": { "name": "Trachea" },
@@ -127,17 +127,17 @@
   "za:resposta-inflamatoria": { "name": "Radius", "offset": [0, 0.03, 0.025], "note": "tecido do antebraço" },
   "za:resposta-imune-adaptativa": { "name": "Central axillary nodes" },
   "za:reflexo-miotatico": { "name": "Rectus femoris muscle" },
-  "za:ciclo-menstrual": { "name": "Urinary bladder", "offset": [0, 0.035, -0.05], "note": "útero (o modelo não tem órgãos reprodutores)" },
-  "za:espermatogenese": { "name": "Pubic symphysis", "offset": [0, -0.08, 0.03], "note": "testículos (o modelo não tem órgãos reprodutores)" },
+  "za:ciclo-menstrual": { "name": "body of uterus" },
+  "za:espermatogenese": { "name": "Testis", "side": "l" },
   "za:eixo-hpa": { "name": "Hypothalamus" }
  },
  "steps": {
-  "ciclo-menstrual:1": { "name": "Urinary bladder", "offset": [0, 0.035, -0.05], "note": "endométrio (útero)" },
+  "ciclo-menstrual:1": { "name": "body of uterus", "note": "endométrio" },
   "ciclo-menstrual:2": { "name": "Adenohypophysis", "note": "FSH" },
-  "ciclo-menstrual:3": { "name": "Urinary bladder", "offset": [0.06, 0.045, -0.045], "note": "ovário esquerdo — ovulação" },
-  "ciclo-menstrual:4": { "name": "Urinary bladder", "offset": [0, 0.035, -0.05], "note": "endométrio secretor" },
-  "ciclo-menstrual:6": { "name": "Urinary bladder", "offset": [0.06, 0.045, -0.045], "note": "ovário — ovulação" },
-  "ciclo-menstrual:7": { "name": "Urinary bladder", "offset": [0.06, 0.045, -0.045], "note": "ovário — corpo lúteo" },
+  "ciclo-menstrual:3": { "name": "left ovary", "note": "ovulação" },
+  "ciclo-menstrual:4": { "name": "body of uterus", "note": "endométrio secretor" },
+  "ciclo-menstrual:6": { "name": "left ovary", "note": "ovulação" },
+  "ciclo-menstrual:7": { "name": "left ovary", "note": "corpo lúteo" },
 
   "eixo-hpa:1": { "name": "Hypothalamus" },
   "eixo-hpa:2": { "name": "Adenohypophysis" },

@@ -1,5 +1,5 @@
 {
-  "za:medulla-oblongata-l": {
+  "za:allen-tegmentum-of-medulla-oblongata-l": {
     "ids": {},
     "summary_pt": "Estrutura anatômica com dados de composição celular do órgão \"allen-brain\", mapeados pela tabela ASCT+B (Human Reference Atlas). Resumo ainda não redigido — aguardando revisão humana.",
     "sources": [
@@ -114,7 +114,7 @@
       ]
     }
   },
-  "za:pons-l": {
+  "za:allen-basilar-part-of-pons-l": {
     "ids": {},
     "summary_pt": "Estrutura anatômica com dados de composição celular do órgão \"allen-brain\", mapeados pela tabela ASCT+B (Human Reference Atlas). Resumo ainda não redigido — aguardando revisão humana.",
     "sources": [
@@ -206,7 +206,7 @@
       ]
     }
   },
-  "za:hypothalamus": {
+  "za:allen-hypothalamus-l": {
     "ids": {},
     "summary_pt": "Estrutura anatômica com dados de composição celular do órgão \"allen-brain\", mapeados pela tabela ASCT+B (Human Reference Atlas). Resumo ainda não redigido — aguardando revisão humana.",
     "sources": [
@@ -402,7 +402,7 @@
       ]
     }
   },
-  "za:middle-temporal-gyrus-l": {
+  "za:allen-middle-temporal-gyrus-l": {
     "ids": {},
     "summary_pt": "Estrutura anatômica com dados de composição celular do órgão \"allen-brain\", mapeados pela tabela ASCT+B (Human Reference Atlas). Resumo ainda não redigido — aguardando revisão humana.",
     "sources": [

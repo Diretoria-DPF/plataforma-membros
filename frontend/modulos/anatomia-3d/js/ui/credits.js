@@ -63,10 +63,9 @@ const LICENSE_LABELS = {
  */
 const MODEL_NOTICES = Object.freeze([
   'Z-Anatomy (Lluís Vinent e colaboradores), repositório Models-of-human-anatomy, versão 38649f4: CC BY-SA 4.0, conforme declarado pelo projeto. Os modelos foram convertidos para GLB e simplificados (níveis de detalhe) para uso no Atlas.',
-  'Rim e Pelve renal (Lissie Cowley), incluídos no pacote do Z-Anatomy: CC BY-NC 4.0, conforme o License.txt do projeto. Estruturas: Rim esquerdo e direito, Pelve renal esquerda e direita.',
-  'Orelha interna (Universidade de Dundee, Escola de Medicina), incluída no pacote do Z-Anatomy: CC BY-NC-SA 4.0, conforme o License.txt do projeto. Estruturas: Cóclea e Vestíbulo, esquerdos e direitos.',
   'Nervos cranianos e forames (Universidade de Dundee, CAHID), incluídos no pacote do Z-Anatomy: CC BY 4.0, conforme o License.txt do projeto.',
-  'Cérebro (Brainder e Substância branca, Universidade de Washington), incluídos no pacote do Z-Anatomy: o License.txt do projeto não informa a licença.',
+  'Retirados do Atlas em 05/12/2026 por licença: Rim e Pelve renal (Lissie Cowley, CC BY-NC 4.0), Cóclea e Vestíbulo (Universidade de Dundee, Escola de Medicina, CC BY-NC-SA 4.0) e 174 partes do cérebro (Brainder e Substância branca, Universidade de Washington; o License.txt do Z-Anatomy não informa a licença). Rim e pelve renal vêm agora do Human Reference Atlas; o encéfalo, do modelo do Allen Institute no mesmo atlas.',
+  'Modelos esquemáticos da LAIFT (terceiros molares, glândulas paratireoides, testículos e epidídimos): formas simples posicionadas pelas estruturas vizinhas, criadas pela LAIFT porque nenhuma fonte aberta traz esses órgãos; a ficha de cada um avisa que é esquema.',
   'BodyParts3D (The Database Center for Life Science), citado no License.txt do Z-Anatomy: CC BY-SA 2.1 Japão.',
   'Human Reference Atlas, Biblioteca de Objetos de Referência 3D (humanatlas.io): CC BY 4.0; a autoria de cada arquivo consta na lista de Modelos 3D acima.',
   'Modelo de reserva (body.glb), usado quando um sistema não carrega: origem registrada como repositório anterior da LAIFT; a licença original não está documentada.',

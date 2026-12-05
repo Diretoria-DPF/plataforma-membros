@@ -1,5 +1,5 @@
 {
- "descricao": "Tecido do HPA → sistema do Atlas e estruturas do 3D (sids de generated/structures.json). Quando o 3D não tem o órgão, fica só o sistema. Conferido em 05/12/2026; órgãos do HRA incluídos depois da exportação 7e36c52; o teste da ponte confere que cada sid existe.",
+ "descricao": "Tecido do HPA → sistema do Atlas e estruturas do 3D (sids de generated/structures.json). Quando o 3D não tem o órgão, fica só o sistema. Revisto em 05/12/2026 depois da troca das peças NC e dos órgãos novos (esôfago, paratireoides, testículos, epidídimos, tecido adiposo, encéfalo do Allen); o teste da ponte confere que cada sid existe.",
  "mapa": {
   "liver": {
    "sistema": "digestorio",
@@ -55,7 +55,9 @@
   },
   "esophagus": {
    "sistema": "digestorio",
-   "sids": []
+   "sids": [
+    "za:oesophagus"
+   ]
   },
   "lung": {
    "sistema": "respiratorio",
@@ -117,11 +119,31 @@
   },
   "parathyroid gland": {
    "sistema": "endocrino",
-   "sids": []
+   "sids": [
+    "za:superior-parathyroid-gland-l",
+    "za:superior-parathyroid-gland-r",
+    "za:inferior-parathyroid-gland-l",
+    "za:inferior-parathyroid-gland-r"
+   ]
   },
   "brain": {
    "sistema": "nervoso",
-   "sids": []
+   "sids": [
+    "za:allen-superior-frontal-gyrus-l",
+    "za:allen-superior-frontal-gyrus-r",
+    "za:allen-postcentral-gyrus-l",
+    "za:allen-postcentral-gyrus-r",
+    "za:allen-superior-temporal-gyrus-l",
+    "za:allen-superior-temporal-gyrus-r",
+    "za:allen-cuneus-l",
+    "za:allen-cuneus-r",
+    "za:allen-thalamus-l",
+    "za:allen-thalamus-r",
+    "za:allen-putamen-l",
+    "za:allen-putamen-r",
+    "za:allen-cerebellar-vermis-l",
+    "za:allen-cerebellar-vermis-r"
+   ]
   },
   "choroid plexus": {
    "sistema": "nervoso",
@@ -151,11 +173,29 @@
   },
   "bone marrow": {
    "sistema": "esqueletico",
-   "sids": []
+   "sids": [
+    "za:femur-l",
+    "za:femur-r",
+    "za:hip-bone-l",
+    "za:hip-bone-r",
+    "za:body-of-sternum"
+   ]
   },
   "skeletal muscle": {
    "sistema": "muscular",
-   "sids": []
+   "sids": [
+    "za:long-head-of-biceps-brachii-l",
+    "za:long-head-of-biceps-brachii-r",
+    "za:sternocostal-head-of-pectoralis-major-muscle-l",
+    "za:sternocostal-head-of-pectoralis-major-muscle-r",
+    "za:rectus-abdominis-muscle-l",
+    "za:rectus-abdominis-muscle-r",
+    "za:vastus-lateralis-muscle-l",
+    "za:vastus-lateralis-muscle-r",
+    "za:medial-head-of-gastrocnemius-l",
+    "za:medial-head-of-gastrocnemius-r",
+    "za:diaphragm"
+   ]
   },
   "smooth muscle": {
    "sistema": "muscular",
@@ -169,7 +209,14 @@
   },
   "adipose tissue": {
    "sistema": "tegumentar",
-   "sids": []
+   "sids": [
+    "za:vh-f-subcutaneous-abdominal-adipose-tissue-umbilicus-area",
+    "za:vh-f-subcutaneous-abdominal-adipose-tissue-ruq-area",
+    "za:vh-f-subcutaneous-abdominal-adipose-tissue-luq-area",
+    "za:vh-m-subcutaneous-abdominal-adipose-tissue-umbilicus-area",
+    "za:vh-m-subcutaneous-abdominal-adipose-tissue-ruq-area",
+    "za:vh-m-subcutaneous-abdominal-adipose-tissue-luq-area"
+   ]
   },
   "breast": {
    "sistema": "reprodutor",
@@ -180,15 +227,23 @@
   },
   "testis": {
    "sistema": "reprodutor",
-   "sids": []
+   "sids": [
+    "za:testis-l",
+    "za:testis-r"
+   ]
   },
   "epididymis": {
    "sistema": "reprodutor",
-   "sids": []
+   "sids": [
+    "za:epididymis-l",
+    "za:epididymis-r"
+   ]
   },
   "seminal vesicle": {
    "sistema": "reprodutor",
-   "sids": []
+   "sids": [
+    "za:vh-m-seminal-vesicle"
+   ]
   },
   "prostate": {
    "sistema": "reprodutor",
@@ -214,7 +269,11 @@
    "sistema": "reprodutor",
    "sids": [
     "za:vh-f-isthmus-of-fallopian-tube-l",
-    "za:vh-f-isthmus-of-fallopian-tube-r"
+    "za:vh-f-isthmus-of-fallopian-tube-r",
+    "za:vh-f-ampulla-of-uterine-tube-l",
+    "za:vh-f-ampulla-of-uterine-tube-r",
+    "za:vh-f-uterine-tube-infundibulum-l",
+    "za:vh-f-uterine-tube-infundibulum-r"
    ]
   },
   "endometrium 1": {
@@ -228,11 +287,15 @@
   },
   "cervix": {
    "sistema": "reprodutor",
-   "sids": []
+   "sids": [
+    "za:vh-f-cervix"
+   ]
   },
   "vagina": {
    "sistema": "reprodutor",
-   "sids": []
+   "sids": [
+    "za:vh-f-cervicovaginal-junction"
+   ]
   },
   "placenta": {
    "sistema": "reprodutor",

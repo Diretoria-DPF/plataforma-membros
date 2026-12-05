@@ -775,15 +775,17 @@ async function boot() {
 
   // ---- Carregamento de sistemas ----
   const loading = new Set();
-  // opts.variant 'hra': o órgão detalhado do HRA do sistema (ver
-  // js/engine/assets.js findAsset) — só quando uma estrutura "za:vh-*" é pedida.
+  // opts.variant 'hra': os órgãos detalhados do HRA do sistema (ver js/engine/assets.js findHraAssets). Com
+  // organs 'auto', só os que substituem peças retiradas ou preenchem lacunas (rim, encéfalo, medula, órgãos
+  // reprodutores), carregados junto com o sistema; sem, todos — quando uma estrutura do HRA é pedida.
   async function loadSystem(systemId, opts = {}) {
-    const key = opts.variant === 'hra' ? `${systemId}#hra` : systemId;
-    if (assetLoader.isLoaded(systemId, opts) || loading.has(key)) return;
+    const key = opts.variant === 'hra' ? `${systemId}#hra${opts.organs === 'auto' ? ':auto' : ''}` : systemId;
+    if ((!opts.variant && assetLoader.isLoaded(systemId, opts)) || loading.has(key)) return;
     loading.add(key);
     try {
       // assets.js já acrescenta o sistema a store.loadedSystems (sem repetir).
-      await assetLoader.loadSystem(systemId, opts);
+      const r = await assetLoader.loadSystem(systemId, opts);
+      if (!opts.variant && r) loadSystem(systemId, { variant: 'hra', organs: 'auto' }); // sem esperar: o corpo já aparece
     } catch (e) {
       if (!opts.variant) storeSet({ unavailableSystems: [...storeGet().unavailableSystems, systemId] });
     } finally {
@@ -870,8 +872,8 @@ async function boot() {
   async function revealAndFocus(sid, { focus = true } = {}) {
     const entry = contentStore.getEntry(sid);
     await Promise.all(systemsToLoad(sid, entry).filter((sys) => !assetLoader.isLoaded(sys)).map((sys) => loadSystem(sys)));
-    // Estrutura do órgão detalhado do HRA ("za:vh-*"): carrega esse arquivo também.
-    if (entry && entry.system && /^za:vh-/.test(sid) && !assetLoader.isLoaded(entry.system, { variant: 'hra' })) {
+    // Estrutura do órgão detalhado do HRA ("za:vh-*", "za:allen-*"): carrega esses arquivos também.
+    if (entry && entry.system && /^za:(vh|allen)-/.test(sid) && !registry.getBySid(sid)) {
       await loadSystem(entry.system, { variant: 'hra' });
     }
     if (storeGet().selectedSid !== sid) return; // o usuário já escolheu outra

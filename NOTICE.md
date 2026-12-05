@@ -20,7 +20,7 @@ originais do titular. Os itens abaixo seguem as licenças de seus autores.
 ## 2. Modelos 3D e dados com licença própria
 | Material | Onde | Licença | Obrigação principal |
 |---|---|---|---|
-| Z-Anatomy (20 arquivos GLB, incluindo versões LOD1 derivadas) | `frontend/modulos/anatomia-3d/models/zanatomy/` | CC BY-SA 4.0 | Atribuição e compartilhamento pela mesma licença das adaptações |
+| Z-Anatomy (arquivos GLB por sistema, com versões LOD1 derivadas; sem as peças NC ou sem licença, retiradas em 05/12/2026 — ver `tools/atlas-pipeline/exclusoes-licenca.json`) | `frontend/modulos/anatomia-3d/models/zanatomy/` | CC BY-SA 4.0 | Atribuição e compartilhamento pela mesma licença das adaptações |
 | Human Reference Atlas / HuBMAP (17 arquivos GLB) | `frontend/modulos/anatomia-3d/models/hra/` | CC BY 4.0 | Atribuição |
 | Textos derivados da Wikipédia PT (fichas do Atlas) | `frontend/modulos/anatomia-3d/data/atlas/content/` | CC BY-SA 4.0 | Atribuição e mesma licença |
 | Dados da Wikidata | idem | CC0 | Nenhuma |

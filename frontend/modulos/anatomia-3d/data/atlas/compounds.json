@@ -349,7 +349,7 @@
       "Pró-fármaco",
       "Molécula modelada: 4-MAA"
     ],
-    "targetSid": "za:hypothalamus",
+    "targetSid": "za:allen-hypothalamus-l",
     "mecanismo": "A dipirona é um pró-fármaco hidrolisado de modo não enzimático no trato gastrointestinal a 4-metilaminoantipirina (4-MAA), que é desmetilada a 4-aminoantipirina (4-AA). Os metabólitos reduzem a síntese de prostaglandinas no sistema nervoso central (inibição da COX, com contribuição de vias canabinoides e opioides descendentes), o que produz analgesia e antipirese; há também efeito espasmolítico sobre a musculatura lisa e fraca ação anti-inflamatória periférica.",
     "pk": {
       "route": "ORAL",
@@ -532,7 +532,7 @@
       "Dor intensa",
       "Primeira passagem"
     ],
-    "targetSid": "za:posterior-horn-of-spinal-cord",
+    "targetSid": "za:vh-m-first-thoracic-spinal-cord-segment",
     "mecanismo": "Agonista pleno dos receptores opioides μ, acoplados a proteínas Gi/o, no corno posterior da medula, no tronco encefálico e no córtex. A ativação reduz o AMPc, abre canais de K+ e fecha canais de Ca2+ pré-sinápticos, o que inibe a liberação de glutamato e substância P e hiperpolariza o neurônio pós-sináptico. O resultado é analgesia, sedação, miose, depressão respiratória e redução da motilidade gastrointestinal.",
     "pk": {
       "route": "ORAL",
@@ -717,7 +717,7 @@
       "CYP2D6",
       "Inibidor da recaptação de monoaminas"
     ],
-    "targetSid": "za:posterior-horn-of-spinal-cord",
+    "targetSid": "za:vh-m-first-thoracic-spinal-cord-segment",
     "mecanismo": "Tem ação dupla: o tramadol e, sobretudo, o metabólito O-desmetiltramadol (M1, formado por CYP2D6 e com afinidade muito maior pelo receptor opioide μ) ativam a via opioide, e o tramadol inibe a recaptação de noradrenalina e serotonina nas vias descendentes da dor. A soma desses efeitos produz analgesia com menos depressão respiratória que a morfina, mas com risco de convulsões e de síndrome serotoninérgica, e com resposta variável conforme o genótipo de CYP2D6.",
     "pk": {
       "route": "ORAL",
@@ -1254,7 +1254,7 @@
       "Receptor nuclear",
       "Eixo HPA"
     ],
-    "targetSid": "za:hypothalamus",
+    "targetSid": "za:allen-hypothalamus-l",
     "mecanismo": "Glicocorticoide que atravessa a membrana e se liga ao receptor de glicocorticoide citoplasmático; o complexo migra ao núcleo e modula a transcrição gênica, aumentando genes anti-inflamatórios (anexina-1, MKP-1, IκBα) e reprimindo NF-κB e AP-1, com queda de citocinas, COX-2 e migração leucocitária. Como o efeito depende de transcrição e síntese proteica, ele surge horas depois do pico plasmático; o retrocontrole negativo sobre hipotálamo e hipófise suprime o eixo HPA no uso prolongado.",
     "pk": {
       "route": "ORAL",

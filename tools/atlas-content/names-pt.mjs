@@ -142,9 +142,13 @@ function main() {
   applySystems(structures);
   fs.writeFileSync(path.join(DATA, 'generated/structures.json'), JSON.stringify(structures, null, 2)); // mesmo formato do pipeline
   const bootPath = path.join(DATA, 'generated/structures.boot.json');
-  const boot = JSON.parse(fs.readFileSync(bootPath, 'utf8'));
-  applyNames(boot, names);
-  applySystems(boot);
+  // O boot sai sempre de structures.json (mesmos campos de frontend/scripts/atlas/make-boot-structures.mjs): antes era
+  // só atualizado e ficou parado em 2.427 estruturas, sem nenhum órgão do HRA na busca e nas fichas.
+  const boot = structures.map((s) => ({
+    sid: s.sid, englishName: s.englishName, latinName: s.latinName, system: s.system, layer: s.layer, side: s.side,
+    ...(s.namePt ? { namePt: s.namePt } : {}),
+    ...(s.esquematico ? { esquematico: true } : {}),
+  }));
   fs.writeFileSync(bootPath, JSON.stringify(boot));
   console.log('names-pt.json, structures.json e structures.boot.json atualizados.');
 }

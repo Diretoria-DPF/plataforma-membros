@@ -84,7 +84,7 @@ module.exports = async function atlasFundacao() {
     await frame.waitForFunction(() => /Nada novo/.test((document.querySelector('.study-io-msg') || {}).textContent || ''), null, { timeout: 15000 }).catch(() => {});
     check(await frame.evaluate(() => /Nada novo/.test(document.querySelector('.study-io-msg').textContent)), 'importar o mesmo arquivo: "Nada novo", sem duplicar');
     // importa um arquivo com uma estrutura nova
-    const extra = { app: 'laift-atlas', v: 1, history: [{ type: 'select', sid: 'za:kidney-l', label: 'Rim', at: 1 }], pins: [{ sid: 'za:kidney-l', label: 'Rim', at: 1 }], notes: [] };
+    const extra = { app: 'laift-atlas', v: 1, history: [{ type: 'select', sid: 'za:vh-m-kidney-capsule-l', label: 'Rim', at: 1 }], pins: [{ sid: 'za:vh-m-kidney-capsule-l', label: 'Rim', at: 1 }], notes: [] };
     await frame.locator('.study-io-file').setInputFiles({ name: 'p.json', mimeType: 'application/json', buffer: Buffer.from(JSON.stringify(extra)) });
     await frame.waitForFunction(() => /Importado/.test((document.querySelector('.study-io-msg') || {}).textContent || ''), null, { timeout: 15000 }).catch(() => {});
     const msg = await frame.evaluate(() => document.querySelector('.study-io-msg').textContent);

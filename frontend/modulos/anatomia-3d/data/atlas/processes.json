@@ -2232,7 +2232,7 @@
         "description_pt": "Via aferente: o impulso Ia segue pelo nervo periférico (femoral, no reflexo patelar), tem o corpo celular no gânglio da raiz dorsal e entra na medula pela raiz posterior (segmentos L2 a L4 no reflexo patelar). Os axônios Ia atravessam o corno posterior e projetam para o corno anterior.",
         "anchors": [
           {
-            "sid": "za:posterior-horn-of-spinal-cord",
+            "sid": "za:vh-m-first-thoracic-spinal-cord-segment",
             "label_pt": "Corno posterior: entrada da aferência Ia"
           }
         ],
@@ -2248,7 +2248,7 @@
         "description_pt": "Sinapse central: o aferente Ia faz sinapse excitatória (glutamato), direta e monossináptica, com os motoneurônios alfa do mesmo músculo e de seus sinergistas, no corno anterior. É o exemplo clássico de reflexo monossináptico, sem interneurônio no ramo excitatório.",
         "anchors": [
           {
-            "sid": "za:anterior-horn-of-spinal-cord",
+            "sid": "za:vh-m-first-thoracic-spinal-cord-segment",
             "label_pt": "Corno anterior: motoneurônio alfa"
           }
         ],
@@ -2277,7 +2277,7 @@
         "description_pt": "Inibição recíproca: colaterais do aferente Ia ativam interneurônios inibitórios (glicinérgicos) que inibem os motoneurônios alfa do músculo antagonista (isquiotibiais), de modo que ele não resista à contração do agonista.",
         "anchors": [
           {
-            "sid": "za:anterior-horn-of-spinal-cord",
+            "sid": "za:vh-m-first-thoracic-spinal-cord-segment",
             "label_pt": "Interneurônio inibitório e antagonista"
           }
         ],

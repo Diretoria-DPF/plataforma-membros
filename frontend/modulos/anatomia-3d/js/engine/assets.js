@@ -80,7 +80,7 @@ export function createAssetLoader({ bus, store, baseUrl, engine, registry } = {}
   const inflight = new Map();
   /** @type {Map<string, Object>} sistema → asset do manifesto atualmente carregado/registrado. */
   const loadedSystems = new Map();
-  /** Órgãos HRA carregados à parte (`${system}#hra` → asset). */
+  /** Órgãos HRA carregados à parte (`${system}#hra:${órgão}` → asset). */
   const loadedVariants = new Map();
   /** @type {Set<string>} chaves marcadas para descarte cooperativo (cancelLoad). */
   const cancelled = new Set();
@@ -150,6 +150,34 @@ export function createAssetLoader({ bus, store, baseUrl, engine, registry } = {}
       return hra.find((a) => a.sex === sex) || hra[0] || null;
     }
     return candidates.find((a) => a.sex === 'U') || candidates.find((a) => a.sex === sex) || candidates[0];
+  }
+
+  // Órgãos do HRA que entram junto com o sistema (organs: 'auto'): os que substituem peças retiradas por licença
+  // ou preenchem lacunas do Z-Anatomy (05/12/2026). Os demais (coração, fígado… que repetiriam o Z-Anatomy) só
+  // quando uma estrutura deles é pedida. Órgãos de um sexo só nunca entram no corpo do outro sexo no modo automático.
+  const HRA_AUTOMATICOS = /^(kidney|renal-pelvis|ureter|brain|spinal-cord|uterus|ovary|fallopian-tube|prostate)/;
+  const HRA_SEXO_ESPECIFICO = /^(uterus|ovary|fallopian-tube|placenta|mammary-gland|prostate|testis)/;
+  function orgaoDe(asset) {
+    return String(asset.file).split('/').pop().replace(/(\.lod1)?\.glb$/, '').replace(/-(fe)?male$/, '');
+  }
+  /** Órgãos do HRA do sistema: um arquivo por órgão, do sexo atual (ou do outro, se o órgão não é de um sexo só). */
+  function findHraAssets(system, lod, sex, auto) {
+    if (!manifest) return [];
+    const porOrgao = new Map();
+    for (const a of manifest.assets) {
+      if (a.system !== system || a.sex === 'U') continue;
+      const o = orgaoDe(a);
+      if (auto && !HRA_AUTOMATICOS.test(o)) continue;
+      if (!porOrgao.has(o)) porOrgao.set(o, []);
+      porOrgao.get(o).push(a);
+    }
+    const out = [];
+    for (const [organ, lista] of porOrgao) {
+      const escolher = (l) => l.find((a) => a.sex === sex) || ((auto && HRA_SEXO_ESPECIFICO.test(organ)) ? null : l[0] || null);
+      const asset = escolher(lista.filter((a) => a.lod === lod)) || escolher(lista.filter((a) => a.lod !== lod));
+      if (asset) out.push({ organ, asset });
+    }
+    return out;
   }
 
   /**
@@ -239,8 +267,8 @@ export function createAssetLoader({ bus, store, baseUrl, engine, registry } = {}
     const sex = opts.sex || (store && store.get ? store.get().sex : 'M');
     const lod = resolveLod(opts.lod === undefined ? 'auto' : opts.lod);
     const variant = opts.variant === 'hra' ? 'hra' : 'base';
-    const regKey = variant === 'hra' ? `${system}#hra` : system;
-    const key = `${system}|${lod}|${sex}|${variant}`;
+    const auto = variant === 'hra' && opts.organs === 'auto';
+    const key = `${system}|${lod}|${sex}|${variant}${auto ? '|auto' : ''}`;
     const existing = inflight.get(key);
     if (existing) return existing; // dedupe: chamada concorrente ganha a mesma promessa
 
@@ -249,57 +277,66 @@ export function createAssetLoader({ bus, store, baseUrl, engine, registry } = {}
       try {
         await loadManifest();
       } catch (err) {
-        markUnavailable(system, err && err.message);
+        if (variant === 'base') markUnavailable(system, err && err.message);
         return null;
+      }
+      if (variant === 'hra') {
+        // Um sistema pode ter vários órgãos do HRA (urinário: rins, pelves, ureteres; nervoso: encéfalo e medula):
+        // cada arquivo é registrado sob a própria chave, sem apagar os outros.
+        const lista = findHraAssets(system, lod, sex, auto).filter(({ organ }) => !loadedVariants.has(`${system}#hra:${organ}`));
+        const res = await Promise.all(lista.map(({ organ, asset }) => carregar(system, asset, { sex, lod, variant, key, regKey: `${system}#hra:${organ}` })));
+        return res.find(Boolean) || null;
       }
       let asset = findAsset(system, lod, sex, variant);
       // Sistema existe mas só no outro LOD (ex.: manifesto de teste sem
       // um dos dois): melhor mostrar algo do que marcar indisponível.
       if (!asset) asset = findAsset(system, lod === 'lod0' ? 'lod1' : 'lod0', sex, variant);
       if (!asset) {
-        if (variant === 'hra') return null; // sistema sem órgão HRA: nada a carregar
         markUnavailable(system, `sistema "${system}" (sexo ${sex}) não existe no manifesto`);
         return null;
       }
-      bus.emit(EVENTS.SYSTEM_LOAD_START, { system, variant });
-      const url = base + asset.file;
-      try {
-        const onProgress = (evt) => {
-          emitProgress({ system, loadedBytes: evt.loaded, totalBytes: evt.total || asset.bytes });
-        };
-        // .glb.gz primeiro (~43% menor; o GitHub Pages não comprime .glb);
-        // sem DecompressionStream, ou se o .gz falhar, o .glb de sempre.
-        const gzBuffer = await fetchGzipGlb(url, onProgress);
-        const gltf = gzBuffer
-          ? await gltfLoader.parseAsync(gzBuffer, url.slice(0, url.lastIndexOf('/') + 1))
-          : await gltfLoader.loadAsync(url, onProgress);
-        if (cancelled.has(key)) {
-          cancelled.delete(key);
-          return null; // descartado por cancelLoad() — nunca registra nem emite "done"
-        }
-        const root = gltf.scene;
-        root.name = `system:${regKey}`;
-        totalTriangles += asset.triangles || 0;
-        checkTriangleBudget();
-        const integrity = registry ? registry.registerSystem(system, { root, nodeToSid: asset.nodeToSid, sex, lod, asset, key: regKey }) : undefined;
-        if (variant === 'hra') loadedVariants.set(regKey, asset);
-        else markLoaded(system, asset);
-        bus.emit(EVENTS.SYSTEM_LOAD_DONE, { system, variant, sex, lod, root, nodeToSid: asset.nodeToSid, asset, integrity });
-        if (engine && engine.requestRender) engine.requestRender();
-        return { root, asset };
-      } catch (err) {
-        // 404, parse inválido, Draco/Meshopt corrompido etc. — nunca deixa
-        // a exceção subir: o sistema só fica "indisponível" (ver
-        // js/engine/fallback.js para o que aparece no lugar).
-        if (variant === 'hra') { bus.emit(EVENTS.SYSTEM_LOAD_ERROR, { system, variant, error: err && err.message }); return null; }
-        markUnavailable(system, err && err.message);
-        return null;
-      }
+      return carregar(system, asset, { sex, lod, variant, key, regKey: system });
     })();
 
     inflight.set(key, promise);
     promise.finally(() => inflight.delete(key));
     return promise;
+  }
+
+  async function carregar(system, asset, { sex, lod, variant, key, regKey }) {
+    bus.emit(EVENTS.SYSTEM_LOAD_START, { system, variant });
+    const url = base + asset.file;
+    try {
+      const onProgress = (evt) => {
+        emitProgress({ system, loadedBytes: evt.loaded, totalBytes: evt.total || asset.bytes });
+      };
+      // .glb.gz primeiro (~43% menor; o GitHub Pages não comprime .glb);
+      // sem DecompressionStream, ou se o .gz falhar, o .glb de sempre.
+      const gzBuffer = await fetchGzipGlb(url, onProgress);
+      const gltf = gzBuffer
+        ? await gltfLoader.parseAsync(gzBuffer, url.slice(0, url.lastIndexOf('/') + 1))
+        : await gltfLoader.loadAsync(url, onProgress);
+      if (cancelled.has(key)) {
+        return null; // descartado por cancelLoad() — nunca registra nem emite "done"
+      }
+      const root = gltf.scene;
+      root.name = `system:${regKey}`;
+      totalTriangles += asset.triangles || 0;
+      checkTriangleBudget();
+      const integrity = registry ? registry.registerSystem(system, { root, nodeToSid: asset.nodeToSid, sex, lod, asset, key: regKey }) : undefined;
+      if (variant === 'hra') loadedVariants.set(regKey, asset);
+      else markLoaded(system, asset);
+      bus.emit(EVENTS.SYSTEM_LOAD_DONE, { system, variant, sex, lod, root, nodeToSid: asset.nodeToSid, asset, integrity });
+      if (engine && engine.requestRender) engine.requestRender();
+      return { root, asset };
+    } catch (err) {
+      // 404, parse inválido, Draco/Meshopt corrompido etc. — nunca deixa
+      // a exceção subir: o sistema só fica "indisponível" (ver
+      // js/engine/fallback.js para o que aparece no lugar).
+      if (variant === 'hra') { bus.emit(EVENTS.SYSTEM_LOAD_ERROR, { system, variant, error: err && err.message }); return null; }
+      markUnavailable(system, err && err.message);
+      return null;
+    }
   }
 
   /** Cancelamento cooperativo — ver nota no cabeçalho do arquivo. */
@@ -327,7 +364,9 @@ export function createAssetLoader({ bus, store, baseUrl, engine, registry } = {}
 
   /** @param {string} system @param {{variant?: 'base'|'hra'}} [opts] @returns {boolean} */
   function isLoaded(system, opts = {}) {
-    return opts.variant === 'hra' ? loadedVariants.has(`${system}#hra`) : loadedSystems.has(system);
+    if (opts.variant !== 'hra') return loadedSystems.has(system);
+    for (const k of loadedVariants.keys()) if (k.startsWith(`${system}#hra:`)) return true;
+    return false;
   }
 
   /**
