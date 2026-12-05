@@ -7,7 +7,22 @@ Pedido de coleta → busca (API/download quando existe; Scrapling para páginas;
 JavaScript) → extração (texto, links, tabelas, PDF) → IA estrutura em JSON (nome padronizado, etiquetas, campos com o trecho
 de onde saíram, resumo em PT marcado como texto de IA) → base compacta em `coletas/<coleção>/<fonte>/<AAAA-MM>/lote-NN.jsonl.gz`.
 
-## Rodar na sua máquina
+## Aplicativo (tela no navegador, recomendado)
+Instale uma vez, de dentro do clone do repositório:
+- **Windows:** `powershell -ExecutionPolicy Bypass -File tools\extrator\instalar.ps1` → atalho "Extrator LAIFT" na Área de Trabalho.
+- **macOS / Linux:** `bash tools/extrator/instalar.sh` → comando `laift-extrator` (no macOS também "Extrator LAIFT.command" na Mesa).
+
+O aplicativo abre no navegador desta máquina e segue 4 etapas:
+1. **Chaves:** um cartão por serviço, com o link de cadastro e o botão "Testar conexão". A chave fica no cofre do sistema e
+   a tela mostra só os 4 últimos caracteres.
+2. **Pedido:** coleção, endereços e limite.
+3. **Rodar:** nesta máquina, com progresso ao vivo, ou na nuvem (GitHub Actions, precisa do token do GitHub da etapa 1).
+4. **Coletas:** o que está guardado.
+
+"Atualizar agora" aparece no topo quando há versão nova no repositório (`git pull --ff-only`). A tela só escuta em
+127.0.0.1 e cada sessão tem um token próprio.
+
+## Rodar na sua máquina (linha de comando)
 ```bash
 cd tools/extrator
 python -m venv .venv && . .venv/bin/activate      # Windows: .venv\Scripts\activate

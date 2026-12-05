@@ -38,3 +38,6 @@ frontend/biblioteca/conteudo/recente.json
 # Extrator de dados: pasta exclusiva das coletas (docs/PLANO_EXTRATOR.md)
 coletas/
 __pycache__/
+
+# Aplicativo local do extrator (instalar.sh / instalar.ps1)
+tools/extrator/.venv/

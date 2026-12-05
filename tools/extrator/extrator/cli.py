@@ -138,9 +138,13 @@ def main(argv=None) -> int:
     sub.add_parser("drive-autorizar", help="na máquina do dono: obtém o refresh token do Google Drive")
     pr = sub.add_parser("promover", help="pacotes por módulo e trechos na base da Guia (só licença aberta)")
     pr.add_argument("--sem-enviar", action="store_true", help="só grava os pacotes locais")
+    sub.add_parser("app", help="abre o aplicativo local (tela no navegador: chaves, coleta aqui ou na nuvem, painel)")
     pn = sub.add_parser("painel", help="roda a fila de pedidos do painel admin (EXTRATOR_TOKEN)")
     pn.add_argument("--contar", action="store_true", help="só imprime quantos pedidos esperam (sem dependências)")
     a = ap.parse_args(argv)
+    if a.cmd == "app":
+        from . import app as aplicativo
+        return aplicativo.main()
     if a.cmd in ("sincronizar", "restaurar", "limpar"):
         dados, _ = pastas()
         destinos = dst.destinos_do_ambiente(nomes=[x for x in a.destinos.split(",") if x])

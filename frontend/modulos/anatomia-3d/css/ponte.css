@@ -16,7 +16,7 @@
 .ponte-opcao { width: 100%; min-height: var(--laift-touch, 44px); text-align: left; padding: 8px 12px; border: 1px solid var(--laift-border); border-radius: var(--laift-radius-sm); background: var(--laift-surface); color: var(--laift-text); font: inherit; cursor: pointer; }
 .ponte-opcao:hover, .ponte-opcao:focus-visible { border-color: var(--module-accent); }
 .ponte-trilha { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 4px; }
-.ponte-trilha button { min-height: var(--laift-touch, 44px); border: 1px solid var(--laift-border); border-radius: var(--laift-radius-sm); background: var(--laift-surface); color: var(--laift-text); font: 600 13px/1.2 inherit; cursor: pointer; padding: 4px; display: flex; flex-direction: column; align-items: center; justify-content: center; }
+.ponte-trilha button { min-height: var(--laift-touch, 44px); border: 1px solid var(--laift-border); border-radius: var(--laift-radius-sm); background: var(--laift-surface); color: var(--laift-text); font-weight:600;font-size:13px;line-height:1.2;font-family:inherit; cursor: pointer; padding: 4px; display: flex; flex-direction: column; align-items: center; justify-content: center; }
 .ponte-trilha button small { font-weight: 400; font-size: 12px; color: var(--laift-muted); }
 .ponte-trilha button[aria-current="step"] { background: var(--module-accent); border-color: var(--module-accent); color: #fff; }
 .ponte-trilha button[aria-current="step"] small { color: #fff; }
@@ -27,7 +27,7 @@
 .ponte-nome { color: var(--laift-text); overflow-wrap: anywhere; }
 .ponte-linha small, .ponte-ik, .ponte-sem3d { color: var(--laift-muted); font-size: 13px; overflow-wrap: anywhere; }
 .ponte-barra { display: block; height: 6px; border-radius: 3px; background: var(--module-accent); }
-.ponte-ver { min-height: var(--laift-touch, 44px); padding: 6px 12px; border: 1px solid var(--module-accent); border-radius: var(--laift-radius-sm); background: transparent; color: var(--laift-text); font: 600 13px inherit; cursor: pointer; white-space: nowrap; }
+.ponte-ver { min-height: var(--laift-touch, 44px); padding: 6px 12px; border: 1px solid var(--module-accent); border-radius: var(--laift-radius-sm); background: transparent; color: var(--laift-text); font-weight:600;font-size:13px;font-family:inherit; cursor: pointer; white-space: nowrap; }
 .ponte-vazio { color: var(--laift-muted); margin: 0; }
 .ponte-legenda { font-size: 13px; color: var(--laift-muted); margin: 0; display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
 .ponte-tom { display: inline-flex; align-items: center; gap: 4px; }
