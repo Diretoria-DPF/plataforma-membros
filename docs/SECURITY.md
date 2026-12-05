@@ -113,7 +113,7 @@ Por página:
 | `modulos/clinica` | `'self'` | `'self'` | `'self'` data: | frame `'self'`; worker `'none'` |
 | `modulos/fiscal` | `'self'` | `'self'` | `'self'` data: blob: | frame `'self'`; worker `'none'`; media `'self'` blob: (câmera) |
 | `modulos/cracha` | `'self'` | `'self'` | `'self'` data: blob: https: (foto por URL) | frame `'self'`; worker `'none'` |
-| `modulos/laboratorio` | `'self'` | `'self'` pubchem cactus.nci.nih.gov query.wikidata.org www.ebi.ac.uk | `'self'` pubchem cactus data: blob: | frame `'self'`; worker `'none'` |
+| `modulos/laboratorio` | `'self'` | `'self'` pubchem cactus.nci.nih.gov www.ebi.ac.uk | `'self'` pubchem cactus data: blob: | frame `'self'`; worker `'none'` |
 | `modulos/laboratorio/studio` | `'self'` jsDelivr `'unsafe-eval'` (só aqui — RDKit, ver "Decisões") | como o laboratório + jsDelivr (fetch do .wasm do RDKit) | `'self'` data: blob: | frame `'self'`; worker `'self'` blob: (3Dmol) |
 | `modulos/anatomia-3d` | `'self'` `'wasm-unsafe-eval'` (só aqui, além do Estúdio — ver "Decisões") | `'self'` blob: files.rcsb.org pubchem apps.humanatlas.io purl.humanatlas.io 3d.nih.gov | `'self'` data: blob: | frame `'self'`; worker `'self'` blob: (DRACOLoader, 3Dmol) |
 

@@ -115,6 +115,30 @@ test('rede: lê o X-Throttling-Control do PubChem e desacelera no amarelo, pausa
   assert.equal(rede.ajustarRitmo(h, 'green'), 0);
 });
 
+test('wikidata: só Special:EntityData/<QID>.json (robots.txt), resumo truthy e redirecionamento', async () => {
+  assert.equal(rede.WIKIDATA_ENTIDADE, 'https://www.wikidata.org/wiki/Special:EntityData/');
+  assert.equal(await rede.entidadeWikidata('Q1/../../sparql'), null);
+  const v = (valor, rank = 'normal') => ({ rank, mainsnak: { snaktype: 'value', datavalue: { value: valor } } });
+  const ent = {
+    id: 'Q18216', labels: { pt: { value: 'ácido acetilsalicílico' }, en: { value: 'aspirin' } },
+    sitelinks: { ptwiki: {}, enwiki: {}, dewiki: {} },
+    claims: {
+      P267: [v('B01AC06'), v('N02BA01')], P231: [v('50-78-2')], P235: [v('BSYNRYMUTXBXSQ-UHFFFAOYSA-N')],
+      P662: [v('0000', 'deprecated'), v('2244')], P366: [v({ id: 'Q1' }), v({ id: 'Q2' }, 'preferred')],
+    },
+  };
+  const r = rede.resumirEntidade({ entities: { Q18216: ent } }, 'Q99'); // redirecionado: chave do destino
+  assert.deepEqual(r, {
+    qid: 'Q18216', pt: 'ácido acetilsalicílico', en: 'aspirin', sitelinks: 3, atc: ['B01AC06', 'N02BA01'],
+    cas: ['50-78-2'], cid: ['2244'], inchikey: ['BSYNRYMUTXBXSQ-UHFFFAOYSA-N'], usos: ['Q2'],
+  });
+  assert.equal(rede.resumirEntidade({ entities: {} }, 'Q1'), null);
+  const { qidsConhecidos } = await imp('resolver.mjs');
+  const m = qidsConhecidos([{ inchikey: 'A', qid: 'Q1' }, { inchikey: 'A', qid: 'Q2' }], [{ inchikey: 'A', qid: 'Q1' }, { inchikey: 'B', qid: '' }]);
+  assert.deepEqual([...m.get('A')], ['Q1', 'Q2']);
+  assert.equal(m.has('B'), false);
+});
+
 test('coleta em lote: filtra anotações pelos nossos CIDs e monta o record do extrator', () => {
   const anot = [
     { SourceName: 'Hazardous Substances Data Bank (HSDB)', LinkedRecords: { CID: [1983] }, Data: [{ Value: { StringWithMarkup: [{ String: '168 °C' }] } }] },

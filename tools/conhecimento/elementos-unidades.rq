@@ -1,6 +1,0 @@
-SELECT ?z ?prop ?val ?unit WHERE {
-  ?el wdt:P31 wd:Q11344; wdt:P1086 ?z. FILTER(?z >= 1 && ?z <= 118)
-  VALUES ?prop { "P2101" "P2102" "P2054" "P2260" }
-  ?el ?p ?st. ?pp wikibase:claim ?p; wikibase:statementValue ?psv. FILTER(STRAFTER(STR(?pp), "entity/") = ?prop)
-  ?st ?psv [wikibase:quantityAmount ?val; wikibase:quantityUnit ?unit].
-}

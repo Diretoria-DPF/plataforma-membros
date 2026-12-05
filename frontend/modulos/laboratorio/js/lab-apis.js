@@ -1,6 +1,6 @@
 /**
  * SISTEMA UNIFICADO DE SERVIÇOS CIENTÍFICOS & QUEMOINFORMÁTICA (LAIFT)
- * Conexão assíncrona com PubChem, CACTUS (NCI/NIH), Wikidata SPARQL e ChEBI (EMBL-EBI).
+ * Conexão assíncrona com PubChem, CACTUS (NCI/NIH) e ChEBI (EMBL-EBI).
  */
 
 const ChemicalAPIEngine = {
@@ -55,7 +55,7 @@ const ChemicalAPIEngine = {
 
   // PROXY NO WORKER (O2): PubChem, ChEMBL e ChEBI passam por apiLearnLabChem (cache de 7 dias, URL fixa).
   // Atrás da flag lab_chem_proxy_enabled: com ela desligada o Worker responde { disabled:true } e tudo segue
-  // pelo caminho antigo (direto do navegador). Ligada, CACTUS e Wikidata (fora das fontes permitidas) não são chamados.
+  // pelo caminho antigo (direto do navegador). Ligada, CACTUS (fora das fontes permitidas) não é chamado.
   // Estado: null = ainda não sabemos, true = proxy ativo, false = desligado ou sem ponte (caminho antigo).
   proxyAtivo: null,
   PROXY_INDISPONIVEL: Symbol('proxy-indisponivel'),
@@ -148,37 +148,8 @@ const ChemicalAPIEngine = {
     }
   },
 
-  // 3. WIKIDATA SPARQL: Cruzamento de Registros Globais (Nº CAS, ChEMBL ID e CID)
-  async fetchWikidata(name) {
-    if (this.proxyAtivo === true) return null; // idem: ChEMBL passa a vir do proxy
-    const termoIngles = this.normalizarNome(name);
-    try {
-      const sparqlQuery = `
-        SELECT ?item ?cas ?chembl ?pubchem WHERE {
-          ?item ?label "${termoIngles}"@en.
-          OPTIONAL { ?item wdt:P231 ?cas. }
-          OPTIONAL { ?item wdt:P592 ?chembl. }
-          OPTIONAL { ?item wdt:P662 ?pubchem. }
-        } LIMIT 1
-      `;
-      const url = `https://query.wikidata.org/sparql?query=${encodeURIComponent(sparqlQuery)}&format=json`;
-      const res = await this.fetchComTimeout(url, { headers: { 'Accept': 'application/sparql-results+json' } }, 4000);
-      if (!res.ok) return null;
-
-      const data = await res.json();
-      const binding = data?.results?.bindings?.[0];
-      if (!binding) return null;
-
-      return {
-        cas: binding.cas?.value || null,
-        chemblId: binding.chembl?.value || null,
-        pubchemCid: binding.pubchem?.value || null
-      };
-    } catch (e) {
-      console.warn(`[ChemicalAPIEngine] Wikidata indisponível para "${termoIngles}":`, e.message || e);
-      return null;
-    }
-  },
+  // 3. (Wikidata removido) O robots.txt de query.wikidata.org proíbe /sparql, e sem SPARQL não há busca por
+  //    rótulo: o nº CAS sai daqui. Com o proxy da Worker ligado, o ChEMBL vem de fetchChembl.
 
   // 4. ChEBI via EBI Search REST: Papel Biológico e Aplicação Farmacêutica
   async fetchChebiOntology(name) {
@@ -243,16 +214,15 @@ const ChemicalAPIEngine = {
     if (!compoundData) return null;
 
     // Etapa C: Enriquecimento ontológico e catalogação cruzada em paralelo
-    const [wikiInfo, chebiInfo, chemblInfo] = await Promise.all([
-      this.fetchWikidata(name),
+    const [chebiInfo, chemblInfo] = await Promise.all([
       this.fetchChebiOntology(name),
       this.proxyAtivo === true ? this.fetchChembl(name) : Promise.resolve(null)
     ]);
 
     return {
       ...compoundData,
-      cas: wikiInfo?.cas || '--',
-      chemblId: wikiInfo?.chemblId || chemblInfo?.chemblId || '--',
+      cas: '--',
+      chemblId: chemblInfo?.chemblId || '--',
       chebiId: chebiInfo?.chebiId || '--',
       papelBiologico: chebiInfo?.definicao || 'Sem descrição de papel biológico nas fontes consultadas.'
     };

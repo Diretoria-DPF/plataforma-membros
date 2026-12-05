@@ -4,199 +4,154 @@
  * Licença proprietária: ver LICENSE na raiz do repositório.
  */
 /**
- * Testes para o módulo wikidata
+ * Testes para o módulo wikidata (Special:EntityData, sem SPARQL, sem rede)
  */
 
 import assert from 'node:assert';
-import { execSync } from 'child_process';
+import { execFileSync } from 'child_process';
 import fs from 'fs';
 import path from 'path';
 import { fileURLToPath } from 'url';
-import { buildQuery, parseBindings } from '../wikidata.mjs';
+import { entityUrl, entityToEntry, loadKnownIds, pickEntity, resolveQids, sidBase } from '../wikidata.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const fixturesDir = path.join(__dirname, 'fixtures');
+const contentDir = path.join(fixturesDir, 'wikidata-content', 'content');
 const tmpDir = path.join(__dirname, '.tmp');
+const entityData = JSON.parse(fs.readFileSync(path.join(fixturesDir, 'entitydata.sample.json'), 'utf-8'));
 
-// Garante diretório temporário
 if (!fs.existsSync(tmpDir)) {
   fs.mkdirSync(tmpDir, { recursive: true });
 }
 
 /**
- * Teste 1: buildQuery produz SPARQL válida
+ * Teste 1: só caminhos permitidos pelo robots.txt
  */
-function testBuildQuery() {
-  console.log('Teste 1: buildQuery produz SPARQL válida...');
-
-  const batch = [
-    { sid: 'fma:7088', english: 'Heart', system: 'cardiovascular' },
-    { sid: 'fma:7197', english: 'Liver', system: 'digestive' },
-    { sid: 'za:biceps-brachii-muscle', english: 'Biceps brachii muscle', system: 'muscular' }
-  ];
-
-  const query = buildQuery(batch);
-
-  // Verifica se contém cláusulas VALUES
-  assert(query.includes('VALUES'), 'Query deve conter cláusula VALUES');
-  assert(query.includes('?fmaId'), 'Query deve conter variável ?fmaId');
-
-  // Verifica se contém FMA ids
-  assert(query.includes('7088'), 'Query deve conter FMA id 7088');
-  assert(query.includes('7197'), 'Query deve conter FMA id 7197');
-
-  // Verifica estrutura básica
-  assert(query.includes('SELECT'), 'Query deve ser um SELECT');
-  assert(query.includes('WHERE'), 'Query deve ter cláusula WHERE');
-  assert(query.includes('wdt:P1402'), 'Query deve buscar por FMA (P1402)');
-
-  console.log('  ✓ buildQuery passa');
+function testEntityUrl() {
+  console.log('Teste 1: entityUrl usa Special:EntityData/<QID>.json...');
+  assert.strictEqual(entityUrl('Q1072'), 'https://www.wikidata.org/wiki/Special:EntityData/Q1072.json');
+  assert.throws(() => entityUrl('Q1072/../../sparql'), /QID inválido/);
+  assert.throws(() => entityUrl(''), /QID inválido/);
+  const src = fs.readFileSync(path.join(__dirname, '..', 'wikidata.mjs'), 'utf-8');
+  assert(!src.includes('query.wikidata.org/sparql'), 'wikidata.mjs não pode chamar o SPARQL');
+  console.log('  ✓ entityUrl passa');
 }
 
 /**
- * Teste 2: parseBindings mapeia resultados para sids
+ * Teste 2: resolveQids descobre QIDs sem rede
  */
-function testParseBindings() {
-  console.log('Teste 2: parseBindings mapeia resultados para sids...');
+function testResolveQids() {
+  console.log('Teste 2: resolveQids usa fichas, sid-aliases, lado, xref FMA e --qids...');
+  assert.strictEqual(sidBase('fma:7205-l'), 'fma:7205');
+  assert.strictEqual(sidBase('za:aorta'), 'za:aorta');
 
-  const batch = [
-    { sid: 'fma:7088', english: 'Heart', system: 'cardiovascular' },
-    { sid: 'fma:7197', english: 'Liver', system: 'digestive' },
-    { sid: 'fma:7310-l', english: 'Left lung', system: 'respiratory' },
-    { sid: 'fma:9611', english: 'Femur', system: 'skeletal' },
-    { sid: 'za:biceps-brachii-muscle', english: 'Biceps brachii muscle', system: 'muscular' },
-    { sid: 'za:vagus-nerve', english: 'Vagus nerve', system: 'nervous' },
-    { sid: 'za:aorta', english: 'Aorta', system: 'cardiovascular' },
-    { sid: 'fma:7205-l', english: 'Left kidney', system: 'urinary' }
+  const known = loadKnownIds(contentDir);
+  assert.strictEqual(known.aliases['za:figado-legado'], 'fma:7197');
+
+  const structures = [
+    { sid: 'fma:7088' },             // xref FMA (ficha za:coracao-legado tem fma 7088)
+    { sid: 'fma:7197' },             // sid-aliases (za:figado-legado -> fma:7197)
+    { sid: 'za:coracao-legado-l' },  // par de lado
+    { sid: 'fma:9611' },             // ficha sem wikidata -> nada
+    { sid: 'za:aorta' }              // só no --qids
   ];
+  const map = resolveQids(structures, { ...known, extra: { 'za:aorta': 'Q101004', 'fma:7088': 'nao-e-qid' } });
+  assert.strictEqual(map.get('fma:7088'), 'Q1072');
+  assert.strictEqual(map.get('fma:7197'), 'Q9368');
+  assert.strictEqual(map.get('za:coracao-legado-l'), 'Q1072');
+  assert.strictEqual(map.has('fma:9611'), false);
+  assert.strictEqual(map.get('za:aorta'), 'Q101004');
 
-  const sparqlJson = JSON.parse(fs.readFileSync(path.join(fixturesDir, 'sparql.sample.json'), 'utf-8'));
-  const result = parseBindings(sparqlJson, batch);
-
-  // Verifica estrutura do resultado
-  assert(typeof result === 'object', 'Resultado deve ser objeto');
-
-  // Verifica se há algum resultado
-  assert(Object.keys(result).length > 0, 'Resultado deve ter ao menos um item');
-
-  // Verifica estrutura de um item FMA
-  if (result['fma:7088']) {
-    const heart = result['fma:7088'];
-    assert(heart.qid, 'Deve ter QID');
-    assert(heart.retrieved, 'Deve ter data de retrieval');
-    assert(typeof heart.aliases_pt === 'object', 'aliases_pt deve ser array');
-    assert(Array.isArray(heart.icd10), 'icd10 deve ser array');
-  }
-
-  console.log('  ✓ parseBindings passa');
+  // --qids tem prioridade sobre as fichas
+  const prio = resolveQids([{ sid: 'fma:7088' }], { ...known, extra: { 'fma:7088': 'Q5' } });
+  assert.strictEqual(prio.get('fma:7088'), 'Q5');
+  console.log('  ✓ resolveQids passa');
 }
 
 /**
- * Teste 3: Teste end-to-end com CLI
+ * Teste 3: entityToEntry lê o JSON do EntityData
  */
-function testCLIEndToEnd() {
-  console.log('Teste 3: CLI end-to-end com fixture offline...');
-
-  const inputFile = path.join(fixturesDir, 'structures.sample.json');
-  const fixtureFile = path.join(fixturesDir, 'sparql.sample.json');
-  const outputFile = path.join(tmpDir, 'output.json');
-
-  // Remove arquivo de saída anterior
-  if (fs.existsSync(outputFile)) {
-    fs.unlinkSync(outputFile);
-  }
-
-  // Executa CLI
-  const cwd = path.join(__dirname, '..');
-  try {
-    execSync(
-      `node wikidata.mjs --in ${inputFile} --out ${outputFile} --offline-fixture ${fixtureFile}`,
-      { cwd, stdio: 'pipe' }
-    );
-  } catch (err) {
-    console.error('Erro ao executar CLI:', err.message);
-    throw err;
-  }
-
-  // Verifica se arquivo de saída foi criado
-  assert(fs.existsSync(outputFile), 'Arquivo de saída deve existir');
-
-  // Carrega e valida output
-  const output = JSON.parse(fs.readFileSync(outputFile, 'utf-8'));
-
-  // Verifica estrutura geral
-  assert(typeof output === 'object', 'Output deve ser objeto');
-  assert(Object.keys(output).length > 0, 'Output deve ter resultados');
-
-  // Verifica estrutura de items
-  Object.entries(output).forEach(([sid, data]) => {
-    assert(typeof sid === 'string', `sid deve ser string`);
-    assert(typeof data === 'object', `dados de ${sid} deve ser objeto`);
-
-    // Campos opcionais mas esperados
-    if (data.qid) {
-      assert(typeof data.qid === 'string', `${sid}: qid deve ser string`);
-    }
-    if (data.aliases_pt) {
-      assert(Array.isArray(data.aliases_pt), `${sid}: aliases_pt deve ser array`);
-    }
-    if (data.icd10) {
-      assert(Array.isArray(data.icd10), `${sid}: icd10 deve ser array`);
-    }
+function testEntityToEntry() {
+  console.log('Teste 3: entityToEntry mapeia o EntityData para o formato de wikidata.json...');
+  const liver = entityToEntry(pickEntity(entityData, 'Q9368'), '2026-12-05');
+  assert.deepStrictEqual(liver, {
+    qid: 'Q9368',
+    fma: '7197',
+    uberon: 'UBERON:0002107',
+    ta2: 'A05.8.01.001',
+    mesh: 'D008099',
+    icd10: [],
+    label_pt: 'fígado',
+    aliases_pt: [],
+    ptwiki: 'Fígado',
+    retrieved: '2026-12-05'
   });
 
-  console.log('  ✓ CLI end-to-end passa');
-}
-
-/**
- * Testa tratamento de valores faltantes
- */
-function testMissingValues() {
-  console.log('Teste 4: parseBindings trata valores faltantes...');
-
-  const batch = [
-    { sid: 'fma:7088', english: 'Heart', system: 'cardiovascular' }
-  ];
-
-  // JSON com valores parciais
-  const sparqlJson = {
-    head: { vars: ['fmaId', 'qid', 'uberon'] },
-    results: {
-      bindings: [
-        {
-          fmaId: { value: '7088' },
-          qid: { value: 'http://www.wikidata.org/entity/Q1072' }
-          // uberon faltando
-        }
+  // Valores faltantes, rank, aliases e redirecionamento
+  const ent = {
+    id: 'Q42',
+    labels: { pt: { value: 'coisa' } },
+    aliases: { pt: [{ value: 'coisa' }, { value: 'troço' }] },
+    claims: {
+      P494: [
+        { rank: 'deprecated', mainsnak: { snaktype: 'value', datavalue: { value: 'X00' } } },
+        { rank: 'normal', mainsnak: { snaktype: 'value', datavalue: { value: 'I50' } } },
+        { rank: 'normal', mainsnak: { snaktype: 'somevalue' } }
+      ],
+      P486: [
+        { rank: 'normal', mainsnak: { snaktype: 'value', datavalue: { value: 'D1' } } },
+        { rank: 'preferred', mainsnak: { snaktype: 'value', datavalue: { value: 'D2' } } }
       ]
     }
   };
-
-  const result = parseBindings(sparqlJson, batch);
-
-  if (result['fma:7088']) {
-    const heart = result['fma:7088'];
-    assert(heart.qid === 'Q1072', 'QID deve ser extraído corretamente');
-    assert(!heart.uberon || heart.uberon === undefined, 'Campos faltantes devem ser undefined');
-    assert(Array.isArray(heart.icd10), 'icd10 deve ser array mesmo que vazio');
-    assert(Array.isArray(heart.aliases_pt), 'aliases_pt deve ser array mesmo que vazio');
-  }
-
-  console.log('  ✓ Tratamento de valores faltantes passa');
+  const e = entityToEntry(pickEntity({ entities: { Q42: ent } }, 'Q99'));
+  assert.strictEqual(e.qid, 'Q42', 'redirecionamento: usa a única entidade');
+  assert.deepStrictEqual(e.icd10, ['I50']);
+  assert.strictEqual(e.mesh, 'D2');
+  assert.deepStrictEqual(e.aliases_pt, ['troço']);
+  assert.strictEqual(e.uberon, undefined);
+  assert.strictEqual(e.ptwiki, undefined);
+  assert.strictEqual(entityToEntry(null), null);
+  console.log('  ✓ entityToEntry passa');
 }
 
 /**
- * Executa todos os testes
+ * Teste 4: CLI end-to-end com fixture offline
  */
+function testCLIEndToEnd() {
+  console.log('Teste 4: CLI end-to-end com fixture offline...');
+
+  const inputFile = path.join(fixturesDir, 'structures.sample.json');
+  const outputFile = path.join(tmpDir, 'output.json');
+  if (fs.existsSync(outputFile)) fs.unlinkSync(outputFile);
+
+  execFileSync('node', [
+    'wikidata.mjs', '--in', inputFile, '--out', outputFile,
+    '--content-dir', contentDir,
+    '--offline-fixture', path.join(fixturesDir, 'entitydata.sample.json')
+  ], { cwd: path.join(__dirname, '..'), stdio: 'pipe' });
+
+  const output = JSON.parse(fs.readFileSync(outputFile, 'utf-8'));
+  assert.deepStrictEqual(Object.keys(output).sort(), ['fma:7088', 'fma:7197']);
+  assert.strictEqual(output['fma:7088'].qid, 'Q1072');
+  assert.strictEqual(output['fma:7088'].uberon, 'UBERON:0000948');
+  assert.strictEqual(output['fma:7088'].ptwiki, 'Coração');
+  assert.strictEqual(output['fma:7197'].fma, '7197');
+  for (const [sid, data] of Object.entries(output)) {
+    assert(Array.isArray(data.aliases_pt), `${sid}: aliases_pt deve ser array`);
+    assert(Array.isArray(data.icd10), `${sid}: icd10 deve ser array`);
+    assert(/^\d{4}-\d{2}-\d{2}$/.test(data.retrieved), `${sid}: retrieved AAAA-MM-DD`);
+  }
+  console.log('  ✓ CLI end-to-end passa');
+}
+
 function runAllTests() {
   console.log('Executando testes...\n');
-
   try {
-    testBuildQuery();
-    testParseBindings();
-    testMissingValues();
+    testEntityUrl();
+    testResolveQids();
+    testEntityToEntry();
     testCLIEndToEnd();
-
     console.log('\n✓ Todos os testes passaram!');
     return 0;
   } catch (err) {

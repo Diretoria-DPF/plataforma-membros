@@ -682,7 +682,7 @@
       dados = await consultarDadosPubChem(nome);
     }
 
-    // Tudo aqui vem de PubChem/ChEBI/Wikidata (dado externo): só textContent.
+    // Tudo aqui vem de PubChem/ChEBI (dado externo): só textContent.
     LaiftDom.clear(container);
     if (dados) {
       const linha = (rotulo, valor, cls) => h('div', { className: 'dossie-row' }, [

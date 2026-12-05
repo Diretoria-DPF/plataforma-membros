@@ -5,7 +5,7 @@
  */
 /**
  * apis.e2e.js — APIs científicas públicas usadas pelos módulos (OpenFDA,
- * RxNav, PubChem, CACTUS/NIH, Wikidata, ChEBI/EBI Search, ChEMBL, UniChem,
+ * RxNav, PubChem, CACTUS/NIH, ChEBI/EBI Search, ChEMBL, UniChem,
  * RCSB PDB) e a geração de QR (agora 100% local).
  *
  * Roda sobre o BUILD (frontend/dist/). Como o ambiente de CI/sandbox não
@@ -168,13 +168,10 @@ function installApiMocks(context) {
     return route.fulfill({ status: 404, headers: CORS, contentType: 'text/plain', body: 'not mocked' });
   });
 
+  // Wikidata: o robots.txt de query.wikidata.org proíbe /sparql. A rota só registra, para provar que ninguém chama.
   context.route('https://query.wikidata.org/**', async (route) => {
-    const req = route.request();
-    calls.wikidata.push({ url: req.url(), method: req.method() });
-    if (await preflight(route)) return;
-    return route.fulfill({ status: 200, headers: CORS, contentType: 'application/sparql-results+json', body: JSON.stringify({
-      results: { bindings: [{ cas: { value: '69-72-7' }, chembl: { value: 'CHEMBL424 (mock)' }, pubchem: { value: '338' } }] },
-    }) });
+    calls.wikidata.push({ url: route.request().url(), method: route.request().method() });
+    return route.fulfill({ status: 404, headers: CORS, contentType: 'text/plain', body: 'proibido pelo robots.txt (mock E2E)' });
   });
 
   context.route('https://www.ebi.ac.uk/**', async (route) => {
@@ -356,7 +353,7 @@ module.exports = async function apis() {
     await app.page.click('#learn-back');
 
     // =========================================================================
-    // 3. LABORATÓRIO — ChemicalAPIEngine (PubChem → CACTUS → Wikidata/ChEBI)
+    // 3. LABORATÓRIO — ChemicalAPIEngine (PubChem → CACTUS → ChEBI)
     // =========================================================================
     frame = await app.openModule('lab');
     await frame.evaluate(() => window.switchRightTab('tabMol')); // aplica o reagente já selecionado (1º da lista: Ácido Salicílico)
@@ -365,10 +362,9 @@ module.exports = async function apis() {
     await frame.waitForFunction(() => /ácido acetilsalicílico/i.test(document.getElementById('dossieLabContent').textContent || ''), null, { timeout: 4000 }).catch(() => {});
     const labDossie = await frame.evaluate(() => document.getElementById('dossieLabContent').textContent || '');
     check(/ácido acetilsalicílico \(mock E2E\)/i.test(labDossie), 'laboratório: dossiê mostra o IUPAC vindo do PubChem (mock)');
-    check(/69-72-7/.test(labDossie), 'laboratório: dossiê mostra o nº CAS vindo do Wikidata (mock)');
     check(/salicílico/i.test(labDossie), 'laboratório: dossiê mostra o papel biológico vindo do ChEBI (mock)');
     check(calls.pubchem.some((c) => c.url.includes('/compound/name/Salicylic%20acid/property')), 'laboratório: PubChem chamado por "Salicylic acid" (nome internacional do reagente)');
-    check(calls.wikidata.length > 0, 'laboratório: Wikidata (SPARQL) chamado');
+    check(calls.wikidata.length === 0, 'laboratório: Wikidata (SPARQL, proibido pelo robots.txt) nunca é chamado');
     check(!calls.pubchem.some((c) => /\/SDF/.test(c.url)), 'laboratório: na visão 2D nenhum SDF é pedido (conformação 3D sob demanda)');
 
     // Fallback estrutural: PubChem falha → CACTUS assume (chamada direta na função real usada pelo dossiê).

@@ -12,7 +12,7 @@
  *  - PubChem PUG View, só valores de fonte aberta (lib/pubchem.mjs): propriedades experimentais, GHS,
  *    toxicologia (DL50, antídoto, resumo) e, para fármacos, farmacologia (mecanismo, classes FDA e MeSH).
  *    Em lote por seção (annotations/heading), filtrado pelos nossos CIDs: centenas de páginas, não ~20 mil chamadas;
- *  - Wikidata (CC0): usos (P366), em PT e EN;
+ *  - Wikidata (CC0): usos (P366), em PT e EN, via Special:EntityData/<QID>.json (o robots.txt proíbe o SPARQL);
  *  - ChEMBL (CC BY-SA 3.0, vai para pacote separado): fase máxima, 1ª aprovação e mecanismos, para fármacos.
  *
  * Uso: node tools/lab/catalogo/coletar.mjs [--limite=N]   (depois: mapear.mjs)
@@ -21,7 +21,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { lerCsv } from './lib/csv.mjs';
-import { buscar, sparql, dirCache, emParalelo } from './lib/rede.mjs';
+import { buscar, entidadeWikidata, dirCache, emParalelo } from './lib/rede.mjs';
 import crypto from 'node:crypto';
 import { valoresAbertos, extrairGhs, classesMesh, lerSdf, filtrarAnotacoes, juntarAnotacao } from './lib/pubchem.mjs';
 
@@ -110,20 +110,24 @@ async function main() {
   for (const [cid, pai] of pais) if (tresPai.has(pai)) tres.set(cid, { ...tresPai.get(pai), pai });
   console.log(`3D: ${tres.size}/${cids.length} (próprio ${proprio}; do composto pai ${tres.size - proprio})`);
 
-  // 3. Usos no Wikidata (P366), em lotes de 200 QIDs
+  // 3. Usos no Wikidata (P366): Special:EntityData/<QID>.json, um QID por requisição (robots.txt proíbe o SPARQL);
+  //    depois o rótulo PT/EN de cada uso distinto, do mesmo jeito. Tudo fica no cache (só o resumo).
   const usos = new Map();
   const qids = [...new Set(lista.map((e) => e.qid).filter(Boolean))];
-  for (let i = 0; i < qids.length; i += 200) {
-    const vals = qids.slice(i, i + 200).map((q) => `wd:${q}`).join(' ');
-    const rows = await sparql(`SELECT ?i ?u ?pt ?en WHERE { VALUES ?i { ${vals} } ?i wdt:P366 ?u .
-      OPTIONAL { ?u rdfs:label ?pt FILTER(LANG(?pt)="pt") } OPTIONAL { ?u rdfs:label ?en FILTER(LANG(?en)="en") } }`, cache);
-    for (const r of rows) {
-      const q = r.i.split('/').pop();
-      if (!usos.has(q)) usos.set(q, []);
-      const u = { qid: r.u.split('/').pop(), pt: r.pt || '', en: r.en || '' };
-      if (!usos.get(q).some((x) => x.qid === u.qid)) usos.get(q).push(u);
-    }
+  const usosPorQid = new Map();
+  await emParalelo(qids, 2, async (q) => {
+    const e = await entidadeWikidata(q, cache);
+    if (e?.usos?.length) usosPorQid.set(q, e.usos);
+  });
+  const rotulos = new Map();
+  await emParalelo([...new Set([...usosPorQid.values()].flat())], 2, async (u) => {
+    const e = await entidadeWikidata(u, cache);
+    rotulos.set(u, { pt: e?.pt || '', en: e?.en || '' });
+  });
+  for (const [q, lst] of usosPorQid) {
+    usos.set(q, [...new Set(lst)].map((u) => ({ qid: u, ...(rotulos.get(u) || { pt: '', en: '' }) })));
   }
+  console.log(`Wikidata: ${qids.length} QIDs, ${usosPorQid.size} com usos, ${rotulos.size} usos distintos`);
 
   // 4. ChEMBL (fármacos), em lotes de 50. Complementar: um lote com erro é dividido ao meio até isolar o item
   //    problemático, que fica sem ChEMBL (um 500 do ChEMBL não derruba a coleta).

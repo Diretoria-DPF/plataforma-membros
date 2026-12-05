@@ -1,0 +1,128 @@
+{
+  "entities": {
+    "Q1072": {
+      "type": "item",
+      "id": "Q1072",
+      "labels": {
+        "pt": {
+          "language": "pt",
+          "value": "coração"
+        },
+        "en": {
+          "language": "en",
+          "value": "heart"
+        }
+      },
+      "aliases": {},
+      "claims": {
+        "P1554": [
+          {
+            "mainsnak": {
+              "snaktype": "value",
+              "property": "P1554",
+              "datavalue": {
+                "value": "0000948",
+                "type": "string"
+              }
+            },
+            "rank": "normal"
+          }
+        ],
+        "P486": [
+          {
+            "mainsnak": {
+              "snaktype": "value",
+              "property": "P486",
+              "datavalue": {
+                "value": "D006321",
+                "type": "string"
+              }
+            },
+            "rank": "normal"
+          }
+        ]
+      },
+      "sitelinks": {
+        "ptwiki": {
+          "site": "ptwiki",
+          "title": "Coração"
+        }
+      }
+    },
+    "Q9368": {
+      "type": "item",
+      "id": "Q9368",
+      "labels": {
+        "pt": {
+          "language": "pt",
+          "value": "fígado"
+        },
+        "en": {
+          "language": "en",
+          "value": "liver"
+        }
+      },
+      "aliases": {},
+      "claims": {
+        "P1402": [
+          {
+            "mainsnak": {
+              "snaktype": "value",
+              "property": "P1402",
+              "datavalue": {
+                "value": "7197",
+                "type": "string"
+              }
+            },
+            "rank": "normal"
+          }
+        ],
+        "P1554": [
+          {
+            "mainsnak": {
+              "snaktype": "value",
+              "property": "P1554",
+              "datavalue": {
+                "value": "0002107",
+                "type": "string"
+              }
+            },
+            "rank": "normal"
+          }
+        ],
+        "P1323": [
+          {
+            "mainsnak": {
+              "snaktype": "value",
+              "property": "P1323",
+              "datavalue": {
+                "value": "A05.8.01.001",
+                "type": "string"
+              }
+            },
+            "rank": "normal"
+          }
+        ],
+        "P486": [
+          {
+            "mainsnak": {
+              "snaktype": "value",
+              "property": "P486",
+              "datavalue": {
+                "value": "D008099",
+                "type": "string"
+              }
+            },
+            "rank": "normal"
+          }
+        ]
+      },
+      "sitelinks": {
+        "ptwiki": {
+          "site": "ptwiki",
+          "title": "Fígado"
+        }
+      }
+    }
+  }
+}

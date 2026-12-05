@@ -22,7 +22,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { lerCsv, gravarCsv } from './lib/csv.mjs';
-import { buscar, sparql, dirCache, emParalelo } from './lib/rede.mjs';
+import { buscar, entidadeWikidata, dirCache, emParalelo } from './lib/rede.mjs';
 import { normalizar, casValido } from './sementes.mjs';
 
 const AQUI = path.dirname(fileURLToPath(import.meta.url));
@@ -92,20 +92,39 @@ async function propriedades(cids, cache) {
   return out;
 }
 
-/** QID, rótulo PT e nº de artigos (sitelinks) no Wikidata por InChIKey, em lotes de 200. */
-async function wikidataPorInchikey(iks, cache) {
+/**
+ * QID, rótulo PT e nº de artigos (sitelinks) no Wikidata por InChIKey. Sem SPARQL (o robots.txt o proíbe) não há
+ * busca por propriedade: os candidatos vêm dos pares InChIKey/QID que as sementes já têm (`conhecidos`, ver
+ * qidsConhecidos) e cada um é lido em Special:EntityData/<QID>.json e só vale se o item tiver essa InChIKey (P235).
+ * Havendo mais de um item com a mesma InChIKey, fica o de mais sitelinks.
+ */
+async function wikidataPorInchikey(iks, conhecidos, cache) {
   const out = new Map();
-  for (let i = 0; i < iks.length; i += 200) {
-    const vals = iks.slice(i, i + 200).map((k) => `"${k}"`).join(' ');
-    const rows = await sparql(`SELECT ?ik ?i ?pt ?sl WHERE { VALUES ?ik { ${vals} } ?i wdt:P235 ?ik .
-      OPTIONAL { ?i wikibase:sitelinks ?sl } OPTIONAL { ?i rdfs:label ?pt FILTER(LANG(?pt)="pt") } }`, cache);
-    for (const r of rows) {
-      const atual = out.get(r.ik);
-      const sl = Number(r.sl || 0);
-      if (!atual || sl > atual.sitelinks) out.set(r.ik, { qid: r.i.split('/').pop(), nome_pt: r.pt || '', sitelinks: sl });
+  const pedidos = [];
+  for (const ik of new Set(iks)) for (const qid of conhecidos.get(ik) || []) pedidos.push({ ik, qid });
+  console.log(`Wikidata: ${pedidos.length} QIDs conhecidos para ${iks.length} InChIKeys (Special:EntityData, 1 req/s)`);
+  let n = 0;
+  await emParalelo(pedidos, 2, async ({ ik, qid }) => {
+    if (++n % 500 === 0) console.log(`  wikidata ${n}/${pedidos.length}`);
+    const e = await entidadeWikidata(qid, cache);
+    if (!e || !e.inchikey.includes(ik)) return;
+    const atual = out.get(ik);
+    if (!atual || e.sitelinks > atual.sitelinks) out.set(ik, { qid: e.qid, nome_pt: e.pt, sitelinks: e.sitelinks });
+  });
+  return out;
+}
+
+/** InChIKey -> QIDs já conhecidos, das linhas (inchikey, qid) de quaisquer tabelas de sementes. */
+export function qidsConhecidos(...tabelas) {
+  const m = new Map();
+  for (const t of tabelas) {
+    for (const r of t || []) {
+      if (!r.inchikey || !/^Q[1-9]\d*$/.test(r.qid || '')) continue;
+      if (!m.has(r.inchikey)) m.set(r.inchikey, new Set());
+      m.get(r.inchikey).add(r.qid);
     }
   }
-  return out;
+  return m;
 }
 
 /** Nome de fonte sem marcação HTML ("<i>N</i>-acetil" → "N-acetil"). */
@@ -187,7 +206,9 @@ async function main() {
 
   // Nome PT: DCB pelo CAS ou pelo rótulo; depois o rótulo PT do Wikidata (CC0), que vai para a revisão.
   const entradas = [...porIk.values()];
-  const wd = await wikidataPorInchikey(entradas.map((e) => e.inchikey), cache);
+  // QIDs conhecidos: sementes do ATC e a última consolidação (consolidado.csv, se existir) — ver wikidataPorInchikey.
+  const anterior = fs.existsSync(path.join(SEM, 'consolidado.csv')) ? ler('consolidado.csv') : [];
+  const wd = await wikidataPorInchikey(entradas.map((e) => e.inchikey), qidsConhecidos(s.atc, anterior), cache);
   for (const e of entradas) {
     const w = wd.get(e.inchikey);
     if (w) { e.qid = e.qid || w.qid; e.sitelinks = w.sitelinks; }

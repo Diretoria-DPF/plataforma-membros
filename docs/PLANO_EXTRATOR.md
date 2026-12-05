@@ -84,7 +84,7 @@ O dono pediu "fazer o que precisa sem ser bloqueado, adaptativo ao máximo". A f
 ## 5.1 Andamento
 - **X1 concluída em 04/12/2026** (branch `feat/extrator-x1`). Coleta de aceite no Actions: RENAME (gov.br), ChEBI (API) e artigo
   da Europe PMC (API), sem erros; 17 testes sem rede no CI. Aprendizados: o `robots.txt` vale para tudo (o do `query.wikidata.org`
-  proíbe `/sparql` e o do `www.wikidata.org` proíbe `Special:EntityData`; usar só fontes que ele permite); o PMC devolve página de
+  proíbe `/sparql` e o do `www.wikidata.org` proíbe `Special:EntityData/` sem extensão, mas permite `Special:EntityData/<QID>.json`; usar só fontes e caminhos que ele permite); o PMC devolve página de
   verificação a robôs (usar a API da Europe PMC); JSON grande de API passa do limite por minuto do Groq (o conteúdo vai podado,
   ~10 mil caracteres).
 

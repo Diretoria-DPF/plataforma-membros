@@ -15,7 +15,8 @@ import path from 'node:path';
 import crypto from 'node:crypto';
 
 export const AGENTE = 'LAIFT-catalogo-laboratorio/1.0 (+https://laift.com.br)';
-const INTERVALO_MS = { 'pubchem.ncbi.nlm.nih.gov': 340, 'query.wikidata.org': 1000, 'www.ebi.ac.uk': 200 };
+// www.wikidata.org: um QID por requisição, 1 s entre elas (Special:EntityData; ver entidadeWikidata).
+const INTERVALO_MS = { 'pubchem.ncbi.nlm.nih.gov': 340, 'www.wikidata.org': 1000, 'www.ebi.ac.uk': 200 };
 const ultimo = new Map();
 /** Intervalo extra por host, ajustado pelo cabeçalho X-Throttling-Control do PubChem. */
 const extra = new Map();
@@ -128,14 +129,44 @@ export async function buscar(url, { tipo = 'json', cache, metodo = 'GET', corpo,
   throw erro;
 }
 
-/** Consulta SPARQL no Wikidata (CC0). */
-export async function sparql(consulta, cache) {
-  // POST: consultas com VALUES de 200 InChIKeys passam do limite de tamanho de URL (HTTP 431).
-  const j = await buscar('https://query.wikidata.org/sparql', {
-    cache, metodo: 'POST', corpo: new URLSearchParams({ query: consulta, format: 'json' }).toString(),
-    cabecalhos: { accept: 'application/sparql-results+json', 'content-type': 'application/x-www-form-urlencoded' },
+/*
+ * Wikidata (CC0). O robots.txt de query.wikidata.org proíbe /sparql e /bigdata; o de www.wikidata.org proíbe
+ * /wiki/Special:EntityData/ mas permite /wiki/Special:EntityData/*. (com extensão). Por isso só lemos
+ * Special:EntityData/<QID>.json, um QID por requisição — não há descoberta por propriedade nem varredura: os QIDs
+ * vêm das sementes que o projeto já tem (wikidata-atc.csv, consolidado.csv).
+ */
+export const WIKIDATA_ENTIDADE = 'https://www.wikidata.org/wiki/Special:EntityData/';
+const AGENTE_WIKIDATA = 'Mozilla/5.0 (compatible; pesquisa-academica)';
+const RE_QID = /^Q[1-9]\d*$/;
+
+/** Valores "truthy" (como wdt: no SPARQL): rank preferido se houver, senão normal; nunca depreciado. */
+function valores(e, p) {
+  const cs = (e?.claims?.[p] || []).filter((c) => c.rank !== 'deprecated' && c.mainsnak?.snaktype === 'value');
+  const pref = cs.filter((c) => c.rank === 'preferred');
+  return (pref.length ? pref : cs).map((c) => c.mainsnak.datavalue.value).map((v) => (v && typeof v === 'object' ? v.id : v)).filter(Boolean);
+}
+
+/**
+ * Resume o JSON do Special:EntityData no que o catálogo usa (o JSON de um fármaco passa de 200 KB; o cache guarda
+ * só isto). Item redirecionado vem com a chave do destino: usa a única entidade presente.
+ */
+export function resumirEntidade(j, qid) {
+  const ents = j?.entities || {};
+  const e = ents[qid] || (Object.keys(ents).length === 1 ? Object.values(ents)[0] : null);
+  if (!e || !RE_QID.test(e.id || '')) return null;
+  return {
+    qid: e.id, pt: e.labels?.pt?.value || '', en: e.labels?.en?.value || '',
+    sitelinks: Object.keys(e.sitelinks || {}).length,
+    atc: valores(e, 'P267'), cas: valores(e, 'P231'), cid: valores(e, 'P662'), inchikey: valores(e, 'P235'), usos: valores(e, 'P366'),
+  };
+}
+
+/** Uma entidade do Wikidata, resumida (null se o QID for inválido ou o item não existir). */
+export async function entidadeWikidata(qid, cache) {
+  if (!RE_QID.test(qid || '')) return null;
+  return buscar(`${WIKIDATA_ENTIDADE}${qid}.json`, {
+    cache, cabecalhos: { 'user-agent': AGENTE_WIKIDATA, accept: 'application/json' }, transformar: (j) => resumirEntidade(j, qid),
   });
-  return (j?.results?.bindings || []).map((b) => Object.fromEntries(Object.entries(b).map(([k, v]) => [k, v.value])));
 }
 
 /** Roda `fn` sobre a lista com no máximo `n` chamadas ao mesmo tempo (o limitador por host continua valendo). */

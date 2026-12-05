@@ -17,7 +17,7 @@
  * | fda-iid-faixas.csv   | FDA IID, faixa por via e forma                       | domínio público (EUA)                   |
  * | chebi-papeis.csv     | ChEBI, entidades 3 estrelas por papel (has role)     | CC BY 4.0 (atribuição nos créditos)     |
  * | hsdb-antidoto.csv    | PubChem/HSDB, seção "Antidote and Emergency Treatment" | domínio público (NLM)                 |
- * | wikidata-atc.csv     | Wikidata, itens com código ATC                       | CC0                                     |
+ * | wikidata-atc.csv     | Wikidata, itens com código ATC (atualizado por QID)  | CC0                                     |
  *
  * Uso: node tools/lab/catalogo/sementes.mjs [--so=dcb,rename,...]   (precisa de `pdftotext` para a RENAME)
  */
@@ -27,8 +27,8 @@ import os from 'node:os';
 import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 import { lerXlsx, lerZip, desescapar } from './lib/zip.mjs';
-import { gravarCsv } from './lib/csv.mjs';
-import { buscar, sparql, dirCache } from './lib/rede.mjs';
+import { gravarCsv, lerCsv } from './lib/csv.mjs';
+import { buscar, entidadeWikidata, dirCache, emParalelo } from './lib/rede.mjs';
 
 const AQUI = path.dirname(fileURLToPath(import.meta.url));
 const RAIZ = path.resolve(AQUI, '..', '..', '..');
@@ -223,23 +223,24 @@ async function baixarHsdb(cache) {
 }
 
 // ---------- Wikidata (ATC) ----------
-async function baixarWikidataAtc(cache) {
-  const q = `SELECT ?i ?en ?pt (GROUP_CONCAT(DISTINCT ?atc;separator=";") AS ?atcs) (SAMPLE(?cas) AS ?cas1)
-    (SAMPLE(?cid) AS ?cid1) (SAMPLE(?ik) AS ?ik1) (SAMPLE(?sl) AS ?sl1) WHERE {
-    ?i wdt:P267 ?atc . OPTIONAL { ?i wdt:P231 ?cas } OPTIONAL { ?i wdt:P662 ?cid } OPTIONAL { ?i wdt:P235 ?ik }
-    OPTIONAL { ?i wikibase:sitelinks ?sl }
-    OPTIONAL { ?i rdfs:label ?en FILTER(LANG(?en)="en") } OPTIONAL { ?i rdfs:label ?pt FILTER(LANG(?pt)="pt") }
-  } GROUP BY ?i ?en ?pt`;
-  const rows = await sparql(q, cache);
+/**
+ * Atualiza wikidata-atc.csv item a item, por Special:EntityData/<QID>.json (o robots.txt de query.wikidata.org
+ * proíbe o SPARQL). Sem SPARQL não há como listar "todos os itens com P267": a lista de QIDs é a do próprio CSV
+ * (`atuais`); item que perdeu o ATC (P267) ou ficou sem CAS/CID/InChIKey sai. QID novo entra à mão no CSV.
+ */
+async function baixarWikidataAtc(atuais, cache) {
+  const qids = [...new Set(atuais.map((r) => r.qid).filter(Boolean))];
+  console.log(`Wikidata (ATC): ${qids.length} QIDs do CSV atual (1 req/s)`);
   const porQ = new Map();
-  for (const r of rows) {
-    const qid = r.i.split('/').pop();
-    if (porQ.has(qid)) continue;
-    porQ.set(qid, {
-      qid, nome_en: r.en || '', nome_pt: r.pt || '', atc: r.atcs || '', cas: casValido(r.cas1) ? r.cas1 : '',
-      cid: r.cid1 || '', inchikey: r.ik1 || '', sitelinks: r.sl1 || '0',
+  await emParalelo(qids, 2, async (q) => {
+    const e = await entidadeWikidata(q, cache);
+    if (!e || !e.atc.length || porQ.has(e.qid)) return;
+    const cas = e.cas.find(casValido) || '';
+    porQ.set(e.qid, {
+      qid: e.qid, nome_en: e.en, nome_pt: e.pt, atc: [...new Set(e.atc)].sort().join(';'), cas,
+      cid: e.cid[0] || '', inchikey: e.inchikey[0] || '', sitelinks: String(e.sitelinks),
     });
-  }
+  });
   return [...porQ.values()].filter((r) => r.cas || r.cid || r.inchikey).sort((a, b) => a.qid.localeCompare(b.qid, 'en', { numeric: true }));
 }
 
@@ -281,7 +282,8 @@ async function main() {
   if (quer('chebi')) g('chebi-papeis.csv', ['chebi', 'nome_en', 'inchikey', 'familia', 'papeis'], await baixarChebi(cache));
   if (quer('hsdb')) g('hsdb-antidoto.csv', ['cid', 'nome_en', 'hsdb'], await baixarHsdb(cache));
   if (quer('wikidata')) {
-    g('wikidata-atc.csv', ['qid', 'nome_en', 'nome_pt', 'atc', 'cas', 'cid', 'inchikey', 'sitelinks'], await baixarWikidataAtc(cache));
+    const atuais = lerCsv(path.join(DIR_SEMENTES, 'wikidata-atc.csv'));
+    g('wikidata-atc.csv', ['qid', 'nome_en', 'nome_pt', 'atc', 'cas', 'cid', 'inchikey', 'sitelinks'], await baixarWikidataAtc(atuais, cache));
   }
 }
 

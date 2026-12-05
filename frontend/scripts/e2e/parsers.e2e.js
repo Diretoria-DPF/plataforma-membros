@@ -7,7 +7,7 @@
  * parsers.e2e.js — testes de unidade (Node puro, sem navegador) para os
  * parsers de APIs científicas mantidos por este agente:
  *   - modulos/quiz/quiz-apis.js        (RxNav/RxClass, PubChem, ChEBI)
- *   - modulos/laboratorio/js/lab-apis.js (PubChem, CACTUS, Wikidata, ChEBI)
+ *   - modulos/laboratorio/js/lab-apis.js (PubChem, CACTUS, ChEBI)
  *
  * Carrega o arquivo de verdade num sandbox `vm` com um `fetch` stub que
  * devolve corpos no formato real de cada API (inclusive o formato novo do
@@ -141,14 +141,14 @@ async function testLabApis() {
     check(r2 === null, 'lab-apis: CACTUS 200 com página de erro em HTML também devolve null');
   }
 
-  // 7) Wikidata SPARQL: results.bindings[].{cas,chembl,pubchem}.value.
+  // 7) Wikidata: o robots.txt de query.wikidata.org proíbe /sparql — o motor não chama mais o Wikidata.
   {
-    const context = loadGlobalScript('modulos/laboratorio/js/lab-apis.js', async () => jsonResponse(200, {
-      results: { bindings: [{ cas: { value: '69-72-7' }, chembl: { value: 'CHEMBL424' }, pubchem: { value: '338' } }] },
-    }));
+    const urls = [];
+    const context = loadGlobalScript('modulos/laboratorio/js/lab-apis.js', async (url) => { urls.push(url); return textResponse(404, 'not mocked'); });
     const engine = getGlobal(context, 'ChemicalAPIEngine');
-    const info = await engine.fetchWikidata('Salicylic acid');
-    check(!!info && info.cas === '69-72-7' && info.chemblId === 'CHEMBL424' && info.pubchemCid === '338', 'lab-apis: Wikidata SPARQL — bindings.cas/chembl/pubchem extraídos');
+    check(typeof engine.fetchWikidata === 'undefined', 'lab-apis: sem fetchWikidata (SPARQL proibido pelo robots.txt)');
+    await engine.resolveCompleteCompound('Salicylic acid');
+    check(!urls.some((u) => u.includes('wikidata.org')), 'lab-apis: fluxo completo não chama o Wikidata');
   }
 
   // 8) Fallback em cascata: PubChem indisponível (404) → CACTUS assume a resolução estrutural.
@@ -160,7 +160,6 @@ async function testLabApis() {
         if (url.endsWith('/iupac_name')) return textResponse(200, '2-hydroxybenzoic acid');
         if (url.endsWith('/formula')) return textResponse(200, 'C7H6O3');
       }
-      if (url.includes('query.wikidata.org')) return jsonResponse(200, { results: { bindings: [] } });
       if (url.includes('ebi.ac.uk')) return jsonResponse(200, { entries: [] });
       return textResponse(404, 'not mocked');
     });

@@ -6,7 +6,7 @@
     "goodman": { "tipo": "livro", "ref": "BRUNTON, L. L. et al. (ed.). Goodman & Gilman: as bases farmacológicas da terapêutica (edição do acervo; conferir no exemplar)", "acervo": "Google Drive (PDF)", "uso": "uso clínico dos fármacos" }
   },
   "bases": {
-    "wikidata": { "ref": "Wikidata (Wikimedia), consulta SPARQL em query.wikidata.org", "licenca": "CC0 1.0", "uso": "propriedades dos elementos" },
+    "wikidata": { "ref": "Wikidata (Wikimedia), Special:EntityData em www.wikidata.org", "licenca": "CC0 1.0", "uso": "propriedades dos elementos" },
     "chebi": { "ref": "ChEBI (EMBL-EBI), pelo OLS4", "licenca": "CC BY 4.0", "uso": "identidade das espécies (InChIKey)" },
     "lab": { "ref": "Bancos do Laboratório LAIFT (frontend/modulos/laboratorio)", "licenca": "proprietária LAIFT", "uso": "espécies, rotas, sínteses, processos de farmacotécnica e ensaios" }
   },
