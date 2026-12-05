@@ -15,7 +15,7 @@ Autor/distribuição de referência: Lluís Vinent
 (<https://lluisv.itch.io/z-anatomy>), repositório
 <https://github.com/Z-Anatomy/Models-of-human-anatomy>.
 
-Assets (20):
+Assets (22):
 - `models/zanatomy/articular.glb` — versão `38649f4193adbe58e426ccac5670b8c4dde474ec` — <https://github.com/Z-Anatomy/Models-of-human-anatomy>
 - `models/zanatomy/articular.lod1.glb` — versão `38649f4193adbe58e426ccac5670b8c4dde474ec` — <https://github.com/Z-Anatomy/Models-of-human-anatomy>
 - `models/zanatomy/cardiovascular.glb` — versão `38649f4193adbe58e426ccac5670b8c4dde474ec` — <https://github.com/Z-Anatomy/Models-of-human-anatomy>
@@ -32,6 +32,8 @@ Assets (20):
 - `models/zanatomy/muscular.lod1.glb` — versão `38649f4193adbe58e426ccac5670b8c4dde474ec` — <https://github.com/Z-Anatomy/Models-of-human-anatomy>
 - `models/zanatomy/nervoso.glb` — versão `38649f4193adbe58e426ccac5670b8c4dde474ec` — <https://github.com/Z-Anatomy/Models-of-human-anatomy>
 - `models/zanatomy/nervoso.lod1.glb` — versão `38649f4193adbe58e426ccac5670b8c4dde474ec` — <https://github.com/Z-Anatomy/Models-of-human-anatomy>
+- `models/zanatomy/reprodutor.glb` — versão `38649f4193adbe58e426ccac5670b8c4dde474ec` — <https://github.com/Z-Anatomy/Models-of-human-anatomy>
+- `models/zanatomy/reprodutor.lod1.glb` — versão `38649f4193adbe58e426ccac5670b8c4dde474ec` — <https://github.com/Z-Anatomy/Models-of-human-anatomy>
 - `models/zanatomy/respiratorio.glb` — versão `38649f4193adbe58e426ccac5670b8c4dde474ec` — <https://github.com/Z-Anatomy/Models-of-human-anatomy>
 - `models/zanatomy/respiratorio.lod1.glb` — versão `38649f4193adbe58e426ccac5670b8c4dde474ec` — <https://github.com/Z-Anatomy/Models-of-human-anatomy>
 - `models/zanatomy/urinario.glb` — versão `38649f4193adbe58e426ccac5670b8c4dde474ec` — <https://github.com/Z-Anatomy/Models-of-human-anatomy>
@@ -42,7 +44,7 @@ Assets (20):
 "Human Reference Atlas 3D Reference Object Library (CC BY 4.0),
 humanatlas.io" — texto completo em `CC-BY-4.0.txt`.
 
-Assets (47):
+Assets (63):
 - `models/hra/heart-male.glb` — versão `assets` — <https://cdn.humanatlas.io/digital-objects/ref-organ/heart-male/v1.3/assets/3d-vh-m-heart.glb>
 - `models/hra/heart-male.lod1.glb` — versão `assets` — <https://cdn.humanatlas.io/digital-objects/ref-organ/heart-male/v1.3/assets/3d-vh-m-heart.glb>
 - `models/hra/heart-female.glb` — versão `assets` — <https://cdn.humanatlas.io/digital-objects/ref-organ/heart-female/v1.3/assets/3d-vh-f-heart.glb>
@@ -90,3 +92,19 @@ Assets (47):
 - `models/hra/ureter-right-female.lod1.glb` — versão `assets` — <https://cdn.humanatlas.io/digital-objects/ref-organ/ureter-female-right/v1.2/assets/3d-vh-f-ureter-r.glb>
 - `models/hra/lymph-node-female.glb` — versão `assets` — <https://cdn.humanatlas.io/digital-objects/ref-organ/lymph-node-female/v1.4/assets/3d-nih-f-lymph-node.glb>
 - `models/hra/lymph-node-female.lod1.glb` — versão `assets` — <https://cdn.humanatlas.io/digital-objects/ref-organ/lymph-node-female/v1.4/assets/3d-nih-f-lymph-node.glb>
+- `models/hra/kidney-left-male.glb` — versão `assets` — <https://cdn.humanatlas.io/digital-objects/ref-organ/kidney-male-left/v1.3/assets/3d-vh-m-kidney-l.glb>
+- `models/hra/kidney-left-male.lod1.glb` — versão `assets` — <https://cdn.humanatlas.io/digital-objects/ref-organ/kidney-male-left/v1.3/assets/3d-vh-m-kidney-l.glb>
+- `models/hra/kidney-right-male.glb` — versão `assets` — <https://cdn.humanatlas.io/digital-objects/ref-organ/kidney-male-right/v1.3/assets/3d-vh-m-kidney-r.glb>
+- `models/hra/kidney-right-male.lod1.glb` — versão `assets` — <https://cdn.humanatlas.io/digital-objects/ref-organ/kidney-male-right/v1.3/assets/3d-vh-m-kidney-r.glb>
+- `models/hra/renal-pelvis-left-male.glb` — versão `assets` — <https://cdn.humanatlas.io/digital-objects/ref-organ/renal-pelvis-male-left/v1.0/assets/3d-vh-m-renal-pelvis-l.glb>
+- `models/hra/renal-pelvis-left-male.lod1.glb` — versão `assets` — <https://cdn.humanatlas.io/digital-objects/ref-organ/renal-pelvis-male-left/v1.0/assets/3d-vh-m-renal-pelvis-l.glb>
+- `models/hra/renal-pelvis-right-male.glb` — versão `assets` — <https://cdn.humanatlas.io/digital-objects/ref-organ/renal-pelvis-male-right/v1.0/assets/3d-vh-m-renal-pelvis-r.glb>
+- `models/hra/renal-pelvis-right-male.lod1.glb` — versão `assets` — <https://cdn.humanatlas.io/digital-objects/ref-organ/renal-pelvis-male-right/v1.0/assets/3d-vh-m-renal-pelvis-r.glb>
+- `models/hra/ureter-left-male.glb` — versão `assets` — <https://cdn.humanatlas.io/digital-objects/ref-organ/ureter-male-left/v1.2/assets/3d-vh-m-ureter-l.glb>
+- `models/hra/ureter-left-male.lod1.glb` — versão `assets` — <https://cdn.humanatlas.io/digital-objects/ref-organ/ureter-male-left/v1.2/assets/3d-vh-m-ureter-l.glb>
+- `models/hra/ureter-right-male.glb` — versão `assets` — <https://cdn.humanatlas.io/digital-objects/ref-organ/ureter-male-right/v1.2/assets/3d-vh-m-ureter-r.glb>
+- `models/hra/ureter-right-male.lod1.glb` — versão `assets` — <https://cdn.humanatlas.io/digital-objects/ref-organ/ureter-male-right/v1.2/assets/3d-vh-m-ureter-r.glb>
+- `models/hra/adipose-female.glb` — versão `assets` — <https://cdn.humanatlas.io/digital-objects/ref-organ/adipose-female/v1.0/assets/3d-vh-f-adipose.glb>
+- `models/hra/adipose-female.lod1.glb` — versão `assets` — <https://cdn.humanatlas.io/digital-objects/ref-organ/adipose-female/v1.0/assets/3d-vh-f-adipose.glb>
+- `models/hra/adipose-male.glb` — versão `assets` — <https://cdn.humanatlas.io/digital-objects/ref-organ/adipose-male/v1.0/assets/3d-vh-m-adipose.glb>
+- `models/hra/adipose-male.lod1.glb` — versão `assets` — <https://cdn.humanatlas.io/digital-objects/ref-organ/adipose-male/v1.0/assets/3d-vh-m-adipose.glb>

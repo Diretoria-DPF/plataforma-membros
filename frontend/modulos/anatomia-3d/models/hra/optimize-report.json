@@ -1,6 +1,54 @@
 {
   "report": [
     {
+      "name": "adipose-female",
+      "nodeCount": 3,
+      "lod0": {
+        "path": "adipose-female.glb",
+        "bytes": 56208,
+        "triangles": 13040,
+        "jsonBytes": 4448,
+        "binBytes": 51732,
+        "ratio": 1,
+        "error": 0.01,
+        "overBudget": false
+      },
+      "lod1": {
+        "path": "adipose-female.lod1.glb",
+        "bytes": 19564,
+        "triangles": 3258,
+        "jsonBytes": 4424,
+        "binBytes": 15112,
+        "ratio": 0.25,
+        "error": 0.01,
+        "overBudget": false
+      }
+    },
+    {
+      "name": "adipose-male",
+      "nodeCount": 3,
+      "lod0": {
+        "path": "adipose-male.glb",
+        "bytes": 22760,
+        "triangles": 3912,
+        "jsonBytes": 4416,
+        "binBytes": 18316,
+        "ratio": 1,
+        "error": 0.01,
+        "overBudget": false
+      },
+      "lod1": {
+        "path": "adipose-male.lod1.glb",
+        "bytes": 9644,
+        "triangles": 976,
+        "jsonBytes": 4392,
+        "binBytes": 5224,
+        "ratio": 0.25,
+        "error": 0.01,
+        "overBudget": false
+      }
+    },
+    {
       "name": "brain-female",
       "nodeCount": 283,
       "lod0": {
@@ -135,6 +183,30 @@
       }
     },
     {
+      "name": "kidney-left-male",
+      "nodeCount": 22,
+      "lod0": {
+        "path": "kidney-left-male.glb",
+        "bytes": 402468,
+        "triangles": 83692,
+        "jsonBytes": 26852,
+        "binBytes": 375588,
+        "ratio": 1,
+        "error": 0.01,
+        "overBudget": false
+      },
+      "lod1": {
+        "path": "kidney-left-male.lod1.glb",
+        "bytes": 136020,
+        "triangles": 21407,
+        "jsonBytes": 26728,
+        "binBytes": 109264,
+        "ratio": 0.25,
+        "error": 0.01,
+        "overBudget": false
+      }
+    },
+    {
       "name": "kidney-right-female",
       "nodeCount": 24,
       "lod0": {
@@ -153,6 +225,30 @@
         "triangles": 19266,
         "jsonBytes": 29064,
         "binBytes": 100196,
+        "ratio": 0.25,
+        "error": 0.01,
+        "overBudget": false
+      }
+    },
+    {
+      "name": "kidney-right-male",
+      "nodeCount": 24,
+      "lod0": {
+        "path": "kidney-right-male.glb",
+        "bytes": 407732,
+        "triangles": 84088,
+        "jsonBytes": 29184,
+        "binBytes": 378520,
+        "ratio": 1,
+        "error": 0.01,
+        "overBudget": false
+      },
+      "lod1": {
+        "path": "kidney-right-male.lod1.glb",
+        "bytes": 139620,
+        "triangles": 21627,
+        "jsonBytes": 29020,
+        "binBytes": 110572,
         "ratio": 0.25,
         "error": 0.01,
         "overBudget": false
@@ -447,6 +543,30 @@
       }
     },
     {
+      "name": "renal-pelvis-left-male",
+      "nodeCount": 1,
+      "lod0": {
+        "path": "renal-pelvis-left-male.glb",
+        "bytes": 19064,
+        "triangles": 3616,
+        "jsonBytes": 1928,
+        "binBytes": 17108,
+        "ratio": 1,
+        "error": 0.01,
+        "overBudget": false
+      },
+      "lod1": {
+        "path": "renal-pelvis-left-male.lod1.glb",
+        "bytes": 7292,
+        "triangles": 904,
+        "jsonBytes": 1916,
+        "binBytes": 5348,
+        "ratio": 0.25,
+        "error": 0.01,
+        "overBudget": false
+      }
+    },
+    {
       "name": "renal-pelvis-right-female",
       "nodeCount": 1,
       "lod0": {
@@ -465,6 +585,30 @@
         "triangles": 752,
         "jsonBytes": 1916,
         "binBytes": 4408,
+        "ratio": 0.25,
+        "error": 0.01,
+        "overBudget": false
+      }
+    },
+    {
+      "name": "renal-pelvis-right-male",
+      "nodeCount": 1,
+      "lod0": {
+        "path": "renal-pelvis-right-male.glb",
+        "bytes": 16072,
+        "triangles": 2860,
+        "jsonBytes": 1928,
+        "binBytes": 14116,
+        "ratio": 1,
+        "error": 0.01,
+        "overBudget": false
+      },
+      "lod1": {
+        "path": "renal-pelvis-right-male.lod1.glb",
+        "bytes": 6240,
+        "triangles": 714,
+        "jsonBytes": 1916,
+        "binBytes": 4296,
         "ratio": 0.25,
         "error": 0.01,
         "overBudget": false
@@ -519,6 +663,30 @@
       }
     },
     {
+      "name": "ureter-left-male",
+      "nodeCount": 14,
+      "lod0": {
+        "path": "ureter-left-male.glb",
+        "bytes": 161244,
+        "triangles": 30618,
+        "jsonBytes": 17044,
+        "binBytes": 144172,
+        "ratio": 1,
+        "error": 0.01,
+        "overBudget": false
+      },
+      "lod1": {
+        "path": "ureter-left-male.lod1.glb",
+        "bytes": 61092,
+        "triangles": 8061,
+        "jsonBytes": 16960,
+        "binBytes": 44104,
+        "ratio": 0.25,
+        "error": 0.01,
+        "overBudget": false
+      }
+    },
+    {
       "name": "ureter-right-female",
       "nodeCount": 15,
       "lod0": {
@@ -537,6 +705,30 @@
         "triangles": 8704,
         "jsonBytes": 18104,
         "binBytes": 47120,
+        "ratio": 0.25,
+        "error": 0.01,
+        "overBudget": false
+      }
+    },
+    {
+      "name": "ureter-right-male",
+      "nodeCount": 13,
+      "lod0": {
+        "path": "ureter-right-male.glb",
+        "bytes": 149164,
+        "triangles": 28410,
+        "jsonBytes": 15896,
+        "binBytes": 133240,
+        "ratio": 1,
+        "error": 0.01,
+        "overBudget": false
+      },
+      "lod1": {
+        "path": "ureter-right-male.lod1.glb",
+        "bytes": 55756,
+        "triangles": 7189,
+        "jsonBytes": 15812,
+        "binBytes": 39916,
         "ratio": 0.25,
         "error": 0.01,
         "overBudget": false
