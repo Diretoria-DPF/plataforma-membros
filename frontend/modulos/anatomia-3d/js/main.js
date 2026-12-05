@@ -535,6 +535,7 @@ async function boot() {
     } catch (e) { if (e && e.name === 'AbortError') return ''; }
     try { await navigator.clipboard.writeText(url); return 'Link copiado.'; } catch (e) { return `Copie o link: ${url}`; }
   }
+  const molecularCache = new Map();
   // ---- Ficha (infocard) — inspetor (tablet/desktop) e painel (celular) ----
   const infocard = createInfoCard(getSlot('inspector') || document.getElementById('atlas-inspector'), {
     isPinned: async (sid) => {
@@ -553,6 +554,10 @@ async function boot() {
       if (action === 'prev' || action === 'next') stepInSystem(sid, action === 'next' ? 1 : -1);
     },
     tts: ATLAS_FLAGS.tts,
+    loadMolecular: (system) => {
+      if (!molecularCache.has(system)) molecularCache.set(system, fetchJson(`${CONTENT_BASE}molecular/${system}.json`).catch((e) => { molecularCache.delete(system); throw e; }));
+      return molecularCache.get(system);
+    },
   });
 
   // ---- Navegação na ficha (PR 3.1.8/3.1.9) ----

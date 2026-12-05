@@ -589,3 +589,14 @@ html[data-theme='dark'] {
   margin-top: clamp(2px, 0.5vw, 4px);
 }
 .atlas-card-esquema { margin: 4px 0 0; font-size: 13px; color: var(--laift-muted); }
+
+/* Aba Molecular (sistema nervoso) */
+.atlas-mol { min-width: 0; }
+.atlas-mol-intro { margin: 0; font-size: 13px; line-height: 1.5; color: var(--laift-muted); }
+.atlas-mol-busca { width: 100%; box-sizing: border-box; min-height: 40px; padding: 8px 10px; font: inherit; font-size: 14px; color: var(--laift-text); background: transparent; border: 1px solid var(--laift-border, rgba(127, 127, 127, 0.4)); border-radius: 8px; }
+.atlas-mol-lista { display: flex; flex-direction: column; gap: 16px; min-width: 0; }
+.atlas-mol-item { padding: 10px 0; border-top: 1px solid var(--laift-border, rgba(127, 127, 127, 0.25)); min-width: 0; overflow-wrap: anywhere; }
+.atlas-mol-nome { margin: 0 0 4px; font-size: 15px; font-weight: 600; color: var(--laift-text); }
+.atlas-mol-item p { margin: 0 0 4px; font-size: 13px; line-height: 1.5; color: var(--laift-text); }
+.atlas-mol-meta, .atlas-mol-origem, .atlas-mol-fonte { color: var(--laift-muted) !important; font-size: 12px !important; }
+.atlas-mol-origem { font-style: italic; }
