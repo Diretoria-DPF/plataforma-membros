@@ -92,7 +92,10 @@
       "nome": "reactome",
       "licenca": "CC0",
       "urls": [
-        "https://reactome.org/ContentService/data/query/R-HSA-112316"
+        "https://reactome.org/ContentService/data/query/R-HSA-112316",
+        "https://reactome.org/ContentService/data/query/R-HSA-112315",
+        "https://reactome.org/ContentService/data/query/R-HSA-112314",
+        "https://reactome.org/ContentService/data/query/R-HSA-112311"
       ]
     }
   ]
