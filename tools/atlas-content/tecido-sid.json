@@ -1,42 +1,242 @@
 {
- "descricao": "Tecido do HPA → sistema do Atlas e estruturas do 3D (sids de generated/structures.json). Quando o 3D não tem o órgão, fica só o sistema. Conferido em 05/12/2026; o teste da ponte confere que cada sid existe.",
+ "descricao": "Tecido do HPA → sistema do Atlas e estruturas do 3D (sids de generated/structures.json). Quando o 3D não tem o órgão, fica só o sistema. Conferido em 05/12/2026; órgãos do HRA incluídos depois da exportação 7e36c52; o teste da ponte confere que cada sid existe.",
  "mapa": {
-  "liver": { "sistema": "digestorio", "sids": ["za:liver"] },
-  "stomach 1": { "sistema": "digestorio", "sids": ["za:stomach", "za:mucosa-of-stomach"] },
-  "intestine": { "sistema": "digestorio", "sids": ["za:duodenum", "za:ascending-colon", "za:transverse-colon", "za:descending-colon", "za:sigmoid-colon"] },
-  "pancreas": { "sistema": "digestorio", "sids": ["za:pancreas"] },
-  "gallbladder": { "sistema": "digestorio", "sids": ["za:gallbladder"] },
-  "tongue": { "sistema": "digestorio", "sids": ["za:tongue"] },
-  "salivary gland": { "sistema": "digestorio", "sids": ["za:parotid-gland-l", "za:parotid-gland-r", "za:submandibular-gland-l", "za:submandibular-gland-r", "za:sublingual-gland-l", "za:sublingual-gland-r"] },
-  "esophagus": { "sistema": "digestorio", "sids": [] },
-  "lung": { "sistema": "respiratorio", "sids": ["za:superior-lobe-of-left-lung", "za:inferior-lobe-of-left-lung", "za:superior-lobe-of-right-lung", "za:middle-lobe-of-right-lung", "za:inferior-lobe-of-right-lung"] },
-  "kidney": { "sistema": "urinario", "sids": ["za:kidney-l", "za:kidney-r"] },
-  "urinary bladder": { "sistema": "urinario", "sids": ["za:urinary-bladder"] },
-  "heart muscle": { "sistema": "cardiovascular", "sids": ["za:left-atrium", "za:right-atrium", "za:left-ventricle", "za:right-ventricle"] },
-  "blood vessel": { "sistema": "cardiovascular", "sids": [] },
-  "thyroid gland": { "sistema": "endocrino", "sids": ["za:thyroid-gland"] },
-  "adrenal gland": { "sistema": "endocrino", "sids": ["za:suprarenal-gland-l", "za:suprarenal-gland-r"] },
-  "pituitary gland": { "sistema": "endocrino", "sids": ["za:adenohypophysis", "za:neurohypophysis"] },
-  "parathyroid gland": { "sistema": "endocrino", "sids": [] },
-  "brain": { "sistema": "nervoso", "sids": [] },
-  "choroid plexus": { "sistema": "nervoso", "sids": ["za:choroid-plexus-l", "za:choroid-plexus-r"] },
-  "retina": { "sistema": "olho", "sids": ["za:retina-l", "za:retina-r"] },
-  "lymphoid tissue": { "sistema": "linfatico", "sids": ["za:spleen", "za:palatine-tonsil-l", "za:palatine-tonsil-r", "za:left-lobe-of-thymus", "za:right-lobe-of-thymus"] },
-  "bone marrow": { "sistema": "esqueletico", "sids": [] },
-  "skeletal muscle": { "sistema": "muscular", "sids": [] },
-  "smooth muscle": { "sistema": "muscular", "sids": [] },
-  "skin 1": { "sistema": "tegumentar", "sids": ["za:vh-f-skin"] },
-  "adipose tissue": { "sistema": "tegumentar", "sids": [] },
-  "breast": { "sistema": "reprodutor", "sids": [] },
-  "testis": { "sistema": "reprodutor", "sids": [] },
-  "epididymis": { "sistema": "reprodutor", "sids": [] },
-  "seminal vesicle": { "sistema": "reprodutor", "sids": [] },
-  "prostate": { "sistema": "reprodutor", "sids": [] },
-  "ovary": { "sistema": "reprodutor", "sids": [] },
-  "fallopian tube": { "sistema": "reprodutor", "sids": [] },
-  "endometrium 1": { "sistema": "reprodutor", "sids": [] },
-  "cervix": { "sistema": "reprodutor", "sids": [] },
-  "vagina": { "sistema": "reprodutor", "sids": [] },
-  "placenta": { "sistema": "reprodutor", "sids": [] }
+  "liver": {
+   "sistema": "digestorio",
+   "sids": [
+    "za:liver"
+   ]
+  },
+  "stomach 1": {
+   "sistema": "digestorio",
+   "sids": [
+    "za:stomach",
+    "za:mucosa-of-stomach"
+   ]
+  },
+  "intestine": {
+   "sistema": "digestorio",
+   "sids": [
+    "za:duodenum",
+    "za:ascending-colon",
+    "za:transverse-colon",
+    "za:descending-colon",
+    "za:sigmoid-colon"
+   ]
+  },
+  "pancreas": {
+   "sistema": "digestorio",
+   "sids": [
+    "za:pancreas"
+   ]
+  },
+  "gallbladder": {
+   "sistema": "digestorio",
+   "sids": [
+    "za:gallbladder"
+   ]
+  },
+  "tongue": {
+   "sistema": "digestorio",
+   "sids": [
+    "za:tongue"
+   ]
+  },
+  "salivary gland": {
+   "sistema": "digestorio",
+   "sids": [
+    "za:parotid-gland-l",
+    "za:parotid-gland-r",
+    "za:submandibular-gland-l",
+    "za:submandibular-gland-r",
+    "za:sublingual-gland-l",
+    "za:sublingual-gland-r"
+   ]
+  },
+  "esophagus": {
+   "sistema": "digestorio",
+   "sids": []
+  },
+  "lung": {
+   "sistema": "respiratorio",
+   "sids": [
+    "za:superior-lobe-of-left-lung",
+    "za:inferior-lobe-of-left-lung",
+    "za:superior-lobe-of-right-lung",
+    "za:middle-lobe-of-right-lung",
+    "za:inferior-lobe-of-right-lung"
+   ]
+  },
+  "kidney": {
+   "sistema": "urinario",
+   "sids": [
+    "za:kidney-l",
+    "za:kidney-r"
+   ]
+  },
+  "urinary bladder": {
+   "sistema": "urinario",
+   "sids": [
+    "za:urinary-bladder"
+   ]
+  },
+  "heart muscle": {
+   "sistema": "cardiovascular",
+   "sids": [
+    "za:left-atrium",
+    "za:right-atrium",
+    "za:left-ventricle",
+    "za:right-ventricle"
+   ]
+  },
+  "blood vessel": {
+   "sistema": "cardiovascular",
+   "sids": []
+  },
+  "thyroid gland": {
+   "sistema": "endocrino",
+   "sids": [
+    "za:thyroid-gland"
+   ]
+  },
+  "adrenal gland": {
+   "sistema": "endocrino",
+   "sids": [
+    "za:suprarenal-gland-l",
+    "za:suprarenal-gland-r"
+   ]
+  },
+  "pituitary gland": {
+   "sistema": "endocrino",
+   "sids": [
+    "za:adenohypophysis",
+    "za:neurohypophysis"
+   ]
+  },
+  "parathyroid gland": {
+   "sistema": "endocrino",
+   "sids": []
+  },
+  "brain": {
+   "sistema": "nervoso",
+   "sids": []
+  },
+  "choroid plexus": {
+   "sistema": "nervoso",
+   "sids": [
+    "za:choroid-plexus-l",
+    "za:choroid-plexus-r"
+   ]
+  },
+  "retina": {
+   "sistema": "olho",
+   "sids": [
+    "za:retina-l",
+    "za:retina-r"
+   ]
+  },
+  "lymphoid tissue": {
+   "sistema": "linfatico",
+   "sids": [
+    "za:spleen",
+    "za:palatine-tonsil-l",
+    "za:palatine-tonsil-r",
+    "za:left-lobe-of-thymus",
+    "za:right-lobe-of-thymus",
+    "za:yao-capsule-of-lymph-node",
+    "za:yao-medulla-of-lymph-node"
+   ]
+  },
+  "bone marrow": {
+   "sistema": "esqueletico",
+   "sids": []
+  },
+  "skeletal muscle": {
+   "sistema": "muscular",
+   "sids": []
+  },
+  "smooth muscle": {
+   "sistema": "muscular",
+   "sids": []
+  },
+  "skin 1": {
+   "sistema": "tegumentar",
+   "sids": [
+    "za:vh-f-skin"
+   ]
+  },
+  "adipose tissue": {
+   "sistema": "tegumentar",
+   "sids": []
+  },
+  "breast": {
+   "sistema": "reprodutor",
+   "sids": [
+    "za:vh-f-mammary-lobes-l",
+    "za:vh-f-mammary-lobes-r"
+   ]
+  },
+  "testis": {
+   "sistema": "reprodutor",
+   "sids": []
+  },
+  "epididymis": {
+   "sistema": "reprodutor",
+   "sids": []
+  },
+  "seminal vesicle": {
+   "sistema": "reprodutor",
+   "sids": []
+  },
+  "prostate": {
+   "sistema": "reprodutor",
+   "sids": [
+    "za:vh-m-base-of-prostate",
+    "za:vh-m-apex-of-prostate",
+    "za:vh-m-peripheral-zone-of-prostate-l",
+    "za:vh-m-peripheral-zone-of-prostate-r",
+    "za:vh-m-transition-zone-of-prostate-l",
+    "za:vh-m-transition-zone-of-prostate-r",
+    "za:vh-m-central-zone-of-prostate-l",
+    "za:vh-m-central-zone-of-prostate-r"
+   ]
+  },
+  "ovary": {
+   "sistema": "reprodutor",
+   "sids": [
+    "za:vh-f-left-ovary",
+    "za:vh-f-right-ovary"
+   ]
+  },
+  "fallopian tube": {
+   "sistema": "reprodutor",
+   "sids": [
+    "za:vh-f-isthmus-of-fallopian-tube-l",
+    "za:vh-f-isthmus-of-fallopian-tube-r"
+   ]
+  },
+  "endometrium 1": {
+   "sistema": "reprodutor",
+   "sids": [
+    "za:vh-f-body-of-uterus",
+    "za:vh-f-fundus-of-uterus",
+    "za:vh-f-anterior-wall-of-uterus",
+    "za:vh-f-posterior-wall-of-uterus"
+   ]
+  },
+  "cervix": {
+   "sistema": "reprodutor",
+   "sids": []
+  },
+  "vagina": {
+   "sistema": "reprodutor",
+   "sids": []
+  },
+  "placenta": {
+   "sistema": "reprodutor",
+   "sids": [
+    "za:vh-f-placenta-vessels"
+   ]
+  }
  }
 }

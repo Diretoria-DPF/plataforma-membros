@@ -87,6 +87,9 @@ jobs:
           fi
 
       - name: Discover (metadados das fontes — Z-Anatomy, HRA, Blender)
+        env:
+          # Versão conferida do Z-Anatomy; atualizar só depois de revisar o que mudou no upstream.
+          ZANATOMY_REF: 38649f4193adbe58e426ccac5670b8c4dde474ec
         run: node discover.mjs --out out/discovery.json
 
       - name: Ler valores do discovery (sha do Z-Anatomy, versão do Blender)

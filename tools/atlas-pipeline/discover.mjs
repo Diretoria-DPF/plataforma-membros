@@ -113,10 +113,16 @@ async function discoverZAnatomy() {
     s.headCommitSha = headCommit.value.sha;
     console.log(`  commit HEAD (pin sugerido): ${headCommit.value.sha}`);
   }
+  // Versão conferida do Z-Anatomy (ZANATOMY_REF no workflow): uma mudança no upstream não entra sem revisão.
+  // Ex.: 4b9e36c (dez/2026) moveu epiglote e cartilagem tireoide para outros sistemas e quebrou ATL-04.
+  if (process.env.ZANATOMY_REF) {
+    s.headCommitSha = process.env.ZANATOMY_REF;
+    console.log(`  usando a versão fixada ZANATOMY_REF=${process.env.ZANATOMY_REF}${headCommit.ok && headCommit.value.sha !== process.env.ZANATOMY_REF ? ` (há versão mais nova: ${headCommit.value.sha})` : ''}`);
+  }
 
   // Z-Anatomy.zip é um blob normal no repo (não é LFS nem release asset) —
   // confirmado por dezenas de projetos que fazem curl+unzip direto no raw.
-  const pinnedRef = headCommit.ok ? headCommit.value.sha : branch;
+  const pinnedRef = s.headCommitSha || branch;
   const rawZipUrl = `https://raw.githubusercontent.com/Z-Anatomy/Models-of-human-anatomy/${pinnedRef}/Z-Anatomy.zip`;
   const zipHead = await tryStep('tamanho de Z-Anatomy.zip (HEAD/Range)', () => headOrRangeSize(rawZipUrl));
   if (zipHead.ok) {
