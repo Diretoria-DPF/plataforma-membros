@@ -80,3 +80,11 @@ Que o Z-Anatomy TEM nervos periféricos: não confirmado por contagem de objetos
 - Licença do BodyParts3D mudou de BY-SA 2.1 JP para BY 4.0 em 2025; aplicação aos dados da Release 4.0 (2013) não confirmada juridicamente.
 - Peso: 3 MB (LOD0) para o nervoso hoje já está no limite.
 - A tarefa não confirmou se as 460 malhas de `7: Nervous system & Sense organs` incluem nervos além dos 157 exportados.
+
+## Confirmação no arquivo (2026-12-05, Startup.blend, Blender 3.5)
+Download de `Z-Anatomy.zip` (86.734.957 B, tamanho igual ao do repositório) em pasta isolada; leitura somente-leitura dos blocos do `.blend` por script (nomes de objetos, curvas e malhas; nada foi aberto nem executado).
+- Totais: 7.184 objetos, 2.910 malhas (ME) e 1.898 curvas (CU).
+- **Nervos estão como curvas:** 155 curvas e 49 malhas têm nome de nervo, plexo ou gânglio. Controle: artérias 219 curvas e 6 malhas; veias 140 curvas e 8 malhas, o mesmo padrão dos vasos, que o exportador já converte em `CURVAS_COLECOES`.
+- Nomes-chave presentes como curva: vago (2), facial (1), mediano (6), ulnar (11), radial (5), femoral (5), isquiático (5), plexo braquial (18, entre troncos, divisões e fascículos).
+- Conclusão: a hipótese do filtro `obj.type == "MESH"` se confirma. Falta estender a conversão de curvas para as coleções de nervos e rodar o exportador (Blender headless no Actions). Risco jurídico do share-alike segue em aberto (parecer antes de cobrar).
+- Script de leitura: rascunho no scratchpad da sessão (não versionado).
