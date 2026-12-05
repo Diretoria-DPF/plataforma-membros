@@ -242,7 +242,7 @@ até **3** `destaque` (aviso de saúde no topo, um alerta no meio, aviso no fim)
 `www.scielo.br`, `www.thelancet.com`, `www.nejm.org`, `jamanetwork.com`, `ascopubs.org`, `www.nature.com`, `www.bmj.com`,
 `acsjournals.onlinelibrary.wiley.com`, `www.cancer.gov`, `seer.cancer.gov`, `www.cancer.org`, `www.wcrf.org`, `www.paho.org`,
 `www.ibge.gov.br`, `biblioteca.ibge.gov.br`, `www.saude.ba.gov.br`, `agenciabrasil.ebc.com.br`, `agenciagov.ebc.com.br`,
-`www1.folha.uol.com.br`, `g1.globo.com`, `oglobo.globo.com`, `www.estadao.com.br`, `www.bbc.com`.
+`www1.folha.uol.com.br`, `g1.globo.com`, `oglobo.globo.com`, `www.estadao.com.br`, `www.bbc.com`, `saude.salvador.ba.gov.br`.
 Fonte fora da lista: use o DOI (`doi.org`) ou a página equivalente em gov.br; se não houver, a afirmação é DESCARTADA.
 
 ## 7. Feed (`blog.html` + `feed.js`, F1; estilo em `blog-campanha.css`, M2)

@@ -153,10 +153,10 @@ test('build recusa slug repetido e lista todos os problemas juntos', () => {
   assert.throws(() => gerador.build({ srcDir: src, outDir: pastaTemporaria() }), /slug repetido[\s\S]*frase proibida|frase proibida[\s\S]*slug repetido/);
 });
 
-test('o conteúdo real do blog compila: 20 posts, sem palavra de status na interface, índice <= 20 KB', () => {
+test('o conteúdo real do blog compila: 21 posts, sem palavra de status na interface, índice <= 20 KB', () => {
   const saida = pastaTemporaria();
   const resultado = gerador.build({ srcDir: CONTEUDO, outDir: saida });
-  assert.equal(resultado.posts, 20);
+  assert.equal(resultado.posts, 21);
   const pasta = path.join(saida, 'blog');
   const paginas = fs.readdirSync(pasta).filter((nome) => nome.endsWith('.html'));
   const texto = paginas.map((nome) => fs.readFileSync(path.join(pasta, nome), 'utf8')).join('\n');
@@ -218,7 +218,7 @@ test('todo post gerado pelo conteúdo real tem exatamente um rodapé público de
   gerador.build({ srcDir: CONTEUDO, outDir: saida });
   const pasta = path.join(saida, 'blog');
   const paginas = fs.readdirSync(pasta).filter((nome) => nome.endsWith('.html'));
-  assert.equal(paginas.length, 20);
+  assert.equal(paginas.length, 21);
   for (const nome of paginas) {
     const html = fs.readFileSync(path.join(pasta, nome), 'utf8');
     assert.equal(html.split('<footer class="pub-rodape">').length - 1, 1, nome);
@@ -232,7 +232,10 @@ test('tema da campanha: azul marca artigo e índice; sem tema nada muda; tema de
   assert.equal(posts.find((p) => p.slug === 'novembro-azul-2026').tema, 'azul');
   assert.equal(posts.find((p) => p.slug === 'outubro-rosa-2026').tema, undefined);
   const gerador = fs2.readFileSync(new URL('./build-blog.js', import.meta.url), 'utf8');
-  assert.match(gerador, /TEMAS = \['azul'\]/);
+  assert.match(gerador, /TEMAS = \['azul', 'vermelho'\]/);
+  assert.equal(posts.find((p) => p.slug === 'dezembro-vermelho-2026').tema, 'vermelho');
+  assert.deepEqual(posts.filter((p) => p.fixado).map((p) => p.slug), ['dezembro-vermelho-2026']);
+  assert.match(fs2.readFileSync(new URL('../blog-campanha.css', import.meta.url), 'utf8'), /\[data-tema="vermelho"\]/);
   assert.match(gerador, /data-tema=/);
   assert.match(fs2.readFileSync(new URL('../blog/feed.js', import.meta.url), 'utf8'), /data-tema/);
   assert.match(fs2.readFileSync(new URL('../blog-campanha.css', import.meta.url), 'utf8'), /\[data-tema="azul"\]/);

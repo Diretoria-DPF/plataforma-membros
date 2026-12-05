@@ -1457,7 +1457,7 @@
       "serie": "campanhas",
       "ordem_na_serie": 2,
       "icone": "laco",
-      "fixado": true,
+      "fixado": false,
       "leitura_min": 18,
       "status": "ativo",
       "fontes": [
@@ -2806,6 +2806,1320 @@
         }
       ],
       "tema": "azul"
+    },
+    {
+      "slug": "dezembro-vermelho-2026",
+      "titulo": "Dezembro Vermelho 2026: guia de prevenção, teste e tratamento do HIV",
+      "resumo": "Guia prático: o que fazer após um risco, PEP, PrEP, camisinha, testes, tratamento, documentos, onde ir em Salvador e seus direitos.",
+      "data": "2026-11-30",
+      "atualizado_em": "2026-11-30",
+      "tags": [
+        "dezembro-vermelho",
+        "hiv",
+        "ist",
+        "prevencao",
+        "sus"
+      ],
+      "serie": "campanhas",
+      "ordem_na_serie": 3,
+      "icone": "laco",
+      "fixado": true,
+      "leitura_min": 16,
+      "status": "ativo",
+      "fontes": [
+        "docs/blog/campanhas/dezembro-vermelho/fatos.md (checado em 2026-11-30)"
+      ],
+      "tema": "vermelho",
+      "blocos": [
+        {
+          "t": "destaque",
+          "tom": "atencao",
+          "texto": "Conteúdo educativo. Não substitui consulta com profissional de saúde. Teve uma situação de risco há menos de 72 horas? Procure agora um serviço de saúde e pergunte pela PEP."
+        },
+        {
+          "t": "p",
+          "texto": "Este é um guia para usar sempre que precisar, não só em dezembro. Ele mostra como se proteger do HIV e de outras infecções sexualmente transmissíveis (IST), onde ir, o que acontece no atendimento, como é o tratamento e quais são seus direitos. O Dezembro Vermelho é uma [campanha nacional criada por lei](#ref-lei-13504), com foco em prevenção, assistência e direitos das pessoas que vivem com HIV ou aids."
+        },
+        {
+          "t": "sumario",
+          "titulo": "Neste guia"
+        },
+        {
+          "t": "h2",
+          "texto": "Comece aqui: qual é a sua situação?"
+        },
+        {
+          "t": "guia",
+          "itens": [
+            {
+              "nome": "Risco há menos de 72 horas",
+              "campos": [
+                {
+                  "rotulo": "O que fazer",
+                  "texto": "Vá agora a um serviço de saúde e pergunte pela PEP. Veja a seção sobre a PEP."
+                }
+              ],
+              "ref": "ms-pep"
+            },
+            {
+              "nome": "Risco há mais de 72 horas",
+              "campos": [
+                {
+                  "rotulo": "O que fazer",
+                  "texto": "Vá logo mesmo assim. A PEP contra o HIV não é mais indicada, mas há o que fazer: acompanhar com testes de HIV, sífilis e hepatites, avaliar a PrEP e, se for o caso, anticoncepção de emergência."
+                },
+                {
+                  "rotulo": "Hepatite B",
+                  "texto": "Algumas medidas contra a hepatite B ainda podem caber por alguns dias. O ideal é ir nas primeiras 24 horas."
+                }
+              ],
+              "ref": "pcdt-pep"
+            },
+            {
+              "nome": "Quero me proteger antes",
+              "campos": [
+                {
+                  "rotulo": "O que fazer",
+                  "texto": "Use camisinha e pergunte pela PrEP no serviço de saúde."
+                }
+              ],
+              "ref": "pcdt-prep"
+            },
+            {
+              "nome": "Meu teste deu reagente",
+              "campos": [
+                {
+                  "rotulo": "O que fazer",
+                  "texto": "Procure um serviço de saúde para confirmar. Com a infecção confirmada, o tratamento é gratuito no SUS."
+                }
+              ],
+              "ref": "ms-autoteste"
+            }
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "Para saber onde ir, o [OuvSUS: 136](#ref-ms-hiv) atende de segunda a sexta, das 8h às 20h, e aos sábados, das 8h às 18h. Teve uma situação de risco fora desse horário? Não espere: vá direto a um serviço de urgência."
+        },
+        {
+          "t": "h2",
+          "texto": "O que é HIV, o que é aids e como se transmite"
+        },
+        {
+          "t": "p",
+          "texto": "HIV é o vírus. Aids é a condição causada pelo HIV [em estágio avançado](#ref-ms-hiv). Uma pessoa pode viver com HIV sem ter aids e sem perceber sinais."
+        },
+        {
+          "t": "comparativo",
+          "titulo": "Como o HIV passa e como não passa",
+          "rotulos": {
+            "tema": "Situação",
+            "antes": "Pode transmitir",
+            "agora": "Não transmite"
+          },
+          "itens": [
+            {
+              "tema": "Contato",
+              "antes": "Sexo vaginal, anal ou oral sem preservativo.",
+              "agora": "Beijo no rosto ou na boca, aperto de mão e abraço.",
+              "ref": "ms-hiv"
+            },
+            {
+              "tema": "Objetos",
+              "antes": "Seringas e agulhas compartilhadas.",
+              "agora": "Talheres, copos, toalhas e lençóis.",
+              "ref": "ms-hiv"
+            },
+            {
+              "tema": "Outros",
+              "antes": "Gestação, parto ou amamentação, quando não há diagnóstico e tratamento em tempo.",
+              "agora": "Picada de inseto, banheiro, piscina e assento de ônibus.",
+              "ref": "ms-hiv"
+            }
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "No atendimento, o protocolo considera de risco o contato com [sangue, sêmen, fluidos vaginais e alguns outros líquidos do corpo](#ref-pcdt-pep). Suor, lágrima, fezes, urina, vômito, saliva e secreção do nariz não oferecem risco de HIV, a não ser que tenham sangue."
+        },
+        {
+          "t": "p",
+          "texto": "Entram no risco: sexo desprotegido, perfuração ou corte com material contaminado, contato com mucosas ou com pele ferida e [mordida com presença de sangue](#ref-pcdt-pep). Contato com pele íntegra não oferece risco."
+        },
+        {
+          "t": "h2",
+          "texto": "PEP: o que fazer depois de uma situação de risco"
+        },
+        {
+          "t": "p",
+          "texto": "A PEP (profilaxia pós-exposição) é uma [medida de emergência, gratuita no SUS](#ref-ms-pep). Ela deve começar [em até 72 horas](#ref-ms-pep), de preferência [nas primeiras 2 horas](#ref-ms-pep-perguntas)."
+        },
+        {
+          "t": "etapas",
+          "itens": [
+            {
+              "titulo": "Cuide do local",
+              "texto": "Se houve furo, corte ou contato na pele, [lave bem com água e sabão](#ref-pcdt-pep), sem espremer. Olhos, boca e nariz: lave bastante só com água ou soro. Não corte nem aplique produtos irritantes."
+            },
+            {
+              "titulo": "Vá logo ao serviço",
+              "texto": "Conforme a organização da sua cidade, o atendimento pode ser em [urgência e emergência, UBS, clínicas, hospitais ou Centro de Testagem e Aconselhamento](#ref-pcdt-pep)."
+            },
+            {
+              "titulo": "Conte o que aconteceu",
+              "texto": "Diga quando foi, que tipo de contato houve, que remédios você usa e se pode haver gravidez. A equipe [avalia o risco](#ref-ms-pep-perguntas)."
+            },
+            {
+              "titulo": "Faça o teste de HIV",
+              "texto": "A equipe testa você no atendimento. Se o resultado for reagente e confirmado, [a PEP não é indicada](#ref-pcdt-pep): você é encaminhado para tratamento."
+            },
+            {
+              "titulo": "Retire o remédio",
+              "texto": "A receita pode vir da rede pública ou privada, mas [o remédio da PEP é entregue só pela rede pública](#ref-pcdt-pep). O protocolo recomenda entregar o tratamento completo."
+            },
+            {
+              "titulo": "Complete os 28 dias",
+              "texto": "O tratamento [dura 28 dias, com acompanhamento](#ref-ms-pep). Alarme no celular ajuda. Não interrompa sem orientação."
+            },
+            {
+              "titulo": "Volte para o acompanhamento",
+              "texto": "O retorno serve para [novos testes e para ver como o remédio está sendo tolerado](#ref-pcdt-pep). Depois, pergunte se a PrEP é indicada para você."
+            }
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "A PEP também pode [proteger contra a hepatite B](#ref-ms-pep): quem não é vacinado pode receber a vacina e, em alguns casos, anticorpos prontos. A equipe decide a PEP contra o HIV com [quatro perguntas](#ref-pcdt-pep). Se a resposta for sim nas quatro, a PEP é indicada:"
+        },
+        {
+          "t": "lista",
+          "itens": [
+            "O material do contato transmite HIV?",
+            "O tipo de contato tem risco?",
+            "Faz menos de 72 horas?",
+            "O seu teste de HIV deu não reagente no atendimento?"
+          ]
+        },
+        {
+          "t": "guia",
+          "itens": [
+            {
+              "nome": "O que você pode sentir",
+              "campos": [
+                {
+                  "rotulo": "Efeitos",
+                  "texto": "Quando aparecem, em geral são leves e passam: sintomas no estômago e no intestino, dor de cabeça e cansaço."
+                },
+                {
+                  "rotulo": "O que fazer",
+                  "texto": "Avise a equipe. Na maioria das vezes não é preciso parar. O esquema pode ser ajustado."
+                }
+              ],
+              "ref": "pcdt-pep"
+            },
+            {
+              "nome": "Volte antes do retorno",
+              "campos": [
+                {
+                  "rotulo": "Sinais",
+                  "texto": "Febre, ínguas, dor de garganta, manchas na pele, feridas na pele ou nas mucosas, dor no corpo ou nas juntas e cansaço."
+                },
+                {
+                  "rotulo": "Por quê",
+                  "texto": "Podem indicar infecção recente pelo HIV, em geral na terceira ou quarta semana. Só o exame confirma."
+                }
+              ],
+              "ref": "pcdt-pep"
+            }
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "Durante a PEP, o protocolo orienta [usar camisinha em todas as relações](#ref-pcdt-pep), não compartilhar agulhas e seringas, não doar sangue, órgãos, tecidos ou esperma e prevenir a gravidez. A PEP não substitui a camisinha."
+        },
+        {
+          "t": "p",
+          "texto": "Em caso de violência sexual, procure um serviço de saúde o quanto antes. Além da PEP, o protocolo trata de [anticoncepção de emergência e outros cuidados](#ref-pcdt-pep). Você tem direito ao atendimento mesmo que não tome providências na polícia. A gravidez é avaliada. Para adolescentes, o acesso ao serviço [não exige a presença dos pais](#ref-pcdt-pep), salvo internação ou risco de vida; casos de violência contra crianças e adolescentes são comunicados aos órgãos de proteção."
+        },
+        {
+          "t": "h2",
+          "texto": "PrEP: proteção antes da exposição"
+        },
+        {
+          "t": "p",
+          "texto": "A PrEP é o uso de remédio antes de uma possível exposição ao HIV. Ela [não é restrita a grupos específicos](#ref-pcdt-prep)."
+        },
+        {
+          "t": "fatos",
+          "itens": [
+            {
+              "rotulo": "Idade e peso",
+              "valor": "A partir de 15 anos e 35 kg ou mais"
+            },
+            {
+              "rotulo": "Condição",
+              "valor": "Vulnerabilidade ao HIV e infecção afastada por teste"
+            },
+            {
+              "rotulo": "Não pode usar",
+              "valor": "Quem tem teste de HIV reagente ou função dos rins abaixo do limite do protocolo"
+            },
+            {
+              "rotulo": "Custo",
+              "valor": "Gratuita no SUS"
+            },
+            {
+              "rotulo": "Proteção",
+              "valor": "Voltada ao HIV, não às outras IST"
+            }
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "Alguns sinais de que vale conversar sobre a PrEP: [não usar camisinha ou usar de forma irregular, buscar a PEP várias vezes, já ter tido IST ou usar substâncias químicas no sexo](#ref-pcdt-prep)."
+        },
+        {
+          "t": "p",
+          "texto": "A partir dos 15 anos, o acesso [não exige presença nem autorização dos pais](#ref-pcdt-prep), com privacidade e sigilo, salvo internação ou risco de vida. A pessoa precisa entender o uso e o acompanhamento."
+        },
+        {
+          "t": "etapas",
+          "itens": [
+            {
+              "titulo": "Procure o serviço",
+              "texto": "Uma unidade do SUS que ofereça PrEP ou um Centro de Testagem e Aconselhamento. Se a unidade não oferecer, pergunte qual oferece ou ligue 136."
+            },
+            {
+              "titulo": "Faça a primeira consulta",
+              "texto": "A equipe conversa sobre o seu contexto, vê [se há indicação de PEP, sinais de infecção recente, risco para os rins e outras IST](#ref-pcdt-prep) e pede exames."
+            },
+            {
+              "titulo": "Teste antes de começar",
+              "texto": "É preciso afastar a infecção por HIV antes de iniciar."
+            },
+            {
+              "titulo": "Retire na farmácia indicada",
+              "texto": "A retirada é na Unidade Dispensadora de Medicamentos (UDM), em [até sete dias depois do teste de HIV](#ref-pcdt-prep). Passou o prazo, o teste é refeito."
+            },
+            {
+              "titulo": "Espere a proteção começar",
+              "texto": "O prazo muda conforme o corpo (veja a seção sobre diferenças). Até lá, [use outra proteção](#ref-pcdt-prep)."
+            },
+            {
+              "titulo": "Acompanhe",
+              "texto": "A primeira entrega [vale para 30 dias](#ref-pcdt-prep). Com boa adesão, as consultas passam a ser a cada 120 dias, com teste de HIV em todas."
+            }
+          ]
+        },
+        {
+          "t": "guia",
+          "itens": [
+            {
+              "nome": "Efeitos que podem aparecer",
+              "campos": [
+                {
+                  "rotulo": "Quais",
+                  "texto": "Enjoo, dor de cabeça, gases, fezes amolecidas ou diarreia e inchaço. Costumam passar."
+                },
+                {
+                  "rotulo": "Rins",
+                  "texto": "A equipe pode pedir exame dos rins antes e durante o uso, conforme a idade e o histórico. Função abaixo do limite impede o uso."
+                }
+              ],
+              "ref": "pcdt-prep"
+            },
+            {
+              "nome": "Remédios e outras substâncias",
+              "campos": [
+                {
+                  "rotulo": "Conte tudo",
+                  "texto": "Informe os remédios que usa, para a equipe checar interações."
+                },
+                {
+                  "rotulo": "Anticoncepcional e hormônios",
+                  "texto": "O protocolo informa que a PrEP não reduz o efeito de anticoncepcionais e reposição hormonal, e eles não reduzem o efeito dela."
+                },
+                {
+                  "rotulo": "Álcool e drogas",
+                  "texto": "Não reduzem o efeito da PrEP, mas podem atrapalhar o uso certo."
+                }
+              ],
+              "ref": "pcdt-prep"
+            },
+            {
+              "nome": "Gravidez e amamentação",
+              "campos": [
+                {
+                  "rotulo": "O que saber",
+                  "texto": "A PrEP pode ser indicada na gestação e na amamentação a quem tem maior risco de HIV. Converse com a equipe."
+                }
+              ],
+              "ref": "pcdt-prep"
+            },
+            {
+              "nome": "Antes de parar",
+              "campos": [
+                {
+                  "rotulo": "O que fazer",
+                  "texto": "Converse com a equipe. Depois de uma relação de risco, o uso continua por alguns dias."
+                },
+                {
+                  "rotulo": "Hepatite B",
+                  "texto": "Quem vive com hepatite B precisa de avaliação médica antes de parar, pois a suspensão pode agravar a doença do fígado."
+                }
+              ],
+              "ref": "pcdt-prep"
+            }
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "Esqueceu comprimidos ou está usando de forma irregular e teve uma relação de risco? Procure o serviço em até 72 horas: [pode ser indicada a PEP](#ref-pcdt-prep)."
+        },
+        {
+          "t": "h2",
+          "texto": "Camisinha: onde pegar e como não errar"
+        },
+        {
+          "t": "p",
+          "texto": "Os preservativos são entregues de graça nas Unidades Básicas de Saúde, [sem exigir documento e sem limite de quantidade](#ref-ms-camisinha-2025). Há a camisinha externa (no pênis) e a interna (na vagina, que também pode ser usada no sexo anal)."
+        },
+        {
+          "t": "guia",
+          "itens": [
+            {
+              "nome": "Antes",
+              "campos": [
+                {
+                  "rotulo": "Confira",
+                  "texto": "Validade e embalagem. Guarde longe de calor e de objetos cortantes."
+                },
+                {
+                  "rotulo": "Lubrificante",
+                  "texto": "Prefira à base de água. Produto à base de óleo, como vaselina ou creme, pode danificar a camisinha de látex."
+                }
+              ],
+              "ref": "ms-camisinha"
+            },
+            {
+              "nome": "Durante",
+              "campos": [
+                {
+                  "rotulo": "Regra",
+                  "texto": "Uma camisinha nova a cada relação. Não use a interna junto com a externa."
+                },
+                {
+                  "rotulo": "Se romper",
+                  "texto": "Pare, retire e coloque outra. Houve risco de HIV? Veja a seção sobre a PEP."
+                }
+              ],
+              "ref": "ms-camisinha"
+            },
+            {
+              "nome": "Externa: passo a passo",
+              "campos": [
+                {
+                  "rotulo": "Colocar",
+                  "texto": "No pênis ereto, com o lado que desenrola para fora, deixando um pequeno espaço na ponta. Desenrole até a base."
+                },
+                {
+                  "rotulo": "Retirar",
+                  "texto": "Logo após a ejaculação, segure a base, retire com cuidado, embrulhe em papel e jogue no lixo, nunca no vaso."
+                }
+              ],
+              "ref": "ms-camisinha"
+            }
+          ]
+        },
+        {
+          "t": "h2",
+          "texto": "Testagem: como identificar"
+        },
+        {
+          "t": "guia",
+          "itens": [
+            {
+              "icone": "laboratorio",
+              "nome": "Teste rápido de HIV",
+              "campos": [
+                {
+                  "rotulo": "Como é",
+                  "texto": "Gratuito no SUS, em unidades de saúde e nos Centros de Testagem e Aconselhamento (CTA). O resultado sai em cerca de 30 minutos."
+                },
+                {
+                  "rotulo": "Quando",
+                  "texto": "Com regularidade e sempre depois de uma situação de risco."
+                }
+              ],
+              "ref": "ms-prevencao"
+            },
+            {
+              "icone": "offline",
+              "nome": "Autoteste de HIV",
+              "campos": [
+                {
+                  "rotulo": "O que saber",
+                  "texto": "Sozinho, não fecha diagnóstico. Se der reagente, procure um serviço de saúde."
+                },
+                {
+                  "rotulo": "Limite",
+                  "texto": "Só procura sinais do HIV. Não detecta outras IST nem hepatites."
+                }
+              ],
+              "ref": "ms-autoteste"
+            },
+            {
+              "icone": "clinica",
+              "nome": "Teste de sífilis",
+              "campos": [
+                {
+                  "rotulo": "Como é",
+                  "texto": "O teste rápido é gratuito no SUS e o resultado sai em até 30 minutos."
+                },
+                {
+                  "rotulo": "Quando",
+                  "texto": "Quem tem vida sexual ativa: pelo menos uma vez por ano. Também depois de sexo sem preservativo ou se a parceria teve diagnóstico de IST."
+                }
+              ],
+              "ref": "ms-sifilis"
+            }
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "Um teste feito logo depois da exposição pode não detectar o HIV. Siga a orientação do serviço sobre [repetir após 30 dias](#ref-ms-hiv). Conforme o exame e a pessoa, o tempo até o teste detectar [pode ir de 30 a 120 dias](#ref-pcdt-prep): pergunte à equipe se precisa testar de novo. Com menos de 72 horas, não troque o atendimento [por um autoteste](#ref-ms-autoteste)."
+        },
+        {
+          "t": "p",
+          "texto": "Segundo o Ministério, [o teste de HIV pode ser feito de forma anônima](#ref-ms-hiv). O SUS oferece [testagem e tratamento gratuitos para outras IST e hepatites virais](#ref-ms-autoteste). Na gestação, os testes de HIV, sífilis e hepatites fazem parte do pré-natal, e a orientação [vale também para os parceiros sexuais](#ref-ms-prevencao)."
+        },
+        {
+          "t": "h2",
+          "texto": "Deu reagente: tratamento e o que esperar"
+        },
+        {
+          "t": "etapas",
+          "itens": [
+            {
+              "titulo": "Confirme",
+              "texto": "Um autoteste reagente precisa de [exames complementares](#ref-ms-autoteste) no serviço de saúde."
+            },
+            {
+              "titulo": "Comece cedo",
+              "texto": "O protocolo para adultos indica iniciar o tratamento [no mesmo dia ou em até 7 dias após o diagnóstico](#ref-pcdt-manejo), com a equipe."
+            },
+            {
+              "titulo": "Mantenha o uso",
+              "texto": "Depois de iniciado, o tratamento [não deve ser interrompido](#ref-pcdt-manejo). Teve efeito ruim ou dificuldade? Fale com a equipe."
+            },
+            {
+              "titulo": "Acompanhe",
+              "texto": "O acompanhamento serve para ver se o vírus está controlado e como você está."
+            }
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "Por lei, quem vive com HIV ou aids [recebe de graça do SUS toda a medicação necessária ao tratamento](#ref-lei-9313). Entre os objetivos estão [viver mais e melhor, recuperar as defesas do corpo, controlar o vírus de forma duradoura e prevenir a transmissão](#ref-pcdt-manejo). Sem tratamento, o HIV [pode evoluir para aids](#ref-ms-hiv)."
+        },
+        {
+          "t": "p",
+          "texto": "Quem vive com HIV, faz o tratamento e mantém a carga viral indetectável há pelo menos 6 meses, confirmada em exames pela equipe de saúde, [não transmite o vírus por via sexual](#ref-pcdt-manejo). Carga viral é a quantidade de vírus no sangue. Essa frase é sobre sexo e não vale para a amamentação: o Ministério [recomenda não amamentar](#ref-ms-prevencao). A camisinha continua importante contra outras IST. Divulgar isso também [ajuda a combater o estigma](#ref-pcdt-manejo)."
+        },
+        {
+          "t": "destaque",
+          "tom": "atencao",
+          "titulo": "Lembrete",
+          "texto": "Situação de risco há menos de 72 horas? Deixe a leitura para depois e procure um serviço de saúde."
+        },
+        {
+          "t": "h2",
+          "texto": "Diferenças no corpo: o que muda"
+        },
+        {
+          "t": "p",
+          "texto": "A tabela compara dois grupos, como o protocolo da PrEP faz. Grupo 1: mulheres cis, pessoas trans designadas do sexo feminino ao nascer e qualquer pessoa em uso de hormônio com estradiol. Grupo 2: homens cis, pessoas não binárias designadas do sexo masculino ao nascer, travestis e mulheres trans que não usam estradiol. Cis é quem se identifica com o gênero atribuído ao nascer."
+        },
+        {
+          "t": "comparativo",
+          "titulo": "PrEP nos dois grupos",
+          "rotulos": {
+            "tema": "Ponto",
+            "antes": "Grupo 1",
+            "agora": "Grupo 2"
+          },
+          "itens": [
+            {
+              "tema": "Quando começa a proteger",
+              "antes": "Após 7 dias de uso.",
+              "agora": "A partir de 2 horas, somente quando a primeira tomada é feita como o protocolo orienta. A equipe explica.",
+              "ref": "pcdt-prep"
+            },
+            {
+              "tema": "Antes de parar, após a última relação de risco",
+              "antes": "Manter por mais 7 dias.",
+              "agora": "Manter por mais 2 dias.",
+              "ref": "pcdt-prep"
+            },
+            {
+              "tema": "PrEP sob demanda (só em torno das relações)",
+              "antes": "O protocolo não inclui este grupo.",
+              "agora": "Pode ser avaliada para quem costuma ter menos de 2 relações por semana e consegue planejar com pelo menos 2 horas de antecedência. Não é a escolha para quem tem hepatite B crônica.",
+              "ref": "pcdt-prep"
+            }
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "Não mude a forma de usar por conta própria. O protocolo também registra que não há evidência de proteção da PrEP sob demanda [no sexo com neovagina](#ref-pcdt-prep)."
+        },
+        {
+          "t": "p",
+          "texto": "Nas IST, o corrimento pode aparecer no pênis, na vagina ou no ânus. Nas mulheres, quando é pouco, [só é visto no exame ginecológico](#ref-ms-ist). Nem todo corrimento vaginal é IST. Gonorreia e clamídia sem tratamento podem causar [doença inflamatória pélvica](#ref-ms-ist), que atinge útero, trompas e ovários e pode levar a [infertilidade, gravidez fora do útero e dor pélvica crônica](#ref-pcdt-ist). Aqui comparamos apenas o que as fontes citadas dizem."
+        },
+        {
+          "t": "h2",
+          "texto": "Outras IST: como identificar e resolver"
+        },
+        {
+          "t": "p",
+          "texto": "[Muitas pessoas com IST não têm sintomas](#ref-pcdt-ist). Por isso, não sentir nada não descarta infecção. Entre os sinais principais estão [corrimentos, feridas e verrugas na região genital ou no ânus](#ref-ms-ist). Pode haver dor ao urinar ou na relação, e feridas podem surgir em outras partes do corpo, com ou sem dor. Notou algo? Procure um serviço de saúde e não use remédio por conta própria."
+        },
+        {
+          "t": "guia",
+          "itens": [
+            {
+              "icone": "clinica",
+              "nome": "Sífilis",
+              "campos": [
+                {
+                  "rotulo": "O que saber",
+                  "texto": "Tem cura, mas quem já teve pode pegar de novo. Os sinais somem e voltam, e a infecção pode continuar sem ser percebida. As parcerias também precisam ser testadas e tratadas. Depois de ter sífilis, o teste rápido pode continuar reagente mesmo após a cura: conte à equipe."
+                }
+              ],
+              "ref": "ms-sifilis"
+            },
+            {
+              "icone": "toxicologia",
+              "nome": "Hepatite B",
+              "campos": [
+                {
+                  "rotulo": "Vacina",
+                  "texto": "Indicada a todas as pessoas ainda não vacinadas, de todas as idades. Leve o cartão de vacinação."
+                },
+                {
+                  "rotulo": "Transmissão",
+                  "texto": "Sexo sem preservativo, sangue e objetos que cortam ou furam compartilhados."
+                }
+              ],
+              "ref": "ms-hepatite-b"
+            },
+            {
+              "nome": "Hepatites virais",
+              "campos": [
+                {
+                  "rotulo": "O que saber",
+                  "texto": "Atingem o fígado e muitas vezes não dão sintomas. Procure um serviço para testar."
+                }
+              ],
+              "ref": "ms-hepatites"
+            },
+            {
+              "icone": "anatomia",
+              "nome": "HPV",
+              "campos": [
+                {
+                  "rotulo": "Vacina",
+                  "texto": "Gratuita no SUS para 9 a 14 anos e para grupos específicos. Pergunte na UBS se você está em um deles."
+                },
+                {
+                  "rotulo": "Camisinha",
+                  "texto": "Ajuda a reduzir o risco de contágio."
+                }
+              ],
+              "ref": "ms-hpv"
+            }
+          ]
+        },
+        {
+          "t": "h2",
+          "texto": "Documentos e o que levar"
+        },
+        {
+          "t": "guia",
+          "itens": [
+            {
+              "nome": "Camisinha",
+              "campos": [
+                {
+                  "rotulo": "Documento",
+                  "texto": "Não é exigido. Também não há limite de quantidade."
+                }
+              ],
+              "ref": "ms-camisinha-2025"
+            },
+            {
+              "nome": "PEP",
+              "campos": [
+                {
+                  "rotulo": "No serviço",
+                  "texto": "Há um formulário próprio para a entrega do remédio."
+                },
+                {
+                  "rotulo": "Documentos pessoais",
+                  "texto": "Não achamos uma lista nacional. Leve o que tiver e não adie a ida para juntar papéis."
+                }
+              ],
+              "ref": "pcdt-pep"
+            },
+            {
+              "nome": "PrEP em Salvador, com receita particular",
+              "campos": [
+                {
+                  "rotulo": "Para cadastro e primeira retirada",
+                  "texto": "Documento com foto, CPF, Cartão do SUS e comprovante de residência."
+                },
+                {
+                  "rotulo": "Da consulta",
+                  "texto": "Formulário de cadastro e ficha de atendimento da PrEP preenchidos e carimbados, e teste de HIV com resultado negativo feito nos últimos 7 dias."
+                },
+                {
+                  "rotulo": "Atenção",
+                  "texto": "É uma orientação local publicada pela prefeitura e pode ter mudado. Confirme antes de ir."
+                }
+              ],
+              "ref": "ssa-prep-documentos"
+            },
+            {
+              "nome": "Teste, tratamento e outros municípios",
+              "campos": [
+                {
+                  "rotulo": "O que fazer",
+                  "texto": "Não achamos uma lista nacional de documentos. Ligue 136 ou pergunte na unidade."
+                }
+              ],
+              "ref": "ms-hiv"
+            }
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "Leve anotado, se puder:"
+        },
+        {
+          "t": "lista",
+          "itens": [
+            "Dia e hora aproximada da situação de risco.",
+            "Os remédios que você usa.",
+            "Se há chance de gravidez ou se está amamentando.",
+            "Cartão de vacinação.",
+            "Suas dúvidas."
+          ]
+        },
+        {
+          "t": "h2",
+          "texto": "Onde ir em Salvador"
+        },
+        {
+          "t": "p",
+          "texto": "Endereços e horários podem mudar, e [duas páginas da prefeitura](#ref-ssa-hiv) divergem em alguns dados. Em consultas e retiradas, ligue antes. Com risco recente, vá direto. [Teste rápido de HIV, sífilis e hepatites B e C](#ref-ssa-hiv) é feito em Unidades de Saúde da Família (USF), Unidades Básicas de Saúde (UBS) e Serviços de Atenção Especializada (SAE). A rede também oferece [preservativos e gel lubrificante](#ref-ssa-hiv)."
+        },
+        {
+          "t": "guia",
+          "itens": [
+            {
+              "nome": "PEP 24 horas, todas as idades",
+              "campos": [
+                {
+                  "rotulo": "UPA Hélio Machado",
+                  "texto": "Rua da Cacimba, s/n, Itapuã."
+                },
+                {
+                  "rotulo": "UPA Vale dos Barris",
+                  "texto": "Rotatória do Vale dos Barris, s/n, Barris."
+                }
+              ],
+              "ref": "ssa-onde"
+            },
+            {
+              "nome": "PEP 24 horas, maiores de 12 anos",
+              "campos": [
+                {
+                  "rotulo": "UPA Valéria",
+                  "texto": "Rua do Lavrador, s/n, Valéria."
+                },
+                {
+                  "rotulo": "UPA Adroaldo Albergaria",
+                  "texto": "Rua das Pedrinhas, s/n, Periperi."
+                },
+                {
+                  "rotulo": "Pronto Atendimento Alfredo Bureau",
+                  "texto": "Rua de Jayme Sapolnik, s/n, Boca do Rio."
+                }
+              ],
+              "ref": "ssa-onde"
+            },
+            {
+              "nome": "PrEP em serviço especializado",
+              "campos": [
+                {
+                  "rotulo": "SAE Marymar Novaes",
+                  "texto": "Rua Arthur Bernardes, s/n, Dendezeiros, Bonfim. Telefone (71) 3202-0646."
+                },
+                {
+                  "rotulo": "SAE Liberdade",
+                  "texto": "Telefone (71) 3021-7300. Uma página informa Estrada da Liberdade, 217, e outra, Rua Domingos Requião, s/n: confirme antes de ir."
+                },
+                {
+                  "rotulo": "SAE São Francisco",
+                  "texto": "Rua do Carro, s/n, Centro Comunitário Padre Luna, Nazaré. Telefone (71) 3202-0898."
+                },
+                {
+                  "rotulo": "Horário",
+                  "texto": "Dias úteis, a partir das 8h. Prefira ir até as 16h30: as páginas informam fechamento às 16h30 ou às 17h."
+                }
+              ],
+              "ref": "ssa-onde"
+            },
+            {
+              "nome": "Ambulatório LGBT+",
+              "campos": [
+                {
+                  "rotulo": "Endereço",
+                  "texto": "Rua Carlos Gomes, 270, Dois de Julho. Telefone (71) 3202-1924."
+                },
+                {
+                  "rotulo": "Horário",
+                  "texto": "Dias úteis, a partir das 8h. Prefira ir até as 16h30: as páginas informam 16h30 ou 17h."
+                }
+              ],
+              "ref": "ssa-onde"
+            },
+            {
+              "nome": "PrEP na Saúde da Família",
+              "campos": [
+                {
+                  "rotulo": "USF",
+                  "texto": "Gamboa, Jaqueira do Carneiro, São José de Baixo (em outra página, São João do Baixo, no Lobato), Menino Joel, Itapuã, Mata Escura, Ilha Amarela, Ilha de Maré, Vale do Matatu, Yolanda Pires, Imbuí, Canabrava e San Martin III."
+                }
+              ],
+              "ref": "ssa-onde"
+            },
+            {
+              "nome": "Retirada de PrEP com receita particular",
+              "campos": [
+                {
+                  "rotulo": "Unidade Dispensadora do Comércio",
+                  "texto": "Av. Jequitaia, 40, Edifício Conde dos Arcos, Comércio, de segunda a sexta, das 8h às 17h. Orientação local que pode ter mudado."
+                }
+              ],
+              "ref": "ssa-prep-documentos"
+            }
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "Mora em outra cidade? Pergunte na unidade de saúde mais próxima ou ligue [136](#ref-ms-hiv), no horário de atendimento. Com risco recente, vá direto a um serviço de urgência."
+        },
+        {
+          "t": "h2",
+          "texto": "Seus direitos"
+        },
+        {
+          "t": "guia",
+          "itens": [
+            {
+              "nome": "Sigilo",
+              "campos": [
+                {
+                  "rotulo": "O que a lei diz",
+                  "texto": "É proibido divulgar informação que identifique quem vive com HIV ou hepatites B e C crônicas em serviços de saúde, escolas, trabalho, administração pública, segurança pública, processos e mídia. O sigilo profissional só pode ser quebrado nos casos determinados por lei, por justa causa ou com autorização expressa da pessoa."
+                },
+                {
+                  "rotulo": "No atendimento",
+                  "texto": "O serviço deve ser organizado para o público não identificar essa condição."
+                }
+              ],
+              "ref": "lei-14289"
+            },
+            {
+              "nome": "Trabalho e testes",
+              "campos": [
+                {
+                  "rotulo": "O que saber",
+                  "texto": "A pessoa pode manter sigilo no trabalho, inclusive em exames de admissão, periódicos e de demissão."
+                }
+              ],
+              "ref": "ms-direitos"
+            },
+            {
+              "nome": "Discriminação",
+              "campos": [
+                {
+                  "rotulo": "É crime",
+                  "texto": "Por causa do HIV ou da aids: negar emprego, demitir, isolar na escola ou no trabalho, expor a condição para ofender e recusar ou atrasar atendimento de saúde, entre outras condutas. Pena de 1 a 4 anos e multa."
+                }
+              ],
+              "ref": "lei-12984"
+            },
+            {
+              "nome": "Remédios",
+              "campos": [
+                {
+                  "rotulo": "O que a lei diz",
+                  "texto": "O SUS fornece de graça a medicação necessária ao tratamento de HIV e aids."
+                }
+              ],
+              "ref": "lei-9313"
+            },
+            {
+              "nome": "Previdência e FGTS",
+              "campos": [
+                {
+                  "rotulo": "Quando",
+                  "texto": "Para o segurado que desenvolve aids depois de se filiar à Previdência, a Lei nº 7.670/1988 prevê benefícios sem carência e saque do FGTS."
+                },
+                {
+                  "rotulo": "Como",
+                  "texto": "Viver com HIV não é o mesmo que ter aids. Os benefícios têm regras e avaliação: confirme no INSS."
+                }
+              ],
+              "ref": "ms-direitos"
+            }
+          ]
+        },
+        {
+          "t": "h2",
+          "texto": "As formas de abordagem"
+        },
+        {
+          "t": "p",
+          "texto": "A [prevenção combinada](#ref-ms-prevencao) soma estratégias, escolhidas conforme a vida de cada pessoa. O Ministério da Saúde as organiza em três tipos:"
+        },
+        {
+          "t": "cartoes",
+          "itens": [
+            {
+              "titulo": "Biomédica",
+              "texto": "Camisinha e gel, PEP, PrEP e tratamento."
+            },
+            {
+              "titulo": "Comportamental",
+              "texto": "Informação, aconselhamento, incentivo ao teste e à adesão, redução de danos e educação entre pares."
+            },
+            {
+              "titulo": "Estrutural",
+              "texto": "Combate ao preconceito, ao racismo, ao machismo e à LGBTfobia e defesa de direitos."
+            }
+          ]
+        },
+        {
+          "t": "h2",
+          "texto": "Os números no Brasil"
+        },
+        {
+          "t": "p",
+          "texto": "Os números abaixo são do [boletim do Ministério da Saúde](#ref-boletim-2025), publicado em dezembro de 2025. Detecção é um caso identificado e registrado. Não é o mesmo que uma infecção ocorrida naquele ano."
+        },
+        {
+          "t": "painel",
+          "titulo": "HIV e aids em 2024",
+          "kpis": [
+            {
+              "valor": 39216,
+              "casas": 0,
+              "rotulo": "detecções de infecção pelo HIV",
+              "detalhe": "São 18,4 por 100 mil habitantes.",
+              "ref": "boletim-2025"
+            },
+            {
+              "valor": 9157,
+              "casas": 0,
+              "sufixo": " mortes",
+              "rotulo": "por aids",
+              "detalhe": "Queda de 12,8% em relação a 2023.",
+              "ref": "boletim-2025"
+            },
+            {
+              "valor": 44.7,
+              "casas": 1,
+              "sufixo": "%",
+              "rotulo": "dos novos casos em homens foram dos 20 aos 29 anos",
+              "ref": "boletim-2025"
+            }
+          ],
+          "graficos": [
+            {
+              "titulo": "Mortes por aids",
+              "unidade": "óbitos",
+              "casas": 0,
+              "itens": [
+                {
+                  "rotulo": "2023",
+                  "valores": [
+                    10500
+                  ]
+                },
+                {
+                  "rotulo": "2024",
+                  "valores": [
+                    9157
+                  ]
+                }
+              ],
+              "ref": "boletim-2025"
+            },
+            {
+              "titulo": "Casos de aids",
+              "unidade": "casos",
+              "casas": 0,
+              "itens": [
+                {
+                  "rotulo": "2023",
+                  "valores": [
+                    37527
+                  ]
+                },
+                {
+                  "rotulo": "2024",
+                  "valores": [
+                    36955
+                  ]
+                }
+              ],
+              "ref": "boletim-2025"
+            }
+          ]
+        },
+        {
+          "t": "p",
+          "texto": "A taxa padronizada de mortes por aids [caiu de 3,9 para 3,4 por 100 mil habitantes](#ref-boletim-2025), a menor da série. Entre os novos casos de HIV em mulheres, a parcela com 50 anos ou mais [subiu de 10,9% em 2014 para 17,0% em 2024](#ref-boletim-2025)."
+        },
+        {
+          "t": "h2",
+          "texto": "O que pode melhorar"
+        },
+        {
+          "t": "p",
+          "texto": "O próprio boletim aponta que continuam as [desigualdades regionais e sociais, o diagnóstico tardio e as perdas no cuidado](#ref-boletim-2025). No uso da camisinha, uma pesquisa nacional de 2019 mostrou que [22,8% dos adultos com relação sexual nos 12 meses anteriores usavam em todas](#ref-ms-camisinha-2025)."
+        },
+        {
+          "t": "p",
+          "texto": "O que cada pessoa pode fazer:"
+        },
+        {
+          "t": "lista",
+          "itens": [
+            "Testar com regularidade, sem esperar sintomas.",
+            "Pegar camisinha e deixar à mão.",
+            "Contar sobre a PEP e o prazo a quem não conhece.",
+            "Acompanhar alguém ao serviço, se a pessoa quiser.",
+            "Nunca expor o resultado de outra pessoa.",
+            "Antes de compartilhar uma informação, conferir a fonte e a data."
+          ]
+        },
+        {
+          "t": "h2",
+          "texto": "Mitos e verdades"
+        },
+        {
+          "t": "deck",
+          "instrucao": "Toque em cada carta para ver a resposta.",
+          "cartas": [
+            {
+              "frase": "Beijo na boca transmite HIV.",
+              "veredito": "mito",
+              "explicacao": "O Ministério da Saúde lista o beijo entre as situações que não transmitem.",
+              "ref": "ms-hiv"
+            },
+            {
+              "frase": "HIV e aids são a mesma coisa.",
+              "veredito": "mito",
+              "explicacao": "HIV é o vírus. Aids é a condição causada por ele em estágio avançado.",
+              "ref": "ms-hiv"
+            },
+            {
+              "frase": "Passou das primeiras 2 horas, não adianta procurar a PEP.",
+              "veredito": "mito",
+              "explicacao": "Quanto antes, melhor, mas ela pode ser iniciada em até 72 horas.",
+              "ref": "ms-pep-perguntas"
+            },
+            {
+              "frase": "Quem toma PEP pode dispensar a camisinha.",
+              "veredito": "mito",
+              "explicacao": "A PEP não substitui a camisinha, que ajuda a evitar outras IST.",
+              "ref": "ms-pep-perguntas"
+            },
+            {
+              "frase": "A PrEP é só para alguns grupos.",
+              "veredito": "mito",
+              "explicacao": "O protocolo não restringe a grupos. A indicação depende da vulnerabilidade e de avaliação no serviço.",
+              "ref": "pcdt-prep"
+            },
+            {
+              "frase": "O autoteste de HIV mostra outras IST.",
+              "veredito": "mito",
+              "explicacao": "Ele não detecta sífilis, outras IST nem hepatites.",
+              "ref": "ms-autoteste"
+            },
+            {
+              "frase": "Com tratamento e carga viral indetectável, o HIV não passa no sexo.",
+              "veredito": "verdade",
+              "explicacao": "Vale para a via sexual, com tratamento mantido e carga viral indetectável há pelo menos 6 meses, confirmada pela equipe. Não vale para a amamentação.",
+              "ref": "pcdt-manejo"
+            },
+            {
+              "frase": "Quem já teve sífilis não pega de novo.",
+              "veredito": "mito",
+              "explicacao": "A sífilis tem cura, mas não deixa imunidade. É possível se reinfectar.",
+              "ref": "ms-sifilis"
+            },
+            {
+              "frase": "Para pegar camisinha na UBS é preciso mostrar documento.",
+              "veredito": "mito",
+              "explicacao": "A distribuição nas Unidades Básicas de Saúde não exige documento nem limita a quantidade.",
+              "ref": "ms-camisinha-2025"
+            },
+            {
+              "frase": "Usar a camisinha interna e a externa juntas protege em dobro.",
+              "veredito": "mito",
+              "explicacao": "Não combine: o atrito entre elas pode causar rompimento.",
+              "ref": "ms-camisinha"
+            },
+            {
+              "frase": "A PrEP corta o efeito do anticoncepcional.",
+              "veredito": "mito",
+              "explicacao": "O protocolo informa que um não reduz o efeito do outro.",
+              "ref": "pcdt-prep"
+            },
+            {
+              "frase": "A partir dos 15 anos, é obrigatório levar os pais para pedir PrEP.",
+              "veredito": "mito",
+              "explicacao": "O protocolo não exige presença nem autorização, salvo internação ou risco de vida.",
+              "ref": "pcdt-prep"
+            }
+          ]
+        },
+        {
+          "t": "h2",
+          "texto": "Referências"
+        },
+        {
+          "t": "referencias",
+          "itens": [
+            {
+              "id": "lei-13504",
+              "titulo": "Lei nº 13.504/2017 (campanha Dezembro Vermelho)",
+              "orgao": "Presidência da República (Planalto)",
+              "href": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13504.htm",
+              "acesso": "2026-11-30",
+              "tipo": "lei"
+            },
+            {
+              "id": "lei-12984",
+              "titulo": "Lei nº 12.984/2014 (discriminação por HIV ou aids)",
+              "orgao": "Presidência da República (Planalto)",
+              "href": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2014/lei/l12984.htm",
+              "acesso": "2026-11-30",
+              "tipo": "lei"
+            },
+            {
+              "id": "boletim-2025",
+              "titulo": "Boletim Epidemiológico HIV e Aids 2025",
+              "orgao": "Ministério da Saúde",
+              "href": "https://www.gov.br/aids/pt-br/central-de-conteudo/boletins-epidemiologicos/2025/boletim_hiv_aids_2025.pdf/@@display-file/file",
+              "acesso": "2026-11-30",
+              "tipo": "dados"
+            },
+            {
+              "id": "ms-hiv",
+              "titulo": "HIV e aids",
+              "orgao": "Ministério da Saúde",
+              "href": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/a/aids-hiv",
+              "acesso": "2026-11-30",
+              "tipo": "guia"
+            },
+            {
+              "id": "ms-prevencao",
+              "titulo": "Prevenção do HIV e da aids",
+              "orgao": "Ministério da Saúde",
+              "href": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/a/aids-hiv/prevencao",
+              "acesso": "2026-11-30",
+              "tipo": "guia"
+            },
+            {
+              "id": "ms-autoteste",
+              "titulo": "Perguntas frequentes: HIV e aids (autoteste)",
+              "orgao": "Ministério da Saúde",
+              "href": "https://www.gov.br/aids/pt-br/acesso-a-informacao/perguntas-frequentes/hiv-aids",
+              "acesso": "2026-11-30",
+              "tipo": "guia"
+            },
+            {
+              "id": "ms-pep",
+              "titulo": "Profilaxia Pós-Exposição (PEP)",
+              "orgao": "Ministério da Saúde",
+              "href": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/a/aids-hiv/pep",
+              "acesso": "2026-11-30",
+              "tipo": "guia"
+            },
+            {
+              "id": "ms-pep-perguntas",
+              "titulo": "Perguntas frequentes: PEP",
+              "orgao": "Ministério da Saúde",
+              "href": "https://www.gov.br/aids/pt-br/acesso-a-informacao/perguntas-frequentes/pep",
+              "acesso": "2026-11-30",
+              "tipo": "guia"
+            },
+            {
+              "id": "pcdt-prep",
+              "titulo": "Protocolo clínico de PrEP oral (2025)",
+              "orgao": "Ministério da Saúde",
+              "href": "https://www.gov.br/aids/pt-br/central-de-conteudo/pcdts/copy2_of_PCDT_PrEP_2024.pdf/@@display-file/file",
+              "acesso": "2026-11-30",
+              "tipo": "guia"
+            },
+            {
+              "id": "pcdt-manejo",
+              "titulo": "Protocolo de manejo da infecção pelo HIV em adultos, módulo 1",
+              "orgao": "Ministério da Saúde",
+              "href": "https://www.gov.br/saude/pt-br/assuntos/pcdt/m/manejo-da-infeccao-pelo-hiv-em-adultos-modulo-1/@@download/file",
+              "acesso": "2026-11-30",
+              "tipo": "guia"
+            },
+            {
+              "id": "ms-sifilis",
+              "titulo": "Sífilis",
+              "orgao": "Ministério da Saúde",
+              "href": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/s/sifilis",
+              "acesso": "2026-11-30",
+              "tipo": "guia"
+            },
+            {
+              "id": "ms-hepatites",
+              "titulo": "Hepatites virais",
+              "orgao": "Ministério da Saúde",
+              "href": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/h/hepatites-virais",
+              "acesso": "2026-11-30",
+              "tipo": "guia"
+            },
+            {
+              "id": "ms-hpv",
+              "titulo": "HPV",
+              "orgao": "Ministério da Saúde",
+              "href": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/h/hpv",
+              "acesso": "2026-11-30",
+              "tipo": "guia"
+            },
+            {
+              "id": "pcdt-pep",
+              "titulo": "Protocolo clínico de PEP: HIV, IST e hepatites virais (2024)",
+              "orgao": "Ministério da Saúde",
+              "href": "https://www.gov.br/aids/pt-br/central-de-conteudo/pcdts/copy3_of_PCDT_PEP_interativo.pdf/@@display-file/file",
+              "acesso": "2026-11-30",
+              "tipo": "guia"
+            },
+            {
+              "id": "pcdt-ist",
+              "titulo": "Protocolo de atenção integral às pessoas com IST",
+              "orgao": "Ministério da Saúde",
+              "href": "https://www.gov.br/saude/pt-br/assuntos/pcdt/a/atencao-integral-as-pessoas-com-infeccoes-sexualmente-transmissiveis/@@download/file",
+              "acesso": "2026-11-30",
+              "tipo": "guia"
+            },
+            {
+              "id": "ms-ist",
+              "titulo": "Características das IST",
+              "orgao": "Ministério da Saúde",
+              "href": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/i/ist/caracteristicas-das-ist",
+              "acesso": "2026-11-30",
+              "tipo": "guia"
+            },
+            {
+              "id": "ms-camisinha",
+              "titulo": "Preservativos externos, internos e gel lubrificante",
+              "orgao": "Ministério da Saúde",
+              "href": "https://www.gov.br/aids/pt-br/assuntos/prevencao-combinada/usar-preservativos-masculinos-femininos-e-gel-lubrificantes",
+              "acesso": "2026-11-30",
+              "tipo": "guia"
+            },
+            {
+              "id": "ms-camisinha-2025",
+              "titulo": "Ministério da Saúde diversifica oferta de camisinhas no SUS",
+              "orgao": "Ministério da Saúde",
+              "href": "https://www.gov.br/saude/pt-br/assuntos/noticias/2025/agosto/para-aumentar-uso-de-preservativos-no-pais-ministerio-da-saude-diversifica-oferta-de-camisinhas-no-sus",
+              "acesso": "2026-11-30",
+              "tipo": "noticia"
+            },
+            {
+              "id": "ms-hepatite-b",
+              "titulo": "Hepatite B",
+              "orgao": "Ministério da Saúde",
+              "href": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/h/hepatites-virais/hepatite-b",
+              "acesso": "2026-11-30",
+              "tipo": "guia"
+            },
+            {
+              "id": "lei-9313",
+              "titulo": "Lei nº 9.313/1996 (remédios gratuitos para HIV e aids)",
+              "orgao": "Presidência da República (Planalto)",
+              "href": "https://www.planalto.gov.br/ccivil_03/leis/l9313.htm",
+              "acesso": "2026-11-30",
+              "tipo": "lei"
+            },
+            {
+              "id": "lei-14289",
+              "titulo": "Lei nº 14.289/2022 (sigilo sobre HIV e hepatites)",
+              "orgao": "Presidência da República (Planalto)",
+              "href": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2022/lei/l14289.htm",
+              "acesso": "2026-11-30",
+              "tipo": "lei"
+            },
+            {
+              "id": "ms-direitos",
+              "titulo": "Direitos das pessoas vivendo com HIV ou aids",
+              "orgao": "Ministério da Saúde",
+              "href": "https://www.gov.br/aids/pt-br/assuntos/hiv-aids/direitos-das-pvha",
+              "acesso": "2026-11-30",
+              "tipo": "guia"
+            },
+            {
+              "id": "ssa-onde",
+              "titulo": "Onde encontrar PrEP e PEP pelo SUS em Salvador",
+              "orgao": "Secretaria Municipal da Saúde de Salvador",
+              "href": "https://saude.salvador.ba.gov.br/saiba-onde-encontrar-profilaxia-pre-exposicao/",
+              "acesso": "2026-11-30",
+              "tipo": "guia"
+            },
+            {
+              "id": "ssa-hiv",
+              "titulo": "HIV: prevenção, cuidado e acesso aos serviços em Salvador",
+              "orgao": "Secretaria Municipal da Saúde de Salvador",
+              "href": "https://saude.salvador.ba.gov.br/hiv-prevencao-cuidado-e-acesso-aos-servicos-de-saude-em-salvador/",
+              "acesso": "2026-11-30",
+              "tipo": "guia"
+            },
+            {
+              "id": "ssa-prep-documentos",
+              "titulo": "PrEP da rede privada com retirada pelo SUS em Salvador",
+              "orgao": "Secretaria Municipal da Saúde de Salvador",
+              "href": "https://saude.salvador.ba.gov.br/prep-acompanhados-pela-rede-privada-ja-podem-ter-acesso-ao-medicamento-gratuitamente-pelo-sus-em-salvador/",
+              "acesso": "2026-11-30",
+              "tipo": "noticia"
+            }
+          ]
+        },
+        {
+          "t": "contato",
+          "titulo": "Fale com a Liga"
+        },
+        {
+          "t": "destaque",
+          "tom": "atencao",
+          "titulo": "Atenção",
+          "texto": "Conteúdo educativo. Não substitui consulta com profissional de saúde. Teve uma situação de risco há menos de 72 horas? Procure agora um serviço de saúde e pergunte pela PEP."
+        }
+      ]
     }
   ]
 }

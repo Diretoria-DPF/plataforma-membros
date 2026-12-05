@@ -73,6 +73,33 @@
   --campanha-on: #04152b;
 }
 
+/* Tema vermelho (Dezembro Vermelho). */
+:is(.blog-artigo, .blog-card)[data-serie="campanhas"][data-tema="vermelho"],
+.blog-campanha-destaque[data-tema="vermelho"] {
+  --campanha-acento: #a8141f;
+  --campanha-forte: #8c0f19;
+  --campanha-suave: #fdeaea;
+  --campanha-on: #ffffff;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) :is(.blog-artigo, .blog-card)[data-serie="campanhas"][data-tema="vermelho"],
+  :root:not([data-theme="light"]) .blog-campanha-destaque[data-tema="vermelho"] {
+    --campanha-acento: #ff9d9d;
+    --campanha-forte: #ffbaba;
+    --campanha-suave: #3d1518;
+    --campanha-on: #2b0507;
+  }
+}
+
+:root[data-theme="dark"] :is(.blog-artigo, .blog-card)[data-serie="campanhas"][data-tema="vermelho"],
+:root[data-theme="dark"] .blog-campanha-destaque[data-tema="vermelho"] {
+  --campanha-acento: #ff9d9d;
+  --campanha-forte: #ffbaba;
+  --campanha-suave: #3d1518;
+  --campanha-on: #2b0507;
+}
+
 /* ---------- 2. [hidden] vence o display destes blocos ---------- */
 .blog-campanha-destaque[hidden],
 .blog-deck__filtros[hidden],

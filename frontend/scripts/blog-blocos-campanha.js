@@ -27,7 +27,7 @@ const HOSTS_FONTES = Object.freeze([
   'www.bmj.com', 'acsjournals.onlinelibrary.wiley.com', 'www.cancer.gov', 'seer.cancer.gov', 'www.cancer.org',
   'www.wcrf.org', 'www.paho.org', 'www.ibge.gov.br', 'biblioteca.ibge.gov.br', 'www.saude.ba.gov.br',
   'agenciabrasil.ebc.com.br', 'agenciagov.ebc.com.br', 'www1.folha.uol.com.br', 'g1.globo.com',
-  'oglobo.globo.com', 'www.estadao.com.br', 'www.bbc.com',
+  'oglobo.globo.com', 'www.estadao.com.br', 'www.bbc.com', 'saude.salvador.ba.gov.br',
   'ninho.inca.gov.br', 'rbc.inca.gov.br', 'agenciadenoticias.ibge.gov.br',
 ]);
 const RE_ID = /^[a-z0-9-]{3,48}$/;
