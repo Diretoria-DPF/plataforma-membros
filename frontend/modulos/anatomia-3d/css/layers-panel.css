@@ -258,6 +258,7 @@ html[data-theme='dark'] .atlas-layers-toggle::before {
   align-items: center;
   gap: clamp(6px, 1.5vw, 10px);
   padding: clamp(6px, 1.5vw, 10px);
+  flex-wrap: wrap;
   grid-column: 1 / -1; /* Ocupar toda a largura */
   background: var(--laift-bg);
   border-radius: 4px;
@@ -502,4 +503,28 @@ html[data-theme='dark'] .atlas-layers-opacity-slider::-moz-range-thumb {
     text-overflow: ellipsis;
     white-space: nowrap;
   }
+}
+
+/* "Mostrar tudo" e "Só esta": alvos de 44px, foco visível. */
+.atlas-layers-show-all,
+.atlas-layers-solo {
+  appearance: none;
+  -webkit-appearance: none;
+  background: transparent;
+  color: var(--laift-text);
+  border: 1px solid var(--laift-border);
+  border-radius: var(--laift-radius-sm);
+  font-size: clamp(12px, 2.5vw, 15px);
+  font-weight: 500;
+  cursor: pointer;
+  min-height: 44px;
+  min-width: 44px;
+  padding: 8px 12px;
+}
+.atlas-layers-show-all { display: block; width: 100%; margin-top: 8px; }
+.atlas-layers-solo { margin-left: auto; }
+.atlas-layers-show-all:focus-visible,
+.atlas-layers-solo:focus-visible {
+  outline: 2px solid var(--laift-primary);
+  outline-offset: 2px;
 }

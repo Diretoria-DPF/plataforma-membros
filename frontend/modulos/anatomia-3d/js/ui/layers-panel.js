@@ -14,6 +14,7 @@
 
 import { LAYERS, LAYER_DEFAULT_OPACITY } from '../core/contracts.js';
 import { fasciaOnlyLayers, isFasciaOnly, snapshotLayers } from '../engine/fascia-rules.js';
+import { soloLayer, showAllLayers, readOpacityPrefs, writeOpacityPrefs, applyOpacityPrefs } from '../engine/layer-rules.js';
 
 /** Fáscias: desligadas, na opacidade inicial translúcida (contracts.js). */
 const FASCIAS_OFF = Object.freeze({ visible: false, opacity: LAYER_DEFAULT_OPACITY.fascias });
@@ -105,7 +106,7 @@ const DEFAULT_STATE = Object.freeze({
  * @param {Function} [opts.unavailable] - Retorna array de ids de camadas indisponíveis.
  * @returns {{refresh: () => void, dispose: () => void}}
  */
-export function createLayersPanel(container, { bus, store, unavailable = () => [] }) {
+export function createLayersPanel(container, { bus, store, unavailable = () => [], storage = null }) {
   // Referências aos elementos da UI
   const el = {
     presetSlider: null,
@@ -156,6 +157,14 @@ export function createLayersPanel(container, { bus, store, unavailable = () => [
       'aria-label': 'Somente fáscias', // contém o texto visível
       title: 'Mostrar somente as fáscias (desliga as outras camadas)',
       text: 'Somente fáscias',
+    })),
+
+    // Mostrar tudo: liga todas as camadas disponíveis
+    (el.showAllBtn = window.LaiftDom.h('button', {
+      className: 'atlas-layers-show-all',
+      type: 'button',
+      title: 'Ligar todas as camadas',
+      text: 'Mostrar tudo',
     })),
 
     // Divisória
@@ -257,6 +266,16 @@ export function createLayersPanel(container, { bus, store, unavailable = () => [
         opacityValue,
       ]);
 
+      const soloBtn = window.LaiftDom.h('button', {
+        className: 'atlas-layers-solo',
+        type: 'button',
+        'aria-label': `Só ${layer.label}: desliga as outras camadas`,
+        'data-layer-id': layer.id,
+        text: 'Só esta',
+      });
+      soloBtn.addEventListener('click', () => applyState(soloLayer(store.get().layers, layer.id)));
+      opacityRow.appendChild(soloBtn);
+
       el.opacityRows.set(layer.id, opacityRow);
       el.opacitySliders.set(layer.id, { input: opacitySlider, display: opacityValue });
 
@@ -317,6 +336,7 @@ export function createLayersPanel(container, { bus, store, unavailable = () => [
       // Store antes do evento (ver o toggle acima).
       const currentState = store.get().layers;
       updateLayer(layerId, currentState[layerId].visible, opacityNorm);
+      writeOpacityPrefs(storage, store.get().layers);
       bus.emit(bus.EVENTS.LAYER_SET, { layer: layerId, visible: currentState[layerId].visible, opacity: opacityNorm });
     });
   });
@@ -335,10 +355,16 @@ export function createLayersPanel(container, { bus, store, unavailable = () => [
     selectedPreset = null;
   });
 
+  el.showAllBtn.addEventListener('click', () => {
+    applyState(showAllLayers(store.get().layers, unavailable()));
+    selectedPreset = null;
+  });
+
   // Botão "Restaurar"
   const restoreBtn = panel.querySelector('.atlas-layers-restore-btn');
   restoreBtn.addEventListener('click', () => {
     applyState(DEFAULT_STATE);
+    writeOpacityPrefs(storage, store.get().layers);
   });
 
   // =========================================================================
@@ -433,6 +459,12 @@ export function createLayersPanel(container, { bus, store, unavailable = () => [
   }
 
   syncInitial();
+
+  // Transparência escolhida antes: volta a valer ao abrir (só números 0–1).
+  const savedOpacity = readOpacityPrefs(storage, LAYERS.map((l) => l.id));
+  if (Object.keys(savedOpacity).length) {
+    applyState(applyOpacityPrefs(store.get().layers, savedOpacity));
+  }
 
   // =========================================================================
   // Interface pública

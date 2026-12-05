@@ -461,6 +461,7 @@ async function boot() {
       THREE: T,
       getLabel: (sid) => labelFor(sid),
       groupOf: (sid) => labelGroupOf(sid),
+      slow: ['weak-cpu', 'save-data', 'very-slow'].includes(classifyDevice()),
     });
   } catch (e) {
     // js/engine/labels.js ainda pode exigir opções que este orquestrador
@@ -759,6 +760,7 @@ async function boot() {
     bus,
     store: storeApi,
     unavailable: () => storeGet().unavailableSystems,
+    storage: (() => { try { return window.localStorage; } catch (e) { return null; } })(),
   });
   registerPanel('layers', layersPanelEl);
   // "Separar peças": só o ponto de entrada fica no boot; o resto carrega ao abrir.

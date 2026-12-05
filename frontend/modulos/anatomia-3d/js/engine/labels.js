@@ -9,6 +9,7 @@
  */
 
 import { on as busOn, EVENTS } from '../core/bus.js';
+import { labelLimit } from './layer-rules.js';
 
 /**
  * Converte coordenadas NDC (normalized device coordinates, [-1, 1]) para
@@ -157,10 +158,11 @@ export function createLabels({
   THREE,
   groupOf = () => null,
   max = 6,
+  slow = false,
 }) {
   // Quantos rótulos cabem: no máximo `max` (6) e 1 a cada 100 px de largura
   // (390 px → 3) — 12 rótulos empilhados no celular eram ilegíveis (C5).
-  const limit = () => Math.max(1, Math.min(max, Math.floor((container.clientWidth || 600) / 100)));
+  const limit = () => labelLimit(container.clientWidth, max, slow);
   // Cria overlay para rótulos
   const overlay = document.createElement('div');
   overlay.className = 'atlas-labels';
