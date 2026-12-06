@@ -21,6 +21,9 @@ on:
       limite:
         description: Máximo de páginas nesta execução
         default: '50'
+      trabalhadores:
+        description: Páginas ao mesmo tempo (padrão 6; o extrator usa no máximo o número de chaves ativas; 1 = uma por vez)
+        default: '6'
       apenas_fila:
         description: Só a fila do painel (o n8n dispara assim; sem coleta avulsa)
         default: 'false'
@@ -114,6 +117,8 @@ jobs:
           COLECAO: ${{ inputs.colecao }}
           URLS: ${{ inputs.urls }}
           LIMITE: ${{ inputs.limite }}
+          TRAB: ${{ inputs.trabalhadores || '6' }}
+          EXTRATOR_TRABALHADORES: ${{ inputs.trabalhadores || '6' }}
         run: |
           if [ "${{ github.event.schedule }}" = "17 */3 * * *" ]; then
             echo "agendamento da fila do painel: sem pedidos de arquivo"
@@ -121,14 +126,14 @@ jobs:
             echo "disparo só da fila do painel (n8n)"
           elif [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
             python -c "import json,os,re; u=[x for x in re.split(r'[\s,]+', os.environ.get('URLS','')) if x]; json.dump({'colecao': os.environ['COLECAO'], **({'urls': u} if u else {}), 'limite': int(os.environ.get('LIMITE') or 50)}, open('pedido-avulso.json','w'))"
-            python -m extrator coletar pedido-avulso.json
+            python -m extrator coletar pedido-avulso.json --trabalhadores "$TRAB"
           else
             for p in pedidos/*.json; do
               if [ "${{ github.event_name }}" = "schedule" ] && ! grep -q '"agenda": *"semanal"' "$p"; then continue; fi
-              echo "::group::$p"; python -m extrator coletar "$p" || echo "::warning::pedido $p com falhas"; echo "::endgroup::"
+              echo "::group::$p"; python -m extrator coletar "$p" --trabalhadores "$TRAB" || echo "::warning::pedido $p com falhas"; echo "::endgroup::"
             done
           fi
-          python -m extrator status | tee status.json
+          python -m extrator status --uso | tee status.json
           { echo '## Extrator: coleções'; echo; echo '```json'; cat status.json; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
       - name: Fila do painel admin (pedidos e chaves cadastrados pela Diretoria)
         if: steps.fila.outputs.seguir == 'true'
@@ -141,6 +146,7 @@ jobs:
           CLOUDFLARE_AI_TOKEN: ${{ secrets.CLOUDFLARE_AI_TOKEN }}
           NVIDIA_API_KEYS: ${{ secrets.NVIDIA_API_KEYS }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          EXTRATOR_TRABALHADORES: ${{ inputs.trabalhadores || '6' }}
         run: python -m extrator painel
       - name: Leva as coletas para a Guia (pacotes por módulo; só licença aberta e texto de IA aprovado)
         if: steps.fila.outputs.seguir == 'true'

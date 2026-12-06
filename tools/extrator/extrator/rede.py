@@ -28,6 +28,7 @@ from pathlib import Path
 AGENTE = "LAIFT-extrator/1.0 (+https://laift.com.br; pesquisa educacional)"
 INTERVALO_BASE = {"pubchem.ncbi.nlm.nih.gov": 0.34, "query.wikidata.org": 1.0, "www.ebi.ac.uk": 0.2, "eutils.ncbi.nlm.nih.gov": 0.34}
 INTERVALO_PADRAO = 1.0
+_TRAVA_RENDER = threading.Lock()
 INTERVALO_MAX = 60.0
 
 
@@ -111,19 +112,22 @@ class Robots:
     def __init__(self, buscar_texto):
         self._cache: dict[str, urllib.robotparser.RobotFileParser | None] = {}
         self._buscar = buscar_texto
+        self._trava = threading.Lock()  # coleta concorrente: o robots.txt de cada site é lido uma vez só
 
     def permite(self, url: str) -> bool:
         p = urllib.parse.urlsplit(url)
         raiz = f"{p.scheme}://{p.netloc}"
-        if raiz not in self._cache:
-            rp = urllib.robotparser.RobotFileParser()
-            try:
-                txt = self._buscar(raiz + "/robots.txt")
-                rp.parse(txt.splitlines() if txt else [])
-            except Exception:  # noqa: BLE001 - sem robots.txt legível: permitido (padrão do protocolo)
-                rp.parse([])
-            self._cache[raiz] = rp
-        return self._cache[raiz].can_fetch(AGENTE, url)
+        with self._trava:
+            if raiz not in self._cache:
+                rp = urllib.robotparser.RobotFileParser()
+                try:
+                    txt = self._buscar(raiz + "/robots.txt")
+                    rp.parse(txt.splitlines() if txt else [])
+                except Exception:  # noqa: BLE001 - sem robots.txt legível: permitido (padrão do protocolo)
+                    rp.parse([])
+                self._cache[raiz] = rp
+            rp = self._cache[raiz]
+        return rp.can_fetch(AGENTE, url)
 
 
 class Buscador:
@@ -158,7 +162,8 @@ class Buscador:
             self.ritmo.esperar_vez(host)
             try:
                 if render:
-                    status, cab, dado = self._renderizar(url)
+                    with _TRAVA_RENDER:  # um Chromium por vez
+                        status, cab, dado = self._renderizar(url)
                 else:
                     status, cab, dado = self._baixar(url, {"user-agent": AGENTE, **(cabecalhos or {})}, corpo if metodo == "POST" else None)
             except Exception as e:  # noqa: BLE001 - rede instável: espera e tenta de novo
@@ -175,7 +180,7 @@ class Buscador:
             r = Resposta(url, status, tipo, dado)
             if status < 500:
                 arq.parent.mkdir(parents=True, exist_ok=True)
-                tmp = arq.with_suffix(f".{os.getpid()}.tmp")
+                tmp = arq.with_suffix(f".{os.getpid()}.{threading.get_ident()}.tmp")
                 tmp.write_text(json.dumps({"url": url, "status": status, "tipo": tipo, "corpo": dado.hex()}), encoding="utf-8")
                 tmp.replace(arq)
             return r
