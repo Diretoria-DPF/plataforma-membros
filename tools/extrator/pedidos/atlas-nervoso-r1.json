@@ -1,5 +1,5 @@
 {
-  "_leia": "Rodada 2 do Atlas nervoso: uma URL por gene (UniProt), neurotransmissores (ChEBI), via (Reactome) e textos abertos (OpenStax). Só licenças abertas e comerciáveis.",
+  "_leia": "Rodada 2 do Atlas nervoso: uma URL por gene (UniProt), neurotransmissores (ChEBI), via (Reactome) e . Só licenças abertas e comerciáveis.",
   "pedido": 10,
   "colecao": "atlas-nervoso",
   "fonte": "uniprot",
@@ -59,21 +59,6 @@
         "https://reactome.org/ContentService/data/query/R-HSA-112315",
         "https://reactome.org/ContentService/data/query/R-HSA-112314",
         "https://reactome.org/ContentService/data/query/R-HSA-112311"
-      ]
-    },
-    {
-      "colecao": "atlas-textos",
-      "fonte": "openstax",
-      "urls": [
-        "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-1-the-embryologic-perspective",
-        "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system",
-        "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-3-circulation-and-the-central-nervous-system",
-        "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-4-the-peripheral-nervous-system",
-        "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-1-basic-structure-and-function-of-the-nervous-system",
-        "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-5-communication-between-neurons",
-        "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-2-nervous-tissue",
-        "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-3-the-function-of-nervous-tissue",
-        "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-4-the-action-potential"
       ]
     }
   ],

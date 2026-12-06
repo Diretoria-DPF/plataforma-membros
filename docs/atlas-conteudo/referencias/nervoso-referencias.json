@@ -1,0 +1,2131 @@
+{
+  "titulo": "Índice de validação do sistema nervoso (Atlas 3D)",
+  "gerado_em": "2026-12-05",
+  "aviso": "Índice para o conselho editorial CONFERIR tópicos. Nenhum texto de obra protegida foi copiado; sem doses nem condutas. Campos nao confirmados em texto bruto ficam null ou 'nao-verificado'. O bloco `verificado` é preenchido por tools/atlas-content/validar-referencias.mjs --gravar (curl).",
+  "topicos_chaves": [
+    "geral_sistema_nervoso",
+    "nervos_cranianos",
+    "plexos",
+    "neuronios_glia",
+    "sinapse",
+    "receptores",
+    "enzimas",
+    "neurotransmissores",
+    "vias",
+    "autonomico"
+  ],
+  "lista_A_abertas_reutilizaveis": [
+    {
+      "id": "A01",
+      "titulo": "Wikidata",
+      "autores_organizacao": "Wikimedia Foundation e comunidade",
+      "edicao_ano": "contínua (API/dumps)",
+      "idioma": "multilíngue",
+      "pais": "Internacional",
+      "tipo": "base de dados",
+      "identificador": {
+        "url": "https://www.wikidata.org/"
+      },
+      "topicos": {},
+      "licenca": {
+        "nome": "CC0 1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "observacao": "Uso previsto: QIDs e rótulos multilíngues das estruturas, para cruzar com TA/UniProt.",
+        "confirmada": true
+      },
+      "uso": "reutilizavel",
+      "checks": [
+        {
+          "url": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+          "textos": [
+            "All data in Wikidata has a CC0 license"
+          ],
+          "prova": "licenca"
+        },
+        {
+          "url": "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=cranial%20nerve&language=en&format=json&limit=1",
+          "textos": [
+            "cranial nerve"
+          ],
+          "prova": "existencia"
+        }
+      ],
+      "verificado": {
+        "data": "2026-12-05",
+        "metodo": "curl",
+        "http": 200,
+        "checks": [
+          {
+            "url": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+            "prova": "licenca",
+            "http": 200,
+            "ok": true
+          },
+          {
+            "url": "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=cranial%20nerve&language=en&format=json&limit=1",
+            "prova": "existencia",
+            "http": 200,
+            "ok": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "A02",
+      "titulo": "Anatomy of the Human Body (Gray's Anatomy), transcrição na Wikisource",
+      "autores_organizacao": "Henry Gray; ilustrações de Henry Vandyke Carter; edição de Warren Harmon Lewis",
+      "edicao_ano": "1918",
+      "idioma": "en",
+      "pais": "EUA (status de domínio público pela lei dos EUA)",
+      "tipo": "livro (transcrição)",
+      "identificador": {
+        "url": "https://en.wikisource.org/wiki/Anatomy_of_the_Human_Body",
+        "indice_djvu": "Index:Anatomy of the Human Body (1918).djvu"
+      },
+      "topicos": {
+        "geral_sistema_nervoso": {
+          "secao": "Seção 'Neurology' (consta do sumário/introdução; transcrição da Wikisource incompleta, categoria 'Incomplete texts')",
+          "confirmado": true
+        }
+      },
+      "licenca": {
+        "nome": "Domínio público nos EUA (publicada antes de 1/1/1931)",
+        "url": "https://en.wikisource.org/wiki/Anatomy_of_the_Human_Body",
+        "observacao": "A própria página avisa que pode não ser domínio público em países com prazo maior. Terminologia anterior à Terminologia Anatomica: usar só como fonte histórica/ilustrativa.",
+        "confirmada": true
+      },
+      "uso": "reutilizavel",
+      "checks": [
+        {
+          "url": "https://en.wikisource.org/wiki/Anatomy_of_the_Human_Body",
+          "textos": [
+            "This work is in the public domain in the United States because it was published before January 1, 1931"
+          ],
+          "prova": "licenca"
+        },
+        {
+          "url": "https://en.wikisource.org/wiki/Anatomy_of_the_Human_Body",
+          "textos": [
+            "Neurology",
+            "the nervous system",
+            "Warren Harmon Lewis",
+            "Henry Vandyke Carter"
+          ],
+          "prova": "topico",
+          "topicos": [
+            "geral_sistema_nervoso"
+          ]
+        }
+      ],
+      "verificado": {
+        "data": "2026-12-05",
+        "metodo": "curl",
+        "http": 200,
+        "checks": [
+          {
+            "url": "https://en.wikisource.org/wiki/Anatomy_of_the_Human_Body",
+            "prova": "licenca",
+            "http": 200,
+            "ok": true
+          },
+          {
+            "url": "https://en.wikisource.org/wiki/Anatomy_of_the_Human_Body",
+            "prova": "topico",
+            "http": 200,
+            "ok": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "A03",
+      "titulo": "UniProt Knowledgebase (Swiss-Prot revisado)",
+      "autores_organizacao": "UniProt Consortium",
+      "edicao_ano": "contínua",
+      "idioma": "en",
+      "pais": "Internacional",
+      "tipo": "base de dados",
+      "identificador": {
+        "url": "https://www.uniprot.org/"
+      },
+      "topicos": {
+        "receptores": {
+          "secao": "Entradas humanas revisadas de receptores, ex.: DRD2 = P14416",
+          "confirmado": true
+        },
+        "enzimas": {
+          "secao": "Entradas humanas revisadas de enzimas, ex.: ACHE = P22303",
+          "confirmado": true
+        }
+      },
+      "licenca": {
+        "nome": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "observacao": "Atribuição obrigatória; o UniProt avisa que alguns dados podem ter patentes ou outros direitos.",
+        "confirmada": true
+      },
+      "uso": "reutilizavel",
+      "checks": [
+        {
+          "url": "https://rest.uniprot.org/help/license",
+          "textos": [
+            "Creative Commons Attribution 4.0 International (CC BY 4.0) License"
+          ],
+          "prova": "licenca"
+        },
+        {
+          "url": "https://rest.uniprot.org/uniprotkb/search?query=gene_exact:DRD2+AND+organism_id:9606+AND+reviewed:true&format=tsv&fields=accession,gene_names",
+          "textos": [
+            "P14416"
+          ],
+          "prova": "topico",
+          "topicos": [
+            "receptores"
+          ]
+        },
+        {
+          "url": "https://rest.uniprot.org/uniprotkb/search?query=gene_exact:ACHE+AND+organism_id:9606+AND+reviewed:true&format=tsv&fields=accession,gene_names",
+          "textos": [
+            "P22303"
+          ],
+          "prova": "topico",
+          "topicos": [
+            "enzimas"
+          ]
+        }
+      ],
+      "verificado": {
+        "data": "2026-12-05",
+        "metodo": "curl",
+        "http": 200,
+        "checks": [
+          {
+            "url": "https://rest.uniprot.org/help/license",
+            "prova": "licenca",
+            "http": 200,
+            "ok": true
+          },
+          {
+            "url": "https://rest.uniprot.org/uniprotkb/search?query=gene_exact:DRD2+AND+organism_id:9606+AND+reviewed:true&format=tsv&fields=accession,gene_names",
+            "prova": "topico",
+            "http": 200,
+            "ok": true
+          },
+          {
+            "url": "https://rest.uniprot.org/uniprotkb/search?query=gene_exact:ACHE+AND+organism_id:9606+AND+reviewed:true&format=tsv&fields=accession,gene_names",
+            "prova": "topico",
+            "http": 200,
+            "ok": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "A04",
+      "titulo": "Reactome (vias e reações)",
+      "autores_organizacao": "Reactome (OICR, NYULH, EMBL-EBI, OHSU)",
+      "edicao_ano": "contínua",
+      "idioma": "en",
+      "pais": "Internacional",
+      "tipo": "base de dados",
+      "identificador": {
+        "url": "https://reactome.org/"
+      },
+      "topicos": {
+        "geral_sistema_nervoso": {
+          "secao": "Neuronal System (R-HSA-112316)",
+          "confirmado": true
+        },
+        "sinapse": {
+          "secao": "Transmission across Chemical Synapses (R-HSA-112315)",
+          "confirmado": true
+        },
+        "neurotransmissores": {
+          "secao": "Neurotransmitter receptors and postsynaptic signal transmission (R-HSA-112314)",
+          "confirmado": true
+        }
+      },
+      "licenca": {
+        "nome": "CC0 1.0 (dados do banco e arquivos derivados); CC BY 4.0 (biblioteca, arte e marca)",
+        "url": "https://reactome.org/license",
+        "observacao": "Confirmado no texto bruto da página de licença.",
+        "confirmada": true
+      },
+      "uso": "reutilizavel",
+      "checks": [
+        {
+          "url": "https://reactome.org/license",
+          "textos": [
+            "licensed under the Creative Commons Public Domain Dedication (CC0)",
+            "Creative Commons Attribution 4.0 International License (CC BY 4.0)"
+          ],
+          "prova": "licenca"
+        },
+        {
+          "url": "https://reactome.org/ContentService/data/query/R-HSA-112316",
+          "textos": [
+            "Neuronal System"
+          ],
+          "prova": "topico",
+          "topicos": [
+            "geral_sistema_nervoso"
+          ]
+        },
+        {
+          "url": "https://reactome.org/ContentService/data/query/R-HSA-112315",
+          "textos": [
+            "Transmission across Chemical Synapses"
+          ],
+          "prova": "topico",
+          "topicos": [
+            "sinapse"
+          ]
+        },
+        {
+          "url": "https://reactome.org/ContentService/data/query/R-HSA-112314",
+          "textos": [
+            "Neurotransmitter receptors and postsynaptic signal transmission"
+          ],
+          "prova": "topico",
+          "topicos": [
+            "neurotransmissores"
+          ]
+        }
+      ],
+      "verificado": {
+        "data": "2026-12-05",
+        "metodo": "curl",
+        "http": 200,
+        "checks": [
+          {
+            "url": "https://reactome.org/license",
+            "prova": "licenca",
+            "http": 200,
+            "ok": true
+          },
+          {
+            "url": "https://reactome.org/ContentService/data/query/R-HSA-112316",
+            "prova": "topico",
+            "http": 200,
+            "ok": true
+          },
+          {
+            "url": "https://reactome.org/ContentService/data/query/R-HSA-112315",
+            "prova": "topico",
+            "http": 200,
+            "ok": true
+          },
+          {
+            "url": "https://reactome.org/ContentService/data/query/R-HSA-112314",
+            "prova": "topico",
+            "http": 200,
+            "ok": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "A05",
+      "titulo": "Gene Ontology (GO)",
+      "autores_organizacao": "Gene Ontology Consortium",
+      "edicao_ano": "contínua (releases com DOI)",
+      "idioma": "en",
+      "pais": "Internacional",
+      "tipo": "base de dados / ontologia",
+      "identificador": {
+        "url": "https://geneontology.org/"
+      },
+      "topicos": {
+        "sinapse": {
+          "secao": "GO:0007268 chemical synaptic transmission",
+          "confirmado": true
+        },
+        "neurotransmissores": {
+          "secao": "GO:0042133 neurotransmitter metabolic process",
+          "confirmado": true
+        }
+      },
+      "licenca": {
+        "nome": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "observacao": "Política de citação em https://geneontology.org/docs/go-citation-policy/",
+        "confirmada": true
+      },
+      "uso": "reutilizavel",
+      "checks": [
+        {
+          "url": "https://geneontology.org/docs/go-citation-policy/",
+          "textos": [
+            "licensed under the Creative Commons Attribution 4.0 Unported License"
+          ],
+          "prova": "licenca"
+        },
+        {
+          "url": "https://www.ebi.ac.uk/QuickGO/services/ontology/go/terms/GO:0007268",
+          "textos": [
+            "chemical synaptic transmission"
+          ],
+          "prova": "topico",
+          "topicos": [
+            "sinapse"
+          ]
+        },
+        {
+          "url": "https://www.ebi.ac.uk/QuickGO/services/ontology/go/terms/GO:0042133",
+          "textos": [
+            "neurotransmitter metabolic process"
+          ],
+          "prova": "topico",
+          "topicos": [
+            "neurotransmissores"
+          ]
+        }
+      ],
+      "verificado": {
+        "data": "2026-12-05",
+        "metodo": "curl",
+        "http": 200,
+        "checks": [
+          {
+            "url": "https://geneontology.org/docs/go-citation-policy/",
+            "prova": "licenca",
+            "http": 200,
+            "ok": true
+          },
+          {
+            "url": "https://www.ebi.ac.uk/QuickGO/services/ontology/go/terms/GO:0007268",
+            "prova": "topico",
+            "http": 200,
+            "ok": true
+          },
+          {
+            "url": "https://www.ebi.ac.uk/QuickGO/services/ontology/go/terms/GO:0042133",
+            "prova": "topico",
+            "http": 200,
+            "ok": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "A06",
+      "titulo": "Global, regional, and national burden of disorders affecting the nervous system, 1990-2021: a systematic analysis for the Global Burden of Disease Study 2021",
+      "autores_organizacao": "GBD 2021 Nervous System Disorders Collaborators (1º autor: Jaimie D. Steinmetz)",
+      "edicao_ano": "2024 (The Lancet Neurology, v. 23, p. 344-381)",
+      "idioma": "en",
+      "pais": "Internacional (periódico do Reino Unido, Elsevier)",
+      "tipo": "artigo (acesso aberto)",
+      "identificador": {
+        "doi": "10.1016/S1474-4422(24)00038-3",
+        "url": "https://doi.org/10.1016/S1474-4422(24)00038-3"
+      },
+      "topicos": {},
+      "licenca": {
+        "nome": "CC BY 3.0 IGO (versão de registro, segundo a Crossref)",
+        "url": "http://creativecommons.org/licenses/by/3.0/igo/",
+        "observacao": "Licença lida no registro de metadados da Crossref, não na página do periódico. Serve para dados epidemiológicos do sistema nervoso, nunca para conduta.",
+        "confirmada": true
+      },
+      "uso": "reutilizavel",
+      "checks": [
+        {
+          "url": "https://api.crossref.org/works/10.1016/S1474-4422(24)00038-3",
+          "textos": [
+            "creativecommons.org/licenses/by/3.0/igo",
+            "disorders affecting the nervous system"
+          ],
+          "prova": "licenca"
+        }
+      ],
+      "verificado": {
+        "data": "2026-12-05",
+        "metodo": "curl",
+        "http": 200,
+        "checks": [
+          {
+            "url": "https://api.crossref.org/works/10.1016/S1474-4422(24)00038-3",
+            "prova": "licenca",
+            "http": 200,
+            "ok": true
+          }
+        ]
+      }
+    }
+  ],
+  "lista_B_conferencia": [
+    {
+      "id": "B01",
+      "titulo": "Terminologia Anatomica (TA98; TA2 online)",
+      "autores_organizacao": "FCAT/IFAA (1998); FIPAT/IFAA (versão online)",
+      "edicao_ano": "1998 (TA98); ano da TA2 nao-verificado",
+      "idioma": "la/en",
+      "pais": "Internacional",
+      "tipo": "terminologia (padrão)",
+      "identificador": {
+        "url": "https://en.wikipedia.org/wiki/Terminologia_Anatomica",
+        "url_oficial_nao_verificado": "https://fipat.library.dal.ca/ta2/ (o domínio não resolveu por DNS em 2026-12-05; confirmar o endereço oficial atual da FIPAT)"
+      },
+      "topicos": {},
+      "licenca": {
+        "nome": "nao-verificado",
+        "url": null,
+        "observacao": "Só referência para conferir nomes; não copiar listas.",
+        "confirmada": false
+      },
+      "uso": "so_referencia",
+      "checks": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Terminologia_Anatomica",
+          "textos": [
+            "Federative International Programme on Anatomical Terminology",
+            "1998"
+          ],
+          "prova": "existencia"
+        }
+      ],
+      "verificado": {
+        "data": "2026-12-05",
+        "metodo": "curl",
+        "http": 200,
+        "checks": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Terminologia_Anatomica",
+            "prova": "existencia",
+            "http": 200,
+            "ok": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "B02",
+      "titulo": "Terminologia Histologica",
+      "autores_organizacao": "FCAT/IFAA; publicada online pela FIPAT",
+      "edicao_ano": "publicação online em abril de 2011; edição impressa nao-verificada",
+      "idioma": "la/en",
+      "pais": "Internacional",
+      "tipo": "terminologia (padrão)",
+      "identificador": {
+        "url": "https://en.wikipedia.org/wiki/Terminologia_Histologica",
+        "url_oficial_nao_verificado": "endereço da FIPAT nao-verificado (domínio fipat.library.dal.ca não resolveu)"
+      },
+      "topicos": {},
+      "licenca": {
+        "nome": "nao-verificado",
+        "url": null,
+        "observacao": "Só referência.",
+        "confirmada": false
+      },
+      "uso": "so_referencia",
+      "checks": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Terminologia_Histologica",
+          "textos": [
+            "In April 2011, Terminologia Histologica was published online"
+          ],
+          "prova": "existencia"
+        }
+      ],
+      "verificado": {
+        "data": "2026-12-05",
+        "metodo": "curl",
+        "http": 200,
+        "checks": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Terminologia_Histologica",
+            "prova": "existencia",
+            "http": 200,
+            "ok": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "B03",
+      "titulo": "Gray's Anatomy: The Anatomical Basis of Clinical Practice",
+      "autores_organizacao": "Susan Standring (ed.); Elsevier",
+      "edicao_ano": "42ª ed., 2020 (existência de edição mais nova nao-verificada)",
+      "idioma": "en",
+      "pais": "Reino Unido",
+      "tipo": "livro",
+      "identificador": {
+        "isbn": "9780702077050",
+        "url": "https://openlibrary.org/isbn/9780702077050.json"
+      },
+      "topicos": {},
+      "licenca": {
+        "nome": "Protegida (todos os direitos reservados)",
+        "url": null,
+        "observacao": "Só conferência; capítulo por tópico nao-verificado (índice oficial não acessível por curl).",
+        "confirmada": false
+      },
+      "uso": "so_referencia",
+      "checks": [
+        {
+          "url": "https://openlibrary.org/isbn/9780702077050.json",
+          "textos": [
+            "42nd edition",
+            "Elsevier",
+            "Standring"
+          ],
+          "prova": "identificador"
+        }
+      ],
+      "verificado": {
+        "data": "2026-12-05",
+        "metodo": "curl",
+        "http": 200,
+        "checks": [
+          {
+            "url": "https://openlibrary.org/isbn/9780702077050.json",
+            "prova": "identificador",
+            "http": 200,
+            "ok": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "B04",
+      "titulo": "Netter Atlas of Human Anatomy: Classic Regional Approach",
+      "autores_organizacao": "Frank H. Netter; Elsevier",
+      "edicao_ano": "8ª ed., 2022",
+      "idioma": "en",
+      "pais": "EUA",
+      "tipo": "atlas",
+      "identificador": {
+        "isbn": "9780323680424",
+        "url": "https://shop.elsevier.com/books/netter-atlas-of-human-anatomy-classic-regional-approach/netter/978-0-323-68042-4"
+      },
+      "topicos": {},
+      "licenca": {
+        "nome": "Protegida (todos os direitos reservados)",
+        "url": null,
+        "observacao": "Só conferência; pranchas por tópico nao-verificadas.",
+        "confirmada": false
+      },
+      "uso": "so_referencia",
+      "checks": [
+        {
+          "url": "https://shop.elsevier.com/books/netter-atlas-of-human-anatomy-classic-regional-approach/netter/978-0-323-68042-4",
+          "textos": [
+            "978-0-323-68042-4",
+            "8th"
+          ],
+          "prova": "identificador",
+          "bruto": true
+        },
+        {
+          "url": "https://openlibrary.org/isbn/9780323680424.json",
+          "textos": [
+            "Netter Atlas of Human Anatomy",
+            "Elsevier"
+          ],
+          "prova": "identificador"
+        }
+      ],
+      "verificado": {
+        "data": "2026-12-05",
+        "metodo": "curl",
+        "http": 200,
+        "checks": [
+          {
+            "url": "https://shop.elsevier.com/books/netter-atlas-of-human-anatomy-classic-regional-approach/netter/978-0-323-68042-4",
+            "prova": "identificador",
+            "http": 200,
+            "ok": true
+          },
+          {
+            "url": "https://openlibrary.org/isbn/9780323680424.json",
+            "prova": "identificador",
+            "http": 200,
+            "ok": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "B05",
+      "titulo": "Clinically Oriented Anatomy",
+      "autores_organizacao": "Keith L. Moore; Arthur F. Dalley; Anne M. R. Agur (autoria da obra; da 9ª ed. nao-verificada); Lippincott Williams & Wilkins/Wolters Kluwer",
+      "edicao_ano": "9ª ed., 2022",
+      "idioma": "en",
+      "pais": "EUA",
+      "tipo": "livro",
+      "identificador": {
+        "isbn": "9781975154066",
+        "url": "https://openlibrary.org/isbn/9781975154066.json"
+      },
+      "topicos": {},
+      "licenca": {
+        "nome": "Protegida (todos os direitos reservados)",
+        "url": null,
+        "observacao": "Só conferência; capítulos por tópico nao-verificados.",
+        "confirmada": false
+      },
+      "uso": "so_referencia",
+      "checks": [
+        {
+          "url": "https://openlibrary.org/isbn/9781975154066.json",
+          "textos": [
+            "9e",
+            "Anatomy",
+            "Lippincott"
+          ],
+          "prova": "identificador"
+        }
+      ],
+      "verificado": {
+        "data": "2026-12-05",
+        "metodo": "curl",
+        "http": 200,
+        "checks": [
+          {
+            "url": "https://openlibrary.org/isbn/9781975154066.json",
+            "prova": "identificador",
+            "http": 200,
+            "ok": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "B06",
+      "titulo": "Anatomia Orientada para a Clínica (Moore)",
+      "autores_organizacao": "Moore; Dalley; Agur (autoria da obra); Guanabara Koogan",
+      "edicao_ano": "edição e ano nao-verificados (registro sem esses campos)",
+      "idioma": "pt-BR",
+      "pais": "Brasil",
+      "tipo": "livro",
+      "identificador": {
+        "isbn": "9788527733816",
+        "url": "https://openlibrary.org/isbn/9788527733816.json"
+      },
+      "topicos": {},
+      "licenca": {
+        "nome": "Protegida (todos os direitos reservados)",
+        "url": null,
+        "observacao": "Só conferência.",
+        "confirmada": false
+      },
+      "uso": "so_referencia",
+      "checks": [
+        {
+          "url": "https://openlibrary.org/isbn/9788527733816.json",
+          "textos": [
+            "Anatomia Orientada para a Clínica",
+            "Guanabara Koogan"
+          ],
+          "prova": "identificador"
+        }
+      ],
+      "verificado": {
+        "data": "2026-12-05",
+        "metodo": "curl",
+        "http": 200,
+        "checks": [
+          {
+            "url": "https://openlibrary.org/isbn/9788527733816.json",
+            "prova": "identificador",
+            "http": 200,
+            "ok": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "B07",
+      "titulo": "Sobotta: Atlas of Human Anatomy",
+      "autores_organizacao": "Jens Waschke; Friedrich Paulsen (ed.); Elsevier",
+      "edicao_ano": "registro verificado: 2013; edição atual nao-verificada",
+      "idioma": "en",
+      "pais": "Alemanha/Reino Unido",
+      "tipo": "atlas",
+      "identificador": {
+        "isbn": "9780702052507",
+        "url": "https://openlibrary.org/isbn/9780702052507.json"
+      },
+      "topicos": {},
+      "licenca": {
+        "nome": "Protegida (todos os direitos reservados)",
+        "url": null,
+        "observacao": "Conselho deve conferir a edição vigente (a verificada é de 2013).",
+        "confirmada": false
+      },
+      "uso": "so_referencia",
+      "checks": [
+        {
+          "url": "https://openlibrary.org/isbn/9780702052507.json",
+          "textos": [
+            "Sobotta",
+            "Atlas of Human Anatomy",
+            "Elsevier"
+          ],
+          "prova": "identificador"
+        }
+      ],
+      "verificado": {
+        "data": "2026-12-05",
+        "metodo": "curl",
+        "http": 200,
+        "checks": [
+          {
+            "url": "https://openlibrary.org/isbn/9780702052507.json",
+            "prova": "identificador",
+            "http": 200,
+            "ok": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "B08",
+      "titulo": "Color Atlas of Anatomy: A Photographic Study of the Human Body",
+      "autores_organizacao": "Johannes W. Rohen; Chihiro Yokochi; Elke Lütjen-Drecoll; Lippincott Williams & Wilkins/Schattauer",
+      "edicao_ano": "6ª ed., 2006 (edições mais novas nao-verificadas)",
+      "idioma": "en",
+      "pais": "EUA/Alemanha",
+      "tipo": "atlas",
+      "identificador": {
+        "isbn": "9780781790130",
+        "url": "https://openlibrary.org/isbn/9780781790130.json"
+      },
+      "topicos": {},
+      "licenca": {
+        "nome": "Protegida (todos os direitos reservados)",
+        "url": null,
+        "observacao": "Só conferência.",
+        "confirmada": false
+      },
+      "uso": "so_referencia",
+      "checks": [
+        {
+          "url": "https://openlibrary.org/isbn/9780781790130.json",
+          "textos": [
+            "Color Atlas of Anatomy",
+            "6 edition"
+          ],
+          "prova": "identificador"
+        }
+      ],
+      "verificado": {
+        "data": "2026-12-05",
+        "metodo": "curl",
+        "http": 200,
+        "checks": [
+          {
+            "url": "https://openlibrary.org/isbn/9780781790130.json",
+            "prova": "identificador",
+            "http": 200,
+            "ok": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "B09",
+      "titulo": "Principles of Neural Science",
+      "autores_organizacao": "Eric R. Kandel et al.; McGraw-Hill",
+      "edicao_ano": "6ª ed., 2021",
+      "idioma": "en",
+      "pais": "EUA",
+      "tipo": "livro",
+      "identificador": {
+        "isbn": "9781259642234",
+        "url": "https://openlibrary.org/isbn/9781259642234.json"
+      },
+      "topicos": {},
+      "licenca": {
+        "nome": "Protegida (todos os direitos reservados)",
+        "url": null,
+        "observacao": "Só conferência; capítulos por tópico (sinapse, receptores, vias etc.) nao-verificados: o sumário oficial não vem em texto por curl.",
+        "confirmada": false
+      },
+      "uso": "so_referencia",
+      "checks": [
+        {
+          "url": "https://openlibrary.org/isbn/9781259642234.json",
+          "textos": [
+            "Principles of Neural Science, Sixth Edition",
+            "McGraw-Hill"
+          ],
+          "prova": "identificador"
+        }
+      ],
+      "verificado": {
+        "data": "2026-12-05",
+        "metodo": "curl",
+        "http": 200,
+        "checks": [
+          {
+            "url": "https://openlibrary.org/isbn/9781259642234.json",
+            "prova": "identificador",
+            "http": 200,
+            "ok": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "B10",
+      "titulo": "Neuroscience",
+      "autores_organizacao": "Dale Purves et al.; Oxford University Press",
+      "edicao_ano": "2018 (número da edição nao-verificado)",
+      "idioma": "en",
+      "pais": "EUA/Reino Unido",
+      "tipo": "livro",
+      "identificador": {
+        "isbn": "9781605353807",
+        "url": "https://openlibrary.org/isbn/9781605353807.json"
+      },
+      "topicos": {},
+      "licenca": {
+        "nome": "Protegida (todos os direitos reservados)",
+        "url": null,
+        "observacao": "Só conferência.",
+        "confirmada": false
+      },
+      "uso": "so_referencia",
+      "checks": [
+        {
+          "url": "https://openlibrary.org/isbn/9781605353807.json",
+          "textos": [
+            "Neuroscience",
+            "Oxford University Press"
+          ],
+          "prova": "identificador"
+        }
+      ],
+      "verificado": {
+        "data": "2026-12-05",
+        "metodo": "curl",
+        "http": 200,
+        "checks": [
+          {
+            "url": "https://openlibrary.org/isbn/9781605353807.json",
+            "prova": "identificador",
+            "http": 200,
+            "ok": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "B11",
+      "titulo": "Neuroscience: Exploring the Brain",
+      "autores_organizacao": "Mark F. Bear; Barry W. Connors; Michael A. Paradiso; Jones & Bartlett Learning",
+      "edicao_ano": "5ª ed., 2025 (4ª ed., 2015, ISBN 9780781778176, também existe)",
+      "idioma": "en",
+      "pais": "EUA",
+      "tipo": "livro",
+      "identificador": {
+        "isbn": "9781284286878",
+        "url": "https://openlibrary.org/isbn/9781284286878.json"
+      },
+      "topicos": {},
+      "licenca": {
+        "nome": "Protegida (todos os direitos reservados)",
+        "url": null,
+        "observacao": "Só conferência.",
+        "confirmada": false
+      },
+      "uso": "so_referencia",
+      "checks": [
+        {
+          "url": "https://openlibrary.org/isbn/9781284286878.json",
+          "textos": [
+            "Exploring the Brain",
+            "Fifth Edition",
+            "Jones & Bartlett"
+          ],
+          "prova": "identificador"
+        },
+        {
+          "url": "https://openlibrary.org/isbn/9780781778176.json",
+          "textos": [
+            "Exploring the Brain",
+            "Fourth"
+          ],
+          "prova": "identificador"
+        }
+      ],
+      "verificado": {
+        "data": "2026-12-05",
+        "metodo": "curl",
+        "http": 200,
+        "checks": [
+          {
+            "url": "https://openlibrary.org/isbn/9781284286878.json",
+            "prova": "identificador",
+            "http": 200,
+            "ok": true
+          },
+          {
+            "url": "https://openlibrary.org/isbn/9780781778176.json",
+            "prova": "identificador",
+            "http": 200,
+            "ok": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "B12",
+      "titulo": "Guyton and Hall Textbook of Medical Physiology",
+      "autores_organizacao": "Elsevier (autoria nao-verificada no registro)",
+      "edicao_ano": "2020 (número da edição nao-verificado)",
+      "idioma": "en",
+      "pais": "EUA",
+      "tipo": "livro",
+      "identificador": {
+        "isbn": "9780323597128",
+        "url": "https://openlibrary.org/isbn/9780323597128.json"
+      },
+      "topicos": {},
+      "licenca": {
+        "nome": "Protegida (todos os direitos reservados)",
+        "url": null,
+        "observacao": "Só conferência.",
+        "confirmada": false
+      },
+      "uso": "so_referencia",
+      "checks": [
+        {
+          "url": "https://openlibrary.org/isbn/9780323597128.json",
+          "textos": [
+            "Guyton and Hall Textbook of Medical Physiology",
+            "Elsevier"
+          ],
+          "prova": "identificador"
+        }
+      ],
+      "verificado": {
+        "data": "2026-12-05",
+        "metodo": "curl",
+        "http": 200,
+        "checks": [
+          {
+            "url": "https://openlibrary.org/isbn/9780323597128.json",
+            "prova": "identificador",
+            "http": 200,
+            "ok": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "B13",
+      "titulo": "Ganong's Review of Medical Physiology",
+      "autores_organizacao": "McGraw-Hill Education (autoria nao-verificada no registro)",
+      "edicao_ano": "26ª ed., 2019",
+      "idioma": "en",
+      "pais": "EUA",
+      "tipo": "livro",
+      "identificador": {
+        "isbn": "9781260122404",
+        "url": "https://openlibrary.org/isbn/9781260122404.json"
+      },
+      "topicos": {},
+      "licenca": {
+        "nome": "Protegida (todos os direitos reservados)",
+        "url": null,
+        "observacao": "Só conferência.",
+        "confirmada": false
+      },
+      "uso": "so_referencia",
+      "checks": [
+        {
+          "url": "https://openlibrary.org/isbn/9781260122404.json",
+          "textos": [
+            "Ganong's Review of Medical Physiology",
+            "Twenty sixth Edition",
+            "McGraw-Hill"
+          ],
+          "prova": "identificador"
+        }
+      ],
+      "verificado": {
+        "data": "2026-12-05",
+        "metodo": "curl",
+        "http": 200,
+        "checks": [
+          {
+            "url": "https://openlibrary.org/isbn/9781260122404.json",
+            "prova": "identificador",
+            "http": 200,
+            "ok": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "B14",
+      "titulo": "Cem Bilhões de Neurônios: Conceitos Fundamentais de Neurociência",
+      "autores_organizacao": "Roberto Lent; editora Atheneu (editora nao-verificada no registro)",
+      "edicao_ano": "edição e ano nao-verificados",
+      "idioma": "pt-BR",
+      "pais": "Brasil",
+      "tipo": "livro",
+      "identificador": {
+        "isbn": "9788573793833",
+        "url": "https://openlibrary.org/books/OL9163852M.json"
+      },
+      "topicos": {},
+      "licenca": {
+        "nome": "Protegida (todos os direitos reservados)",
+        "url": null,
+        "observacao": "Só conferência.",
+        "confirmada": false
+      },
+      "uso": "so_referencia",
+      "checks": [
+        {
+          "url": "https://openlibrary.org/books/OL9163852M.json",
+          "textos": [
+            "Cem Bilh",
+            "9788573793833"
+          ],
+          "prova": "identificador"
+        }
+      ],
+      "verificado": {
+        "data": "2026-12-05",
+        "metodo": "curl",
+        "http": 200,
+        "checks": [
+          {
+            "url": "https://openlibrary.org/books/OL9163852M.json",
+            "prova": "identificador",
+            "http": 200,
+            "ok": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "B15",
+      "titulo": "Neuroanatomia Funcional",
+      "autores_organizacao": "Angelo B. M. Machado; Atheneu",
+      "edicao_ano": "2ª ed. rev. e ampl., 2000 (edições mais novas, p.ex. com Haertel, nao-verificadas)",
+      "idioma": "pt-BR",
+      "pais": "Brasil",
+      "tipo": "livro",
+      "identificador": {
+        "isbn": "9788573790696",
+        "url": "https://openlibrary.org/isbn/9788573790696.json"
+      },
+      "topicos": {},
+      "licenca": {
+        "nome": "Protegida (todos os direitos reservados)",
+        "url": null,
+        "observacao": "Conselho deve conferir a edição vigente (a verificada é de 2000).",
+        "confirmada": false
+      },
+      "uso": "so_referencia",
+      "checks": [
+        {
+          "url": "https://openlibrary.org/isbn/9788573790696.json",
+          "textos": [
+            "Neuroanatomia funcional",
+            "Atheneu"
+          ],
+          "prova": "identificador"
+        }
+      ],
+      "verificado": {
+        "data": "2026-12-05",
+        "metodo": "curl",
+        "http": 200,
+        "checks": [
+          {
+            "url": "https://openlibrary.org/isbn/9788573790696.json",
+            "prova": "identificador",
+            "http": 200,
+            "ok": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "B16",
+      "titulo": "PCDT da Epilepsia",
+      "autores_organizacao": "Ministério da Saúde / CONITEC",
+      "edicao_ano": "Portaria Conjunta nº 17, de 21/06/2018 (arquivo revisado em 18/09/2023)",
+      "idioma": "pt-BR",
+      "pais": "Brasil",
+      "tipo": "diretriz",
+      "identificador": {
+        "url": "https://www.gov.br/conitec/pt-br/midias/protocolos/pcdt_epilepisia_2019.pdf"
+      },
+      "topicos": {},
+      "licenca": {
+        "nome": "nao-verificado (publicação do governo federal)",
+        "url": null,
+        "observacao": "Só referência. Doença: epilepsia. O conselho confere a versão vigente.",
+        "confirmada": false
+      },
+      "uso": "so_referencia",
+      "checks": [
+        {
+          "url": "https://www.gov.br/conitec/++api++/pt-br/midias/protocolos/pcdt_epilepisia_2019.pdf",
+          "json": true,
+          "textos": [
+            "Protocolo Clínico e Diretrizes Terapêuticas da Epilepsia",
+            "PORTARIA CONJUNTA Nº 17, DE 21 DE JUNHO DE 2018",
+            "application/pdf"
+          ],
+          "prova": "existencia"
+        }
+      ],
+      "verificado": {
+        "data": "2026-12-05",
+        "metodo": "curl",
+        "http": 200,
+        "checks": [
+          {
+            "url": "https://www.gov.br/conitec/++api++/pt-br/midias/protocolos/pcdt_epilepisia_2019.pdf",
+            "prova": "existencia",
+            "http": 200,
+            "ok": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "B17",
+      "titulo": "PCDT da Doença de Parkinson",
+      "autores_organizacao": "Ministério da Saúde / CONITEC",
+      "edicao_ano": "versão do arquivo: 2017 (consulta pública e relatório preliminar de 2024 aparecem no site; vigência nao-verificada)",
+      "idioma": "pt-BR",
+      "pais": "Brasil",
+      "tipo": "diretriz",
+      "identificador": {
+        "url": "https://www.gov.br/conitec/pt-br/midias/protocolos/pcdt_doenca_de_parkinson_2017.pdf"
+      },
+      "topicos": {},
+      "licenca": {
+        "nome": "nao-verificado (publicação do governo federal)",
+        "url": null,
+        "observacao": "Só referência. Doença: Parkinson.",
+        "confirmada": false
+      },
+      "uso": "so_referencia",
+      "checks": [
+        {
+          "url": "https://www.gov.br/conitec/++api++/pt-br/midias/protocolos/pcdt_doenca_de_parkinson_2017.pdf",
+          "json": true,
+          "textos": [
+            "Protocolo Clínico e Diretrizes Terapêuticas da Doença de Parkinson",
+            "application/pdf"
+          ],
+          "prova": "existencia"
+        }
+      ],
+      "verificado": {
+        "data": "2026-12-05",
+        "metodo": "curl",
+        "http": 200,
+        "checks": [
+          {
+            "url": "https://www.gov.br/conitec/++api++/pt-br/midias/protocolos/pcdt_doenca_de_parkinson_2017.pdf",
+            "prova": "existencia",
+            "http": 200,
+            "ok": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "B18",
+      "titulo": "PCDT de Esclerose Múltipla",
+      "autores_organizacao": "Ministério da Saúde / CONITEC",
+      "edicao_ano": "nao-verificado (o site mostra atualizações em 2021, 2022 e 2024)",
+      "idioma": "pt-BR",
+      "pais": "Brasil",
+      "tipo": "diretriz",
+      "identificador": {
+        "url": "https://www.gov.br/conitec/pt-br/midias/protocolos/pcdt-de-esclerose-multipla"
+      },
+      "topicos": {},
+      "licenca": {
+        "nome": "nao-verificado (publicação do governo federal)",
+        "url": null,
+        "observacao": "Só referência. Doença: esclerose múltipla.",
+        "confirmada": false
+      },
+      "uso": "so_referencia",
+      "checks": [
+        {
+          "url": "https://www.gov.br/conitec/++api++/pt-br/midias/protocolos/pcdt-de-esclerose-multipla",
+          "json": true,
+          "textos": [
+            "PCDT de Esclerose Múltipla",
+            "application/pdf"
+          ],
+          "prova": "existencia"
+        }
+      ],
+      "verificado": {
+        "data": "2026-12-05",
+        "metodo": "curl",
+        "http": 200,
+        "checks": [
+          {
+            "url": "https://www.gov.br/conitec/++api++/pt-br/midias/protocolos/pcdt-de-esclerose-multipla",
+            "prova": "existencia",
+            "http": 200,
+            "ok": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "B19",
+      "titulo": "PCDT do Acidente Vascular Cerebral Isquêmico Agudo",
+      "autores_organizacao": "Ministério da Saúde / CONITEC",
+      "edicao_ano": "nao-verificado (a descrição do arquivo não traz portaria nem data)",
+      "idioma": "pt-BR",
+      "pais": "Brasil",
+      "tipo": "diretriz",
+      "identificador": {
+        "url": "https://www.gov.br/conitec/pt-br/midias/protocolos/tromb-lise-no-acidente-vascular-cerebral-isqu-mico-agudo.pdf"
+      },
+      "topicos": {},
+      "licenca": {
+        "nome": "nao-verificado (publicação do governo federal)",
+        "url": null,
+        "observacao": "Só referência. Doença: AVC isquêmico.",
+        "confirmada": false
+      },
+      "uso": "so_referencia",
+      "checks": [
+        {
+          "url": "https://www.gov.br/conitec/++api++/pt-br/midias/protocolos/tromb-lise-no-acidente-vascular-cerebral-isqu-mico-agudo.pdf",
+          "json": true,
+          "textos": [
+            "Protocolo Clínico e Diretrizes Terapêuticas do Acidente Vascular Cerebral Isquêmico Agudo",
+            "application/pdf"
+          ],
+          "prova": "existencia"
+        }
+      ],
+      "verificado": {
+        "data": "2026-12-05",
+        "metodo": "curl",
+        "http": 200,
+        "checks": [
+          {
+            "url": "https://www.gov.br/conitec/++api++/pt-br/midias/protocolos/tromb-lise-no-acidente-vascular-cerebral-isqu-mico-agudo.pdf",
+            "prova": "existencia",
+            "http": 200,
+            "ok": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "B20",
+      "titulo": "PCDT da Doença de Alzheimer",
+      "autores_organizacao": "Ministério da Saúde / CONITEC",
+      "edicao_ano": "descrição do arquivo: nov/2017 (nome do arquivo indica atualização de 20/05/2020)",
+      "idioma": "pt-BR",
+      "pais": "Brasil",
+      "tipo": "diretriz",
+      "identificador": {
+        "url": "https://www.gov.br/conitec/pt-br/midias/protocolos/portaria-conjunta-13-pcdt-alzheimer-atualizada-em-20-05-2020.pdf"
+      },
+      "topicos": {},
+      "licenca": {
+        "nome": "nao-verificado (publicação do governo federal)",
+        "url": null,
+        "observacao": "Só referência. Doença: Alzheimer.",
+        "confirmada": false
+      },
+      "uso": "so_referencia",
+      "checks": [
+        {
+          "url": "https://www.gov.br/conitec/++api++/pt-br/midias/protocolos/portaria-conjunta-13-pcdt-alzheimer-atualizada-em-20-05-2020.pdf",
+          "json": true,
+          "textos": [
+            "Protocolo Clínico e Diretrizes Terapêuticas da Doença de Alzheimer",
+            "nov/2017",
+            "application/pdf"
+          ],
+          "prova": "existencia"
+        }
+      ],
+      "verificado": {
+        "data": "2026-12-05",
+        "metodo": "curl",
+        "http": 200,
+        "checks": [
+          {
+            "url": "https://www.gov.br/conitec/++api++/pt-br/midias/protocolos/portaria-conjunta-13-pcdt-alzheimer-atualizada-em-20-05-2020.pdf",
+            "prova": "existencia",
+            "http": 200,
+            "ok": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "B21",
+      "titulo": "PCDT da Miastenia Gravis",
+      "autores_organizacao": "Ministério da Saúde / CONITEC",
+      "edicao_ano": "nao-verificado (o nome do arquivo sugere 30/05/2022, sem confirmação no texto)",
+      "idioma": "pt-BR",
+      "pais": "Brasil",
+      "tipo": "diretriz",
+      "identificador": {
+        "url": "https://www.gov.br/conitec/pt-br/midias/protocolos/20220530_portal_pcdt_miastenia_gravis.pdf"
+      },
+      "topicos": {},
+      "licenca": {
+        "nome": "nao-verificado (publicação do governo federal)",
+        "url": null,
+        "observacao": "Só referência. Doença: miastenia gravis (junção neuromuscular).",
+        "confirmada": false
+      },
+      "uso": "so_referencia",
+      "checks": [
+        {
+          "url": "https://www.gov.br/conitec/++api++/pt-br/midias/protocolos/20220530_portal_pcdt_miastenia_gravis.pdf",
+          "json": true,
+          "textos": [
+            "Protocolo Clínico e Diretrizes Terapêuticas da Miastenia Gravis",
+            "application/pdf"
+          ],
+          "prova": "existencia"
+        }
+      ],
+      "verificado": {
+        "data": "2026-12-05",
+        "metodo": "curl",
+        "http": 200,
+        "checks": [
+          {
+            "url": "https://www.gov.br/conitec/++api++/pt-br/midias/protocolos/20220530_portal_pcdt_miastenia_gravis.pdf",
+            "prova": "existencia",
+            "http": 200,
+            "ok": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "B22",
+      "titulo": "PCDT da Síndrome de Guillain-Barré",
+      "autores_organizacao": "Ministério da Saúde / CONITEC",
+      "edicao_ano": "Portaria Conjunta nº 15, de 13/10/2020",
+      "idioma": "pt-BR",
+      "pais": "Brasil",
+      "tipo": "diretriz",
+      "identificador": {
+        "url": "https://www.gov.br/conitec/pt-br/midias/protocolos/20201022_portaria_conjunta_pcdt_sgb-1.pdf"
+      },
+      "topicos": {},
+      "licenca": {
+        "nome": "nao-verificado (publicação do governo federal)",
+        "url": null,
+        "observacao": "Só referência. Doença: neuropatia periférica.",
+        "confirmada": false
+      },
+      "uso": "so_referencia",
+      "checks": [
+        {
+          "url": "https://www.gov.br/conitec/++api++/pt-br/midias/protocolos/20201022_portaria_conjunta_pcdt_sgb-1.pdf",
+          "json": true,
+          "textos": [
+            "Síndrome de Guillain-Barré",
+            "PORTARIA CONJUNTA Nº 15, DE 13 DE OUTUBRO DE 2020",
+            "application/pdf"
+          ],
+          "prova": "existencia"
+        }
+      ],
+      "verificado": {
+        "data": "2026-12-05",
+        "metodo": "curl",
+        "http": 200,
+        "checks": [
+          {
+            "url": "https://www.gov.br/conitec/++api++/pt-br/midias/protocolos/20201022_portaria_conjunta_pcdt_sgb-1.pdf",
+            "prova": "existencia",
+            "http": 200,
+            "ok": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "B23",
+      "titulo": "PCDT da Esclerose Lateral Amiotrófica",
+      "autores_organizacao": "Ministério da Saúde / CONITEC",
+      "edicao_ano": "Portaria Conjunta nº 13, de 13/08/2020",
+      "idioma": "pt-BR",
+      "pais": "Brasil",
+      "tipo": "diretriz",
+      "identificador": {
+        "url": "https://www.gov.br/conitec/pt-br/midias/protocolos/portaria_conjunta_pcdt_ela.pdf"
+      },
+      "topicos": {},
+      "licenca": {
+        "nome": "nao-verificado (publicação do governo federal)",
+        "url": null,
+        "observacao": "Só referência. Doença: neurônio motor.",
+        "confirmada": false
+      },
+      "uso": "so_referencia",
+      "checks": [
+        {
+          "url": "https://www.gov.br/conitec/++api++/pt-br/midias/protocolos/portaria_conjunta_pcdt_ela.pdf",
+          "json": true,
+          "textos": [
+            "Portaria conjunta nº 13, de 13 de agosto de 2020",
+            "Esclerose Lateral Amiotrófica",
+            "application/pdf"
+          ],
+          "prova": "existencia"
+        }
+      ],
+      "verificado": {
+        "data": "2026-12-05",
+        "metodo": "curl",
+        "http": 200,
+        "checks": [
+          {
+            "url": "https://www.gov.br/conitec/++api++/pt-br/midias/protocolos/portaria_conjunta_pcdt_ela.pdf",
+            "prova": "existencia",
+            "http": 200,
+            "ok": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "B24",
+      "titulo": "Epilepsy: a public health imperative",
+      "autores_organizacao": "Organização Mundial da Saúde (OMS)",
+      "edicao_ano": "2019 (13/06/2019)",
+      "idioma": "en",
+      "pais": "Internacional (Suíça)",
+      "tipo": "relatório/diretriz de saúde pública",
+      "identificador": {
+        "isbn": "9789241515931",
+        "url": "https://iris.who.int/handle/10665/325293"
+      },
+      "topicos": {},
+      "licenca": {
+        "nome": "CC BY-NC-SA 3.0 IGO",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/3.0/igo/",
+        "observacao": "Não comercial: SÓ REFERÊNCIA, não reutilizável.",
+        "confirmada": true
+      },
+      "uso": "so_referencia",
+      "checks": [
+        {
+          "url": "https://iris.who.int/server/api/pid/find?id=10665/325293",
+          "json": true,
+          "textos": [
+            "Epilepsy: a public health imperative",
+            "CC BY-NC-SA 3.0 IGO",
+            "9789241515931"
+          ],
+          "prova": "licenca"
+        }
+      ],
+      "verificado": {
+        "data": "2026-12-05",
+        "metodo": "curl",
+        "http": 200,
+        "checks": [
+          {
+            "url": "https://iris.who.int/server/api/pid/find?id=10665/325293",
+            "prova": "licenca",
+            "http": 200,
+            "ok": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "B25",
+      "titulo": "Intersectoral global action plan on epilepsy and other neurological disorders 2022-2031",
+      "autores_organizacao": "Organização Mundial da Saúde (OMS)",
+      "edicao_ano": "2022-2031 (data de publicação nao-verificada)",
+      "idioma": "en",
+      "pais": "Internacional (Suíça)",
+      "tipo": "plano de ação",
+      "identificador": {
+        "url": "https://iris.who.int/handle/10665/371495"
+      },
+      "topicos": {},
+      "licenca": {
+        "nome": "CC BY-NC-SA 3.0 IGO",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/3.0/igo/",
+        "observacao": "Não comercial: SÓ REFERÊNCIA.",
+        "confirmada": true
+      },
+      "uso": "so_referencia",
+      "checks": [
+        {
+          "url": "https://iris.who.int/server/api/pid/find?id=10665/371495",
+          "json": true,
+          "textos": [
+            "Intersectoral global action plan on epilepsy and other neurological disorders 2022",
+            "CC BY-NC-SA 3.0 IGO"
+          ],
+          "prova": "licenca"
+        }
+      ],
+      "verificado": {
+        "data": "2026-12-05",
+        "metodo": "curl",
+        "http": 200,
+        "checks": [
+          {
+            "url": "https://iris.who.int/server/api/pid/find?id=10665/371495",
+            "prova": "licenca",
+            "http": 200,
+            "ok": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "B26",
+      "titulo": "Neurological disorders: public health challenges",
+      "autores_organizacao": "Organização Mundial da Saúde (OMS)",
+      "edicao_ano": "2006",
+      "idioma": "en",
+      "pais": "Internacional (Suíça)",
+      "tipo": "relatório",
+      "identificador": {
+        "isbn": "9789241563369",
+        "url": "https://iris.who.int/handle/10665/43605"
+      },
+      "topicos": {},
+      "licenca": {
+        "nome": "nao-verificado (o registro do IRIS não traz campo de direitos)",
+        "url": null,
+        "observacao": "Tratar como só referência.",
+        "confirmada": false
+      },
+      "uso": "so_referencia",
+      "checks": [
+        {
+          "url": "https://iris.who.int/server/api/pid/find?id=10665/43605",
+          "json": true,
+          "textos": [
+            "Neurological disorders : public health challenges",
+            "9789241563369",
+            "2006"
+          ],
+          "prova": "identificador"
+        }
+      ],
+      "verificado": {
+        "data": "2026-12-05",
+        "metodo": "curl",
+        "http": 200,
+        "checks": [
+          {
+            "url": "https://iris.who.int/server/api/pid/find?id=10665/43605",
+            "prova": "identificador",
+            "http": 200,
+            "ok": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "B27",
+      "titulo": "NICE NG217: Epilepsies in children, young people and adults",
+      "autores_organizacao": "NICE (National Institute for Health and Care Excellence)",
+      "edicao_ano": "nao-verificado (data não obtida no texto bruto)",
+      "idioma": "en",
+      "pais": "Reino Unido",
+      "tipo": "diretriz",
+      "identificador": {
+        "url": "https://www.nice.org.uk/guidance/ng217"
+      },
+      "topicos": {},
+      "licenca": {
+        "nome": "Direitos autorais da Coroa/NICE (reutilização comercial nao-verificada)",
+        "url": "https://www.nice.org.uk/terms-and-conditions",
+        "observacao": "Só referência.",
+        "confirmada": false
+      },
+      "uso": "so_referencia",
+      "checks": [
+        {
+          "url": "https://www.nice.org.uk/guidance/ng217",
+          "textos": [
+            "Epilepsies in children, young people and adults"
+          ],
+          "prova": "existencia"
+        },
+        {
+          "url": "https://www.nice.org.uk/terms-and-conditions",
+          "textos": [
+            "Crown copyright"
+          ],
+          "prova": "existencia"
+        }
+      ],
+      "verificado": {
+        "data": "2026-12-05",
+        "metodo": "curl",
+        "http": 200,
+        "checks": [
+          {
+            "url": "https://www.nice.org.uk/guidance/ng217",
+            "prova": "existencia",
+            "http": 200,
+            "ok": true
+          },
+          {
+            "url": "https://www.nice.org.uk/terms-and-conditions",
+            "prova": "existencia",
+            "http": 200,
+            "ok": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "B28",
+      "titulo": "NICE NG71: Parkinson's disease in adults",
+      "autores_organizacao": "NICE",
+      "edicao_ano": "nao-verificado",
+      "idioma": "en",
+      "pais": "Reino Unido",
+      "tipo": "diretriz",
+      "identificador": {
+        "url": "https://www.nice.org.uk/guidance/ng71"
+      },
+      "topicos": {},
+      "licenca": {
+        "nome": "Direitos autorais da Coroa/NICE (reutilização comercial nao-verificada)",
+        "url": "https://www.nice.org.uk/terms-and-conditions",
+        "observacao": "Só referência.",
+        "confirmada": false
+      },
+      "uso": "so_referencia",
+      "checks": [
+        {
+          "url": "https://www.nice.org.uk/guidance/ng71",
+          "textos": [
+            "Parkinson's disease in adults"
+          ],
+          "prova": "existencia"
+        }
+      ],
+      "verificado": {
+        "data": "2026-12-05",
+        "metodo": "curl",
+        "http": 200,
+        "checks": [
+          {
+            "url": "https://www.nice.org.uk/guidance/ng71",
+            "prova": "existencia",
+            "http": 200,
+            "ok": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "B29",
+      "titulo": "NICE NG220: Multiple sclerosis in adults: management",
+      "autores_organizacao": "NICE",
+      "edicao_ano": "nao-verificado",
+      "idioma": "en",
+      "pais": "Reino Unido",
+      "tipo": "diretriz",
+      "identificador": {
+        "url": "https://www.nice.org.uk/guidance/ng220"
+      },
+      "topicos": {},
+      "licenca": {
+        "nome": "Direitos autorais da Coroa/NICE (reutilização comercial nao-verificada)",
+        "url": "https://www.nice.org.uk/terms-and-conditions",
+        "observacao": "Só referência.",
+        "confirmada": false
+      },
+      "uso": "so_referencia",
+      "checks": [
+        {
+          "url": "https://www.nice.org.uk/guidance/ng220",
+          "textos": [
+            "Multiple sclerosis in adults"
+          ],
+          "prova": "existencia"
+        }
+      ],
+      "verificado": {
+        "data": "2026-12-05",
+        "metodo": "curl",
+        "http": 200,
+        "checks": [
+          {
+            "url": "https://www.nice.org.uk/guidance/ng220",
+            "prova": "existencia",
+            "http": 200,
+            "ok": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "B30",
+      "titulo": "NICE CG150: Headaches in over 12s: diagnosis and management",
+      "autores_organizacao": "NICE",
+      "edicao_ano": "nao-verificado",
+      "idioma": "en",
+      "pais": "Reino Unido",
+      "tipo": "diretriz",
+      "identificador": {
+        "url": "https://www.nice.org.uk/guidance/cg150"
+      },
+      "topicos": {},
+      "licenca": {
+        "nome": "Direitos autorais da Coroa/NICE (reutilização comercial nao-verificada)",
+        "url": "https://www.nice.org.uk/terms-and-conditions",
+        "observacao": "Só referência. Cobre cefaleia/enxaqueca (lacuna no Brasil: PCDT de enxaqueca não localizado).",
+        "confirmada": false
+      },
+      "uso": "so_referencia",
+      "checks": [
+        {
+          "url": "https://www.nice.org.uk/guidance/cg150",
+          "textos": [
+            "Headaches in over 12s"
+          ],
+          "prova": "existencia"
+        }
+      ],
+      "verificado": {
+        "data": "2026-12-05",
+        "metodo": "curl",
+        "http": 200,
+        "checks": [
+          {
+            "url": "https://www.nice.org.uk/guidance/cg150",
+            "prova": "existencia",
+            "http": 200,
+            "ok": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "B31",
+      "titulo": "NICE NG128: Stroke and transient ischaemic attack in over 16s",
+      "autores_organizacao": "NICE",
+      "edicao_ano": "nao-verificado",
+      "idioma": "en",
+      "pais": "Reino Unido",
+      "tipo": "diretriz",
+      "identificador": {
+        "url": "https://www.nice.org.uk/guidance/ng128"
+      },
+      "topicos": {},
+      "licenca": {
+        "nome": "Direitos autorais da Coroa/NICE (reutilização comercial nao-verificada)",
+        "url": "https://www.nice.org.uk/terms-and-conditions",
+        "observacao": "Só referência.",
+        "confirmada": false
+      },
+      "uso": "so_referencia",
+      "checks": [
+        {
+          "url": "https://www.nice.org.uk/guidance/ng128",
+          "textos": [
+            "Stroke and transient ischaemic attack"
+          ],
+          "prova": "existencia"
+        }
+      ],
+      "verificado": {
+        "data": "2026-12-05",
+        "metodo": "curl",
+        "http": 200,
+        "checks": [
+          {
+            "url": "https://www.nice.org.uk/guidance/ng128",
+            "prova": "existencia",
+            "http": 200,
+            "ok": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "B32",
+      "titulo": "AAN: diretrizes de prática (American Academy of Neurology)",
+      "autores_organizacao": "American Academy of Neurology",
+      "edicao_ano": "índice contínuo",
+      "idioma": "en",
+      "pais": "EUA",
+      "tipo": "base/índice de diretrizes",
+      "identificador": {
+        "url": "https://www.aan.com/practice/guidelines"
+      },
+      "topicos": {},
+      "licenca": {
+        "nome": "nao-verificado",
+        "url": null,
+        "observacao": "Só referência; diretrizes individuais têm acesso e direitos próprios.",
+        "confirmada": false
+      },
+      "uso": "so_referencia",
+      "checks": [
+        {
+          "url": "https://www.aan.com/practice/guidelines",
+          "textos": [
+            "American Academy of Neurology",
+            "Guidelines"
+          ],
+          "prova": "existencia"
+        }
+      ],
+      "verificado": {
+        "data": "2026-12-05",
+        "metodo": "curl",
+        "http": 200,
+        "checks": [
+          {
+            "url": "https://www.aan.com/practice/guidelines",
+            "prova": "existencia",
+            "http": 200,
+            "ok": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "B33",
+      "titulo": "EAN: diretrizes (European Academy of Neurology)",
+      "autores_organizacao": "European Academy of Neurology",
+      "edicao_ano": "índice contínuo",
+      "idioma": "en",
+      "pais": "Europa",
+      "tipo": "base/índice de diretrizes",
+      "identificador": {
+        "url": "https://www.ean.org/research/ean-guidelines"
+      },
+      "topicos": {},
+      "licenca": {
+        "nome": "nao-verificado",
+        "url": null,
+        "observacao": "Só referência; cada diretriz sai em periódico com licença própria.",
+        "confirmada": false
+      },
+      "uso": "so_referencia",
+      "checks": [
+        {
+          "url": "https://www.ean.org/research/ean-guidelines",
+          "textos": [
+            "European Academy of Neurology",
+            "EAN Guidelines"
+          ],
+          "prova": "existencia"
+        }
+      ],
+      "verificado": {
+        "data": "2026-12-05",
+        "metodo": "curl",
+        "http": 200,
+        "checks": [
+          {
+            "url": "https://www.ean.org/research/ean-guidelines",
+            "prova": "existencia",
+            "http": 200,
+            "ok": true
+          }
+        ]
+      }
+    }
+  ],
+  "candidatas_A_nao_reutilizaveis_ou_pendentes": [
+    {
+      "id": "C01",
+      "titulo": "Anatomy and Physiology 2e (OpenStax)",
+      "autores_organizacao": "OpenStax (Rice University)",
+      "edicao_ano": "2e",
+      "idioma": "en",
+      "pais": "EUA",
+      "tipo": "livro didático aberto",
+      "identificador": {
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/1-introduction"
+      },
+      "topicos": {
+        "neuronios_glia": {
+          "secao": "Nervous Tissue (capítulo)",
+          "confirmado": true
+        },
+        "autonomico": {
+          "secao": "The Autonomic Nervous System (capítulo)",
+          "confirmado": true
+        }
+      },
+      "licenca": {
+        "nome": "CC BY-NC-SA 4.0 (NÃO comercial)",
+        "url": "http://creativecommons.org/licenses/by-nc-sa/4.0/",
+        "observacao": "Rebaixada: não entra na lista A, pois a licença bruta da própria página do livro é NC-SA. Só referência.",
+        "confirmada": true
+      },
+      "uso": "so_referencia",
+      "checks": [
+        {
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/1-introduction",
+          "textos": [
+            "Creative Commons Attribution-NonCommercial-ShareAlike License"
+          ],
+          "prova": "licenca"
+        },
+        {
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/1-introduction",
+          "textos": [
+            "Nervous Tissue"
+          ],
+          "prova": "topico",
+          "topicos": [
+            "neuronios_glia"
+          ],
+          "bruto": true
+        },
+        {
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/1-introduction",
+          "textos": [
+            "The Autonomic Nervous System"
+          ],
+          "prova": "topico",
+          "topicos": [
+            "autonomico"
+          ],
+          "bruto": true
+        }
+      ],
+      "verificado": {
+        "data": "2026-12-05",
+        "metodo": "curl",
+        "http": 200,
+        "checks": [
+          {
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/1-introduction",
+            "prova": "licenca",
+            "http": 200,
+            "ok": true
+          },
+          {
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/1-introduction",
+            "prova": "topico",
+            "http": 200,
+            "ok": true
+          },
+          {
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/1-introduction",
+            "prova": "topico",
+            "http": 200,
+            "ok": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "C02",
+      "titulo": "MeSH (Medical Subject Headings)",
+      "autores_organizacao": "U.S. National Library of Medicine (NLM)",
+      "edicao_ano": "anual",
+      "idioma": "en (traduções em outros idiomas)",
+      "pais": "EUA",
+      "tipo": "vocabulário controlado",
+      "identificador": {
+        "url": "https://www.nlm.nih.gov/mesh/meshhome.html"
+      },
+      "topicos": {
+        "nervos_cranianos": {
+          "secao": "Descritor 'Cranial Nerves'",
+          "confirmado": true
+        }
+      },
+      "licenca": {
+        "nome": "nao-verificado",
+        "url": "https://www.nlm.nih.gov/web_policies.html",
+        "observacao": "Pendente: o texto bruto das páginas de política/termos do NLM não afirma a licença do MeSH (diz só que o NLM não dá aconselhamento jurídico). Não usar como aberto até confirmar.",
+        "confirmada": false
+      },
+      "uso": "a_confirmar",
+      "checks": [
+        {
+          "url": "https://id.nlm.nih.gov/mesh/lookup/descriptor?label=Cranial%20Nerves&match=exact",
+          "textos": [
+            "Cranial Nerves"
+          ],
+          "prova": "topico",
+          "topicos": [
+            "nervos_cranianos"
+          ]
+        }
+      ],
+      "verificado": {
+        "data": "2026-12-05",
+        "metodo": "curl",
+        "http": 200,
+        "checks": [
+          {
+            "url": "https://id.nlm.nih.gov/mesh/lookup/descriptor?label=Cranial%20Nerves&match=exact",
+            "prova": "topico",
+            "http": 200,
+            "ok": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "C03",
+      "titulo": "NCBI Bookshelf (livros individuais, p.ex. StatPearls)",
+      "autores_organizacao": "NCBI/NLM",
+      "edicao_ano": "contínua",
+      "idioma": "en",
+      "pais": "EUA",
+      "tipo": "repositório de livros",
+      "identificador": {
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK470353/"
+      },
+      "topicos": {},
+      "licenca": {
+        "nome": "nao-verificado (a licença é por livro; só CC BY entra)",
+        "url": null,
+        "observacao": "Pendente: o site devolve página de reCAPTCHA a clientes automatizados, então o texto de licença não foi lido. Nenhum livro foi confirmado como CC BY. Não usar até o conselho conferir livro a livro.",
+        "confirmada": false
+      },
+      "uso": "a_confirmar",
+      "checks": [
+        {
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK470353/",
+          "textos": [
+            "Creative Commons"
+          ],
+          "prova": "licenca"
+        }
+      ],
+      "verificado": {
+        "data": "2026-12-05",
+        "metodo": "nao-verificado",
+        "http": 200,
+        "checks": [
+          {
+            "url": "https://www.ncbi.nlm.nih.gov/books/NBK470353/",
+            "prova": "licenca",
+            "http": 200,
+            "ok": false
+          }
+        ]
+      }
+    }
+  ],
+  "validado_em": "2026-12-05"
+}

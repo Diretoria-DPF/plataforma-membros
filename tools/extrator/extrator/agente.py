@@ -17,6 +17,7 @@ from __future__ import annotations
 
 import json
 import re
+import threading
 from urllib.parse import urldefrag, urlparse
 
 SISTEMA = """Você ajuda um robô de pesquisa a escolher links numa página, para uma base de estudo de Farmácia.
@@ -76,7 +77,8 @@ def escolher(rodizio, colecao: dict, pagina_titulo: str, opcoes: list[dict], n: 
 
 
 class Agenda:
-    """Fila de páginas do agente: (url, profundidade), sem repetir, com teto de páginas."""
+    """Fila de páginas do agente: (url, profundidade), sem repetir, com teto de páginas. Segura para várias threads:
+    a escolha de links pela IA (lenta) acontece fora do lock; `adicionar` (rápido) decide o que entra, na ordem certa."""
 
     def __init__(self, iniciais: list[str], colecao: dict, profundidade: int = 2, por_pagina: int = 5, limite: int = 50):
         self.fila = [(urldefrag(u)[0], 0) for u in iniciais]
@@ -86,21 +88,36 @@ class Agenda:
         self.por_pagina = max(1, min(int(por_pagina), 10))
         self.limite = max(1, int(limite))
         self.visitadas = 0
+        self._trava = threading.Lock()
 
     def proxima(self):
-        if not self.fila or self.visitadas >= self.limite:
-            return None
-        self.visitadas += 1
-        return self.fila.pop(0)
+        with self._trava:
+            if not self.fila or self.visitadas >= self.limite:
+                return None
+            self.visitadas += 1
+            return self.fila.pop(0)
+
+    def escolher_links(self, rodizio, colecao: dict, conteudo, prof: int) -> list[str]:
+        """Parte lenta (chama a IA): links que a IA quer seguir a partir da página. Não altera a fila."""
+        with self._trava:
+            if prof >= self.profundidade or self.visitadas + len(self.fila) >= self.limite:
+                return []  # o total enfileirado só cresce: se já estourou agora, estoura também na hora de adicionar
+            opcoes = candidatos(getattr(conteudo, "links", []), self.dominios, self.vistos)
+            vagas = min(self.por_pagina, self.limite - self.visitadas - len(self.fila))
+        return escolher(rodizio, colecao, getattr(conteudo, "titulo", ""), opcoes, vagas)
+
+    def adicionar(self, novos: list[str], prof: int) -> list[str]:
+        """Parte rápida: entra no fim da fila o que ainda não foi visto, até o teto de páginas."""
+        entrou = []
+        with self._trava:
+            for u in novos:
+                if u in self.vistos or self.visitadas + len(self.fila) >= self.limite:
+                    continue
+                self.vistos.add(u)
+                self.fila.append((u, prof + 1))
+                entrou.append(u)
+        return entrou
 
     def seguir(self, rodizio, colecao: dict, conteudo, prof: int) -> list[str]:
         """Depois de ler uma página: a IA escolhe os próximos links, que entram no fim da fila."""
-        if prof >= self.profundidade or self.visitadas + len(self.fila) >= self.limite:
-            return []
-        opcoes = candidatos(getattr(conteudo, "links", []), self.dominios, self.vistos)
-        vagas = min(self.por_pagina, self.limite - self.visitadas - len(self.fila))
-        novos = escolher(rodizio, colecao, getattr(conteudo, "titulo", ""), opcoes, vagas)
-        for u in novos:
-            self.vistos.add(u)
-            self.fila.append((u, prof + 1))
-        return novos
+        return self.adicionar(self.escolher_links(rodizio, colecao, conteudo, prof), prof)
