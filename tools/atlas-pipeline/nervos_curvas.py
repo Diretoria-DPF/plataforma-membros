@@ -52,6 +52,7 @@ _PADRAO_EXCLUIDO = re.compile(
     re.IGNORECASE,
 )
 _PADRAO_LADO = re.compile(r"[._][LlRr]$")
+_PADRAO_ROMANO = re.compile(r"\s*\((?:i{1,3}|iv|vi{0,3}|ix|xi{0,2}|x)\)$")
 
 
 def normalizar_nome(nome):
@@ -61,6 +62,13 @@ def normalizar_nome(nome):
         n = n[: -len(SUFIXO_CURVA)]
     n = _PADRAO_LADO.sub("", n)
     return re.sub(r"\s+", " ", n).strip().lower()
+
+
+def chave_comparacao(nome):
+    """Nome so para cruzar com relacoes.json: sem algarismo romano do par craniano
+    ('abducens nerve (vi)') e sem o artigo 'the'. Nao altera o nome da malha."""
+    n = _PADRAO_ROMANO.sub("", normalizar_nome(nome))
+    return re.sub(r"\bthe\s+", "", n)
 
 
 def parece_nervo(nome):
@@ -144,17 +152,18 @@ def cobertura_relacoes(nomes_convertidos, nos):
     """Cruza os nomes convertidos com relacoes.json. Devolve
     {'com_3d': [id,...], 'sem_3d': [id,...], 'convertidos_fora_das_relacoes': [nome,...]}.
     So conta nos de nivel nervo/ramo/plexo/tronco/divisao/fasciculo/ganglio/raiz/par craniano."""
-    conv = {normalizar_nome(n) for n in nomes_convertidos}
+    conv = {chave_comparacao(n) for n in nomes_convertidos}
     niveis = {"par craniano", "nervo", "ramo", "plexo", "tronco", "divisão", "fascículo", "gânglio", "raiz"}
     com, sem, vistos = [], [], set()
     for no in nos or []:
         if no.get("nivel") not in niveis:
             continue
-        en = normalizar_nome(no.get("nome_en"))
+        en = chave_comparacao(no.get("nome_en"))
         if en and en in conv:
             com.append(no["id"])
             vistos.add(en)
         else:
             sem.append(no["id"])
-    fora = sorted(n for n in conv if n not in vistos and n not in nomes_en_das_relacoes(nos))
+    conhecidos = {chave_comparacao(n) for n in nomes_en_das_relacoes(nos)}
+    fora = sorted(n for n in conv if n not in vistos and n not in conhecidos)
     return {"com_3d": com, "sem_3d": sem, "convertidos_fora_das_relacoes": fora}

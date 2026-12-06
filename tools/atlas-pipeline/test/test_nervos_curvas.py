@@ -75,6 +75,15 @@ class CoberturaTest(unittest.TestCase):
         self.assertIn("nome inventado nerve", cob["convertidos_fora_das_relacoes"])
         self.assertTrue(len(cob["sem_3d"]) > 0)
 
+    def test_cobertura_ignora_algarismo_romano_e_artigo(self):
+        nos = [
+            {"id": "nc-06", "nivel": "par craniano", "nome_en": "abducens nerve"},
+            {"id": "pb-x", "nivel": "ramo", "nome_en": "palmar branch of the median nerve"},
+        ]
+        r = nc.cobertura_relacoes(["Abducens nerve (VI).l", "Palmar branch of median nerve.r"], nos)
+        self.assertEqual(r["com_3d"], ["nc-06", "pb-x"])
+        self.assertEqual(r["convertidos_fora_das_relacoes"], [])
+
 
 if __name__ == "__main__":
     unittest.main()
