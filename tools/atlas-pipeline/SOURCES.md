@@ -736,3 +736,7 @@ para os órgãos do HRA, e cada órgão do HRA sai marcado com `aligned: false`
 no `manifest.json`. O ICP (alinhamento automático por erro < 5 mm, plano
 §3.4) é tarefa da v2; nesta fase os órgãos do HRA aparecem na visão
 "Detalhe do órgão" (fora do corpo), como o plano já previa como caminho v1.
+
+## 9. Nervos: conversão das curvas do Z-Anatomy (05/12/2026)
+
+Decisão do dono: usar o Z-Anatomy (CC BY-SA 4.0) e converter em malha as curvas de nervo, plexo e gânglio (155 curvas; o exportador só levava malhas). Mesma fonte, mesmo `License.txt` e mesma atribuição de sempre; nenhuma fonte nova. Detalhes, comando e plano B: `docs/atlas-conteudo/nervos/CONVERSAO_NERVOS.md`. Orçamento do `nervoso` (LOD0) passou de 3 para 4 MiB em `budgets.json`.
