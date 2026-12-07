@@ -21,7 +21,7 @@
   'use strict';
 
   var CACHE_PREFIX = 'laift-blog-';
-  var CACHE_NAME = CACHE_PREFIX + 'v3'; // v3: tela de falha (/erro) no precache; v2: marca de 336 px (MOB-05)
+  var CACHE_NAME = CACHE_PREFIX + 'v4'; // v4: tema vermelho no CSS das campanhas; v3: tela de falha (/erro) no precache; v2: marca de 336 px (MOB-05)
   var PAGINA_OFFLINE = '/blog/404.html';
   // Tela de falha pela URL LIMPA (/erro): no Cloudflare, /erro.html responde 307 para /erro (ver sw.js).
   var PAGINA_ERRO = '/erro';

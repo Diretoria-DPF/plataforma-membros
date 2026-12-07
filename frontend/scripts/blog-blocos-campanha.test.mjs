@@ -148,6 +148,7 @@ test('exporta os 8 tipos de bloco e a lista de hosts de fontes', () => {
     'sumario', 'painel', 'deck', 'comparativo', 'guia', 'faixas', 'habitos', 'referencias',
   ]);
   assert.ok(campanha.HOSTS_FONTES.includes('www.gov.br'));
+  assert.ok(campanha.HOSTS_FONTES.includes('saude.salvador.ba.gov.br'));
 });
 
 test('formatarNumero segue o padrão pt-BR', () => {
