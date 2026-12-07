@@ -18,9 +18,9 @@ Use SOMENTE o conteúdo fornecido. Não invente valores, datas, doses, nomes nem
 Todo número que você escrever precisa aparecer literalmente no conteúdo. Sem rota de síntese nem preparo.
 Responda só com JSON válido no formato:
 {"nome": string, "etiquetas": [string], "campos": {<campo>: {"valor": ..., "trecho": string}}, "resumo": string}
-- nome: nome padronizado do item em português (nomenclatura técnica).
+- nome: OBRIGATÓRIO, nunca vazio. Nome padronizado do item em português (nomenclatura técnica); se o conteúdo não trouxer um melhor, use o título da página.
 - etiquetas: 3 a 8 etiquetas curtas em português (tema, classe, módulo da plataforma).
-- campos: só os campos pedidos que existem no conteúdo; "trecho" é a frase do conteúdo de onde o valor saiu.
+- campos: só os campos pedidos que existem no conteúdo; "trecho" é a frase do conteúdo de onde o valor saiu. Os campos marcados (OBRIGATÓRIO) devem sempre vir preenchidos; se não houver valor melhor, use o título da página.
 - resumo: 2 ou 3 frases didáticas em português."""
 
 _NUM = re.compile(r"\d+(?:[.,]\d+)?")
@@ -54,7 +54,7 @@ def texto_para_ia(conteudo) -> str:
 
 
 def montar_pedido(colecao: dict, conteudo) -> list[dict]:
-    campos = "\n".join(f"- {c['nome']}: {c.get('descricao', '')}" for c in colecao.get("campos", []))
+    campos = "\n".join(f"- {c['nome']}{' (OBRIGATÓRIO)' if c.get('obrigatorio') else ''}: {c.get('descricao', '')}" for c in colecao.get("campos", []))
     corpo = (f"Coleção: {colecao['nome']} — {colecao.get('descricao', '')}\nCampos pedidos:\n{campos}\n\n"
              f"URL: {conteudo.url}\nTítulo: {conteudo.titulo}\n\nConteúdo:\n{texto_para_ia(conteudo)}")
     if conteudo.campos:
@@ -62,18 +62,30 @@ def montar_pedido(colecao: dict, conteudo) -> list[dict]:
     return [{"role": "system", "content": SISTEMA}, {"role": "user", "content": corpo}]
 
 
-def validar(bruto: str, colecao: dict, fonte_texto: str) -> dict:
-    """{ok, item} ou {ok: False, motivo}."""
+CAMPOS_DO_TITULO = ("nome", "titulo")  # obrigatório ausente que o título da página resolve sem gastar outra chamada de IA
+
+
+def validar(bruto: str, colecao: dict, fonte_texto: str, titulo: str = "") -> dict:
+    """{ok, item} ou {ok: False, motivo}. `titulo` (da página) completa nome/título obrigatório que a IA esqueceu."""
+    titulo = (titulo or "").strip()
+    if titulo:
+        fonte_texto = f"{fonte_texto} {titulo}"
     try:
         m = re.search(r"\{[\s\S]*\}", bruto or "")
         j = json.loads(m.group(0) if m else bruto)
     except (ValueError, AttributeError):
         return {"ok": False, "motivo": "JSON inválido"}
-    if not isinstance(j, dict) or not str(j.get("nome", "")).strip():
-        return {"ok": False, "motivo": "sem nome"}
+    if not isinstance(j, dict):
+        return {"ok": False, "motivo": "JSON inválido"}
+    if not str(j.get("nome") or "").strip():
+        if not titulo:
+            return {"ok": False, "motivo": "sem nome"}
+        j["nome"] = titulo
     permitidos = {c["nome"] for c in colecao.get("campos", [])}
     campos = {k: v for k, v in (j.get("campos") or {}).items() if k in permitidos and isinstance(v, dict) and "valor" in v}
     for c in colecao.get("campos", []):
+        if c.get("obrigatorio") and c["nome"] not in campos and titulo and c["nome"] in CAMPOS_DO_TITULO:
+            campos[c["nome"]] = {"valor": titulo, "trecho": titulo}
         if c.get("obrigatorio") and c["nome"] not in campos:
             return {"ok": False, "motivo": f"campo obrigatório ausente: {c['nome']}"}
     escrito = json.dumps({"n": j.get("nome"), "c": {k: v.get("valor") for k, v in campos.items()}, "r": j.get("resumo")}, ensure_ascii=False)
@@ -87,14 +99,22 @@ def validar(bruto: str, colecao: dict, fonte_texto: str) -> dict:
 
 
 def estruturar(rodizio, colecao: dict, conteudo) -> dict:
-    """Chama a IA (rodízio de chaves) e valida; uma nova tentativa com o motivo da reprovação."""
+    """Chama a IA (rodízio de chaves) e valida; a nova tentativa leva o motivo da reprovação e vai, de preferência, para
+    OUTRO provedor/modelo (o que reprovou provavelmente erra de novo no mesmo)."""
     msgs = montar_pedido(colecao, conteudo)
     motivo = ""
+    evitar_prov: set = set()
+    evitar_mod: set = set()
     for _ in range(2):
-        r = rodizio.chat(msgs)
-        v = validar(r["conteudo"], colecao, conteudo.texto)
+        extra = {"evitar_provedores": evitar_prov, "evitar_modelos": evitar_mod} if evitar_prov or evitar_mod else {}
+        r = rodizio.chat(msgs, **extra)
+        v = validar(r["conteudo"], colecao, conteudo.texto, getattr(conteudo, "titulo", ""))
         if v["ok"]:
             return {**v["item"], "ia": {"modelo": r["modelo"], "chave": r["chave"]}, "status": "em_revisao"}
         motivo = v["motivo"]
-        msgs = msgs + [{"role": "assistant", "content": r["conteudo"]}, {"role": "user", "content": f"Resposta reprovada: {motivo}. Refaça seguindo as regras."}]
+        if r.get("provedor"):
+            evitar_prov.add(r["provedor"])
+        if r.get("modelo"):
+            evitar_mod.add(r["modelo"])
+        msgs = msgs + [{"role": "assistant", "content": r["conteudo"]}, {"role": "user", "content": f"Resposta reprovada: {motivo}. Refaça seguindo as regras; os campos obrigatórios (nome e os marcados OBRIGATÓRIO) devem existir: na dúvida, use o título da página."}]
     raise ValueError(f"IA reprovada duas vezes: {motivo}")

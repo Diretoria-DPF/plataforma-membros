@@ -1,0 +1,66 @@
+{
+  "_leia": "Rodada 2 do Atlas nervoso: uma URL por gene (UniProt), neurotransmissores (ChEBI), via (Reactome) e . Só licenças abertas e comerciáveis.",
+  "pedido": 10,
+  "colecao": "atlas-nervoso",
+  "fonte": "uniprot",
+  "urls": [
+    "https://rest.uniprot.org/uniprotkb/search?query=gene_exact:ACHE+AND+organism_id:9606+AND+reviewed:true&format=json&fields=accession,gene_names,protein_name,cc_function,cc_subcellular_location,cc_tissue_specificity&size=1",
+    "https://rest.uniprot.org/uniprotkb/search?query=gene_exact:BCHE+AND+organism_id:9606+AND+reviewed:true&format=json&fields=accession,gene_names,protein_name,cc_function,cc_subcellular_location,cc_tissue_specificity&size=1",
+    "https://rest.uniprot.org/uniprotkb/search?query=gene_exact:MAOA+AND+organism_id:9606+AND+reviewed:true&format=json&fields=accession,gene_names,protein_name,cc_function,cc_subcellular_location,cc_tissue_specificity&size=1",
+    "https://rest.uniprot.org/uniprotkb/search?query=gene_exact:MAOB+AND+organism_id:9606+AND+reviewed:true&format=json&fields=accession,gene_names,protein_name,cc_function,cc_subcellular_location,cc_tissue_specificity&size=1",
+    "https://rest.uniprot.org/uniprotkb/search?query=gene_exact:COMT+AND+organism_id:9606+AND+reviewed:true&format=json&fields=accession,gene_names,protein_name,cc_function,cc_subcellular_location,cc_tissue_specificity&size=1",
+    "https://rest.uniprot.org/uniprotkb/search?query=gene_exact:TH+AND+organism_id:9606+AND+reviewed:true&format=json&fields=accession,gene_names,protein_name,cc_function,cc_subcellular_location,cc_tissue_specificity&size=1",
+    "https://rest.uniprot.org/uniprotkb/search?query=gene_exact:DDC+AND+organism_id:9606+AND+reviewed:true&format=json&fields=accession,gene_names,protein_name,cc_function,cc_subcellular_location,cc_tissue_specificity&size=1",
+    "https://rest.uniprot.org/uniprotkb/search?query=gene_exact:CHAT+AND+organism_id:9606+AND+reviewed:true&format=json&fields=accession,gene_names,protein_name,cc_function,cc_subcellular_location,cc_tissue_specificity&size=1",
+    "https://rest.uniprot.org/uniprotkb/search?query=gene_exact:GAD1+AND+organism_id:9606+AND+reviewed:true&format=json&fields=accession,gene_names,protein_name,cc_function,cc_subcellular_location,cc_tissue_specificity&size=1",
+    "https://rest.uniprot.org/uniprotkb/search?query=gene_exact:SLC6A4+AND+organism_id:9606+AND+reviewed:true&format=json&fields=accession,gene_names,protein_name,cc_function,cc_subcellular_location,cc_tissue_specificity&size=1",
+    "https://rest.uniprot.org/uniprotkb/search?query=gene_exact:SLC6A3+AND+organism_id:9606+AND+reviewed:true&format=json&fields=accession,gene_names,protein_name,cc_function,cc_subcellular_location,cc_tissue_specificity&size=1",
+    "https://rest.uniprot.org/uniprotkb/search?query=gene_exact:GABRA1+AND+organism_id:9606+AND+reviewed:true&format=json&fields=accession,gene_names,protein_name,cc_function,cc_subcellular_location,cc_tissue_specificity&size=1",
+    "https://rest.uniprot.org/uniprotkb/search?query=gene_exact:GRIN1+AND+organism_id:9606+AND+reviewed:true&format=json&fields=accession,gene_names,protein_name,cc_function,cc_subcellular_location,cc_tissue_specificity&size=1",
+    "https://rest.uniprot.org/uniprotkb/search?query=gene_exact:GRIA2+AND+organism_id:9606+AND+reviewed:true&format=json&fields=accession,gene_names,protein_name,cc_function,cc_subcellular_location,cc_tissue_specificity&size=1",
+    "https://rest.uniprot.org/uniprotkb/search?query=gene_exact:CHRNA7+AND+organism_id:9606+AND+reviewed:true&format=json&fields=accession,gene_names,protein_name,cc_function,cc_subcellular_location,cc_tissue_specificity&size=1",
+    "https://rest.uniprot.org/uniprotkb/search?query=gene_exact:CHRM1+AND+organism_id:9606+AND+reviewed:true&format=json&fields=accession,gene_names,protein_name,cc_function,cc_subcellular_location,cc_tissue_specificity&size=1",
+    "https://rest.uniprot.org/uniprotkb/search?query=gene_exact:CHRM2+AND+organism_id:9606+AND+reviewed:true&format=json&fields=accession,gene_names,protein_name,cc_function,cc_subcellular_location,cc_tissue_specificity&size=1",
+    "https://rest.uniprot.org/uniprotkb/search?query=gene_exact:DRD2+AND+organism_id:9606+AND+reviewed:true&format=json&fields=accession,gene_names,protein_name,cc_function,cc_subcellular_location,cc_tissue_specificity&size=1",
+    "https://rest.uniprot.org/uniprotkb/search?query=gene_exact:HTR2A+AND+organism_id:9606+AND+reviewed:true&format=json&fields=accession,gene_names,protein_name,cc_function,cc_subcellular_location,cc_tissue_specificity&size=1",
+    "https://rest.uniprot.org/uniprotkb/search?query=gene_exact:HTR1A+AND+organism_id:9606+AND+reviewed:true&format=json&fields=accession,gene_names,protein_name,cc_function,cc_subcellular_location,cc_tissue_specificity&size=1",
+    "https://rest.uniprot.org/uniprotkb/search?query=gene_exact:ADRB1+AND+organism_id:9606+AND+reviewed:true&format=json&fields=accession,gene_names,protein_name,cc_function,cc_subcellular_location,cc_tissue_specificity&size=1",
+    "https://rest.uniprot.org/uniprotkb/search?query=gene_exact:ADRA2A+AND+organism_id:9606+AND+reviewed:true&format=json&fields=accession,gene_names,protein_name,cc_function,cc_subcellular_location,cc_tissue_specificity&size=1",
+    "https://rest.uniprot.org/uniprotkb/search?query=gene_exact:SCN1A+AND+organism_id:9606+AND+reviewed:true&format=json&fields=accession,gene_names,protein_name,cc_function,cc_subcellular_location,cc_tissue_specificity&size=1",
+    "https://rest.uniprot.org/uniprotkb/search?query=gene_exact:SCN8A+AND+organism_id:9606+AND+reviewed:true&format=json&fields=accession,gene_names,protein_name,cc_function,cc_subcellular_location,cc_tissue_specificity&size=1",
+    "https://rest.uniprot.org/uniprotkb/search?query=gene_exact:KCNQ2+AND+organism_id:9606+AND+reviewed:true&format=json&fields=accession,gene_names,protein_name,cc_function,cc_subcellular_location,cc_tissue_specificity&size=1",
+    "https://rest.uniprot.org/uniprotkb/search?query=gene_exact:OPRM1+AND+organism_id:9606+AND+reviewed:true&format=json&fields=accession,gene_names,protein_name,cc_function,cc_subcellular_location,cc_tissue_specificity&size=1",
+    "https://rest.uniprot.org/uniprotkb/search?query=gene_exact:SLC17A7+AND+organism_id:9606+AND+reviewed:true&format=json&fields=accession,gene_names,protein_name,cc_function,cc_subcellular_location,cc_tissue_specificity&size=1",
+    "https://rest.uniprot.org/uniprotkb/search?query=gene_exact:DBH+AND+organism_id:9606+AND+reviewed:true&format=json&fields=accession,gene_names,protein_name,cc_function,cc_subcellular_location,cc_tissue_specificity&size=1",
+    "https://rest.uniprot.org/uniprotkb/search?query=gene_exact:PNMT+AND+organism_id:9606+AND+reviewed:true&format=json&fields=accession,gene_names,protein_name,cc_function,cc_subcellular_location,cc_tissue_specificity&size=1",
+    "https://rest.uniprot.org/uniprotkb/search?query=gene_exact:TPH2+AND+organism_id:9606+AND+reviewed:true&format=json&fields=accession,gene_names,protein_name,cc_function,cc_subcellular_location,cc_tissue_specificity&size=1"
+  ],
+  "limite": 120,
+  "extras": [
+    {
+      "colecao": "atlas-nervoso",
+      "fonte": "chebi",
+      "urls": [
+        "https://www.ebi.ac.uk/chebi/backend/api/public/compound/CHEBI:15355/",
+        "https://www.ebi.ac.uk/chebi/backend/api/public/compound/CHEBI:18243/",
+        "https://www.ebi.ac.uk/chebi/backend/api/public/compound/CHEBI:28790/",
+        "https://www.ebi.ac.uk/chebi/backend/api/public/compound/CHEBI:16865/",
+        "https://www.ebi.ac.uk/chebi/backend/api/public/compound/CHEBI:18357/",
+        "https://www.ebi.ac.uk/chebi/backend/api/public/compound/CHEBI:15428/",
+        "https://www.ebi.ac.uk/chebi/backend/api/public/compound/CHEBI:18295/",
+        "https://www.ebi.ac.uk/chebi/backend/api/public/compound/CHEBI:16015/"
+      ]
+    },
+    {
+      "colecao": "atlas-nervoso",
+      "fonte": "reactome",
+      "urls": [
+        "https://reactome.org/ContentService/data/query/R-HSA-112316",
+        "https://reactome.org/ContentService/data/query/R-HSA-112315",
+        "https://reactome.org/ContentService/data/query/R-HSA-112314",
+        "https://reactome.org/ContentService/data/query/R-HSA-112311"
+      ]
+    }
+  ],
+  "agenda": "semanal"
+}

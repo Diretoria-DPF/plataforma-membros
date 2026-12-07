@@ -18,10 +18,10 @@ body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, san
 .cs-rotulo { display: block; font-weight: 600; margin: 0 0 6px; }
 .cs-entrada { width: 100%; min-height: 48px; padding: 8px 12px; border: 1px solid var(--cs-borda); border-radius: 10px; background: var(--cs-card); color: var(--cs-texto); font: inherit; font-size: 1rem; }
 .cs-filtros { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0 4px; }
-.cs-filtro, .cs-btn { min-height: 44px; padding: 8px 14px; border: 1px solid var(--cs-borda); border-radius: 999px; background: var(--cs-card); color: var(--cs-texto); font: inherit; cursor: pointer; }
-.cs-filtro[aria-pressed="true"], .cs-btn.cs-principal { background: var(--cs-acento); color: var(--cs-fundo); border-color: var(--cs-acento); }
+.cs-filtro, .cs-flag, .cs-btn { min-height: 44px; padding: 8px 14px; border: 1px solid var(--cs-borda); border-radius: 999px; background: var(--cs-card); color: var(--cs-texto); font: inherit; cursor: pointer; }
+.cs-filtro[aria-pressed="true"], .cs-flag[aria-pressed="true"], .cs-btn.cs-principal { background: var(--cs-acento); color: var(--cs-fundo); border-color: var(--cs-acento); }
 .cs-btn { border-radius: 10px; text-decoration: none; display: inline-flex; align-items: center; }
-.cs-filtro:focus-visible, .cs-btn:focus-visible, .cs-item:focus-visible, .cs-entrada:focus-visible, .cs-ficha:focus-visible { outline: 3px solid var(--cs-acento); outline-offset: 2px; }
+.cs-filtro:focus-visible, .cs-flag:focus-visible, .cs-btn:focus-visible, .cs-item:focus-visible, .cs-entrada:focus-visible, .cs-ficha:focus-visible { outline: 3px solid var(--cs-acento); outline-offset: 2px; }
 .cs-resultados { list-style: none; padding: 0; margin: 8px 0 16px; display: grid; gap: 10px; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); }
 .cs-item { width: 100%; height: 100%; min-height: 96px; text-align: left; padding: 8px; border: 1px solid var(--cs-borda); border-radius: 12px; background: var(--cs-card); color: var(--cs-texto); font: inherit; cursor: pointer; display: flex; gap: 10px; align-items: center; }
 .cs-item-figura { flex: 0 0 84px; height: 84px; border-radius: 10px; background: var(--cs-fundo); display: grid; place-items: center; overflow: hidden; position: relative; }
@@ -67,3 +67,9 @@ body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, san
 @media (max-width: 480px) { .cs-tabela th { width: 42%; } }
 @media (prefers-reduced-motion: no-preference) { .cs-filtro, .cs-item, .cs-btn { transition: background-color 0.15s, border-color 0.15s; } }
 [hidden] { display: none !important; }
+
+.cs-ordem { display: inline-flex; align-items: center; gap: 8px; margin-left: auto; }
+.cs-ordem .cs-entrada { width: auto; min-height: 44px; }
+#csMais { margin: 12px 0; }
+.cs-alvos-lista ul { margin: 2px 0 6px; }
+.cs-atlas { color: var(--cs-destaque, inherit); font-weight: 600; }

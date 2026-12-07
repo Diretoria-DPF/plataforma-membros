@@ -37,6 +37,25 @@ async function cenario(viewport, theme, capturar) {
     await page.waitForFunction(() => /substâncias no catálogo/.test(document.getElementById('csStatus').textContent), null, { timeout: 15000 });
     const total = await page.evaluate(() => Number(document.getElementById('csStatus').textContent.replace(/\D/g, '')));
     check(total >= 5000, `${rotulo}: índice com ${total} substâncias`);
+    // Filtros por tipo de dado, ordem A a Z e "mostrar mais".
+    const num = (t) => Number(String(t).replace(/\D/g, ''));
+    await page.click('.cs-flag[data-flag="3"]');
+    const com3d = await page.evaluate(() => document.getElementById('csStatus').textContent);
+    await page.click('.cs-flag[data-flag="r"]');
+    const rename3d = await page.evaluate(() => document.getElementById('csStatus').textContent);
+    check(num(com3d) > 1000 && num(rename3d) > 0 && num(rename3d) < num(com3d), `${rotulo}: filtros combinam (${com3d} / ${rename3d})`);
+    await page.selectOption('#csOrdem', 'nome');
+    const nomes = await page.evaluate(() => [...document.querySelectorAll('.cs-item-nome')].map((e) => e.textContent));
+    check(nomes.length > 1 && nomes.every((n, i) => !i || nomes[i - 1].localeCompare(n, 'pt-BR') <= 0), `${rotulo}: ordem A a Z`);
+    await page.click('.cs-flag[data-flag="3"]');
+    await page.click('.cs-flag[data-flag="r"]');
+    await page.click('.cs-flag[data-flag="3"]');
+    const qtdAntes = await page.evaluate(() => document.querySelectorAll("#csResultados li").length);
+    await page.click('#csMais');
+    const qtdDepois = await page.evaluate(() => document.querySelectorAll("#csResultados li").length);
+    check(qtdDepois > qtdAntes, `${rotulo}: mostrar mais (${qtdAntes} para ${qtdDepois})`);
+    await page.click('.cs-flag[data-flag="3"]');
+    await page.selectOption('#csOrdem', '');
 
     await page.fill('#csTermo', 'paracetamol');
     await page.waitForFunction(() => document.getElementById('csStatus').textContent.indexOf('paracetamol') !== -1);
@@ -98,6 +117,22 @@ async function cenario(viewport, theme, capturar) {
     check(links.every((l) => l.alt >= 44), `${rotulo}: links das fontes com 44 px`);
     check(/Citação: Cirino T/.test(fisico), `${rotulo}: citação pedida pelos autores do conjunto`);
     check(!/planejad|proposta|pendente/i.test(fisico), `${rotulo}: nenhum termo de bastidor na ficha`);
+    // Alvos: diazepam (mecanismo ChEMBL com UniProt, também no Atlas) mostra a seção; água para injetáveis não mostra nada.
+    await page.goto(baseUrl + 'modulos/laboratorio/substancias/index.html?id=AAOVKJBEBIDNHE-UHFFFAOYSA-N');
+    await page.waitForSelector('#csFicha:not([hidden]) h2');
+    await page.click('#csTodos > summary');
+    await page.waitForSelector('#csAlvos:not([hidden])', { timeout: 15000 });
+    const alvos = await page.textContent('#csAlvos');
+    check(/Alvos/.test(alvos) && /ação: /.test(alvos) && /UniProt [A-Z0-9]{6}/.test(alvos) && /gene [A-Z0-9]+/.test(alvos), `${rotulo}: Alvos com ação, gene e UniProt`);
+    check(/Também no Atlas \(sistema nervoso\)/.test(alvos) && !(await page.$('#csAlvos a')), `${rotulo}: indicador do Atlas, sem link`);
+    check(/CC BY-SA 3\.0/.test(alvos) && /Conteúdo de referência automático/.test(alvos), `${rotulo}: Alvos com fonte, licença e aviso`);
+    check(!/revisad|em revisão|planejad|proposta|pendente/i.test(alvos), `${rotulo}: Alvos sem termo de bastidor`);
+    const largura = await page.evaluate(() => ({ sw: document.documentElement.scrollWidth, cw: document.documentElement.clientWidth }));
+    check(largura.sw <= largura.cw, `${rotulo}: Alvos sem rolagem horizontal (${largura.sw}/${largura.cw})`);
+    await page.goto(baseUrl + 'modulos/laboratorio/substancias/index.html?id=XLYOFNOQVPJJNP-UHFFFAOYSA-N');
+    await page.waitForSelector('#csFicha:not([hidden]) h2');
+    await page.waitForTimeout(800);
+    check((await page.$('#csAlvos')) === null, `${rotulo}: sem mecanismo, nenhuma seção Alvos`);
     check(csp.length === 0, `${rotulo}: sem violação de CSP (${csp.join(' | ')})`);
     if (capturar) {
       fs.mkdirSync(SAIDA, { recursive: true });

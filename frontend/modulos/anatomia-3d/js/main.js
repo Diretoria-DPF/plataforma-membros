@@ -40,6 +40,7 @@ import { mergeLayers } from './ui/content-merge.js';
 import { createInfoCard, publicSummary } from './ui/infocard.js';
 import { createLayersPanel } from './ui/layers-panel.js';
 import { mountExplode } from './ui/explode-entry.js';
+import { mountArvoreNervos } from './ui/arvore-nervos-entry.js';
 import { linkLegacy } from './ui/legacy-link.js';
 import { ATLAS_FLAGS } from './core/flags.js';
 import { createProgressBar } from './ui/progress-bar.js';
@@ -461,6 +462,7 @@ async function boot() {
       THREE: T,
       getLabel: (sid) => labelFor(sid),
       groupOf: (sid) => labelGroupOf(sid),
+      slow: ['weak-cpu', 'save-data', 'very-slow'].includes(classifyDevice()),
     });
   } catch (e) {
     // js/engine/labels.js ainda pode exigir opções que este orquestrador
@@ -535,6 +537,7 @@ async function boot() {
     } catch (e) { if (e && e.name === 'AbortError') return ''; }
     try { await navigator.clipboard.writeText(url); return 'Link copiado.'; } catch (e) { return `Copie o link: ${url}`; }
   }
+  const molecularCache = new Map();
   // ---- Ficha (infocard) — inspetor (tablet/desktop) e painel (celular) ----
   const infocard = createInfoCard(getSlot('inspector') || document.getElementById('atlas-inspector'), {
     isPinned: async (sid) => {
@@ -553,6 +556,10 @@ async function boot() {
       if (action === 'prev' || action === 'next') stepInSystem(sid, action === 'next' ? 1 : -1);
     },
     tts: ATLAS_FLAGS.tts,
+    loadMolecular: (system) => {
+      if (!molecularCache.has(system)) molecularCache.set(system, fetchJson(`${CONTENT_BASE}molecular/${system}.json`).catch((e) => { molecularCache.delete(system); throw e; }));
+      return molecularCache.get(system);
+    },
   });
 
   // ---- Navegação na ficha (PR 3.1.8/3.1.9) ----
@@ -754,12 +761,20 @@ async function boot() {
     bus,
     store: storeApi,
     unavailable: () => storeGet().unavailableSystems,
+    storage: (() => { try { return window.localStorage; } catch (e) { return null; } })(),
   });
   registerPanel('layers', layersPanelEl);
   // "Separar peças": só o ponto de entrada fica no boot; o resto carrega ao abrir.
   if (ATLAS_FLAGS.explode) {
     mountExplode({ registry, store: storeApi, bus, addTicker, requestRender, registerPanel, reducedMotion: prefersReducedMotion, onChange: () => { if (labels && labels.update) labels.update(); } });
   }
+
+  // ---- Árvore dos nervos (botão aparece com o sistema nervoso em uso) ----
+  mountArvoreNervos({
+    store: storeApi, contentStore, registerPanel, avisar: showNotice,
+    loadData: () => fetchJson(`${CONTENT_BASE}nervos/arvore.json`),
+    selecionar: (sid) => emit(EVENTS.STRUCTURE_SELECT, { sid, source: 'tree' }),
+  });
 
   // ---- Créditos ----
   let manifest = null;

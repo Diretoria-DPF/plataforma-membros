@@ -57,6 +57,16 @@ function runExpectFailure(cmd, args, opts = {}) {
   }
 }
 
+step('conversão de nervos (regras puras em Python, sem Blender)', () => {
+  const py = process.platform === 'win32' ? 'python' : 'python3';
+  try {
+    run(py, ['-I', '-m', 'unittest', 'discover', '-s', 'test', '-p', 'test_*.py']);
+  } catch (err) {
+    if (err.code === 'ENOENT') { console.warn('python não encontrado: teste de nervos pulado'); return; }
+    throw err;
+  }
+});
+
 fs.rmSync(WORK, { recursive: true, force: true });
 fs.mkdirSync(WORK, { recursive: true });
 

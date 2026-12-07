@@ -202,7 +202,7 @@ const zlib = require('zlib');
   const precache = files.filter((f) => /\.(js|css|html|wasm)$/.test(f)
     && f !== 'sw.js' && !/^(revisao\/|js\/revisao\/|vendor\/draco\/|data\/atlas\/fixtures\/|dev\/|scripts\/)/.test(f));
   precache.push('data/atlas/generated/structures.boot.json', 'data/atlas/generated/review-status.json',
-    'data/atlas/legacy/index.legacy.json', 'models/manifest.json', 'models/zanatomy/esqueletico.lod1.glb.gz');
+    'data/atlas/legacy/index.legacy.json', 'data/atlas/molecular/nervoso.json', 'data/atlas/nervos/arvore.json', 'models/manifest.json', 'models/zanatomy/esqueletico.lod1.glb.gz');
   // ../shared/ (identidade, safe-dom, tokens) é carregado pela página do atlas
   const SHARED = path.join(DIST, 'modulos', 'shared');
   for (const f of fs.readdirSync(SHARED)) if (/\.(js|css)$/.test(f)) precache.push(`../shared/${f}`);

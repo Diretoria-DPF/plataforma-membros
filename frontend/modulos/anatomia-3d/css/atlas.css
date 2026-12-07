@@ -217,6 +217,7 @@ button { font: inherit; }
   color: var(--module-accent);
 }
 .atlas-toolbar button:disabled { opacity: 0.4; }
+.atlas-toolbar button[hidden] { display: none; }
 
 /* Densidade da mini toolbar pela largura DISPONÍVEL DO CANVAS (não da
    viewport) — em tablet/desktop o canvas encolhe quando navegador/inspetor

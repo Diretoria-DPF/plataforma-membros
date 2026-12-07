@@ -101,5 +101,11 @@ def rodar(*, env=None, abrir=None, coletar=None, saida=print) -> dict:
     except Exception:  # noqa: BLE001 - lista de modelos é informativa
         modelos = {}
     uso = [{"id": k.ref, "chamadas": k.chamadas, "tokens": k.tokens, "erros": k.erros} for k in todas if getattr(k, "ref", None)]
+    if resumo["pedidos"]:
+        try:
+            from .cli import gravar_uso
+            gravar_uso(rodizio.uso())  # relatório do `status --uso`
+        except Exception:  # noqa: BLE001 - relatório é informativo
+            pass
     chamar_api("apiExtratorEstado", [token, {"modelos": {p: [m for m in ms if not m.startswith("(erro")] for p, ms in modelos.items()}, "uso": uso}], env=env, abrir=abrir)
     return resumo
