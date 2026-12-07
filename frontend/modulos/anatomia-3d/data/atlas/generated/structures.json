@@ -52797,6 +52797,5664 @@
     "namePt": "Retináculo extensor do punho"
   },
   {
+    "sid": "za:communicating-branch-of-median-nerve-with-ulnar-nerve-l",
+    "englishName": "(Communicating branch of median nerve with ulnar nerve)",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.24483363499276262,
+        0.8522595413418398,
+        0.025428710583653615
+      ],
+      "max": [
+        0.2591175590735622,
+        0.8678614338372911,
+        0.030613469865338545
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "(Ramo comunicante do nervo mediano com o nervo ulnar)"
+  },
+  {
+    "sid": "za:communicating-branch-of-median-nerve-with-ulnar-nerve-r",
+    "englishName": "(Communicating branch of median nerve with ulnar nerve)",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.2591175583042452,
+        0.8522595395334065,
+        0.025428559181552894
+      ],
+      "max": [
+        -0.24483363592622187,
+        0.8678614357486367,
+        0.030613319699380033
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "(Ramo comunicante do nervo mediano com o nervo ulnar)"
+  },
+  {
+    "sid": "za:abducens-nerve-vi-l",
+    "englishName": "Abducens nerve (VI)",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "l",
+    "bbox": {
+      "min": [
+        -0.0009199145146876891,
+        1.5732044919742731,
+        -0.017030584708055713
+      ],
+      "max": [
+        0.03397616621938053,
+        1.6027047786401905,
+        0.0483312310456878
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Nervo abducente (VI)"
+  },
+  {
+    "sid": "za:abducens-nerve-vi-r",
+    "englishName": "Abducens nerve (VI)",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.03397616621938053,
+        1.5732044907448544,
+        -0.01703059673309326
+      ],
+      "max": [
+        0.0009199145146876891,
+        1.6027047844441877,
+        0.048331234604120255
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Nervo abducente (VI)"
+  },
+  {
+    "sid": "za:accessory-nerve-xi-l",
+    "englishName": "Accessory nerve (XI)",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.0010703689888651308,
+        1.2895370839369187,
+        -0.1144516785195049
+      ],
+      "max": [
+        0.061622362849863124,
+        1.57185162456491,
+        0.013760323771981622
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Nervo acessório (XI)"
+  },
+  {
+    "sid": "za:accessory-nerve-xi-r",
+    "englishName": "Accessory nerve (XI)",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.06162235819943738,
+        1.289537027478218,
+        -0.11445165696360698
+      ],
+      "max": [
+        -0.001070371556798698,
+        1.5718516185879707,
+        0.013760368253966482
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Nervo acessório (XI)"
+  },
+  {
+    "sid": "za:anterior-branch-of-medial-antebrachial-cutaneous-nerve-l",
+    "englishName": "Anterior branch of medial antebrachial cutaneous nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.1871770877395874,
+        0.9288744888967662,
+        -0.01946618614063824
+      ],
+      "max": [
+        0.23747596454790154,
+        1.1645927972842514,
+        0.02260298917141395
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Ramo anterior do nervo cutâneo medial do antebraço"
+  },
+  {
+    "sid": "za:anterior-branch-of-medial-antebrachial-cutaneous-nerve-r",
+    "englishName": "Anterior branch of medial antebrachial cutaneous nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.23747599091895624,
+        0.9288744330406189,
+        -0.019466107582898656
+      ],
+      "max": [
+        -0.1871771201067348,
+        1.1645928397774696,
+        0.022603085281785423
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Ramo anterior do nervo cutâneo medial do antebraço"
+  },
+  {
+    "sid": "za:anterior-branch-of-obturator-nerve-l",
+    "englishName": "Anterior branch of obturator nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.017148381752326754,
+        0.556603385717402,
+        -0.015660824816624674
+      ],
+      "max": [
+        0.04834782359992001,
+        0.8630517871808208,
+        0.040976997360030604
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Ramo anterior do nervo obturatório"
+  },
+  {
+    "sid": "za:anterior-branch-of-obturator-nerve-r",
+    "englishName": "Anterior branch of obturator nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.048347831050500605,
+        0.556603342294693,
+        -0.015660745553034736
+      ],
+      "max": [
+        -0.01714838920290735,
+        0.8630518168210983,
+        0.04097709012712855
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Ramo anterior do nervo obturatório"
+  },
+  {
+    "sid": "za:anterior-cutaneous-branches-of-femoral-nerve-l",
+    "englishName": "Anterior cutaneous branches of femoral nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.04741836741767208,
+        0.5004970923158628,
+        0.02176045770602667
+      ],
+      "max": [
+        0.06532706662811955,
+        0.8618359328793205,
+        0.04372728318295186
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Ramos cutâneos anteriores do nervo femoral"
+  },
+  {
+    "sid": "za:anterior-cutaneous-branches-of-femoral-nerve-r",
+    "englishName": "Anterior cutaneous branches of femoral nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.06532707407870014,
+        0.5004970729351044,
+        0.021760547502508602
+      ],
+      "max": [
+        -0.04741837486825268,
+        0.8618359565734863,
+        0.043727375598082104
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Ramos cutâneos anteriores do nervo femoral"
+  },
+  {
+    "sid": "za:anterior-division-of-inferior-trunk-of-brachial-plexus-l",
+    "englishName": "Anterior division of inferior trunk of brachial plexus",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.08180599972131701,
+        1.3971039095920308,
+        -0.01856811162236257
+      ],
+      "max": [
+        0.10229267148908756,
+        1.4184831386664707,
+        -0.007895787333577622
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Divisão anterior do tronco inferior do plexo braquial"
+  },
+  {
+    "sid": "za:anterior-division-of-inferior-trunk-of-brachial-plexus-r",
+    "englishName": "Anterior division of inferior trunk of brachial plexus",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.10229267025800495,
+        1.3971035480499268,
+        -0.018568206918128702
+      ],
+      "max": [
+        -0.0818060009324357,
+        1.4184827860444784,
+        -0.007895878176502018
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Divisão anterior do tronco inferior do plexo braquial"
+  },
+  {
+    "sid": "za:anterior-division-of-mandibular-nerve-l",
+    "englishName": "Anterior division of mandibular nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.021194503610181388,
+        1.5627472996892413,
+        0.01321098282616107
+      ],
+      "max": [
+        0.03170130637924117,
+        1.5786140332966387,
+        0.023770081707441295
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Divisão anterior do nervo mandibular"
+  },
+  {
+    "sid": "za:anterior-division-of-mandibular-nerve-r",
+    "englishName": "Anterior division of mandibular nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.03170130637924117,
+        1.5627472992055118,
+        0.013210982424968615
+      ],
+      "max": [
+        -0.021194503610181388,
+        1.5786140337586403,
+        0.023770081935620174
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Divisão anterior do nervo mandibular"
+  },
+  {
+    "sid": "za:anterior-division-of-middle-trunk-of-brachial-plexus-l",
+    "englishName": "Anterior division of middle trunk of brachial plexus",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.08268735286509343,
+        1.3973360385065758,
+        -0.025732160421429732
+      ],
+      "max": [
+        0.11213567280814196,
+        1.4213524889502138,
+        -0.011865835012797091
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Divisão anterior do tronco médio do plexo braquial"
+  },
+  {
+    "sid": "za:anterior-division-of-middle-trunk-of-brachial-plexus-r",
+    "englishName": "Anterior division of middle trunk of brachial plexus",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.1121356412768364,
+        1.3973360336084246,
+        -0.02573220070850011
+      ],
+      "max": [
+        -0.08268732484430075,
+        1.4213524940725089,
+        -0.011865869514384307
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Divisão anterior do tronco médio do plexo braquial"
+  },
+  {
+    "sid": "za:anterior-division-of-superior-trunk-of-brachial-plexus-l",
+    "englishName": "Anterior division of superior trunk of brachial plexus",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.08570153310105177,
+        1.397607936241518,
+        -0.02985327983667925
+      ],
+      "max": [
+        0.11192407443002295,
+        1.4199187317839934,
+        -0.011976793921552535
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Divisão anterior do tronco superior do plexo braquial"
+  },
+  {
+    "sid": "za:anterior-division-of-superior-trunk-of-brachial-plexus-r",
+    "englishName": "Anterior division of superior trunk of brachial plexus",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.1119240652769804,
+        1.397607573170258,
+        -0.029853379634155915
+      ],
+      "max": [
+        -0.08570152707397938,
+        1.419918378021525,
+        -0.01197688626037629
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Divisão anterior do tronco superior do plexo braquial"
+  },
+  {
+    "sid": "za:anterior-interosseous-nerve-of-forearm-l",
+    "englishName": "Anterior interosseous nerve of forearm",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.2125265254795519,
+        0.8833653194407847,
+        -0.023438907763980388
+      ],
+      "max": [
+        0.255473033736237,
+        1.0944072709679444,
+        0.015488597196197655
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Nervo interósseo anterior do antebraço"
+  },
+  {
+    "sid": "za:anterior-interosseous-nerve-of-forearm-r",
+    "englishName": "Anterior interosseous nerve of forearm",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.2554730319477672,
+        0.8833652958273888,
+        -0.0234389892523857
+      ],
+      "max": [
+        -0.21252652881070427,
+        1.0944072976708412,
+        0.015488524988827312
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Nervo interósseo anterior do antebraço"
+  },
+  {
+    "sid": "za:anterior-root-of-posterior-femoral-cutaneous-nerve-l",
+    "englishName": "Anterior root of posterior femoral cutaneous nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.015395739836514334,
+        0.8962927669665893,
+        -0.06292130422253489
+      ],
+      "max": [
+        0.04244631177383627,
+        0.9804440894145231,
+        -0.018312140401598842
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Raiz anterior do nervo cutâneo femoral posterior"
+  },
+  {
+    "sid": "za:anterior-root-of-posterior-femoral-cutaneous-nerve-r",
+    "englishName": "Anterior root of posterior femoral cutaneous nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.04244631177383627,
+        0.8962928205728531,
+        -0.06292133142620099
+      ],
+      "max": [
+        -0.015395739836514334,
+        0.9804441630840302,
+        -0.018312156969609132
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Raiz anterior do nervo cutâneo femoral posterior"
+  },
+  {
+    "sid": "za:anterior-root-of-spinal-nerve-l",
+    "englishName": "Anterior root of spinal nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "l",
+    "bbox": {
+      "min": [
+        -0.001652602001532815,
+        1.066512554797728,
+        -0.07510262777335952
+      ],
+      "max": [
+        0.026953896299734752,
+        1.5370692907901615,
+        -0.0051947878487046545
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Raiz anterior do nervo espinal"
+  },
+  {
+    "sid": "za:anterior-root-of-spinal-nerve-r",
+    "englishName": "Anterior root of spinal nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.026953894180536543,
+        1.066512554883957,
+        -0.07510262334374648
+      ],
+      "max": [
+        0.001652600710571087,
+        1.5370692908763885,
+        -0.005194783419091881
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Raiz anterior do nervo espinal"
+  },
+  {
+    "sid": "za:axillary-nerve-l",
+    "englishName": "Axillary nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.10892891538987826,
+        1.3490190671646138,
+        -0.03902460694531347
+      ],
+      "max": [
+        0.1646859733704218,
+        1.401679144305837,
+        -0.011286476674880894
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Nervo axilar"
+  },
+  {
+    "sid": "za:axillary-nerve-r",
+    "englishName": "Axillary nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.16468599997460842,
+        1.3490190576420549,
+        -0.03902461473718713
+      ],
+      "max": [
+        -0.10892894864082336,
+        1.4016791567547795,
+        -0.011286472893502012
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Nervo axilar"
+  },
+  {
+    "sid": "za:buccal-nerve-l",
+    "englishName": "Buccal nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.02781818246972237,
+        1.527204243385158,
+        0.020251853816204188
+      ],
+      "max": [
+        0.035732990610036514,
+        1.5651727444005359,
+        0.06376603215102576
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Nervo bucal"
+  },
+  {
+    "sid": "za:buccal-nerve-r",
+    "englishName": "Buccal nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.035732990610036514,
+        1.527204242085674,
+        0.02025185152888298
+      ],
+      "max": [
+        -0.02781818246972237,
+        1.5651727453641509,
+        0.06376603245735168
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Nervo bucal"
+  },
+  {
+    "sid": "za:cauda-equina",
+    "englishName": "Cauda equina",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": null,
+    "bbox": {
+      "min": [
+        -0.04926217966904722,
+        0.8729747235774994,
+        -0.08879428885901121
+      ],
+      "max": [
+        0.04926217966904722,
+        1.1427906602621078,
+        -0.01586238324618193
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Cauda equina"
+  },
+  {
+    "sid": "za:chorda-tympani-l",
+    "englishName": "Chorda tympani",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.023681029972879266,
+        1.5551050493176406,
+        -0.007526972609441448
+      ],
+      "max": [
+        0.03878155460834684,
+        1.5819875241489878,
+        0.0190010837787423
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Corda do tímpano"
+  },
+  {
+    "sid": "za:chorda-tympani-r",
+    "englishName": "Chorda tympani",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.03878155460834684,
+        1.555105047300458,
+        -0.007526977010542866
+      ],
+      "max": [
+        -0.023681029972879266,
+        1.5819875253364444,
+        0.01900108254003
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Corda do tímpano"
+  },
+  {
+    "sid": "za:cochlear-nerve-l",
+    "englishName": "Cochlear nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.017387346364557743,
+        1.5775328156158892,
+        -0.006015219961823662
+      ],
+      "max": [
+        0.03955407626926899,
+        1.5840684384095667,
+        0.0031046155501902673
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Nervo coclear"
+  },
+  {
+    "sid": "za:common-fibular-nerve-l",
+    "englishName": "Common fibular nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.07405365594913214,
+        0.38401127784210676,
+        -0.06352527935333532
+      ],
+      "max": [
+        0.1250028855980471,
+        0.5406057069661822,
+        -0.0373362027946045
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Nervo fibular comum"
+  },
+  {
+    "sid": "za:common-fibular-nerve-r",
+    "englishName": "Common fibular nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.12500290049920829,
+        0.38401126861572266,
+        -0.06352521208359271
+      ],
+      "max": [
+        -0.07405367085029334,
+        0.540605716407299,
+        -0.037336132402882284
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Nervo fibular comum"
+  },
+  {
+    "sid": "za:common-palmar-digital-branches-of-median-nerve-l",
+    "englishName": "Common palmar digital branches of median nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.2613646941302109,
+        0.7766583990068021,
+        0.0318455479377409
+      ],
+      "max": [
+        0.30169483282092713,
+        0.8378105129297371,
+        0.04613372153294311
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Ramos digitais palmares comuns do nervo mediano"
+  },
+  {
+    "sid": "za:common-palmar-digital-branches-of-median-nerve-r",
+    "englishName": "Common palmar digital branches of median nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.3016948297236513,
+        0.7766583897173405,
+        0.03184536530845271
+      ],
+      "max": [
+        -0.26136469584066163,
+        0.837810518220067,
+        0.04613354231021895
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Ramos digitais palmares comuns do nervo mediano"
+  },
+  {
+    "sid": "za:common-palmar-digital-branches-of-ulnar-nerve-l",
+    "englishName": "Common palmar digital branches of ulnar nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.24628200846094378,
+        0.7764578121642715,
+        0.03282516327647937
+      ],
+      "max": [
+        0.2683409260128558,
+        0.843551858732639,
+        0.046486819171256105
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Ramos digitais palmares comuns do nervo ulnar"
+  },
+  {
+    "sid": "za:common-palmar-digital-branches-of-ulnar-nerve-r",
+    "englishName": "Common palmar digital branches of ulnar nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.2683409535298657,
+        0.7764577977359295,
+        0.0328252704629017
+      ],
+      "max": [
+        -0.24628203860758127,
+        0.8435518722981215,
+        0.04648693205776681
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Ramos digitais palmares comuns do nervo ulnar"
+  },
+  {
+    "sid": "za:common-plantar-digital-branches-of-lateral-plantar-nerve-l",
+    "englishName": "Common plantar digital branches of lateral plantar nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.09298392433821395,
+        0.011205638034235818,
+        0.0016769271886909881
+      ],
+      "max": [
+        0.13548485327363774,
+        0.025003226289397197,
+        0.0676970169020194
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Ramos digitais plantares comuns do nervo plantar lateral"
+  },
+  {
+    "sid": "za:common-plantar-digital-branches-of-lateral-plantar-nerve-r",
+    "englishName": "Common plantar digital branches of lateral plantar nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.13548486817479893,
+        0.01120566281211174,
+        0.001677136868238449
+      ],
+      "max": [
+        -0.09298393923937515,
+        0.025003252712072963,
+        0.06769723445177078
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Ramos digitais plantares comuns do nervo plantar lateral"
+  },
+  {
+    "sid": "za:common-plantar-digital-branches-of-medial-plantar-nerve",
+    "englishName": "Common plantar digital branches of medial plantar nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": null,
+    "bbox": {
+      "min": [
+        -0.10032727048080127,
+        0.011884974679386756,
+        0.02334960177540779
+      ],
+      "max": [
+        -0.05765911154169877,
+        0.03288857509341226,
+        0.07630220428109169
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Ramos digitais plantares comuns do nervo plantar medial"
+  },
+  {
+    "sid": "za:common-plantar-digital-branches-of-medial-plantar-nerve-l",
+    "englishName": "Common plantar digital branches of medial plantar nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.057659096640537574,
+        0.01188494490611453,
+        0.023349392580701848
+      ],
+      "max": [
+        0.10032725557964008,
+        0.03288854281631734,
+        0.07630198877394764
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Ramos digitais plantares comuns do nervo plantar medial"
+  },
+  {
+    "sid": "za:deep-branch-of-radial-nerve-l",
+    "englishName": "Deep branch of radial nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.2319017667922198,
+        0.8447416705353286,
+        -0.0345396584829609
+      ],
+      "max": [
+        0.2679182274235499,
+        1.0932991120737519,
+        0.014220595254304786
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Ramo profundo do nervo radial"
+  },
+  {
+    "sid": "za:deep-branch-of-radial-nerve-r",
+    "englishName": "Deep branch of radial nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.26791822515530617,
+        0.8447416126728058,
+        -0.034539574585460725
+      ],
+      "max": [
+        -0.23190176881747218,
+        1.0932991579174995,
+        0.01422069949617297
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Ramo profundo do nervo radial"
+  },
+  {
+    "sid": "za:deep-branch-of-ulnar-nerve-l",
+    "englishName": "Deep branch of ulnar nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.24604704408991251,
+        0.8288129545055755,
+        0.025310999239858318
+      ],
+      "max": [
+        0.2865902586844209,
+        0.8501170926449463,
+        0.03611649571860883
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Ramo profundo do nervo ulnar"
+  },
+  {
+    "sid": "za:deep-branch-of-ulnar-nerve-r",
+    "englishName": "Deep branch of ulnar nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.2865902855992317,
+        0.828812949970005,
+        0.02531109687910289
+      ],
+      "max": [
+        -0.24604707583785057,
+        0.8501170969981571,
+        0.03611659786625892
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Ramo profundo do nervo ulnar"
+  },
+  {
+    "sid": "za:deep-fibular-nerve-l",
+    "englishName": "Deep fibular nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.0667580542698533,
+        0.04176784641350653,
+        -0.048488379831628334
+      ],
+      "max": [
+        0.12521462984531814,
+        0.38676899618698846,
+        0.05727463019292764
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Nervo fibular profundo"
+  },
+  {
+    "sid": "za:deep-fibular-nerve-r",
+    "englishName": "Deep fibular nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.12521464474647934,
+        0.041767850518226624,
+        -0.048488235489071954
+      ],
+      "max": [
+        -0.0667580691710145,
+        0.38676904141902924,
+        0.05727478714341079
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Nervo fibular profundo"
+  },
+  {
+    "sid": "za:dorsal-branch-of-ulnar-nerve-l",
+    "englishName": "Dorsal branch of ulnar nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.2284534672191485,
+        0.7810438800576376,
+        0.011067910872497477
+      ],
+      "max": [
+        0.24894318096216828,
+        0.8836395539662356,
+        0.038311325243013894
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Ramo dorsal do nervo ulnar"
+  },
+  {
+    "sid": "za:dorsal-branch-of-ulnar-nerve-r",
+    "englishName": "Dorsal branch of ulnar nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.24894320964114036,
+        0.7810438610613346,
+        0.011068009471875325
+      ],
+      "max": [
+        -0.2284534983406845,
+        0.8836395777761936,
+        0.03831143520923267
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Ramo dorsal do nervo ulnar"
+  },
+  {
+    "sid": "za:dorsal-digital-branches-of-deep-fibular-nerve-l",
+    "englishName": "Dorsal digital branches of deep fibular nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.07419600280432476,
+        0.012570918884803321,
+        0.05478985772036832
+      ],
+      "max": [
+        0.09957546053023564,
+        0.045969829844244144,
+        0.12729910806211597
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Ramos digitais dorsais do nervo fibular profundo"
+  },
+  {
+    "sid": "za:dorsal-digital-branches-of-deep-fibular-nerve-r",
+    "englishName": "Dorsal digital branches of deep fibular nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.09957547543139683,
+        0.012570893462625344,
+        0.05479012057185173
+      ],
+      "max": [
+        -0.07419601770548595,
+        0.04596980840352456,
+        0.12729937955737114
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Ramos digitais dorsais do nervo fibular profundo"
+  },
+  {
+    "sid": "za:dorsal-digital-branches-of-radial-nerve-l",
+    "englishName": "Dorsal digital branches of radial nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.26002651084479655,
+        0.7002675415303674,
+        0.011022335932328764
+      ],
+      "max": [
+        0.33557253438307333,
+        0.8364739476799294,
+        0.09069188090936384
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Ramos digitais dorsais do nervo radial"
+  },
+  {
+    "sid": "za:dorsal-digital-branches-of-radial-nerve-r",
+    "englishName": "Dorsal digital branches of radial nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.3355725293234207,
+        0.7002675160765648,
+        0.01102247543965642
+      ],
+      "max": [
+        -0.2600265147909306,
+        0.8364739790558815,
+        0.0906920536574238
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Ramos digitais dorsais do nervo radial"
+  },
+  {
+    "sid": "za:dorsal-digital-branches-of-superficial-fibular-nerve-l",
+    "englishName": "Dorsal digital branches of superficial fibular nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.05910845211422176,
+        0.011847926446931806,
+        0.039771090479804753
+      ],
+      "max": [
+        0.13957813923532036,
+        0.04029812821617915,
+        0.12557208094210826
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Ramos digitais dorsais do nervo fibular superficial"
+  },
+  {
+    "sid": "za:dorsal-digital-branches-of-superficial-fibular-nerve-r",
+    "englishName": "Dorsal digital branches of superficial fibular nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.13957813923532036,
+        0.011847937693409834,
+        0.039771147072315216
+      ],
+      "max": [
+        -0.05910845211422176,
+        0.04029813946265706,
+        0.12557213753461838
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Ramos digitais dorsais do nervo fibular superficial"
+  },
+  {
+    "sid": "za:dorsal-digital-branches-of-ulnar-nerve-l",
+    "englishName": "Dorsal digital branches of ulnar nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.22300530196944834,
+        0.7112380591501885,
+        0.027912375416447494
+      ],
+      "max": [
+        0.2566675100372694,
+        0.7851217070876259,
+        0.08927726932243096
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Ramos digitais dorsais do nervo ulnar"
+  },
+  {
+    "sid": "za:dorsal-digital-branches-of-ulnar-nerve-r",
+    "englishName": "Dorsal digital branches of ulnar nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.25666753779251483,
+        0.711238045245409,
+        0.027912493514057193
+      ],
+      "max": [
+        -0.22300533373754117,
+        0.7851217240095139,
+        0.08927741302347561
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Ramos digitais dorsais do nervo ulnar"
+  },
+  {
+    "sid": "za:dorsal-scapular-nerve-l",
+    "englishName": "Dorsal scapular nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.02369911278930202,
+        1.3037209504281315,
+        -0.11045615692044838
+      ],
+      "max": [
+        0.060413521491706215,
+        1.4840297610697797,
+        -0.009348515490667127
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Nervo dorsal da escápula"
+  },
+  {
+    "sid": "za:dorsal-scapular-nerve-r",
+    "englishName": "Dorsal scapular nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.060413490267357414,
+        1.3037209138274193,
+        -0.11045617080544368
+      ],
+      "max": [
+        -0.02369908594165128,
+        1.4840297996997833,
+        -0.009348487190257153
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Nervo dorsal da escápula"
+  },
+  {
+    "sid": "za:facial-nerve-vii-l",
+    "englishName": "Facial nerve (VII)",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "l",
+    "bbox": {
+      "min": [
+        -0.002112572355522792,
+        1.5064788575397379,
+        -0.019138603267056117
+      ],
+      "max": [
+        0.06749263898874727,
+        1.625033472792405,
+        0.08827223272665496
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Nervo facial (VII)"
+  },
+  {
+    "sid": "za:facial-nerve-vii-r",
+    "englishName": "Facial nerve (VII)",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.06749263898874727,
+        1.5064788535237312,
+        -0.019138610319156243
+      ],
+      "max": [
+        0.002112572355522792,
+        1.6250334829092026,
+        0.08827223847891767
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Nervo facial (VII)"
+  },
+  {
+    "sid": "za:femoral-branch-of-genitofemoral-nerve-l",
+    "englishName": "Femoral branch of genitofemoral nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.03320228321004876,
+        0.7978972083266633,
+        0.017742024803362854
+      ],
+      "max": [
+        0.058611137666811856,
+        1.016305323616328,
+        0.056641825237655985
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Ramo femoral do nervo genitofemoral"
+  },
+  {
+    "sid": "za:femoral-branch-of-genitofemoral-nerve-r",
+    "englishName": "Femoral branch of genitofemoral nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.05861114511739245,
+        0.7978971898555756,
+        0.017742046793037078
+      ],
+      "max": [
+        -0.03320229066062936,
+        1.0163053572177887,
+        0.056641856501764634
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Ramo femoral do nervo genitofemoral"
+  },
+  {
+    "sid": "za:femoral-nerve-l",
+    "englishName": "Femoral nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.009781557822342898,
+        0.6283032383408156,
+        -0.03129576811770203
+      ],
+      "max": [
+        0.08944153065073869,
+        1.102199029645458,
+        0.04448822023754337
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Nervo femoral"
+  },
+  {
+    "sid": "za:femoral-nerve-r",
+    "englishName": "Femoral nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.08944153810131929,
+        0.628303200006485,
+        -0.03129573333398507
+      ],
+      "max": [
+        -0.009781565272923495,
+        1.1021990478038788,
+        0.04448826405541108
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Nervo femoral"
+  },
+  {
+    "sid": "za:genital-branch-of-genitofemoral-nerve-l",
+    "englishName": "Genital branch of genitofemoral nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.014502416384403347,
+        0.759029463380238,
+        0.017737422216865216
+      ],
+      "max": [
+        0.04685131737869537,
+        1.016305236720522,
+        0.05555107999471514
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Ramo genital do nervo genitofemoral"
+  },
+  {
+    "sid": "za:genital-branch-of-genitofemoral-nerve-r",
+    "englishName": "Genital branch of genitofemoral nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.04685132482927597,
+        0.759029433131218,
+        0.01773745214808919
+      ],
+      "max": [
+        -0.014502423834983943,
+        1.0163052678108215,
+        0.055551118941416955
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Ramo genital do nervo genitofemoral"
+  },
+  {
+    "sid": "za:genitofemoral-nerve-l",
+    "englishName": "Genitofemoral nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.01378955072511723,
+        1.0144855160489097,
+        -0.02726880667992418
+      ],
+      "max": [
+        0.04404159696052978,
+        1.0944200828305355,
+        0.02222832030756887
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Nervo genitofemoral"
+  },
+  {
+    "sid": "za:genitofemoral-nerve-r",
+    "englishName": "Genitofemoral nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.04404160441111038,
+        1.0144855119287968,
+        -0.02726884120403505
+      ],
+      "max": [
+        -0.013789558175697826,
+        1.0944200977683067,
+        0.022228297584491737
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Nervo genitofemoral"
+  },
+  {
+    "sid": "za:glossopharyngeal-nerve-ix-l",
+    "englishName": "Glossopharyngeal nerve (IX)",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.0009020661277113866,
+        1.4294171473495305,
+        -0.02294330881245686
+      ],
+      "max": [
+        0.04227880935246363,
+        1.5791125855324377,
+        0.035373359433180755
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Nervo glossofaríngeo (IX)"
+  },
+  {
+    "sid": "za:glossopharyngeal-nerve-ix-r",
+    "englishName": "Glossopharyngeal nerve (IX)",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.04227880935246363,
+        1.4294171407818794,
+        -0.022943297492434966
+      ],
+      "max": [
+        -0.0009020661277113866,
+        1.579112596809864,
+        0.03537337770508765
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Nervo glossofaríngeo (IX)"
+  },
+  {
+    "sid": "za:hypoglossal-nerve-xii-l",
+    "englishName": "Hypoglossal nerve (XII)",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "l",
+    "bbox": {
+      "min": [
+        -0.0005847590693625129,
+        1.507225749445714,
+        -0.022047551889213975
+      ],
+      "max": [
+        0.029916399409750334,
+        1.576144915225043,
+        0.05578371831899816
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Nervo hipoglosso (XII)"
+  },
+  {
+    "sid": "za:hypoglossal-nerve-xii-r",
+    "englishName": "Hypoglossal nerve (XII)",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.029916399409750334,
+        1.507225748340551,
+        -0.022047552280128002
+      ],
+      "max": [
+        0.0005847590693625129,
+        1.5761449223356805,
+        0.05578372720628977
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Nervo hipoglosso (XII)"
+  },
+  {
+    "sid": "za:ilio-inguinal-nerve-l",
+    "englishName": "Ilio-inguinal nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.02950954367796766,
+        0.8442066219487975,
+        -0.04540184823056276
+      ],
+      "max": [
+        0.12437274749000682,
+        1.1214189851666019,
+        0.055349579533981855
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Nervo ilioinguinal"
+  },
+  {
+    "sid": "za:ilio-inguinal-nerve-r",
+    "englishName": "Ilio-inguinal nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.1243728070946516,
+        0.8442066013813019,
+        -0.04540186501791815
+      ],
+      "max": [
+        -0.029509603282612436,
+        1.1214189976453781,
+        0.055349574757126374
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Nervo ilioinguinal"
+  },
+  {
+    "sid": "za:iliohypogastric-nerve-l",
+    "englishName": "Iliohypogastric nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.01295863191532673,
+        1.0039566060601308,
+        -0.04545968944221812
+      ],
+      "max": [
+        0.11756703530502735,
+        1.1344711377304073,
+        0.015294671700600237
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Nervo ílio-hipogástrico"
+  },
+  {
+    "sid": "za:iliohypogastric-nerve-r",
+    "englishName": "Iliohypogastric nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.11756709490967213,
+        1.003956601023674,
+        -0.045459689724258484
+      ],
+      "max": [
+        -0.012958691519971505,
+        1.1344711482524872,
+        0.015294678661040364
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Nervo ílio-hipogástrico"
+  },
+  {
+    "sid": "za:inferior-alveolar-nerve-l",
+    "englishName": "Inferior alveolar nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "l",
+    "bbox": {
+      "min": [
+        -0.00018086456563817452,
+        1.4987610649080754,
+        0.017191853384559988
+      ],
+      "max": [
+        0.03931735115927207,
+        1.5470507208360513,
+        0.08630634433380385
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Nervo alveolar inferior"
+  },
+  {
+    "sid": "za:inferior-alveolar-nerve-r",
+    "englishName": "Inferior alveolar nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.03931735115927207,
+        1.498761064220697,
+        0.017191853374242783
+      ],
+      "max": [
+        0.00018086456563817452,
+        1.5470507230269608,
+        0.08630634844303131
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Nervo alveolar inferior"
+  },
+  {
+    "sid": "za:inferior-lateral-brachial-cutaneous-nerve-l",
+    "englishName": "Inferior lateral brachial cutaneous nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.20982250665782287,
+        1.1767602143729265,
+        -0.04882438974635011
+      ],
+      "max": [
+        0.2429598518599957,
+        1.2267837473944472,
+        -0.023063804517151794
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Nervo cutâneo lateral inferior do braço"
+  },
+  {
+    "sid": "za:inferior-lateral-brachial-cutaneous-nerve-r",
+    "englishName": "Inferior lateral brachial cutaneous nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.24295985011305615,
+        1.1767602041363716,
+        -0.048824383556866906
+      ],
+      "max": [
+        -0.20982250886116222,
+        1.2267837580293417,
+        -0.023063787579512336
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Nervo cutâneo lateral inferior do braço"
+  },
+  {
+    "sid": "za:inferior-subscapular-nerve-l",
+    "englishName": "Inferior subscapular nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.09215476411960612,
+        1.2883781390541984,
+        -0.09281264992146793
+      ],
+      "max": [
+        0.11990489762641897,
+        1.3851006645327926,
+        -0.02415905033709513
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Nervo subescapular inferior"
+  },
+  {
+    "sid": "za:inferior-subscapular-nerve-r",
+    "englishName": "Inferior subscapular nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.11990490507699957,
+        1.288378119468689,
+        -0.09281265790266138
+      ],
+      "max": [
+        -0.09215477157018671,
+        1.3851006622426212,
+        -0.024159046042066402
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Nervo subescapular inferior"
+  },
+  {
+    "sid": "za:inferior-trunk-of-brachial-plexus-l",
+    "englishName": "Inferior trunk of brachial plexus",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.05418852941180674,
+        1.4145670121542255,
+        -0.018779412952457795
+      ],
+      "max": [
+        0.08468399784893776,
+        1.4381382367027595,
+        -0.009084563735334587
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Tronco inferior do plexo braquial"
+  },
+  {
+    "sid": "za:inferior-trunk-of-brachial-plexus-r",
+    "englishName": "Inferior trunk of brachial plexus",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.08468396961688995,
+        1.4145670550872722,
+        -0.01877947194738887
+      ],
+      "max": [
+        -0.054188504815101624,
+        1.43813828947049,
+        -0.009084618685258405
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Tronco inferior do plexo braquial"
+  },
+  {
+    "sid": "za:infrapatellar-branch-of-saphenous-nerve-l",
+    "englishName": "Infrapatellar branch of saphenous nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.05190741457045078,
+        0.3448568704768165,
+        -0.02232390763332378
+      ],
+      "max": [
+        0.08944308571517467,
+        0.3608267385351624,
+        0.011266540761689191
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Ramo infrapatelar do nervo safeno"
+  },
+  {
+    "sid": "za:infrapatellar-branch-of-saphenous-nerve-r",
+    "englishName": "Infrapatellar branch of saphenous nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.08944310061633587,
+        0.3448568688024331,
+        -0.022323713604264522
+      ],
+      "max": [
+        -0.05190742947161198,
+        0.36082674066829196,
+        0.011266742799334789
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Ramo infrapatelar do nervo safeno"
+  },
+  {
+    "sid": "za:intercostal-nerves-l",
+    "englishName": "Intercostal nerves",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.01092307199477277,
+        0.9800729608198113,
+        -0.09221150805590272
+      ],
+      "max": [
+        0.1385267484787885,
+        1.437283285725288,
+        0.10688923739153669
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Nervos intercostais"
+  },
+  {
+    "sid": "za:intercostal-nerves-r",
+    "englishName": "Intercostal nerves",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.13852674141702442,
+        0.9800729155540466,
+        -0.09221150111585251
+      ],
+      "max": [
+        -0.010923080144550512,
+        1.4372833222150803,
+        0.10688927993356577
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Nervos intercostais"
+  },
+  {
+    "sid": "za:intermediate-dorsal-cutaneous-nerve-of-foot-l",
+    "englishName": "Intermediate dorsal cutaneous nerve of foot",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.10224098207290179,
+        0.027135871147254333,
+        -0.034079650805609055
+      ],
+      "max": [
+        0.12355907021229261,
+        0.0957008210898406,
+        0.05380783167957358
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Nervo cutâneo dorsal intermédio do pé"
+  },
+  {
+    "sid": "za:intermediate-dorsal-cutaneous-nerve-of-foot-r",
+    "englishName": "Intermediate dorsal cutaneous nerve of foot",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.1235590851134538,
+        0.027135815848535708,
+        -0.03407941106706858
+      ],
+      "max": [
+        -0.10224099697406298,
+        0.09570077396469671,
+        0.05380808189511299
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Nervo cutâneo dorsal intermédio do pé"
+  },
+  {
+    "sid": "za:lateral-antebrachial-cutaneous-nerve-l",
+    "englishName": "Lateral antebrachial cutaneous nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.22147153858443772,
+        0.929968620824273,
+        -0.018687033099542477
+      ],
+      "max": [
+        0.27749675162212334,
+        1.0931053106685775,
+        0.010388508411451454
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Nervo cutâneo lateral do antebraço"
+  },
+  {
+    "sid": "za:lateral-antebrachial-cutaneous-nerve-r",
+    "englishName": "Lateral antebrachial cutaneous nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.2774967789956586,
+        0.9299685806035995,
+        -0.018686943862888963
+      ],
+      "max": [
+        -0.22147157263669803,
+        1.0931053385138512,
+        0.010388609779369087
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Nervo cutâneo lateral do antebraço"
+  },
+  {
+    "sid": "za:lateral-femoral-cutaneous-nerve-l",
+    "englishName": "Lateral femoral cutaneous nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.04963045695494022,
+        0.5541276194581594,
+        -0.05868308226008841
+      ],
+      "max": [
+        0.16064733883668575,
+        1.0813289989001507,
+        0.060056691911544544
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Nervo cutâneo femoral lateral"
+  },
+  {
+    "sid": "za:lateral-femoral-cutaneous-nerve-r",
+    "englishName": "Lateral femoral cutaneous nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.16064733883668575,
+        0.55412757396698,
+        -0.05868311435842342
+      ],
+      "max": [
+        -0.04963045695494022,
+        1.0813290476799011,
+        0.060056681045530504
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Nervo cutâneo femoral lateral"
+  },
+  {
+    "sid": "za:lateral-pectoral-nerve-l",
+    "englishName": "Lateral pectoral nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.03476047065447748,
+        1.2251271995940112,
+        -0.016752091079231028
+      ],
+      "max": [
+        0.14005220209326777,
+        1.4017470579579197,
+        0.12644868339368248
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Nervo peitoral lateral"
+  },
+  {
+    "sid": "za:lateral-pectoral-nerve-r",
+    "englishName": "Lateral pectoral nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.14005221346852592,
+        1.2251271530985832,
+        -0.016752124267965976
+      ],
+      "max": [
+        -0.03476049458148665,
+        1.4017470851540565,
+        0.1264487099529807
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Nervo peitoral lateral"
+  },
+  {
+    "sid": "za:lateral-plantar-nerve-l",
+    "englishName": "Lateral plantar nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.05545394954282813,
+        0.02016246988217051,
+        -0.05707497114573169
+      ],
+      "max": [
+        0.09726448782708473,
+        0.058913419482429466,
+        0.004809830762431144
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Nervo plantar lateral"
+  },
+  {
+    "sid": "za:lateral-plantar-nerve-r",
+    "englishName": "Lateral plantar nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.09726450272824592,
+        0.02016239973454126,
+        -0.05707472562789917
+      ],
+      "max": [
+        -0.055453964443989326,
+        0.058913353954271,
+        0.004810083657503128
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Nervo plantar lateral"
+  },
+  {
+    "sid": "za:lingual-nerve-l",
+    "englishName": "Lingual nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.005629524308253024,
+        1.5170144073867033,
+        0.013756498240326435
+      ],
+      "max": [
+        0.03269538125116756,
+        1.5708879878500184,
+        0.0618098182330421
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Nervo lingual"
+  },
+  {
+    "sid": "za:lingual-nerve-r",
+    "englishName": "Lingual nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.03269538125116756,
+        1.5170144066214561,
+        0.013756496583276122
+      ],
+      "max": [
+        -0.005629524308253024,
+        1.570887990295887,
+        0.06180981944019285
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Nervo lingual"
+  },
+  {
+    "sid": "za:long-thoracic-nerve-l",
+    "englishName": "Long thoracic nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.021960971829741945,
+        1.1942445293305988,
+        -0.05625138244124918
+      ],
+      "max": [
+        0.14511324525116548,
+        1.4842846629092916,
+        0.007267645805483867
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Nervo torácico longo"
+  },
+  {
+    "sid": "za:long-thoracic-nerve-r",
+    "englishName": "Long thoracic nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.1451132087641288,
+        1.194244459271431,
+        -0.05625138697441947
+      ],
+      "max": [
+        -0.021960950023598547,
+        1.4842847138643265,
+        0.00726766777452361
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Nervo torácico longo"
+  },
+  {
+    "sid": "za:maxillary-nerve-l",
+    "englishName": "Maxillary nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.008737313991544572,
+        1.5435241353085305,
+        0.0008610570254158831
+      ],
+      "max": [
+        0.034928842017295035,
+        1.6018436363907924,
+        0.08124109790883785
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Nervo maxilar"
+  },
+  {
+    "sid": "za:maxillary-nerve-r",
+    "englishName": "Maxillary nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.034928842017295035,
+        1.5435241251570497,
+        0.0008610524237155914
+      ],
+      "max": [
+        -0.008737313991544572,
+        1.6018436331915344,
+        0.08124110288918018
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Nervo maxilar"
+  },
+  {
+    "sid": "za:medial-antebrachial-cutaneous-nerve-l",
+    "englishName": "Medial antebrachial cutaneous nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.12738203708319773,
+        1.1637086139779074,
+        -0.022269204651395664
+      ],
+      "max": [
+        0.19169185759265228,
+        1.3688326048493202,
+        -0.0015608651084825335
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Nervo cutâneo medial do antebraço"
+  },
+  {
+    "sid": "za:medial-antebrachial-cutaneous-nerve-r",
+    "englishName": "Medial antebrachial cutaneous nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.19169188185747635,
+        1.1637085527181625,
+        -0.022269191942250903
+      ],
+      "max": [
+        -0.12738206901434887,
+        1.368832629173994,
+        -0.0015608437591431799
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Nervo cutâneo medial do antebraço"
+  },
+  {
+    "sid": "za:medial-brachial-cutaneous-nerve-l",
+    "englishName": "Medial brachial cutaneous nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.09956672696814002,
+        1.196281734854308,
+        -0.05580768787529654
+      ],
+      "max": [
+        0.17365420555081695,
+        1.401023499924705,
+        -0.001815146843975362
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Nervo cutâneo medial do braço"
+  },
+  {
+    "sid": "za:medial-brachial-cutaneous-nerve-r",
+    "englishName": "Medial brachial cutaneous nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.173654229801953,
+        1.1962816715240479,
+        -0.05580768626091523
+      ],
+      "max": [
+        -0.0995667600511907,
+        1.4010235220193863,
+        -0.0018151227021451465
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Nervo cutâneo medial do braço"
+  },
+  {
+    "sid": "za:medial-crural-cutaneous-branches-of-saphenous-nerve-l",
+    "englishName": "Medial crural cutaneous branches of saphenous nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.02292284543974784,
+        0.7601900516688407,
+        0.030157663324458475
+      ],
+      "max": [
+        0.06495889288024517,
+        0.862728191926883,
+        0.054090635421187125
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Ramos cutâneos mediais da perna do nervo safeno"
+  },
+  {
+    "sid": "za:medial-crural-cutaneous-branches-of-saphenous-nerve-r",
+    "englishName": "Medial crural cutaneous branches of saphenous nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.06495891523198696,
+        0.7601900398731232,
+        0.030157708451280886
+      ],
+      "max": [
+        -0.02292286779148963,
+        0.8627282045781612,
+        0.05409068625407428
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Ramos cutâneos mediais da perna do nervo safeno"
+  },
+  {
+    "sid": "za:medial-dorsal-cutaneous-nerve-of-foot-l",
+    "englishName": "Medial dorsal cutaneous nerve of foot",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.05927275874337813,
+        0.025180597851976315,
+        -0.033130760957906964
+      ],
+      "max": [
+        0.10776510547229388,
+        0.09687788445397663,
+        0.08311391940269394
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Nervo cutâneo dorsal medial do pé"
+  },
+  {
+    "sid": "za:medial-dorsal-cutaneous-nerve-of-foot-r",
+    "englishName": "Medial dorsal cutaneous nerve of foot",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.10776512037345508,
+        0.02518054821103321,
+        -0.033130520954728127
+      ],
+      "max": [
+        -0.059272773644539326,
+        0.0968778433600117,
+        0.08311417326331139
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Nervo cutâneo dorsal medial do pé"
+  },
+  {
+    "sid": "za:medial-pectoral-nerve-l",
+    "englishName": "Medial pectoral nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.05772702972622859,
+        1.3376543956047455,
+        -0.013626629334460447
+      ],
+      "max": [
+        0.10614115820048106,
+        1.4330473880309609,
+        0.05067128108533357
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Nervo peitoral medial"
+  },
+  {
+    "sid": "za:medial-pectoral-nerve-r",
+    "englishName": "Medial pectoral nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.10614118800280345,
+        1.3376544043421745,
+        -0.013626639828430015
+      ],
+      "max": [
+        -0.05772705952855098,
+        1.4330474138259888,
+        0.05067128208872815
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Nervo peitoral medial"
+  },
+  {
+    "sid": "za:medial-plantar-nerve-l",
+    "englishName": "Medial plantar nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.055451228956680094,
+        0.02381693257434087,
+        -0.05707497043421387
+      ],
+      "max": [
+        0.07901041025948961,
+        0.05891324956137384,
+        0.025250251035763165
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Nervo plantar medial"
+  },
+  {
+    "sid": "za:medial-plantar-nerve-r",
+    "englishName": "Medial plantar nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.07901042516065081,
+        0.023816866842254432,
+        -0.05707472562789917
+      ],
+      "max": [
+        -0.05545124385784129,
+        0.05891318801309225,
+        0.025250505656003952
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Nervo plantar medial"
+  },
+  {
+    "sid": "za:medial-sural-cutaneous-nerve-l",
+    "englishName": "Medial sural cutaneous nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.06833188589743389,
+        0.4094414715573627,
+        -0.09283944679915979
+      ],
+      "max": [
+        0.07903043734759974,
+        0.5410328355129443,
+        -0.03747926881131552
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Nervo cutâneo sural medial"
+  },
+  {
+    "sid": "za:medial-sural-cutaneous-nerve-r",
+    "englishName": "Medial sural cutaneous nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.07903045224876093,
+        0.4094414860010147,
+        -0.09283940008642697
+      ],
+      "max": [
+        -0.06833190079859508,
+        0.5410328656435013,
+        -0.03747921549913861
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Nervo cutâneo sural medial"
+  },
+  {
+    "sid": "za:median-nerve-l",
+    "englishName": "Median nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.10973942484337745,
+        0.8354927473421184,
+        -0.028373813918715858
+      ],
+      "max": [
+        0.2659315871349685,
+        1.3912476340278332,
+        0.0367556994597791
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Nervo mediano"
+  },
+  {
+    "sid": "za:median-nerve-r",
+    "englishName": "Median nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.2659315789308784,
+        0.8354926705360413,
+        -0.02837382776867748
+      ],
+      "max": [
+        -0.10973943525884179,
+        1.3912476897239685,
+        0.0367557011378944
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Nervo mediano"
+  },
+  {
+    "sid": "za:meningeal-branch-of-maxillary-nerve-l",
+    "englishName": "Meningeal branch of maxillary nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.020945407650578292,
+        1.5553695322214944,
+        -0.02480039221735305
+      ],
+      "max": [
+        0.07860159481395457,
+        1.6650166627827183,
+        0.028381829103168485
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Ramo meníngeo do nervo maxilar"
+  },
+  {
+    "sid": "za:meningeal-branch-of-maxillary-nerve-r",
+    "englishName": "Meningeal branch of maxillary nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.07860159481395457,
+        1.5553695261478424,
+        -0.024800406248489996
+      ],
+      "max": [
+        -0.020945407650578292,
+        1.665016669780016,
+        0.028381821411843082
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Ramo meníngeo do nervo maxilar"
+  },
+  {
+    "sid": "za:mental-nerve-l",
+    "englishName": "Mental nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.01597819358931158,
+        1.5026609212455435,
+        0.06496258945651313
+      ],
+      "max": [
+        0.024255452930170555,
+        1.5157545265683154,
+        0.07425962065984613
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Nervo mentual"
+  },
+  {
+    "sid": "za:mental-nerve-r",
+    "englishName": "Mental nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.024255452930170555,
+        1.502660920843482,
+        0.0649625892578337
+      ],
+      "max": [
+        -0.01597819358931158,
+        1.5157545269466937,
+        0.07425962101531293
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Nervo mentual"
+  },
+  {
+    "sid": "za:middle-trunk-of-brachial-plexus-l",
+    "englishName": "Middle trunk of brachial plexus",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.05113040843892058,
+        1.417189093557396,
+        -0.028320820618574993
+      ],
+      "max": [
+        0.08545507342799397,
+        1.444046896028154,
+        -0.020904258291925548
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Tronco médio do plexo braquial"
+  },
+  {
+    "sid": "za:middle-trunk-of-brachial-plexus-r",
+    "englishName": "Middle trunk of brachial plexus",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.0854550451040268,
+        1.4171891334252984,
+        -0.028320885255489016
+      ],
+      "max": [
+        -0.05113038420677185,
+        1.4440469471020072,
+        -0.0209043198344079
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Tronco médio do plexo braquial"
+  },
+  {
+    "sid": "za:muscular-branches-of-axillary-nerve-l",
+    "englishName": "Muscular branches of axillary nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.16288159528743584,
+        1.3464313723079344,
+        -0.04201197223999495
+      ],
+      "max": [
+        0.19798143274405955,
+        1.370878165139725,
+        -0.017608027174100076
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Ramos musculares do nervo axilar"
+  },
+  {
+    "sid": "za:muscular-branches-of-axillary-nerve-r",
+    "englishName": "Muscular branches of axillary nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.19798146095126867,
+        1.3464313685529294,
+        -0.04201197364405716
+      ],
+      "max": [
+        -0.16288162767887115,
+        1.3708781715847191,
+        -0.01760801839604055
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Ramos musculares do nervo axilar"
+  },
+  {
+    "sid": "za:muscular-branches-of-deep-fibular-nerve-l",
+    "englishName": "Muscular branches of deep fibular nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.08148938715135604,
+        0.04902947130291704,
+        -0.016428109732480056
+      ],
+      "max": [
+        0.10667787753367872,
+        0.08071160120073637,
+        -0.008673640852798942
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Ramos musculares do nervo fibular profundo"
+  },
+  {
+    "sid": "za:muscular-branches-of-deep-fibular-nerve-r",
+    "englishName": "Muscular branches of deep fibular nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.10667789243483991,
+        0.049029409885406494,
+        -0.01642786923404389
+      ],
+      "max": [
+        -0.08148940205251723,
+        0.08071154356002808,
+        -0.008673399429958527
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Ramos musculares do nervo fibular profundo"
+  },
+  {
+    "sid": "za:muscular-branches-of-median-nerve-l",
+    "englishName": "Muscular branches of median nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.20958171418961613,
+        1.0069168867662326,
+        -0.016066431452436344
+      ],
+      "max": [
+        0.2336672180056304,
+        1.0677329013532824,
+        0.009258881180404448
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Ramos musculares do nervo mediano"
+  },
+  {
+    "sid": "za:muscular-branches-of-median-nerve-r",
+    "englishName": "Muscular branches of median nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.23366721659732145,
+        1.0069168768823147,
+        -0.016066484555151746
+      ],
+      "max": [
+        -0.20958171565252262,
+        1.0677329059690237,
+        0.009258834115710542
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Ramos musculares do nervo mediano"
+  },
+  {
+    "sid": "za:muscular-branches-of-radial-nerve-l",
+    "englishName": "Muscular branches of radial nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.20073255253169411,
+        1.091533595031496,
+        -0.06172031761880001
+      ],
+      "max": [
+        0.2658190886720755,
+        1.160456756510597,
+        -0.018057272909697025
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Ramos musculares do nervo radial"
+  },
+  {
+    "sid": "za:muscular-branches-of-radial-nerve-r",
+    "englishName": "Muscular branches of radial nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.26581908562320256,
+        1.0915335826575756,
+        -0.06172028874437996
+      ],
+      "max": [
+        -0.20073255724174,
+        1.1604567728936672,
+        -0.018057225817630803
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Ramos musculares do nervo radial"
+  },
+  {
+    "sid": "za:muscular-branches-of-ulnar-nerve-l",
+    "englishName": "Muscular branches of ulnar nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.18702119454423488,
+        0.9935626113649253,
+        -0.03559968070526226
+      ],
+      "max": [
+        0.221442171903187,
+        1.0518264588741288,
+        -0.007496402715731227
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Ramos musculares do nervo ulnar"
+  },
+  {
+    "sid": "za:muscular-branches-of-ulnar-nerve-r",
+    "englishName": "Muscular branches of ulnar nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.22144219912932225,
+        0.9935625996440649,
+        -0.03559964502189756
+      ],
+      "max": [
+        -0.1870212258736699,
+        1.0518264714628458,
+        -0.007496355306762452
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Ramos musculares do nervo ulnar"
+  },
+  {
+    "sid": "za:musculocutaneous-nerve-l",
+    "englishName": "Musculocutaneous nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.17335005521476393,
+        1.0910627862460613,
+        -0.029709061259853176
+      ],
+      "max": [
+        0.22545032866947184,
+        1.3116272235191213,
+        -0.006149518718402651
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Nervo musculocutâneo"
+  },
+  {
+    "sid": "za:musculocutaneous-nerve-r",
+    "englishName": "Musculocutaneous nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.22545034903163214,
+        1.0910626947879791,
+        -0.02970902749138895
+      ],
+      "max": [
+        -0.17335008178776007,
+        1.3116272240877151,
+        -0.006149475120128959
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Nervo musculocutâneo"
+  },
+  {
+    "sid": "za:nerve-to-mylohyoid-muscle-l",
+    "englishName": "Nerve to mylohyoid muscle",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.009635280128911756,
+        1.5007346153909324,
+        0.017423953780364484
+      ],
+      "max": [
+        0.0383281221051061,
+        1.5471998865679102,
+        0.05568154681859444
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Nervo para o músculo milo-hióideo"
+  },
+  {
+    "sid": "za:nerve-to-mylohyoid-muscle-r",
+    "englishName": "Nerve to mylohyoid muscle",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.0383281221051061,
+        1.5007346142083406,
+        0.01742395191490432
+      ],
+      "max": [
+        -0.009635280128911756,
+        1.5471998881548643,
+        0.055681547233464516
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Nervo para o músculo milo-hióideo"
+  },
+  {
+    "sid": "za:nerve-to-piriformis-muscle-l",
+    "englishName": "Nerve to piriformis muscle",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.01539526879787445,
+        0.8869746845812883,
+        -0.06291930196616405
+      ],
+      "max": [
+        0.06946920324116945,
+        0.9343815739638204,
+        -0.0362957301901905
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Nervo para o músculo piriforme"
+  },
+  {
+    "sid": "za:nerve-to-piriformis-muscle-r",
+    "englishName": "Nerve to piriformis muscle",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.06946920324116945,
+        0.8869747351799473,
+        -0.06291932674858935
+      ],
+      "max": [
+        -0.01539526879787445,
+        0.9343816358651653,
+        -0.03629574862506024
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Nervo para o músculo piriforme"
+  },
+  {
+    "sid": "za:nerve-to-quadratus-femoris-muscle-l",
+    "englishName": "Nerve to quadratus femoris muscle",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.018112617568562694,
+        0.8116205721186225,
+        -0.04497222278355871
+      ],
+      "max": [
+        0.0911977411941784,
+        1.0098475249884578,
+        -0.004391565419416262
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Nervo para o músculo quadrado femoral"
+  },
+  {
+    "sid": "za:nerve-to-quadratus-femoris-muscle-r",
+    "englishName": "Nerve to quadratus femoris muscle",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.0911977411941784,
+        0.8116204738616943,
+        -0.04497218229751139
+      ],
+      "max": [
+        -0.018112617568562694,
+        1.0098474621772766,
+        -0.004391517676980799
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Nervo para o músculo quadrado femoral"
+  },
+  {
+    "sid": "za:obturator-nerve-l",
+    "englishName": "Obturator nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.015281215061825532,
+        0.8595210109124266,
+        -0.025577691286951698
+      ],
+      "max": [
+        0.06199662225933669,
+        1.0793262065884726,
+        0.01609319330851315
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Nervo obturatório"
+  },
+  {
+    "sid": "za:obturator-nerve-r",
+    "englishName": "Obturator nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.06199662970991729,
+        0.8595209866762161,
+        -0.02557769245513414
+      ],
+      "max": [
+        -0.015281222512406128,
+        1.0793262347579002,
+        0.016093202075443017
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Nervo obturatório"
+  },
+  {
+    "sid": "za:oculomotor-nerve-iii-l",
+    "englishName": "Oculomotor nerve (III)",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "l",
+    "bbox": {
+      "min": [
+        -0.002068855044091964,
+        1.573076471271363,
+        -0.010202912563073437
+      ],
+      "max": [
+        0.04111678357108953,
+        1.610718862057815,
+        0.07353856471981532
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Nervo oculomotor (III)"
+  },
+  {
+    "sid": "za:oculomotor-nerve-iii-r",
+    "englishName": "Oculomotor nerve (III)",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.04111678357108953,
+        1.5730764689020733,
+        -0.010202925652265549
+      ],
+      "max": [
+        0.002068855044091964,
+        1.61071886866317,
+        0.07353857159614563
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Nervo oculomotor (III)"
+  },
+  {
+    "sid": "za:olfactory-nerve-i-l",
+    "englishName": "Olfactory nerve (I)",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "l",
+    "bbox": {
+      "min": [
+        -0.0011590956430458724,
+        1.5956601661574226,
+        0.0177607566645255
+      ],
+      "max": [
+        0.023131085066082448,
+        1.6146193317412991,
+        0.07043903858489234
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Nervo olfatório (I)"
+  },
+  {
+    "sid": "za:olfactory-nerve-i-r",
+    "englishName": "Olfactory nerve (I)",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.023131085066082448,
+        1.5956601612786316,
+        0.0177607499063015
+      ],
+      "max": [
+        0.0011590956430458724,
+        1.6146193313827253,
+        0.07043904438614845
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Nervo olfatório (I)"
+  },
+  {
+    "sid": "za:ophthalmic-nerve-l",
+    "englishName": "Ophthalmic nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.007634805485024782,
+        1.594874968708396,
+        0.0005797154600147778
+      ],
+      "max": [
+        0.04028137962578264,
+        1.6340305807390036,
+        0.09034477104015284
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Nervo oftálmico"
+  },
+  {
+    "sid": "za:ophthalmic-nerve-r",
+    "englishName": "Ophthalmic nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.04028137962578264,
+        1.594874958836708,
+        0.0005796924233436584
+      ],
+      "max": [
+        -0.007634805485024782,
+        1.6340305755350257,
+        0.0903447587043047
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Nervo oftálmico"
+  },
+  {
+    "sid": "za:optic-nerve-ii-l",
+    "englishName": "Optic nerve (II)",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "l",
+    "bbox": {
+      "min": [
+        -0.000049779730903171115,
+        1.591067006615141,
+        0.017832060380731127
+      ],
+      "max": [
+        0.03221664817916062,
+        1.610563036844575,
+        0.06183746249741161
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Nervo óptico (II)"
+  },
+  {
+    "sid": "za:optic-nerve-ii-r",
+    "englishName": "Optic nerve (II)",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.03221664817916062,
+        1.591067004459773,
+        0.017832055687904358
+      ],
+      "max": [
+        0.000049779730903171115,
+        1.610563039337422,
+        0.061837468296289444
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Nervo óptico (II)"
+  },
+  {
+    "sid": "za:palmar-branch-of-median-nerve-l",
+    "englishName": "Palmar branch of median nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.23836808147941704,
+        0.8386372385379528,
+        0.009834124197308985
+      ],
+      "max": [
+        0.27964959235440345,
+        0.939065687798333,
+        0.0476338637135378
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Ramo palmar do nervo mediano"
+  },
+  {
+    "sid": "za:palmar-branch-of-median-nerve-r",
+    "englishName": "Palmar branch of median nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.27964958990940403,
+        0.8386372290551662,
+        0.009833985505808135
+      ],
+      "max": [
+        -0.23836808395555664,
+        0.9390657022595406,
+        0.04763373403419183
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Ramo palmar do nervo mediano"
+  },
+  {
+    "sid": "za:palmar-branch-of-ulnar-nerve-l",
+    "englishName": "Palmar branch of ulnar nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.21297384749627388,
+        0.8175713271535404,
+        -0.006212587007230725
+      ],
+      "max": [
+        0.2656943795733042,
+        0.9460572139418241,
+        0.045660938073558005
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Ramo palmar do nervo ulnar"
+  },
+  {
+    "sid": "za:palmar-branch-of-ulnar-nerve-r",
+    "englishName": "Palmar branch of ulnar nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.26569440659434246,
+        0.817571297287941,
+        -0.006212511415081352
+      ],
+      "max": [
+        -0.2129738808020885,
+        0.9460572376847267,
+        0.04566103530903372
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Ramo palmar do nervo ulnar"
+  },
+  {
+    "sid": "za:posterior-antebrachial-cutaneous-nerve-l",
+    "englishName": "Posterior antebrachial cutaneous nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.2374811547932337,
+        0.8846745636463546,
+        -0.05810362849903486
+      ],
+      "max": [
+        0.2566925595170743,
+        1.1167909946552061,
+        -0.005286461544415973
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Nervo cutâneo posterior do antebraço"
+  },
+  {
+    "sid": "za:posterior-antebrachial-cutaneous-nerve-r",
+    "englishName": "Posterior antebrachial cutaneous nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.2566925586623695,
+        0.8846745043992996,
+        -0.05810355993288634
+      ],
+      "max": [
+        -0.23748115622870655,
+        1.116791032254696,
+        -0.005286370941222935
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Nervo cutâneo posterior do antebraço"
+  },
+  {
+    "sid": "za:posterior-branch-of-medial-antebrachial-cutaneous-nerve-l",
+    "englishName": "Posterior branch of medial antebrachial cutaneous nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.1804676497112372,
+        0.9363509012098041,
+        -0.03976940733240857
+      ],
+      "max": [
+        0.22864467124415522,
+        1.1644745453909433,
+        -0.010556882200902491
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Ramo posterior do nervo cutâneo medial do antebraço"
+  },
+  {
+    "sid": "za:posterior-branch-of-medial-antebrachial-cutaneous-nerve-r",
+    "englishName": "Posterior branch of medial antebrachial cutaneous nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.2286446973723288,
+        0.9363508522510529,
+        -0.03976932778282255
+      ],
+      "max": [
+        -0.1804676815825586,
+        1.1644745916128159,
+        -0.010556790462898312
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Ramo posterior do nervo cutâneo medial do antebraço"
+  },
+  {
+    "sid": "za:posterior-branch-of-obturator-nerve-l",
+    "englishName": "Posterior branch of obturator nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.03836794398671826,
+        0.7025939122808312,
+        0.009442491269030087
+      ],
+      "max": [
+        0.05764985255950252,
+        0.8624649010382089,
+        0.02417714461072388
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Ramo posterior do nervo obturatório"
+  },
+  {
+    "sid": "za:posterior-branch-of-obturator-nerve-r",
+    "englishName": "Posterior branch of obturator nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.05764986001008312,
+        0.7025938928127289,
+        0.00944255300462761
+      ],
+      "max": [
+        -0.038367951437298854,
+        0.8624649196863174,
+        0.024177209859336232
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Ramo posterior do nervo obturatório"
+  },
+  {
+    "sid": "za:posterior-cord-of-brachial-plexus-l",
+    "englishName": "Posterior cord of brachial plexus",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.09892331104274832,
+        1.3772697710882564,
+        -0.028824275295299243
+      ],
+      "max": [
+        0.1233739401817695,
+        1.4012458062280277,
+        -0.023236756975713518
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Fascículo posterior do plexo braquial"
+  },
+  {
+    "sid": "za:posterior-cord-of-brachial-plexus-r",
+    "englishName": "Posterior cord of brachial plexus",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.12337390892207623,
+        1.3772697660864646,
+        -0.028824276460946624
+      ],
+      "max": [
+        -0.09892328269779682,
+        1.4012458112298196,
+        -0.02323675581006604
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Fascículo posterior do plexo braquial"
+  },
+  {
+    "sid": "za:posterior-division-of-inferior-trunk-of-brachial-plexus-l",
+    "englishName": "Posterior division of inferior trunk of brachial plexus",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.08214011700327994,
+        1.3978464092132894,
+        -0.018789177956520544
+      ],
+      "max": [
+        0.111766747056398,
+        1.418857281733013,
+        -0.011494414229473037
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Divisão posterior do tronco inferior do plexo braquial"
+  },
+  {
+    "sid": "za:posterior-division-of-inferior-trunk-of-brachial-plexus-r",
+    "englishName": "Posterior division of inferior trunk of brachial plexus",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.11176673788577318,
+        1.3978460473026928,
+        -0.018789273653171932
+      ],
+      "max": [
+        -0.08214011136442423,
+        1.4188569285888377,
+        -0.011494506882511104
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Divisão posterior do tronco inferior do plexo braquial"
+  },
+  {
+    "sid": "za:posterior-division-of-mandibular-nerve-l",
+    "englishName": "Posterior division of mandibular nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.021138989764876548,
+        1.54459061813557,
+        0.012894793421131192
+      ],
+      "max": [
+        0.038248574894242104,
+        1.5781974843697018,
+        0.021662916820758618
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Divisão posterior do nervo mandibular"
+  },
+  {
+    "sid": "za:posterior-division-of-mandibular-nerve-r",
+    "englishName": "Posterior division of mandibular nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.038248574894242104,
+        1.5445906165987253,
+        0.012894793938224704
+      ],
+      "max": [
+        -0.021138989764876548,
+        1.5781974848359823,
+        0.021662917860473006
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Divisão posterior do nervo mandibular"
+  },
+  {
+    "sid": "za:posterior-division-of-middle-trunk-of-brachial-plexus-l",
+    "englishName": "Posterior division of middle trunk of brachial plexus",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.08279748482979961,
+        1.397688388060479,
+        -0.028776434616423048
+      ],
+      "max": [
+        0.10236666320829917,
+        1.4213820999161277,
+        -0.020622072343521973
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Divisão posterior do tronco médio do plexo braquial"
+  },
+  {
+    "sid": "za:posterior-division-of-middle-trunk-of-brachial-plexus-r",
+    "englishName": "Posterior division of middle trunk of brachial plexus",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.10236663221449449,
+        1.3976883832365274,
+        -0.028776473586269072
+      ],
+      "max": [
+        -0.0827974561688225,
+        1.4213821049779654,
+        -0.020622107911102125
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Divisão posterior do tronco médio do plexo braquial"
+  },
+  {
+    "sid": "za:posterior-division-of-superior-trunk-of-brachial-plexus-l",
+    "englishName": "Posterior division of superior trunk of brachial plexus",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.08566254536427634,
+        1.3976612473289363,
+        -0.029865743077662477
+      ],
+      "max": [
+        0.10240330478241008,
+        1.4198920140803803,
+        -0.023829574621972358
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Divisão posterior do tronco superior do plexo braquial"
+  },
+  {
+    "sid": "za:posterior-division-of-superior-trunk-of-brachial-plexus-r",
+    "englishName": "Posterior division of superior trunk of brachial plexus",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.10240327399687615,
+        1.397661242634058,
+        -0.029865781535295805
+      ],
+      "max": [
+        -0.08566251657439622,
+        1.419892018660903,
+        -0.023829610561119357
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Divisão posterior do tronco superior do plexo braquial"
+  },
+  {
+    "sid": "za:posterior-femoral-cutaneous-nerve-l",
+    "englishName": "Posterior femoral cutaneous nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.029475676348581774,
+        0.6508101325694877,
+        -0.09703478341677746
+      ],
+      "max": [
+        0.07416781551562263,
+        0.9484578917035835,
+        -0.01697955403206764
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Nervo cutâneo femoral posterior"
+  },
+  {
+    "sid": "za:posterior-femoral-cutaneous-nerve-r",
+    "englishName": "Posterior femoral cutaneous nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.07416781551562263,
+        0.6508101262152195,
+        -0.09703480662518181
+      ],
+      "max": [
+        -0.029475676348581774,
+        0.9484579563140869,
+        -0.016979558153813704
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Nervo cutâneo femoral posterior"
+  },
+  {
+    "sid": "za:posterior-interosseous-nerve-of-forearm-l",
+    "englishName": "Posterior interosseous nerve of forearm",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.23643365412930667,
+        0.8951107206819391,
+        -0.03306565182892626
+      ],
+      "max": [
+        0.25498715154078905,
+        1.0636090919558812,
+        0.009291630930663018
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Nervo interósseo posterior do antebraço"
+  },
+  {
+    "sid": "za:posterior-interosseous-nerve-of-forearm-r",
+    "englishName": "Posterior interosseous nerve of forearm",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.25498715032699376,
+        0.8951106816530228,
+        -0.033065570996157964
+      ],
+      "max": [
+        -0.2364336551272604,
+        1.0636091232299805,
+        0.009291729436271028
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Nervo interósseo posterior do antebraço"
+  },
+  {
+    "sid": "za:posterior-root-of-posterior-femoral-cutaneous-nerve-l",
+    "englishName": "Posterior root of posterior femoral cutaneous nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.010273975380728901,
+        0.8842504010696939,
+        -0.08077862092304507
+      ],
+      "max": [
+        0.046646631262232605,
+        0.9806683771359272,
+        -0.03164420628777288
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Raiz posterior do nervo cutâneo femoral posterior"
+  },
+  {
+    "sid": "za:posterior-root-of-posterior-femoral-cutaneous-nerve-r",
+    "englishName": "Posterior root of posterior femoral cutaneous nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.046646631262232605,
+        0.8842503130435944,
+        -0.08077858873897165
+      ],
+      "max": [
+        -0.010273975380728901,
+        0.980668306350708,
+        -0.03164416531778009
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Raiz posterior do nervo cutâneo femoral posterior"
+  },
+  {
+    "sid": "za:posterior-root-of-spinal-nerve-l",
+    "englishName": "Posterior root of spinal nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "l",
+    "bbox": {
+      "min": [
+        -0.0009554605789339563,
+        1.0668720008177477,
+        -0.07761463967472677
+      ],
+      "max": [
+        0.018978019311195617,
+        1.537448555354569,
+        -0.014080270423013255
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Raiz posterior do nervo espinal"
+  },
+  {
+    "sid": "za:posterior-root-of-spinal-nerve-r",
+    "englishName": "Posterior root of spinal nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.018978018082869204,
+        1.066872000694275,
+        -0.07761463594018675
+      ],
+      "max": [
+        0.0009554594310046769,
+        1.5374485552310944,
+        -0.01408026668847346
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Raiz posterior do nervo espinal"
+  },
+  {
+    "sid": "za:proper-palmar-digital-branches-of-median-nerve-l",
+    "englishName": "Proper palmar digital branches of median nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.25971291621335735,
+        0.6999778976455635,
+        0.033218540347267296
+      ],
+      "max": [
+        0.3306834139006234,
+        0.8299080276075181,
+        0.09699997106835989
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Ramos digitais palmares próprios do nervo mediano"
+  },
+  {
+    "sid": "za:proper-palmar-digital-branches-of-median-nerve-r",
+    "englishName": "Proper palmar digital branches of median nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.330683409493738,
+        0.6999778226017952,
+        0.03321832880013051
+      ],
+      "max": [
+        -0.2597129202668135,
+        0.8299079835414886,
+        0.09699977472789226
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Ramos digitais palmares próprios do nervo mediano"
+  },
+  {
+    "sid": "za:proper-palmar-digital-branches-of-ulnar-nerve-l",
+    "englishName": "Proper palmar digital branches of ulnar nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.22277826694920266,
+        0.7105866494257227,
+        0.02922743372729117
+      ],
+      "max": [
+        0.2573880937843618,
+        0.8435517786965072,
+        0.0944662527612706
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Ramos digitais palmares próprios do nervo ulnar"
+  },
+  {
+    "sid": "za:proper-palmar-digital-branches-of-ulnar-nerve-r",
+    "englishName": "Proper palmar digital branches of ulnar nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.2573881215249424,
+        0.7105866298079491,
+        0.029227539071743934
+      ],
+      "max": [
+        -0.22277829881559563,
+        0.8435518145561218,
+        0.09446638532548621
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Ramos digitais palmares próprios do nervo ulnar"
+  },
+  {
+    "sid": "za:proper-plantar-digital-branches-of-lateral-plantar-nerve-l",
+    "englishName": "Proper plantar digital branches of lateral plantar nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.10698331063312869,
+        0.005035063626896702,
+        0.04595427350151252
+      ],
+      "max": [
+        0.1481950365968289,
+        0.023891517689316126,
+        0.11925708881332855
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Ramos digitais plantares próprios do nervo plantar lateral"
+  },
+  {
+    "sid": "za:proper-plantar-digital-branches-of-lateral-plantar-nerve-r",
+    "englishName": "Proper plantar digital branches of lateral plantar nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.1481950365968289,
+        0.005035103860879632,
+        0.04595448449254036
+      ],
+      "max": [
+        -0.10698331063312869,
+        0.023891560171162396,
+        0.11925730854272842
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Ramos digitais plantares próprios do nervo plantar lateral"
+  },
+  {
+    "sid": "za:proper-plantar-digital-branches-of-medial-plantar-nerve-l",
+    "englishName": "Proper plantar digital branches of medial plantar nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.05714916449356973,
+        0.006890499714028889,
+        0.06335696063508182
+      ],
+      "max": [
+        0.11649802408795655,
+        0.022026143212210633,
+        0.13114668596380258
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Ramos digitais plantares próprios do nervo plantar medial"
+  },
+  {
+    "sid": "za:proper-plantar-digital-branches-of-medial-plantar-nerve-r",
+    "englishName": "Proper plantar digital branches of medial plantar nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.11649803898911774,
+        0.006890476031921444,
+        0.06335723027586937
+      ],
+      "max": [
+        -0.05714917939473092,
+        0.022026121334411564,
+        0.13114696368575096
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Ramos digitais plantares próprios do nervo plantar medial"
+  },
+  {
+    "sid": "za:pudendal-nerve-l",
+    "englishName": "Pudendal nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.006689692266615348,
+        0.8117343578558964,
+        -0.0840474540955472
+      ],
+      "max": [
+        0.030894340596763176,
+        0.9316849885295464,
+        0.02345674741795965
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Nervo pudendo"
+  },
+  {
+    "sid": "za:pudendal-nerve-r",
+    "englishName": "Pudendal nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.030894340596763176,
+        0.8117342591285706,
+        -0.08404741718507668
+      ],
+      "max": [
+        -0.006689692266615348,
+        0.9316849112510681,
+        0.023456803551682434
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Nervo pudendo"
+  },
+  {
+    "sid": "za:radial-nerve-l",
+    "englishName": "Radial nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.11972109590479324,
+        1.0912226947207393,
+        -0.04919826026731064
+      ],
+      "max": [
+        0.24573563244991842,
+        1.3806805358664116,
+        -0.014039649233045178
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Nervo radial"
+  },
+  {
+    "sid": "za:radial-nerve-r",
+    "englishName": "Radial nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.2457356258251791,
+        1.0912226289510727,
+        -0.04919826513729067
+      ],
+      "max": [
+        -0.1197211043021555,
+        1.3806805908679962,
+        -0.014039639433706095
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Nervo radial"
+  },
+  {
+    "sid": "za:roots-of-brachial-plexus-l",
+    "englishName": "Roots of brachial plexus",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.012162631437157928,
+        1.4311339962512222,
+        -0.03712957884711744
+      ],
+      "max": [
+        0.05663159415633076,
+        1.5065930185071628,
+        -0.0036155204685444607
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Raízes do plexo braquial"
+  },
+  {
+    "sid": "za:roots-of-brachial-plexus-r",
+    "englishName": "Roots of brachial plexus",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.05663156064667091,
+        1.4311339743435383,
+        -0.037129585252773545
+      ],
+      "max": [
+        -0.012162603228610899,
+        1.5065930280834436,
+        -0.003615512891042453
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Raízes do plexo braquial"
+  },
+  {
+    "sid": "za:saphenous-nerve-l",
+    "englishName": "Saphenous nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.02963141108794472,
+        0.10367928900335344,
+        -0.10728324521370514
+      ],
+      "max": [
+        0.07482230533914307,
+        0.8622703130228418,
+        0.049125365836304453
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Nervo safeno"
+  },
+  {
+    "sid": "za:saphenous-nerve-r",
+    "englishName": "Saphenous nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.07482232024030426,
+        0.10367876291275024,
+        -0.10728316165448402
+      ],
+      "max": [
+        -0.029631425989105915,
+        0.8622699677944183,
+        0.04912548668624138
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Nervo safeno"
+  },
+  {
+    "sid": "za:sciatic-nerve-l",
+    "englishName": "Sciatic nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.015401283743429375,
+        0.5396753106331301,
+        -0.06859352049098988
+      ],
+      "max": [
+        0.0796937397694109,
+        0.9789310246310475,
+        -0.014596449780103583
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Nervo isquiático"
+  },
+  {
+    "sid": "za:sciatic-nerve-r",
+    "englishName": "Sciatic nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.0796937397694109,
+        0.5396752804517746,
+        -0.06859355932986971
+      ],
+      "max": [
+        -0.015401283743429375,
+        0.9789310991764069,
+        -0.014596475745079558
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Nervo isquiático"
+  },
+  {
+    "sid": "za:subclavian-nerve-l",
+    "englishName": "Subclavian nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.051884791823206045,
+        1.3943851306822335,
+        -0.01518307574143981
+      ],
+      "max": [
+        0.06863416465060962,
+        1.4541636303034104,
+        0.02961203152191598
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Nervo subclávio"
+  },
+  {
+    "sid": "za:subclavian-nerve-r",
+    "englishName": "Subclavian nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.06863413308124658,
+        1.3943851180374622,
+        -0.015183081034312061
+      ],
+      "max": [
+        -0.0518847622505236,
+        1.4541636426001787,
+        0.029612044919023327
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Nervo subclávio"
+  },
+  {
+    "sid": "za:superficial-branch-of-radial-nerve-l",
+    "englishName": "Superficial branch of radial nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.2312358856453512,
+        0.8227992475773461,
+        -0.0185800356682023
+      ],
+      "max": [
+        0.30391390448384986,
+        1.0930181702798432,
+        0.04742638107152931
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Ramo superficial do nervo radial"
+  },
+  {
+    "sid": "za:superficial-branch-of-radial-nerve-r",
+    "englishName": "Superficial branch of radial nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.3039139011919362,
+        0.8227992132306099,
+        -0.018579958880648582
+      ],
+      "max": [
+        -0.23123589101733144,
+        1.0930182486772537,
+        0.04742648539911267
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Ramo superficial do nervo radial"
+  },
+  {
+    "sid": "za:superficial-branch-of-ulnar-nerve-l",
+    "englishName": "Superficial branch of ulnar nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.23517564381947195,
+        0.8430541999740137,
+        0.017027371000807034
+      ],
+      "max": [
+        0.2509405989841192,
+        0.8842709883543035,
+        0.036626320546181854
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Ramo superficial do nervo ulnar"
+  },
+  {
+    "sid": "za:superficial-branch-of-ulnar-nerve-r",
+    "englishName": "Superficial branch of ulnar nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.2509406279753207,
+        0.8430541921406984,
+        0.01702745928724008
+      ],
+      "max": [
+        -0.23517567469000233,
+        0.8842709977179766,
+        0.036626417009935804
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Ramo superficial do nervo ulnar"
+  },
+  {
+    "sid": "za:superficial-fibular-nerve-l",
+    "englishName": "Superficial fibular nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.10141251712517244,
+        0.09424110039540748,
+        -0.048513962288729
+      ],
+      "max": [
+        0.1246451464347412,
+        0.3861366041672666,
+        -0.02980670932321785
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Nervo fibular superficial"
+  },
+  {
+    "sid": "za:superficial-fibular-nerve-r",
+    "englishName": "Superficial fibular nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.1246451613359024,
+        0.09424108266830444,
+        -0.048513821938887466
+      ],
+      "max": [
+        -0.10141253202633363,
+        0.38613662123680115,
+        -0.029806566743299134
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Nervo fibular superficial"
+  },
+  {
+    "sid": "za:superior-gluteal-nerve-l",
+    "englishName": "Superior gluteal nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.028263920918107033,
+        0.9026531851596055,
+        -0.04327095754114404
+      ],
+      "max": [
+        0.11932965740561485,
+        0.9662021409401874,
+        -0.02063723516394387
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Nervo glúteo superior"
+  },
+  {
+    "sid": "za:superior-gluteal-nerve-r",
+    "englishName": "Superior gluteal nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.11932965740561485,
+        0.9026532452732005,
+        -0.04327105853866646
+      ],
+      "max": [
+        -0.028263920918107033,
+        0.9662022162050329,
+        -0.020637330765166786
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Nervo glúteo superior"
+  },
+  {
+    "sid": "za:superior-lateral-brachial-cutaneous-nerve-l",
+    "englishName": "Superior lateral brachial cutaneous nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.16159374623815204,
+        1.3064387231793142,
+        -0.09269365999595428
+      ],
+      "max": [
+        0.23144981337182413,
+        1.3655158568170398,
+        -0.03500652639907162
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Nervo cutâneo lateral superior do braço"
+  },
+  {
+    "sid": "za:superior-lateral-brachial-cutaneous-nerve-r",
+    "englishName": "Superior lateral brachial cutaneous nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.23144983872771263,
+        1.306438712545007,
+        -0.0926936584960159
+      ],
+      "max": [
+        -0.16159377992153168,
+        1.365515870831639,
+        -0.035006500830179824
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Nervo cutâneo lateral superior do braço"
+  },
+  {
+    "sid": "za:superior-subscapular-nerve-l",
+    "englishName": "Superior subscapular nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.07836610052166901,
+        1.350166105753999,
+        -0.08967938415891251
+      ],
+      "max": [
+        0.11362908015595355,
+        1.391222026072131,
+        -0.024494805175278855
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Nervo subescapular superior"
+  },
+  {
+    "sid": "za:superior-subscapular-nerve-r",
+    "englishName": "Superior subscapular nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.11362908015595355,
+        1.3501660960488358,
+        -0.08967939019203186
+      ],
+      "max": [
+        -0.07836610052166901,
+        1.3912220237083397,
+        -0.024494799552485347
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Nervo subescapular superior"
+  },
+  {
+    "sid": "za:superior-trunk-of-brachial-plexus-l",
+    "englishName": "Superior trunk of brachial plexus",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.052322492588369775,
+        1.4168899091655802,
+        -0.029850675740840715
+      ],
+      "max": [
+        0.08963204779743825,
+        1.4548906408718902,
+        -0.010518048477307538
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Tronco superior do plexo braquial"
+  },
+  {
+    "sid": "za:superior-trunk-of-brachial-plexus-r",
+    "englishName": "Superior trunk of brachial plexus",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.08963201897553698,
+        1.416889950633049,
+        -0.029850743069163195
+      ],
+      "max": [
+        -0.05232246821411356,
+        1.4548906981945038,
+        -0.010518107739427456
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Tronco superior do plexo braquial"
+  },
+  {
+    "sid": "za:suprascapular-nerve-l",
+    "englishName": "Suprascapular nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.052515648122537915,
+        1.3150206585197532,
+        -0.09286374492263302
+      ],
+      "max": [
+        0.14482448648236315,
+        1.454858017926597,
+        -0.010797262748689411
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Nervo supraescapular"
+  },
+  {
+    "sid": "za:suprascapular-nerve-r",
+    "englishName": "Suprascapular nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.1448244530038303,
+        1.315020639449358,
+        -0.09286376136564946
+      ],
+      "max": [
+        -0.05251562564807477,
+        1.4548580572009087,
+        -0.010797244950893167
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Nervo supraescapular"
+  },
+  {
+    "sid": "za:sural-communicating-branch-of-common-fibular-nerve-l",
+    "englishName": "Sural communicating branch of common fibular nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.07624402955813614,
+        0.34957095625895535,
+        -0.10236277540003225
+      ],
+      "max": [
+        0.11608258880035671,
+        0.3973055215525972,
+        -0.05321220816951459
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Ramo comunicante sural do nervo fibular comum"
+  },
+  {
+    "sid": "za:sural-communicating-branch-of-common-fibular-nerve-r",
+    "englishName": "Sural communicating branch of common fibular nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.1160826037015179,
+        0.3495709508116062,
+        -0.10236268118023872
+      ],
+      "max": [
+        -0.07624404445929733,
+        0.39730552179564876,
+        -0.053212108090519905
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Ramo comunicante sural do nervo fibular comum"
+  },
+  {
+    "sid": "za:sural-nerve-l",
+    "englishName": "Sural nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.06833748367332837,
+        0.011034620415181828,
+        -0.10468532125225659
+      ],
+      "max": [
+        0.1467415659064708,
+        0.4109515345305264,
+        0.07976685084238748
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Nervo sural"
+  },
+  {
+    "sid": "za:sural-nerve-r",
+    "englishName": "Sural nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.146741580807632,
+        0.011034607887268066,
+        -0.10468517305121332
+      ],
+      "max": [
+        -0.06833749857448956,
+        0.41095156967639923,
+        0.0797670210318318
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Nervo sural"
+  },
+  {
+    "sid": "za:sympathetic-nerves-l",
+    "englishName": "Sympathetic nerves",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.003824030726639973,
+        1.1597717532913747,
+        -0.09206727110232155
+      ],
+      "max": [
+        0.026639501818032516,
+        1.4917409101527053,
+        0.006093963091514616
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Nervos simpáticos"
+  },
+  {
+    "sid": "za:sympathetic-nerves-r",
+    "englishName": "Sympathetic nerves",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.026639501818032516,
+        1.1597717553377151,
+        -0.09206726525415332
+      ],
+      "max": [
+        -0.003824030726639973,
+        1.4917409121990204,
+        0.006093968939675405
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Nervos simpáticos"
+  },
+  {
+    "sid": "za:sympathetic-trunk-l",
+    "englishName": "Sympathetic trunk",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.002880551802660043,
+        1.1318638152260234,
+        -0.0644792518883312
+      ],
+      "max": [
+        0.026419770953511182,
+        1.5062859481949544,
+        0.006824013889009696
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Tronco simpático"
+  },
+  {
+    "sid": "za:sympathetic-trunk-r",
+    "englishName": "Sympathetic trunk",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.026419770953511182,
+        1.1318638175725937,
+        -0.06447924331431881
+      ],
+      "max": [
+        -0.002880551802660043,
+        1.5062859505414963,
+        0.006824022463016673
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Tronco simpático"
+  },
+  {
+    "sid": "za:thoracodorsal-nerve-l",
+    "englishName": "Thoracodorsal nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.08749994365367111,
+        1.217138637507266,
+        -0.10609805166023006
+      ],
+      "max": [
+        0.15170483188834968,
+        1.3805660589783049,
+        -0.02375341441889417
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Nervo toracodorsal"
+  },
+  {
+    "sid": "za:thoracodorsal-nerve-r",
+    "englishName": "Thoracodorsal nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.15170486169067207,
+        1.2171386033296585,
+        -0.10609805807392261
+      ],
+      "max": [
+        -0.0874999734559935,
+        1.3805660540238023,
+        -0.023753406108215837
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Nervo toracodorsal"
+  },
+  {
+    "sid": "za:tibial-nerve-l",
+    "englishName": "Tibial nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.05437450203489452,
+        0.056611792778381215,
+        -0.06746486540786892
+      ],
+      "max": [
+        0.09785859997473717,
+        0.5405938808695355,
+        -0.03733322504695841
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Nervo tibial"
+  },
+  {
+    "sid": "za:tibial-nerve-r",
+    "englishName": "Tibial nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.09785861487589836,
+        0.056611716747283936,
+        -0.0674647220122088
+      ],
+      "max": [
+        -0.05437451693605572,
+        0.5405938625335693,
+        -0.0373330780593287
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Nervo tibial"
+  },
+  {
+    "sid": "za:trigeminal-nerve-v-l",
+    "englishName": "Trigeminal nerve (V)",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.00404277633633505,
+        1.5755363651836825,
+        -0.018236210674816362
+      ],
+      "max": [
+        0.024638454394973412,
+        1.6021605911753602,
+        0.016806810537045833
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Nervo trigêmeo (V)"
+  },
+  {
+    "sid": "za:trigeminal-nerve-v-r",
+    "englishName": "Trigeminal nerve (V)",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.024638454394973412,
+        1.5755363490261176,
+        -0.018236223608255386
+      ],
+      "max": [
+        -0.00404277633633505,
+        1.602160578191649,
+        0.01680680178105831
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Nervo trigêmeo (V)"
+  },
+  {
+    "sid": "za:trochlear-nerve-iv-l",
+    "englishName": "Trochlear nerve (IV)",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "l",
+    "bbox": {
+      "min": [
+        -0.0036986371397031426,
+        1.5941896943140166,
+        -0.01758556907336997
+      ],
+      "max": [
+        0.031968672190512526,
+        1.6089766895729114,
+        0.05917702180879193
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Nervo troclear (IV)"
+  },
+  {
+    "sid": "za:trochlear-nerve-iv-r",
+    "englishName": "Trochlear nerve (IV)",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.031968672190512526,
+        1.5941896920342764,
+        -0.017585577443242073
+      ],
+      "max": [
+        0.0036986371397031426,
+        1.6089766908186653,
+        0.059177031740546227
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Nervo troclear (IV)"
+  },
+  {
+    "sid": "za:ulnar-nerve-l",
+    "englishName": "Ulnar nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.0995571646429632,
+        0.8824348071283556,
+        -0.04600281496590415
+      ],
+      "max": [
+        0.239226559676128,
+        1.401023431717726,
+        0.02129168351592213
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Nervo ulnar"
+  },
+  {
+    "sid": "za:ulnar-nerve-r",
+    "englishName": "Ulnar nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.23922658204203773,
+        0.8824346959590912,
+        -0.04600282557913279
+      ],
+      "max": [
+        -0.0995572036587603,
+        1.4010235369205475,
+        0.021291700980152838
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Nervo ulnar"
+  },
+  {
+    "sid": "za:vagus-nerve-x-l",
+    "englishName": "Vagus nerve (X)",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.00043897824560594316,
+        1.344796949139609,
+        -0.04364089059811113
+      ],
+      "max": [
+        0.030563202405224324,
+        1.5778187469132472,
+        0.032487480786721035
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Nervo vago (X)"
+  },
+  {
+    "sid": "za:vagus-nerve-x-r",
+    "englishName": "Vagus nerve (X)",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.030554441574134533,
+        1.1047956943511963,
+        -0.047701221095085934
+      ],
+      "max": [
+        0.07113245113483876,
+        1.577818751335144,
+        0.04497763341820319
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Nervo vago (X)"
+  },
+  {
+    "sid": "za:vestibular-nerve-l",
+    "englishName": "Vestibular nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.017387346364557743,
+        1.5769394478300105,
+        -0.0074175178817069524
+      ],
+      "max": [
+        0.04194418527185917,
+        1.5859364513988055,
+        -0.00034507117794048067
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Nervo vestibular"
+  },
+  {
+    "sid": "za:vestibular-nerve-r",
+    "englishName": "Vestibular nerve",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.04194418527185917,
+        1.57693945014658,
+        -0.0074175180537242955
+      ],
+      "max": [
+        -0.017387346364557743,
+        1.5859364547879007,
+        -0.0003450705068569122
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Nervo vestibular"
+  },
+  {
+    "sid": "za:vestibulocochlear-nerve-viii-l",
+    "englishName": "Vestibulocochlear nerve (VIII)",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "l",
+    "bbox": {
+      "min": [
+        0.005275115370750427,
+        1.5746178267834625,
+        -0.01714988229261747
+      ],
+      "max": [
+        0.02354966546408832,
+        1.584151355091099,
+        -0.003866298741003529
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Nervo vestibulococlear (VIII)"
+  },
+  {
+    "sid": "za:vestibulocochlear-nerve-viii-r",
+    "englishName": "Vestibulocochlear nerve (VIII)",
+    "latinName": null,
+    "system": "nervoso",
+    "layer": "nervos",
+    "parentCollection": "nervoso",
+    "side": "r",
+    "bbox": {
+      "min": [
+        -0.02354966546408832,
+        1.5746178262427037,
+        -0.017149882825214492
+      ],
+      "max": [
+        -0.005275115370750427,
+        1.584151355686825,
+        -0.0038662976900748127
+      ]
+    },
+    "source": "zanatomy",
+    "namePt": "Nervo vestibulococlear (VIII)"
+  },
+  {
     "sid": "za:fourth-ventricle",
     "englishName": "Fourth ventricle",
     "latinName": null,

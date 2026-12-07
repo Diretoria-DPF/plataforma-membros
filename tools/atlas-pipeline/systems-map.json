@@ -27,7 +27,8 @@
   },
   "nervoso": {
     "collections": [
-      "7: Nervous system & Sense organs"
+      "7: Nervous system & Sense organs",
+      "LAIFT nervos (curvas do Z-Anatomy)"
     ],
     "layer": "nervos"
   },

@@ -2,7 +2,7 @@
 
 Gerado automaticamente por `tools/atlas-pipeline/write-licenses.mjs` a partir
 de `models/manifest.json` (versão `38649f4193adbe58e426ccac5670b8c4dde474ec`, gerado em
-2026-12-05). Ver também `SOURCES.md` para o histórico de como
+2026-12-07). Ver também `SOURCES.md` para o histórico de como
 cada fonte foi confirmada.
 
 ## Z-Anatomy — CC BY-SA 4.0

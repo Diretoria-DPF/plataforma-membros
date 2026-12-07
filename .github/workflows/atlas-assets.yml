@@ -160,7 +160,8 @@ jobs:
           # --python-exit-code 1: erro no script derruba o passo (antes, uma exceção saía com código 0 e o
           # commit seguia sem os sistemas que faltaram).
           work/blender/blender -b work/raw/Z-Anatomy/Startup.blend --python-exit-code 1 --python export_systems.py -- \
-            --out-dir work/raw/export $MAP_ARGS $SYS_ARGS --excluir exclusoes-licenca.json
+            --out-dir work/raw/export $MAP_ARGS $SYS_ARGS --excluir exclusoes-licenca.json \
+            --relacoes ../../docs/atlas-conteudo/nervos/relacoes.json --relatorio-nervos out/nervos-conversao.json
 
       - name: Otimizar GLBs do Z-Anatomy (LOD0/LOD1, meshopt)
         if: steps.params.outputs.mode == 'export'

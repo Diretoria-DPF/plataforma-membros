@@ -42,6 +42,11 @@ import unicodedata
 
 import bpy
 
+# Regras puras da conversão de nervos (testadas fora do Blender). O diretório do
+# script não está no sys.path quando o Blender roda --python.
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import nervos_curvas as nc  # noqa: E402
+
 SYSTEM_LABELS = {
     "esqueletico": "skeletal system",
     "muscular": "muscular system",
@@ -74,6 +79,8 @@ def parse_args():
         "systems_map": None,
         "list_collections": False,
         "excluir": None,
+        "relacoes": None,
+        "relatorio_nervos": None,
     }
     i = 0
     while i < len(argv):
@@ -89,6 +96,12 @@ def parse_args():
             i += 2
         elif tok == "--excluir":
             args["excluir"] = argv[i + 1]
+            i += 2
+        elif tok == "--relacoes":
+            args["relacoes"] = argv[i + 1]
+            i += 2
+        elif tok == "--relatorio-nervos":
+            args["relatorio_nervos"] = argv[i + 1]
             i += 2
         elif tok == "--list-collections":
             args["list_collections"] = True
@@ -377,6 +390,78 @@ def curvas_para_malha():
         print(f"Curvas de '{origem}' convertidas em malha: {feitos} (sem espessura: {vazios})")
 
 
+NERVOS_COLECAO_DESTINO = "LAIFT nervos (curvas do Z-Anatomy)"  # mapeada para o sistema 'nervoso' em systems-map.json
+
+
+def nervos_para_malha(nomes_relacoes, relatorio_path=None):
+    """Converte em malha as curvas de nervo/plexo/gânglio de QUALQUER coleção do arquivo
+    (selecionadas pelo nome, ver nervos_curvas.py). Mesma técnica dos vasos, mas as curvas
+    sem espessura recebem um bevel fixo e mínimo (raio/resolução em nervos_curvas.py)."""
+    objetos = [(o.name, o.type) for o in bpy.data.objects]
+    nomes = nc.selecionar_curvas(objetos, nomes_relacoes)
+    curvas = [bpy.data.objects[n] for n in nomes]
+
+    def pontos(obj):
+        return sum(len(sp.points) + len(sp.bezier_points) for sp in obj.data.splines)
+
+    res_u = nc.escolher_resolucao_u([pontos(o) for o in curvas]) if curvas else max(nc.NERVO_RESOLUCOES_U)
+    engrossadas = 0
+    for obj in curvas:
+        perfil = obj.data.bevel_object
+        raio_perfil = max(perfil.dimensions) / 2 if perfil else 0.0
+        raios = [p.radius for sp in obj.data.splines for p in list(sp.points) + list(sp.bezier_points)]
+        raio_pontos = sum(raios) / len(raios) if raios else 1.0
+        cfg = nc.parametros_bevel(obj.data.bevel_depth, perfil is not None, raio_perfil, raio_pontos)
+        if cfg:
+            engrossadas += 1
+            for chave, valor in cfg.items():
+                setattr(obj.data, chave, valor)
+            obj.data.taper_object = None
+            for sp in obj.data.splines:
+                for p in list(sp.points) + list(sp.bezier_points):
+                    p.radius = 1.0
+        obj.data.resolution_u = min(obj.data.resolution_u, res_u) if obj.data.resolution_u else res_u
+    bpy.context.view_layer.update()
+    grafo = bpy.context.evaluated_depsgraph_get()
+    col_d = _colecao(NERVOS_COLECAO_DESTINO)
+    convertidos, vazios, triangulos = [], [], 0
+    for obj in curvas:
+        nome = obj.name
+        malha = bpy.data.meshes.new_from_object(obj.evaluated_get(grafo))
+        if len(malha.polygons) == 0:
+            bpy.data.meshes.remove(malha)
+            vazios.append(nome)
+            continue
+        obj.name = nome + nc.SUFIXO_CURVA
+        novo = bpy.data.objects.new(nome, malha)
+        novo.matrix_world = obj.matrix_world.copy()
+        col_d.objects.link(novo)
+        convertidos.append(nome)
+        triangulos += sum(len(p.vertices) - 2 for p in malha.polygons)
+    estimativa = nc.estimar_bytes(triangulos)
+    print(
+        f"NERVOS_RESUMO: candidatas={len(curvas)} convertidos={len(convertidos)} sem_espessura={len(vazios)} "
+        f"engrossadas={engrossadas} triangulos={triangulos} resolucao_u={res_u} estimativa_bytes_lod0={estimativa} ({estimativa / 1048576:.2f} MiB)"
+    )
+    if relatorio_path:
+        rel = {
+            "convertidos": convertidos,
+            "sem_espessura": vazios,
+            "triangulos": triangulos,
+            "resolucao_u": res_u,
+            "estimativa_bytes_lod0": estimativa,
+            "cobertura_relacoes": nc.cobertura_relacoes(convertidos, nomes_relacoes_nos),
+        }
+        os.makedirs(os.path.dirname(os.path.abspath(relatorio_path)), exist_ok=True)
+        with open(relatorio_path, "w", encoding="utf-8") as f:
+            json.dump(rel, f, ensure_ascii=False, indent=1)
+        print(f"Relatório de nervos: {relatorio_path}")
+    return convertidos
+
+
+nomes_relacoes_nos = []
+
+
 def criar_esquematicos():
     criados = []
     # Terceiros molares: cópia do segundo molar deslocada pela distância entre o 1º e o 2º molar.
@@ -435,6 +520,11 @@ def main():
     carregar_exclusoes(args["excluir"])
     if args["out_dir"]:
         curvas_para_malha()
+        global nomes_relacoes_nos
+        if args["relacoes"] and os.path.exists(args["relacoes"]):
+            with open(args["relacoes"], encoding="utf-8") as f:
+                nomes_relacoes_nos = json.load(f).get("nos", [])
+        nervos_para_malha(nc.nomes_en_das_relacoes(nomes_relacoes_nos), args["relatorio_nervos"])
         criar_esquematicos()
 
     if not args["out_dir"]:

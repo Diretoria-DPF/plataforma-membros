@@ -1,4 +1,68 @@
 {
+ "za:abducens-nerve-vi-l": {
+  "ids": {},
+  "summary_pt": "Nervo abducente (VI): um nervo do sistema nervoso, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:abducens-nerve-vi-r": {
+  "ids": {},
+  "summary_pt": "Nervo abducente (VI): um nervo do sistema nervoso, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:accessory-nerve-xi-l": {
+  "ids": {},
+  "summary_pt": "Nervo acessório (XI): um nervo do sistema nervoso, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:accessory-nerve-xi-r": {
+  "ids": {},
+  "summary_pt": "Nervo acessório (XI): um nervo do sistema nervoso, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
  "za:accessory-nucleus-of-oculomotor-nerve-l": {
   "ids": {},
   "summary_pt": "Núcleo acessório do nervo oculomotor: um nervo do sistema nervoso, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
@@ -4929,6 +4993,70 @@
    "date": "2026-12-05"
   }
  },
+ "za:anterior-branch-of-medial-antebrachial-cutaneous-nerve-l": {
+  "ids": {},
+  "summary_pt": "Ramo anterior do nervo cutâneo medial do antebraço: um nervo do sistema nervoso, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:anterior-branch-of-medial-antebrachial-cutaneous-nerve-r": {
+  "ids": {},
+  "summary_pt": "Ramo anterior do nervo cutâneo medial do antebraço: um nervo do sistema nervoso, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:anterior-branch-of-obturator-nerve-l": {
+  "ids": {},
+  "summary_pt": "Ramo anterior do nervo obturatório: um nervo do sistema nervoso, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:anterior-branch-of-obturator-nerve-r": {
+  "ids": {},
+  "summary_pt": "Ramo anterior do nervo obturatório: um nervo do sistema nervoso, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
  "za:anterior-chamber-of-eyeball-l": {
   "ids": {},
   "summary_pt": "Câmara anterior do bulbo do olho: uma estrutura do sistema nervoso, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
@@ -4993,6 +5121,198 @@
    "date": "2026-12-05"
   }
  },
+ "za:anterior-cutaneous-branches-of-femoral-nerve-l": {
+  "ids": {},
+  "summary_pt": "Ramos cutâneos anteriores do nervo femoral: um nervo do sistema nervoso, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:anterior-cutaneous-branches-of-femoral-nerve-r": {
+  "ids": {},
+  "summary_pt": "Ramos cutâneos anteriores do nervo femoral: um nervo do sistema nervoso, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:anterior-division-of-inferior-trunk-of-brachial-plexus-l": {
+  "ids": {},
+  "summary_pt": "Divisão anterior do tronco inferior do plexo braquial: um nervo do sistema nervoso, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:anterior-division-of-inferior-trunk-of-brachial-plexus-r": {
+  "ids": {},
+  "summary_pt": "Divisão anterior do tronco inferior do plexo braquial: um nervo do sistema nervoso, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:anterior-division-of-mandibular-nerve-l": {
+  "ids": {},
+  "summary_pt": "Divisão anterior do nervo mandibular: um nervo do sistema nervoso, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:anterior-division-of-mandibular-nerve-r": {
+  "ids": {},
+  "summary_pt": "Divisão anterior do nervo mandibular: um nervo do sistema nervoso, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:anterior-division-of-middle-trunk-of-brachial-plexus-l": {
+  "ids": {},
+  "summary_pt": "Divisão anterior do tronco médio do plexo braquial: um nervo do sistema nervoso, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:anterior-division-of-middle-trunk-of-brachial-plexus-r": {
+  "ids": {},
+  "summary_pt": "Divisão anterior do tronco médio do plexo braquial: um nervo do sistema nervoso, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:anterior-division-of-superior-trunk-of-brachial-plexus-l": {
+  "ids": {},
+  "summary_pt": "Divisão anterior do tronco superior do plexo braquial: um nervo do sistema nervoso, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:anterior-division-of-superior-trunk-of-brachial-plexus-r": {
+  "ids": {},
+  "summary_pt": "Divisão anterior do tronco superior do plexo braquial: um nervo do sistema nervoso, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:anterior-interosseous-nerve-of-forearm-l": {
+  "ids": {},
+  "summary_pt": "Nervo interósseo anterior do antebraço: um nervo do sistema nervoso, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:anterior-interosseous-nerve-of-forearm-r": {
+  "ids": {},
+  "summary_pt": "Nervo interósseo anterior do antebraço: um nervo do sistema nervoso, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
  "za:anterior-quadrangular-lobule-l": {
   "ids": {},
   "summary_pt": "Lóbulo quadrangular anterior: uma estrutura do sistema nervoso, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
@@ -5023,6 +5343,70 @@
   "review": {
    "status": "auto-draft",
    "date": "2026-12-05"
+  }
+ },
+ "za:anterior-root-of-posterior-femoral-cutaneous-nerve-l": {
+  "ids": {},
+  "summary_pt": "Raiz anterior do nervo cutâneo femoral posterior: um nervo do sistema nervoso, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:anterior-root-of-posterior-femoral-cutaneous-nerve-r": {
+  "ids": {},
+  "summary_pt": "Raiz anterior do nervo cutâneo femoral posterior: um nervo do sistema nervoso, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:anterior-root-of-spinal-nerve-l": {
+  "ids": {},
+  "summary_pt": "Raiz anterior do nervo espinal: um nervo do sistema nervoso, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:anterior-root-of-spinal-nerve-r": {
+  "ids": {},
+  "summary_pt": "Raiz anterior do nervo espinal: um nervo do sistema nervoso, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
   }
  },
  "za:anterior-segment-of-eyeball-l": {
@@ -5105,6 +5489,38 @@
    "date": "2026-12-05"
   }
  },
+ "za:axillary-nerve-l": {
+  "ids": {},
+  "summary_pt": "Nervo axilar: um nervo do sistema nervoso, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:axillary-nerve-r": {
+  "ids": {},
+  "summary_pt": "Nervo axilar: um nervo do sistema nervoso, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
  "za:biventral-lobule-l": {
   "ids": {},
   "summary_pt": "Lóbulo biventre: uma estrutura do sistema nervoso, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
@@ -5135,6 +5551,54 @@
   "review": {
    "status": "auto-draft",
    "date": "2026-12-05"
+  }
+ },
+ "za:buccal-nerve-l": {
+  "ids": {},
+  "summary_pt": "Nervo bucal: um nervo do sistema nervoso, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:buccal-nerve-r": {
+  "ids": {},
+  "summary_pt": "Nervo bucal: um nervo do sistema nervoso, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:cauda-equina": {
+  "ids": {},
+  "summary_pt": "Cauda equina: uma estrutura do sistema nervoso. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
   }
  },
  "za:caudate-nucleus-l": {
@@ -5304,6 +5768,38 @@
    "Esquizofrenia"
   ]
  },
+ "za:chorda-tympani-l": {
+  "ids": {},
+  "summary_pt": "Corda do tímpano: uma estrutura do sistema nervoso, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:chorda-tympani-r": {
+  "ids": {},
+  "summary_pt": "Corda do tímpano: uma estrutura do sistema nervoso, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
  "za:choroid-plexus-l": {
   "ids": {},
   "summary_pt": "Plexo coroide: um nervo do sistema nervoso, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
@@ -5350,6 +5846,214 @@
   "review": {
    "status": "auto-draft",
    "date": "2026-12-05"
+  }
+ },
+ "za:cochlear-nerve-l": {
+  "ids": {},
+  "summary_pt": "Nervo coclear: um nervo do sistema nervoso, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:common-fibular-nerve-l": {
+  "ids": {},
+  "summary_pt": "Nervo fibular comum: um nervo do sistema nervoso, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:common-fibular-nerve-r": {
+  "ids": {},
+  "summary_pt": "Nervo fibular comum: um nervo do sistema nervoso, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:common-palmar-digital-branches-of-median-nerve-l": {
+  "ids": {},
+  "summary_pt": "Ramos digitais palmares comuns do nervo mediano: um nervo do sistema nervoso, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:common-palmar-digital-branches-of-median-nerve-r": {
+  "ids": {},
+  "summary_pt": "Ramos digitais palmares comuns do nervo mediano: um nervo do sistema nervoso, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:common-palmar-digital-branches-of-ulnar-nerve-l": {
+  "ids": {},
+  "summary_pt": "Ramos digitais palmares comuns do nervo ulnar: um nervo do sistema nervoso, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:common-palmar-digital-branches-of-ulnar-nerve-r": {
+  "ids": {},
+  "summary_pt": "Ramos digitais palmares comuns do nervo ulnar: um nervo do sistema nervoso, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:common-plantar-digital-branches-of-lateral-plantar-nerve-l": {
+  "ids": {},
+  "summary_pt": "Ramos digitais plantares comuns do nervo plantar lateral: um nervo do sistema nervoso, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:common-plantar-digital-branches-of-lateral-plantar-nerve-r": {
+  "ids": {},
+  "summary_pt": "Ramos digitais plantares comuns do nervo plantar lateral: um nervo do sistema nervoso, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:common-plantar-digital-branches-of-medial-plantar-nerve": {
+  "ids": {},
+  "summary_pt": "Ramos digitais plantares comuns do nervo plantar medial: um nervo do sistema nervoso. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:common-plantar-digital-branches-of-medial-plantar-nerve-l": {
+  "ids": {},
+  "summary_pt": "Ramos digitais plantares comuns do nervo plantar medial: um nervo do sistema nervoso, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:communicating-branch-of-median-nerve-with-ulnar-nerve-l": {
+  "ids": {},
+  "summary_pt": "(Ramo comunicante do nervo mediano com o nervo ulnar): um nervo do sistema nervoso, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:communicating-branch-of-median-nerve-with-ulnar-nerve-r": {
+  "ids": {},
+  "summary_pt": "(Ramo comunicante do nervo mediano com o nervo ulnar): um nervo do sistema nervoso, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
   }
  },
  "za:cornea-l": {
@@ -5432,6 +6136,102 @@
    "date": "2026-12-05"
   }
  },
+ "za:deep-branch-of-radial-nerve-l": {
+  "ids": {},
+  "summary_pt": "Ramo profundo do nervo radial: um nervo do sistema nervoso, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:deep-branch-of-radial-nerve-r": {
+  "ids": {},
+  "summary_pt": "Ramo profundo do nervo radial: um nervo do sistema nervoso, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:deep-branch-of-ulnar-nerve-l": {
+  "ids": {},
+  "summary_pt": "Ramo profundo do nervo ulnar: um nervo do sistema nervoso, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:deep-branch-of-ulnar-nerve-r": {
+  "ids": {},
+  "summary_pt": "Ramo profundo do nervo ulnar: um nervo do sistema nervoso, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:deep-fibular-nerve-l": {
+  "ids": {},
+  "summary_pt": "Nervo fibular profundo: um nervo do sistema nervoso, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:deep-fibular-nerve-r": {
+  "ids": {},
+  "summary_pt": "Nervo fibular profundo: um nervo do sistema nervoso, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
  "za:diencefalo-tronco-encefalico": {
   "ids": {
    "wikidata": "Q188424",
@@ -5478,6 +6278,230 @@
    "Síndrome de Parinaud"
   ]
  },
+ "za:dorsal-branch-of-ulnar-nerve-l": {
+  "ids": {},
+  "summary_pt": "Ramo dorsal do nervo ulnar: um nervo do sistema nervoso, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:dorsal-branch-of-ulnar-nerve-r": {
+  "ids": {},
+  "summary_pt": "Ramo dorsal do nervo ulnar: um nervo do sistema nervoso, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:dorsal-digital-branches-of-deep-fibular-nerve-l": {
+  "ids": {},
+  "summary_pt": "Ramos digitais dorsais do nervo fibular profundo: um nervo do sistema nervoso, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:dorsal-digital-branches-of-deep-fibular-nerve-r": {
+  "ids": {},
+  "summary_pt": "Ramos digitais dorsais do nervo fibular profundo: um nervo do sistema nervoso, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:dorsal-digital-branches-of-radial-nerve-l": {
+  "ids": {},
+  "summary_pt": "Ramos digitais dorsais do nervo radial: um nervo do sistema nervoso, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:dorsal-digital-branches-of-radial-nerve-r": {
+  "ids": {},
+  "summary_pt": "Ramos digitais dorsais do nervo radial: um nervo do sistema nervoso, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:dorsal-digital-branches-of-superficial-fibular-nerve-l": {
+  "ids": {},
+  "summary_pt": "Ramos digitais dorsais do nervo fibular superficial: um nervo do sistema nervoso, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:dorsal-digital-branches-of-superficial-fibular-nerve-r": {
+  "ids": {},
+  "summary_pt": "Ramos digitais dorsais do nervo fibular superficial: um nervo do sistema nervoso, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:dorsal-digital-branches-of-ulnar-nerve-l": {
+  "ids": {},
+  "summary_pt": "Ramos digitais dorsais do nervo ulnar: um nervo do sistema nervoso, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:dorsal-digital-branches-of-ulnar-nerve-r": {
+  "ids": {},
+  "summary_pt": "Ramos digitais dorsais do nervo ulnar: um nervo do sistema nervoso, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:dorsal-scapular-nerve-l": {
+  "ids": {},
+  "summary_pt": "Nervo dorsal da escápula: um nervo do sistema nervoso, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:dorsal-scapular-nerve-r": {
+  "ids": {},
+  "summary_pt": "Nervo dorsal da escápula: um nervo do sistema nervoso, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:facial-nerve-vii-l": {
+  "ids": {},
+  "summary_pt": "Nervo facial (VII): um nervo do sistema nervoso, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:facial-nerve-vii-r": {
+  "ids": {},
+  "summary_pt": "Nervo facial (VII): um nervo do sistema nervoso, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
  "za:falx-cerebri": {
   "ids": {},
   "summary_pt": "Foice do cérebro: uma estrutura do sistema nervoso. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
@@ -5492,6 +6516,70 @@
   "review": {
    "status": "auto-draft",
    "date": "2026-12-05"
+  }
+ },
+ "za:femoral-branch-of-genitofemoral-nerve-l": {
+  "ids": {},
+  "summary_pt": "Ramo femoral do nervo genitofemoral: um nervo do sistema nervoso, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:femoral-branch-of-genitofemoral-nerve-r": {
+  "ids": {},
+  "summary_pt": "Ramo femoral do nervo genitofemoral: um nervo do sistema nervoso, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:femoral-nerve-l": {
+  "ids": {},
+  "summary_pt": "Nervo femoral: um nervo do sistema nervoso, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:femoral-nerve-r": {
+  "ids": {},
+  "summary_pt": "Nervo femoral: um nervo do sistema nervoso, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
   }
  },
  "za:flocculus-l": {
@@ -5622,6 +6710,70 @@
    "Ganglionopatia autonômica"
   ]
  },
+ "za:genital-branch-of-genitofemoral-nerve-l": {
+  "ids": {},
+  "summary_pt": "Ramo genital do nervo genitofemoral: um nervo do sistema nervoso, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:genital-branch-of-genitofemoral-nerve-r": {
+  "ids": {},
+  "summary_pt": "Ramo genital do nervo genitofemoral: um nervo do sistema nervoso, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:genitofemoral-nerve-l": {
+  "ids": {},
+  "summary_pt": "Nervo genitofemoral: um nervo do sistema nervoso, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:genitofemoral-nerve-r": {
+  "ids": {},
+  "summary_pt": "Nervo genitofemoral: um nervo do sistema nervoso, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
  "za:globus-pallidus-l": {
   "ids": {},
   "summary_pt": "Globo pálido: uma região do encéfalo do sistema nervoso, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
@@ -5652,6 +6804,38 @@
   "review": {
    "status": "auto-draft",
    "date": "2026-12-05"
+  }
+ },
+ "za:glossopharyngeal-nerve-ix-l": {
+  "ids": {},
+  "summary_pt": "Nervo glossofaríngeo (IX): um nervo do sistema nervoso, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:glossopharyngeal-nerve-ix-r": {
+  "ids": {},
+  "summary_pt": "Nervo glossofaríngeo (IX): um nervo do sistema nervoso, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
   }
  },
  "za:gracile-lobule-l": {
@@ -5734,6 +6918,134 @@
    "date": "2026-12-05"
   }
  },
+ "za:hypoglossal-nerve-xii-l": {
+  "ids": {},
+  "summary_pt": "Nervo hipoglosso (XII): um nervo do sistema nervoso, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:hypoglossal-nerve-xii-r": {
+  "ids": {},
+  "summary_pt": "Nervo hipoglosso (XII): um nervo do sistema nervoso, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:ilio-inguinal-nerve-l": {
+  "ids": {},
+  "summary_pt": "Nervo ilioinguinal: um nervo do sistema nervoso, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:ilio-inguinal-nerve-r": {
+  "ids": {},
+  "summary_pt": "Nervo ilioinguinal: um nervo do sistema nervoso, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:iliohypogastric-nerve-l": {
+  "ids": {},
+  "summary_pt": "Nervo ílio-hipogástrico: um nervo do sistema nervoso, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:iliohypogastric-nerve-r": {
+  "ids": {},
+  "summary_pt": "Nervo ílio-hipogástrico: um nervo do sistema nervoso, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:inferior-alveolar-nerve-l": {
+  "ids": {},
+  "summary_pt": "Nervo alveolar inferior: um nervo do sistema nervoso, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:inferior-alveolar-nerve-r": {
+  "ids": {},
+  "summary_pt": "Nervo alveolar inferior: um nervo do sistema nervoso, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
  "za:inferior-colliculus-l": {
   "ids": {},
   "summary_pt": "Colículo inferior: uma região do encéfalo do sistema nervoso, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
@@ -5764,6 +7076,38 @@
   "review": {
    "status": "auto-draft",
    "date": "2026-12-05"
+  }
+ },
+ "za:inferior-lateral-brachial-cutaneous-nerve-l": {
+  "ids": {},
+  "summary_pt": "Nervo cutâneo lateral inferior do braço: um nervo do sistema nervoso, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:inferior-lateral-brachial-cutaneous-nerve-r": {
+  "ids": {},
+  "summary_pt": "Nervo cutâneo lateral inferior do braço: um nervo do sistema nervoso, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
   }
  },
  "za:inferior-salivatory-nucleus-l": {
@@ -5828,6 +7172,166 @@
   "review": {
    "status": "auto-draft",
    "date": "2026-12-05"
+  }
+ },
+ "za:inferior-subscapular-nerve-l": {
+  "ids": {},
+  "summary_pt": "Nervo subescapular inferior: um nervo do sistema nervoso, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:inferior-subscapular-nerve-r": {
+  "ids": {},
+  "summary_pt": "Nervo subescapular inferior: um nervo do sistema nervoso, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:inferior-trunk-of-brachial-plexus-l": {
+  "ids": {},
+  "summary_pt": "Tronco inferior do plexo braquial: um nervo do sistema nervoso, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:inferior-trunk-of-brachial-plexus-r": {
+  "ids": {},
+  "summary_pt": "Tronco inferior do plexo braquial: um nervo do sistema nervoso, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:infrapatellar-branch-of-saphenous-nerve-l": {
+  "ids": {},
+  "summary_pt": "Ramo infrapatelar do nervo safeno: um nervo do sistema nervoso, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:infrapatellar-branch-of-saphenous-nerve-r": {
+  "ids": {},
+  "summary_pt": "Ramo infrapatelar do nervo safeno: um nervo do sistema nervoso, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:intercostal-nerves-l": {
+  "ids": {},
+  "summary_pt": "Nervos intercostais: um nervo do sistema nervoso, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:intercostal-nerves-r": {
+  "ids": {},
+  "summary_pt": "Nervos intercostais: um nervo do sistema nervoso, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:intermediate-dorsal-cutaneous-nerve-of-foot-l": {
+  "ids": {},
+  "summary_pt": "Nervo cutâneo dorsal intermédio do pé: um nervo do sistema nervoso, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:intermediate-dorsal-cutaneous-nerve-of-foot-r": {
+  "ids": {},
+  "summary_pt": "Nervo cutâneo dorsal intermédio do pé: um nervo do sistema nervoso, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
   }
  },
  "za:iris-l": {
@@ -5958,6 +7462,70 @@
    "date": "2026-12-05"
   }
  },
+ "za:lateral-antebrachial-cutaneous-nerve-l": {
+  "ids": {},
+  "summary_pt": "Nervo cutâneo lateral do antebraço: um nervo do sistema nervoso, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:lateral-antebrachial-cutaneous-nerve-r": {
+  "ids": {},
+  "summary_pt": "Nervo cutâneo lateral do antebraço: um nervo do sistema nervoso, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:lateral-femoral-cutaneous-nerve-l": {
+  "ids": {},
+  "summary_pt": "Nervo cutâneo femoral lateral: um nervo do sistema nervoso, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:lateral-femoral-cutaneous-nerve-r": {
+  "ids": {},
+  "summary_pt": "Nervo cutâneo femoral lateral: um nervo do sistema nervoso, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
  "za:lateral-geniculate-body-l": {
   "ids": {},
   "summary_pt": "Corpo geniculado lateral: uma estrutura do sistema nervoso, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
@@ -5988,6 +7556,70 @@
   "review": {
    "status": "auto-draft",
    "date": "2026-12-05"
+  }
+ },
+ "za:lateral-pectoral-nerve-l": {
+  "ids": {},
+  "summary_pt": "Nervo peitoral lateral: um nervo do sistema nervoso, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:lateral-pectoral-nerve-r": {
+  "ids": {},
+  "summary_pt": "Nervo peitoral lateral: um nervo do sistema nervoso, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:lateral-plantar-nerve-l": {
+  "ids": {},
+  "summary_pt": "Nervo plantar lateral: um nervo do sistema nervoso, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:lateral-plantar-nerve-r": {
+  "ids": {},
+  "summary_pt": "Nervo plantar lateral: um nervo do sistema nervoso, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
   }
  },
  "za:lateral-ventricle-l": {
@@ -6086,6 +7718,38 @@
    "date": "2026-12-05"
   }
  },
+ "za:lingual-nerve-l": {
+  "ids": {},
+  "summary_pt": "Nervo lingual: um nervo do sistema nervoso, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:lingual-nerve-r": {
+  "ids": {},
+  "summary_pt": "Nervo lingual: um nervo do sistema nervoso, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
  "za:lingula-of-cerebellum": {
   "ids": {},
   "summary_pt": "Língula do cerebelo: uma região do encéfalo do sistema nervoso. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
@@ -6100,6 +7764,38 @@
   "review": {
    "status": "auto-draft",
    "date": "2026-12-05"
+  }
+ },
+ "za:long-thoracic-nerve-l": {
+  "ids": {},
+  "summary_pt": "Nervo torácico longo: um nervo do sistema nervoso, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:long-thoracic-nerve-r": {
+  "ids": {},
+  "summary_pt": "Nervo torácico longo: um nervo do sistema nervoso, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
   }
  },
  "za:mamillary-body-l": {
@@ -6134,6 +7830,166 @@
    "date": "2026-12-05"
   }
  },
+ "za:maxillary-nerve-l": {
+  "ids": {},
+  "summary_pt": "Nervo maxilar: um nervo do sistema nervoso, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:maxillary-nerve-r": {
+  "ids": {},
+  "summary_pt": "Nervo maxilar: um nervo do sistema nervoso, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:medial-antebrachial-cutaneous-nerve-l": {
+  "ids": {},
+  "summary_pt": "Nervo cutâneo medial do antebraço: um nervo do sistema nervoso, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:medial-antebrachial-cutaneous-nerve-r": {
+  "ids": {},
+  "summary_pt": "Nervo cutâneo medial do antebraço: um nervo do sistema nervoso, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:medial-brachial-cutaneous-nerve-l": {
+  "ids": {},
+  "summary_pt": "Nervo cutâneo medial do braço: um nervo do sistema nervoso, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:medial-brachial-cutaneous-nerve-r": {
+  "ids": {},
+  "summary_pt": "Nervo cutâneo medial do braço: um nervo do sistema nervoso, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:medial-crural-cutaneous-branches-of-saphenous-nerve-l": {
+  "ids": {},
+  "summary_pt": "Ramos cutâneos mediais da perna do nervo safeno: um nervo do sistema nervoso, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:medial-crural-cutaneous-branches-of-saphenous-nerve-r": {
+  "ids": {},
+  "summary_pt": "Ramos cutâneos mediais da perna do nervo safeno: um nervo do sistema nervoso, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:medial-dorsal-cutaneous-nerve-of-foot-l": {
+  "ids": {},
+  "summary_pt": "Nervo cutâneo dorsal medial do pé: um nervo do sistema nervoso, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:medial-dorsal-cutaneous-nerve-of-foot-r": {
+  "ids": {},
+  "summary_pt": "Nervo cutâneo dorsal medial do pé: um nervo do sistema nervoso, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
  "za:medial-geniculate-body-l": {
   "ids": {},
   "summary_pt": "Corpo geniculado medial: uma estrutura do sistema nervoso, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
@@ -6164,6 +8020,134 @@
   "review": {
    "status": "auto-draft",
    "date": "2026-12-05"
+  }
+ },
+ "za:medial-pectoral-nerve-l": {
+  "ids": {},
+  "summary_pt": "Nervo peitoral medial: um nervo do sistema nervoso, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:medial-pectoral-nerve-r": {
+  "ids": {},
+  "summary_pt": "Nervo peitoral medial: um nervo do sistema nervoso, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:medial-plantar-nerve-l": {
+  "ids": {},
+  "summary_pt": "Nervo plantar medial: um nervo do sistema nervoso, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:medial-plantar-nerve-r": {
+  "ids": {},
+  "summary_pt": "Nervo plantar medial: um nervo do sistema nervoso, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:medial-sural-cutaneous-nerve-l": {
+  "ids": {},
+  "summary_pt": "Nervo cutâneo sural medial: um nervo do sistema nervoso, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:medial-sural-cutaneous-nerve-r": {
+  "ids": {},
+  "summary_pt": "Nervo cutâneo sural medial: um nervo do sistema nervoso, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:median-nerve-l": {
+  "ids": {},
+  "summary_pt": "Nervo mediano: um nervo do sistema nervoso, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:median-nerve-r": {
+  "ids": {},
+  "summary_pt": "Nervo mediano: um nervo do sistema nervoso, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
   }
  },
  "za:medula-espinhal": {
@@ -6212,6 +8196,70 @@
    "Esclerose múltipla",
    "Poliomielite"
   ]
+ },
+ "za:meningeal-branch-of-maxillary-nerve-l": {
+  "ids": {},
+  "summary_pt": "Ramo meníngeo do nervo maxilar: um nervo do sistema nervoso, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:meningeal-branch-of-maxillary-nerve-r": {
+  "ids": {},
+  "summary_pt": "Ramo meníngeo do nervo maxilar: um nervo do sistema nervoso, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:mental-nerve-l": {
+  "ids": {},
+  "summary_pt": "Nervo mentual: um nervo do sistema nervoso, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:mental-nerve-r": {
+  "ids": {},
+  "summary_pt": "Nervo mentual: um nervo do sistema nervoso, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
  },
  "za:midbrain-l": {
   "ids": {},
@@ -6290,6 +8338,38 @@
    "date": "2026-12-05"
   }
  },
+ "za:middle-trunk-of-brachial-plexus-l": {
+  "ids": {},
+  "summary_pt": "Tronco médio do plexo braquial: um nervo do sistema nervoso, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:middle-trunk-of-brachial-plexus-r": {
+  "ids": {},
+  "summary_pt": "Tronco médio do plexo braquial: um nervo do sistema nervoso, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
  "za:motor-nucleus-of-facial-nerve-l": {
   "ids": {},
   "summary_pt": "Núcleo motor do nervo facial: um nervo do sistema nervoso, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
@@ -6354,6 +8434,198 @@
    "date": "2026-12-05"
   }
  },
+ "za:muscular-branches-of-axillary-nerve-l": {
+  "ids": {},
+  "summary_pt": "Ramos musculares do nervo axilar: um nervo do sistema nervoso, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:muscular-branches-of-axillary-nerve-r": {
+  "ids": {},
+  "summary_pt": "Ramos musculares do nervo axilar: um nervo do sistema nervoso, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:muscular-branches-of-deep-fibular-nerve-l": {
+  "ids": {},
+  "summary_pt": "Ramos musculares do nervo fibular profundo: um nervo do sistema nervoso, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:muscular-branches-of-deep-fibular-nerve-r": {
+  "ids": {},
+  "summary_pt": "Ramos musculares do nervo fibular profundo: um nervo do sistema nervoso, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:muscular-branches-of-median-nerve-l": {
+  "ids": {},
+  "summary_pt": "Ramos musculares do nervo mediano: um nervo do sistema nervoso, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:muscular-branches-of-median-nerve-r": {
+  "ids": {},
+  "summary_pt": "Ramos musculares do nervo mediano: um nervo do sistema nervoso, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:muscular-branches-of-radial-nerve-l": {
+  "ids": {},
+  "summary_pt": "Ramos musculares do nervo radial: um nervo do sistema nervoso, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:muscular-branches-of-radial-nerve-r": {
+  "ids": {},
+  "summary_pt": "Ramos musculares do nervo radial: um nervo do sistema nervoso, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:muscular-branches-of-ulnar-nerve-l": {
+  "ids": {},
+  "summary_pt": "Ramos musculares do nervo ulnar: um nervo do sistema nervoso, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:muscular-branches-of-ulnar-nerve-r": {
+  "ids": {},
+  "summary_pt": "Ramos musculares do nervo ulnar: um nervo do sistema nervoso, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:musculocutaneous-nerve-l": {
+  "ids": {},
+  "summary_pt": "Nervo musculocutâneo: um nervo do sistema nervoso, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:musculocutaneous-nerve-r": {
+  "ids": {},
+  "summary_pt": "Nervo musculocutâneo: um nervo do sistema nervoso, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
  "za:nasolacrimal-duct-l": {
   "ids": {},
   "summary_pt": "Canal nasolacrimal: uma estrutura do sistema nervoso, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
@@ -6384,6 +8656,102 @@
   "review": {
    "status": "auto-draft",
    "date": "2026-12-05"
+  }
+ },
+ "za:nerve-to-mylohyoid-muscle-l": {
+  "ids": {},
+  "summary_pt": "Nervo para o músculo milo-hióideo: um nervo do sistema nervoso, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:nerve-to-mylohyoid-muscle-r": {
+  "ids": {},
+  "summary_pt": "Nervo para o músculo milo-hióideo: um nervo do sistema nervoso, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:nerve-to-piriformis-muscle-l": {
+  "ids": {},
+  "summary_pt": "Nervo para o músculo piriforme: um nervo do sistema nervoso, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:nerve-to-piriformis-muscle-r": {
+  "ids": {},
+  "summary_pt": "Nervo para o músculo piriforme: um nervo do sistema nervoso, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:nerve-to-quadratus-femoris-muscle-l": {
+  "ids": {},
+  "summary_pt": "Nervo para o músculo quadrado femoral: um nervo do sistema nervoso, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:nerve-to-quadratus-femoris-muscle-r": {
+  "ids": {},
+  "summary_pt": "Nervo para o músculo quadrado femoral: um nervo do sistema nervoso, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
   }
  },
  "za:nervos-cranianos-espinhais-perifericos": {
@@ -6629,6 +8997,102 @@
    "date": "2026-12-05"
   }
  },
+ "za:obturator-nerve-l": {
+  "ids": {},
+  "summary_pt": "Nervo obturatório: um nervo do sistema nervoso, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:obturator-nerve-r": {
+  "ids": {},
+  "summary_pt": "Nervo obturatório: um nervo do sistema nervoso, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:oculomotor-nerve-iii-l": {
+  "ids": {},
+  "summary_pt": "Nervo oculomotor (III): um nervo do sistema nervoso, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:oculomotor-nerve-iii-r": {
+  "ids": {},
+  "summary_pt": "Nervo oculomotor (III): um nervo do sistema nervoso, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:olfactory-nerve-i-l": {
+  "ids": {},
+  "summary_pt": "Nervo olfatório (I): um nervo do sistema nervoso, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:olfactory-nerve-i-r": {
+  "ids": {},
+  "summary_pt": "Nervo olfatório (I): um nervo do sistema nervoso, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
  "za:olive-l": {
   "ids": {},
   "summary_pt": "Oliva: uma região do encéfalo do sistema nervoso, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
@@ -6661,6 +9125,38 @@
    "date": "2026-12-05"
   }
  },
+ "za:ophthalmic-nerve-l": {
+  "ids": {},
+  "summary_pt": "Nervo oftálmico: um nervo do sistema nervoso, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:ophthalmic-nerve-r": {
+  "ids": {},
+  "summary_pt": "Nervo oftálmico: um nervo do sistema nervoso, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
  "za:optic-chiasm-l": {
   "ids": {},
   "summary_pt": "Quiasma óptico: uma estrutura do sistema nervoso, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
@@ -6691,6 +9187,38 @@
   "review": {
    "status": "auto-draft",
    "date": "2026-12-05"
+  }
+ },
+ "za:optic-nerve-ii-l": {
+  "ids": {},
+  "summary_pt": "Nervo óptico (II): um nervo do sistema nervoso, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:optic-nerve-ii-r": {
+  "ids": {},
+  "summary_pt": "Nervo óptico (II): um nervo do sistema nervoso, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
   }
  },
  "za:optic-tract-l": {
@@ -6761,6 +9289,70 @@
    "Retinopatia diabética"
   ]
  },
+ "za:palmar-branch-of-median-nerve-l": {
+  "ids": {},
+  "summary_pt": "Ramo palmar do nervo mediano: um nervo do sistema nervoso, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:palmar-branch-of-median-nerve-r": {
+  "ids": {},
+  "summary_pt": "Ramo palmar do nervo mediano: um nervo do sistema nervoso, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:palmar-branch-of-ulnar-nerve-l": {
+  "ids": {},
+  "summary_pt": "Ramo palmar do nervo ulnar: um nervo do sistema nervoso, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:palmar-branch-of-ulnar-nerve-r": {
+  "ids": {},
+  "summary_pt": "Ramo palmar do nervo ulnar: um nervo do sistema nervoso, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
  "za:peduncle-of-flocculus-l": {
   "ids": {},
   "summary_pt": "Pedúnculo do flóculo: uma região do encéfalo do sistema nervoso, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
@@ -6793,6 +9385,102 @@
    "date": "2026-12-05"
   }
  },
+ "za:posterior-antebrachial-cutaneous-nerve-l": {
+  "ids": {},
+  "summary_pt": "Nervo cutâneo posterior do antebraço: um nervo do sistema nervoso, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:posterior-antebrachial-cutaneous-nerve-r": {
+  "ids": {},
+  "summary_pt": "Nervo cutâneo posterior do antebraço: um nervo do sistema nervoso, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:posterior-branch-of-medial-antebrachial-cutaneous-nerve-l": {
+  "ids": {},
+  "summary_pt": "Ramo posterior do nervo cutâneo medial do antebraço: um nervo do sistema nervoso, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:posterior-branch-of-medial-antebrachial-cutaneous-nerve-r": {
+  "ids": {},
+  "summary_pt": "Ramo posterior do nervo cutâneo medial do antebraço: um nervo do sistema nervoso, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:posterior-branch-of-obturator-nerve-l": {
+  "ids": {},
+  "summary_pt": "Ramo posterior do nervo obturatório: um nervo do sistema nervoso, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:posterior-branch-of-obturator-nerve-r": {
+  "ids": {},
+  "summary_pt": "Ramo posterior do nervo obturatório: um nervo do sistema nervoso, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
  "za:posterior-cochlear-nucleus-l": {
   "ids": {},
   "summary_pt": "Núcleo coclear posterior: um núcleo do sistema nervoso, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
@@ -6823,6 +9511,230 @@
   "review": {
    "status": "auto-draft",
    "date": "2026-12-05"
+  }
+ },
+ "za:posterior-cord-of-brachial-plexus-l": {
+  "ids": {},
+  "summary_pt": "Fascículo posterior do plexo braquial: um nervo do sistema nervoso, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:posterior-cord-of-brachial-plexus-r": {
+  "ids": {},
+  "summary_pt": "Fascículo posterior do plexo braquial: um nervo do sistema nervoso, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:posterior-division-of-inferior-trunk-of-brachial-plexus-l": {
+  "ids": {},
+  "summary_pt": "Divisão posterior do tronco inferior do plexo braquial: um nervo do sistema nervoso, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:posterior-division-of-inferior-trunk-of-brachial-plexus-r": {
+  "ids": {},
+  "summary_pt": "Divisão posterior do tronco inferior do plexo braquial: um nervo do sistema nervoso, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:posterior-division-of-mandibular-nerve-l": {
+  "ids": {},
+  "summary_pt": "Divisão posterior do nervo mandibular: um nervo do sistema nervoso, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:posterior-division-of-mandibular-nerve-r": {
+  "ids": {},
+  "summary_pt": "Divisão posterior do nervo mandibular: um nervo do sistema nervoso, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:posterior-division-of-middle-trunk-of-brachial-plexus-l": {
+  "ids": {},
+  "summary_pt": "Divisão posterior do tronco médio do plexo braquial: um nervo do sistema nervoso, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:posterior-division-of-middle-trunk-of-brachial-plexus-r": {
+  "ids": {},
+  "summary_pt": "Divisão posterior do tronco médio do plexo braquial: um nervo do sistema nervoso, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:posterior-division-of-superior-trunk-of-brachial-plexus-l": {
+  "ids": {},
+  "summary_pt": "Divisão posterior do tronco superior do plexo braquial: um nervo do sistema nervoso, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:posterior-division-of-superior-trunk-of-brachial-plexus-r": {
+  "ids": {},
+  "summary_pt": "Divisão posterior do tronco superior do plexo braquial: um nervo do sistema nervoso, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:posterior-femoral-cutaneous-nerve-l": {
+  "ids": {},
+  "summary_pt": "Nervo cutâneo femoral posterior: um nervo do sistema nervoso, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:posterior-femoral-cutaneous-nerve-r": {
+  "ids": {},
+  "summary_pt": "Nervo cutâneo femoral posterior: um nervo do sistema nervoso, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:posterior-interosseous-nerve-of-forearm-l": {
+  "ids": {},
+  "summary_pt": "Nervo interósseo posterior do antebraço: um nervo do sistema nervoso, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:posterior-interosseous-nerve-of-forearm-r": {
+  "ids": {},
+  "summary_pt": "Nervo interósseo posterior do antebraço: um nervo do sistema nervoso, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
   }
  },
  "za:posterior-nucleus-of-vagus-nerve-l": {
@@ -6889,6 +9801,70 @@
    "date": "2026-12-05"
   }
  },
+ "za:posterior-root-of-posterior-femoral-cutaneous-nerve-l": {
+  "ids": {},
+  "summary_pt": "Raiz posterior do nervo cutâneo femoral posterior: um nervo do sistema nervoso, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:posterior-root-of-posterior-femoral-cutaneous-nerve-r": {
+  "ids": {},
+  "summary_pt": "Raiz posterior do nervo cutâneo femoral posterior: um nervo do sistema nervoso, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:posterior-root-of-spinal-nerve-l": {
+  "ids": {},
+  "summary_pt": "Raiz posterior do nervo espinal: um nervo do sistema nervoso, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:posterior-root-of-spinal-nerve-r": {
+  "ids": {},
+  "summary_pt": "Raiz posterior do nervo espinal: um nervo do sistema nervoso, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
  "za:posterior-segment-of-eyeball-l": {
   "ids": {},
   "summary_pt": "Segmento posterior do bulbo do olho: uma estrutura do sistema nervoso, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
@@ -6919,6 +9895,166 @@
   "review": {
    "status": "auto-draft",
    "date": "2026-12-05"
+  }
+ },
+ "za:proper-palmar-digital-branches-of-median-nerve-l": {
+  "ids": {},
+  "summary_pt": "Ramos digitais palmares próprios do nervo mediano: um nervo do sistema nervoso, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:proper-palmar-digital-branches-of-median-nerve-r": {
+  "ids": {},
+  "summary_pt": "Ramos digitais palmares próprios do nervo mediano: um nervo do sistema nervoso, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:proper-palmar-digital-branches-of-ulnar-nerve-l": {
+  "ids": {},
+  "summary_pt": "Ramos digitais palmares próprios do nervo ulnar: um nervo do sistema nervoso, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:proper-palmar-digital-branches-of-ulnar-nerve-r": {
+  "ids": {},
+  "summary_pt": "Ramos digitais palmares próprios do nervo ulnar: um nervo do sistema nervoso, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:proper-plantar-digital-branches-of-lateral-plantar-nerve-l": {
+  "ids": {},
+  "summary_pt": "Ramos digitais plantares próprios do nervo plantar lateral: um nervo do sistema nervoso, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:proper-plantar-digital-branches-of-lateral-plantar-nerve-r": {
+  "ids": {},
+  "summary_pt": "Ramos digitais plantares próprios do nervo plantar lateral: um nervo do sistema nervoso, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:proper-plantar-digital-branches-of-medial-plantar-nerve-l": {
+  "ids": {},
+  "summary_pt": "Ramos digitais plantares próprios do nervo plantar medial: um nervo do sistema nervoso, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:proper-plantar-digital-branches-of-medial-plantar-nerve-r": {
+  "ids": {},
+  "summary_pt": "Ramos digitais plantares próprios do nervo plantar medial: um nervo do sistema nervoso, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:pudendal-nerve-l": {
+  "ids": {},
+  "summary_pt": "Nervo pudendo: um nervo do sistema nervoso, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:pudendal-nerve-r": {
+  "ids": {},
+  "summary_pt": "Nervo pudendo: um nervo do sistema nervoso, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
   }
  },
  "za:putamen-l": {
@@ -6999,6 +10135,38 @@
   "review": {
    "status": "auto-draft",
    "date": "2026-12-05"
+  }
+ },
+ "za:radial-nerve-l": {
+  "ids": {},
+  "summary_pt": "Nervo radial: um nervo do sistema nervoso, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:radial-nerve-r": {
+  "ids": {},
+  "summary_pt": "Nervo radial: um nervo do sistema nervoso, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
   }
  },
  "za:red-nucleus-l": {
@@ -7089,6 +10257,102 @@
   "review": {
    "status": "auto-draft",
    "date": "2026-12-05"
+  }
+ },
+ "za:roots-of-brachial-plexus-l": {
+  "ids": {},
+  "summary_pt": "Raízes do plexo braquial: um nervo do sistema nervoso, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:roots-of-brachial-plexus-r": {
+  "ids": {},
+  "summary_pt": "Raízes do plexo braquial: um nervo do sistema nervoso, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:saphenous-nerve-l": {
+  "ids": {},
+  "summary_pt": "Nervo safeno: um nervo do sistema nervoso, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:saphenous-nerve-r": {
+  "ids": {},
+  "summary_pt": "Nervo safeno: um nervo do sistema nervoso, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:sciatic-nerve-l": {
+  "ids": {},
+  "summary_pt": "Nervo isquiático: um nervo do sistema nervoso, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:sciatic-nerve-r": {
+  "ids": {},
+  "summary_pt": "Nervo isquiático: um nervo do sistema nervoso, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
   }
  },
  "za:sclera-l": {
@@ -7251,6 +10515,134 @@
    "date": "2026-12-05"
   }
  },
+ "za:subclavian-nerve-l": {
+  "ids": {},
+  "summary_pt": "Nervo subclávio: um nervo do sistema nervoso, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:subclavian-nerve-r": {
+  "ids": {},
+  "summary_pt": "Nervo subclávio: um nervo do sistema nervoso, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:superficial-branch-of-radial-nerve-l": {
+  "ids": {},
+  "summary_pt": "Ramo superficial do nervo radial: um nervo do sistema nervoso, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:superficial-branch-of-radial-nerve-r": {
+  "ids": {},
+  "summary_pt": "Ramo superficial do nervo radial: um nervo do sistema nervoso, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:superficial-branch-of-ulnar-nerve-l": {
+  "ids": {},
+  "summary_pt": "Ramo superficial do nervo ulnar: um nervo do sistema nervoso, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:superficial-branch-of-ulnar-nerve-r": {
+  "ids": {},
+  "summary_pt": "Ramo superficial do nervo ulnar: um nervo do sistema nervoso, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:superficial-fibular-nerve-l": {
+  "ids": {},
+  "summary_pt": "Nervo fibular superficial: um nervo do sistema nervoso, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:superficial-fibular-nerve-r": {
+  "ids": {},
+  "summary_pt": "Nervo fibular superficial: um nervo do sistema nervoso, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
  "za:superior-cerebellar-peduncle-l": {
   "ids": {},
   "summary_pt": "Pedúnculo cerebelar superior: uma região do encéfalo do sistema nervoso, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
@@ -7313,6 +10705,70 @@
   "review": {
    "status": "auto-draft",
    "date": "2026-12-05"
+  }
+ },
+ "za:superior-gluteal-nerve-l": {
+  "ids": {},
+  "summary_pt": "Nervo glúteo superior: um nervo do sistema nervoso, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:superior-gluteal-nerve-r": {
+  "ids": {},
+  "summary_pt": "Nervo glúteo superior: um nervo do sistema nervoso, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:superior-lateral-brachial-cutaneous-nerve-l": {
+  "ids": {},
+  "summary_pt": "Nervo cutâneo lateral superior do braço: um nervo do sistema nervoso, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:superior-lateral-brachial-cutaneous-nerve-r": {
+  "ids": {},
+  "summary_pt": "Nervo cutâneo lateral superior do braço: um nervo do sistema nervoso, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
   }
  },
  "za:superior-salivatory-nucleus-l": {
@@ -7379,6 +10835,166 @@
    "date": "2026-12-05"
   }
  },
+ "za:superior-subscapular-nerve-l": {
+  "ids": {},
+  "summary_pt": "Nervo subescapular superior: um nervo do sistema nervoso, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:superior-subscapular-nerve-r": {
+  "ids": {},
+  "summary_pt": "Nervo subescapular superior: um nervo do sistema nervoso, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:superior-trunk-of-brachial-plexus-l": {
+  "ids": {},
+  "summary_pt": "Tronco superior do plexo braquial: um nervo do sistema nervoso, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:superior-trunk-of-brachial-plexus-r": {
+  "ids": {},
+  "summary_pt": "Tronco superior do plexo braquial: um nervo do sistema nervoso, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:suprascapular-nerve-l": {
+  "ids": {},
+  "summary_pt": "Nervo supraescapular: um nervo do sistema nervoso, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:suprascapular-nerve-r": {
+  "ids": {},
+  "summary_pt": "Nervo supraescapular: um nervo do sistema nervoso, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:sural-communicating-branch-of-common-fibular-nerve-l": {
+  "ids": {},
+  "summary_pt": "Ramo comunicante sural do nervo fibular comum: um nervo do sistema nervoso, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:sural-communicating-branch-of-common-fibular-nerve-r": {
+  "ids": {},
+  "summary_pt": "Ramo comunicante sural do nervo fibular comum: um nervo do sistema nervoso, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:sural-nerve-l": {
+  "ids": {},
+  "summary_pt": "Nervo sural: um nervo do sistema nervoso, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:sural-nerve-r": {
+  "ids": {},
+  "summary_pt": "Nervo sural: um nervo do sistema nervoso, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
  "za:suspensory-ligament-of-eyeball-l": {
   "ids": {},
   "summary_pt": "Ligamento suspensor do bulbo do olho: um ligamento do sistema nervoso, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
@@ -7409,6 +11025,70 @@
   "review": {
    "status": "auto-draft",
    "date": "2026-12-05"
+  }
+ },
+ "za:sympathetic-nerves-l": {
+  "ids": {},
+  "summary_pt": "Nervos simpáticos: um nervo do sistema nervoso, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:sympathetic-nerves-r": {
+  "ids": {},
+  "summary_pt": "Nervos simpáticos: um nervo do sistema nervoso, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:sympathetic-trunk-l": {
+  "ids": {},
+  "summary_pt": "Tronco simpático: uma estrutura do sistema nervoso, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:sympathetic-trunk-r": {
+  "ids": {},
+  "summary_pt": "Tronco simpático: uma estrutura do sistema nervoso, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
   }
  },
  "za:tentorium-cerebelli-l": {
@@ -7491,6 +11171,70 @@
    "date": "2026-12-05"
   }
  },
+ "za:thoracodorsal-nerve-l": {
+  "ids": {},
+  "summary_pt": "Nervo toracodorsal: um nervo do sistema nervoso, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:thoracodorsal-nerve-r": {
+  "ids": {},
+  "summary_pt": "Nervo toracodorsal: um nervo do sistema nervoso, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:tibial-nerve-l": {
+  "ids": {},
+  "summary_pt": "Nervo tibial: um nervo do sistema nervoso, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:tibial-nerve-r": {
+  "ids": {},
+  "summary_pt": "Nervo tibial: um nervo do sistema nervoso, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
  "za:tonsil-of-cerebellum-l": {
   "ids": {},
   "summary_pt": "Tonsila do cerebelo: uma região do encéfalo do sistema nervoso, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
@@ -7521,6 +11265,70 @@
   "review": {
    "status": "auto-draft",
    "date": "2026-12-05"
+  }
+ },
+ "za:trigeminal-nerve-v-l": {
+  "ids": {},
+  "summary_pt": "Nervo trigêmeo (V): um nervo do sistema nervoso, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:trigeminal-nerve-v-r": {
+  "ids": {},
+  "summary_pt": "Nervo trigêmeo (V): um nervo do sistema nervoso, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:trochlear-nerve-iv-l": {
+  "ids": {},
+  "summary_pt": "Nervo troclear (IV): um nervo do sistema nervoso, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:trochlear-nerve-iv-r": {
+  "ids": {},
+  "summary_pt": "Nervo troclear (IV): um nervo do sistema nervoso, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
   }
  },
  "za:tuber-of-vermis": {
@@ -7571,6 +11379,38 @@
    "date": "2026-12-05"
   }
  },
+ "za:ulnar-nerve-l": {
+  "ids": {},
+  "summary_pt": "Nervo ulnar: um nervo do sistema nervoso, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:ulnar-nerve-r": {
+  "ids": {},
+  "summary_pt": "Nervo ulnar: um nervo do sistema nervoso, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
  "za:uvula-of-vermis": {
   "ids": {},
   "summary_pt": "Úvula do vérmis: uma estrutura do sistema nervoso. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
@@ -7585,6 +11425,70 @@
   "review": {
    "status": "auto-draft",
    "date": "2026-12-05"
+  }
+ },
+ "za:vagus-nerve-x-l": {
+  "ids": {},
+  "summary_pt": "Nervo vago (X): um nervo do sistema nervoso, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:vagus-nerve-x-r": {
+  "ids": {},
+  "summary_pt": "Nervo vago (X): um nervo do sistema nervoso, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:vestibular-nerve-l": {
+  "ids": {},
+  "summary_pt": "Nervo vestibular: um nervo do sistema nervoso, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:vestibular-nerve-r": {
+  "ids": {},
+  "summary_pt": "Nervo vestibular: um nervo do sistema nervoso, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
   }
  },
  "za:vestibular-nuclei-l": {
@@ -7617,6 +11521,38 @@
   "review": {
    "status": "auto-draft",
    "date": "2026-12-05"
+  }
+ },
+ "za:vestibulocochlear-nerve-viii-l": {
+  "ids": {},
+  "summary_pt": "Nervo vestibulococlear (VIII): um nervo do sistema nervoso, do lado esquerdo. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
+  }
+ },
+ "za:vestibulocochlear-nerve-viii-r": {
+  "ids": {},
+  "summary_pt": "Nervo vestibulococlear (VIII): um nervo do sistema nervoso, do lado direito. Descrição detalhada, relações, vascularização e correlações clínicas aguardam redação e revisão do conselho editorial da LAIFT.",
+  "sources": [
+   {
+    "field": "summary_pt",
+    "type": "other",
+    "ref": "Metadados estruturais do Atlas (Z-Anatomy/HRA; nomes PT e montagem LAIFT)",
+    "license": "proprietary-laift"
+   }
+  ],
+  "review": {
+   "status": "auto-draft",
+   "date": "2026-12-07"
   }
  },
  "za:vh-f-c1-segment-of-cervical-spinal-cord": {
