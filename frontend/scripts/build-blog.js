@@ -27,7 +27,7 @@ const path = require('path');
 const ROOT = path.join(__dirname, '..');
 const campanha = require('./blog-blocos-campanha.js');
 // Cor própria de uma campanha (padrão: o rosa das publicações).
-const TEMAS = ['azul'];
+const TEMAS = ['azul', 'vermelho'];
 const atributoTema = (p) => (p.tema ? ` data-tema="${esc(p.tema)}"` : '');
 
 const SERIES = ['liga', 'modulos', 'plataforma', 'campanhas'];
