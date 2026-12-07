@@ -139,13 +139,18 @@ def estimar_bytes(triangulos):
     return int(triangulos) * BYTES_POR_TRIANGULO
 
 
-def parametros_bevel(bevel_depth_atual, tem_bevel_objeto):
-    """Decide se a curva recebe o bevel fixo. Curva que ja tem espessura propria
-    (bevel_depth > 0 ou perfil de bevel) e mantida como esta, como nos vasos;
-    so as curvas 'finas' (sem espessura) recebem o raio fixo."""
-    if tem_bevel_objeto or (bevel_depth_atual or 0) > 0:
+def parametros_bevel(bevel_depth_atual, tem_bevel_objeto, raio_perfil=0.0, raio_pontos=1.0):
+    """Raio MINIMO do tubo. Curva que ja e pelo menos tao grossa quanto NERVO_RAIO_M fica
+    como esta (None); a mais fina recebe um perfil redondo no raio minimo."""
+    base = raio_perfil if tem_bevel_objeto else (bevel_depth_atual or 0)
+    if base * raio_pontos >= NERVO_RAIO_M:
         return None
-    return {"bevel_depth": NERVO_RAIO_M, "bevel_resolution": NERVO_BEVEL_RESOLUCAO, "use_fill_caps": False}
+    return {
+        "bevel_mode": "ROUND",
+        "bevel_depth": NERVO_RAIO_M,
+        "bevel_resolution": NERVO_BEVEL_RESOLUCAO,
+        "use_fill_caps": False,
+    }
 
 
 def cobertura_relacoes(nomes_convertidos, nos):

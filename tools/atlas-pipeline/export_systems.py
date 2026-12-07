@@ -405,11 +405,21 @@ def nervos_para_malha(nomes_relacoes, relatorio_path=None):
         return sum(len(sp.points) + len(sp.bezier_points) for sp in obj.data.splines)
 
     res_u = nc.escolher_resolucao_u([pontos(o) for o in curvas]) if curvas else max(nc.NERVO_RESOLUCOES_U)
+    engrossadas = 0
     for obj in curvas:
-        cfg = nc.parametros_bevel(obj.data.bevel_depth, obj.data.bevel_object is not None)
+        perfil = obj.data.bevel_object
+        raio_perfil = max(perfil.dimensions) / 2 if perfil else 0.0
+        raios = [p.radius for sp in obj.data.splines for p in list(sp.points) + list(sp.bezier_points)]
+        raio_pontos = sum(raios) / len(raios) if raios else 1.0
+        cfg = nc.parametros_bevel(obj.data.bevel_depth, perfil is not None, raio_perfil, raio_pontos)
         if cfg:
+            engrossadas += 1
             for chave, valor in cfg.items():
                 setattr(obj.data, chave, valor)
+            obj.data.taper_object = None
+            for sp in obj.data.splines:
+                for p in list(sp.points) + list(sp.bezier_points):
+                    p.radius = 1.0
         obj.data.resolution_u = min(obj.data.resolution_u, res_u) if obj.data.resolution_u else res_u
     bpy.context.view_layer.update()
     grafo = bpy.context.evaluated_depsgraph_get()
@@ -431,7 +441,7 @@ def nervos_para_malha(nomes_relacoes, relatorio_path=None):
     estimativa = nc.estimar_bytes(triangulos)
     print(
         f"NERVOS_RESUMO: candidatas={len(curvas)} convertidos={len(convertidos)} sem_espessura={len(vazios)} "
-        f"triangulos={triangulos} resolucao_u={res_u} estimativa_bytes_lod0={estimativa} ({estimativa / 1048576:.2f} MiB)"
+        f"engrossadas={engrossadas} triangulos={triangulos} resolucao_u={res_u} estimativa_bytes_lod0={estimativa} ({estimativa / 1048576:.2f} MiB)"
     )
     if relatorio_path:
         rel = {

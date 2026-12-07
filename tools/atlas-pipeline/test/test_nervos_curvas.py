@@ -59,10 +59,15 @@ class OrcamentoTest(unittest.TestCase):
         self.assertLessEqual(total, nc.NERVOS_MAX_TRIANGULOS)
         self.assertLess(nc.estimar_bytes(total), 2 * 1024 * 1024)
 
-    def test_bevel_so_para_curva_fina(self):
+    def test_bevel_minimo_para_curva_fina(self):
         self.assertEqual(nc.parametros_bevel(0, False)["bevel_depth"], nc.NERVO_RAIO_M)
+        # espessura propria menor que o minimo: engrossa
+        self.assertEqual(nc.parametros_bevel(0.0005, False)["bevel_depth"], nc.NERVO_RAIO_M)
         self.assertIsNone(nc.parametros_bevel(0.01, False))
-        self.assertIsNone(nc.parametros_bevel(0, True))
+        # perfil de bevel: vale o raio do perfil; afinamento por ponto reduz o raio efetivo
+        self.assertIsNone(nc.parametros_bevel(0, True, raio_perfil=0.01))
+        self.assertEqual(nc.parametros_bevel(0, True, raio_perfil=0.001)["bevel_mode"], "ROUND")
+        self.assertIsNotNone(nc.parametros_bevel(0.003, False, raio_pontos=0.3))
 
 
 class CoberturaTest(unittest.TestCase):
