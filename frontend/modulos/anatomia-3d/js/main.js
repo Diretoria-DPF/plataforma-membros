@@ -41,6 +41,7 @@ import { createInfoCard, publicSummary } from './ui/infocard.js';
 import { createLayersPanel } from './ui/layers-panel.js';
 import { mountExplode } from './ui/explode-entry.js';
 import { mountArvoreNervos } from './ui/arvore-nervos-entry.js';
+import { mountEscalas, temEscalas } from './ui/escalas-entry.js';
 import { linkLegacy } from './ui/legacy-link.js';
 import { ATLAS_FLAGS } from './core/flags.js';
 import { createProgressBar } from './ui/progress-bar.js';
@@ -551,6 +552,7 @@ async function boot() {
       if (action === 'hide') emit(EVENTS.VISIBILITY_HIDE, { sid });
       if (action === 'ghost') emit(EVENTS.VISIBILITY_GHOST, { sid });
       if (action === 'focus') engine.focusSid(sid, { animate: true });
+      if (action === 'escalas') escalas.abrir(sid);
       if (action === 'more') snapSheetTo('half');
       if (action === 'back') goBackInHistory();
       if (action === 'prev' || action === 'next') stepInSystem(sid, action === 'next' ? 1 : -1);
@@ -683,6 +685,7 @@ async function boot() {
       nameAssisted: raw.nameSource === 'assistida',
       esquematico: !!raw.esquematico,
       system: raw.system,
+      escalas: temEscalas(raw),
       layer: (rec && rec.layer) || raw.layer,
       side: raw.side,
       isNew: ATLAS_FLAGS.peek && newSids.has(sid),
@@ -774,6 +777,14 @@ async function boot() {
     store: storeApi, contentStore, registerPanel, avisar: showNotice,
     loadData: () => fetchJson(`${CONTENT_BASE}nervos/arvore.json`),
     selecionar: (sid) => emit(EVENTS.STRUCTURE_SELECT, { sid, source: 'tree' }),
+  });
+
+  // ---- Atlas em escalas (nervo → neurônio → sinapse), sob demanda ----
+  const escalas = mountEscalas({
+    store: storeApi, contentStore, avisar: showNotice, reducedMotion: prefersReducedMotion,
+    loadData: () => fetchJson(`${CONTENT_BASE}escalas/sinapse.json`),
+    loadMolecular: () => fetchJson(`${CONTENT_BASE}molecular/nervoso.json`),
+    atlas: { bus, events: EVENTS, registry, engine, requestRender, reaplicarDeslocamento: () => cameraRig.reapplyViewOffset() },
   });
 
   // ---- Créditos ----

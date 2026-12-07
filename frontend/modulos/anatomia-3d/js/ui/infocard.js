@@ -99,6 +99,14 @@ export function createInfoCard(container, { onAction = () => {}, tts = false, is
     const header = renderHeader(entry, content);
     contentBox.root.appendChild(header);
 
+    // Sistema nervoso: viagem do nervo à sinapse (js/ui/escalas-entry.js).
+    if (entry.escalas && !sem3d) {
+      contentBox.root.appendChild(h('button', {
+        type: 'button', className: 'atlas-card-escalas', text: 'Ver em escalas',
+        onClick: () => onAction({ action: 'escalas', sid: entry.sid }),
+      }));
+    }
+
     // Abas
     const tabBar = renderTabBar();
     contentBox.root.appendChild(tabBar);
