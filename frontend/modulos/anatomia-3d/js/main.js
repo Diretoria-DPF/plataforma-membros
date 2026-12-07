@@ -40,6 +40,7 @@ import { mergeLayers } from './ui/content-merge.js';
 import { createInfoCard, publicSummary } from './ui/infocard.js';
 import { createLayersPanel } from './ui/layers-panel.js';
 import { mountExplode } from './ui/explode-entry.js';
+import { mountArvoreNervos } from './ui/arvore-nervos-entry.js';
 import { linkLegacy } from './ui/legacy-link.js';
 import { ATLAS_FLAGS } from './core/flags.js';
 import { createProgressBar } from './ui/progress-bar.js';
@@ -767,6 +768,13 @@ async function boot() {
   if (ATLAS_FLAGS.explode) {
     mountExplode({ registry, store: storeApi, bus, addTicker, requestRender, registerPanel, reducedMotion: prefersReducedMotion, onChange: () => { if (labels && labels.update) labels.update(); } });
   }
+
+  // ---- Árvore dos nervos (botão aparece com o sistema nervoso em uso) ----
+  mountArvoreNervos({
+    store: storeApi, contentStore, registerPanel, avisar: showNotice,
+    loadData: () => fetchJson(`${CONTENT_BASE}nervos/arvore.json`),
+    selecionar: (sid) => emit(EVENTS.STRUCTURE_SELECT, { sid, source: 'tree' }),
+  });
 
   // ---- Créditos ----
   let manifest = null;

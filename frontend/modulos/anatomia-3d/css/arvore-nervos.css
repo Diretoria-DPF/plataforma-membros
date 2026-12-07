@@ -1,0 +1,148 @@
+/* =========================================================================
+   arvore-nervos.css — árvore de ramos do sistema nervoso
+   -----------------------------------------------------------------------
+   Carregado sob demanda (js/ui/arvore-nervos-entry.js). Tela larga: coluna
+   flutuante à esquerda (a ficha fica à direita). Celular: folha na base,
+   sem cobrir a tela toda, com botão de fechar. Alvos de toque de 44px.
+   ========================================================================= */
+
+.atlas-arvore {
+  position: fixed;
+  z-index: var(--atlas-z-context-menu);
+  top: calc(var(--atlas-topbar-h) + env(safe-area-inset-top) + 12px);
+  bottom: max(12px, env(safe-area-inset-bottom));
+  left: max(12px, env(safe-area-inset-left));
+  width: min(380px, 44vw);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 12px;
+  background: var(--laift-surface);
+  border: 1px solid var(--laift-border);
+  border-radius: var(--laift-radius-md);
+  box-shadow: var(--laift-shadow);
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-size: 14px;
+  color: var(--laift-text);
+}
+
+.atlas-arvore[hidden] { display: none; }
+
+.atlas-arvore-topo { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.atlas-arvore-titulo { margin: 0; font-size: 16px; font-weight: 700; }
+
+.atlas-arvore-fechar {
+  width: 44px;
+  height: 44px;
+  flex-shrink: 0;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  color: var(--laift-text);
+  font-size: 24px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.atlas-arvore-busca {
+  min-height: 44px;
+  width: 100%;
+  box-sizing: border-box;
+  padding: 8px 12px;
+  border: 1px solid var(--laift-border);
+  border-radius: var(--laift-radius-sm);
+  background: var(--laift-bg);
+  color: var(--laift-text);
+  font-size: 16px; /* abaixo disso o iOS dá zoom ao focar */
+}
+
+.atlas-arvore-status { margin: 0; }
+.atlas-arvore-status:empty { display: none; }
+
+.atlas-arvore-lista {
+  flex: 1;
+  min-height: 0;
+  overflow: auto;
+  overscroll-behavior: contain;
+  margin: 0;
+  padding: 2px;
+  list-style: none;
+}
+
+.atlas-arvore-lista ul {
+  margin: 0 0 0 10px;
+  padding: 0 0 0 8px;
+  list-style: none;
+  border-left: 1px solid var(--laift-border);
+}
+
+.atlas-arvore-lista [hidden] { display: none; }
+.atlas-arvore-lista li:focus { outline: none; }
+.atlas-arvore-lista li:focus-visible > .atlas-arvore-linha {
+  outline: 2px solid var(--laift-primary);
+  outline-offset: -2px;
+}
+
+.atlas-arvore-linha {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  min-height: 44px;
+  padding: 2px 4px 2px 0;
+  border-radius: var(--laift-radius-sm);
+  cursor: pointer;
+}
+
+.atlas-arvore-linha:hover { background: var(--laift-bg); }
+
+/* Seta desenhada em CSS: alvo de 28×44 só nos nós com filhos. */
+.atlas-arvore-seta { width: 28px; align-self: stretch; flex-shrink: 0; display: flex; align-items: center; justify-content: center; }
+li[aria-expanded] > .atlas-arvore-linha > .atlas-arvore-seta::before {
+  content: '';
+  border-top: 5px solid transparent;
+  border-bottom: 5px solid transparent;
+  border-left: 7px solid currentColor;
+}
+li[aria-expanded='true'] > .atlas-arvore-linha > .atlas-arvore-seta::before { transform: rotate(90deg); }
+
+.atlas-arvore-texto { flex: 1; min-width: 0; display: flex; flex-direction: column; overflow-wrap: anywhere; }
+.atlas-arvore-nome { font-weight: 600; line-height: 1.3; }
+.atlas-arvore-meta { font-size: 12px; line-height: 1.3; opacity: 0.85; }
+
+.atlas-arvore-3d,
+.atlas-arvore-sem3d { flex-shrink: 0; max-width: 6.5em; text-align: right; font-size: 11px; line-height: 1.2; }
+.atlas-arvore-3d {
+  padding: 3px 8px;
+  border: 1px solid var(--laift-primary);
+  border-radius: 999px;
+  font-weight: 700;
+}
+
+.atlas-arvore-fontes { margin: 0; font-size: 11px; line-height: 1.3; opacity: 0.85; }
+
+.atlas-arvore-fechar:focus-visible,
+.atlas-arvore-busca:focus-visible {
+  outline: 2px solid var(--laift-primary);
+  outline-offset: 2px;
+}
+
+/* Navegador fixo (≥1280px): a árvore começa depois da coluna dele. */
+@media (min-width: 1280px) and (min-height: 600px) {
+  body:has(.atlas-left-panel:not([data-collapsed='true'])) .atlas-arvore {
+    left: calc(var(--atlas-panel-w-desktop-nav) + 12px);
+  }
+}
+
+/* Celular (mesmo corte do painel de camadas): folha na base, até 70% da altura. */
+@media not all and (min-width: 600px) and (min-height: 600px) {
+  .atlas-arvore {
+    top: auto;
+    left: max(8px, env(safe-area-inset-left));
+    right: max(8px, env(safe-area-inset-right));
+    bottom: max(8px, env(safe-area-inset-bottom));
+    width: auto;
+    height: min(70dvh, calc(100dvh - var(--atlas-topbar-h) - 24px));
+  }
+
+  .atlas-arvore-fontes { display: none; }
+}
