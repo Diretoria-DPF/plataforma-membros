@@ -84,7 +84,7 @@
     {
       "id": "pares-cranianos",
       "nome_pt": "Pares cranianos",
-      "nome_en": "cranial nervi",
+      "nome_en": "cranial nerves",
       "nome_latim": "Nervi craniales",
       "nivel": "grupo",
       "pai": "snp",
@@ -3822,8 +3822,8 @@
     },
     {
       "id": "pb-div-anterior-medio",
-      "nome_pt": "Divisão anterior do tronco medio",
-      "nome_en": "anterior division of medio trunk",
+      "nome_pt": "Divisão anterior do tronco médio",
+      "nome_en": "anterior division of middle trunk",
       "nome_latim": null,
       "nivel": "divisão",
       "pai": "pb-tronco-medio",
@@ -3842,8 +3842,8 @@
     },
     {
       "id": "pb-div-posterior-medio",
-      "nome_pt": "Divisão posterior do tronco medio",
-      "nome_en": "posterior division of medio trunk",
+      "nome_pt": "Divisão posterior do tronco médio",
+      "nome_en": "posterior division of middle trunk",
       "nome_latim": null,
       "nivel": "divisão",
       "pai": "pb-tronco-medio",
