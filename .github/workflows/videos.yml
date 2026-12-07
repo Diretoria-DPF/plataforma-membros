@@ -1,0 +1,102 @@
+name: Vídeos curtos
+
+# O disparo manual só aparece depois que este arquivo chegar à branch principal;
+# até lá, o teste roda a cada envio para a branch do gerador.
+on:
+  workflow_dispatch:
+    inputs:
+      roteiro:
+        description: Nome do roteiro em videos/roteiros (sem .json)
+        default: dezembro-vermelho
+  push:
+    branches: [feat/videos-gerador]
+    paths: ["videos/**", ".github/workflows/videos.yml"]
+
+permissions:
+  contents: read
+
+env:
+  ROTEIRO_NOME: ${{ inputs.roteiro || 'dezembro-vermelho' }}
+  HF_HUB_DISABLE_TELEMETRY: "1"
+
+jobs:
+  voz:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        motor: [kokoro, chatterbox, voxcpm]
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.11"
+      - name: Instalar Kokoro
+        if: matrix.motor == 'kokoro'
+        run: |
+          sudo apt-get update && sudo apt-get install -y espeak-ng
+          pip install torch --index-url https://download.pytorch.org/whl/cpu
+          pip install "kokoro==0.9.4" soundfile
+      - name: Instalar Chatterbox
+        if: matrix.motor == 'chatterbox'
+        run: |
+          pip install torch==2.6.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cpu
+          pip install "chatterbox-tts==0.1.7" soundfile "setuptools<81"
+      - name: Instalar VoxCPM
+        if: matrix.motor == 'voxcpm'
+        run: |
+          sudo apt-get update && sudo apt-get install -y ffmpeg
+          pip install torch torchaudio torchcodec --index-url https://download.pytorch.org/whl/cpu
+          pip install "voxcpm==2.0.3" soundfile
+      - name: Gravar
+        run: python videos/gerador/vozes.py ${{ matrix.motor }} "videos/roteiros/$ROTEIRO_NOME.json" vozes
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: always()
+        with:
+          name: voz-${{ matrix.motor }}
+          path: vozes/*.wav
+          retention-days: 7
+          if-no-files-found: warn
+
+  video:
+    needs: voz
+    if: ${{ !cancelled() }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.11"
+      - name: Instalar
+        run: |
+          sudo apt-get update && sudo apt-get install -y ffmpeg fonts-inter
+          pip install numpy soundfile playwright faster-whisper
+          playwright install --with-deps chromium
+      - name: Testar as contas de tempo
+        run: cd videos/gerador && python -m unittest -v
+      - uses: actions/download-artifact@3e5f45b2cfb9172054b4087a40e8e0b5a5461e7c # v8.0.1
+        with:
+          pattern: voz-*
+          path: vozes
+          merge-multiple: true
+      - name: Montar o vídeo
+        run: python videos/gerador/montar.py "videos/roteiros/$ROTEIRO_NOME.json" vozes saida
+      - name: Preparar amostras e conferir a pronúncia
+        run: |
+          mkdir -p saida/amostras
+          for f in vozes/amostra_*.wav; do
+            ffmpeg -loglevel error -i "$f" -af loudnorm=I=-16 -ar 44100 -b:a 128k "saida/amostras/$(basename "${f%.wav}").mp3"
+          done
+          python videos/gerador/ouvir.py vozes saida/pronuncia.txt
+          rm -rf saida/temp
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: video-pronto
+          path: saida/
+          retention-days: 7
