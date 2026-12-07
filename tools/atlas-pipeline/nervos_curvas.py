@@ -19,9 +19,9 @@ import re
 
 # ---- Constantes da geometria (medidas em metros; o Startup.blend esta em metros) ----
 # Raio do tubo. Fixo e pequeno: nervos de calibre diferente (ciatico x ramo
-# cutaneo) nao sao distinguidos aqui, so o trajeto. 1,2 mm de raio (2,4 mm de
-# diametro) fica visivel de perto e some, de longe, na silhueta do corpo.
-NERVO_RAIO_M = 0.0012
+# cutaneo) nao sao distinguidos aqui, so o trajeto. 2,5 mm de raio (5 mm de
+# diametro) e o dobro do primeiro teste, que ficava pontilhado visto de corpo inteiro.
+NERVO_RAIO_M = 0.0025
 # Resolucao do corte transversal (Curve.bevel_resolution do Blender). 0 = 4 lados
 # (secao em losango), o minimo; cada +1 acrescenta 4 lados. Quatro lados bastam
 # para um tubo de 2 mm e custam a metade de 8 lados.

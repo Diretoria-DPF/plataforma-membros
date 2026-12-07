@@ -6,7 +6,7 @@ Decisão do dono (05/12/2026): usar o Z-Anatomy (CC BY-SA 4.0) e converter os ne
 
 - `tools/atlas-pipeline/nervos_curvas.py`: regras puras (sem Blender): seleção por nome, bevel fixo, estimativa de triângulos/bytes, cobertura contra `relacoes.json`.
 - `export_systems.py` (`nervos_para_malha`): converte, de qualquer coleção do arquivo, as curvas cujo nome é de nervo/plexo/gânglio (palavras-chave) ou igual a um `nome_en` de `relacoes.json`. Pula curva que já tem malha homônima (as 49 malhas de nervo já saem no `nervoso`) e nomes de vasos/núcleos. As malhas vão para a coleção `LAIFT nervos (curvas do Z-Anatomy)`, incluída no sistema `nervoso` em `systems-map.json`. A curva original recebe o sufixo ` (curva)` (o nome anatômico fica na malha, de onde sai o `sid`: `za:<nome>-l/-r`).
-- Geometria (constantes em `nervos_curvas.py`): raio 1,2 mm, corte de 4 lados, tampas desligadas, `resolution_u` escolhido entre 3, 2 e 1 para caber em 120 mil triângulos. Curva que já tem espessura própria é mantida (como nos vasos).
+- Geometria (constantes em `nervos_curvas.py`): raio 2,5 mm, corte de 4 lados, tampas desligadas, `resolution_u` escolhido entre 3, 2 e 1 para caber em 120 mil triângulos. Curva que já tem espessura própria é mantida (como nos vasos).
 - `budgets.json`: `nervoso.lod0` de 3 para 4 MiB (LOD1 segue 2 MiB). O total continua com teto de 45 MiB (último total medido: 37,85 MB; ver `SOURCES.md` §8j).
 - Workflow: o passo de exportação passa `--relacoes` e `--relatorio-nervos out/nervos-conversao.json` (sobe no artefato).
 
