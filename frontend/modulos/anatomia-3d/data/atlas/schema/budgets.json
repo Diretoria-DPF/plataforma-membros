@@ -4,7 +4,7 @@
     "esqueletico": { "lod0": 3670016, "lod1": 1258291 },
     "muscular": { "lod0": 5242880, "lod1": 1887436 },
     "cardiovascular": { "lod0": 4194304, "lod1": 1572864 },
-    "nervoso": { "lod0": 3145728, "lod1": 2097152 },
+    "nervoso": { "lod0": 4194304, "lod1": 2097152 },
     "digestorio": { "lod0": 2621440, "lod1": 2097152 },
     "endocrino": { "lod0": 2097152, "lod1": 2097152 },
     "linfatico": { "lod0": 2097152, "lod1": 2097152 },
