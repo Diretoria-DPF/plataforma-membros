@@ -6,7 +6,8 @@ name: Catálogo do Laboratório - pipeline
 #
 # Gatilhos:
 #   - push numa branch que muda tools/lab/catalogo/execucao.json: roda e comita o resultado NA MESMA branch
-#     (usado para construir o catálogo antes da PR; o push do GITHUB_TOKEN não dispara outro workflow);
+#     (usado para construir o catálogo antes da PR; o push do GITHUB_TOKEN não dispara outro workflow).
+#     Só roda se a própria branch mudou o arquivo em relação à main (job `gatilho`, gatilho.mjs);
 #   - workflow_dispatch e mensal (dia 5): atualiza as sementes, roda tudo e abre uma PR com o relatório (E7).
 # A coleta é retomável: o cache (.cache/catalogo) é restaurado no início e salvo mesmo se o job falhar.
 # Segredos: GROQ_API_KEYS (textos), CLOUDFLARE_AI_TOKEN + CLOUDFLARE_ACCOUNT_ID (reserva, opcional). Nunca vão para o log.
@@ -36,7 +37,25 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  # O filtro `paths` deixa passar branch que só incorporou a main (ver tools/lab/catalogo/gatilho.mjs).
+  gatilho:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+    outputs:
+      rodar: ${{ github.event_name != 'push' || steps.g.outputs.rodar == 'true' }}
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        if: github.event_name == 'push'
+        with: { fetch-depth: 0, filter: 'blob:none' }
+      - id: g
+        if: github.event_name == 'push'
+        run: node tools/lab/catalogo/gatilho.mjs
+
   pipeline:
+    needs: gatilho
+    if: needs.gatilho.outputs.rodar == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 350
     env:
@@ -67,7 +86,7 @@ jobs:
         uses: actions/cache/restore@5a3ec84eff668545956fd18022155c47e93e2684 # v4
         with:
           path: .cache/catalogo
-          key: catalogo-lab-${{ github.run_id }}
+          key: catalogo-lab-${{ github.run_id }}-${{ github.run_attempt }}
           restore-keys: catalogo-lab-
 
       - name: Sementes e resolução
@@ -79,6 +98,8 @@ jobs:
 
       - name: Coleta (PubChem, ChEMBL, Wikidata) e mapeamento
         if: contains(steps.op.outputs.etapas, 'coletar')
+        # Coleta fria normal: ~1h30. Se uma fonte arrastar, para aqui; o cache é salvo e "Re-run" continua de onde parou.
+        timeout-minutes: 240
         run: |
           node tools/lab/catalogo/coletar.mjs
           node tools/lab/catalogo/mapear.mjs
@@ -111,7 +132,7 @@ jobs:
         uses: actions/cache/save@5a3ec84eff668545956fd18022155c47e93e2684 # v4
         with:
           path: .cache/catalogo
-          key: catalogo-lab-${{ github.run_id }}
+          key: catalogo-lab-${{ github.run_id }}-${{ github.run_attempt }}
 
       - name: Grava o resultado na branch
         if: github.event_name == 'push'
