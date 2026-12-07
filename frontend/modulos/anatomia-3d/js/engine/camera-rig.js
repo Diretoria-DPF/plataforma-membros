@@ -195,7 +195,7 @@ export function createCameraRig({
     // Calcula distância necessária
     // Folga de contexto: enquadrar só a caixa colava a câmera na estrutura
     // (dentro do tórax, atrás do esterno) e o usuário perdia a referência.
-    let distance = fitDistance(boxRadius, camera.fov, camera.aspect) * 1.8;
+    let distance = fitDistance(boxRadius, camera.fov, camera.aspect) * (opts.folga || 1.8);
     distance = Math.max(distance, modelRadius * 0.6);
 
     // Mantém a direção atual (do alvo para câmera)

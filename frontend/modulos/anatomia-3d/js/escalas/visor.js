@@ -225,7 +225,7 @@ export function criarVisor({ dados, molecular, corpo, reducedMotion, onFechar })
     await espera(plano.ms);
     if (encerrado) return;
     await montarNivel();
-    if (estado.nivel === 0) corpo.enquadrar();
+    if (estado.nivel === 0) corpo.enquadrar(palcoEl);
     veu.classList.remove('escalas-veu-fechado');
     const inicio = performance.now();
     const alvo = distanciaRelativa(estado.z);
@@ -270,7 +270,7 @@ export function criarVisor({ dados, molecular, corpo, reducedMotion, onFechar })
     antes = agora;
     if (!corpoPronto && corpo.pronto()) {
       corpoPronto = true;
-      if (estado.nivel === 0) { status.textContent = ''; aplicarChaves(); }
+      if (estado.nivel === 0) { status.textContent = ''; aplicarChaves(); corpo.enquadrar(palcoEl); }
     }
     if (estado.nivel > 0 && palco) {
       if (tocando && nivelAtual().id === 'sinapse' && !transicao) { tempo += dt; pintarEtapa(); }

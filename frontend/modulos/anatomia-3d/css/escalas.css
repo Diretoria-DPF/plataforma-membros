@@ -154,7 +154,7 @@ body.atlas-escalas-aberto :is(.atlas-topbar, .atlas-toolbar, .atlas-inspector, .
   position: absolute;
   top: 0;
   left: 0;
-  max-width: 150px;
+  max-width: 210px;
   padding: 2px 8px;
   border: 1px solid var(--laift-border);
   border-radius: 999px;
@@ -250,7 +250,7 @@ body.atlas-escalas-aberto :is(.atlas-topbar, .atlas-toolbar, .atlas-inspector, .
   .escalas-etapa { min-height: 4.2em; }
   .escalas-etapa strong { display: inline; }
   .escalas-aviso { font-size: 11px; }
-  .escalas-rotulo { font-size: 11px; padding: 1px 6px; max-width: 120px; }
+  .escalas-rotulo { font-size: 11px; padding: 1px 6px; max-width: 180px; }
   .escalas-ver-arvore, .escalas-arvore-fechar { display: inline-flex; align-items: center; justify-content: center; }
   .escalas-controles .escalas-ver-arvore { display: inline-flex; }
   .escalas-arvore {

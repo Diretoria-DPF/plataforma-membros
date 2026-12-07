@@ -63,6 +63,10 @@ async function runAt(viewport, nome) {
     check(await frame.locator('.escalas-migalha').count() === 4, `${label}: caminho com os 4 níveis`);
     await app.page.waitForTimeout(1200); // a câmera termina de enquadrar o nervo
     await capturar('1-nervo-mediano');
+    const nervosNaCena = () => frame.evaluate(() => [...window.__atlasInternals.registry.iterate()]
+      .filter((r) => r.layer === 'nervos' && r.visible !== false).map((r) => r.sid));
+    const noCorpo = await nervosNaCena();
+    check(noCorpo.length === 1 && noCorpo[0] === 'za:median-nerve-r', `${label}: no nível 1 só o nervo mediano aparece entre os nervos (${noCorpo.length})`);
 
     // Aproximar: roda do mouse no computador, botão no celular.
     const aproximarAte = async (alvo) => {
@@ -166,6 +170,7 @@ async function runAt(viewport, nome) {
 
     await frame.press('.escalas-palco', 'Escape');
     check(await frame.locator('.escalas').count() === 0, `${label}: Esc fecha`);
+    check((await nervosNaCena()).length > 1, `${label}: fechar devolve os outros nervos`);
     await frame.waitForFunction(() => window.__atlasInternals.store.get().selectedSid === 'za:median-nerve-r', null, { timeout: 5000 });
     const camadasDepois = await frame.evaluate(() => JSON.stringify(Object.entries(window.__atlasInternals.store.get().layers).map(([k, l]) => [k, l.visible])));
     const ligadas = (json) => JSON.parse(json).filter(([, v]) => v).map(([k]) => k);

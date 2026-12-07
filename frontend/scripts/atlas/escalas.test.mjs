@@ -10,7 +10,7 @@ import fs from 'node:fs';
 import {
   Z_INICIAL, estadoInicial, aplicarZoom, irPara, deltaDaRoda, deltaDaPinca, distanciaRelativa,
   planoTransicao, criarChaves, alternarNivel, alternarPeca, pecaVisivel, nivelDaPeca, migalhas,
-  ETAPAS, CICLO_S, quadroSinapse, inicioDaProximaEtapa, distanciaDeEnquadramento, semSobreposicao,
+  ETAPAS, CICLO_S, quadroSinapse, inicioDaProximaEtapa, distanciaDeEnquadramento, semSobreposicao, enquadramentoNoPalco,
 } from '../../modulos/anatomia-3d/js/escalas/regras.js';
 import { temEscalas } from '../../modulos/anatomia-3d/js/ui/escalas-entry.js';
 
@@ -179,4 +179,16 @@ test('as cenas só chegam sob demanda (nenhum import estático a partir do boot)
   for (const f of fs.readdirSync(new URL('js/escalas/', raiz))) {
     assert.doesNotMatch(fs.readFileSync(new URL(`js/escalas/${f}`, raiz), 'utf8'), /innerHTML|insertAdjacentHTML|https?:\/\/cdn/, f);
   }
+});
+
+test('nível 1 enquadra o nervo no centro da área livre do palco', () => {
+  const canvas = { left: 0, top: 100, width: 400, height: 600 };
+  const palco = { left: 0, top: 100, width: 400, height: 300 };
+  const r = enquadramentoNoPalco(canvas, palco);
+  assert.deepEqual(r.offset, { fullWidth: 400, fullHeight: 600, x: 0, y: 150, width: 400, height: 600 });
+  assert.ok(Math.abs(r.folga - 1.15 * 4 / 3) < 1e-9, 'metade da altura livre (x2), descontada a tela estreita (x2/3)');
+});
+
+test('sem medida do palco ou do canvas não há deslocamento', () => {
+  assert.equal(enquadramentoNoPalco({ left: 0, top: 0, width: 0, height: 0 }, { left: 0, top: 0, width: 10, height: 10 }), null);
 });

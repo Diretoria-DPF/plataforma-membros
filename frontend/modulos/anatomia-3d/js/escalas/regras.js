@@ -141,3 +141,19 @@ export function semSobreposicao(caixas) {
   }
   return visiveis;
 }
+
+/**
+ * Nível 1: o canvas do Atlas fica por baixo da tela das escalas. Devolve o
+ * deslocamento que centraliza a câmera na área livre do palco e a folga de
+ * enquadramento (maior quando o palco é bem menor que o canvas).
+ */
+export function enquadramentoNoPalco(canvas, palco) {
+  if (!canvas.width || !canvas.height || !palco.width || !palco.height) return null;
+  const x = canvas.width / 2 - (palco.left - canvas.left + palco.width / 2);
+  const y = canvas.height / 2 - (palco.top - canvas.top + palco.height / 2);
+  return {
+    offset: { fullWidth: canvas.width, fullHeight: canvas.height, x: Math.round(x), y: Math.round(y), width: canvas.width, height: canvas.height },
+    // O enquadramento do motor limita pela largura em tela estreita, mas o nervo é comprido na vertical.
+    folga: 1.15 * Math.max(1, canvas.height / palco.height) * Math.min(1, canvas.width / canvas.height),
+  };
+}

@@ -784,7 +784,7 @@ async function boot() {
     store: storeApi, contentStore, avisar: showNotice, reducedMotion: prefersReducedMotion,
     loadData: () => fetchJson(`${CONTENT_BASE}escalas/sinapse.json`),
     loadMolecular: () => fetchJson(`${CONTENT_BASE}molecular/nervoso.json`),
-    atlas: { bus, events: EVENTS, registry, engine, requestRender },
+    atlas: { bus, events: EVENTS, registry, engine, requestRender, reaplicarDeslocamento: () => cameraRig.reapplyViewOffset() },
   });
 
   // ---- Créditos ----
