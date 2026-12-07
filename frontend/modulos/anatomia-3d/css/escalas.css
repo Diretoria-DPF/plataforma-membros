@@ -1,0 +1,280 @@
+/* =========================================================================
+   escalas.css — "Atlas em escalas"
+   -----------------------------------------------------------------------
+   Carregado sob demanda (js/ui/escalas-entry.js). Tela larga: caminho no
+   alto, árvore à esquerda, palco no meio, ficha à direita. Celular: palco em
+   cima, ficha embaixo e a árvore numa folha. Alvos de toque de 44px.
+   ========================================================================= */
+
+/* Por baixo, o Atlas segue desenhando (é o nível 1); a casca dele sai de cena
+   sem mudar o tamanho do canvas. */
+body.atlas-escalas-aberto :is(.atlas-topbar, .atlas-toolbar, .atlas-inspector, .atlas-sheet, .atlas-left-panel, .atlas-toast, .atlas-arvore) {
+  visibility: hidden;
+}
+
+.escalas {
+  position: fixed;
+  inset: 0;
+  z-index: var(--atlas-z-context-menu);
+  display: grid;
+  grid-template-columns: minmax(230px, 280px) minmax(0, 1fr) minmax(260px, 330px);
+  grid-template-rows: auto minmax(0, 1fr);
+  grid-template-areas: 'topo topo topo' 'arvore centro lado';
+  color: var(--laift-text);
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+.escalas-topo {
+  grid-area: topo;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: max(6px, env(safe-area-inset-top)) max(8px, env(safe-area-inset-right)) 6px max(8px, env(safe-area-inset-left));
+  background: var(--laift-surface);
+  border-bottom: 1px solid var(--laift-border);
+}
+
+.escalas-caminho { flex: 1; min-width: 0; }
+.escalas-caminho ol { display: flex; gap: 2px; margin: 0; padding: 2px; list-style: none; overflow-x: auto; scrollbar-width: none; }
+.escalas-caminho li { display: flex; align-items: center; flex-shrink: 0; }
+.escalas-caminho li + li::before { content: '›'; padding: 0 4px; opacity: 0.7; }
+
+.escalas-migalha {
+  min-height: 44px;
+  padding: 0 10px;
+  border: 1px solid transparent;
+  border-radius: 999px;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+.escalas-migalha[aria-current='step'] { border-color: var(--laift-primary); font-weight: 700; }
+
+.escalas-botao {
+  min-width: 44px;
+  min-height: 44px;
+  padding: 0 12px;
+  border: 1px solid var(--laift-border);
+  border-radius: var(--laift-radius-md);
+  background: var(--laift-surface);
+  color: var(--laift-text);
+  font: inherit;
+  cursor: pointer;
+}
+.escalas-botao:disabled { opacity: 0.45; cursor: default; }
+.escalas-fechar, .escalas-arvore-fechar { font-size: 22px; line-height: 1; flex-shrink: 0; }
+
+.escalas :is(button, input, a, [tabindex]):focus-visible { outline: 2px solid var(--laift-primary); outline-offset: -2px; }
+
+/* ---- Árvore ---- */
+.escalas-arvore {
+  grid-area: arvore;
+  overflow: auto;
+  overscroll-behavior: contain;
+  padding: 10px 8px max(10px, env(safe-area-inset-bottom));
+  background: var(--laift-surface);
+  border-right: 1px solid var(--laift-border);
+}
+.escalas-arvore h2 { margin: 0; font-size: 15px; }
+.escalas-arvore-topo { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 0 4px 6px; }
+.escalas-arvore-fechar, .escalas-ver-arvore { display: none; }
+
+.escalas-lista, .escalas-pecas { margin: 0; padding: 0; list-style: none; }
+.escalas-pecas { margin-left: 20px; padding-left: 8px; border-left: 1px solid var(--laift-border); }
+.escalas-pecas[hidden] { display: none; }
+.escalas-linha { display: flex; align-items: center; gap: 4px; min-height: 44px; }
+.escalas-apagada .escalas-no { opacity: 0.65; }
+
+.escalas-abre {
+  width: 28px;
+  height: 44px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+}
+.escalas-abre::before { content: ''; border-block: 5px solid transparent; border-left: 7px solid currentColor; }
+.escalas-abre[aria-expanded='true']::before { transform: rotate(90deg); }
+
+.escalas-no {
+  flex: 1;
+  min-width: 0;
+  min-height: 44px;
+  padding: 4px 6px;
+  border: 0;
+  border-radius: var(--laift-radius-sm);
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+.escalas-no-nivel { font-weight: 700; }
+.escalas-no[aria-pressed='true'], .escalas-no[aria-current='step'] { background: var(--laift-bg); box-shadow: inset 3px 0 0 var(--laift-primary); }
+
+/* Chave liga/desliga desenhada sobre o checkbox (área de toque 44px). */
+.escalas-chave {
+  appearance: none;
+  flex-shrink: 0;
+  width: 44px;
+  height: 44px;
+  margin: 0;
+  cursor: pointer;
+  background:
+    radial-gradient(circle at 14px 50%, #fff 0 7px, transparent 8px),
+    linear-gradient(#6b7280, #6b7280) center / 40px 20px no-repeat;
+  border-radius: 12px;
+  clip-path: inset(12px 2px round 10px);
+}
+.escalas-chave:checked {
+  background:
+    radial-gradient(circle at 30px 50%, #fff 0 7px, transparent 8px),
+    linear-gradient(#1d6f42, #1d6f42) center / 40px 20px no-repeat;
+}
+.escalas-chave:focus-visible { clip-path: none; }
+
+/* ---- Palco ---- */
+.escalas-centro { grid-area: centro; position: relative; min-width: 0; min-height: 0; overflow: hidden; }
+.escalas-palco { position: absolute; inset: 0; touch-action: none; cursor: grab; user-select: none; }
+.escalas:not([data-nivel='corpo']) .escalas-palco {
+  background: radial-gradient(circle at 50% 40%, var(--atlas-canvas-bg-radial), var(--atlas-canvas-bg) 75%);
+}
+.escalas-canvas { display: block; width: 100%; height: 100%; }
+.escalas[data-nivel='corpo'] :is(.escalas-canvas, .escalas-rotulos) { display: none; }
+
+.escalas-rotulos { position: absolute; inset: 0; overflow: hidden; pointer-events: none; }
+.escalas-rotulo {
+  position: absolute;
+  top: 0;
+  left: 0;
+  max-width: 150px;
+  padding: 2px 8px;
+  border: 1px solid var(--laift-border);
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--laift-surface) 88%, transparent);
+  font-size: 12px;
+  line-height: 1.3;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.escalas-rotulo[hidden] { display: none; }
+.escalas-rotulo-ativo { border-color: var(--laift-primary); border-width: 2px; font-weight: 700; }
+
+.escalas-veu {
+  position: absolute;
+  inset: 0;
+  background: var(--atlas-canvas-bg);
+  opacity: 0;
+  pointer-events: none;
+  transition-property: opacity;
+}
+.escalas-veu-fechado { opacity: 1; }
+
+.escalas-status {
+  position: absolute;
+  top: 45%;
+  left: 12px;
+  right: 12px;
+  margin: 0;
+  text-align: center;
+  pointer-events: none;
+  z-index: 1;
+}
+.escalas-status:empty { display: none; }
+
+.escalas-aviso {
+  position: absolute;
+  top: 8px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: max-content;
+  max-width: calc(100% - 16px);
+  margin: 0;
+  padding: 4px 12px;
+  border: 1px solid var(--laift-border);
+  border-radius: var(--laift-radius-md);
+  background: var(--laift-surface);
+  font-size: 12px;
+  text-align: center;
+  pointer-events: none;
+}
+
+.escalas-controles {
+  position: absolute;
+  right: 10px;
+  bottom: max(10px, env(safe-area-inset-bottom));
+  display: flex;
+  gap: 8px;
+}
+.escalas-controles .escalas-botao { font-size: 20px; box-shadow: var(--laift-shadow); }
+.escalas-controles .escalas-ver-arvore { font-size: 14px; }
+
+/* ---- Ficha e animação ---- */
+.escalas-lado {
+  grid-area: lado;
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  overflow: auto;
+  overscroll-behavior: contain;
+  background: var(--laift-surface);
+  border-left: 1px solid var(--laift-border);
+}
+.escalas-info, .escalas-animacao { padding: 12px 14px; }
+.escalas-info h2 { margin: 0 0 6px; font-size: 17px; }
+.escalas-info p, .escalas-animacao p { margin: 0 0 8px; }
+.escalas-animacao { border-bottom: 1px solid var(--laift-border); }
+.escalas-animacao[hidden] { display: none; }
+.escalas-etapa { min-height: 5.6em; }
+.escalas-etapa strong { display: block; }
+.escalas-animacao-botoes { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 6px; }
+.escalas-fontes { margin: 0; padding: 0; list-style: none; font-size: 12px; }
+.escalas-fontes a { color: inherit; text-decoration: underline; display: inline-block; padding: 4px 0; }
+
+/* ---- Celular ---- */
+@media not all and (min-width: 600px) and (min-height: 600px) {
+  .escalas {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: auto minmax(0, 1fr) minmax(0, 36dvh);
+    grid-template-areas: 'topo' 'centro' 'lado';
+  }
+  .escalas-lado { border-left: 0; border-top: 1px solid var(--laift-border); padding-bottom: env(safe-area-inset-bottom); }
+  .escalas-etapa { min-height: 4.2em; }
+  .escalas-etapa strong { display: inline; }
+  .escalas-aviso { font-size: 11px; }
+  .escalas-rotulo { font-size: 11px; padding: 1px 6px; max-width: 120px; }
+  .escalas-ver-arvore, .escalas-arvore-fechar { display: inline-flex; align-items: center; justify-content: center; }
+  .escalas-controles .escalas-ver-arvore { display: inline-flex; }
+  .escalas-arvore {
+    display: none;
+    position: fixed;
+    left: 8px;
+    right: 8px;
+    bottom: max(8px, env(safe-area-inset-bottom));
+    height: 70dvh;
+    z-index: 2;
+    border: 1px solid var(--laift-border);
+    border-radius: var(--laift-radius-md);
+    box-shadow: var(--laift-shadow);
+  }
+  .escalas-arvore.escalas-aberta { display: block; }
+}
+
+/* Celular deitado: ficha ao lado do palco. */
+@media (orientation: landscape) and (max-height: 599px) {
+  .escalas {
+    grid-template-columns: minmax(0, 1fr) minmax(220px, 40vw);
+    grid-template-rows: auto minmax(0, 1fr);
+    grid-template-areas: 'topo topo' 'centro lado';
+  }
+  .escalas-lado { border-top: 0; border-left: 1px solid var(--laift-border); }
+  .escalas-aviso { display: none; }
+}

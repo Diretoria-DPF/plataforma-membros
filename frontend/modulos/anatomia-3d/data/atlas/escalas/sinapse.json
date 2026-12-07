@@ -1,0 +1,413 @@
+{
+ "titulo": "Atlas em escalas: do nervo à sinapse",
+ "fontes": {
+  "mediano": {
+   "nome": "Wikipédia: Nervo mediano",
+   "url": "https://pt.wikipedia.org/w/index.php?title=Nervo_mediano&oldid=72995919",
+   "licenca": "CC BY-SA 4.0"
+  },
+  "medianoEn": {
+   "nome": "Wikipédia (inglês): Median nerve",
+   "url": "https://en.wikipedia.org/w/index.php?title=Median_nerve&oldid=1389360097",
+   "licenca": "CC BY-SA 4.0"
+  },
+  "epineuro": {
+   "nome": "Wikipédia: Epineuro",
+   "url": "https://pt.wikipedia.org/w/index.php?title=Epineuro&oldid=54806735",
+   "licenca": "CC BY-SA 4.0"
+  },
+  "perineuro": {
+   "nome": "Wikipédia: Perineuro",
+   "url": "https://pt.wikipedia.org/w/index.php?title=Perineuro&oldid=51383577",
+   "licenca": "CC BY-SA 4.0"
+  },
+  "endoneuro": {
+   "nome": "Wikipédia (inglês): Endoneurium",
+   "url": "https://en.wikipedia.org/w/index.php?title=Endoneurium&oldid=1360654620",
+   "licenca": "CC BY-SA 4.0"
+  },
+  "axonio": {
+   "nome": "Wikipédia: Axónio",
+   "url": "https://pt.wikipedia.org/w/index.php?title=Ax%C3%B3nio&oldid=73207469",
+   "licenca": "CC BY-SA 4.0"
+  },
+  "mielina": {
+   "nome": "Wikipédia: Bainha de mielina",
+   "url": "https://pt.wikipedia.org/w/index.php?title=Bainha_de_mielina&oldid=73505788",
+   "licenca": "CC BY-SA 4.0"
+  },
+  "schwann": {
+   "nome": "Wikipédia: Célula de Schwann",
+   "url": "https://pt.wikipedia.org/w/index.php?title=C%C3%A9lula_de_Schwann&oldid=68218013",
+   "licenca": "CC BY-SA 4.0"
+  },
+  "ranvier": {
+   "nome": "Wikipédia (inglês): Node of Ranvier",
+   "url": "https://en.wikipedia.org/w/index.php?title=Node_of_Ranvier&oldid=1386380676",
+   "licenca": "CC BY-SA 4.0"
+  },
+  "motor": {
+   "nome": "Wikipédia: Neurônio motor",
+   "url": "https://pt.wikipedia.org/w/index.php?title=Neur%C3%B4nio_motor&oldid=68218504",
+   "licenca": "CC BY-SA 4.0"
+  },
+  "soma": {
+   "nome": "Wikipédia (inglês): Soma (biology)",
+   "url": "https://en.wikipedia.org/w/index.php?title=Soma_(biology)&oldid=1376124487",
+   "licenca": "CC BY-SA 4.0"
+  },
+  "nucleo": {
+   "nome": "Wikipédia (inglês): Cell nucleus",
+   "url": "https://en.wikipedia.org/w/index.php?title=Cell_nucleus&oldid=1390097536",
+   "licenca": "CC BY-SA 4.0"
+  },
+  "dendrito": {
+   "nome": "Wikipédia: Dendrito",
+   "url": "https://pt.wikipedia.org/w/index.php?title=Dendrito&oldid=67479045",
+   "licenca": "CC BY-SA 4.0"
+  },
+  "nissl": {
+   "nome": "Wikipédia (inglês): Nissl body",
+   "url": "https://en.wikipedia.org/w/index.php?title=Nissl_body&oldid=1377173814",
+   "licenca": "CC BY-SA 4.0"
+  },
+  "golgi": {
+   "nome": "Wikipédia (inglês): Golgi apparatus",
+   "url": "https://en.wikipedia.org/w/index.php?title=Golgi_apparatus&oldid=1373586360",
+   "licenca": "CC BY-SA 4.0"
+  },
+  "mitocondria": {
+   "nome": "Wikipédia: Mitocôndria",
+   "url": "https://pt.wikipedia.org/w/index.php?title=Mitoc%C3%B4ndria&oldid=72846712",
+   "licenca": "CC BY-SA 4.0"
+  },
+  "terminal": {
+   "nome": "Wikipédia (inglês): Axon terminal",
+   "url": "https://en.wikipedia.org/w/index.php?title=Axon_terminal&oldid=1387012872",
+   "licenca": "CC BY-SA 4.0"
+  },
+  "vesicula": {
+   "nome": "Wikipédia (inglês): Synaptic vesicle",
+   "url": "https://en.wikipedia.org/w/index.php?title=Synaptic_vesicle&oldid=1369644550",
+   "licenca": "CC BY-SA 4.0"
+  },
+  "juncao": {
+   "nome": "Wikipédia: Junção neuromuscular",
+   "url": "https://pt.wikipedia.org/w/index.php?title=Jun%C3%A7%C3%A3o_neuromuscular&oldid=66340689",
+   "licenca": "CC BY-SA 4.0"
+  },
+  "juncaoEn": {
+   "nome": "Wikipédia (inglês): Neuromuscular junction",
+   "url": "https://en.wikipedia.org/w/index.php?title=Neuromuscular_junction&oldid=1372596180",
+   "licenca": "CC BY-SA 4.0"
+  },
+  "acetilcolina": {
+   "nome": "Wikipédia (inglês): Acetylcholine",
+   "url": "https://en.wikipedia.org/w/index.php?title=Acetylcholine&oldid=1390059073",
+   "licenca": "CC BY-SA 4.0"
+  },
+  "receptor": {
+   "nome": "Wikipédia: Receptor nicotínico de acetilcolina",
+   "url": "https://pt.wikipedia.org/w/index.php?title=Receptor_nicot%C3%ADnico_de_acetilcolina&oldid=71674062",
+   "licenca": "CC BY-SA 4.0"
+  },
+  "ache": {
+   "nome": "Wikipédia: Acetilcolinesterase",
+   "url": "https://pt.wikipedia.org/w/index.php?title=Acetilcolinesterase&oldid=72227276",
+   "licenca": "CC BY-SA 4.0"
+  },
+  "fibra": {
+   "nome": "Wikipédia: Fibra muscular",
+   "url": "https://pt.wikipedia.org/w/index.php?title=Fibra_muscular&oldid=71356305",
+   "licenca": "CC BY-SA 4.0"
+  }
+ },
+ "niveis": [
+  {
+   "id": "corpo",
+   "nome": "Nervo mediano",
+   "aviso": "Anatomia do modelo 3D do Atlas. Aproxime para entrar no nervo; as escalas seguintes são modelos didáticos esquemáticos.",
+   "pecas": [
+    {
+     "id": "mediano",
+     "nome": "Nervo mediano",
+     "texto": "Sai do plexo braquial e inerva a maior parte dos flexores do antebraço e músculos da base do polegar. É o único nervo que passa pelo túnel do carpo.",
+     "fontes": [
+      "mediano"
+     ]
+    },
+    {
+     "id": "ossos",
+     "nome": "Esqueleto (referência)",
+     "texto": "Mostra o trajeto: o nervo mediano percorre a frente do braço, o antebraço e a mão.",
+     "fontes": [
+      "medianoEn"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nervo",
+   "nome": "Por dentro do nervo",
+   "aviso": "Modelo didático esquemático: formas, cores e tamanhos não estão em escala.",
+   "pecas": [
+    {
+     "id": "epineuro",
+     "nome": "Epineuro",
+     "texto": "Camada mais externa de tecido conjuntivo. Envolve o nervo, os fascículos e os vasos que o irrigam.",
+     "fontes": [
+      "epineuro"
+     ]
+    },
+    {
+     "id": "fasciculo",
+     "nome": "Fascículos e perineuro",
+     "texto": "Feixes de fibras nervosas. Cada um é revestido pelo perineuro, uma bainha de várias camadas de células achatadas.",
+     "fontes": [
+      "perineuro"
+     ]
+    },
+    {
+     "id": "endoneuro",
+     "nome": "Endoneuro",
+     "texto": "Tecido conjuntivo delicado em volta de cada fibra mielinizada, dentro do fascículo.",
+     "fontes": [
+      "endoneuro"
+     ]
+    },
+    {
+     "id": "axonio",
+     "nome": "Axônios",
+     "texto": "Prolongamentos de neurônios que conduzem o impulso elétrico para longe do corpo celular, até um músculo ou outra célula.",
+     "fontes": [
+      "axonio"
+     ]
+    },
+    {
+     "id": "mielina",
+     "nome": "Bainha de mielina",
+     "texto": "Membrana rica em lipídios, enrolada em camadas no axônio. Isola e acelera a condução. No nervo, é feita pelas células de Schwann.",
+     "fontes": [
+      "mielina",
+      "schwann"
+     ]
+    },
+    {
+     "id": "ranvier",
+     "nome": "Nódulo de Ranvier",
+     "texto": "Falha curta entre dois trechos de mielina, rica em canais iônicos. O impulso “salta” de um nódulo ao outro.",
+     "fontes": [
+      "ranvier"
+     ]
+    },
+    {
+     "id": "vasos",
+     "nome": "Vasos do nervo",
+     "texto": "Vasos do epineuro levam sangue ao nervo; ramos menores penetram no perineuro.",
+     "fontes": [
+      "epineuro"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "neuronio",
+   "nome": "Neurônio motor",
+   "aviso": "Modelo didático esquemático: formas, cores e tamanhos não estão em escala.",
+   "pecas": [
+    {
+     "id": "soma",
+     "nome": "Corpo celular",
+     "texto": "Parte volumosa do neurônio, com o núcleo e muitas organelas. No neurônio motor, fica no córtex motor, no tronco encefálico ou na medula.",
+     "fontes": [
+      "soma",
+      "motor"
+     ]
+    },
+    {
+     "id": "nucleo",
+     "nome": "Núcleo",
+     "texto": "Guarda quase todo o genoma da célula e controla a expressão dos genes.",
+     "fontes": [
+      "nucleo"
+     ]
+    },
+    {
+     "id": "dendritos",
+     "nome": "Dendritos",
+     "texto": "Prolongamentos ramificados que recebem estímulos de outros neurônios e os levam ao corpo celular.",
+     "fontes": [
+      "dendrito"
+     ]
+    },
+    {
+     "id": "reticulo",
+     "nome": "Retículo endoplasmático rugoso",
+     "texto": "No neurônio, agrupa-se nos corpúsculos de Nissl, o principal local de síntese de proteínas do citoplasma.",
+     "fontes": [
+      "nissl"
+     ]
+    },
+    {
+     "id": "golgi",
+     "nome": "Complexo de Golgi",
+     "texto": "Processa proteínas e as empacota em vesículas antes de enviá-las ao destino.",
+     "fontes": [
+      "golgi"
+     ]
+    },
+    {
+     "id": "mitocondrias",
+     "nome": "Mitocôndrias",
+     "texto": "Produzem ATP, a energia química da célula. São numerosas na extremidade dos axônios.",
+     "fontes": [
+      "mitocondria"
+     ]
+    },
+    {
+     "id": "cone",
+     "nome": "Cone de implantação",
+     "texto": "Região do corpo celular de onde nasce o axônio.",
+     "fontes": [
+      "axonio"
+     ]
+    },
+    {
+     "id": "axonio-motor",
+     "nome": "Axônio",
+     "texto": "Fibra única que leva o sinal do corpo celular até o músculo. Ramifica-se na extremidade.",
+     "fontes": [
+      "motor",
+      "axonio"
+     ]
+    },
+    {
+     "id": "mielina-motor",
+     "nome": "Bainha de mielina",
+     "texto": "Isolante em segmentos ao redor do axônio, separados pelos nódulos de Ranvier.",
+     "fontes": [
+      "mielina",
+      "ranvier"
+     ]
+    },
+    {
+     "id": "terminal-motor",
+     "nome": "Terminais do axônio",
+     "texto": "Pontas dos ramos do axônio, onde o sinal elétrico vira sinal químico.",
+     "fontes": [
+      "terminal"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sinapse",
+   "nome": "Junção neuromuscular",
+   "aviso": "Modelo didático esquemático: formas, cores e tamanhos não estão em escala. A quantidade de moléculas e receptores foi reduzida.",
+   "pecas": [
+    {
+     "id": "terminal",
+     "nome": "Terminal do neurônio motor",
+     "texto": "A chegada do potencial de ação abre canais de cálcio. O cálcio que entra dispara a liberação do neurotransmissor.",
+     "fontes": [
+      "juncaoEn"
+     ]
+    },
+    {
+     "id": "vesiculas",
+     "nome": "Vesículas sinápticas",
+     "texto": "Pequenas bolsas de membrana que guardam o neurotransmissor e se fundem à membrana do terminal para liberá-lo.",
+     "fontes": [
+      "vesicula"
+     ]
+    },
+    {
+     "id": "mitocondrias-terminal",
+     "nome": "Mitocôndrias",
+     "texto": "Produzem ATP no terminal, onde são numerosas.",
+     "fontes": [
+      "mitocondria"
+     ]
+    },
+    {
+     "id": "acetilcolina",
+     "nome": "Acetilcolina",
+     "texto": "Neurotransmissor que o neurônio motor libera para ativar o músculo. É um éster do ácido acético com a colina.",
+     "fontes": [
+      "acetilcolina"
+     ],
+     "molecular": "chebi:15355"
+    },
+    {
+     "id": "fenda",
+     "nome": "Fenda sináptica",
+     "texto": "Espaço de cerca de 50 a 100 nm entre o terminal do neurônio e a membrana da fibra muscular.",
+     "fontes": [
+      "juncao"
+     ]
+    },
+    {
+     "id": "receptor",
+     "nome": "Receptor nicotínico",
+     "texto": "Canal formado por cinco subunidades em volta de um poro. Abre quando a acetilcolina se liga a ele.",
+     "fontes": [
+      "receptor"
+     ]
+    },
+    {
+     "id": "ache",
+     "nome": "Acetilcolinesterase",
+     "texto": "Enzima da fenda que quebra a acetilcolina em colina e acetato e encerra a transmissão.",
+     "fontes": [
+      "ache"
+     ],
+     "molecular": "uniprot:P22303"
+    },
+    {
+     "id": "fibra",
+     "nome": "Fibra muscular",
+     "texto": "Célula do músculo. Sua membrana (sarcolema) forma dobras sob o terminal; dentro há miofibrilas, responsáveis pela contração.",
+     "fontes": [
+      "juncaoEn",
+      "fibra"
+     ]
+    }
+   ]
+  }
+ ],
+ "etapas": [
+  {
+   "id": "liberacao",
+   "nome": "1. Liberação",
+   "texto": "O cálcio entra no terminal e a vesícula se funde à membrana, soltando acetilcolina.",
+   "fontes": [
+    "juncaoEn"
+   ]
+  },
+  {
+   "id": "difusao",
+   "nome": "2. Travessia",
+   "texto": "A acetilcolina se difunde pela fenda sináptica.",
+   "fontes": [
+    "juncaoEn"
+   ]
+  },
+  {
+   "id": "ligacao",
+   "nome": "3. Ligação",
+   "texto": "A acetilcolina se liga ao receptor nicotínico, e o canal se abre.",
+   "fontes": [
+    "juncaoEn",
+    "receptor"
+   ]
+  },
+  {
+   "id": "degradacao",
+   "nome": "4. Degradação",
+   "texto": "A acetilcolinesterase quebra a acetilcolina em colina e acetato; o sinal termina.",
+   "fontes": [
+    "ache"
+   ]
+  }
+ ]
+}

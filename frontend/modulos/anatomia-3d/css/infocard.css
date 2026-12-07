@@ -461,6 +461,25 @@ body[data-peek-v2="false"] .atlas-card-new { display: none; }
   outline-offset: 2px;
 }
 
+.atlas-card-escalas {
+  flex-shrink: 0;
+  min-height: 44px;
+  margin: 4px 12px 6px;
+  padding: 8px 14px;
+  border: 2px solid var(--laift-primary);
+  border-radius: var(--laift-radius-md);
+  background: transparent;
+  color: var(--laift-text);
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.atlas-card-escalas:focus-visible {
+  outline: 2px solid var(--laift-primary);
+  outline-offset: 2px;
+}
+
 .atlas-card-actions {
   flex-shrink: 0;
   display: grid;
