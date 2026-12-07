@@ -170,7 +170,7 @@ jobs:
           python -m extrator sincronizar
       - name: Salva cache e coletas (mesmo com falha)
         if: always() && steps.fila.outputs.seguir == 'true'
-        uses: actions/cache/save@5a3ec84eff668545956fd18022155c47e93e2684 # v4
+        uses: actions/cache/save@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v4
         with:
           path: |
             .cache/extrator
