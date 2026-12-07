@@ -1,6 +1,6 @@
-"""Transcreve os áudios para achar palavra mal pronunciada (apoio, não substitui ouvir).
+"""Transcreve o vídeo pronto para achar palavra pulada ou trocada (não substitui ouvir).
 
-Uso: python ouvir.py <pasta_das_vozes> <relatorio.txt>
+Uso: python ouvir.py <video.mp4> <relatorio.txt>
 """
 
 import pathlib
@@ -10,15 +10,12 @@ from faster_whisper import WhisperModel
 
 
 def main():
-    pasta, relatorio = pathlib.Path(sys.argv[1]), pathlib.Path(sys.argv[2])
+    video, relatorio = pathlib.Path(sys.argv[1]), pathlib.Path(sys.argv[2])
     modelo = WhisperModel("small", device="cpu", compute_type="int8")
-    linhas = []
-    for arquivo in sorted(pasta.glob("amostra_*.wav")):
-        trechos, info = modelo.transcribe(str(arquivo), language="pt")
-        texto = " ".join(t.text.strip() for t in trechos)
-        linhas.append(f"{arquivo.stem} ({info.duration:.1f} s): {texto}")
-    relatorio.write_text("\n".join(linhas) + "\n", encoding="utf-8")
-    print("\n".join(linhas))
+    trechos, _ = modelo.transcribe(str(video), language="pt")
+    texto = "\n".join(f"{t.start:5.1f}s  {t.text.strip()}" for t in trechos)
+    relatorio.write_text(texto + "\n", encoding="utf-8")
+    print(texto)
 
 
 if __name__ == "__main__":
