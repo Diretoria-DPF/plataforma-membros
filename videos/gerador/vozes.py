@@ -11,8 +11,12 @@ import sys
 
 import soundfile as sf
 
+# Frase fixa em que a voz reserva é desenhada, para soar igual de um vídeo para outro.
+AMOSTRA = ("Olá! Aqui é a liga acadêmica de farmacologia e toxicologia. "
+           "Hoje vamos falar de saúde de um jeito simples.")
 
-def motor_kokoro(_pasta, _amostra):
+
+def motor_kokoro(_pasta):
     import numpy as np
     from kokoro import KPipeline
 
@@ -25,7 +29,7 @@ def motor_kokoro(_pasta, _amostra):
     return "kokoro-dora", falar
 
 
-def motor_voxcpm(pasta, amostra):
+def motor_voxcpm(pasta):
     from voxcpm import VoxCPM
 
     modelo = VoxCPM.from_pretrained("openbmb/VoxCPM2", load_denoiser=False)
@@ -36,7 +40,7 @@ def motor_voxcpm(pasta, amostra):
     referencia = pasta / "amostra_voxcpm-feminina.wav"
 
     def falar(texto):
-        if texto == amostra:
+        if texto == AMOSTRA:
             onda = modelo.generate(text=descricao + texto, cfg_value=2.0,
                                    inference_timesteps=10)
         else:
@@ -51,10 +55,9 @@ def main():
     motor, caminho, saida = sys.argv[1], pathlib.Path(sys.argv[2]), pathlib.Path(sys.argv[3])
     roteiro = json.loads(caminho.read_text(encoding="utf-8"))
     saida.mkdir(parents=True, exist_ok=True)
-    amostra = roteiro["amostra"]
-    nome, falar = {"kokoro": motor_kokoro, "voxcpm": motor_voxcpm}[motor](saida, amostra)
+    nome, falar = {"kokoro": motor_kokoro, "voxcpm": motor_voxcpm}[motor](saida)
 
-    sf.write(saida / f"amostra_{nome}.wav", *falar(amostra))
+    sf.write(saida / f"amostra_{nome}.wav", *falar(AMOSTRA))
     for n, cena in enumerate(roteiro["cenas"], 1):
         sf.write(saida / f"cena{n}_{nome}.wav", *falar(cena["fala"]))
         print(f"cena {n} pronta: {nome}", flush=True)

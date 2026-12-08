@@ -31,6 +31,13 @@ class TemposTest(unittest.TestCase):
                 for campo in ("visual", "titulo", "destaques", "fala", "legenda"):
                     self.assertIn(campo, cena, f"{arquivo.name}: falta {campo}")
             self.assertIn("inteligência artificial", roteiro["publicacao"])
+            for campo in ("slug", "selo", "rodape", "voz_do_video"):
+                self.assertIn(campo, roteiro, f"{arquivo.name}: falta {campo}")
+            self.assertEqual(roteiro["slug"], arquivo.stem)
+
+    def test_roteiro_atual_existe(self):
+        nome = (ROTEIROS.parent / "roteiro-atual.txt").read_text(encoding="utf-8").strip()
+        self.assertTrue((ROTEIROS / f"{nome}.json").exists())
 
 
 if __name__ == "__main__":

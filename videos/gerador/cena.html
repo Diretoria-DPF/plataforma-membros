@@ -33,11 +33,11 @@
 <svg id="bolhas" class="abs" width="1080" height="1920"></svg>
 <div id="barra" class="abs"></div>
 <div id="selo" class="abs">
-  <svg width="44" height="60" viewBox="0 0 200 270">
+  <svg id="laco" width="44" height="60" viewBox="0 0 200 270">
     <path d="M100 20C55 20 45 75 80 130L30 245l45 20 65-125c45-65 20-120-40-120zm0 32c28 0 30 30 3 75-30-45-31-75-3-75z" fill="#e8213a"/>
     <path d="M97 150h33l40 95-45 20z" fill="#b3122a"/>
   </svg>
-  DEZEMBRO VERMELHO
+  <span id="selo-texto"></span>
 </div>
 <div id="titulo" class="abs"></div>
 <svg id="desenho" class="abs" viewBox="0 0 600 600"></svg>
@@ -144,6 +144,8 @@ window.preparar = (novos) => {
   dados = novos;
   cenaAtual = -1;
   $("rodape").textContent = dados.rodape;
+  $("selo-texto").textContent = dados.selo;
+  $("laco").style.display = dados.laco ? "" : "none";
 };
 
 window.mostrar = (t) => {

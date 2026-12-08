@@ -114,8 +114,9 @@ def main():
     trilha(falas, cenas, total, audio)
     logo = "data:image/png;base64," + base64.b64encode(LOGO.read_bytes()).decode()
     video = saida / f"{roteiro['slug']}.mp4"
-    filmar({"cenas": cenas, "total": total, "rodape": roteiro["rodape"], "logo": logo},
-           audio, video)
+    dados = {"cenas": cenas, "total": total, "logo": logo, "rodape": roteiro["rodape"],
+             "selo": roteiro["selo"], "laco": roteiro.get("laco", False)}
+    filmar(dados, audio, video)
 
     (saida / f"{roteiro['slug']}.srt").write_text(tempos.para_srt(cenas), encoding="utf-8")
     (saida / "legenda-da-publicacao.txt").write_text(roteiro["publicacao"], encoding="utf-8")

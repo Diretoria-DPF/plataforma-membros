@@ -6,8 +6,8 @@ on:
   workflow_dispatch:
     inputs:
       roteiro:
-        description: Nome do roteiro em videos/roteiros (sem .json)
-        default: dezembro-vermelho
+        description: Nome do roteiro em videos/roteiros, sem .json (vazio usa roteiro-atual.txt)
+        default: ""
       voz:
         description: Voz (kokoro = Dora; voxcpm = reserva, mais lenta)
         type: choice
@@ -21,7 +21,7 @@ permissions:
   contents: read
 
 env:
-  ROTEIRO_NOME: ${{ inputs.roteiro || 'dezembro-vermelho' }}
+  ROTEIRO_PEDIDO: ${{ inputs.roteiro }}
   VOZ: ${{ inputs.voz || 'kokoro' }}
   HF_HUB_DISABLE_TELEMETRY: "1"
 
@@ -36,6 +36,11 @@ jobs:
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with:
           python-version: "3.11"
+      - name: Escolher o roteiro
+        run: |
+          nome="${ROTEIRO_PEDIDO:-$(tr -d '[:space:]' < videos/roteiro-atual.txt)}"
+          [[ "$nome" =~ ^[a-z0-9-]+$ ]] || { echo "Nome de roteiro inválido"; exit 1; }
+          echo "ROTEIRO_NOME=$nome" >> "$GITHUB_ENV"
       - name: Instalar
         run: |
           sudo apt-get update && sudo apt-get install -y ffmpeg fonts-inter espeak-ng
