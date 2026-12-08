@@ -138,7 +138,8 @@
   function nextTickDelay(mod, now) {
     var delays = [];
     if (mod.retryAt !== null && mod.retryAt > now) delays.push(Math.min(TICK_MS, mod.retryAt - now));
-    if (mod.suspended && mod.until !== null && mod.until > now) delays.push(mod.until - now);
+    // Horário já passado vale 0: sem isso, se ele vence entre o tick e o reagendamento, o relógio para.
+    if (mod.suspended && mod.until !== null) delays.push(Math.max(0, mod.until - now));
     return delays.length ? Math.min(MAX_TIMEOUT_MS, Math.min.apply(null, delays)) : null;
   }
 

@@ -174,7 +174,7 @@ test('créditos no LICENSE e no README', () => {
   assert.match(fs.readFileSync(path.join(repo, 'README.md'), 'utf8'), /dpflabs\.com/);
 });
 
-test('cache sobe uma vez: v65 no sw.js e no index.html', () => {
-  assert.match(read('sw.js'), /CACHE_PREFIX \+ 'v65'/);
-  assert.match(read('index.html'), /data-app-version="v65"/);
+test('cache sobe uma vez: v66 no sw.js e no index.html', () => {
+  assert.match(read('sw.js'), /CACHE_PREFIX \+ 'v66'/);
+  assert.match(read('index.html'), /data-app-version="v66"/);
 });
