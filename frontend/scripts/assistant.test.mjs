@@ -265,6 +265,9 @@ test('nextTickDelay: 1 s durante a contagem, até o fim da suspensão (com teto)
   assert.equal(Moderation.nextTickDelay({ suspended: true, until: 3600000, retryAt: null }, 0), 3600000);
   assert.equal(Moderation.nextTickDelay({ suspended: true, until: 1e12, retryAt: null }, 0), 2147483647);
   assert.equal(Moderation.nextTickDelay({ suspended: true, until: 1e12, retryAt: 2000 }, 0), 1000);
+  // Horário que passou entre conferir e reagendar: olhar já, senão o relógio para e o chat fica suspenso.
+  assert.equal(Moderation.nextTickDelay({ suspended: true, until: 100, retryAt: null }, 100), 0);
+  assert.equal(Moderation.nextTickDelay({ suspended: true, until: 100, retryAt: null }, 200), 0);
 });
 
 test('lapsedSuspension: suspensão com horário passado vale como liberada, sem mudar o objeto original', () => {
