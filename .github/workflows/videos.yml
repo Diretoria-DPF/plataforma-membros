@@ -54,6 +54,9 @@ jobs:
         run: cd videos/gerador && python -m unittest -v
       - name: Gravar a narração
         run: python videos/gerador/vozes.py "$VOZ" "videos/roteiros/$ROTEIRO_NOME.json" vozes
+      - name: Comparar pronúncias (quando houver pedido)
+        if: ${{ hashFiles('videos/pronuncias.json') != '' && env.VOZ == 'kokoro' }}
+        run: python videos/gerador/pronuncias.py videos/pronuncias.json saida/pronuncias
       - name: Montar o vídeo
         run: python videos/gerador/montar.py "videos/roteiros/$ROTEIRO_NOME.json" vozes saida
       - name: Conferir a fala do vídeo
