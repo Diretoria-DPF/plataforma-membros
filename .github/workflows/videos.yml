@@ -14,7 +14,7 @@ on:
         options: [kokoro, voxcpm]
         default: kokoro
   push:
-    branches: [main, feat/videos-fabrica]
+    branches: [main]
     paths: ["videos/roteiro-atual.txt"]
 
 permissions:
