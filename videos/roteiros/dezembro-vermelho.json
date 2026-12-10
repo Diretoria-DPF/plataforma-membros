@@ -1,0 +1,52 @@
+{
+  "slug": "dezembro-vermelho",
+  "voz_do_video": ["kokoro-dora", "voxcpm-feminina"],
+  "rodape": "Fonte: Ministério da Saúde · conteúdo educativo",
+  "selo": "DEZEMBRO VERMELHO",
+  "laco": true,
+  "cenas": [
+    {
+      "visual": "relogio",
+      "titulo": "Risco para HIV?",
+      "destaques": ["Cada hora conta"],
+      "fala": "Teve uma situação de risco para o agá i vê? Cada hora conta.",
+      "legenda": ["Teve uma situação de risco para o HIV?", "Cada hora conta."]
+    },
+    {
+      "visual": "unidade",
+      "titulo": "Pergunte pela PEP",
+      "destaques": ["Grátis no SUS", "Começar em até 72 h", "Quanto antes, melhor"],
+      "fala": "Procure um serviço de saúde e pergunte pela pép. Ela é gratuita no Sus e deve começar em até setenta e duas horas. Quanto antes, melhor.",
+      "legenda": ["Procure um serviço de saúde", "e pergunte pela PEP.", "Ela é gratuita no SUS", "e deve começar em até 72 horas.", "Quanto antes, melhor."]
+    },
+    {
+      "visual": "camisinha",
+      "titulo": "Use camisinha",
+      "destaques": ["No SUS, sem documento"],
+      "fala": "A pép não substitui a camisinha, que o Sus distribui sem pedir documento.",
+      "legenda": ["A PEP não substitui a camisinha,", "que o SUS distribui sem pedir documento."]
+    },
+    {
+      "visual": "teste",
+      "titulo": "Teste rápido grátis",
+      "destaques": ["Logo após o risco, pode não detectar"],
+      "fala": "O teste rápido de agá i vê também é de graça. Logo após o risco, ele pode ainda não detectar.",
+      "legenda": ["O teste rápido de HIV também é de graça.", "Logo após o risco,", "ele pode ainda não detectar."]
+    },
+    {
+      "visual": "indetectavel",
+      "titulo": "Indetectável",
+      "destaques": ["Em tratamento", "Há 6 meses ou mais", "Não transmite no sexo"],
+      "fala": "Quem faz o tratamento e mantém a carga viral indetectável há pelo menos seis meses, confirmada em exames, não transmite o agá i vê no sexo.",
+      "legenda": ["Quem faz o tratamento", "e mantém a carga viral indetectável", "há pelo menos 6 meses,", "confirmada em exames,", "não transmite o HIV no sexo."]
+    },
+    {
+      "visual": "marca",
+      "titulo": "Guia completo",
+      "destaques": ["laift.com.br/blog", "Salve e compartilhe"],
+      "fala": "Neste Dezembro Vermelho, veja o guia completo no blog da Laift.",
+      "legenda": ["Neste Dezembro Vermelho,", "veja o guia completo no blog da LAIFT."]
+    }
+  ],
+  "publicacao": "Dezembro Vermelho: teve uma situação de risco para o HIV há menos de 72 horas? Procure agora um serviço de saúde e pergunte pela PEP.\n\nGuia completo da LAIFT: laift.com.br/blog (link na bio).\n\nConteúdo educativo; não substitui consulta com profissional de saúde. Fonte: Ministério da Saúde.\n\nNarração gerada por inteligência artificial.\n\n#DezembroVermelho #HIV #PrevençãoCombinada #SUS #Farmacologia"
+}

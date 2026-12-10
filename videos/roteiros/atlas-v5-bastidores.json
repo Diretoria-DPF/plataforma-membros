@@ -1,0 +1,63 @@
+{
+  "voz_do_video": [
+    "kokoro-dora",
+    "voxcpm-feminina"
+  ],
+  "rodape": "Ferramenta de ensino · conteúdo educativo",
+  "selo": "ATLAS LAIFT",
+  "laco": false,
+  "tema": "laift",
+  "status": "rascunho",
+  "depende_de": [
+    "atlas-publicado",
+    "ok-do-dono",
+    "capturas-de-tela"
+  ],
+  "slug": "atlas-v5-bastidores",
+  "origem": "V5",
+  "cenas": [
+    {
+      "visual": "captura",
+      "titulo": "Feito pela LAIFT",
+      "destaques": [
+        "Não é de prateleira"
+      ],
+      "fala": "Esse atlas não é de prateleira. A liga construiu.",
+      "legenda": [
+        "Esse atlas não é de prateleira.",
+        "A liga construiu."
+      ],
+      "imagem": "atlas-v5-01-atlas.png"
+    },
+    {
+      "visual": "captura",
+      "titulo": "Cinco modos",
+      "destaques": [
+        "Anatomia",
+        "Fisiologia",
+        "Farmacocinética",
+        "Moléculas",
+        "Quiz"
+      ],
+      "fala": "Anatomia, fisiologia, farmacocinética, moléculas e quiz, num só app da plataforma de membros.",
+      "legenda": [
+        "Anatomia, fisiologia, farmacocinética,",
+        "moléculas e quiz,",
+        "num só app da plataforma de membros."
+      ],
+      "imagem": "atlas-v5-02-modos.png"
+    },
+    {
+      "visual": "marca",
+      "titulo": "Tecnologia e ensino",
+      "destaques": [
+        "Siga a LAIFT"
+      ],
+      "fala": "Tecnologia a serviço do ensino. {nome}.",
+      "legenda": [
+        "Tecnologia a serviço do ensino."
+      ]
+    }
+  ],
+  "publicacao": "Os bastidores do Atlas da LAIFT.\n\nAfirmações como 'modelos abertos e licenciados' só entram após conferir SOURCES.md.\n\nNarração gerada por inteligência artificial.\n\n#LAIFT #Anatomia #Farmacologia #Atlas3D"
+}

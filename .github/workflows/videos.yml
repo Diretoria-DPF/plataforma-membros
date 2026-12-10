@@ -1,0 +1,72 @@
+name: Vídeos curtos
+
+# Automático: mudar videos/roteiro-atual.txt na main gera esse vídeo. Manual: Actions > Vídeos curtos > Run workflow.
+# Só gera roteiro validado (status 'aprovado', sem dependências pendentes): ver videos/gerador/validar.py.
+on:
+  workflow_dispatch:
+    inputs:
+      roteiro:
+        description: Nome do roteiro em videos/roteiros, sem .json (vazio usa roteiro-atual.txt)
+        default: ""
+      voz:
+        description: Voz (kokoro = Dora; voxcpm = reserva, mais lenta)
+        type: choice
+        options: [kokoro, voxcpm]
+        default: kokoro
+  push:
+    branches: [main, feat/videos-fabrica]
+    paths: ["videos/roteiro-atual.txt"]
+
+permissions:
+  contents: read
+
+env:
+  ROTEIRO_PEDIDO: ${{ inputs.roteiro }}
+  VOZ: ${{ inputs.voz || 'kokoro' }}
+  HF_HUB_DISABLE_TELEMETRY: "1"
+
+jobs:
+  video:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.11"
+      - name: Escolher o roteiro
+        run: |
+          nome="${ROTEIRO_PEDIDO:-$(tr -d '[:space:]' < videos/roteiro-atual.txt)}"
+          [[ "$nome" =~ ^[a-z0-9-]+$ ]] || { echo "Nome de roteiro inválido"; exit 1; }
+          echo "ROTEIRO_NOME=$nome" >> "$GITHUB_ENV"
+      - name: Validar o roteiro
+        run: python videos/gerador/validar.py "videos/roteiros/$ROTEIRO_NOME.json"
+      - name: Instalar
+        run: |
+          sudo apt-get update && sudo apt-get install -y ffmpeg fonts-inter espeak-ng
+          pip install torch torchaudio torchcodec --index-url https://download.pytorch.org/whl/cpu
+          pip install numpy soundfile playwright faster-whisper
+          playwright install --with-deps chromium
+      - name: Instalar a voz
+        run: |
+          if [ "$VOZ" = "voxcpm" ]; then pip install "voxcpm==2.0.3"; else pip install "kokoro==0.9.4"; fi
+      - name: Testar as contas de tempo
+        run: cd videos/gerador && python -m unittest -v
+      - name: Gravar a narração
+        run: python videos/gerador/vozes.py "$VOZ" "videos/roteiros/$ROTEIRO_NOME.json" vozes
+      - name: Comparar pronúncias (só enquanto não houver grafia escolhida)
+        if: ${{ env.VOZ == 'kokoro' }}
+        run: python -c "import json,sys;sys.exit(0 if not json.load(open('videos/pronuncias.json')).get('escolhida') else 1)" && python videos/gerador/pronuncias.py videos/pronuncias.json saida/pronuncias || true
+      - name: Montar o vídeo
+        run: python videos/gerador/montar.py "videos/roteiros/$ROTEIRO_NOME.json" vozes saida
+      - name: Conferir a fala do vídeo
+        run: |
+          python videos/gerador/ouvir.py "saida/$ROTEIRO_NOME.mp4" saida/transcricao.txt
+          rm -rf saida/temp
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: video-pronto
+          path: saida/
+          retention-days: 7
