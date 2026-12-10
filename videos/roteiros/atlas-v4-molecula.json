@@ -1,0 +1,62 @@
+{
+  "voz_do_video": [
+    "kokoro-dora",
+    "voxcpm-feminina"
+  ],
+  "rodape": "Ferramenta de ensino · conteúdo educativo",
+  "selo": "ATLAS LAIFT",
+  "laco": false,
+  "tema": "laift",
+  "status": "rascunho",
+  "depende_de": [
+    "atlas-publicado",
+    "ok-do-dono",
+    "capturas-de-tela"
+  ],
+  "slug": "atlas-v4-molecula",
+  "origem": "V4",
+  "cenas": [
+    {
+      "visual": "captura",
+      "titulo": "Molécula em 3D",
+      "destaques": [
+        "Gire a cafeína"
+      ],
+      "fala": "Essa é a molécula da cafeína. Gira ela.",
+      "legenda": [
+        "Essa é a molécula da cafeína.",
+        "Gira ela."
+      ],
+      "imagem": "atlas-v4-01-cafeina.png"
+    },
+    {
+      "visual": "captura",
+      "titulo": "Estrutura real",
+      "destaques": [
+        "Base pública",
+        "Átomos e ligações"
+      ],
+      "fala": "O Atlas busca a estrutura real e mostra os átomos e as ligações.",
+      "legenda": [
+        "O Atlas busca a estrutura real",
+        "e mostra os átomos e as ligações."
+      ],
+      "imagem": "atlas-v4-02-estilos.png"
+    },
+    {
+      "visual": "marca",
+      "titulo": "Tudo conectado",
+      "destaques": [
+        "Anatomia",
+        "Molécula",
+        "Curva"
+      ],
+      "fala": "Anatomia, molécula e curva no mesmo lugar. Explore com a {nome}.",
+      "legenda": [
+        "Anatomia, molécula e curva",
+        "no mesmo lugar."
+      ]
+    }
+  ],
+  "publicacao": "Molécula 3D no Atlas da LAIFT.\n\nDados: PubChem/RCSB. Ferramenta de ensino.\n\nNarração gerada por inteligência artificial.\n\n#LAIFT #Anatomia #Farmacologia #Atlas3D"
+}

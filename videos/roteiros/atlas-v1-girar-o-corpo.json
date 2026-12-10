@@ -1,0 +1,78 @@
+{
+  "voz_do_video": [
+    "kokoro-dora",
+    "voxcpm-feminina"
+  ],
+  "rodape": "Ferramenta de ensino · conteúdo educativo",
+  "selo": "ATLAS LAIFT",
+  "laco": false,
+  "tema": "laift",
+  "status": "rascunho",
+  "depende_de": [
+    "atlas-publicado",
+    "ok-do-dono",
+    "capturas-de-tela"
+  ],
+  "slug": "atlas-v1-girar-o-corpo",
+  "origem": "laift-roteiros-atlas.md V1",
+  "cenas": [
+    {
+      "visual": "captura",
+      "titulo": "Anatomia 3D",
+      "destaques": [
+        "Na palma da mão"
+      ],
+      "fala": "E se você pudesse girar o corpo humano com o dedo enquanto estuda?",
+      "legenda": [
+        "E se você pudesse girar o corpo humano",
+        "com o dedo enquanto estuda?"
+      ],
+      "imagem": "atlas-v1-01-corpo.png"
+    },
+    {
+      "visual": "captura",
+      "titulo": "Camadas",
+      "destaques": [
+        "Pele",
+        "Músculo",
+        "Osso",
+        "Nervo"
+      ],
+      "fala": "No Atlas da {nome} você abre o corpo por camadas: pele, músculo, osso e nervo.",
+      "legenda": [
+        "No Atlas da LAIFT você abre o corpo por camadas:",
+        "pele, músculo, osso e nervo."
+      ],
+      "imagem": "atlas-v1-02-camadas.png"
+    },
+    {
+      "visual": "captura",
+      "titulo": "Toque e aprenda",
+      "destaques": [
+        "Toque",
+        "Aprende",
+        "Testa"
+      ],
+      "fala": "Toque numa estrutura e ela explica o que é. Depois, teste no quiz.",
+      "legenda": [
+        "Toque numa estrutura",
+        "e ela explica o que é.",
+        "Depois, teste no quiz."
+      ],
+      "imagem": "atlas-v1-03-ficha.png"
+    },
+    {
+      "visual": "marca",
+      "titulo": "Quer entrar?",
+      "destaques": [
+        "Siga a LAIFT no Instagram"
+      ],
+      "fala": "Quer fazer parte da liga? Siga a {nome} no Instagram.",
+      "legenda": [
+        "Quer fazer parte da liga?",
+        "Siga a LAIFT no Instagram."
+      ]
+    }
+  ],
+  "publicacao": "Anatomia em 3D que você gira com o dedo: o Atlas da LAIFT.\n\nFerramenta de ensino. Não substitui o atendimento por profissional de saúde.\n\nNarração gerada por inteligência artificial.\n\n#LAIFT #Anatomia #Farmacologia #Atlas3D"
+}
