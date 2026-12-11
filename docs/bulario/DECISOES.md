@@ -1,0 +1,26 @@
+# Bulário v2: decisões do dono (11/12/2026)
+
+Módulo: evoluir `frontend/modulos/bulario/` (hoje 18 fichas, rascunho). Conteúdo EDUCATIVO: aviso fixo de que não substitui orientação de profissional de saúde; nunca dose personalizada.
+
+## Rodada 1: escopo e fonte
+- Repositório: **plataforma-membros** (módulo existente), em branch `feat/bulario-v2`, sem mexer no que outras frentes alteram.
+- Fonte legal: **dados abertos da ANVISA + link** para a bula oficial no Bulário Eletrônico, sempre com fonte e data da informação.
+- Universo: **200 medicamentos essenciais, ordenados por maior utilização, todas as áreas**, com a ordem de consulta alterável pelo usuário.
+- Busca: nome comercial/genérico, princípio ativo, classe farmacológica, condição/sintoma de estudo.
+
+## Rodada 2: imagens e bula
+- Caixas em **SVG**; mostrar tipos e variações de caixa (comprimido, xarope, injetável etc.); registrar marca, ilustração e apresentação.
+- Fotos enviadas/curadas ficam **só no repositório** (sem R2 por ora).
+- Partes da bula: resumo em linguagem simples + ícones, glossário clicável, comparar dois medicamentos.
+- Lista de proximidade: similares, genéricos e referência.
+
+## Rodada 3: didática, proximidade, divulgação
+- Proximidade **por princípio ativo + tipo ANVISA** (selo Referência/Genérico/Similar).
+- Didática: trilha "Comece aqui", modo estudo vs. consulta, ordenação personalizável.
+- Divulgação: cards Instagram (Canva), post no blog, link compartilhável por ficha, e-mail Brevo (**só rascunho; envio só com OK do dono**).
+
+## ⚠ Ponto em aberto: fotos de caixas de lojas/farmácias
+O dono pediu usar fotos de lojas e farmácias por estarem "disponíveis na rede". Estar online não dá licença: fotos de e-commerce têm direitos autorais e termos de uso, e as embalagens têm marca registrada. **Não serão baixadas nem hospedadas.** Primeira entrega usa SVG próprio (formato/cor/variações observados) + link "ver embalagem real" para a fonte. Fotos reais só com licença livre (Wikimedia Commons, com autor) ou autorização do fabricante. Decisão a confirmar com o dono.
+
+## Segurança
+- Sem segredos no repositório; nada em produção sem aprovação do dono em captura; builds/testes pesados na nuvem (GitHub Actions).
