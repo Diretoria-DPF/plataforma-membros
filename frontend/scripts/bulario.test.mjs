@@ -1,0 +1,42 @@
+// Bulário v2: busca ampliada, ordenação, variações de embalagem, produtos relacionados e partes da bula.
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import { createRequire } from 'node:module';
+
+const Bul = createRequire(import.meta.url)('../modulos/bulario/bulario-core.js');
+const ids = (filtros) => Bul.filtrar(filtros).map((i) => i.id);
+
+test('busca por princípio ativo, condição e com uma letra errada', () => {
+  assert.deepEqual(ids({ busca: 'hidroclorotiazida' }).sort(), ['hidroclorotiazida', 'losartana-hctz']);
+  assert.ok(ids({ busca: 'trombose' }).includes('varfarina'));
+  assert.ok(ids({ busca: 'enalaprl' }).includes('enalapril'), 'letra faltando');
+  assert.ok(ids({ busca: 'varfraina' }).includes('varfarina'), 'letras invertidas');
+  assert.equal(ids({ busca: 'xyzxyz' }).length, 0);
+});
+
+test('ordenação por nome, classe e parte do corpo', () => {
+  for (const [ordem, chave] of [['nome', 'nome'], ['classe', 'classe_nome'], ['sistema', 'sistema_nome']]) {
+    const v = Bul.filtrar({ ordem }).map((i) => i[chave]);
+    assert.deepEqual(v, [...v].sort((a, b) => a.localeCompare(b, 'pt-BR')), ordem);
+    assert.equal(v.length, Bul.TOTAL);
+  }
+});
+
+test('toda ficha tem princípio ativo e tipos de embalagem com rótulo', () => {
+  for (const i of Bul.itens()) {
+    assert.ok(Bul.principios(i.id).length >= 1, i.id);
+    for (const t of Bul.variacoes(Bul.ficha(i.id))) assert.ok(Bul.ROTULO_FORMA[t], `${i.id}: ${t}`);
+  }
+});
+
+test('relacionados separam mesma substância de mesma classe', () => {
+  const p = Bul.proximos('hidroclorotiazida');
+  assert.deepEqual(p.mesmaSubstancia.map((i) => i.id), ['losartana-hctz']);
+  assert.deepEqual(p.mesmaClasse.map((i) => i.id), ['clortalidona']);
+});
+
+test('partes da bula: as redigidas apontam para seções existentes; as demais ficam sem texto', () => {
+  const redigidas = Bul.PARTES.filter((p) => p.de).map((p) => p.de);
+  assert.deepEqual([...redigidas].sort(), [...Bul.SECOES].sort());
+  assert.deepEqual(Bul.PARTES.filter((p) => !p.de).map((p) => p.id), ['composicao', 'contraindicacoes', 'reacoes', 'interacoes']);
+});

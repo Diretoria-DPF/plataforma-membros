@@ -95,3 +95,8 @@
 .bu-anim-bateria[data-estado="depois"] .bat-nivel { transform: scaleX(0.14); fill: #c62828; }
 .bu-anim-bateria .bat-alerta { font-size: 22px; font-weight: 800; fill: #c62828; opacity: 0; }
 .bu-anim-bateria[data-estado="depois"] .bat-alerta { opacity: 1; }
+.bu-item-emb { max-width: 220px; align-self: center; width: 100%; }
+.bu-pendente { color: var(--laift-muted); font-style: italic; }
+.bu-rel { margin: 2px 4px; }
+.bu-link { display: inline-block; font-size: 0.9rem; }
+.bu-ficha-emb .lm-grupo-botoes { margin: 8px 0 4px; }
