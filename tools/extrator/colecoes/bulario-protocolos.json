@@ -6,7 +6,7 @@
  "campos": [
   {
    "nome": "titulo",
-   "descricao": "título do protocolo, diretriz ou artigo",
+   "descricao": "título do protocolo, diretriz ou artigo (em respostas JSON, copie o valor do campo title)",
    "obrigatorio": true
   },
   {
