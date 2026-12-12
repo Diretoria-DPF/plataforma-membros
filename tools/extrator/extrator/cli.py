@@ -26,12 +26,13 @@ from . import chaves as ch
 from . import destinos as dst
 from .agente import Agenda, dominio
 from .armazenar import Base, id_estavel
-from .estruturar import estruturar
+from .estruturar import estruturar, texto_para_ia
 from .extrair import de_resposta
 from .rede import Bloqueado, Buscador
 
 RAIZ = Path(__file__).resolve().parents[3]
 DIR_COLECOES = Path(__file__).resolve().parent.parent / "colecoes"
+MAX_TEXTO_FOCO = 600000  # coleção com "foco": o documento inteiro, para escolher os trechos
 MIN_TEXTO = 200  # menos que isso: página de verificação, vazia ou só menu
 
 
@@ -98,11 +99,15 @@ def coletar(pedido: dict, *, buscador: Buscador | None = None, rodizio=None, sai
                 r["contagem"]["erros"] = 1
                 r["msgs"].append(f"  HTTP {resp.status}: {url}")
                 return r
-            cont = de_resposta(url, resp.tipo, resp.corpo, col.get("seletores"), adaptativo=bool(col.get("seletores")))
+            cont = de_resposta(url, resp.tipo, resp.corpo, col.get("seletores"), adaptativo=bool(col.get("seletores")),
+                               **({"max_texto": MAX_TEXTO_FOCO} if col.get("foco") else {}))
             if len(cont.texto) < MIN_TEXTO:
                 # Página de verificação, vazia ou só com menu: não vira item (a próxima execução tenta de novo).
                 r["contagem"]["erros"] = 1
                 r["msgs"].append(f"  conteúdo insuficiente ({len(cont.texto)} caracteres): {url}")
+                return r
+            if col.get("foco") and not texto_para_ia(cont, col["foco"]):
+                r["contagem"]["pulados"] = 1  # documento sem mais trechos de interesse para esta parte
                 return r
             if agenda:
                 r["links"] = agenda.escolher_links(rodizio, col, cont, prof)
