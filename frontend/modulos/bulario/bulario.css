@@ -100,3 +100,8 @@
 .bu-rel { margin: 2px 4px; }
 .bu-link { display: inline-block; font-size: 0.9rem; }
 .bu-ficha-emb .lm-grupo-botoes { margin: 8px 0 4px; }
+
+.bu-lista { margin: 0; padding-left: 1.1rem; display: grid; gap: .45rem; overflow-wrap: anywhere; }
+.bu-fonte { display: block; }
+.bu-alerta { font-weight: 700; margin-left: .35rem; }
+.bu-aviso { border: 1px solid currentColor; border-radius: 8px; padding: .6rem .8rem; }

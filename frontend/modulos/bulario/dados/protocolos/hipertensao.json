@@ -1,0 +1,86 @@
+{
+  "id": "hipertensao",
+  "nome": "Hipertensão arterial",
+  "resumo_simples": "É a pressão arterial que fica alta de forma persistente (140/90 mmHg ou mais em avaliações repetidas), em geral sem sintomas. O tratamento busca manter a pressão abaixo de 140/90 mmHg (130/80 se bem tolerado e idade abaixo de 65 anos) para proteger coração, cérebro e rins. Material de estudo, sem revisão farmacêutica.",
+  "fontes": [
+    {"id": "pcdt", "titulo": "PCDT da Hipertensão Arterial Sistêmica (Portaria SECTICS/MS nº 49, de 23/07/2025)", "orgao": "Ministério da Saúde", "ano": "2025", "url": "https://www.gov.br/conitec/pt-br/midias/protocolos/pcdt-hipertensao-arterial-sistemica.pdf/@@display-file/file"},
+    {"id": "resumo", "titulo": "PCDT Resumido da Hipertensão Arterial Sistêmica", "orgao": "Ministério da Saúde", "ano": "2025", "url": "https://www.gov.br/conitec/pt-br/midias/protocolos/2026/pcdt-resumido/pcdt-resumido-da-hipertensao-arterial-sistemica/@@display-file/file"}
+  ],
+  "linhas": [
+    {
+      "etapa": "Base (todas as pessoas)",
+      "texto": "Menos sódio e ultraprocessados, pelo menos 150 minutos de atividade física moderada por semana, controle do peso, reduzir ou parar o álcool, não fumar, cuidar do estresse e do sono.",
+      "medicamentos": []
+    },
+    {
+      "etapa": "Início do tratamento (cinco classes principais)",
+      "texto": "Um medicamento no grau 1 com baixo risco cardiovascular ou no idoso frágil. Dois de mecanismos diferentes no grau 1 com risco moderado ou alto ou lesão de órgão, e nos graus 2 e 3. Classes: IECA, BRA, bloqueador de canal de cálcio, tiazídico e betabloqueador. IECA/BRA são preferidos com diabetes, proteinúria, insuficiência cardíaca ou doença renal. Na população preta, priorizar tiazídico, com ou sem bloqueador de cálcio. Betabloqueador entra quando há indicação específica, como angina ou pós-infarto.",
+      "medicamentos": [
+        {"nome": "Enalapril (IECA)", "dose": "Habitual 5 a 40 mg/dia; máxima 40 mg/dia; 1 a 2 vezes ao dia", "fonte": "pcdt", "local": "Quadro 18", "conferir": false},
+        {"nome": "Captopril (IECA)", "dose": "Habitual 25 a 150 mg/dia; máxima 250 mg/dia; 2 a 3 vezes ao dia. O resumido traz outro texto na dose habitual (\"7,5–25 mg 1x/semana\"), que parece erro", "fonte": "pcdt", "local": "Quadro 18; Quadro VIII do resumido", "conferir": true},
+        {"nome": "Losartana (BRA)", "dose": "Habitual 50 a 100 mg/dia; máxima 100 mg/dia; 1 a 2 vezes ao dia", "fonte": "pcdt", "local": "Quadro 18", "conferir": false},
+        {"nome": "Anlodipino (bloqueador de canal de cálcio)", "dose": "Habitual 2,5 a 10 mg/dia; máxima 10 mg/dia; 1 vez ao dia", "fonte": "pcdt", "local": "Quadro 18", "conferir": false},
+        {"nome": "Nifedipino (bloqueador de canal de cálcio)", "dose": "Habitual 10 a 60 mg/dia; máxima 60 mg/dia; 1 a 3 vezes ao dia. No resumido as colunas aparecem diferentes (10; 10 a 60)", "fonte": "pcdt", "local": "Quadro 18; Quadro VIII do resumido", "conferir": true},
+        {"nome": "Verapamil (bloqueador de canal de cálcio)", "dose": "Habitual 120 a 360 mg/dia; máxima 480 mg/dia; 1 a 2 vezes ao dia", "fonte": "pcdt", "local": "Quadro 18", "conferir": false},
+        {"nome": "Hidroclorotiazida (tiazídico)", "dose": "Habitual 25 a 50 mg/dia; máxima 200 mg/dia; 1 a 2 vezes ao dia. A máxima é muito acima da habitual: confirmar em outra fonte", "fonte": "pcdt", "local": "Quadro 18", "conferir": true},
+        {"nome": "Atenolol (betabloqueador)", "dose": "Habitual 50 a 100 mg/dia; máxima 100 mg/dia; 1 a 2 vezes ao dia", "fonte": "pcdt", "local": "Quadro 18", "conferir": false},
+        {"nome": "Carvedilol (betabloqueador)", "dose": "Habitual 12,5 a 50 mg/dia; máxima 50 mg/dia; 1 a 2 vezes ao dia", "fonte": "pcdt", "local": "Quadro 18", "conferir": false},
+        {"nome": "Metoprolol, succinato ou tartarato (betabloqueador)", "dose": "Habitual 50 a 200 mg/dia; máxima 200 mg/dia; 1 a 2 vezes ao dia", "fonte": "pcdt", "local": "Quadro 18", "conferir": false},
+        {"nome": "Propranolol (betabloqueador)", "dose": "Habitual 80 a 320 mg/dia; máxima 640 mg/dia; 2 a 3 vezes ao dia", "fonte": "pcdt", "local": "Quadro 18", "conferir": false}
+      ]
+    },
+    {
+      "etapa": "Meta não atingida",
+      "texto": "Antes de mudar, avaliar a adesão (o protocolo sugere um mês de tratamento). Depois, aumentar aos poucos as doses das duas classes. Se ainda não controlar, somar uma terceira classe em dose mínima. As combinações em um só comprimido benazepril + anlodipino e losartana + hidroclorotiazida não foram incorporadas ao SUS.",
+      "medicamentos": []
+    },
+    {
+      "etapa": "Hipertensão resistente (quarto medicamento)",
+      "texto": "PA alta após seis meses com três classes (IECA ou BRA, bloqueador de cálcio e tiazídico) em doses máximas toleradas e boa adesão. A espironolactona é a quarta opção preferencial, com cautela na doença renal pelo risco de potássio alto. Outras: metildopa, doxazosina, vasodilatador direto e betabloqueador.",
+      "medicamentos": [
+        {"nome": "Espironolactona", "dose": "Habitual 25 a 100 mg/dia; máxima 200 mg/dia; 1 a 2 vezes ao dia", "fonte": "pcdt", "local": "Quadro 18", "conferir": false},
+        {"nome": "Metildopa", "dose": "Habitual 500 a 2000 mg/dia; máxima 3 g/dia; 2 a 3 vezes ao dia", "fonte": "pcdt", "local": "Quadro 18", "conferir": false},
+        {"nome": "Doxazosina", "dose": "Habitual 1 a 16 mg/dia; máxima 16 mg/dia; 1 vez ao dia", "fonte": "pcdt", "local": "Quadro 18", "conferir": false},
+        {"nome": "Hidralazina", "dose": "Habitual 50 a 200 mg/dia; máxima 200 mg/dia; 2 a 3 vezes ao dia", "fonte": "pcdt", "local": "Quadro 18", "conferir": false}
+      ]
+    },
+    {
+      "etapa": "Situação específica: doença renal ou insuficiência cardíaca",
+      "texto": "Diurético de alça quando a filtração dos rins está abaixo de 30 mL/min/1,73 m² ou há edema por insuficiência cardíaca.",
+      "medicamentos": [
+        {"nome": "Furosemida", "dose": "Habitual 20 a 80 mg/dia; máxima depende da resposta; 1 a 3 vezes ao dia", "fonte": "pcdt", "local": "Quadro 18", "conferir": false}
+      ]
+    },
+    {
+      "etapa": "Atenção: gestação e outras contraindicações",
+      "texto": "Na gestação são contraindicados IECA, BRA, antagonistas mineralocorticoides (como a espironolactona) e atenolol. IECA não se usa com histórico de angioedema. Betabloqueador é contraindicado em asma grave e bloqueios cardíacos; a retirada deve ser gradual.",
+      "medicamentos": []
+    }
+  ],
+  "exames": [
+    {"nome": "Sódio e potássio", "para_que": "Segurança dos medicamentos e avaliação inicial", "fonte": "resumo"},
+    {"nome": "Creatinina e taxa de filtração estimada", "para_que": "Avaliar a função dos rins", "fonte": "resumo"},
+    {"nome": "Albuminúria", "para_que": "Procurar lesão nos rins", "fonte": "resumo"},
+    {"nome": "Ácido úrico", "para_que": "Exame de rotina da avaliação inicial", "fonte": "resumo"},
+    {"nome": "Perfil lipídico", "para_que": "Estimar o risco cardiovascular", "fonte": "resumo"},
+    {"nome": "Glicemia de jejum ou hemoglobina glicada", "para_que": "Procurar diabetes e acompanhar o risco", "fonte": "resumo"},
+    {"nome": "Exame de urina", "para_que": "Avaliar rins e urina", "fonte": "resumo"},
+    {"nome": "Eletrocardiograma de 12 derivações", "para_que": "Procurar fibrilação atrial, hipertrofia do ventrículo esquerdo e isquemia", "fonte": "resumo"},
+    {"nome": "MAPA ou MRPA", "para_que": "Confirmar o diagnóstico em situações como avental branco, hipertensão mascarada ou resistente", "fonte": "resumo"},
+    {"nome": "Ecocardiograma, ultrassom de carótidas ou renal, relação aldosterona/renina (conforme o caso)", "para_que": "Investigar lesão de órgão ou causa secundária", "fonte": "resumo"},
+    {"nome": "Periodicidade dos exames laboratoriais", "para_que": "Anual, ou no máximo a cada 2 anos", "fonte": "pcdt"}
+  ],
+  "especialidades": [
+    {"nome": "Atenção Primária (equipe de referência)", "quando": "Acompanha a pessoa em todas as fases. Retorno um mês após iniciar ou mudar o tratamento até a meta; no primeiro ano a cada 3 a 6 meses; depois semestral.", "fonte": "resumo"},
+    {"nome": "Atenção Especializada", "quando": "Suspeita de causa secundária (inclusive diagnóstico antes dos 40 anos), hipertensão resistente, múltiplas comorbidades ou complicações, risco cardiovascular muito alto, ou criança sem resposta após seis meses de monoterapia.", "fonte": "pcdt"},
+    {"nome": "Urgência e emergência", "quando": "Emergência ou urgência hipertensiva, como AVC, síndrome coronariana, edema agudo de pulmão, dissecção de aorta ou emergências da gestação.", "fonte": "pcdt"}
+  ],
+  "lacunas": [
+    "Captopril: o protocolo completo traz 25 a 150 mg/dia e o resumido traz texto diferente; confirmar no PDF original.",
+    "Hidroclorotiazida: máxima de 200 mg/dia aparece nas duas versões, mas precisa de revisão farmacêutica.",
+    "Nifedipino: colunas diferentes entre resumido e completo.",
+    "Doses de crianças, gestantes e da crise hipertensiva (Quadros 16, 17 e 19) não foram transcritas.",
+    "Fluxogramas (Figuras 2 e 3) são imagens e não foram conferidos; só as legendas foram lidas.",
+    "Periodicidade do eletrocardiograma em pessoas sem sintomas: o protocolo não encontrou evidência."
+  ]
+}

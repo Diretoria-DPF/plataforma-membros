@@ -211,7 +211,7 @@ Informação de referência copiada dos PCDT. **Não é recomendação para nenh
 | Codeína | 30 a 60 mg, 3 a 4 vezes; máx. 360 mg/dia |
 | Gabapentina | a partir de 900 mg/dia em 3 tomadas; máx. 3600 mg/dia |
 | Amitriptilina | 25 a 100 mg/dia; máx. 150 mg/dia |
-| Nortriptilina | 10 a 150 mg/dia |
+| Nortriptilina | 25 mg 3 a 4 vezes ao dia; máximo 150 mg/dia (corrigido: a faixa 10 a 150 mg/dia é a da clomipramina) |
 | Dipirona, paracetamol, naproxeno | 🔴 conferir no documento |
 
 ## 11. Sobre patentes, livros e teses

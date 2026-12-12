@@ -1,0 +1,89 @@
+{
+  "id": "dor-cronica",
+  "nome": "Dor crônica",
+  "resumo_simples": "É a dor que dura três meses ou mais, como dor lombar, osteoartrite, neuropatia ou fibromialgia. O objetivo é reduzir o sofrimento e melhorar a função; nem sempre dá para eliminar a dor, e o tratamento combina medidas com e sem remédios. Material de estudo, sem revisão farmacêutica.",
+  "fontes": [
+    {"id": "pcdt", "titulo": "PCDT da Dor Crônica (Portaria Conjunta SAES/SAPS/SECTICS nº 1, de 22/08/2024)", "orgao": "Ministério da Saúde", "ano": "2024", "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/d/dor-cronica"}
+  ],
+  "linhas": [
+    {
+      "etapa": "Base (sem remédios)",
+      "texto": "Educação sobre a dor, atividade física (ao menos 150 minutos moderados por semana em adultos sem limitação), exercícios terapêuticos, evitar repouso absoluto e terapia cognitivo-comportamental. Terapia manual, acupuntura e agulhamento seco podem ser considerados. Laser de baixa potência não é recomendado. Na osteoartrite de joelho, encaminhar à fisioterapia.",
+      "medicamentos": []
+    },
+    {
+      "etapa": "Dor leve (1º degrau) e osteoartrite de joelho e quadril",
+      "texto": "Paracetamol ou anti-inflamatório. Na osteoartrite, começar com paracetamol ou dipirona; se não bastar, trocar por ou somar ibuprofeno. Naproxeno é só para osteoartrite de joelho e quadril, sobretudo com risco cardiovascular. Usar o anti-inflamatório na menor dose e pelo menor tempo. Na dor lombar, o ibuprofeno tem benefício modesto.",
+      "medicamentos": [
+        {"nome": "Paracetamol", "dose": "Adultos e a partir de 12 anos: 1 a 2 comprimidos, 3 a 4 vezes/dia; máxima 4.000 mg/dia (comprimido de 500 mg)", "fonte": "pcdt", "local": "Quadro 2; item 6.2.1.1", "conferir": false},
+        {"nome": "Dipirona", "dose": "Adultos e a partir de 15 anos: 1 a 2 comprimidos (500 mg) até 4 vezes ao dia", "fonte": "pcdt", "local": "Quadro 2; item 6.2.1.1", "conferir": false},
+        {"nome": "Ibuprofeno", "dose": "Quadro 2: 200 a 600 mg, 3 a 4 vezes/dia; máxima 3.200 mg/dia. Na osteoartrite (item 6.2.1.1): 400 mg a cada 6 a 8 horas", "fonte": "pcdt", "local": "Quadro 2; item 6.2.1.1", "conferir": false},
+        {"nome": "Naproxeno", "dose": "O documento diverge. Item 6.2.1.1: 250 a 500 mg 2 vezes ao dia. Quadro 2: 250 mg 1 a 2 vezes/dia ou 500 mg 1 vez/dia, sem passar de 500 mg/dia salvo prescrição médica", "fonte": "pcdt", "local": "Item 6.2.1.1; Quadro 2", "conferir": true},
+        {"nome": "Omeprazol (proteção do estômago)", "dose": "10 ou 20 mg antes do café da manhã; sugerido se o anti-inflamatório passar de 5 dias em quem já teve problema gastrintestinal", "fonte": "pcdt", "local": "Quadro 2; item 6.2.1.1", "conferir": false},
+        {"nome": "Ácido acetilsalicílico", "dose": "Adultos: 1 a 2 comprimidos (500 mg), repetindo a cada 4 ou 8 horas se preciso; máximo de 8 comprimidos/dia", "fonte": "pcdt", "local": "Quadro 2", "conferir": false}
+      ]
+    },
+    {
+      "etapa": "Dor moderada ou sem resposta (2º degrau, escada descrita para dor oncológica)",
+      "texto": "Opioide fraco, sozinho ou com os do 1º degrau. Na dor não oncológica, opioides pedem parcimônia e uso prolongado não é recomendado. O próprio protocolo registra que codeína e tramadol não foram recomendados para incorporação para dor crônica.",
+      "medicamentos": [
+        {"nome": "Codeína", "dose": "Adultos: 30 a 60 mg, 3 a 4 vezes/dia; máxima 360 mg/dia. Idosos: início 15 mg de 4/4 horas; máxima 360 mg/dia", "fonte": "pcdt", "local": "Quadro 2", "conferir": false}
+      ]
+    },
+    {
+      "etapa": "Dor intensa (3º degrau, escada descrita para dor oncológica)",
+      "texto": "Opioide forte, com ou sem não opioides. Começar com liberação imediata, em horários fixos e com doses de resgate. Com alto risco de sobredose, considerar naloxona junto. A conversão entre morfina e metadona é só para profissional experiente.",
+      "medicamentos": [
+        {"nome": "Morfina", "dose": "Oral de ação curta, adultos: iniciar com 5 a 30 mg a cada 4 horas; sem dose máxima definida, ajustada pela tolerância (maioria cerca de 180 mg/dia). Idosos: início 5 mg a cada 4 horas. Liberação prolongada: 30 a 100 mg a cada 12 horas, depois de definida a dose", "fonte": "pcdt", "local": "Quadro 2", "conferir": false},
+        {"nome": "Metadona", "dose": "Adultos: 2,5 a 10 mg a cada 6, 8 ou 12 horas; máxima 40 mg/dia", "fonte": "pcdt", "local": "Quadro 2", "conferir": false}
+      ]
+    },
+    {
+      "etapa": "Dor neuropática e nociplástica (adjuvantes)",
+      "texto": "Antidepressivos tricíclicos e gabapentina; carbamazepina pode ser considerada na neuralgia do trigêmeo e outras dores neuropáticas. Na dor lombar sem componente neuropático, antidepressivos e anticonvulsivantes não superaram o placebo. Na nociplástica, como fibromialgia, opioide é desencorajado. Pregabalina e duloxetina não foram incorporadas ao SUS; relaxante muscular não é recomendado.",
+      "medicamentos": [
+        {"nome": "Amitriptilina", "dose": "Adultos: 25 a 100 mg/dia; máxima 150 mg/dia. Idosos: 10 a 50 mg/dia, de preferência ao dormir", "fonte": "pcdt", "local": "Quadro 2", "conferir": false},
+        {"nome": "Nortriptilina", "dose": "Adultos: 25 mg, 3 ou 4 vezes por dia; máxima 150 mg/dia. Idosos: 30 a 50 mg/dia", "fonte": "pcdt", "local": "Quadro 2", "conferir": false},
+        {"nome": "Gabapentina", "dose": "Como está escrito: adultos e a partir de 12 anos, \"900 mg, 3 vezes ao dia\", podendo aumentar até 3.600 mg/dia. Reduzir com função renal comprometida", "fonte": "pcdt", "local": "Quadro 2", "conferir": true},
+        {"nome": "Carbamazepina", "dose": "Adultos e acima de 12 anos: início 200 a 400 mg/dia, subindo aos poucos (em geral 200 mg 3 a 4 vezes/dia na neuralgia do trigêmeo); máxima 1.200 mg/dia", "fonte": "pcdt", "local": "Quadro 2", "conferir": false}
+      ]
+    },
+    {
+      "etapa": "Outros do elenco (o texto de tratamento não diz quando usar)",
+      "texto": "Aparecem na lista de fármacos e no quadro de doses, sem indicação detalhada nas seções de tratamento lidas.",
+      "medicamentos": [
+        {"nome": "Clomipramina", "dose": "Adultos: 10 a 150 mg/dia. Idosos: início 10 mg/dia até 30 a 50 mg/dia", "fonte": "pcdt", "local": "Quadro 2", "conferir": false},
+        {"nome": "Ácido valproico ou valproato de sódio", "dose": "Adultos e a partir de 12 anos: 250 a 750 mg/dia; máxima 60 mg/kg/dia", "fonte": "pcdt", "local": "Quadro 2", "conferir": true},
+        {"nome": "Fenitoína", "dose": "Adultos: 100 mg 3 vezes ao dia; manutenção usual 300 a 400 mg/dia; máxima 600 mg/dia", "fonte": "pcdt", "local": "Quadro 2", "conferir": false}
+      ]
+    },
+    {
+      "etapa": "Reavaliação",
+      "texto": "Sem benefício após 2 a 4 semanas em dose adequada, interromper e buscar outra opção. Melhora de 30% já é clinicamente importante.",
+      "medicamentos": []
+    }
+  ],
+  "exames": [
+    {"nome": "Hemograma, função renal e hepática, sódio, potássio, colesterol e triglicerídeos", "para_que": "Acompanhamento anual e conforme a necessidade", "fonte": "pcdt"},
+    {"nome": "Exames de sangue dirigidos (VHS, PCR, glicemia, HbA1c, cálcio, vitamina D, TSH, CPK e outros)", "para_que": "Só quando houver indicação clínica", "fonte": "pcdt"},
+    {"nome": "Radiografia", "para_que": "Fraturas, artrites e deformidades; apoia o diagnóstico de osteoartrite de joelho e quadril", "fonte": "pcdt"},
+    {"nome": "Ultrassonografia", "para_que": "Músculos, ligamentos e tendões", "fonte": "pcdt"},
+    {"nome": "Tomografia ou ressonância", "para_que": "Ossos e tecidos moles, conforme critério clínico. Ressonância não é recomendada para osteoartrite de joelho e quadril", "fonte": "pcdt"},
+    {"nome": "Eletroneuromiografia", "para_que": "Neuropatias periféricas e miopatias", "fonte": "pcdt"},
+    {"nome": "Questionários DN4 e LANSS", "para_que": "Diferenciar dor neuropática de nociceptiva", "fonte": "pcdt"}
+  ],
+  "especialidades": [
+    {"nome": "Equipe multidisciplinar (médico de família, enfermeiro, fisioterapeuta, terapeuta ocupacional)", "quando": "A cada três meses e conforme a necessidade", "fonte": "pcdt"},
+    {"nome": "Médico especialista (ortopedista, fisiatra, reumatologista, paliativista, entre outros)", "quando": "Conforme a necessidade", "fonte": "pcdt"},
+    {"nome": "Farmacêutico, psicólogo, profissional de educação física e outros", "quando": "Conforme a necessidade", "fonte": "pcdt"}
+  ],
+  "lacunas": [
+    "Naproxeno: dose diferente entre o item 6.2.1.1 e o Quadro 2.",
+    "Gabapentina: \"900 mg, 3 vezes ao dia\" como início não combina com o esperado para dose inicial; precisa de revisão farmacêutica.",
+    "Ácido valproico: o quadro cita limite em mg/kg e fracionamento acima de 250 mg; revisar a redação.",
+    "Codeína e morfina: o protocolo cita a não incorporação (Portaria SCTIE/MS 59/2021) e também as inclui na escada; revisar o contexto de uso.",
+    "Não foi localizada regra de quando pedir imagem na dor lombar.",
+    "Critérios específicos de encaminhamento a especialista não foram localizados.",
+    "Doses pediátricas não foram transcritas."
+  ]
+}
