@@ -1,6 +1,6 @@
 # Condições mais frequentes e protocolos de tratamento (levantamento 1)
 
-Levantado em 12/12/2026. **Rascunho educativo, sem revisão farmacêutica ou médica. Não serve para prescrever.** Doses ficam de fora de propósito.
+Levantado em 12/12/2026. **Rascunho educativo, sem revisão farmacêutica ou médica. Não serve para prescrever.** As doses dos protocolos estão no item 10, como referência.
 
 Selo de cada bloco:
 - 🟢 lido no documento oficial
@@ -153,3 +153,67 @@ Fontes: [OMS hipertensão](https://www.ncbi.nlm.nih.gov/books/NBK573627/) · [OM
 2. Demais condições em ordem de frequência.
 3. Outros países (EUA, Portugal, Canadá, Austrália).
 4. Revisão por farmacêutico antes de entrar no módulo.
+
+---
+
+## 10. Doses conforme os protocolos (adultos)
+Informação de referência copiada dos PCDT. **Não é recomendação para nenhuma pessoa.** Extraídas por conversão de PDF para texto: **conferir no documento antes de publicar**. ⚠ marca valor estranho ou tabela desalinhada.
+
+### Hipertensão (PCDT 2025, quadro VIII do resumo) — mg por dia
+| Medicamento | Habitual | Máxima | Vezes ao dia |
+|---|---|---|---|
+| Captopril | ⚠ conferir | 250 | 2 a 3 |
+| Enalapril | 5 a 40 | 40 | 1 a 2 |
+| Losartana | 50 a 100 | 100 | 1 a 2 |
+| Anlodipino | 2,5 a 10 | 10 | 1 |
+| Nifedipino | 10 | 10 a 60 ⚠ | 1 a 3 |
+| Verapamil | 120 a 360 | 480 | 1 a 2 |
+| Propranolol | 80 a 320 | 640 | 2 a 3 |
+| Atenolol | 50 a 100 | 100 | 1 a 2 |
+| Carvedilol | 12,5 a 50 | 50 | 1 a 2 |
+| Metoprolol | 50 a 200 | 200 | 1 a 2 |
+| Hidroclorotiazida | 25 a 50 | 200 ⚠ | 1 a 2 |
+| Furosemida | 20 a 80 | conforme resposta | 1 a 3 |
+| Espironolactona | 25 a 100 | 200 | 1 a 2 |
+| Metildopa | 500 a 2000 | 3000 | 2 a 3 |
+| Doxazosina | 1 a 16 | 16 | 1 |
+| Hidralazina | 50 a 200 | 200 | 2 a 3 |
+
+### Diabetes tipo 2 (PCDT 2026, quadro 15)
+| Medicamento | Habitual | Máxima | Frequência |
+|---|---|---|---|
+| Metformina | 500 ou 850 mg | 2550 mg/dia | 2 a 3 vezes |
+| Glibenclamida | 5 mg | 20 mg/dia | 1 a 2 vezes |
+| Gliclazida | 30 ou 60 mg | 120 mg/dia | 1 vez |
+| Dapagliflozina | 10 mg | 10 mg/dia | 1 vez |
+| Insulina NPH | início 0,1 a 0,2 U/kg/dia | ver protocolo | 1 a 2 vezes |
+| Insulina regular | início 3 a 4 U | ver protocolo | antes das refeições |
+
+### Dislipidemia (PCDT, tabela 1) — mg por dia
+| Medicamento | Inicial | Máxima |
+|---|---|---|
+| Atorvastatina | 10 | 80 (casos especiais; usual 10) |
+| Fluvastatina | 20 | 80 |
+| Lovastatina | 20 | 80 |
+| Pravastatina | 20 | 40 |
+| Sinvastatina | 20 | 80 (mais toxicidade) |
+| Bezafibrato | 200 | 400 |
+| Ciprofibrato | 100 | 100 |
+| Etofibrato | 500 | 500 |
+| Fenofibrato | 200 | 250 |
+| Genfibrozila | 600 | 1200 |
+| Ácido nicotínico | 250 | 3000 |
+
+### Dor crônica (PCDT 2024, quadro 2) ⚠ tabela desalinhada, conferir cada linha
+| Medicamento | Adultos |
+|---|---|
+| Ibuprofeno | 200 a 600 mg, 3 a 4 vezes; máx. 3200 mg/dia |
+| Codeína | 30 a 60 mg, 3 a 4 vezes; máx. 360 mg/dia |
+| Gabapentina | a partir de 900 mg/dia em 3 tomadas; máx. 3600 mg/dia |
+| Amitriptilina | 25 a 100 mg/dia; máx. 150 mg/dia |
+| Nortriptilina | 10 a 150 mg/dia |
+| Dipirona, paracetamol, naproxeno | 🔴 conferir no documento |
+
+## 11. Sobre patentes, livros e teses
+- **Patente não comprova eficácia.** Ela protege uma invenção. Eficácia se comprova com ensaios clínicos e revisões sistemáticas; patente entra só como histórico.
+- Teses e artigos: Europe PMC, OpenAlex e repositórios. Livros: acervo local, citando página, sem copiar capítulos.

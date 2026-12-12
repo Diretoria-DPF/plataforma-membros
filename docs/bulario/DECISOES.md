@@ -24,3 +24,10 @@ O dono pediu usar fotos de lojas e farmácias por estarem "disponíveis na rede"
 
 ## Segurança
 - Sem segredos no repositório; nada em produção sem aprovação do dono em captura; builds/testes pesados na nuvem (GitHub Actions).
+
+## Levantamento internacional (12/12/2026)
+- **OMS é a base geral**; o usuário poderá trocar para o tratamento de cada país ou região.
+- Levantar **todos os países**, até **25 fontes por país** (notícias, artigos, diretrizes, teses), integrado ao mapa. Sem completar com fonte irrelevante quando faltar.
+- **Doses aparecem** conforme bulas e protocolos, com fonte; nunca como recomendação pessoal.
+- Repetições e contradições entre fontes devem ficar registradas e sinalizadas.
+- Patentes não valem como prova de eficácia.
