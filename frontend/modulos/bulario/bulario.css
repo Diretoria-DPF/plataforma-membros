@@ -6,7 +6,7 @@
 /* Bulário: biblioteca de fichas e ficha detalhada. Base em ../shared/laift-modulo.css. */
 :root { --module-accent-light: #24516e; --module-accent-dark: #7fb8e0; --module-on-accent-dark: #08202f; }
 .bu-filtros { display: grid; grid-template-columns: minmax(0, 1fr); gap: 10px; align-items: end; }
-@media (min-width: 720px) { .bu-filtros { grid-template-columns: 2fr 1fr 1fr 1fr auto; } }
+@media (min-width: 720px) { .bu-filtros { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 .bu-grade { list-style: none; margin: 12px 0 0; padding: 0; display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; }
 @media (min-width: 720px) { .bu-grade { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (min-width: 1040px) { .bu-grade { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
