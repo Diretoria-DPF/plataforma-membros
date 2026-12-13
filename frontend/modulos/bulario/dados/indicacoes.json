@@ -1,0 +1,694 @@
+{
+ "anlodipino": [
+  {
+   "condicao": "doenca-coronariana",
+   "nome": "Doença coronariana crônica",
+   "etapas": [
+    {
+     "etapa": "Controlar a angina: opções iniciais",
+     "texto": "Em geral, um ou dois remédios no começo. A diretriz de 2025 não separa mais em 1ª e 2ª linha: escolhe pelo perfil (pressão, frequência, função do coração, outras doenças). Muitas vezes combina 2 ou 3. Reavaliar em 30 dias. Betabloqueador: alvo de 55 a 60 batimentos por minuto e nunca parar de repente."
+    }
+   ],
+   "primeiro": {
+    "etapa": "Reduzir risco: antiagregante",
+    "remedios": [
+     "Ácido acetilsalicílico (AAS)",
+     "Clopidogrel"
+    ]
+   },
+   "fonte": {
+    "titulo": "Protocolos de encaminhamento da Atenção Básica para a Atenção Especializada, v. 2: Cardiologia (versão preliminar)",
+    "url": "https://bvsms.saude.gov.br/bvs/publicacoes/protocolos_atencao_basica_especializada_cardiologia_v_II.pdf"
+   }
+  },
+  {
+   "condicao": "hipertensao",
+   "nome": "Hipertensão arterial",
+   "etapas": [
+    {
+     "etapa": "Início do tratamento (cinco classes principais)",
+     "texto": "Um medicamento no grau 1 com baixo risco cardiovascular ou no idoso frágil. Dois de mecanismos diferentes no grau 1 com risco moderado ou alto ou lesão de órgão, e nos graus 2 e 3. Classes: IECA (inibidor da enzima conversora de angiotensina), BRA (bloqueador do receptor de angiotensina), bloqueador de canal de cálcio, tiazídico (um diurético) e betabloqueador. IECA/BRA são preferidos com diabetes, proteinúria (proteína na urina), insuficiência cardíaca ou doença renal. Na população preta, priorizar tiazídico, com ou sem bloqueador de cálcio. Betabloqueador entra quando há indicação específica, como angina ou pós-infarto."
+    }
+   ],
+   "primeiro": {
+    "etapa": "Início do tratamento (cinco classes principais)",
+    "remedios": [
+     "Enalapril (IECA)",
+     "Captopril (IECA)",
+     "Losartana (BRA)",
+     "Anlodipino (bloqueador de canal de cálcio)",
+     "Nifedipino (bloqueador de canal de cálcio)",
+     "Verapamil (bloqueador de canal de cálcio)",
+     "Hidroclorotiazida (tiazídico)",
+     "Atenolol (betabloqueador)",
+     "Carvedilol (betabloqueador)",
+     "Metoprolol, succinato ou tartarato (betabloqueador)",
+     "Propranolol (betabloqueador)"
+    ]
+   },
+   "fonte": {
+    "titulo": "PCDT da Hipertensão Arterial Sistêmica (Portaria SECTICS/MS nº 49, de 23/07/2025)",
+    "url": "https://www.gov.br/conitec/pt-br/midias/protocolos/pcdt-hipertensao-arterial-sistemica.pdf/@@display-file/file"
+   }
+  }
+ ],
+ "gengibre": [],
+ "clortalidona": [],
+ "enalapril": [
+  {
+   "condicao": "doenca-coronariana",
+   "nome": "Doença coronariana crônica",
+   "etapas": [
+    {
+     "etapa": "Reduzir risco: pressão, coração e rim (casos selecionados)",
+     "texto": "IECA (ou BRA, se não tolerar) quando houver hipertensão, FEVE (força de bombeamento do coração) abaixo de 40%, diabetes ou doença renal. Sem insuficiência cardíaca nem alto risco, em geral não é recomendado. IECA não melhora a angina."
+    }
+   ],
+   "primeiro": {
+    "etapa": "Reduzir risco: antiagregante",
+    "remedios": [
+     "Ácido acetilsalicílico (AAS)",
+     "Clopidogrel"
+    ]
+   },
+   "fonte": {
+    "titulo": "Protocolos de encaminhamento da Atenção Básica para a Atenção Especializada, v. 2: Cardiologia (versão preliminar)",
+    "url": "https://bvsms.saude.gov.br/bvs/publicacoes/protocolos_atencao_basica_especializada_cardiologia_v_II.pdf"
+   }
+  },
+  {
+   "condicao": "doenca-renal-cronica",
+   "nome": "Doença renal crônica",
+   "etapas": [
+    {
+     "etapa": "Terapia padrão: IECA ou BRA",
+     "texto": "Para adultos com diabetes, estágios 1 a 5 e albumina/creatinina na urina (medida de perda de proteína) de 30 mg/g ou mais. Para quem não tem diabetes, estágios 1 a 5 e 300 mg/g ou mais. Vale com ou sem pressão alta."
+    }
+   ],
+   "primeiro": {
+    "etapa": "Terapia padrão: IECA ou BRA",
+    "remedios": [
+     "Captopril",
+     "Enalapril",
+     "Losartana"
+    ]
+   },
+   "fonte": {
+    "titulo": "Protocolo Clínico e Diretrizes Terapêuticas das Estratégias para Atenuar a Progressão da Doença Renal Crônica (Portaria Conjunta SAES/SECTICS nº 11, de 16/09/2024; anexo alterado em 07/02/2025)",
+    "url": "https://www.gov.br/conitec/pt-br/midias/protocolos/pcdt-de-estrategias-para-atenuar-a-progressao-da-doenca-renal-cronica/@@display-file/file"
+   }
+  },
+  {
+   "condicao": "hipertensao",
+   "nome": "Hipertensão arterial",
+   "etapas": [
+    {
+     "etapa": "Início do tratamento (cinco classes principais)",
+     "texto": "Um medicamento no grau 1 com baixo risco cardiovascular ou no idoso frágil. Dois de mecanismos diferentes no grau 1 com risco moderado ou alto ou lesão de órgão, e nos graus 2 e 3. Classes: IECA (inibidor da enzima conversora de angiotensina), BRA (bloqueador do receptor de angiotensina), bloqueador de canal de cálcio, tiazídico (um diurético) e betabloqueador. IECA/BRA são preferidos com diabetes, proteinúria (proteína na urina), insuficiência cardíaca ou doença renal. Na população preta, priorizar tiazídico, com ou sem bloqueador de cálcio. Betabloqueador entra quando há indicação específica, como angina ou pós-infarto."
+    }
+   ],
+   "primeiro": {
+    "etapa": "Início do tratamento (cinco classes principais)",
+    "remedios": [
+     "Enalapril (IECA)",
+     "Captopril (IECA)",
+     "Losartana (BRA)",
+     "Anlodipino (bloqueador de canal de cálcio)",
+     "Nifedipino (bloqueador de canal de cálcio)",
+     "Verapamil (bloqueador de canal de cálcio)",
+     "Hidroclorotiazida (tiazídico)",
+     "Atenolol (betabloqueador)",
+     "Carvedilol (betabloqueador)",
+     "Metoprolol, succinato ou tartarato (betabloqueador)",
+     "Propranolol (betabloqueador)"
+    ]
+   },
+   "fonte": {
+    "titulo": "PCDT da Hipertensão Arterial Sistêmica (Portaria SECTICS/MS nº 49, de 23/07/2025)",
+    "url": "https://www.gov.br/conitec/pt-br/midias/protocolos/pcdt-hipertensao-arterial-sistemica.pdf/@@display-file/file"
+   }
+  },
+  {
+   "condicao": "insuficiencia-cardiaca",
+   "nome": "Insuficiência cardíaca",
+   "etapas": [
+    {
+     "etapa": "Base: IECA (ou BRA) + betabloqueador",
+     "texto": "IECA para quem tem fração reduzida, com ou sem sintomas, salvo contraindicação. BRA (losartana) se não tolerar IECA. Não associar IECA e BRA. Começar em dose baixa e subir até a maior tolerada. IECA e BRA não são usados em gestantes."
+    }
+   ],
+   "primeiro": {
+    "etapa": "Base: IECA (ou BRA) + betabloqueador",
+    "remedios": [
+     "Enalapril",
+     "Captopril",
+     "Losartana (se intolerância ao IECA)",
+     "Carvedilol",
+     "Succinato de metoprolol"
+    ]
+   },
+   "fonte": {
+    "titulo": "Protocolo Clínico e Diretrizes Terapêuticas da Insuficiência Cardíaca com Fração de Ejeção Reduzida (Portaria Conjunta SAES/SECTICS nº 10, de 13/09/2024)",
+    "url": "https://www.gov.br/conitec/pt-br/midias/protocolos/pcdt-de-insuficiencia-cardiaca/@@display-file/file"
+   }
+  }
+ ],
+ "espironolactona": [
+  {
+   "condicao": "doenca-renal-cronica",
+   "nome": "Doença renal crônica",
+   "etapas": [
+    {
+     "etapa": "Antagonista do receptor mineralocorticoide",
+     "texto": "Estágios 1 a 4 com albumina/creatinina de 300 mg/g ou mais, ou hipertrofia (parede engrossada) do ventrículo esquerdo, ou insuficiência cardíaca. Exige controle do potássio. O documento diz que as doses dos outros remédios que sobem o potássio devem ser reduzidas ao incluir a espironolactona."
+    }
+   ],
+   "primeiro": {
+    "etapa": "Terapia padrão: IECA ou BRA",
+    "remedios": [
+     "Captopril",
+     "Enalapril",
+     "Losartana"
+    ]
+   },
+   "fonte": {
+    "titulo": "Protocolo Clínico e Diretrizes Terapêuticas das Estratégias para Atenuar a Progressão da Doença Renal Crônica (Portaria Conjunta SAES/SECTICS nº 11, de 16/09/2024; anexo alterado em 07/02/2025)",
+    "url": "https://www.gov.br/conitec/pt-br/midias/protocolos/pcdt-de-estrategias-para-atenuar-a-progressao-da-doenca-renal-cronica/@@display-file/file"
+   }
+  },
+  {
+   "condicao": "hipertensao",
+   "nome": "Hipertensão arterial",
+   "etapas": [
+    {
+     "etapa": "Hipertensão resistente (quarto medicamento)",
+     "texto": "Pressão que continua alta após seis meses com três classes (IECA ou BRA, bloqueador de cálcio e tiazídico) em doses máximas toleradas e boa adesão. A espironolactona é a quarta opção preferencial, com cautela na doença renal pelo risco de potássio alto. Outras: metildopa, doxazosina, vasodilatador direto e betabloqueador."
+    }
+   ],
+   "primeiro": {
+    "etapa": "Início do tratamento (cinco classes principais)",
+    "remedios": [
+     "Enalapril (IECA)",
+     "Captopril (IECA)",
+     "Losartana (BRA)",
+     "Anlodipino (bloqueador de canal de cálcio)",
+     "Nifedipino (bloqueador de canal de cálcio)",
+     "Verapamil (bloqueador de canal de cálcio)",
+     "Hidroclorotiazida (tiazídico)",
+     "Atenolol (betabloqueador)",
+     "Carvedilol (betabloqueador)",
+     "Metoprolol, succinato ou tartarato (betabloqueador)",
+     "Propranolol (betabloqueador)"
+    ]
+   },
+   "fonte": {
+    "titulo": "PCDT da Hipertensão Arterial Sistêmica (Portaria SECTICS/MS nº 49, de 23/07/2025)",
+    "url": "https://www.gov.br/conitec/pt-br/midias/protocolos/pcdt-hipertensao-arterial-sistemica.pdf/@@display-file/file"
+   }
+  },
+  {
+   "condicao": "insuficiencia-cardiaca",
+   "nome": "Insuficiência cardíaca",
+   "etapas": [
+    {
+     "etapa": "Sintomáticos (NYHA II a IV): antagonista da aldosterona",
+     "texto": "Somar à base. Cuidado com o rim e com potássio acima de 5,0 mmol/L; dosar potássio periodicamente."
+    }
+   ],
+   "primeiro": {
+    "etapa": "Base: IECA (ou BRA) + betabloqueador",
+    "remedios": [
+     "Enalapril",
+     "Captopril",
+     "Losartana (se intolerância ao IECA)",
+     "Carvedilol",
+     "Succinato de metoprolol"
+    ]
+   },
+   "fonte": {
+    "titulo": "Protocolo Clínico e Diretrizes Terapêuticas da Insuficiência Cardíaca com Fração de Ejeção Reduzida (Portaria Conjunta SAES/SECTICS nº 10, de 13/09/2024)",
+    "url": "https://www.gov.br/conitec/pt-br/midias/protocolos/pcdt-de-insuficiencia-cardiaca/@@display-file/file"
+   }
+  }
+ ],
+ "furosemida": [
+  {
+   "condicao": "hipertensao",
+   "nome": "Hipertensão arterial",
+   "etapas": [
+    {
+     "etapa": "Situação específica: doença renal ou insuficiência cardíaca",
+     "texto": "Diurético de alça quando a filtração dos rins está abaixo de 30 mL/min/1,73 m² ou há edema por insuficiência cardíaca."
+    }
+   ],
+   "primeiro": {
+    "etapa": "Início do tratamento (cinco classes principais)",
+    "remedios": [
+     "Enalapril (IECA)",
+     "Captopril (IECA)",
+     "Losartana (BRA)",
+     "Anlodipino (bloqueador de canal de cálcio)",
+     "Nifedipino (bloqueador de canal de cálcio)",
+     "Verapamil (bloqueador de canal de cálcio)",
+     "Hidroclorotiazida (tiazídico)",
+     "Atenolol (betabloqueador)",
+     "Carvedilol (betabloqueador)",
+     "Metoprolol, succinato ou tartarato (betabloqueador)",
+     "Propranolol (betabloqueador)"
+    ]
+   },
+   "fonte": {
+    "titulo": "PCDT da Hipertensão Arterial Sistêmica (Portaria SECTICS/MS nº 49, de 23/07/2025)",
+    "url": "https://www.gov.br/conitec/pt-br/midias/protocolos/pcdt-hipertensao-arterial-sistemica.pdf/@@display-file/file"
+   }
+  },
+  {
+   "condicao": "insuficiencia-cardiaca",
+   "nome": "Insuficiência cardíaca",
+   "etapas": [
+    {
+     "etapa": "Congestão: diurético",
+     "texto": "Só quando há sinais de retenção de líquido. Preferir diurético de alça; o tiazídico pode ser associado na congestão resistente."
+    }
+   ],
+   "primeiro": {
+    "etapa": "Base: IECA (ou BRA) + betabloqueador",
+    "remedios": [
+     "Enalapril",
+     "Captopril",
+     "Losartana (se intolerância ao IECA)",
+     "Carvedilol",
+     "Succinato de metoprolol"
+    ]
+   },
+   "fonte": {
+    "titulo": "Protocolo Clínico e Diretrizes Terapêuticas da Insuficiência Cardíaca com Fração de Ejeção Reduzida (Portaria Conjunta SAES/SECTICS nº 10, de 13/09/2024)",
+    "url": "https://www.gov.br/conitec/pt-br/midias/protocolos/pcdt-de-insuficiencia-cardiaca/@@display-file/file"
+   }
+  }
+ ],
+ "glibenclamida": [
+  {
+   "condicao": "diabetes-tipo-2",
+   "nome": "Diabetes tipo 2",
+   "etapas": [
+    {
+     "etapa": "Intensificação (quando a meta não é atingida)",
+     "texto": "Somar outro medicamento à metformina. Se a HbA1c (média do açúcar no sangue dos últimos meses) estiver acima de 7,5% no diagnóstico, pode-se começar já em combinação, com sulfonilureia, iSGLT2 (remédio que elimina açúcar pela urina) ou insulina. A gliclazida de liberação prolongada causa menos hipoglicemia que a glibenclamida."
+    }
+   ],
+   "primeiro": {
+    "etapa": "1ª linha",
+    "remedios": [
+     "Metformina"
+    ]
+   },
+   "fonte": {
+    "titulo": "PCDT do Diabete Melito Tipo 2 (Portaria SCTIE/MS nº 13, de 21/02/2026)",
+    "url": "https://www.gov.br/conitec/pt-br/midias/protocolos/2026/pcdt-diabete-melito-tipo-2/@@display-file/file"
+   }
+  }
+ ],
+ "glimepirida": [],
+ "hidroclorotiazida": [
+  {
+   "condicao": "hipertensao",
+   "nome": "Hipertensão arterial",
+   "etapas": [
+    {
+     "etapa": "Início do tratamento (cinco classes principais)",
+     "texto": "Um medicamento no grau 1 com baixo risco cardiovascular ou no idoso frágil. Dois de mecanismos diferentes no grau 1 com risco moderado ou alto ou lesão de órgão, e nos graus 2 e 3. Classes: IECA (inibidor da enzima conversora de angiotensina), BRA (bloqueador do receptor de angiotensina), bloqueador de canal de cálcio, tiazídico (um diurético) e betabloqueador. IECA/BRA são preferidos com diabetes, proteinúria (proteína na urina), insuficiência cardíaca ou doença renal. Na população preta, priorizar tiazídico, com ou sem bloqueador de cálcio. Betabloqueador entra quando há indicação específica, como angina ou pós-infarto."
+    }
+   ],
+   "primeiro": {
+    "etapa": "Início do tratamento (cinco classes principais)",
+    "remedios": [
+     "Enalapril (IECA)",
+     "Captopril (IECA)",
+     "Losartana (BRA)",
+     "Anlodipino (bloqueador de canal de cálcio)",
+     "Nifedipino (bloqueador de canal de cálcio)",
+     "Verapamil (bloqueador de canal de cálcio)",
+     "Hidroclorotiazida (tiazídico)",
+     "Atenolol (betabloqueador)",
+     "Carvedilol (betabloqueador)",
+     "Metoprolol, succinato ou tartarato (betabloqueador)",
+     "Propranolol (betabloqueador)"
+    ]
+   },
+   "fonte": {
+    "titulo": "PCDT da Hipertensão Arterial Sistêmica (Portaria SECTICS/MS nº 49, de 23/07/2025)",
+    "url": "https://www.gov.br/conitec/pt-br/midias/protocolos/pcdt-hipertensao-arterial-sistemica.pdf/@@display-file/file"
+   }
+  },
+  {
+   "condicao": "insuficiencia-cardiaca",
+   "nome": "Insuficiência cardíaca",
+   "etapas": [
+    {
+     "etapa": "Congestão: diurético",
+     "texto": "Só quando há sinais de retenção de líquido. Preferir diurético de alça; o tiazídico pode ser associado na congestão resistente."
+    }
+   ],
+   "primeiro": {
+    "etapa": "Base: IECA (ou BRA) + betabloqueador",
+    "remedios": [
+     "Enalapril",
+     "Captopril",
+     "Losartana (se intolerância ao IECA)",
+     "Carvedilol",
+     "Succinato de metoprolol"
+    ]
+   },
+   "fonte": {
+    "titulo": "Protocolo Clínico e Diretrizes Terapêuticas da Insuficiência Cardíaca com Fração de Ejeção Reduzida (Portaria Conjunta SAES/SECTICS nº 10, de 13/09/2024)",
+    "url": "https://www.gov.br/conitec/pt-br/midias/protocolos/pcdt-de-insuficiencia-cardiaca/@@display-file/file"
+   }
+  }
+ ],
+ "ibuprofeno": [
+  {
+   "condicao": "artrite-reumatoide",
+   "nome": "Artrite reumatoide",
+   "etapas": [
+    {
+     "etapa": "Alívio dos sintomas (qualquer etapa)",
+     "texto": "Anti-inflamatório ou corticoide na menor dose e pelo menor tempo. Na doença recente moderada ou alta: corticoide em dose baixa (até 10 mg/dia, por menos de 3 meses) como ponte até os outros remédios agirem. Não manter corticoide por longo prazo. Uso crônico de anti-inflamatório indica doença mal controlada."
+    }
+   ],
+   "primeiro": {
+    "etapa": "1ª etapa, 1ª linha",
+    "remedios": [
+     "Metotrexato (oral, subcutâneo ou intramuscular)",
+     "Ácido fólico (proteção contra toxicidade do metotrexato)",
+     "Leflunomida",
+     "Sulfassalazina"
+    ]
+   },
+   "fonte": {
+    "titulo": "Protocolo Clínico e Diretrizes Terapêuticas da Artrite Reumatoide (Portaria Conjunta SAES/SCTIE nº 33, de 19/01/2026)",
+    "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/a/artrite-reumatoide/@@download/file"
+   }
+  },
+  {
+   "condicao": "dor-cronica",
+   "nome": "Dor crônica",
+   "etapas": [
+    {
+     "etapa": "Dor leve (1º degrau) e osteoartrite de joelho e quadril",
+     "texto": "Paracetamol ou anti-inflamatório. Na osteoartrite, começar com paracetamol ou dipirona; se não bastar, trocar por ou somar ibuprofeno. Naproxeno é só para osteoartrite de joelho e quadril, sobretudo com risco cardiovascular. Usar o anti-inflamatório na menor dose e pelo menor tempo. Na dor lombar, o ibuprofeno tem benefício modesto."
+    }
+   ],
+   "primeiro": {
+    "etapa": "Dor leve (1º degrau) e osteoartrite de joelho e quadril",
+    "remedios": [
+     "Paracetamol",
+     "Dipirona",
+     "Ibuprofeno",
+     "Naproxeno",
+     "Omeprazol (proteção do estômago)",
+     "Ácido acetilsalicílico"
+    ]
+   },
+   "fonte": {
+    "titulo": "PCDT da Dor Crônica (Portaria Conjunta SAES/SAPS/SECTICS nº 1, de 22/08/2024)",
+    "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/d/dor-cronica"
+   }
+  }
+ ],
+ "insulina-nph": [
+  {
+   "condicao": "diabetes-tipo-2",
+   "nome": "Diabetes tipo 2",
+   "etapas": [
+    {
+     "etapa": "Insulina basal",
+     "texto": "Quando os comprimidos não controlam, ou há hiperglicemia importante (HbA1c acima de 9% ou jejum de 300 mg/dL ou mais), sintomas agudos ou internação. A NPH começa à noite. Os análogos de ação prolongada têm prioridade para grupos como idosos, risco de hipoglicemia grave ou noturna, IMC abaixo de 30, doença renal ou hepática e gestantes."
+    }
+   ],
+   "primeiro": {
+    "etapa": "1ª linha",
+    "remedios": [
+     "Metformina"
+    ]
+   },
+   "fonte": {
+    "titulo": "PCDT do Diabete Melito Tipo 2 (Portaria SCTIE/MS nº 13, de 21/02/2026)",
+    "url": "https://www.gov.br/conitec/pt-br/midias/protocolos/2026/pcdt-diabete-melito-tipo-2/@@display-file/file"
+   }
+  }
+ ],
+ "insulina-regular": [
+  {
+   "condicao": "diabetes-tipo-2",
+   "nome": "Diabetes tipo 2",
+   "etapas": [
+    {
+     "etapa": "Insulina antes das refeições",
+     "texto": "Quando a HbA1c segue acima da meta, a glicemia de jejum está adequada e a pessoa já usa duas doses de NPH. A primeira dose vai na refeição com maior glicemia depois de comer."
+    }
+   ],
+   "primeiro": {
+    "etapa": "1ª linha",
+    "remedios": [
+     "Metformina"
+    ]
+   },
+   "fonte": {
+    "titulo": "PCDT do Diabete Melito Tipo 2 (Portaria SCTIE/MS nº 13, de 21/02/2026)",
+    "url": "https://www.gov.br/conitec/pt-br/midias/protocolos/2026/pcdt-diabete-melito-tipo-2/@@display-file/file"
+   }
+  }
+ ],
+ "losartana": [
+  {
+   "condicao": "doenca-renal-cronica",
+   "nome": "Doença renal crônica",
+   "etapas": [
+    {
+     "etapa": "Terapia padrão: IECA ou BRA",
+     "texto": "Para adultos com diabetes, estágios 1 a 5 e albumina/creatinina na urina (medida de perda de proteína) de 30 mg/g ou mais. Para quem não tem diabetes, estágios 1 a 5 e 300 mg/g ou mais. Vale com ou sem pressão alta."
+    }
+   ],
+   "primeiro": {
+    "etapa": "Terapia padrão: IECA ou BRA",
+    "remedios": [
+     "Captopril",
+     "Enalapril",
+     "Losartana"
+    ]
+   },
+   "fonte": {
+    "titulo": "Protocolo Clínico e Diretrizes Terapêuticas das Estratégias para Atenuar a Progressão da Doença Renal Crônica (Portaria Conjunta SAES/SECTICS nº 11, de 16/09/2024; anexo alterado em 07/02/2025)",
+    "url": "https://www.gov.br/conitec/pt-br/midias/protocolos/pcdt-de-estrategias-para-atenuar-a-progressao-da-doenca-renal-cronica/@@display-file/file"
+   }
+  },
+  {
+   "condicao": "hipertensao",
+   "nome": "Hipertensão arterial",
+   "etapas": [
+    {
+     "etapa": "Início do tratamento (cinco classes principais)",
+     "texto": "Um medicamento no grau 1 com baixo risco cardiovascular ou no idoso frágil. Dois de mecanismos diferentes no grau 1 com risco moderado ou alto ou lesão de órgão, e nos graus 2 e 3. Classes: IECA (inibidor da enzima conversora de angiotensina), BRA (bloqueador do receptor de angiotensina), bloqueador de canal de cálcio, tiazídico (um diurético) e betabloqueador. IECA/BRA são preferidos com diabetes, proteinúria (proteína na urina), insuficiência cardíaca ou doença renal. Na população preta, priorizar tiazídico, com ou sem bloqueador de cálcio. Betabloqueador entra quando há indicação específica, como angina ou pós-infarto."
+    }
+   ],
+   "primeiro": {
+    "etapa": "Início do tratamento (cinco classes principais)",
+    "remedios": [
+     "Enalapril (IECA)",
+     "Captopril (IECA)",
+     "Losartana (BRA)",
+     "Anlodipino (bloqueador de canal de cálcio)",
+     "Nifedipino (bloqueador de canal de cálcio)",
+     "Verapamil (bloqueador de canal de cálcio)",
+     "Hidroclorotiazida (tiazídico)",
+     "Atenolol (betabloqueador)",
+     "Carvedilol (betabloqueador)",
+     "Metoprolol, succinato ou tartarato (betabloqueador)",
+     "Propranolol (betabloqueador)"
+    ]
+   },
+   "fonte": {
+    "titulo": "PCDT da Hipertensão Arterial Sistêmica (Portaria SECTICS/MS nº 49, de 23/07/2025)",
+    "url": "https://www.gov.br/conitec/pt-br/midias/protocolos/pcdt-hipertensao-arterial-sistemica.pdf/@@display-file/file"
+   }
+  },
+  {
+   "condicao": "insuficiencia-cardiaca",
+   "nome": "Insuficiência cardíaca",
+   "etapas": [
+    {
+     "etapa": "Base: IECA (ou BRA) + betabloqueador",
+     "texto": "IECA para quem tem fração reduzida, com ou sem sintomas, salvo contraindicação. BRA (losartana) se não tolerar IECA. Não associar IECA e BRA. Começar em dose baixa e subir até a maior tolerada. IECA e BRA não são usados em gestantes."
+    }
+   ],
+   "primeiro": {
+    "etapa": "Base: IECA (ou BRA) + betabloqueador",
+    "remedios": [
+     "Enalapril",
+     "Captopril",
+     "Losartana (se intolerância ao IECA)",
+     "Carvedilol",
+     "Succinato de metoprolol"
+    ]
+   },
+   "fonte": {
+    "titulo": "Protocolo Clínico e Diretrizes Terapêuticas da Insuficiência Cardíaca com Fração de Ejeção Reduzida (Portaria Conjunta SAES/SECTICS nº 10, de 13/09/2024)",
+    "url": "https://www.gov.br/conitec/pt-br/midias/protocolos/pcdt-de-insuficiencia-cardiaca/@@display-file/file"
+   }
+  }
+ ],
+ "losartana-hctz": [
+  {
+   "condicao": "doenca-renal-cronica",
+   "nome": "Doença renal crônica",
+   "etapas": [
+    {
+     "etapa": "Terapia padrão: IECA ou BRA",
+     "texto": "Para adultos com diabetes, estágios 1 a 5 e albumina/creatinina na urina (medida de perda de proteína) de 30 mg/g ou mais. Para quem não tem diabetes, estágios 1 a 5 e 300 mg/g ou mais. Vale com ou sem pressão alta."
+    }
+   ],
+   "primeiro": {
+    "etapa": "Terapia padrão: IECA ou BRA",
+    "remedios": [
+     "Captopril",
+     "Enalapril",
+     "Losartana"
+    ]
+   },
+   "fonte": {
+    "titulo": "Protocolo Clínico e Diretrizes Terapêuticas das Estratégias para Atenuar a Progressão da Doença Renal Crônica (Portaria Conjunta SAES/SECTICS nº 11, de 16/09/2024; anexo alterado em 07/02/2025)",
+    "url": "https://www.gov.br/conitec/pt-br/midias/protocolos/pcdt-de-estrategias-para-atenuar-a-progressao-da-doenca-renal-cronica/@@display-file/file"
+   }
+  },
+  {
+   "condicao": "hipertensao",
+   "nome": "Hipertensão arterial",
+   "etapas": [
+    {
+     "etapa": "Início do tratamento (cinco classes principais)",
+     "texto": "Um medicamento no grau 1 com baixo risco cardiovascular ou no idoso frágil. Dois de mecanismos diferentes no grau 1 com risco moderado ou alto ou lesão de órgão, e nos graus 2 e 3. Classes: IECA (inibidor da enzima conversora de angiotensina), BRA (bloqueador do receptor de angiotensina), bloqueador de canal de cálcio, tiazídico (um diurético) e betabloqueador. IECA/BRA são preferidos com diabetes, proteinúria (proteína na urina), insuficiência cardíaca ou doença renal. Na população preta, priorizar tiazídico, com ou sem bloqueador de cálcio. Betabloqueador entra quando há indicação específica, como angina ou pós-infarto."
+    }
+   ],
+   "primeiro": {
+    "etapa": "Início do tratamento (cinco classes principais)",
+    "remedios": [
+     "Enalapril (IECA)",
+     "Captopril (IECA)",
+     "Losartana (BRA)",
+     "Anlodipino (bloqueador de canal de cálcio)",
+     "Nifedipino (bloqueador de canal de cálcio)",
+     "Verapamil (bloqueador de canal de cálcio)",
+     "Hidroclorotiazida (tiazídico)",
+     "Atenolol (betabloqueador)",
+     "Carvedilol (betabloqueador)",
+     "Metoprolol, succinato ou tartarato (betabloqueador)",
+     "Propranolol (betabloqueador)"
+    ]
+   },
+   "fonte": {
+    "titulo": "PCDT da Hipertensão Arterial Sistêmica (Portaria SECTICS/MS nº 49, de 23/07/2025)",
+    "url": "https://www.gov.br/conitec/pt-br/midias/protocolos/pcdt-hipertensao-arterial-sistemica.pdf/@@display-file/file"
+   }
+  },
+  {
+   "condicao": "insuficiencia-cardiaca",
+   "nome": "Insuficiência cardíaca",
+   "etapas": [
+    {
+     "etapa": "Base: IECA (ou BRA) + betabloqueador",
+     "texto": "IECA para quem tem fração reduzida, com ou sem sintomas, salvo contraindicação. BRA (losartana) se não tolerar IECA. Não associar IECA e BRA. Começar em dose baixa e subir até a maior tolerada. IECA e BRA não são usados em gestantes."
+    },
+    {
+     "etapa": "Congestão: diurético",
+     "texto": "Só quando há sinais de retenção de líquido. Preferir diurético de alça; o tiazídico pode ser associado na congestão resistente."
+    }
+   ],
+   "primeiro": {
+    "etapa": "Base: IECA (ou BRA) + betabloqueador",
+    "remedios": [
+     "Enalapril",
+     "Captopril",
+     "Losartana (se intolerância ao IECA)",
+     "Carvedilol",
+     "Succinato de metoprolol"
+    ]
+   },
+   "fonte": {
+    "titulo": "Protocolo Clínico e Diretrizes Terapêuticas da Insuficiência Cardíaca com Fração de Ejeção Reduzida (Portaria Conjunta SAES/SECTICS nº 10, de 13/09/2024)",
+    "url": "https://www.gov.br/conitec/pt-br/midias/protocolos/pcdt-de-insuficiencia-cardiaca/@@display-file/file"
+   }
+  }
+ ],
+ "metformina": [
+  {
+   "condicao": "diabetes-tipo-2",
+   "nome": "Diabetes tipo 2",
+   "etapas": [
+    {
+     "etapa": "1ª linha",
+     "texto": "Metformina sozinha. Iniciar em dose baixa, uma vez ao dia, com a refeição, e subir aos poucos. Reavaliar a glicemia em 3 a 6 meses. Também é a primeira escolha em idosos."
+    }
+   ],
+   "primeiro": {
+    "etapa": "1ª linha",
+    "remedios": [
+     "Metformina"
+    ]
+   },
+   "fonte": {
+    "titulo": "PCDT do Diabete Melito Tipo 2 (Portaria SCTIE/MS nº 13, de 21/02/2026)",
+    "url": "https://www.gov.br/conitec/pt-br/midias/protocolos/2026/pcdt-diabete-melito-tipo-2/@@display-file/file"
+   }
+  }
+ ],
+ "sinvastatina": [
+  {
+   "condicao": "dislipidemia",
+   "nome": "Dislipidemia (colesterol e triglicerídeos alterados)",
+   "etapas": [
+    {
+     "etapa": "1ª linha: estatina",
+     "texto": "Entram, por exemplo: risco cardiovascular acima de 10% em 10 anos; doença aterosclerótica (placas nas artérias) já manifesta; hipercolesterolemia familiar definitiva; diabetes (homem acima de 45, mulher acima de 50 anos) com um fator de risco maior. Uma vez ao dia, de preferência à noite. No uso de antirretrovirais (remédios contra o HIV), a pravastatina é a escolha."
+    }
+   ],
+   "primeiro": {
+    "etapa": "1ª linha: estatina",
+    "remedios": [
+     "Sinvastatina",
+     "Pravastatina",
+     "Lovastatina",
+     "Fluvastatina",
+     "Atorvastatina"
+    ]
+   },
+   "fonte": {
+    "titulo": "PCDT da Dislipidemia: prevenção de eventos cardiovasculares e pancreatite (Portaria Conjunta SAES/SCTIE nº 8, de 30/07/2019; publicação de 2020)",
+    "url": "https://www.gov.br/conitec/pt-br/midias/protocolos/publicacoes_ms/pcdt_dislipidemia_prevencaoeventoscardiovascularesepancreatite_isbn_18-08-2020.pdf/@@display-file/file"
+   }
+  },
+  {
+   "condicao": "doenca-coronariana",
+   "nome": "Doença coronariana crônica",
+   "etapas": [
+    {
+     "etapa": "Reduzir risco: colesterol",
+     "texto": "Estatina de alta intensidade até a maior dose tolerada. Meta: LDL abaixo de 50 mg/dL e queda de mais de 50%. Sem meta, somar ezetimiba. Se ainda faltar, inibidor de PCSK9."
+    }
+   ],
+   "primeiro": {
+    "etapa": "Reduzir risco: antiagregante",
+    "remedios": [
+     "Ácido acetilsalicílico (AAS)",
+     "Clopidogrel"
+    ]
+   },
+   "fonte": {
+    "titulo": "Protocolos de encaminhamento da Atenção Básica para a Atenção Especializada, v. 2: Cardiologia (versão preliminar)",
+    "url": "https://bvsms.saude.gov.br/bvs/publicacoes/protocolos_atencao_basica_especializada_cardiologia_v_II.pdf"
+   }
+  }
+ ],
+ "potassio": [],
+ "varfarina": []
+}

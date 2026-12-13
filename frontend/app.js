@@ -1201,13 +1201,6 @@
       window.LaiftLearning.openAtlasLink(atlasLink[1]);
       try { history.replaceState(null, '', window.location.pathname + window.location.search); } catch (e) { /* ignora */ }
     }
-    // Link compartilhado de ficha do Bulário (#bula=<id>): abre a ficha e limpa o hash.
-    var bulaLink = /^#bula=([a-z0-9_-]{1,60})$/.exec(window.location.hash || '');
-    if (bulaLink && window.LaiftLearning && typeof window.LaiftLearning.openBulaLink === 'function') {
-      showPanel('panel-learn');
-      window.LaiftLearning.openBulaLink(bulaLink[1]);
-      try { history.replaceState(null, '', window.location.pathname + window.location.search); } catch (e) { /* ignora */ }
-    }
     // Atalhos do PWA (MOB-08): #tela=<nome> abre a tela visível ao papel e limpa o hash.
     var telaLink = /^#tela=([a-z]{1,20})$/.exec(window.location.hash || '');
     if (telaLink) {

@@ -69,9 +69,20 @@ test('favoritas e progresso: só no aparelho, só identificadores, apagáveis', 
   delete globalThis.localStorage;
 });
 
-test('link por ficha: a plataforma abre #bula=<id> e o módulo lê #ficha=<id>', () => {
-  const ler = (p) => fs.readFileSync(new URL('../' + p, import.meta.url), 'utf8');
-  assert.match(ler('app.js'), /#bula=/);
-  assert.match(ler('learning.js'), /openBulaLink/);
-  assert.match(ler('modulos/bulario/bulario.js'), /#ficha=/);
+test('ficha: indicações saem dos protocolos, com fonte e sem dose própria', async () => {
+  const gravado = JSON.parse(fs.readFileSync(new URL('../modulos/bulario/dados/indicacoes.json', import.meta.url), 'utf8'));
+  const { montar } = await import('../../tools/bulario/montar-indicacoes.mjs');
+  assert.deepEqual(gravado, montar(), 'rode: node tools/bulario/montar-indicacoes.mjs');
+  assert.ok(gravado.losartana.some((c) => c.condicao === 'hipertensao'));
+  for (const lista of Object.values(gravado)) {
+    for (const c of lista) assert.ok(c.etapas.length && c.primeiro.remedios.length && /^https:\/\//.test(c.fonte.url));
+  }
 });
+
+test('fotos: tudo que não está na lista de isentos é tratado como venda sob prescrição', () => {
+  const venda = JSON.parse(fs.readFileSync(new URL('../modulos/bulario/dados/venda.json', import.meta.url), 'utf8'));
+  assert.ok(['avisar', 'ocultar'].includes(venda.modoFotosComReceita));
+  assert.ok(venda.isentos.paracetamol && /^https:\/\/www\.gov\.br\//.test(venda.fonte.url));
+  for (const nome of ['losartana', 'clonazepam', 'fluoxetina']) assert.equal(venda.isentos[nome], undefined);
+});
+

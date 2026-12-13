@@ -389,19 +389,6 @@
     return true;
   }
 
-  /** Link compartilhado de uma ficha do Bulário (#bula=<id>): abre o módulo já na ficha. */
-  function openBulaLink(id) {
-    var mod = findModule('bulario');
-    if (!mod || typeof id !== 'string' || !/^[a-z0-9_-]{1,60}$/.test(id)) return false;
-    if (!frames.bulario) {
-      frames.bulario = createModuleFrame(mod, mod.path + '#ficha=' + id);
-    } else {
-      try { frames.bulario.contentWindow.location.hash = 'ficha=' + id; } catch (e) { /* outro domínio: abre sem a ficha */ }
-    }
-    openModule('bulario');
-    return true;
-  }
-
   /** Avisa a Guia (assistant-hints.js) que o módulo mudou. Só evento DOM: não altera nada aqui. */
   function emitModuleChange(moduleId) {
     document.dispatchEvent(new CustomEvent('laift:modulechange', { detail: { module: moduleId } }));
@@ -624,7 +611,6 @@
     openFirstQuiz: openFirstQuiz,
     startReview: startReview,
     openAtlasLink: openAtlasLink,
-    openBulaLink: openBulaLink,
     closeModule: closeModule,
     activeModule: activeModule,
     onProfileReady: onProfileReady,

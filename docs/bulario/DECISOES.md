@@ -57,3 +57,8 @@ O dono pediu usar fotos de lojas e farmácias por estarem "disponíveis na rede"
 - Link compartilhável por ficha: exige mexer na navegação da plataforma.
 - Materiais de divulgação (Instagram, blog, e-mail): envio só com OK.
 
+## Fichas enriquecidas e foto com receita (13/12/2026)
+- Cada ficha mostra o que os protocolos do Ministério da Saúde dizem (gerado por tools/bulario/montar-indicacoes.mjs).
+- Fotos: a pesquisa (PESQUISA-ANVISA-E-CONSUMO.md) não achou proibição nem autorização expressa para uso educativo. Fica o aviso; para ocultar as de remédio com receita, trocar `modoFotosComReceita` para `ocultar` em dados/venda.json. Recomendado: consultar Anvisa ou advogado.
+- "200 mais usados": não há lista oficial de uso. Proposta: anexo do Anuário CMED 2025 (embalagens comercializadas). Falta autorização do dono para baixar.
+

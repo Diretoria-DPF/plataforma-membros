@@ -1,0 +1,15 @@
+{
+ "modoFotosComReceita": "avisar",
+ "fonte": {
+  "titulo": "Lista de medicamentos isentos de prescrição (IN Anvisa 285/2024) e de baixo risco (IN 106/2021)",
+  "url": "https://www.gov.br/anvisa/pt-br/setorregulado/regularizacao/medicamentos/medicamentos-isentos-de-prescricao/lista-de-medicamentos-isentos-de-prescricao-lmip"
+ },
+ "isentos": {
+  "acido acetilsalicilico": "comprimido de 500 mg, para dor e febre",
+  "ibuprofeno": "até 400 mg em cápsula ou comprimido, algumas suspensões e a forma de 600 mg de liberação prolongada",
+  "paracetamol": "apresentações de até 750 mg e soluções previstas na lista",
+  "dipirona": "comprimido de 1 g, solução oral de 500 mg/mL e supositório de 300 mg (injetável não)",
+  "omeprazol": "cápsula de 20 mg, só para azia frequente",
+  "gengibre": "rizoma por via oral, para náusea de movimento e pós-cirúrgica"
+ }
+}
