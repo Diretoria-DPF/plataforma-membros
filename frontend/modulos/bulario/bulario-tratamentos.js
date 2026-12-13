@@ -13,10 +13,12 @@
   if (!M) return;
   var el = M.el;
 
-  // Ordem das condições: da mais frequente na população adulta (PNS 2019) para a menos.
+  // As sete primeiras vão da mais frequente na população adulta (PNS 2019) para a menos; as demais vieram depois.
   var CONDICOES = [
     ['hipertensao', 'Hipertensão arterial'], ['dor-cronica', 'Dor crônica e coluna'], ['dislipidemia', 'Colesterol e triglicerídeos'],
     ['depressao', 'Depressão'], ['diabetes-tipo-2', 'Diabetes tipo 2'], ['doenca-coronariana', 'Doenças do coração'], ['asma', 'Asma'],
+    ['dpoc', 'DPOC (doença pulmonar crônica)'], ['insuficiencia-cardiaca', 'Insuficiência cardíaca'], ['doenca-renal-cronica', 'Doença renal crônica'], ['osteoporose', 'Osteoporose'],
+    ['artrite-reumatoide', 'Artrite reumatoide'], ['obesidade', 'Sobrepeso e obesidade'], ['tabagismo', 'Tabagismo'], ['epilepsia', 'Epilepsia'],
   ];
   var TIPO = { base: 'Base de comparação', concorda: 'Concorda com a OMS', diverge: '⚠ Diverge da OMS', complementa: 'Complementa a OMS' };
 

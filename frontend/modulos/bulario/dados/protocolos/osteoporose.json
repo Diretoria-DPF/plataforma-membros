@@ -1,0 +1,57 @@
+{
+  "id": "osteoporose",
+  "nome": "Osteoporose",
+  "resumo_simples": "Doença em que o osso perde massa e qualidade e quebra com mais facilidade. O objetivo do tratamento é evitar a primeira fratura ou a próxima, sobretudo de coluna e quadril.",
+  "fontes": [
+    {"id": "pcdt", "titulo": "Protocolo Clínico e Diretrizes Terapêuticas da Osteoporose (Portaria Conjunta SAES/SECTICS nº 22, de 22/10/2025)", "orgao": "Ministério da Saúde / Conitec", "ano": "2025", "url": "https://www.gov.br/conitec/pt-br/midias/protocolos/portaria-no-22-pcdt-da-osteoporose.pdf/@@display-file/file"}
+  ],
+  "linhas": [
+    {"etapa": "Tratamento não medicamentoso (todos)", "texto": "Exercício físico, de preferência com ação da gravidade. Prevenção de quedas: rever remédios que aumentam o risco, corrigir visão e audição, deixar a casa segura. Reabilitação quando necessário. Não fumar e não beber em excesso.", "medicamentos": []},
+    {"etapa": "Base (todos): cálcio e vitamina D", "texto": "Fazem parte de todos os esquemas. O alvo é 1.000 a 1.200 mg de cálcio elementar por dia; suplementa-se quando a alimentação não basta.",
+      "medicamentos": [
+        {"nome": "Carbonato de cálcio", "dose": "500 a 1.400 mg de cálcio elementar por dia, em tomadas de no máximo 500 mg. Em outro trecho o documento diz que a dose deve ser inferior a 1.400 mg/dia", "fonte": "pcdt", "local": "Itens 7.2.1 e 7.2.8", "conferir": true},
+        {"nome": "Fosfato de cálcio tribásico + colecalciferol", "dose": "600 a 1.200 mg de cálcio elementar por dia, em tomadas de no máximo 600 mg", "fonte": "pcdt", "local": "Item 7.2.8", "conferir": false},
+        {"nome": "Colecalciferol (vitamina D)", "dose": "Pelo menos 800 a 1.000 UI por dia ou 7.000 UI por semana; a partir dos 60 anos pode ser necessário até 2.000 UI por dia ou 14.000 UI por semana. Doses maiores podem ser usadas com 25-hidroxivitamina D abaixo de 20 ng/mL", "fonte": "pcdt", "local": "Item 7.2.1", "conferir": false}
+      ]},
+    {"etapa": "1ª linha: bisfosfonato por via oral", "texto": "Somado a cálcio e vitamina D. Não usar com hipocalcemia, gravidez, amamentação, depuração de creatinina abaixo de 30 mL/min ou se a pessoa não consegue ficar sentada ou em pé por 30 a 60 minutos.",
+      "medicamentos": [
+        {"nome": "Alendronato de sódio", "dose": "10 mg por dia ou 70 mg uma vez por semana, em jejum, com água, pelo menos 30 minutos antes da refeição; ficar sentado ou em pé por 30 a 60 minutos. Não recomendado com depuração de creatinina abaixo de 35 mL/min", "fonte": "pcdt", "local": "Itens 7.2.2 e 7.2.8", "conferir": false},
+        {"nome": "Risedronato sódico", "dose": "35 mg uma vez por semana, em jejum, pelo menos 30 minutos antes da refeição; ficar sentado ou em pé por 30 minutos", "fonte": "pcdt", "local": "Item 7.2.8", "conferir": false}
+      ]},
+    {"etapa": "Quando não dá para usar o oral: bisfosfonato na veia", "texto": "Para intolerância digestiva, dificuldade de engolir ou problema que impede a absorção. O pamidronato fica para falta ou contraindicação do ácido zoledrônico.",
+      "medicamentos": [
+        {"nome": "Ácido zoledrônico", "dose": "5 mg na veia, uma vez ao ano", "fonte": "pcdt", "local": "Item 7.2.8", "conferir": false},
+        {"nome": "Pamidronato dissódico", "dose": "60 mg na veia a cada 3 meses, diluído em 500 mL de soro fisiológico, em infusão de no mínimo 2 horas", "fonte": "pcdt", "local": "Item 7.2.8", "conferir": false}
+      ]},
+    {"etapa": "Alternativas em situações específicas", "texto": "Raloxifeno: mulher na pós-menopausa, com baixo risco de trombose, sem estrogênio, e com alto risco de câncer de mama, ou problema com bisfosfonato. Estrogênios: climatério com sintomas vasomotores que pioram a qualidade de vida (com progestágeno em quem tem útero). Calcitonina: só em osteonecrose de mandíbula, fratura atípica de fêmur ou contraindicação aos demais; evitar uso prolongado.",
+      "medicamentos": [
+        {"nome": "Raloxifeno", "dose": "60 mg por dia", "fonte": "pcdt", "local": "Item 7.2.8", "conferir": false},
+        {"nome": "Estrogênios conjugados", "dose": "Dose individualizada (comprimidos de 0,3 mg e 0,625 mg)", "fonte": "pcdt", "local": "Itens 7.2.7 e 7.2.8", "conferir": false},
+        {"nome": "Calcitonina", "dose": "400 UI por dia, por via nasal", "fonte": "pcdt", "local": "Item 7.2.8", "conferir": false},
+        {"nome": "Calcitriol", "dose": "0,25 mcg duas vezes ao dia; só para situações específicas (por exemplo, depuração de creatinina de 30 mL/min ou menos, insuficiência hepática ou hipoparatireoidismo)", "fonte": "pcdt", "local": "Itens 7.2.1 e 7.2.8", "conferir": false}
+      ]},
+    {"etapa": "Osteoporose grave com falha do tratamento", "texto": "Só para mulheres na pós-menopausa. Falha: duas ou mais fraturas durante o tratamento, ou uma fratura após 1 ano de uso com queda de mais de 5% na densidade, com boa adesão e sem causa secundária. Não iniciar em quem teve infarto ou AVC no último ano. Depois, seguir com bisfosfonato.",
+      "medicamentos": [
+        {"nome": "Romosozumabe", "dose": "210 mg por via subcutânea, uma vez por mês, por 12 meses (máximo de 1 ano)", "fonte": "pcdt", "local": "Item 7.2.8", "conferir": false}
+      ]},
+    {"etapa": "Duração e pausa", "texto": "Bisfosfonato oral por 5 anos e na veia por 3 anos. Com risco alto (T-escore abaixo de -3,0 ou fraturas), pode ir a 10 anos (oral) e 6 anos (veia). Depois de 5 anos de uso oral pode haver pausa de 1 a 2 anos. A decisão é individual.", "medicamentos": []}
+  ],
+  "exames": [
+    {"nome": "Densitometria óssea", "para_que": "Diagnóstico (T-escore de -2,5 ou menos) e controle a cada 1 a 2 anos até estabilizar. Indicada a mulheres de 65 anos ou mais, homens de 70 ou mais e pessoas com fatores de risco.", "fonte": "pcdt"},
+    {"nome": "FRAX Brasil", "para_que": "Calculadora do risco de fratura em 10 anos, para pessoas de 40 a 90 anos.", "fonte": "pcdt"},
+    {"nome": "Radiografia da coluna torácica e lombar", "para_que": "Achar fratura de vértebra, muitas vezes sem sintoma; repetir se houver dor sugestiva ou perda de altura maior que 4 cm.", "fonte": "pcdt"},
+    {"nome": "Hemograma, VHS, cálcio, fósforo, albumina, creatinina, fosfatase alcalina, PTH, TSH, T4 livre, 25-hidroxivitamina D e cálcio na urina de 24 horas", "para_que": "Procurar causas secundárias e acompanhar o tratamento.", "fonte": "pcdt"}
+  ],
+  "especialidades": [
+    {"nome": "Atenção primária", "quando": "Identificar fatores de risco, reconhecer a doença cedo e encaminhar.", "fonte": "pcdt"},
+    {"nome": "Serviço especializado", "quando": "Diagnóstico, inclusão no protocolo e acompanhamento.", "fonte": "pcdt"}
+  ],
+  "lacunas": [
+    "O protocolo não indica remédio para quem tem doença renal crônica em estágios 4 e 5.",
+    "Há regras próprias para uso de corticoide, câncer de próstata em bloqueio hormonal e câncer de mama com inibidor de aromatase (item 6); não detalhadas aqui.",
+    "O documento traz dois limites para o cálcio (até 1.400 e inferior a 1.400 mg/dia).",
+    "O fluxograma de tratamento (Figura 2) é imagem e não foi lido.",
+    "A teriparatida foi excluída (recomendação de 2024 citada no protocolo).",
+    "Ainda sem revisão farmacêutica."
+  ]
+}

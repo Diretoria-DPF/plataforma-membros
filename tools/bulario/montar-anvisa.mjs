@@ -15,12 +15,19 @@ export const chave = (t) => String(t || '').normalize('NFD').replace(/[̀-ͯ]/g,
   .replace(/\(.*?\)/g, ' ').replace(SAIS, ' ').replace(/^\s*(de|do|da)\s+|\s+(de|do|da)\s*$/g, ' ').replace(/\s+/g, ' ').trim().replace(/^de /, '').replace(/ de$/, '');
 
 const alvo = new Map();
-const juntar = (nome) => String(nome).replace(/\(.*?\)/g, '').split(/\s*(?:\+|\/| e | ou |,)\s*/).forEach((n) => { const k = chave(n); if (k.length > 3 && !alvo.has(k)) alvo.set(k, n.trim()); });
+const usos = new Map();
+const juntar = (nome, condicao) => String(nome).split(':')[0].replace(/\(.*?\)/g, '').split(/\s*(?:\+|\/| e | ou |,)\s*/).forEach((n) => {
+  const k = chave(n);
+  if (k.length <= 3) return;
+  if (!alvo.has(k)) alvo.set(k, n.trim());
+  if (condicao) usos.set(k, (usos.get(k) || new Set()).add(condicao));
+});
 for (const f of fs.readdirSync(path.join(DIR, 'protocolos'))) {
   if (f === 'internacional.json' || f === 'referencias.json') continue;
-  for (const l of JSON.parse(fs.readFileSync(path.join(DIR, 'protocolos', f), 'utf8')).linhas || []) for (const m of l.medicamentos || []) juntar(m.nome);
+  const c = JSON.parse(fs.readFileSync(path.join(DIR, 'protocolos', f), 'utf8'));
+  for (const l of c.linhas || []) for (const m of l.medicamentos || []) juntar(m.nome, c.nome);
 }
-for (const i of core.itens()) i.principios.forEach(juntar);
+for (const i of core.itens()) i.principios.forEach((n) => juntar(n));
 
 function celulas(l) {
   const o = []; let a = '', aspas = false;
@@ -48,6 +55,7 @@ for (const l of linhas.slice(1)) {
   achados.set(subs[0], s);
 }
 const substancias = [...achados.values()].sort((a, b) => a.nome.localeCompare(b.nome, 'pt-BR')).map((s) => ({
+  condicoes: [...(usos.get(chave(s.nome)) || [])],
   nome: s.nome.charAt(0).toUpperCase() + s.nome.slice(1), classes: [...s.classes].slice(0, 3), novos: [...s.novos].sort().slice(0, 8), genericos: s.genericos, biologicos: [...s.biologicos].sort().slice(0, 12),
   similares: [...s.similares].sort().slice(0, 12), total_similares: s.similares.size,
 }));

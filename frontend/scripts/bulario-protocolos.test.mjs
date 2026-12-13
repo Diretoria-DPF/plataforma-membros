@@ -4,7 +4,8 @@ import fs from 'node:fs';
 
 const pasta = new URL('../modulos/bulario/dados/protocolos/', import.meta.url);
 const ler = (n) => JSON.parse(fs.readFileSync(new URL(n + '.json', pasta), 'utf8'));
-const IDS = ['hipertensao', 'dor-cronica', 'dislipidemia', 'depressao', 'diabetes-tipo-2', 'doenca-coronariana', 'asma'];
+const IDS = ['hipertensao', 'dor-cronica', 'dislipidemia', 'depressao', 'diabetes-tipo-2', 'doenca-coronariana', 'asma',
+  'dpoc', 'insuficiencia-cardiaca', 'doenca-renal-cronica', 'osteoporose', 'artrite-reumatoide', 'obesidade', 'tabagismo', 'epilepsia'];
 const https = (u) => u === null || /^https?:\/\//.test(u);
 
 test('cada condição tem fontes, etapas e medicamentos ligados a uma fonte', () => {

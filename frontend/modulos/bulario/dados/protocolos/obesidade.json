@@ -1,0 +1,39 @@
+{
+  "id": "obesidade",
+  "nome": "Sobrepeso e obesidade em adultos",
+  "resumo_simples": "Condição crônica de excesso de gordura corporal, com muitas causas, que aumenta o risco de diabetes, pressão alta, doenças do coração e outras. Em adultos, o IMC de 25 a 29,9 indica sobrepeso e de 30 ou mais, obesidade. O objetivo não é chegar ao \"peso ideal\": perder e manter parte do peso já melhora a saúde.",
+  "fontes": [
+    {"id": "pcdt", "titulo": "Protocolo Clínico e Diretrizes Terapêuticas para Sobrepeso e Obesidade em Adultos (Portaria SCTIE/MS nº 53, de 11/11/2020)", "orgao": "Ministério da Saúde / Conitec", "ano": "2020", "url": "https://www.gov.br/saude/pt-br/composicao/saps/ecv/publicacoes/protocolo-clinico-e-diretrizes-terapeuticas-pcdt-para-sobrepeso-e-obesidade-em-adultos/@@download/file"}
+  ],
+  "linhas": [
+    {"etapa": "Diagnóstico e meta", "texto": "Diagnóstico pelo IMC, com atenção aos limites da medida; o perímetro da cintura ajuda a avaliar o risco. Idosos e jovens de 18 a 20 anos têm classificação própria. Sucesso: manter perda de 10% ou mais do peso inicial após 1 ano. Perdas de 5% a 10% já podem melhorar pressão, glicose e triglicerídeos.", "medicamentos": []},
+    {"etapa": "Prevenção e organização do cuidado", "texto": "Vigilância alimentar e nutricional. A Atenção Primária resolve a maior parte dos casos. Ações combinadas de alimentação, atividade física e mudança de comportamento, de longo prazo. Cuidado sem culpa nem preconceito.", "medicamentos": []},
+    {"etapa": "Tratamento não medicamentoso: alimentação", "texto": "Base em alimentos in natura ou minimamente processados; evitar ultraprocessados; trocar bebidas açucaradas por água; pelo menos 3 refeições ao dia. Plano com redução de 500 a 1.000 kcal por dia em relação ao gasto estimado, feito por profissional capacitado. Evitar dietas muito restritivas. Não há prova de que adoçantes ajudem a emagrecer.", "medicamentos": []},
+    {"etapa": "Tratamento não medicamentoso: atividade física", "texto": "Pelo menos 150 minutos por semana de atividade moderada (ou 75 minutos vigorosa), combinando exercício aeróbico e de força; fortalecimento em 2 ou mais dias. Começar com intensidade moderada. Quem não faz nada pode começar com 10 minutos por dia e progredir.", "medicamentos": []},
+    {"etapa": "Tratamento não medicamentoso: apoio psicológico", "texto": "Entrevista motivacional e terapia cognitivo-comportamental, individual ou em grupo (evidência de baixa qualidade). Acompanhamento com intervalos semanais nos primeiros 6 meses é citado como eficaz. Práticas integrativas (yoga, tai chi chuan, auriculoterapia) podem complementar, quando disponíveis.", "medicamentos": []},
+    {"etapa": "Medicamentos", "texto": "O PCDT não preconiza nenhum medicamento. Orlistate e sibutramina tiveram recomendação contrária da Conitec e não foram incorporados ao SUS (benefício modesto, eventos adversos e impacto no orçamento). O documento é de 2020 e não trata dos remédios mais novos.", "medicamentos": []},
+    {"etapa": "Cirurgia", "texto": "Segue os critérios das Diretrizes para o Tratamento Cirúrgico da Obesidade (Anexo IV da Portaria de Consolidação nº 3/2017).", "medicamentos": []},
+    {"etapa": "Casos especiais", "texto": "Gestantes: não fazer dieta para perder peso sem acompanhamento. Bulimia ou compulsão alimentar: tratar primeiro o transtorno alimentar, depois o excesso de peso.", "medicamentos": []},
+    {"etapa": "Acompanhamento", "texto": "Equipe multiprofissional, de preferência por cerca de 12 meses ou mais, se possível com contatos mensais. Peso estável: reavaliar o IMC uma vez por ano. Se quiser, a pessoa pode se pesar uma vez por semana.", "medicamentos": []}
+  ],
+  "exames": [
+    {"nome": "Peso, altura e IMC", "para_que": "Diagnóstico e acompanhamento", "fonte": "pcdt"},
+    {"nome": "Perímetro da cintura", "para_que": "Estimar a gordura abdominal e o risco cardiometabólico", "fonte": "pcdt"},
+    {"nome": "Pressão arterial e frequência cardíaca", "para_que": "Avaliação clínica", "fonte": "pcdt"},
+    {"nome": "Glicemia e hemoglobina glicada", "para_que": "Exames complementares, se necessário", "fonte": "pcdt"},
+    {"nome": "Colesterol total e frações e triglicerídeos", "para_que": "Exames complementares, se necessário", "fonte": "pcdt"},
+    {"nome": "Urinálise e exame coprológico funcional", "para_que": "Exames complementares, se necessário", "fonte": "pcdt"}
+  ],
+  "especialidades": [
+    {"nome": "Atenção Primária (médico de família, enfermagem)", "quando": "Porta de entrada e cuidado contínuo", "fonte": "pcdt"},
+    {"nome": "Nutrição, educação física e psicologia", "quando": "Alimentação, atividade física e comportamento", "fonte": "pcdt"},
+    {"nome": "Endocrinologia, nutrologia, psiquiatria, fisioterapia e outros profissionais", "quando": "Conforme as necessidades individuais", "fonte": "pcdt"}
+  ],
+  "lacunas": [
+    "O PCDT é de 2020. Não foi localizada versão mais nova; o arquivo oficial baixado em 13/12/2026 é o de 2020.",
+    "Decisões recentes da Conitec sobre liraglutida e semaglutida para obesidade aparecem em notícias; não foram confirmadas em documento oficial lido. Conferir antes de publicar.",
+    "Não há doses no protocolo, porque ele não preconiza medicamentos.",
+    "Critérios de indicação de cirurgia bariátrica estão em outra norma, não lida.",
+    "Tabela de perímetro da cintura por etnia (Quadro 3) saiu desalinhada na leitura e não foi transcrita."
+  ]
+}

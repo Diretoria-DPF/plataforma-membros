@@ -1,6 +1,6 @@
 // Coletor por país do Bulário: até 25 fontes (notícias + artigos/diretrizes/teses) e indicadores da OMS.
 // Só APIs abertas, sem chave; guarda título, link, data e origem (nunca o texto da matéria). Retomável.
-// Uso: node tools/bulario/coletar-paises.mjs <pasta-de-saída> [ISO3 ...]
+// Uso: node tools/bulario/coletar-paises.mjs <pasta-de-saída> [ISO3 ...]   (SEM_NOTICIAS=1 pula o GDELT, que limita pedidos)
 import fs from 'node:fs';
 import path from 'node:path';
 
@@ -104,7 +104,7 @@ for (const p of paises) {
   const antes = fs.existsSync(arq) ? JSON.parse(fs.readFileSync(arq, 'utf8')) : null;
   if (antes && !antes.erros.length && (antes.rodada === RODADA || antes.total >= ALVO)) continue;
   const tidas = (antes?.fontes || []).filter((f) => f.tipo === 'noticia');
-  const not = tidas.length ? { itens: tidas } : await noticias(nomes(p)[0]);
+  const not = tidas.length ? { itens: tidas } : process.env.SEM_NOTICIAS ? { itens: [], erro: 'não consultadas (limite do serviço)' } : await noticias(nomes(p)[0]);
   const lit = await literatura(nomes(p), ALVO - not.itens.length);
   const fontes = [...not.itens, ...lit.itens];
   const erros = [not.erro && `noticias: ${not.erro}`, lit.erro && `literatura: ${lit.erro}`].filter(Boolean);

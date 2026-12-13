@@ -1,98 +1,1517 @@
 {
-  "hipertensao": [
-    {"tipo": "livro", "titulo": "Goodman & Gilman - Bases Farmacológicas (acervo local)", "autores": "Goodman & Gilman", "ano": "n.i.", "onde": "acervo local; editora não identificada", "url": null, "nota": "Acervo p.93: lista os fármacos usados para tratar hipertensão, como bloqueadores beta, inibidor direto da renina e inibidores da ECA."},
-    {"tipo": "livro", "titulo": "Goodman & Gilman - Bases Farmacológicas (acervo local)", "autores": "Goodman & Gilman", "ano": "n.i.", "onde": "acervo local; editora não identificada", "url": null, "nota": "Acervo p.94: diz que a escolha do tratamento depende das causas da hipertensão, efeitos adversos, eficácia e custo."},
-    {"tipo": "livro", "titulo": "Goodman & Gilman - Bases Farmacológicas (acervo local)", "autores": "Goodman & Gilman", "ano": "n.i.", "onde": "acervo local; editora não identificada", "url": null, "nota": "Acervo p.83: bloqueadores de canal de cálcio (nifedipino, diltiazem, verapamil) são vasodilatadores usados na hipertensão."},
-    {"tipo": "artigo", "titulo": "Treatment of Hypertension: A Review.", "autores": "Carey RM, Moran AE, Whelton PK", "ano": "2022", "onde": "JAMA", "url": "https://doi.org/10.1001/jama.2022.19590", "nota": "Revisão recente sobre o tratamento da hipertensão."},
-    {"tipo": "artigo", "titulo": "Role of inflammation, immunity, and oxidative stress in hypertension: New insights and potential therapeutic targets.", "autores": "Zhang Z et al.", "ano": "2022", "onde": "Frontiers in Immunology", "url": "https://doi.org/10.3389/fimmu.2022.1098725", "nota": "Revisão sobre inflamação, imunidade e estresse oxidativo como alvos na hipertensão."},
-    {"tipo": "artigo", "titulo": "Immune and inflammatory mechanisms in hypertension.", "autores": "Guzik TJ, Nosalski R, Maffia P, Drummond GR", "ano": "2024", "onde": "Nature Reviews Cardiology", "url": "https://doi.org/10.1038/s41569-023-00964-1", "nota": "Revisão sobre os mecanismos imunes e inflamatórios da hipertensão."},
-    {"tipo": "artigo", "titulo": "Sex Differences in the Prevalence, Outcomes and Management of Hypertension.", "autores": "Connelly PJ, Currie G, Delles C", "ano": "2022", "onde": "Current Hypertension Reports", "url": "https://doi.org/10.1007/s11906-022-01183-8", "nota": "Revisão sobre diferenças entre sexos na prevalência, desfechos e manejo da hipertensão."},
-    {"tipo": "tese", "titulo": "Associação entre zumbido e hipertensão arterial", "autores": "Figueiredo, Ricardo Rodrigues", "ano": "n.i.", "onde": "UNIFESP (registro BDTD/Sucupira)", "url": "https://sucupira.capes.gov.br/sucupira/public/consultas/coleta/trabalhoConclusao/viewTrabalhoConclusao.jsf?popup=true&id_trabalho=2945042", "nota": "Tese que investiga a relação entre zumbido e hipertensão arterial."},
-    {"tipo": "tese", "titulo": "Microcirculação e biomarcadores em indivíduos com hipertensão arterial resistente, hipertensão leve a moderada e em normotensos", "autores": "Junqueira, Camillo de Léllis Carneiro", "ano": "n.i.", "onde": "UERJ (registro BDTD)", "url": "http://www.bdtd.uerj.br/handle/1/8598", "nota": "Tese que compara microcirculação e biomarcadores entre graus de hipertensão e normotensos."},
-    {"tipo": "dissertacao", "titulo": "Hipertensão arterial e déficit cognitivo", "autores": "Dias, Eros da Mota", "ano": "n.i.", "onde": "FAMERP (registro BDTD)", "url": "http://bdtd.famerp.br/handle/tede/155", "nota": "Dissertação sobre a relação entre hipertensão arterial e déficit cognitivo."},
-    {"tipo": "dissertacao", "titulo": "Adesão ao tratamento de portadores de hipertensão arterial", "autores": "Ribeiro, Erivanea Garcia", "ano": "n.i.", "onde": "PUC Goiás (registro BDTD)", "url": "https://tede2.pucgoias.edu.br/handle/tede/2032", "nota": "Dissertação sobre a adesão de pessoas com hipertensão ao tratamento."},
-    {"tipo": "patente", "titulo": "guanetidina para uso no tratamento da hipertensão e sistema de tratamento de", "autores": "Titular: Mercator Medsystems, Inc.", "ano": "2020", "onde": "Google Patents, BRPI1015460A2", "url": "https://patents.google.com/patent/BRPI1015460A2/pt", "nota": "Patente não comprova eficácia; registra apenas a proteção de uma tecnologia para tratar hipertensão."}
-  ],
-  "diabetes-tipo-2": [
-    {"tipo": "livro", "titulo": "Biologia Molecular da Célula - 6ª edição (acervo local)", "autores": "Bruce Alberts", "ano": "n.i.", "onde": "acervo local; editora não identificada", "url": null, "nota": "Acervo p.562: ressalta a importância da insulina e a relação entre sua ausência e o diabetes."},
-    {"tipo": "artigo", "titulo": "Management of Hyperglycemia in Type 2 Diabetes, 2022. A Consensus Report by the American Diabetes Association (ADA) and the European Association for the Study of Diabetes (EASD).", "autores": "Davies MJ et al.", "ano": "2022", "onde": "Diabetes Care", "url": "https://doi.org/10.2337/dci22-0034", "nota": "Consenso internacional sobre o manejo da hiperglicemia no diabetes tipo 2."},
-    {"tipo": "artigo", "titulo": "Type 2 diabetes.", "autores": "Ahmad E, Lim S, Lamptey R, Webb DR, Davies MJ", "ano": "2022", "onde": "The Lancet", "url": "https://doi.org/10.1016/s0140-6736(22)01655-5", "nota": "Revisão geral sobre o diabetes tipo 2."},
-    {"tipo": "artigo", "titulo": "Type 2 diabetes mellitus in adults: pathogenesis, prevention and therapy.", "autores": "Lu X et al.", "ano": "2024", "onde": "Signal Transduction and Targeted Therapy", "url": "https://doi.org/10.1038/s41392-024-01951-9", "nota": "Revisão sobre a fisiopatologia, a prevenção e o tratamento do diabetes tipo 2 em adultos."},
-    {"tipo": "artigo", "titulo": "Comprehensive Management of Cardiovascular Risk Factors for Adults With Type 2 Diabetes: A Scientific Statement From the American Heart Association.", "autores": "Joseph JJ et al.", "ano": "2022", "onde": "Circulation", "url": "https://doi.org/10.1161/cir.0000000000001040", "nota": "Declaração científica sobre o controle de fatores de risco cardiovascular em adultos com diabetes tipo 2."},
-    {"tipo": "tese", "titulo": "Diagnóstico de neuropatia no diabetes mellitus tipo 2 e no pré-diabetes", "autores": "Balbinot, Luciane Fachin", "ano": "n.i.", "onde": "UFRGS (registro BDTD)", "url": "http://hdl.handle.net/10183/79515", "nota": "Tese sobre o diagnóstico de neuropatia em pessoas com diabetes tipo 2 e pré-diabetes."},
-    {"tipo": "dissertacao", "titulo": "Diabetes mellitus tipo 2 e depressão: uma perspectiva psiconeuroimunológica", "autores": "Freitas, Caio Mendes de", "ano": "n.i.", "onde": "UFJF (registro BDTD)", "url": "https://repositorio.ufjf.br/jspui/handle/ufjf/6838", "nota": "Dissertação sobre a relação entre diabetes tipo 2 e depressão."},
-    {"tipo": "dissertacao", "titulo": "Prevalência de polineuropatia diabética e suas associações entre pacientes diabéticos tipo 2", "autores": "Tres, Glaucia Sarturi", "ano": "n.i.", "onde": "UFRGS (registro BDTD)", "url": "http://hdl.handle.net/10183/6803", "nota": "Dissertação sobre a prevalência de polineuropatia diabética em pacientes com diabetes tipo 2."},
-    {"tipo": "dissertacao", "titulo": "Fatores de risco para diabetes mellitus tipo 2", "autores": "Cândido, José Auricélio Bernardo", "ano": "n.i.", "onde": "UECE (registro BDTD)", "url": "https://siduece.uece.br/siduece/trabalhoAcademicoPublico.jsf?id=88785", "nota": "Dissertação sobre fatores de risco associados ao diabetes tipo 2."},
-    {"tipo": "patente", "titulo": "composição e método para tratamento de diabetes", "autores": "Titular: Biokier Inc", "ano": "2021", "onde": "Google Patents, BRPI1006145B1", "url": "https://patents.google.com/patent/BRPI1006145B1/pt", "nota": "Patente não comprova eficácia; registra apenas a proteção de uma composição para tratamento de diabetes."}
-  ],
-  "dislipidemia": [
-    {"tipo": "livro", "titulo": "Goodman & Gilman - Bases Farmacológicas (acervo local)", "autores": "Goodman & Gilman", "ano": "n.i.", "onde": "acervo local; editora não identificada", "url": null, "nota": "Acervo p.22 (sumário): o capítulo 31 trata da terapia farmacológica para hipercolesterolemia e dislipidemia."},
-    {"tipo": "livro", "titulo": "Goodman & Gilman - Bases Farmacológicas (acervo local)", "autores": "Goodman & Gilman", "ano": "n.i.", "onde": "acervo local; editora não identificada", "url": null, "nota": "Acervo p.339: alguns betabloqueadores melhoram o perfil lipídico de pacientes com dislipidemia."},
-    {"tipo": "livro", "titulo": "Goodman & Gilman - Bases Farmacológicas (acervo local)", "autores": "Goodman & Gilman", "ano": "n.i.", "onde": "acervo local; editora não identificada", "url": null, "nota": "Acervo p.447: antipsicóticos atípicos podem causar dislipidemia como efeito metabólico adverso."},
-    {"tipo": "artigo", "titulo": "A Modern Approach to Dyslipidemia.", "autores": "Berberich AJ, Hegele RA", "ano": "2022", "onde": "Endocrine Reviews", "url": "https://doi.org/10.1210/endrev/bnab037", "nota": "Revisão atual sobre a abordagem da dislipidemia."},
-    {"tipo": "artigo", "titulo": "Non-HDL-cholesterol in dyslipidemia: Review of the state-of-the-art literature and outlook.", "autores": "Raja V et al.", "ano": "2023", "onde": "Atherosclerosis", "url": "https://doi.org/10.1016/j.atherosclerosis.2023.117312", "nota": "Revisão sobre o colesterol não HDL na dislipidemia."},
-    {"tipo": "artigo", "titulo": "Obesity, dyslipidemia, and cardiovascular disease: A joint expert review from the Obesity Medicine Association and the National Lipid Association.", "autores": "Bays HE et al.", "ano": "2024", "onde": "Journal of Clinical Lipidology", "url": "https://doi.org/10.1016/j.jacl.2024.04.001", "nota": "Revisão conjunta sobre a relação entre obesidade, dislipidemia e doença cardiovascular."},
-    {"tipo": "artigo", "titulo": "Dyslipidemia.", "autores": "Arvanitis M, Lowenstein CJ", "ano": "2023", "onde": "Annals of Internal Medicine", "url": "https://doi.org/10.7326/aitc202306200", "nota": "Texto de revisão sobre a dislipidemia."},
-    {"tipo": "tese", "titulo": "Estudo sobre o metabolismo de lípides em maratonistas com e sem dislipidemia", "autores": "Boldrin, Thaiz Carolina Colognese", "ano": "n.i.", "onde": "USP (registro BDTD)", "url": null, "nota": "Tese que compara o metabolismo de lípides em maratonistas com e sem dislipidemia."},
-    {"tipo": "dissertacao", "titulo": "Determinantes de risco associados às dislipidemias em crianças", "autores": "Sousa, Ronyelle Alves de", "ano": "n.i.", "onde": "UECE (registro BDTD)", "url": "https://siduece.uece.br/siduece/trabalhoAcademicoPublico.jsf?id=89106", "nota": "Dissertação sobre fatores de risco associados à dislipidemia em crianças."},
-    {"tipo": "dissertacao", "titulo": "Treinamento físico e hiperóxia em dislipidêmicos com idade de 50 a 70 anos", "autores": "Martins, Amanda Simões", "ano": "n.i.", "onde": "UFSM (registro BDTD)", "url": "http://repositorio.ufsm.br/handle/1/21918", "nota": "Dissertação sobre o efeito do treinamento físico em pessoas com dislipidemia."},
-    {"tipo": "dissertacao", "titulo": "Dislipidemias em portadores de HIV/aids em uso de terapia antirretroviral", "autores": "Nery, Max Weyler", "ano": "n.i.", "onde": "UFG (registro BDTD)", "url": "http://repositorio.bc.ufg.br/tede/handle/tede/7787", "nota": "Dissertação sobre dislipidemias em pessoas com HIV/aids em uso de antirretrovirais."},
-    {"tipo": "patente", "titulo": "composições farmacêuticas para prevenir e/ou tratar dislipidemia e para", "autores": "Titular: Kowa Co", "ano": "2017", "onde": "Google Patents, BR112015006305A2", "url": "https://patents.google.com/patent/BR112015006305A2/pt", "nota": "Patente não comprova eficácia; registra apenas a proteção de composições para dislipidemia."},
-    {"tipo": "patente", "titulo": "tratamento de dislipidemia mista", "autores": "Titular: Gemphire Therapeutics Inc", "ano": "2019", "onde": "Google Patents, BR112018009238A8", "url": "https://patents.google.com/patent/BR112018009238A8/pt", "nota": "Patente não comprova eficácia; registra apenas a proteção de um tratamento para dislipidemia mista."}
-  ],
-  "dor-cronica": [
-    {"tipo": "livro", "titulo": "Goodman & Gilman - Bases Farmacológicas (acervo local)", "autores": "Goodman & Gilman", "ano": "n.i.", "onde": "acervo local; editora não identificada", "url": null, "nota": "Acervo p.531: a metadona tem como indicação principal o alívio da dor crônica."},
-    {"tipo": "livro", "titulo": "Goodman & Gilman - Bases Farmacológicas (acervo local)", "autores": "Goodman & Gilman", "ano": "n.i.", "onde": "acervo local; editora não identificada", "url": null, "nota": "Acervo p.537: descreve o tratamento da dor crônica com opioides espinais, com morfina lipossomal por até 48 h."},
-    {"tipo": "livro", "titulo": "Goodman & Gilman - Bases Farmacológicas (acervo local)", "autores": "Goodman & Gilman", "ano": "n.i.", "onde": "acervo local; editora não identificada", "url": null, "nota": "Acervo p.500: diz que tratar bem a causa de base, como a insuficiência cardíaca, pode resolver a insônia associada, e cita o tratamento da dor crônica."},
-    {"tipo": "artigo", "titulo": "Prevalence of Depression and Anxiety Among Adults With Chronic Pain: A Systematic Review and Meta-Analysis.", "autores": "Aaron RV et al.", "ano": "2025", "onde": "JAMA Network Open", "url": "https://doi.org/10.1001/jamanetworkopen.2025.0268", "nota": "Metanálise sobre a frequência de depressão e ansiedade em adultos com dor crônica."},
-    {"tipo": "artigo", "titulo": "Multimodal non-invasive non-pharmacological therapies for chronic pain: mechanisms and progress.", "autores": "Shi Y, Wu W", "ano": "2023", "onde": "BMC Medicine", "url": "https://doi.org/10.1186/s12916-023-03076-2", "nota": "Revisão sobre terapias não invasivas e não farmacológicas para dor crônica."},
-    {"tipo": "artigo", "titulo": "Inflammation in pathogenesis of chronic pain: Foe and friend.", "autores": "Fang XX et al.", "ano": "2023", "onde": "Molecular Pain", "url": "https://doi.org/10.1177/17448069231178176", "nota": "Revisão sobre o papel da inflamação na fisiopatologia da dor crônica."},
-    {"tipo": "artigo", "titulo": "Efficacy and safety of transcutaneous electrical nerve stimulation (TENS) for acute and chronic pain in adults: a systematic review and meta-analysis.", "autores": "Johnson MI et al.", "ano": "2022", "onde": "BMJ Open", "url": "https://doi.org/10.1136/bmjopen-2021-051073", "nota": "Revisão sistemática sobre eficácia e segurança da TENS para dor aguda e crônica."},
-    {"tipo": "dissertacao", "titulo": "A experiência dos trabalhadores com a dor crônica", "autores": "Pinto, Pollyanna Regina", "ano": "n.i.", "onde": "UNICAMP (registro BDTD)", "url": "https://hdl.handle.net/20.500.12733/1617592", "nota": "Dissertação sobre a vivência de trabalhadores que convivem com dor crônica."},
-    {"tipo": "dissertacao", "titulo": "Psicoterapia, corporeidade e dores crônicas", "autores": "Guimarães, Patricia Milhomens", "ano": "n.i.", "onde": "UnB (registro BDTD)", "url": "http://repositorio.unb.br/handle/10482/16949", "nota": "Dissertação sobre a abordagem psicoterápica e a corporeidade em dores crônicas."},
-    {"tipo": "dissertacao", "titulo": "Aspectos imunológicos de pacientes com dor crônica", "autores": "Miguel, Marcia de", "ano": "n.i.", "onde": "UFBA (registro BDTD)", "url": "http://repositorio.ufba.br/ri/handle/ri/20196", "nota": "Dissertação sobre aspectos imunológicos em pacientes com dor crônica."},
-    {"tipo": "dissertacao", "titulo": "Análise proteômica de indivíduos com dor crônica", "autores": "Alencar Filho, José Flávio", "ano": "n.i.", "onde": "UNIFOR (registro BDTD)", "url": "https://uol.unifor.br/auth-sophia/exibicao/16562", "nota": "Dissertação com análise proteômica em indivíduos com dor crônica."},
-    {"tipo": "patente", "titulo": "dispositivos de liberação de droga transmucosa para uso em alívio de dor", "autores": "Titular: Biodelivery Sciences Int Inc", "ano": "2017", "onde": "Google Patents, BR112014015329A2", "url": "https://patents.google.com/patent/BR112014015329A2/pt", "nota": "Patente não comprova eficácia; registra apenas a proteção de dispositivos para alívio de dor."}
-  ],
-  "depressao": [
-    {"tipo": "livro", "titulo": "Biologia Molecular da Célula - 6ª edição (acervo local)", "autores": "Bruce Alberts", "ano": "n.i.", "onde": "acervo local; editora não identificada", "url": null, "nota": "Acervo p.668: a maioria dos fármacos para insônia, ansiedade, depressão e esquizofrenia atua nas sinapses."},
-    {"tipo": "artigo", "titulo": "Depression in young people.", "autores": "Thapar A, Eyre O, Patel V, Brent D", "ano": "2022", "onde": "The Lancet", "url": "https://doi.org/10.1016/s0140-6736(22)01012-1", "nota": "Revisão sobre a depressão em jovens."},
-    {"tipo": "artigo", "titulo": "Effect of exercise for depression: systematic review and network meta-analysis of randomised controlled trials.", "autores": "Noetel M et al.", "ano": "2024", "onde": "BMJ", "url": "https://doi.org/10.1136/bmj-2023-075847", "nota": "Revisão e metanálise em rede sobre o efeito do exercício na depressão."},
-    {"tipo": "artigo", "titulo": "The serotonin theory of depression: a systematic umbrella review of the evidence.", "autores": "Moncrieff J et al.", "ano": "2023", "onde": "Molecular Psychiatry", "url": "https://doi.org/10.1038/s41380-022-01661-0", "nota": "Revisão de revisões que avalia as evidências da teoria serotoninérgica da depressão."},
-    {"tipo": "artigo", "titulo": "Gut microbiota and its metabolites in depression: from pathogenesis to treatment.", "autores": "Liu L et al.", "ano": "2023", "onde": "EBioMedicine", "url": "https://doi.org/10.1016/j.ebiom.2023.104527", "nota": "Revisão sobre a microbiota intestinal e seus metabólitos na depressão."},
-    {"tipo": "tese", "titulo": "Revisitando a depressão", "autores": "Mendlowicz, Eliane", "ano": "n.i.", "onde": "PUC-Rio (registro BDTD)", "url": "https://www.maxwell.vrac.puc-rio.br/colecao.php?strSecao=resultado&nrSeq=4374&idi=1", "nota": "Tese que revisita o conceito de depressão."},
-    {"tipo": "dissertacao", "titulo": "Alterações cognitivas na depressão", "autores": "Zorzetto Filho, Dirceu", "ano": "n.i.", "onde": "UNICAMP (registro BDTD)", "url": "https://hdl.handle.net/20.500.12733/1588009", "nota": "Dissertação sobre alterações cognitivas associadas à depressão."},
-    {"tipo": "dissertacao", "titulo": "Avaliação de parâmetros bioquímicos em pacientes com depressão unipolar e depressão bipolar", "autores": "Aguiar, Bianca Wollenhaupt de", "ano": "n.i.", "onde": "UFRGS (registro BDTD)", "url": "http://hdl.handle.net/10183/37459", "nota": "Dissertação que compara parâmetros bioquímicos entre depressão unipolar e bipolar."},
-    {"tipo": "dissertacao", "titulo": "Arteterapia e depressão: efeitos da arteterapia como terapia complementar no tratamento da depressão em idosos", "autores": "Ciasca, Eliana Cecília", "ano": "n.i.", "onde": "USP (registro BDTD)", "url": null, "nota": "Dissertação sobre a arteterapia como terapia complementar para depressão em idosos."},
-    {"tipo": "patente", "titulo": "Escetamina para o tratamento de depressão", "autores": "Titular: Janssen Pharmaceuticals Inc", "ano": "2021", "onde": "Google Patents, BR112021017457A2", "url": "https://patents.google.com/patent/BR112021017457A2/pt", "nota": "Patente não comprova eficácia; registra apenas a proteção do uso de escetamina na depressão."},
-    {"tipo": "patente", "titulo": "5-metóxi-n,n-dimetiltriptamina (5-meo-dmt) para tratar depressão", "autores": "Titular: GH Research Ireland Limited", "ano": "2021", "onde": "Google Patents, BR112021016153A2", "url": "https://patents.google.com/patent/BR112021016153A2/pt", "nota": "Patente não comprova eficácia; registra apenas a proteção do uso de 5-MeO-DMT na depressão."}
-  ],
-  "asma": [
-    {"tipo": "livro", "titulo": "Goodman & Gilman - Bases Farmacológicas (acervo local)", "autores": "Goodman & Gilman", "ano": "n.i.", "onde": "acervo local; editora não identificada", "url": null, "nota": "Acervo p.309: um fármaco de forte ação broncodilatadora se torna mais evidente quando o músculo brônquico está contraído, como na asma brônquica."},
-    {"tipo": "livro", "titulo": "Goodman & Gilman - Bases Farmacológicas (acervo local)", "autores": "Goodman & Gilman", "ano": "n.i.", "onde": "acervo local; editora não identificada", "url": null, "nota": "Acervo p.305: os receptores do músculo liso brônquico são em grande parte do subtipo beta-2."},
-    {"tipo": "livro", "titulo": "Goodman & Gilman - Bases Farmacológicas (acervo local)", "autores": "Goodman & Gilman", "ano": "n.i.", "onde": "acervo local; editora não identificada", "url": null, "nota": "Acervo p.343: pede cautela com betabloqueadores em pacientes com asma brônquica."},
-    {"tipo": "artigo", "titulo": "Biologic Therapies for Severe Asthma.", "autores": "Brusselle GG, Koppelman GH", "ano": "2022", "onde": "New England Journal of Medicine", "url": "https://doi.org/10.1056/nejmra2032506", "nota": "Revisão sobre terapias biológicas para asma grave."},
-    {"tipo": "artigo", "titulo": "Asthma.", "autores": "Porsbjerg C, Melén E, Lehtimäki L, Shaw D", "ano": "2023", "onde": "The Lancet", "url": "https://doi.org/10.1016/s0140-6736(22)02125-0", "nota": "Revisão geral sobre a asma."},
-    {"tipo": "artigo", "titulo": "Global Initiative for Asthma Strategy 2021: executive summary and rationale for key changes.", "autores": "Reddel HK et al.", "ano": "2022", "onde": "European Respiratory Journal", "url": "https://doi.org/10.1183/13993003.02730-2021", "nota": "Resumo das mudanças-chave da estratégia GINA 2021 para asma."},
-    {"tipo": "artigo", "titulo": "Key recommendations for primary care from the 2022 Global Initiative for Asthma (GINA) update.", "autores": "Levy ML et al.", "ano": "2023", "onde": "npj Primary Care Respiratory Medicine", "url": "https://doi.org/10.1038/s41533-023-00330-1", "nota": "Recomendações da atualização GINA 2022 para a atenção primária."},
-    {"tipo": "tese", "titulo": "Eosinofilia sanguínea, gravidade e controle da asma na coorte de asma grave do PROAR", "autores": "Matos, Aline Silva e Lima", "ano": "n.i.", "onde": "UFBA (registro BDTD)", "url": "http://repositorio.ufba.br/ri/handle/ri/29111", "nota": "Tese sobre a relação entre eosinofilia, gravidade e controle da asma grave."},
-    {"tipo": "tese", "titulo": "Estudo sobre fatores de risco para a recorrência de ataques de asma e educação em asma", "autores": "Chagas, Gabriela Pimentel Pinheiro das", "ano": "n.i.", "onde": "UFBA (registro BDTD)", "url": "https://repositorio.ufba.br/handle/ri/38559", "nota": "Tese sobre fatores de risco para recorrência de crises de asma e educação em asma."},
-    {"tipo": "tese", "titulo": "Prevalência de asma e rinite e fatores associados à asma em escolares de Fortaleza", "autores": "Luna, Maria de Fátima Gomes de", "ano": "n.i.", "onde": "UFRGS (registro BDTD, conforme o código do repositório)", "url": "http://hdl.handle.net/10183/132106", "nota": "Tese sobre a prevalência de asma e fatores associados em escolares."},
-    {"tipo": "dissertacao", "titulo": "Asma na Gravidez: Revisão do Manejo e Validação do Teste de Controle da Asma", "autores": "Aguiar, Mauro Monteiro de", "ano": "n.i.", "onde": "UFPE (registro BDTD)", "url": "https://repositorio.ufpe.br/handle/123456789/10379", "nota": "Dissertação sobre o manejo da asma na gravidez e a validação de um teste de controle."},
-    {"tipo": "patente", "titulo": "processos de tratamento seletivo de asma usando antagonistas de IL-13", "autores": "Titular: Novartis AG", "ano": "2017", "onde": "Google Patents, BR112016023238A2", "url": "https://patents.google.com/patent/BR112016023238A2/pt", "nota": "Patente não comprova eficácia; registra apenas a proteção de um tratamento da asma com antagonistas de IL-13."},
-    {"tipo": "patente", "titulo": "métodos de tratamento seletivo da asma usando antagonistas de IL-17", "autores": "Titular: Novartis AG", "ano": "2020", "onde": "Google Patents, BR112019023141A2", "url": "https://patents.google.com/patent/BR112019023141A2/pt", "nota": "Patente não comprova eficácia; registra apenas a proteção de um tratamento da asma com antagonistas de IL-17."}
-  ],
-  "doenca-coronariana": [
-    {"tipo": "livro", "titulo": "Goodman & Gilman - Bases Farmacológicas (acervo local)", "autores": "Goodman & Gilman", "ano": "n.i.", "onde": "acervo local; editora não identificada", "url": null, "nota": "Acervo p.351: o atenolol pode ser usado para tratar hipertensão, doença coronariana, arritmias e angina."},
-    {"tipo": "livro", "titulo": "Goodman & Gilman - Bases Farmacológicas (acervo local)", "autores": "Goodman & Gilman", "ano": "n.i.", "onde": "acervo local; editora não identificada", "url": null, "nota": "Acervo p.435: antidepressivos tricíclicos limitam seu uso em pacientes com doença coronariana por efeitos sobre a condução cardíaca."},
-    {"tipo": "artigo", "titulo": "2021 ACC/AHA/SCAI Guideline for Coronary Artery Revascularization: Executive Summary: A Report of the American College of Cardiology/American Heart Association Joint Committee on Clinical Practice Guidelines.", "autores": "Lawton JS et al.", "ano": "2022", "onde": "Circulation", "url": "https://doi.org/10.1161/cir.0000000000001039", "nota": "Resumo da diretriz de revascularização miocárdica da doença arterial coronariana."},
-    {"tipo": "artigo", "titulo": "Exercise-based cardiac rehabilitation for coronary heart disease: a meta-analysis.", "autores": "Dibben GO et al.", "ano": "2023", "onde": "European Heart Journal", "url": "https://doi.org/10.1093/eurheartj/ehac747", "nota": "Metanálise sobre a reabilitação cardíaca com exercício na doença coronariana."},
-    {"tipo": "artigo", "titulo": "Acute coronary syndromes.", "autores": "Bergmark BA et al.", "ano": "2022", "onde": "The Lancet", "url": "https://doi.org/10.1016/s0140-6736(21)02391-6", "nota": "Revisão sobre as síndromes coronarianas agudas."},
-    {"tipo": "artigo", "titulo": "Coronary In-Stent Restenosis: JACC State-of-the-Art Review.", "autores": "Giustino G et al.", "ano": "2022", "onde": "Journal of the American College of Cardiology", "url": "https://doi.org/10.1016/j.jacc.2022.05.017", "nota": "Revisão sobre a reestenose intra-stent coronariana."},
-    {"tipo": "dissertacao", "titulo": "Associação entre bem-estar espiritual e doença arterial coronariana", "autores": "Armond, Rodrigo de Eston", "ano": "n.i.", "onde": "UNISA (registro BDTD)", "url": "http://dspace.unisa.br/handle/123456789/3020", "nota": "Dissertação sobre a relação entre bem-estar espiritual e doença arterial coronariana."},
-    {"tipo": "tese", "titulo": "Associação da doença arterial coronariana com marcadores genéticos", "autores": "Scartezini, Marileia", "ano": "n.i.", "onde": "UFPR (registro BDTD)", "url": "https://hdl.handle.net/1884/93541", "nota": "Tese sobre marcadores genéticos associados à doença arterial coronariana."},
-    {"tipo": "tese", "titulo": "Qualidade do sono em portadores de doença arterial coronariana crônica", "autores": "Espinheira, Patrícia Farias Sá", "ano": "n.i.", "onde": "UFS (registro BDTD)", "url": "https://ri.ufs.br/handle/riufs/3574", "nota": "Tese sobre a qualidade do sono em pessoas com doença arterial coronariana crônica."},
-    {"tipo": "dissertacao", "titulo": "Associação entre polimorfismos da mieloperoxidase e gravidade da doença arterial coronariana", "autores": "Wainstein, Rodrigo Vugman", "ano": "n.i.", "onde": "UFRGS (registro BDTD)", "url": "http://hdl.handle.net/10183/14672", "nota": "Dissertação sobre polimorfismos da mieloperoxidase e a gravidade da doença coronariana."},
-    {"tipo": "patente", "titulo": "Uso de uma anexina a5 recombinante, e stent de eluição de fármaco", "autores": "Titular: Athera Biotechnologies AB", "ano": "2022", "onde": "Google Patents, BRPI0908194B1", "url": "https://patents.google.com/patent/BRPI0908194B1/pt", "nota": "Patente não comprova eficácia; registra apenas a proteção de um stent de eluição de fármaco com anexina a5."}
-  ]
+ "hipertensao": [
+  {
+   "tipo": "livro",
+   "titulo": "Goodman & Gilman - Bases Farmacológicas (acervo local)",
+   "autores": "Goodman & Gilman",
+   "ano": "n.i.",
+   "onde": "acervo local; editora não identificada",
+   "url": null,
+   "nota": "Acervo p.93: lista os fármacos usados para tratar hipertensão, como bloqueadores beta, inibidor direto da renina e inibidores da ECA."
+  },
+  {
+   "tipo": "livro",
+   "titulo": "Goodman & Gilman - Bases Farmacológicas (acervo local)",
+   "autores": "Goodman & Gilman",
+   "ano": "n.i.",
+   "onde": "acervo local; editora não identificada",
+   "url": null,
+   "nota": "Acervo p.94: diz que a escolha do tratamento depende das causas da hipertensão, efeitos adversos, eficácia e custo."
+  },
+  {
+   "tipo": "livro",
+   "titulo": "Goodman & Gilman - Bases Farmacológicas (acervo local)",
+   "autores": "Goodman & Gilman",
+   "ano": "n.i.",
+   "onde": "acervo local; editora não identificada",
+   "url": null,
+   "nota": "Acervo p.83: bloqueadores de canal de cálcio (nifedipino, diltiazem, verapamil) são vasodilatadores usados na hipertensão."
+  },
+  {
+   "tipo": "artigo",
+   "titulo": "Treatment of Hypertension: A Review.",
+   "autores": "Carey RM, Moran AE, Whelton PK",
+   "ano": "2022",
+   "onde": "JAMA",
+   "url": "https://doi.org/10.1001/jama.2022.19590",
+   "nota": "Revisão recente sobre o tratamento da hipertensão."
+  },
+  {
+   "tipo": "artigo",
+   "titulo": "Role of inflammation, immunity, and oxidative stress in hypertension: New insights and potential therapeutic targets.",
+   "autores": "Zhang Z et al.",
+   "ano": "2022",
+   "onde": "Frontiers in Immunology",
+   "url": "https://doi.org/10.3389/fimmu.2022.1098725",
+   "nota": "Revisão sobre inflamação, imunidade e estresse oxidativo como alvos na hipertensão."
+  },
+  {
+   "tipo": "artigo",
+   "titulo": "Immune and inflammatory mechanisms in hypertension.",
+   "autores": "Guzik TJ, Nosalski R, Maffia P, Drummond GR",
+   "ano": "2024",
+   "onde": "Nature Reviews Cardiology",
+   "url": "https://doi.org/10.1038/s41569-023-00964-1",
+   "nota": "Revisão sobre os mecanismos imunes e inflamatórios da hipertensão."
+  },
+  {
+   "tipo": "artigo",
+   "titulo": "Sex Differences in the Prevalence, Outcomes and Management of Hypertension.",
+   "autores": "Connelly PJ, Currie G, Delles C",
+   "ano": "2022",
+   "onde": "Current Hypertension Reports",
+   "url": "https://doi.org/10.1007/s11906-022-01183-8",
+   "nota": "Revisão sobre diferenças entre sexos na prevalência, desfechos e manejo da hipertensão."
+  },
+  {
+   "tipo": "tese",
+   "titulo": "Associação entre zumbido e hipertensão arterial",
+   "autores": "Figueiredo, Ricardo Rodrigues",
+   "ano": "n.i.",
+   "onde": "UNIFESP (registro BDTD/Sucupira)",
+   "url": "https://sucupira.capes.gov.br/sucupira/public/consultas/coleta/trabalhoConclusao/viewTrabalhoConclusao.jsf?popup=true&id_trabalho=2945042",
+   "nota": "Tese que investiga a relação entre zumbido e hipertensão arterial."
+  },
+  {
+   "tipo": "tese",
+   "titulo": "Microcirculação e biomarcadores em indivíduos com hipertensão arterial resistente, hipertensão leve a moderada e em normotensos",
+   "autores": "Junqueira, Camillo de Léllis Carneiro",
+   "ano": "n.i.",
+   "onde": "UERJ (registro BDTD)",
+   "url": "http://www.bdtd.uerj.br/handle/1/8598",
+   "nota": "Tese que compara microcirculação e biomarcadores entre graus de hipertensão e normotensos."
+  },
+  {
+   "tipo": "dissertacao",
+   "titulo": "Hipertensão arterial e déficit cognitivo",
+   "autores": "Dias, Eros da Mota",
+   "ano": "n.i.",
+   "onde": "FAMERP (registro BDTD)",
+   "url": "http://bdtd.famerp.br/handle/tede/155",
+   "nota": "Dissertação sobre a relação entre hipertensão arterial e déficit cognitivo."
+  },
+  {
+   "tipo": "dissertacao",
+   "titulo": "Adesão ao tratamento de portadores de hipertensão arterial",
+   "autores": "Ribeiro, Erivanea Garcia",
+   "ano": "n.i.",
+   "onde": "PUC Goiás (registro BDTD)",
+   "url": "https://tede2.pucgoias.edu.br/handle/tede/2032",
+   "nota": "Dissertação sobre a adesão de pessoas com hipertensão ao tratamento."
+  },
+  {
+   "tipo": "patente",
+   "titulo": "guanetidina para uso no tratamento da hipertensão e sistema de tratamento de",
+   "autores": "Titular: Mercator Medsystems, Inc.",
+   "ano": "2020",
+   "onde": "Google Patents, BRPI1015460A2",
+   "url": "https://patents.google.com/patent/BRPI1015460A2/pt",
+   "nota": "Patente não comprova eficácia; registra apenas a proteção de uma tecnologia para tratar hipertensão."
+  }
+ ],
+ "diabetes-tipo-2": [
+  {
+   "tipo": "livro",
+   "titulo": "Biologia Molecular da Célula - 6ª edição (acervo local)",
+   "autores": "Bruce Alberts",
+   "ano": "n.i.",
+   "onde": "acervo local; editora não identificada",
+   "url": null,
+   "nota": "Acervo p.562: ressalta a importância da insulina e a relação entre sua ausência e o diabetes."
+  },
+  {
+   "tipo": "artigo",
+   "titulo": "Management of Hyperglycemia in Type 2 Diabetes, 2022. A Consensus Report by the American Diabetes Association (ADA) and the European Association for the Study of Diabetes (EASD).",
+   "autores": "Davies MJ et al.",
+   "ano": "2022",
+   "onde": "Diabetes Care",
+   "url": "https://doi.org/10.2337/dci22-0034",
+   "nota": "Consenso internacional sobre o manejo da hiperglicemia no diabetes tipo 2."
+  },
+  {
+   "tipo": "artigo",
+   "titulo": "Type 2 diabetes.",
+   "autores": "Ahmad E, Lim S, Lamptey R, Webb DR, Davies MJ",
+   "ano": "2022",
+   "onde": "The Lancet",
+   "url": "https://doi.org/10.1016/s0140-6736(22)01655-5",
+   "nota": "Revisão geral sobre o diabetes tipo 2."
+  },
+  {
+   "tipo": "artigo",
+   "titulo": "Type 2 diabetes mellitus in adults: pathogenesis, prevention and therapy.",
+   "autores": "Lu X et al.",
+   "ano": "2024",
+   "onde": "Signal Transduction and Targeted Therapy",
+   "url": "https://doi.org/10.1038/s41392-024-01951-9",
+   "nota": "Revisão sobre a fisiopatologia, a prevenção e o tratamento do diabetes tipo 2 em adultos."
+  },
+  {
+   "tipo": "artigo",
+   "titulo": "Comprehensive Management of Cardiovascular Risk Factors for Adults With Type 2 Diabetes: A Scientific Statement From the American Heart Association.",
+   "autores": "Joseph JJ et al.",
+   "ano": "2022",
+   "onde": "Circulation",
+   "url": "https://doi.org/10.1161/cir.0000000000001040",
+   "nota": "Declaração científica sobre o controle de fatores de risco cardiovascular em adultos com diabetes tipo 2."
+  },
+  {
+   "tipo": "tese",
+   "titulo": "Diagnóstico de neuropatia no diabetes mellitus tipo 2 e no pré-diabetes",
+   "autores": "Balbinot, Luciane Fachin",
+   "ano": "n.i.",
+   "onde": "UFRGS (registro BDTD)",
+   "url": "http://hdl.handle.net/10183/79515",
+   "nota": "Tese sobre o diagnóstico de neuropatia em pessoas com diabetes tipo 2 e pré-diabetes."
+  },
+  {
+   "tipo": "dissertacao",
+   "titulo": "Diabetes mellitus tipo 2 e depressão: uma perspectiva psiconeuroimunológica",
+   "autores": "Freitas, Caio Mendes de",
+   "ano": "n.i.",
+   "onde": "UFJF (registro BDTD)",
+   "url": "https://repositorio.ufjf.br/jspui/handle/ufjf/6838",
+   "nota": "Dissertação sobre a relação entre diabetes tipo 2 e depressão."
+  },
+  {
+   "tipo": "dissertacao",
+   "titulo": "Prevalência de polineuropatia diabética e suas associações entre pacientes diabéticos tipo 2",
+   "autores": "Tres, Glaucia Sarturi",
+   "ano": "n.i.",
+   "onde": "UFRGS (registro BDTD)",
+   "url": "http://hdl.handle.net/10183/6803",
+   "nota": "Dissertação sobre a prevalência de polineuropatia diabética em pacientes com diabetes tipo 2."
+  },
+  {
+   "tipo": "dissertacao",
+   "titulo": "Fatores de risco para diabetes mellitus tipo 2",
+   "autores": "Cândido, José Auricélio Bernardo",
+   "ano": "n.i.",
+   "onde": "UECE (registro BDTD)",
+   "url": "https://siduece.uece.br/siduece/trabalhoAcademicoPublico.jsf?id=88785",
+   "nota": "Dissertação sobre fatores de risco associados ao diabetes tipo 2."
+  },
+  {
+   "tipo": "patente",
+   "titulo": "composição e método para tratamento de diabetes",
+   "autores": "Titular: Biokier Inc",
+   "ano": "2021",
+   "onde": "Google Patents, BRPI1006145B1",
+   "url": "https://patents.google.com/patent/BRPI1006145B1/pt",
+   "nota": "Patente não comprova eficácia; registra apenas a proteção de uma composição para tratamento de diabetes."
+  }
+ ],
+ "dislipidemia": [
+  {
+   "tipo": "livro",
+   "titulo": "Goodman & Gilman - Bases Farmacológicas (acervo local)",
+   "autores": "Goodman & Gilman",
+   "ano": "n.i.",
+   "onde": "acervo local; editora não identificada",
+   "url": null,
+   "nota": "Acervo p.22 (sumário): o capítulo 31 trata da terapia farmacológica para hipercolesterolemia e dislipidemia."
+  },
+  {
+   "tipo": "livro",
+   "titulo": "Goodman & Gilman - Bases Farmacológicas (acervo local)",
+   "autores": "Goodman & Gilman",
+   "ano": "n.i.",
+   "onde": "acervo local; editora não identificada",
+   "url": null,
+   "nota": "Acervo p.339: alguns betabloqueadores melhoram o perfil lipídico de pacientes com dislipidemia."
+  },
+  {
+   "tipo": "livro",
+   "titulo": "Goodman & Gilman - Bases Farmacológicas (acervo local)",
+   "autores": "Goodman & Gilman",
+   "ano": "n.i.",
+   "onde": "acervo local; editora não identificada",
+   "url": null,
+   "nota": "Acervo p.447: antipsicóticos atípicos podem causar dislipidemia como efeito metabólico adverso."
+  },
+  {
+   "tipo": "artigo",
+   "titulo": "A Modern Approach to Dyslipidemia.",
+   "autores": "Berberich AJ, Hegele RA",
+   "ano": "2022",
+   "onde": "Endocrine Reviews",
+   "url": "https://doi.org/10.1210/endrev/bnab037",
+   "nota": "Revisão atual sobre a abordagem da dislipidemia."
+  },
+  {
+   "tipo": "artigo",
+   "titulo": "Non-HDL-cholesterol in dyslipidemia: Review of the state-of-the-art literature and outlook.",
+   "autores": "Raja V et al.",
+   "ano": "2023",
+   "onde": "Atherosclerosis",
+   "url": "https://doi.org/10.1016/j.atherosclerosis.2023.117312",
+   "nota": "Revisão sobre o colesterol não HDL na dislipidemia."
+  },
+  {
+   "tipo": "artigo",
+   "titulo": "Obesity, dyslipidemia, and cardiovascular disease: A joint expert review from the Obesity Medicine Association and the National Lipid Association.",
+   "autores": "Bays HE et al.",
+   "ano": "2024",
+   "onde": "Journal of Clinical Lipidology",
+   "url": "https://doi.org/10.1016/j.jacl.2024.04.001",
+   "nota": "Revisão conjunta sobre a relação entre obesidade, dislipidemia e doença cardiovascular."
+  },
+  {
+   "tipo": "artigo",
+   "titulo": "Dyslipidemia.",
+   "autores": "Arvanitis M, Lowenstein CJ",
+   "ano": "2023",
+   "onde": "Annals of Internal Medicine",
+   "url": "https://doi.org/10.7326/aitc202306200",
+   "nota": "Texto de revisão sobre a dislipidemia."
+  },
+  {
+   "tipo": "tese",
+   "titulo": "Estudo sobre o metabolismo de lípides em maratonistas com e sem dislipidemia",
+   "autores": "Boldrin, Thaiz Carolina Colognese",
+   "ano": "n.i.",
+   "onde": "USP (registro BDTD)",
+   "url": null,
+   "nota": "Tese que compara o metabolismo de lípides em maratonistas com e sem dislipidemia."
+  },
+  {
+   "tipo": "dissertacao",
+   "titulo": "Determinantes de risco associados às dislipidemias em crianças",
+   "autores": "Sousa, Ronyelle Alves de",
+   "ano": "n.i.",
+   "onde": "UECE (registro BDTD)",
+   "url": "https://siduece.uece.br/siduece/trabalhoAcademicoPublico.jsf?id=89106",
+   "nota": "Dissertação sobre fatores de risco associados à dislipidemia em crianças."
+  },
+  {
+   "tipo": "dissertacao",
+   "titulo": "Treinamento físico e hiperóxia em dislipidêmicos com idade de 50 a 70 anos",
+   "autores": "Martins, Amanda Simões",
+   "ano": "n.i.",
+   "onde": "UFSM (registro BDTD)",
+   "url": "http://repositorio.ufsm.br/handle/1/21918",
+   "nota": "Dissertação sobre o efeito do treinamento físico em pessoas com dislipidemia."
+  },
+  {
+   "tipo": "dissertacao",
+   "titulo": "Dislipidemias em portadores de HIV/aids em uso de terapia antirretroviral",
+   "autores": "Nery, Max Weyler",
+   "ano": "n.i.",
+   "onde": "UFG (registro BDTD)",
+   "url": "http://repositorio.bc.ufg.br/tede/handle/tede/7787",
+   "nota": "Dissertação sobre dislipidemias em pessoas com HIV/aids em uso de antirretrovirais."
+  },
+  {
+   "tipo": "patente",
+   "titulo": "composições farmacêuticas para prevenir e/ou tratar dislipidemia e para",
+   "autores": "Titular: Kowa Co",
+   "ano": "2017",
+   "onde": "Google Patents, BR112015006305A2",
+   "url": "https://patents.google.com/patent/BR112015006305A2/pt",
+   "nota": "Patente não comprova eficácia; registra apenas a proteção de composições para dislipidemia."
+  },
+  {
+   "tipo": "patente",
+   "titulo": "tratamento de dislipidemia mista",
+   "autores": "Titular: Gemphire Therapeutics Inc",
+   "ano": "2019",
+   "onde": "Google Patents, BR112018009238A8",
+   "url": "https://patents.google.com/patent/BR112018009238A8/pt",
+   "nota": "Patente não comprova eficácia; registra apenas a proteção de um tratamento para dislipidemia mista."
+  }
+ ],
+ "dor-cronica": [
+  {
+   "tipo": "livro",
+   "titulo": "Goodman & Gilman - Bases Farmacológicas (acervo local)",
+   "autores": "Goodman & Gilman",
+   "ano": "n.i.",
+   "onde": "acervo local; editora não identificada",
+   "url": null,
+   "nota": "Acervo p.531: a metadona tem como indicação principal o alívio da dor crônica."
+  },
+  {
+   "tipo": "livro",
+   "titulo": "Goodman & Gilman - Bases Farmacológicas (acervo local)",
+   "autores": "Goodman & Gilman",
+   "ano": "n.i.",
+   "onde": "acervo local; editora não identificada",
+   "url": null,
+   "nota": "Acervo p.537: descreve o tratamento da dor crônica com opioides espinais, com morfina lipossomal por até 48 h."
+  },
+  {
+   "tipo": "livro",
+   "titulo": "Goodman & Gilman - Bases Farmacológicas (acervo local)",
+   "autores": "Goodman & Gilman",
+   "ano": "n.i.",
+   "onde": "acervo local; editora não identificada",
+   "url": null,
+   "nota": "Acervo p.500: diz que tratar bem a causa de base, como a insuficiência cardíaca, pode resolver a insônia associada, e cita o tratamento da dor crônica."
+  },
+  {
+   "tipo": "artigo",
+   "titulo": "Prevalence of Depression and Anxiety Among Adults With Chronic Pain: A Systematic Review and Meta-Analysis.",
+   "autores": "Aaron RV et al.",
+   "ano": "2025",
+   "onde": "JAMA Network Open",
+   "url": "https://doi.org/10.1001/jamanetworkopen.2025.0268",
+   "nota": "Metanálise sobre a frequência de depressão e ansiedade em adultos com dor crônica."
+  },
+  {
+   "tipo": "artigo",
+   "titulo": "Multimodal non-invasive non-pharmacological therapies for chronic pain: mechanisms and progress.",
+   "autores": "Shi Y, Wu W",
+   "ano": "2023",
+   "onde": "BMC Medicine",
+   "url": "https://doi.org/10.1186/s12916-023-03076-2",
+   "nota": "Revisão sobre terapias não invasivas e não farmacológicas para dor crônica."
+  },
+  {
+   "tipo": "artigo",
+   "titulo": "Inflammation in pathogenesis of chronic pain: Foe and friend.",
+   "autores": "Fang XX et al.",
+   "ano": "2023",
+   "onde": "Molecular Pain",
+   "url": "https://doi.org/10.1177/17448069231178176",
+   "nota": "Revisão sobre o papel da inflamação na fisiopatologia da dor crônica."
+  },
+  {
+   "tipo": "artigo",
+   "titulo": "Efficacy and safety of transcutaneous electrical nerve stimulation (TENS) for acute and chronic pain in adults: a systematic review and meta-analysis.",
+   "autores": "Johnson MI et al.",
+   "ano": "2022",
+   "onde": "BMJ Open",
+   "url": "https://doi.org/10.1136/bmjopen-2021-051073",
+   "nota": "Revisão sistemática sobre eficácia e segurança da TENS para dor aguda e crônica."
+  },
+  {
+   "tipo": "dissertacao",
+   "titulo": "A experiência dos trabalhadores com a dor crônica",
+   "autores": "Pinto, Pollyanna Regina",
+   "ano": "n.i.",
+   "onde": "UNICAMP (registro BDTD)",
+   "url": "https://hdl.handle.net/20.500.12733/1617592",
+   "nota": "Dissertação sobre a vivência de trabalhadores que convivem com dor crônica."
+  },
+  {
+   "tipo": "dissertacao",
+   "titulo": "Psicoterapia, corporeidade e dores crônicas",
+   "autores": "Guimarães, Patricia Milhomens",
+   "ano": "n.i.",
+   "onde": "UnB (registro BDTD)",
+   "url": "http://repositorio.unb.br/handle/10482/16949",
+   "nota": "Dissertação sobre a abordagem psicoterápica e a corporeidade em dores crônicas."
+  },
+  {
+   "tipo": "dissertacao",
+   "titulo": "Aspectos imunológicos de pacientes com dor crônica",
+   "autores": "Miguel, Marcia de",
+   "ano": "n.i.",
+   "onde": "UFBA (registro BDTD)",
+   "url": "http://repositorio.ufba.br/ri/handle/ri/20196",
+   "nota": "Dissertação sobre aspectos imunológicos em pacientes com dor crônica."
+  },
+  {
+   "tipo": "dissertacao",
+   "titulo": "Análise proteômica de indivíduos com dor crônica",
+   "autores": "Alencar Filho, José Flávio",
+   "ano": "n.i.",
+   "onde": "UNIFOR (registro BDTD)",
+   "url": "https://uol.unifor.br/auth-sophia/exibicao/16562",
+   "nota": "Dissertação com análise proteômica em indivíduos com dor crônica."
+  },
+  {
+   "tipo": "patente",
+   "titulo": "dispositivos de liberação de droga transmucosa para uso em alívio de dor",
+   "autores": "Titular: Biodelivery Sciences Int Inc",
+   "ano": "2017",
+   "onde": "Google Patents, BR112014015329A2",
+   "url": "https://patents.google.com/patent/BR112014015329A2/pt",
+   "nota": "Patente não comprova eficácia; registra apenas a proteção de dispositivos para alívio de dor."
+  }
+ ],
+ "depressao": [
+  {
+   "tipo": "livro",
+   "titulo": "Biologia Molecular da Célula - 6ª edição (acervo local)",
+   "autores": "Bruce Alberts",
+   "ano": "n.i.",
+   "onde": "acervo local; editora não identificada",
+   "url": null,
+   "nota": "Acervo p.668: a maioria dos fármacos para insônia, ansiedade, depressão e esquizofrenia atua nas sinapses."
+  },
+  {
+   "tipo": "artigo",
+   "titulo": "Depression in young people.",
+   "autores": "Thapar A, Eyre O, Patel V, Brent D",
+   "ano": "2022",
+   "onde": "The Lancet",
+   "url": "https://doi.org/10.1016/s0140-6736(22)01012-1",
+   "nota": "Revisão sobre a depressão em jovens."
+  },
+  {
+   "tipo": "artigo",
+   "titulo": "Effect of exercise for depression: systematic review and network meta-analysis of randomised controlled trials.",
+   "autores": "Noetel M et al.",
+   "ano": "2024",
+   "onde": "BMJ",
+   "url": "https://doi.org/10.1136/bmj-2023-075847",
+   "nota": "Revisão e metanálise em rede sobre o efeito do exercício na depressão."
+  },
+  {
+   "tipo": "artigo",
+   "titulo": "The serotonin theory of depression: a systematic umbrella review of the evidence.",
+   "autores": "Moncrieff J et al.",
+   "ano": "2023",
+   "onde": "Molecular Psychiatry",
+   "url": "https://doi.org/10.1038/s41380-022-01661-0",
+   "nota": "Revisão de revisões que avalia as evidências da teoria serotoninérgica da depressão."
+  },
+  {
+   "tipo": "artigo",
+   "titulo": "Gut microbiota and its metabolites in depression: from pathogenesis to treatment.",
+   "autores": "Liu L et al.",
+   "ano": "2023",
+   "onde": "EBioMedicine",
+   "url": "https://doi.org/10.1016/j.ebiom.2023.104527",
+   "nota": "Revisão sobre a microbiota intestinal e seus metabólitos na depressão."
+  },
+  {
+   "tipo": "tese",
+   "titulo": "Revisitando a depressão",
+   "autores": "Mendlowicz, Eliane",
+   "ano": "n.i.",
+   "onde": "PUC-Rio (registro BDTD)",
+   "url": "https://www.maxwell.vrac.puc-rio.br/colecao.php?strSecao=resultado&nrSeq=4374&idi=1",
+   "nota": "Tese que revisita o conceito de depressão."
+  },
+  {
+   "tipo": "dissertacao",
+   "titulo": "Alterações cognitivas na depressão",
+   "autores": "Zorzetto Filho, Dirceu",
+   "ano": "n.i.",
+   "onde": "UNICAMP (registro BDTD)",
+   "url": "https://hdl.handle.net/20.500.12733/1588009",
+   "nota": "Dissertação sobre alterações cognitivas associadas à depressão."
+  },
+  {
+   "tipo": "dissertacao",
+   "titulo": "Avaliação de parâmetros bioquímicos em pacientes com depressão unipolar e depressão bipolar",
+   "autores": "Aguiar, Bianca Wollenhaupt de",
+   "ano": "n.i.",
+   "onde": "UFRGS (registro BDTD)",
+   "url": "http://hdl.handle.net/10183/37459",
+   "nota": "Dissertação que compara parâmetros bioquímicos entre depressão unipolar e bipolar."
+  },
+  {
+   "tipo": "dissertacao",
+   "titulo": "Arteterapia e depressão: efeitos da arteterapia como terapia complementar no tratamento da depressão em idosos",
+   "autores": "Ciasca, Eliana Cecília",
+   "ano": "n.i.",
+   "onde": "USP (registro BDTD)",
+   "url": null,
+   "nota": "Dissertação sobre a arteterapia como terapia complementar para depressão em idosos."
+  },
+  {
+   "tipo": "patente",
+   "titulo": "Escetamina para o tratamento de depressão",
+   "autores": "Titular: Janssen Pharmaceuticals Inc",
+   "ano": "2021",
+   "onde": "Google Patents, BR112021017457A2",
+   "url": "https://patents.google.com/patent/BR112021017457A2/pt",
+   "nota": "Patente não comprova eficácia; registra apenas a proteção do uso de escetamina na depressão."
+  },
+  {
+   "tipo": "patente",
+   "titulo": "5-metóxi-n,n-dimetiltriptamina (5-meo-dmt) para tratar depressão",
+   "autores": "Titular: GH Research Ireland Limited",
+   "ano": "2021",
+   "onde": "Google Patents, BR112021016153A2",
+   "url": "https://patents.google.com/patent/BR112021016153A2/pt",
+   "nota": "Patente não comprova eficácia; registra apenas a proteção do uso de 5-MeO-DMT na depressão."
+  }
+ ],
+ "asma": [
+  {
+   "tipo": "livro",
+   "titulo": "Goodman & Gilman - Bases Farmacológicas (acervo local)",
+   "autores": "Goodman & Gilman",
+   "ano": "n.i.",
+   "onde": "acervo local; editora não identificada",
+   "url": null,
+   "nota": "Acervo p.309: um fármaco de forte ação broncodilatadora se torna mais evidente quando o músculo brônquico está contraído, como na asma brônquica."
+  },
+  {
+   "tipo": "livro",
+   "titulo": "Goodman & Gilman - Bases Farmacológicas (acervo local)",
+   "autores": "Goodman & Gilman",
+   "ano": "n.i.",
+   "onde": "acervo local; editora não identificada",
+   "url": null,
+   "nota": "Acervo p.305: os receptores do músculo liso brônquico são em grande parte do subtipo beta-2."
+  },
+  {
+   "tipo": "livro",
+   "titulo": "Goodman & Gilman - Bases Farmacológicas (acervo local)",
+   "autores": "Goodman & Gilman",
+   "ano": "n.i.",
+   "onde": "acervo local; editora não identificada",
+   "url": null,
+   "nota": "Acervo p.343: pede cautela com betabloqueadores em pacientes com asma brônquica."
+  },
+  {
+   "tipo": "artigo",
+   "titulo": "Biologic Therapies for Severe Asthma.",
+   "autores": "Brusselle GG, Koppelman GH",
+   "ano": "2022",
+   "onde": "New England Journal of Medicine",
+   "url": "https://doi.org/10.1056/nejmra2032506",
+   "nota": "Revisão sobre terapias biológicas para asma grave."
+  },
+  {
+   "tipo": "artigo",
+   "titulo": "Asthma.",
+   "autores": "Porsbjerg C, Melén E, Lehtimäki L, Shaw D",
+   "ano": "2023",
+   "onde": "The Lancet",
+   "url": "https://doi.org/10.1016/s0140-6736(22)02125-0",
+   "nota": "Revisão geral sobre a asma."
+  },
+  {
+   "tipo": "artigo",
+   "titulo": "Global Initiative for Asthma Strategy 2021: executive summary and rationale for key changes.",
+   "autores": "Reddel HK et al.",
+   "ano": "2022",
+   "onde": "European Respiratory Journal",
+   "url": "https://doi.org/10.1183/13993003.02730-2021",
+   "nota": "Resumo das mudanças-chave da estratégia GINA 2021 para asma."
+  },
+  {
+   "tipo": "artigo",
+   "titulo": "Key recommendations for primary care from the 2022 Global Initiative for Asthma (GINA) update.",
+   "autores": "Levy ML et al.",
+   "ano": "2023",
+   "onde": "npj Primary Care Respiratory Medicine",
+   "url": "https://doi.org/10.1038/s41533-023-00330-1",
+   "nota": "Recomendações da atualização GINA 2022 para a atenção primária."
+  },
+  {
+   "tipo": "tese",
+   "titulo": "Eosinofilia sanguínea, gravidade e controle da asma na coorte de asma grave do PROAR",
+   "autores": "Matos, Aline Silva e Lima",
+   "ano": "n.i.",
+   "onde": "UFBA (registro BDTD)",
+   "url": "http://repositorio.ufba.br/ri/handle/ri/29111",
+   "nota": "Tese sobre a relação entre eosinofilia, gravidade e controle da asma grave."
+  },
+  {
+   "tipo": "tese",
+   "titulo": "Estudo sobre fatores de risco para a recorrência de ataques de asma e educação em asma",
+   "autores": "Chagas, Gabriela Pimentel Pinheiro das",
+   "ano": "n.i.",
+   "onde": "UFBA (registro BDTD)",
+   "url": "https://repositorio.ufba.br/handle/ri/38559",
+   "nota": "Tese sobre fatores de risco para recorrência de crises de asma e educação em asma."
+  },
+  {
+   "tipo": "tese",
+   "titulo": "Prevalência de asma e rinite e fatores associados à asma em escolares de Fortaleza",
+   "autores": "Luna, Maria de Fátima Gomes de",
+   "ano": "n.i.",
+   "onde": "UFRGS (registro BDTD, conforme o código do repositório)",
+   "url": "http://hdl.handle.net/10183/132106",
+   "nota": "Tese sobre a prevalência de asma e fatores associados em escolares."
+  },
+  {
+   "tipo": "dissertacao",
+   "titulo": "Asma na Gravidez: Revisão do Manejo e Validação do Teste de Controle da Asma",
+   "autores": "Aguiar, Mauro Monteiro de",
+   "ano": "n.i.",
+   "onde": "UFPE (registro BDTD)",
+   "url": "https://repositorio.ufpe.br/handle/123456789/10379",
+   "nota": "Dissertação sobre o manejo da asma na gravidez e a validação de um teste de controle."
+  },
+  {
+   "tipo": "patente",
+   "titulo": "processos de tratamento seletivo de asma usando antagonistas de IL-13",
+   "autores": "Titular: Novartis AG",
+   "ano": "2017",
+   "onde": "Google Patents, BR112016023238A2",
+   "url": "https://patents.google.com/patent/BR112016023238A2/pt",
+   "nota": "Patente não comprova eficácia; registra apenas a proteção de um tratamento da asma com antagonistas de IL-13."
+  },
+  {
+   "tipo": "patente",
+   "titulo": "métodos de tratamento seletivo da asma usando antagonistas de IL-17",
+   "autores": "Titular: Novartis AG",
+   "ano": "2020",
+   "onde": "Google Patents, BR112019023141A2",
+   "url": "https://patents.google.com/patent/BR112019023141A2/pt",
+   "nota": "Patente não comprova eficácia; registra apenas a proteção de um tratamento da asma com antagonistas de IL-17."
+  }
+ ],
+ "doenca-coronariana": [
+  {
+   "tipo": "livro",
+   "titulo": "Goodman & Gilman - Bases Farmacológicas (acervo local)",
+   "autores": "Goodman & Gilman",
+   "ano": "n.i.",
+   "onde": "acervo local; editora não identificada",
+   "url": null,
+   "nota": "Acervo p.351: o atenolol pode ser usado para tratar hipertensão, doença coronariana, arritmias e angina."
+  },
+  {
+   "tipo": "livro",
+   "titulo": "Goodman & Gilman - Bases Farmacológicas (acervo local)",
+   "autores": "Goodman & Gilman",
+   "ano": "n.i.",
+   "onde": "acervo local; editora não identificada",
+   "url": null,
+   "nota": "Acervo p.435: antidepressivos tricíclicos limitam seu uso em pacientes com doença coronariana por efeitos sobre a condução cardíaca."
+  },
+  {
+   "tipo": "artigo",
+   "titulo": "2021 ACC/AHA/SCAI Guideline for Coronary Artery Revascularization: Executive Summary: A Report of the American College of Cardiology/American Heart Association Joint Committee on Clinical Practice Guidelines.",
+   "autores": "Lawton JS et al.",
+   "ano": "2022",
+   "onde": "Circulation",
+   "url": "https://doi.org/10.1161/cir.0000000000001039",
+   "nota": "Resumo da diretriz de revascularização miocárdica da doença arterial coronariana."
+  },
+  {
+   "tipo": "artigo",
+   "titulo": "Exercise-based cardiac rehabilitation for coronary heart disease: a meta-analysis.",
+   "autores": "Dibben GO et al.",
+   "ano": "2023",
+   "onde": "European Heart Journal",
+   "url": "https://doi.org/10.1093/eurheartj/ehac747",
+   "nota": "Metanálise sobre a reabilitação cardíaca com exercício na doença coronariana."
+  },
+  {
+   "tipo": "artigo",
+   "titulo": "Acute coronary syndromes.",
+   "autores": "Bergmark BA et al.",
+   "ano": "2022",
+   "onde": "The Lancet",
+   "url": "https://doi.org/10.1016/s0140-6736(21)02391-6",
+   "nota": "Revisão sobre as síndromes coronarianas agudas."
+  },
+  {
+   "tipo": "artigo",
+   "titulo": "Coronary In-Stent Restenosis: JACC State-of-the-Art Review.",
+   "autores": "Giustino G et al.",
+   "ano": "2022",
+   "onde": "Journal of the American College of Cardiology",
+   "url": "https://doi.org/10.1016/j.jacc.2022.05.017",
+   "nota": "Revisão sobre a reestenose intra-stent coronariana."
+  },
+  {
+   "tipo": "dissertacao",
+   "titulo": "Associação entre bem-estar espiritual e doença arterial coronariana",
+   "autores": "Armond, Rodrigo de Eston",
+   "ano": "n.i.",
+   "onde": "UNISA (registro BDTD)",
+   "url": "http://dspace.unisa.br/handle/123456789/3020",
+   "nota": "Dissertação sobre a relação entre bem-estar espiritual e doença arterial coronariana."
+  },
+  {
+   "tipo": "tese",
+   "titulo": "Associação da doença arterial coronariana com marcadores genéticos",
+   "autores": "Scartezini, Marileia",
+   "ano": "n.i.",
+   "onde": "UFPR (registro BDTD)",
+   "url": "https://hdl.handle.net/1884/93541",
+   "nota": "Tese sobre marcadores genéticos associados à doença arterial coronariana."
+  },
+  {
+   "tipo": "tese",
+   "titulo": "Qualidade do sono em portadores de doença arterial coronariana crônica",
+   "autores": "Espinheira, Patrícia Farias Sá",
+   "ano": "n.i.",
+   "onde": "UFS (registro BDTD)",
+   "url": "https://ri.ufs.br/handle/riufs/3574",
+   "nota": "Tese sobre a qualidade do sono em pessoas com doença arterial coronariana crônica."
+  },
+  {
+   "tipo": "dissertacao",
+   "titulo": "Associação entre polimorfismos da mieloperoxidase e gravidade da doença arterial coronariana",
+   "autores": "Wainstein, Rodrigo Vugman",
+   "ano": "n.i.",
+   "onde": "UFRGS (registro BDTD)",
+   "url": "http://hdl.handle.net/10183/14672",
+   "nota": "Dissertação sobre polimorfismos da mieloperoxidase e a gravidade da doença coronariana."
+  },
+  {
+   "tipo": "patente",
+   "titulo": "Uso de uma anexina a5 recombinante, e stent de eluição de fármaco",
+   "autores": "Titular: Athera Biotechnologies AB",
+   "ano": "2022",
+   "onde": "Google Patents, BRPI0908194B1",
+   "url": "https://patents.google.com/patent/BRPI0908194B1/pt",
+   "nota": "Patente não comprova eficácia; registra apenas a proteção de um stent de eluição de fármaco com anexina a5."
+  }
+ ],
+ "dpoc": [
+  {
+   "tipo": "artigo",
+   "titulo": "Chronic obstructive pulmonary disease in five Latin American cities (the PLATINO study): a prevalence study.",
+   "autores": "Menezes AM, Perez-Padilla R, Jardim JR et al.",
+   "ano": "2005",
+   "onde": "Lancet",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/16310554/",
+   "nota": "PLATINO: DPOC em cinco cidades da América Latina, incluindo São Paulo."
+  },
+  {
+   "tipo": "artigo",
+   "titulo": "PLATINO, a nine-year follow-up study of COPD in the city of São Paulo, Brazil: the problem of underdiagnosis.",
+   "autores": "Moreira GL, Manzano BM, Gazzotti MR et al.",
+   "ano": "2014",
+   "onde": "J Bras Pneumol",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24626267/",
+   "nota": "Subdiagnóstico de DPOC em São Paulo."
+  },
+  {
+   "tipo": "artigo",
+   "titulo": "Triple Inhaled Therapy at Two Glucocorticoid Doses in Moderate-to-Very-Severe COPD.",
+   "autores": "Rabe KF, Martinez FJ, Ferguson GT et al.",
+   "ano": "2020",
+   "onde": "N Engl J Med",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32579807/",
+   "nota": "ETHOS: terapia tripla em duas doses de corticoide."
+  },
+  {
+   "tipo": "artigo",
+   "titulo": "Once-Daily Single-Inhaler Triple versus Dual Therapy in Patients with COPD.",
+   "autores": "Lipson DA, Barnhart F, Brealey N et al.",
+   "ano": "2018",
+   "onde": "N Engl J Med",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29668352/",
+   "nota": "IMPACT: tripla em um inalador contra terapia dupla."
+  },
+  {
+   "tipo": "artigo",
+   "titulo": "A Randomized Trial of Long-Term Oxygen for COPD with Moderate Desaturation.",
+   "autores": "Long-Term Oxygen Treatment Trial Research Group, Albert RK, Au DH et al.",
+   "ano": "2016",
+   "onde": "N Engl J Med",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/27783918/",
+   "nota": "LOTT: oxigênio na dessaturação moderada não mostrou benefício no desfecho principal."
+  },
+  {
+   "tipo": "artigo",
+   "titulo": "Dupilumab for COPD with Type 2 Inflammation Indicated by Eosinophil Counts.",
+   "autores": "Bhatt SP, Rabe KF, Hanania NA et al.",
+   "ano": "2023",
+   "onde": "N Engl J Med",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37272521/",
+   "nota": "BOREAS: dupilumabe em inflamação tipo 2."
+  },
+  {
+   "tipo": "artigo",
+   "titulo": "Short-term vs conventional glucocorticoid therapy in acute exacerbations of chronic obstructive pulmonary disease: the REDUCE randomized clinical trial.",
+   "autores": "Leuppi JD, Schuetz P, Bingisser R et al.",
+   "ano": "2013",
+   "onde": "JAMA",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/23695200/",
+   "nota": "REDUCE: 5 dias de corticoide na exacerbação."
+  },
+  {
+   "tipo": "artigo",
+   "titulo": "Long-Term Triple Therapy De-escalation to Indacaterol/Glycopyrronium in Patients with Chronic Obstructive Pulmonary Disease (SUNSET): A Randomized, Double-Blind, Triple-Dummy Clinical Trial.",
+   "autores": "Chapman KR, Hurst JR, Frent SM et al.",
+   "ano": "2018",
+   "onde": "Am J Respir Crit Care Med",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29779416/",
+   "nota": "SUNSET: retirada do corticoide inalado."
+  },
+  {
+   "tipo": "artigo",
+   "titulo": "2023 Canadian Thoracic Society Guideline on Pharmacotherapy in Patients With Stable COPD.",
+   "autores": "Bourbeau J, Bhutani M, Hernandez P et al.",
+   "ano": "2023",
+   "onde": "Chest",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37690008/",
+   "nota": "Diretriz canadense."
+  },
+  {
+   "tipo": "artigo",
+   "titulo": "Update 2025 of the Spanish COPD Guidelines (GesEPOC): Pharmacological Treatment of Stable COPD.",
+   "autores": "Miravitlles M, Calle M, Molina J et al.",
+   "ano": "2025",
+   "onde": "Arch Bronconeumol",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41198528/",
+   "nota": "Diretriz espanhola GesEPOC 2025."
+  }
+ ],
+ "insuficiencia-cardiaca": [
+  {
+   "tipo": "artigo",
+   "titulo": "Dapagliflozin in Patients with Heart Failure and Reduced Ejection Fraction.",
+   "autores": "McMurray JJV, Solomon SD, Inzucchi SE et al.",
+   "ano": "2019",
+   "onde": "N Engl J Med",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31535829/",
+   "nota": "DAPA-HF: dapagliflozina na fração reduzida."
+  },
+  {
+   "tipo": "artigo",
+   "titulo": "Angiotensin-neprilysin inhibition versus enalapril in heart failure.",
+   "autores": "McMurray JJ, Packer M, Desai AS et al.",
+   "ano": "2014",
+   "onde": "N Engl J Med",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/25176015/",
+   "nota": "PARADIGM-HF: sacubitril valsartana contra enalapril."
+  },
+  {
+   "tipo": "artigo",
+   "titulo": "The effect of spironolactone on morbidity and mortality in patients with severe heart failure. Randomized Aldactone Evaluation Study Investigators.",
+   "autores": "Pitt B, Zannad F, Remme WJ et al.",
+   "ano": "1999",
+   "onde": "N Engl J Med",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/10471456/",
+   "nota": "RALES: espironolactona na IC grave."
+  },
+  {
+   "tipo": "artigo",
+   "titulo": "Combination of isosorbide dinitrate and hydralazine in blacks with heart failure.",
+   "autores": "Taylor AL, Ziesche S, Yancy C et al.",
+   "ano": "2004",
+   "onde": "N Engl J Med",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/15533851/",
+   "nota": "A-HeFT: hidralazina e nitrato em pessoas negras."
+  },
+  {
+   "tipo": "artigo",
+   "titulo": "Digitoxin in Patients with Heart Failure and Reduced Ejection Fraction.",
+   "autores": "Bavendiek U, Großhennig A, Schwab J et al.",
+   "ano": "2025",
+   "onde": "N Engl J Med",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40879434/",
+   "nota": "DIGIT-HF: digitoxina na fração reduzida."
+  },
+  {
+   "tipo": "artigo",
+   "titulo": "I Brazilian Registry of Heart Failure - Clinical Aspects, Care Quality and Hospitalization Outcomes.",
+   "autores": "Albuquerque DC, Neto JD, Bacal F et al.",
+   "ano": "2015",
+   "onde": "Arq Bras Cardiol",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/26131698/",
+   "nota": "BREATHE: internações por IC aguda no Brasil."
+  },
+  {
+   "tipo": "artigo",
+   "titulo": "Hospitalizations and In-Hospital Mortality from Heart Failure in Brazil: An Updated Overview.",
+   "autores": "Latado AL",
+   "ano": "2025",
+   "onde": "Arq Bras Cardiol",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40638434/",
+   "nota": "Panorama das internações por IC no Brasil. Sem resumo; texto lido em parte no PMC."
+  },
+  {
+   "tipo": "artigo",
+   "titulo": "NICE chronic heart failure guideline update: implications for primary care.",
+   "autores": "Jones NR, Lee J, Goyder CR et al.",
+   "ano": "2026",
+   "onde": "Br J Gen Pract",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42957366/",
+   "nota": "Atualização do NICE para a atenção primária. Sem resumo; lido no PMC."
+  },
+  {
+   "tipo": "artigo",
+   "titulo": "2026 ESC Guidelines for the management of heart failure",
+   "autores": "Køber L, Adamo M, Ruwald MH et al.",
+   "ano": "2026",
+   "onde": "Eur Heart J",
+   "url": "https://doi.org/10.1093/eurheartj/ehag100",
+   "nota": "Diretriz europeia. Metadados conferidos no Crossref; texto lido em parte."
+  },
+  {
+   "tipo": "artigo",
+   "titulo": "Diretriz Brasileira de Insuficiência Cardíaca – 2026",
+   "autores": "Simões MV, Moura LZ, Alves SMM et al.",
+   "ano": "2026",
+   "onde": "Arq Bras Cardiol",
+   "url": "https://journals.cardiol.br/article/diretriz-brasileira-de-insuficiencia-cardiaca-2026/",
+   "nota": "Diretriz brasileira. Metadados conferidos no PubMed e no Crossref."
+  }
+ ],
+ "doenca-renal-cronica": [
+  {
+   "tipo": "artigo",
+   "titulo": "KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease.",
+   "autores": "Kidney Disease: Improving Global Outcomes (KDIGO) CKD Work Group",
+   "ano": "2024",
+   "onde": "Kidney Int",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38490803/",
+   "nota": "Diretriz internacional principal. Texto completo não lido; identificação conferida no PubMed."
+  },
+  {
+   "tipo": "artigo",
+   "titulo": "Dapagliflozin in Patients with Chronic Kidney Disease.",
+   "autores": "Heerspink HJL et al.",
+   "ano": "2020",
+   "onde": "N Engl J Med",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32970396/",
+   "nota": "DAPA-CKD: dapagliflozina reduziu a progressão em TFG de 25 a 75 com albuminúria."
+  },
+  {
+   "tipo": "artigo",
+   "titulo": "Empagliflozin in Patients with Chronic Kidney Disease.",
+   "autores": "The EMPA-KIDNEY Collaborative Group et al.",
+   "ano": "2023",
+   "onde": "N Engl J Med",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36331190/",
+   "nota": "EMPA-KIDNEY: empagliflozina reduziu progressão ou morte cardiovascular."
+  },
+  {
+   "tipo": "artigo",
+   "titulo": "Canagliflozin and Renal Outcomes in Type 2 Diabetes and Nephropathy.",
+   "autores": "Perkovic V et al.",
+   "ano": "2019",
+   "onde": "N Engl J Med",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30990260/",
+   "nota": "CREDENCE: canagliflozina em diabetes tipo 2 com albuminúria."
+  },
+  {
+   "tipo": "artigo",
+   "titulo": "Effects of losartan on renal and cardiovascular outcomes in patients with type 2 diabetes and nephropathy.",
+   "autores": "Brenner BM et al.",
+   "ano": "2001",
+   "onde": "N Engl J Med",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/11565518/",
+   "nota": "RENAAL: losartana em diabetes tipo 2 com nefropatia; citado pelo PCDT."
+  },
+  {
+   "tipo": "artigo",
+   "titulo": "Effect of Finerenone on Chronic Kidney Disease Outcomes in Type 2 Diabetes.",
+   "autores": "Bakris GL et al.",
+   "ano": "2020",
+   "onde": "N Engl J Med",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33264825/",
+   "nota": "FIDELIO-DKD: finerenona, ainda fora do SUS segundo o PCDT."
+  },
+  {
+   "tipo": "artigo",
+   "titulo": "Chronic kidney disease among adult participants of the ELSA-Brasil cohort: association with race and socioeconomic position.",
+   "autores": "Barreto SM et al.",
+   "ano": "2016",
+   "onde": "J Epidemiol Community Health",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/26511886/",
+   "nota": "Prevalência brasileira no ELSA-Brasil."
+  },
+  {
+   "tipo": "artigo",
+   "titulo": "Global, regional, and national burden of chronic kidney disease in adults, 1990-2023, and its attributable risk factors: a systematic analysis for the Global Burden of Disease Study 2023.",
+   "autores": "GBD 2023 Chronic Kidney Disease Collaborators",
+   "ano": "2025",
+   "onde": "Lancet",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41213283/",
+   "nota": "GBD 2023: cerca de 788 milhões de adultos com a doença no mundo em 2023."
+  },
+  {
+   "tipo": "artigo",
+   "titulo": "Essential points from evidence-based clinical practice guideline for chronic kidney disease 2023.",
+   "autores": "Japanese Society of Nephrology",
+   "ano": "2024",
+   "onde": "Clin Exp Nephrol",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38713253/",
+   "nota": "Pontos essenciais da diretriz japonesa; lidos trechos do texto aberto."
+  },
+  {
+   "tipo": "artigo",
+   "titulo": "Sodium-glucose cotransporter-2 (SGLT-2) inhibitors for adults with chronic kidney disease: a clinical practice guideline.",
+   "autores": "Agarwal A et al.",
+   "ano": "2024",
+   "onde": "BMJ",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39353639/",
+   "nota": "Recomendação rápida do BMJ sobre SGLT2."
+  }
+ ],
+ "osteoporose": [
+  {
+   "tipo": "artigo",
+   "titulo": "Randomised trial of effect of alendronate on risk of fracture in women with existing vertebral fractures. Fracture Intervention Trial Research Group.",
+   "autores": "Black DM et al.",
+   "ano": "1996",
+   "onde": "Lancet",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/8950879/",
+   "nota": "FIT: alendronato reduziu fraturas em mulheres com fratura vertebral prévia."
+  },
+  {
+   "tipo": "artigo",
+   "titulo": "Effects of continuing or stopping alendronate after 5 years of treatment: the Fracture Intervention Trial Long-term Extension (FLEX): a randomized trial.",
+   "autores": "Black DM et al.",
+   "ano": "2006",
+   "onde": "JAMA",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/17190893/",
+   "nota": "FLEX: manter ou parar o alendronato após 5 anos."
+  },
+  {
+   "tipo": "artigo",
+   "titulo": "Once-yearly zoledronic acid for treatment of postmenopausal osteoporosis.",
+   "autores": "Black DM et al.",
+   "ano": "2007",
+   "onde": "N Engl J Med",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/17476007/",
+   "nota": "HORIZON: ácido zoledrônico anual."
+  },
+  {
+   "tipo": "artigo",
+   "titulo": "Romosozumab or Alendronate for Fracture Prevention in Women with Osteoporosis.",
+   "autores": "Saag KG et al.",
+   "ano": "2017",
+   "onde": "N Engl J Med",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/28892457/",
+   "nota": "ARCH: romosozumabe seguido de alendronato versus alendronato."
+  },
+  {
+   "tipo": "artigo",
+   "titulo": "Romosozumab Treatment in Postmenopausal Women with Osteoporosis.",
+   "autores": "Cosman F et al.",
+   "ano": "2016",
+   "onde": "N Engl J Med",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/27641143/",
+   "nota": "FRAME: romosozumabe versus placebo."
+  },
+  {
+   "tipo": "artigo",
+   "titulo": "Denosumab for prevention of fractures in postmenopausal women with osteoporosis.",
+   "autores": "Cummings SR et al.",
+   "ano": "2009",
+   "onde": "N Engl J Med",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/19671655/",
+   "nota": "FREEDOM: denosumabe, que não está no PCDT."
+  },
+  {
+   "tipo": "artigo",
+   "titulo": "Brazilian guidelines for the diagnosis and treatment of postmenopausal osteoporosis.",
+   "autores": "Radominski SC et al.",
+   "ano": "2017",
+   "onde": "Rev Bras Reumatol Engl Ed",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/28838768/",
+   "nota": "Diretriz brasileira para mulheres na pós-menopausa."
+  },
+  {
+   "tipo": "artigo",
+   "titulo": "Incidence of hip fracture in Brazil and the development of a FRAX model.",
+   "autores": "Zerbini CA et al.",
+   "ano": "2015",
+   "onde": "Arch Osteoporos",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/26303038/",
+   "nota": "Base do modelo FRAX Brasil."
+  },
+  {
+   "tipo": "artigo",
+   "titulo": "Clinical risk factors for osteoporotic fractures in Brazilian women and men: the Brazilian Osteoporosis Study (BRAZOS).",
+   "autores": "Pinheiro MM et al.",
+   "ano": "2009",
+   "onde": "Osteoporos Int",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/18597037/",
+   "nota": "BRAZOS: fraturas por fragilidade e fatores de risco no Brasil."
+  },
+  {
+   "tipo": "artigo",
+   "titulo": "European guidance for the diagnosis and management of osteoporosis in postmenopausal women.",
+   "autores": "Kanis JA et al.",
+   "ano": "2019",
+   "onde": "Osteoporos Int",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30324412/",
+   "nota": "Orientação europeia da IOF/ESCEO; lidos trechos."
+  }
+ ],
+ "artrite-reumatoide": [
+  {
+   "tipo": "artigo",
+   "titulo": "EULAR recommendations for the management of rheumatoid arthritis with synthetic and biologic disease-modifying antirheumatic drugs: 2025 update",
+   "autores": "Smolen JS et al.",
+   "ano": "2026",
+   "onde": "Ann Rheum Dis",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41826212/",
+   "nota": "Recomendação europeia vigente para remédios modificadores."
+  },
+  {
+   "tipo": "artigo",
+   "titulo": "2021 American College of Rheumatology Guideline for the Treatment of Rheumatoid Arthritis",
+   "autores": "Fraenkel L et al.",
+   "ano": "2021",
+   "onde": "Arthritis Rheumatol",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34101376/",
+   "nota": "Diretriz do ACR para tratamento medicamentoso."
+  },
+  {
+   "tipo": "artigo",
+   "titulo": "2022 American College of Rheumatology Guideline for Exercise, Rehabilitation, Diet, and Additional Integrative Interventions for Rheumatoid Arthritis",
+   "autores": "England BR et al.",
+   "ano": "2023",
+   "onde": "Arthritis Care Res (Hoboken)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37227116/",
+   "nota": "Diretriz do ACR sobre exercício, reabilitação e dieta."
+  },
+  {
+   "tipo": "artigo",
+   "titulo": "Pan American League of Associations for Rheumatology recommendations for the management of rheumatoid arthritis",
+   "autores": "Santos Moreno P et al.",
+   "ano": "2026",
+   "onde": "Lancet Rheumatol",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41240967/",
+   "nota": "Recomendações pan-americanas, com especialistas brasileiros."
+  },
+  {
+   "tipo": "artigo",
+   "titulo": "Chinese guidelines for the diagnosis and treatment of rheumatoid arthritis: 2024 update",
+   "autores": "Tian X et al.",
+   "ano": "2024",
+   "onde": "Rheumatol Immunol Res",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39802551/",
+   "nota": "Diretriz chinesa, texto completo aberto consultado por trechos."
+  },
+  {
+   "tipo": "artigo",
+   "titulo": "2010 Rheumatoid arthritis classification criteria: an American College of Rheumatology/European League Against Rheumatism collaborative initiative",
+   "autores": "Aletaha D et al.",
+   "ano": "2010",
+   "onde": "Arthritis Rheum",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/20872595/",
+   "nota": "Critérios ACR/EULAR 2010 usados no PCDT."
+  },
+  {
+   "tipo": "artigo",
+   "titulo": "2012 Brazilian Society of Rheumatology Consensus for the treatment of rheumatoid arthritis",
+   "autores": "da Mota LM et al.",
+   "ano": "2012",
+   "onde": "Rev Bras Reumatol",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/22460407/",
+   "nota": "Consenso brasileiro de tratamento (histórico, 2012)."
+  },
+  {
+   "tipo": "artigo",
+   "titulo": "Global, regional, and national burden of rheumatoid arthritis, 1990-2020, and projections to 2050: a systematic analysis of the Global Burden of Disease Study 2021",
+   "autores": "GBD 2021 Rheumatoid Arthritis Collaborators",
+   "ano": "2023",
+   "onde": "Lancet Rheumatol",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37795020/",
+   "nota": "Carga mundial da doença (GBD 2021)."
+  },
+  {
+   "tipo": "artigo",
+   "titulo": "The global prevalence of rheumatoid arthritis: a meta-analysis based on a systematic review",
+   "autores": "Almutairi K et al.",
+   "ano": "2021",
+   "onde": "Rheumatol Int",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33175207/",
+   "nota": "Prevalência mundial estimada em 0,46%."
+  },
+  {
+   "tipo": "artigo",
+   "titulo": "High prevalence of obesity in rheumatoid arthritis patients: association with disease activity, hypertension, dyslipidemia and diabetes, a multi-center study",
+   "autores": "de Resende Guimarães MFB et al.",
+   "ano": "2019",
+   "onde": "Adv Rheumatol",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31619287/",
+   "nota": "Obesidade em pessoas com artrite reumatoide em três hospitais brasileiros."
+  },
+  {
+   "tipo": "artigo",
+   "titulo": "Prevalence of positive tuberculin skin test in a Brazilian sample of rheumatoid arthritis and spondylarthritis patients",
+   "autores": "Lemes BS et al.",
+   "ano": "2024",
+   "onde": "Rev Assoc Med Bras (1992)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38265349/",
+   "nota": "Teste tuberculínico em amostra brasileira."
+  }
+ ],
+ "obesidade": [
+  {
+   "tipo": "artigo",
+   "titulo": "World Health Organization Guideline on the Use and Indications of Glucagon-Like Peptide-1 Therapies for the Treatment of Obesity in Adults",
+   "autores": "Celletti F, Farrar J, De Regil L",
+   "ano": "2026",
+   "onde": "JAMA",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41324410/",
+   "nota": "Resumo da diretriz da OMS sobre GLP-1."
+  },
+  {
+   "tipo": "artigo",
+   "titulo": "Pharmacologic Treatments With Lifestyle Modifications in Nonpregnant Adults With Overweight or Obesity in Outpatient Settings: A Living Clinical Guideline From the American College of Physicians (April 2026)",
+   "autores": "Qaseem A et al.",
+   "ano": "2026",
+   "onde": "Ann Intern Med",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42296496/",
+   "nota": "Diretriz viva do ACP."
+  },
+  {
+   "tipo": "artigo",
+   "titulo": "Pharmacotherapy for obesity management in adults: 2025 clinical practice guideline update",
+   "autores": "Pedersen SD et al.",
+   "ano": "2025",
+   "onde": "CMAJ",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40789597/",
+   "nota": "Atualização canadense sobre remédios."
+  },
+  {
+   "tipo": "artigo",
+   "titulo": "2025 Brazilian evidence-based guideline on the management of obesity and prevention of cardiovascular disease and obesity-associated complications: a position statement by five medical societies",
+   "autores": "Valerio CM et al.",
+   "ano": "2025",
+   "onde": "Diabetol Metab Syndr",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41254791/",
+   "nota": "Diretriz brasileira de cinco sociedades, com foco cardiovascular; inclui remédios."
+  },
+  {
+   "tipo": "artigo",
+   "titulo": "Pharmacologic Treatment of Obesity in adults and its impact on comorbidities: 2024 Update and Position Statement of Specialists from the Brazilian Association for the Study of Obesity and Metabolic Syndrome (Abeso) and the Brazilian Society of Endocrinology and Metabolism (SBEM)",
+   "autores": "Moreira RO et al.",
+   "ano": "2024",
+   "onde": "Arch Endocrinol Metab",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39664998/",
+   "nota": "Posicionamento ABESO/SBEM sobre remédios."
+  },
+  {
+   "tipo": "artigo",
+   "titulo": "Position statement on nutrition therapy for overweight and obesity: nutrition department of the Brazilian association for the study of obesity and metabolic syndrome (ABESO-2022)",
+   "autores": "Pepe RB et al.",
+   "ano": "2023",
+   "onde": "Diabetol Metab Syndr",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37296485/",
+   "nota": "Posicionamento ABESO sobre nutrição."
+  },
+  {
+   "tipo": "artigo",
+   "titulo": "Definition and diagnostic criteria of clinical obesity",
+   "autores": "Rubino F et al.",
+   "ano": "2025",
+   "onde": "Lancet Diabetes Endocrinol",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39824205/",
+   "nota": "Comissão propõe definição de obesidade clínica, além do IMC."
+  },
+  {
+   "tipo": "artigo",
+   "titulo": "Behavioral and Pharmacotherapy Weight Loss Interventions to Prevent Obesity-Related Morbidity and Mortality in Adults: Updated Evidence Report and Systematic Review for the US Preventive Services Task Force",
+   "autores": "LeBlanc ES et al.",
+   "ano": "2018",
+   "onde": "JAMA",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30326501/",
+   "nota": "Base de evidências para a força-tarefa dos EUA."
+  },
+  {
+   "tipo": "artigo",
+   "titulo": "Estimated reduction in obesity prevalence and costs of a 20% and 30% ad valorem excise tax to sugar-sweetened beverages in Brazil: A modeling study",
+   "autores": "Basto-Abreu A et al.",
+   "ano": "2024",
+   "onde": "PLoS Med",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39018346/",
+   "nota": "Modelagem de imposto sobre bebidas açucaradas no Brasil."
+  },
+  {
+   "tipo": "artigo",
+   "titulo": "Trend in the Prevalence of Overweight and Obese Adults in São Paulo, Brazil: Analysis between the Years 2006 and 2019",
+   "autores": "Lima AP et al.",
+   "ano": "2024",
+   "onde": "Int J Environ Res Public Health",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38673413/",
+   "nota": "Tendência em São Paulo pelo Vigitel, 2006 a 2019."
+  }
+ ],
+ "tabagismo": [
+  {
+   "tipo": "artigo",
+   "titulo": "Neuropsychiatric safety and efficacy of varenicline, bupropion, and nicotine patch in smokers with and without psychiatric disorders (EAGLES): a double-blind, randomised, placebo-controlled clinical trial",
+   "autores": "Anthenelli RM, Benowitz NL, West R, St Aubin L, McRae T, Lawrence D et al.",
+   "ano": "2016",
+   "onde": "Lancet",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/27116918/",
+   "nota": "EAGLES: 8.144 fumantes. Sem aumento significativo de eventos neuropsiquiátricos com vareniclina ou bupropiona; vareniclina foi a mais eficaz."
+  },
+  {
+   "tipo": "artigo",
+   "titulo": "Cytisine versus nicotine for smoking cessation",
+   "autores": "Walker N, Howe C, Glover M, McRobbie H, Barnes J, Nosa V et al.",
+   "ano": "2014",
+   "onde": "N Engl J Med",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/25517706/",
+   "nota": "Citisina superou a reposição de nicotina, com mais efeitos adversos relatados."
+  },
+  {
+   "tipo": "artigo",
+   "titulo": "A Randomized Trial of E-Cigarettes versus Nicotine-Replacement Therapy",
+   "autores": "Hajek P, Phillips-Waller A, Przulj D, Pesola F, Myers Smith K, Bisal N et al.",
+   "ano": "2019",
+   "onde": "N Engl J Med",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30699054/",
+   "nota": "Cigarro eletrônico superou a reposição de nicotina, ambos com apoio comportamental."
+  },
+  {
+   "tipo": "artigo",
+   "titulo": "The Fagerström Test for Nicotine Dependence: a revision of the Fagerström Tolerance Questionnaire",
+   "autores": "Heatherton TF, Kozlowski LT, Frecker RC, Fagerström KO",
+   "ano": "1991",
+   "onde": "Br J Addict",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/1932883/",
+   "nota": "Artigo que apresentou o Teste de Fagerström para dependência de nicotina."
+  },
+  {
+   "tipo": "artigo",
+   "titulo": "Recommendations on interventions for tobacco smoking cessation in adults in Canada",
+   "autores": "Thombs BD, Traversy G, Reynolds DL, Lang E, Groulx S, Wilson BJ et al.",
+   "ano": "2025",
+   "onde": "CMAJ",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40854602/",
+   "nota": "Diretriz canadense para cessação do tabagismo em adultos."
+  },
+  {
+   "tipo": "artigo",
+   "titulo": "Clinical Practice Guideline of Spanish Society of Pneumology and Thoracic Surgery (SEPAR) on Pharmacological Treatment of Tobacco Dependence 2023",
+   "autores": "Rábade-Castedo C, de Granda-Orive JI, Riesco-Miranda JA, De Higes-Martínez E, Ramos-Pinedo &#xc1;, Cabrera-César E et al.",
+   "ano": "2023",
+   "onde": "Arch Bronconeumol",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37567792/",
+   "nota": "Diretriz da sociedade espanhola de pneumologia sobre remédios."
+  },
+  {
+   "tipo": "artigo",
+   "titulo": "S3 Guideline \"Smoking and Tobacco Dependence: Screening, Diagnosis, and Treatment\" - Short Version",
+   "autores": "Batra A, Kiefer F, Andreas S, Gohlke H, Klein M, Kotz D et al.",
+   "ano": "2022",
+   "onde": "Eur Addict Res",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35760048/",
+   "nota": "Versão curta da diretriz S3 alemã."
+  },
+  {
+   "tipo": "artigo",
+   "titulo": "Initiating Pharmacologic Treatment in Tobacco-Dependent Adults. An Official American Thoracic Society Clinical Practice Guideline",
+   "autores": "Leone FT, Zhang Y, Evers-Casey S, Evins AE, Eakin MN, Fathi J et al.",
+   "ano": "2020",
+   "onde": "Am J Respir Crit Care Med",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32663106/",
+   "nota": "Diretriz da American Thoracic Society sobre início de remédios."
+  },
+  {
+   "tipo": "dissertacao",
+   "titulo": "Desfechos do tratamento do tabagismo em pacientes com transtornos mentais e comorbidades em Centros de Atenção Psicossocial em Ribeirão Preto",
+   "autores": "Lorna Lanne Castro Alves",
+   "ano": "2021",
+   "onde": "Universidade de São Paulo, Faculdade de Medicina de Ribeirão Preto",
+   "url": "https://doi.org/10.11606/d.17.2021.tde-28012022-110902",
+   "nota": "Dissertação sobre tratamento do tabagismo em pessoas com transtornos mentais em CAPS. Só metadados lidos."
+  },
+  {
+   "tipo": "tese",
+   "titulo": "Eficácia do uso de marcadores genéticos na escolha do tratamento farmacológico do tabagismo com bupropiona e vareniclina e implicações na combinação das drogas: estudo randomizado, controlado",
+   "autores": "Patrícia Viviane Gaya",
+   "ano": "2023",
+   "onde": "Universidade de São Paulo, Faculdade de Medicina",
+   "url": "https://doi.org/10.11606/t.5.2023.tde-27102023-174256",
+   "nota": "Tese com ensaio randomizado sobre marcadores genéticos, bupropiona e vareniclina. Só metadados lidos."
+  }
+ ],
+ "epilepsia": [
+  {
+   "tipo": "artigo",
+   "titulo": "The SANAD II study of the effectiveness and cost-effectiveness of levetiracetam, zonisamide, or lamotrigine for newly diagnosed focal epilepsy: an open-label, non-inferiority, multicentre, phase 4, randomised controlled trial",
+   "autores": "Marson A, Burnside G, Appleton R, Smith D, Leach JP, Sills G et al.",
+   "ano": "2021",
+   "onde": "Lancet",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33838757/",
+   "nota": "SANAD II focal: lamotrigina deve seguir como primeira linha; não apoia levetiracetam ou zonisamida."
+  },
+  {
+   "tipo": "artigo",
+   "titulo": "The SANAD II study of the effectiveness and cost-effectiveness of valproate versus levetiracetam for newly diagnosed generalised and unclassifiable epilepsy: an open-label, non-inferiority, multicentre, phase 4, randomised controlled trial",
+   "autores": "Marson A, Burnside G, Appleton R, Smith D, Leach JP, Sills G et al.",
+   "ano": "2021",
+   "onde": "Lancet",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33838758/",
+   "nota": "SANAD II generalizada: levetiracetam não foi efetivo nem custo-efetivo frente ao valproato."
+  },
+  {
+   "tipo": "artigo",
+   "titulo": "ILAE official report: a practical clinical definition of epilepsy",
+   "autores": "Fisher RS, Acevedo C, Arzimanoglou A, Bogacz A, Cross JH, Elger CE et al.",
+   "ano": "2014",
+   "onde": "Epilepsia",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24730690/",
+   "nota": "Definição clínica prática de epilepsia da ILAE."
+  },
+  {
+   "tipo": "artigo",
+   "titulo": "ILAE classification of the epilepsies: Position paper of the ILAE Commission for Classification and Terminology",
+   "autores": "Scheffer IE, Berkovic S, Capovilla G, Connolly MB, French J, Guilhoto L et al.",
+   "ano": "2017",
+   "onde": "Epilepsia",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/28276062/",
+   "nota": "Classificação das epilepsias da ILAE (2017)."
+  },
+  {
+   "tipo": "artigo",
+   "titulo": "Ethosuximide, valproic acid, and lamotrigine in childhood absence epilepsy",
+   "autores": "Glauser TA, Cnaan A, Shinnar S, Hirtz DG, Dlugos D, Masur D et al.",
+   "ano": "2010",
+   "onde": "N Engl J Med",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/20200383/",
+   "nota": "Ausência infantil: etossuximida e valproato superaram lamotrigina."
+  },
+  {
+   "tipo": "artigo",
+   "titulo": "A randomized, controlled trial of surgery for temporal-lobe epilepsy",
+   "autores": "Wiebe S, Blume WT, Girvin JP, Eliasziw M, Effectiveness and Efficiency of Surgery for Temporal Lobe Epilepsy Study Group",
+   "ano": "2001",
+   "onde": "N Engl J Med",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/11484687/",
+   "nota": "Cirurgia superou tratamento clínico prolongado na epilepsia do lobo temporal."
+  },
+  {
+   "tipo": "artigo",
+   "titulo": "Randomized Trial of Three Anticonvulsant Medications for Status Epilepticus",
+   "autores": "Kapur J, Elm J, Chamberlain JM, Barsan W, Cloyd J, Lowenstein D et al.",
+   "ano": "2019",
+   "onde": "N Engl J Med",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31774955/",
+   "nota": "Estado de mal resistente a benzodiazepínico: levetiracetam, fosfenitoína e valproato tiveram resultados semelhantes."
+  },
+  {
+   "tipo": "artigo",
+   "titulo": "Prevalence and pattern of epilepsy treatment in different socioeconomic classes in Brazil",
+   "autores": "Noronha AL, Borges MA, Marques LH, Zanetta DM, Fernandes PT, de Boer H et al.",
+   "ano": "2007",
+   "onde": "Epilepsia",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/17326788/",
+   "nota": "Prevalência e lacuna de tratamento no Brasil."
+  },
+  {
+   "tipo": "artigo",
+   "titulo": "Teratogenesis, Perinatal, and Neurodevelopmental Outcomes After In Utero Exposure to Antiseizure Medication: Practice Guideline From the AAN, AES, and SMFM",
+   "autores": "Pack AM, Oskoui M, Williams Roberson S, Donley DK, French J, Gerard EE et al.",
+   "ano": "2024",
+   "onde": "Neurology",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38748979/",
+   "nota": "Uso de antiepilépticos na gestação."
+  },
+  {
+   "tipo": "tese",
+   "titulo": "Adesão ao tratamento e qualidade de vida de indivíduos com epilepsia em tratamento ambulatorial",
+   "autores": "Carla Maria Maluf Ferrari",
+   "ano": "2011",
+   "onde": "Universidade de São Paulo, Escola de Enfermagem",
+   "url": "https://doi.org/10.11606/t.7.2011.tde-01062011-104341",
+   "nota": "Tese sobre adesão ao tratamento e qualidade de vida em epilepsia. Só metadados lidos."
+  },
+  {
+   "tipo": "dissertacao",
+   "titulo": "Perfil da redução de fármacos anticrise em pacientes pediátricos com epilepsia farmacorresistente após tratamento cirúrgico",
+   "autores": "Maiave Micaelle Figueiredo de Matos",
+   "ano": "2022",
+   "onde": "Universidade de São Paulo, Faculdade de Medicina de Ribeirão Preto",
+   "url": "https://doi.org/10.11606/d.17.2022.tde-21062022-143114",
+   "nota": "Dissertação sobre redução de fármacos após cirurgia em crianças. Só metadados lidos."
+  },
+  {
+   "tipo": "livro",
+   "titulo": "Mental Health Gap Action Programme (mhGAP) guideline for mental, neurological and substance use disorders",
+   "autores": "World Health Organization",
+   "ano": "2025",
+   "onde": "World Health Organization",
+   "url": "https://doi.org/10.2471/b09329",
+   "nota": "Publicação da OMS que reúne as recomendações mhGAP. Só metadados lidos (Crossref)."
+  }
+ ]
 }

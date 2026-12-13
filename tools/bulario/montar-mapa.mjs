@@ -35,8 +35,9 @@ for (const c of CAMADAS) {
 fs.writeFileSync(path.join(DADOS, 'indice.json'), JSON.stringify(indice));
 
 // Entidades nacionais da comparação internacional. OMS, ESC, ESC/EAS e GINA valem para várias nações e ficam fora.
-const ORGAOS = [[/canad/i, 'CAN'], [/AHA|^ACC|ADA\)|American|CDC|NAEPP/, 'USA'], [/japan|japon/i, 'JPN'], [/chines/i, 'CHN'], [/india|RSSDI/i, 'IND'], [/South Afric|SA Heart|África do Sul/i, 'ZAF'], [/brasileir/i, 'BRA'], [/^SIGN/, 'GBR'], [/korean/i, 'KOR']];
-const NOMES = { hipertensao: 'Pressão alta', 'dor-cronica': 'Dor crônica', dislipidemia: 'Colesterol', depressao: 'Depressão', 'diabetes-tipo-2': 'Diabetes tipo 2', 'doenca-coronariana': 'Doenças do coração', asma: 'Asma' };
+const ORGAOS = [[/chile/i, 'CHL'], [/nova zel/i, 'NZL'], [/canad/i, 'CAN'], [/reino unido|^SIGN|esc[oó]cia/i, 'GBR'], [/estados unidos|EUA|AHA|^ACC|ADA\)|American|CDC|NAEPP/, 'USA'], [/japan|jap[aã]o|japon/i, 'JPN'],
+  [/chin/i, 'CHN'], [/india|RSSDI/i, 'IND'], [/South Afric|SA Heart|África do Sul/i, 'ZAF'], [/brasil/i, 'BRA'], [/korean/i, 'KOR'], [/alemanha/i, 'DEU'], [/espanha/i, 'ESP'], [/austr[aá]lia/i, 'AUS'], [/irlanda/i, 'IRL'], [/fran[cç]/i, 'FRA']];
+const NOMES = { hipertensao: 'Pressão alta', 'dor-cronica': 'Dor crônica', dislipidemia: 'Colesterol', depressao: 'Depressão', 'diabetes-tipo-2': 'Diabetes tipo 2', 'doenca-coronariana': 'Doenças do coração', asma: 'Asma', dpoc: 'DPOC', 'insuficiencia-cardiaca': 'Insuficiência cardíaca', 'doenca-renal-cronica': 'Doença renal', osteoporose: 'Osteoporose', 'artrite-reumatoide': 'Artrite reumatoide', obesidade: 'Obesidade', tabagismo: 'Tabagismo', epilepsia: 'Epilepsia' };
 const diretrizes = {};
 for (const [cond, lista] of Object.entries(ler('frontend/modulos/bulario/dados/protocolos/internacional.json'))) {
   for (const e of lista) {

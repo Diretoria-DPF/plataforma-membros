@@ -1,0 +1,50 @@
+{
+  "id": "doenca-renal-cronica",
+  "nome": "Doença renal crônica",
+  "resumo_simples": "Perda de função ou dano dos rins que dura pelo menos três meses. Na maior parte do tempo não dá sintomas. O objetivo do tratamento é retardar a perda da função e adiar a diálise ou o transplante.",
+  "fontes": [
+    {"id": "pcdt", "titulo": "Protocolo Clínico e Diretrizes Terapêuticas das Estratégias para Atenuar a Progressão da Doença Renal Crônica (Portaria Conjunta SAES/SECTICS nº 11, de 16/09/2024; anexo alterado em 07/02/2025)", "orgao": "Ministério da Saúde / Conitec", "ano": "2024", "url": "https://www.gov.br/conitec/pt-br/midias/protocolos/pcdt-de-estrategias-para-atenuar-a-progressao-da-doenca-renal-cronica/@@display-file/file"}
+  ],
+  "linhas": [
+    {"etapa": "Tratamento não medicamentoso (todos)", "texto": "Parar de fumar. Exercício físico, 150 minutos por semana no total, conforme a condição de cada um. Buscar peso normal. Sódio abaixo de 2 g por dia (exceto nas doenças renais que perdem sal). Proteína abaixo de 0,8 g/kg por dia. Fósforo abaixo de 800 mg por dia se o fósforo estiver alto. Potássio de 2 a 4 g por dia se o potássio estiver alto. Orientação nutricional.", "medicamentos": []},
+    {"etapa": "Cuidados com remédios e substâncias (todos)", "texto": "Evitar o que agride o rim: anti-inflamatórios não esteroides, contraste de exames, antibióticos como os aminoglicosídeos, antipsicóticos atípicos e preparos intestinais com fosfato ou alumínio. Ajustar com frequência a dose dos outros remédios.", "medicamentos": []},
+    {"etapa": "Terapia padrão: IECA ou BRA", "texto": "Para adultos com diabetes, estágios 1 a 5 e albumina/creatinina na urina de 30 mg/g ou mais. Para quem não tem diabetes, estágios 1 a 5 e 300 mg/g ou mais. Vale com ou sem pressão alta.",
+      "medicamentos": [
+        {"nome": "Captopril", "dose": "25 mg a cada 8 horas. Na nefropatia diabética com insuficiência renal leve a moderada, 75 a 100 mg/dia, divididos em três vezes. Na insuficiência renal significativa, reduzir a dose inicial e subir devagar", "fonte": "pcdt", "local": "Item 6.2.6", "conferir": false},
+        {"nome": "Enalapril", "dose": "Dose inicial conforme a depuração de creatinina: menor que 80 e maior que 30 mL/min, 5 a 10 mg/dia; 30 ou menos e maior que 10 mL/min, 2,5 a 5 mg/dia; 10 mL/min ou menos, 2,5 mg nos dias de diálise", "fonte": "pcdt", "local": "Quadro 4", "conferir": false},
+        {"nome": "Losartana", "dose": "50 mg uma vez ao dia, podendo aumentar para 100 mg uma vez ao dia conforme a pressão", "fonte": "pcdt", "local": "Item 6.2.6", "conferir": false}
+      ]},
+    {"etapa": "Antagonista do receptor mineralocorticoide", "texto": "Estágios 1 a 4 com albumina/creatinina de 300 mg/g ou mais, ou hipertrofia do ventrículo esquerdo, ou insuficiência cardíaca. Exige controle do potássio. O documento diz que as doses dos outros remédios que sobem o potássio devem ser reduzidas ao incluir a espironolactona.",
+      "medicamentos": [
+        {"nome": "Espironolactona", "dose": "25 a 50 mg ao dia, em uma tomada", "fonte": "pcdt", "local": "Item 6.2.6", "conferir": false}
+      ]},
+    {"etapa": "Acréscimo à terapia padrão: inibidor de SGLT2", "texto": "Somado a IECA ou BRA, em adultos com taxa de filtração entre 25 e 75 mL/min, com diabetes tipo 2 ou, sem diabetes, com albumina/creatinina acima de 300 mg/g. Depois de iniciado, é mantido mesmo que os exames mudem, até o início da diálise ou do transplante.",
+      "medicamentos": [
+        {"nome": "Dapagliflozina", "dose": "10 mg uma vez ao dia, sem ajuste pela função renal", "fonte": "pcdt", "local": "Item 6.2.6 e item 4", "conferir": false}
+      ]},
+    {"etapa": "Controle após começar ou aumentar a dose", "texto": "Em qualquer estágio, dosar creatinina e potássio 2 a 4 semanas depois de iniciar ou aumentar IECA, BRA ou espironolactona. Se o potássio alto não responder às medidas, ou houver lesão renal aguda, reduzir a dose ou suspender.", "medicamentos": []},
+    {"etapa": "Acompanhamento por estágio", "texto": "Todos podem ser acompanhados na atenção primária. Nos estágios 3B, 4 e 5 ou com albuminúria A3, também com nefrologista. No estágio 4, a equipe explica diálise e transplante. No estágio 5 sem diálise, a avaliação é mensal e prepara a terapia escolhida.", "medicamentos": []}
+  ],
+  "exames": [
+    {"nome": "Creatinina no sangue e taxa de filtração estimada (CKD-EPI)", "para_que": "Medir a função do rim e definir o estágio. O documento desaconselha a urina de 24 horas e a fórmula de Cockcroft-Gault para isso.", "fonte": "pcdt"},
+    {"nome": "Exame de urina (EAS)", "para_que": "Procurar proteína e sangue de origem no glomérulo.", "fonte": "pcdt"},
+    {"nome": "Relação albumina/creatinina na urina (RAC)", "para_que": "Medir a perda de albumina: A1 abaixo de 30, A2 de 30 a 299, A3 acima de 300 mg/g.", "fonte": "pcdt"},
+    {"nome": "Ultrassonografia dos rins e vias urinárias", "para_que": "Procurar alterações da forma, sobretudo com história familiar, infecção repetida ou doença urológica.", "fonte": "pcdt"},
+    {"nome": "Potássio, cálcio, fósforo, PTH e hemograma", "para_que": "Achar complicações: anual no estágio 3A, mais frequente nos estágios avançados.", "fonte": "pcdt"},
+    {"nome": "Estoques de ferro, bicarbonato e proteínas", "para_que": "Acompanhar anemia, acidose e nutrição nos estágios 4 e 5.", "fonte": "pcdt"},
+    {"nome": "Avaliação do risco cardiovascular (calculadora HEARTS)", "para_que": "Pelo menos uma vez por ano; o documento indica a calculadora para pessoas de 40 a 74 anos.", "fonte": "pcdt"}
+  ],
+  "especialidades": [
+    {"nome": "Atenção primária", "quando": "Acompanha todos os pacientes, inclusive depois do início da diálise.", "fonte": "pcdt"},
+    {"nome": "Nefrologia / atenção especializada", "quando": "Estágios 3B, 4 e 5 ou A3. Antes disso: sem diabetes e com albumina/creatinina acima de 1 g/g, ou perda de 30% da filtração apesar de IECA ou BRA. No 3B sem diabetes, também com albumina/creatinina acima de 300 mg/g.", "fonte": "pcdt"},
+    {"nome": "Equipe multiprofissional (enfermagem, nutrição, psicologia, serviço social)", "quando": "Do estágio 3B em diante, com composição completa nos estágios 4 e 5.", "fonte": "pcdt"}
+  ],
+  "lacunas": [
+    "Há proposta de novo PCDT do cuidado ao paciente com doença renal crônica (Consulta Pública Conitec nº 56/2026). Não foi encontrada a publicação final; conferir antes de usar.",
+    "Este PCDT trata da progressão. Anemia e distúrbio mineral ósseo têm protocolos próprios, não resumidos aqui.",
+    "A dose usual do enalapril em quem tem função renal normal não consta; só a dose inicial por faixa de função renal.",
+    "Os fluxogramas (Figuras 1 e 2) são imagens e não foram lidos.",
+    "Diálise e transplante não são detalhados no documento.",
+    "Ainda sem revisão farmacêutica."
+  ]
+}
