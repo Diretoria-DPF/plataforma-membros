@@ -1,3 +1,8 @@
+/*
+ * Plataforma de Membros LAIFT
+ * © 2026 Daniel Pires Francisco. Todos os direitos reservados.
+ * Licença proprietária: ver LICENSE na raiz do repositório.
+ */
 // Leva a coleta por país para o Mapa de saúde: camadas de prevalência (OMS) e, por país, diretrizes, estudos e
 // notícias triadas. Só título, link, data e origem. Uso: node tools/bulario/montar-mapa.mjs <pasta-da-coleta> <noticias-aceitas.json> <noticias-ids.json>
 import fs from 'node:fs';

@@ -1,3 +1,8 @@
+/*
+ * Plataforma de Membros LAIFT
+ * © 2026 Daniel Pires Francisco. Todos os direitos reservados.
+ * Licença proprietária: ver LICENSE na raiz do repositório.
+ */
 // Coletor por país do Bulário: até 25 fontes (notícias + artigos/diretrizes/teses) e indicadores da OMS.
 // Só APIs abertas, sem chave; guarda título, link, data e origem (nunca o texto da matéria). Retomável.
 // Uso: node tools/bulario/coletar-paises.mjs <pasta-de-saída> [ISO3 ...]   (SEM_NOTICIAS=1 pula o GDELT, que limita pedidos)

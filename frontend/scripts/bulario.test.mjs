@@ -1,3 +1,8 @@
+/*
+ * Plataforma de Membros LAIFT
+ * © 2026 Daniel Pires Francisco. Todos os direitos reservados.
+ * Licença proprietária: ver LICENSE na raiz do repositório.
+ */
 // Bulário v2: busca ampliada, ordenação, variações de embalagem, produtos relacionados e partes da bula.
 import { test } from 'node:test';
 import assert from 'node:assert/strict';

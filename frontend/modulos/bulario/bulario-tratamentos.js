@@ -274,7 +274,7 @@
     sec.appendChild(corpo);
     M.substituir(app, [
       M.cabecalho('Tratamentos por condição', 'Do simples ao completo: comece pelo nível 1 e avance. No nível 3 dá para comparar países, com a OMS como referência.'),
-      M.botao('← Voltar à biblioteca', 'lm-btn-sec bu-voltar', voltar),
+      M.botao('← Voltar ao Bulário', 'lm-btn-sec bu-voltar', voltar),
       el('p', 'bu-aviso', 'Material de estudo, ainda sem revisão farmacêutica. As doses são as escritas nos documentos, não uma indicação para você. Não comece, troque nem pare remédio sem orientação de um profissional de saúde.'),
       sec,
     ]);

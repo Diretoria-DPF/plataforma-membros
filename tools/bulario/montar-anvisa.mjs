@@ -1,3 +1,8 @@
+/*
+ * Plataforma de Membros LAIFT
+ * © 2026 Daniel Pires Francisco. Todos os direitos reservados.
+ * Licença proprietária: ver LICENSE na raiz do repositório.
+ */
 // Resume os dados abertos da Anvisa (registros ativos) para as substâncias citadas no bulário: produtos novos,
 // genéricos e similares. Uso: node tools/bulario/montar-anvisa.mjs <DADOS_ABERTOS_MEDICAMENTOS.csv> <AAAA-MM-DD>
 import fs from 'node:fs';

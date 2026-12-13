@@ -68,7 +68,7 @@
     sec.appendChild(corpo);
     M.substituir(app, [
       M.cabecalho('Comparar medicamentos', 'Duas substâncias lado a lado: quem as vende e para quais condições aparecem nos protocolos.'),
-      M.botao('← Voltar à biblioteca', 'lm-btn-sec bu-voltar', voltar),
+      M.botao('← Voltar ao Bulário', 'lm-btn-sec bu-voltar', voltar),
       el('p', 'bu-aviso', 'Material de estudo. Não diz qual é melhor nem se um pode substituir o outro para você. Pergunte ao farmacêutico.'),
       sec,
     ]);

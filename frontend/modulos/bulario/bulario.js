@@ -107,12 +107,12 @@
     var atalhos = el('div', 'lm-grupo-botoes');
     [rec, trat, comp].forEach(function (n) { if (n) atalhos.appendChild(n); });
     var sec = el('section', 'lm-secao');
-    sec.setAttribute('aria-label', 'Biblioteca de fichas');
+    sec.setAttribute('aria-label', 'Fichas de medicamentos');
     sec.appendChild(form);
     sec.appendChild(contagem);
     sec.appendChild(grade);
     M.substituir(app, [
-      M.cabecalho('Bulário', 'Biblioteca das fichas de medicamentos: procure pelo nome e filtre por classe, parte do corpo ou condição. Toque em "Abrir a ficha" para ler tudo em linguagem simples ou técnica.', B.SELO),
+      M.cabecalho('Bulário', 'Fichas de medicamentos: procure pelo nome e filtre por classe, parte do corpo ou condição. Toque em "Abrir a ficha" para ler tudo em linguagem simples ou técnica.', B.SELO),
       atalhos,
       sec,
       el('p', 'lm-rodape', B.FONTE + ' Para decisões sobre o seu tratamento, procure o farmacêutico ou o prescritor.'),
@@ -302,7 +302,7 @@
     rolagemLista = root.scrollY || 0;
     fichaAtual = id;
     var item = B.itens().filter(function (i) { return i.id === id; })[0];
-    var voltar = M.botao('← Voltar à biblioteca', 'lm-btn-sec bu-voltar', function () { biblioteca(id); });
+    var voltar = M.botao('← Voltar ao Bulário', 'lm-btn-sec bu-voltar', function () { biblioteca(id); });
     var corpo = el('div', 'bu-corpo');
     var seletorNivel = el('div', 'lm-grupo-botoes');
     seletorNivel.setAttribute('role', 'group');

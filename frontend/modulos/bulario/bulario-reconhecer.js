@@ -170,7 +170,7 @@
     sec.appendChild(form); sec.appendChild(status); sec.appendChild(grade);
     M.substituir(app, [
       M.cabecalho('Reconhecer um medicamento', 'Digite o nome que está na caixa. Veja a substância e os outros nomes com que ela é vendida.'),
-      M.botao('← Voltar à biblioteca', 'lm-btn-sec bu-voltar', voltar),
+      M.botao('← Voltar ao Bulário', 'lm-btn-sec bu-voltar', voltar),
       el('p', 'bu-aviso', 'Confira sempre o nome e a dose na caixa e na receita. Caixas parecidas podem ter remédios diferentes. Em dúvida, pergunte ao farmacêutico antes de tomar.'),
       sec,
     ]);
