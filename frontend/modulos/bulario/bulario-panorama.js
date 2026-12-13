@@ -20,6 +20,8 @@
     mortalidade: 'Taxa bruta pela causa básica do óbito, sem padronização por idade: lugares com mais idosos tendem a ter taxas maiores.',
   };
 
+  var CUIDADO_MUNDO = 'Não compare direto com o Brasil: a OMS redistribui as causas de óbito mal definidas, e o número brasileiro é a contagem do SIM. A taxa mundial é cálculo da LAIFT (óbitos estimados em 183 países divididos pela população), não um total publicado pela OMS.';
+
   function carregar() {
     memoria = memoria || root.fetch('dados/panorama.json', { credentials: 'same-origin' })
       .then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; });
@@ -53,6 +55,9 @@
       var tem = (((d.dados[id] || {})[local]) || {})[i[0]];
       nos.push(medida(d, id, local, i[0], i[1]));
       if (tem && CUIDADO[i[0]] && local !== 'global') nos.push(el('p', 'lm-mini', CUIDADO[i[0]]));
+      if (tem && i[0] === 'mortalidade' && local === 'global') nos.push(el('p', 'bu-venda bu-venda-receita', CUIDADO_MUNDO));
+      var porque = !tem && local === 'global' && ((d.motivosMundo || {})[id] || {})[i[0]];
+      if (porque) nos.push(el('p', 'lm-mini', 'Por que falta: ' + porque + '.'));
       if (!tem) motivo = true;
     });
     if (motivo && local !== 'global' && d.motivos[id]) nos.push(el('p', 'lm-mini', 'Por que falta dado: ' + d.motivos[id] + '.'));

@@ -65,4 +65,5 @@ O dono pediu usar fotos de lojas e farmácias por estarem "disponíveis na rede"
 ## Panorama na população (13/12/2026)
 - Números do recorte em conhecimento/saude-populacao (PNS 2019, SIM 2023/Censo 2022, OMS), convertidos por tools/bulario/montar-panorama.mjs.
 - Aparece no nível 1 de Tratamentos (Brasil, UF e mundo) e resumido (Brasil) em cada condição da ficha. Sem número: "sem dado", sem estimativa.
+- Mortalidade mundial (OMS GHE 2023, taxa calculada pela LAIFT) sai com aviso de que não se compara direto com o SIM.
 

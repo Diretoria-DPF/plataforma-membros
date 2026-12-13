@@ -99,5 +99,7 @@ test('panorama: todo n√∫mero tem fonte, ano e unidade; diabetes tipo 2 e dor cr√
   assert.equal(d.dados['diabetes-tipo-2'].BR.prevalencia, undefined);
   assert.equal(d.dados['dor-cronica']?.BR, undefined);
   assert.ok(d.motivos['diabetes-tipo-2']);
+  assert.equal(d.dados.depressao.global?.mortalidade, undefined);
+  assert.ok(d.motivosMundo.depressao.mortalidade);
 });
 

@@ -21,6 +21,7 @@ for (const r of ler('bulario-por-condicao.json')) {
   const local = ((dados[r.condicao] ??= {})[r.local] ??= {});
   local[r.indicador] = [r.valor, r.ano, t(r.unidade), t(r.populacao), t(r.faixa_etaria), t(r.fonte.titulo), t(r.fonte.url)];
 }
+const lacunas = ler('bulario-lacunas.json');
 const destino = new URL('../../frontend/modulos/bulario/dados/panorama.json', import.meta.url);
-fs.writeFileSync(destino, JSON.stringify({ textos, motivos: ler('bulario-lacunas.json').motivo_por_condicao, dados }) + '\n');
+fs.writeFileSync(destino, JSON.stringify({ textos, motivos: lacunas.motivo_por_condicao, motivosMundo: lacunas.motivo_global, dados }) + '\n');
 console.log(Object.keys(dados).length, 'condições,', fs.statSync(destino).size, 'bytes');
