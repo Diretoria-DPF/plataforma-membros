@@ -1,0 +1,63 @@
+{
+  "voz_do_video": [
+    "kokoro-dora",
+    "voxcpm-feminina"
+  ],
+  "rodape": "Ferramenta de ensino · conteúdo educativo",
+  "selo": "ATLAS LAIFT",
+  "laco": false,
+  "tema": "laift",
+  "status": "rascunho",
+  "depende_de": [
+    "atlas-publicado",
+    "ok-do-dono",
+    "capturas-de-tela"
+  ],
+  "slug": "atlas-v3-curva-do-remedio",
+  "origem": "V3",
+  "cenas": [
+    {
+      "visual": "captura",
+      "titulo": "Concentração × tempo",
+      "destaques": [
+        "Por que de 8 em 8 horas?"
+      ],
+      "fala": "Por que o remédio é de oito em oito horas? A curva responde.",
+      "legenda": [
+        "Por que o remédio é de 8 em 8 horas?",
+        "A curva responde."
+      ],
+      "imagem": "atlas-v3-01-curva.png"
+    },
+    {
+      "visual": "captura",
+      "titulo": "Mexa na dose",
+      "destaques": [
+        "Dose",
+        "Intervalo",
+        "Meia-vida"
+      ],
+      "fala": "No Atlas você mexe na dose e no intervalo e vê a curva mudar na hora: meia-vida, pico e vale.",
+      "legenda": [
+        "No Atlas você mexe na dose e no intervalo",
+        "e vê a curva mudar na hora:",
+        "meia-vida, pico e vale."
+      ],
+      "imagem": "atlas-v3-02-sliders.png"
+    },
+    {
+      "visual": "marca",
+      "titulo": "Entender, não decorar",
+      "destaques": [
+        "Ferramenta de ensino",
+        "Não orienta dose real"
+      ],
+      "fala": "Farmacocinética virando imagem, não decoreba. Treine a curva no Atlas da {nome}.",
+      "legenda": [
+        "Farmacocinética virando imagem,",
+        "não decoreba."
+      ]
+    }
+  ],
+  "publicacao": "Concentração x tempo: mexa na dose e veja a curva.\n\nFerramenta de ensino. Não orienta dose de uso real.\n\nNarração gerada por inteligência artificial.\n\n#LAIFT #Anatomia #Farmacologia #Atlas3D"
+}

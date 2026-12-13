@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Cena</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { width: 1080px; height: 1920px; overflow: hidden; color: #fff; position: relative;
+         font-family: Inter, "Segoe UI", sans-serif;
+         background: var(--fundo); }
+  :root { --fundo: radial-gradient(circle at 50% 30%, #5a1440 0%, #2b0a2a 55%, #14041a 100%);
+          --acento: #ff4d5e; --forte: #e8213a; --selo: #ffb3ba; --tinta: #3b0d33; }
+  body.laift { --fundo: radial-gradient(circle at 50% 30%, #0f5a52 0%, #0a2b2f 55%, #041418 100%);
+          --acento: #3fcfb6; --forte: #1fa58f; --selo: #b3ffef; --tinta: #08302c; }
+  .abs { position: absolute; }
+  #bolhas { left: 0; top: 0; }
+  #barra { left: 0; top: 0; height: 12px; background: var(--acento); }
+  #selo { left: 0; width: 1080px; top: 120px; display: flex; justify-content: center;
+          align-items: center; gap: 18px; font-size: 34px; font-weight: 700;
+          letter-spacing: 4px; color: var(--selo); }
+  #titulo { left: 60px; width: 960px; top: 230px; text-align: center;
+            font-size: 88px; line-height: 1.05; font-weight: 900; }
+  #desenho { left: 240px; top: 450px; width: 600px; height: 600px; overflow: visible; }
+  #destaques { left: 90px; width: 900px; top: 1075px; display: flex; flex-direction: column;
+               align-items: center; gap: 18px; }
+  .chip { background: #fff; color: var(--tinta); border-radius: 60px; padding: 16px 44px;
+          font-size: 46px; font-weight: 800; text-align: center; max-width: 900px; }
+  .chip:first-child { background: var(--forte); color: #fff; }
+  #legenda { left: 90px; width: 900px; top: 1420px; text-align: center; }
+  #legenda span { display: inline-block; background: rgba(0,0,0,.62); border-radius: 22px;
+                  padding: 14px 30px; font-size: 44px; font-weight: 700; line-height: 1.25; }
+  #rodape { left: 80px; width: 920px; top: 1590px; text-align: center; font-size: 28px;
+            color: #d9c3d6; }
+</style>
+</head>
+<body>
+<svg id="bolhas" class="abs" width="1080" height="1920"></svg>
+<div id="barra" class="abs"></div>
+<div id="selo" class="abs">
+  <svg id="laco" width="44" height="60" viewBox="0 0 200 270">
+    <path d="M100 20C55 20 45 75 80 130L30 245l45 20 65-125c45-65 20-120-40-120zm0 32c28 0 30 30 3 75-30-45-31-75-3-75z" fill="#e8213a"/>
+    <path d="M97 150h33l40 95-45 20z" fill="#b3122a"/>
+  </svg>
+  <span id="selo-texto"></span>
+</div>
+<div id="titulo" class="abs"></div>
+<svg id="desenho" class="abs" viewBox="0 0 600 600"></svg>
+<div id="destaques" class="abs"></div>
+<div id="legenda" class="abs"></div>
+<div id="rodape" class="abs"></div>
+<script>
+"use strict";
+let dados = null;
+let cenaAtual = -1;
+const $ = (id) => document.getElementById(id);
+const limitar = (x) => Math.max(0, Math.min(1, x));
+const suave = (x) => 1 - Math.pow(1 - limitar(x), 3);
+const mola = (x) => { const p = limitar(x); return 1 + 2.7 * Math.pow(p - 1, 3) + 1.7 * Math.pow(p - 1, 2); };
+
+const relogio = (t) => {
+  const ang = t * 150;
+  const marcas = Array.from({ length: 12 }, (_, i) =>
+    `<rect x="296" y="88" width="8" height="30" rx="4" fill="#3b0d33" transform="rotate(${i * 30} 300 300)"/>`).join("");
+  return `<circle cx="300" cy="300" r="230" fill="#fff"/>
+    <circle cx="300" cy="300" r="${252 + 10 * Math.sin(t * 5)}" fill="none" stroke="#ff4d5e" stroke-width="14"/>
+    ${marcas}
+    <rect x="291" y="135" width="18" height="180" rx="9" fill="#e8213a" transform="rotate(${ang} 300 300)"/>
+    <rect x="289" y="195" width="22" height="115" rx="11" fill="#3b0d33" transform="rotate(${ang / 12} 300 300)"/>
+    <circle cx="300" cy="300" r="22" fill="#3b0d33"/>`;
+};
+
+const unidade = (t) => {
+  const arco = 2 * Math.PI * 260;
+  return `<circle cx="300" cy="300" r="260" fill="none" stroke="rgba(255,255,255,.18)" stroke-width="22"/>
+    <circle cx="300" cy="300" r="260" fill="none" stroke="#ff4d5e" stroke-width="22" stroke-linecap="round"
+      stroke-dasharray="${arco * suave(t / 4)} ${arco}" transform="rotate(-90 300 300)"/>
+    <path d="M150 265L300 150l150 115v180H150z" fill="#fff"/>
+    <path d="M125 272L300 138l175 134" fill="none" stroke="#ff4d5e" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M277 240h46v45h45v46h-45v45h-46v-45h-45v-46h45z" fill="#e8213a"/>
+    <rect x="262" y="395" width="76" height="50" fill="#3b0d33"/>`;
+};
+
+const camisinha = (t) => {
+  const balanco = 4 * Math.sin(t * 2.4);
+  return `<g transform="rotate(${balanco} 300 300)">
+    <rect x="130" y="130" width="340" height="340" rx="30" fill="#fff"/>
+    <path d="M130 170h340M130 430h340" stroke="#d9c3d6" stroke-width="10" stroke-dasharray="14 14"/>
+    <circle cx="300" cy="300" r="105" fill="none" stroke="#e8213a" stroke-width="30"/>
+    <circle cx="300" cy="300" r="62" fill="none" stroke="#e8213a" stroke-width="10"/>
+    </g>
+    <g transform="translate(465 465) scale(${t < .8 ? 0 : mola((t - .8) / .5)})">
+      <circle r="72" fill="#2fbf71"/><path d="M-34 2l24 24 44-50" fill="none" stroke="#fff" stroke-width="17" stroke-linecap="round"/>
+    </g>`;
+};
+
+const teste = (t) => {
+  const subida = suave(t / 2.5);
+  return `<rect x="110" y="80" width="150" height="440" rx="34" fill="#fff"/>
+    <rect x="152" y="140" width="66" height="210" rx="14" fill="#f0e6ee"/>
+    <rect x="152" y="${350 - 210 * subida}" width="66" height="${210 * subida}" rx="14" fill="#ffd3d8"/>
+    <rect x="152" y="190" width="66" height="14" fill="#b3122a" opacity="${limitar((t - 1.8) * 3)}"/>
+    <circle cx="185" cy="440" r="34" fill="#3b0d33"/>
+    <g transform="translate(330 170)"><rect width="190" height="230" rx="26" fill="#fff"/>
+      <rect width="190" height="62" rx="26" fill="#e8213a"/>
+      <circle cx="95" cy="145" r="55" fill="none" stroke="#3b0d33" stroke-width="12"/>
+      <path d="M95 112v34l26 18" fill="none" stroke="#e8213a" stroke-width="12" stroke-linecap="round"
+        transform="rotate(${t * 70} 95 145)"/>
+    </g>`;
+};
+
+const indetectavel = (t) => {
+  const virus = Array.from({ length: 26 }, (_, i) => {
+    const raio = 40 + ((i * 53) % 170);
+    const ang = i * 2.4 + t * 0.35;
+    const vida = limitar(1 - (t - 0.6 - i * 0.17) / 0.7);
+    return `<circle cx="${300 + raio * Math.cos(ang)}" cy="${300 + raio * Math.sin(ang)}" r="${17 * vida}" fill="#ff4d5e" opacity="${vida}"/>`;
+  }).join("");
+  return `<circle cx="300" cy="300" r="240" fill="rgba(255,255,255,.08)" stroke="#fff" stroke-width="12"/>
+    ${virus}
+    <g transform="translate(300 300) scale(${t < 5.2 ? 0 : mola((t - 5.2) / .7)})">
+      <circle r="110" fill="#2fbf71"/><path d="M-52 4l36 36 68-76" fill="none" stroke="#fff" stroke-width="26" stroke-linecap="round"/>
+    </g>`;
+};
+
+const captura = (t, cena) => {
+  const h = 600, w = 338; // moldura de celular 9:16 dentro da área do desenho
+  const x = (600 - w) / 2;
+  const miolo = cena.imagem_uri
+    ? `<image href="${cena.imagem_uri}" x="${x + 10}" y="12" width="${w - 20}" height="${h - 24}" preserveAspectRatio="xMidYMid slice"/>`
+    : `<rect x="${x + 10}" y="12" width="${w - 20}" height="${h - 24}" rx="26" fill="#12242a"/>
+       <text x="300" y="300" text-anchor="middle" fill="#9fb" font-size="28" font-family="Inter">captura de tela</text>`;
+  return `<rect x="${x}" y="0" width="${w}" height="${h}" rx="40" fill="#fff"/>${miolo}`;
+};
+
+const marca = () =>
+  `<circle cx="300" cy="300" r="285" fill="#fff"/>
+   <image href="${dados.logo}" x="65" y="65" width="470" height="470"/>`;
+
+const DESENHOS = { relogio, unidade, camisinha, teste, indetectavel, marca, captura };
+
+const bolhas = (t) => Array.from({ length: 16 }, (_, i) => {
+  const x = (i * 311) % 1080;
+  const y = 1960 - ((t * (28 + (i % 5) * 9) + i * 277) % 2040);
+  return `<circle cx="${x + 30 * Math.sin(t + i)}" cy="${y}" r="${14 + (i % 4) * 16}" fill="#ff4d5e" opacity=".09"/>`;
+}).join("");
+
+function entrar(cena) {
+  $("titulo").textContent = cena.titulo;
+  $("destaques").replaceChildren(...cena.destaques.map((texto) => {
+    const chip = document.createElement("div");
+    chip.className = "chip";
+    chip.textContent = texto;
+    return chip;
+  }));
+}
+
+window.preparar = (novos) => {
+  dados = novos;
+  cenaAtual = -1;
+  $("rodape").textContent = dados.rodape;
+  $("selo-texto").textContent = dados.selo;
+  $("laco").style.display = dados.laco ? "" : "none";
+  document.body.className = dados.tema === "laift" ? "laift" : "";
+};
+
+window.mostrar = (t) => {
+  let i = dados.cenas.findIndex((c) => t < c.fim);
+  if (i < 0) i = dados.cenas.length - 1;
+  const cena = dados.cenas[i];
+  if (i !== cenaAtual) { cenaAtual = i; entrar(cena); }
+  const local = t - cena.ini;
+  // O primeiro quadro já nasce visível, para servir de capa nas redes.
+  const entrada = i === 0 ? local + 0.6 : local;
+  $("barra").style.width = `${(1080 * t) / dados.total}px`;
+  // Regra da LAIFT: fontes e referências só no final do vídeo, nunca durante o conteúdo.
+  $("rodape").style.opacity = i === dados.cenas.length - 1 ? suave(local / 0.5) : 0;
+  $("bolhas").innerHTML = bolhas(t);
+  const titulo = $("titulo");
+  titulo.style.opacity = suave(entrada / 0.35);
+  titulo.style.transform = `translateY(${60 * (1 - suave(entrada / 0.45))}px)`;
+  const desenho = $("desenho");
+  desenho.style.transform = `scale(${0.7 + 0.3 * mola(entrada / 0.55)})`;
+  desenho.style.opacity = suave(entrada / 0.25);
+  desenho.innerHTML = DESENHOS[cena.visual](local, cena);
+  const espaco = (cena.fim - cena.ini) * 0.6 / Math.max(1, cena.destaques.length);
+  [...$("destaques").children].forEach((chip, n) => {
+    const p = (entrada - 0.35 - n * espaco) / 0.45;
+    chip.style.opacity = limitar(p * 2);
+    chip.style.transform = `scale(${p <= 0 ? 0.6 : 0.6 + 0.4 * mola(p)})`;
+  });
+  const fala = cena.legendas.find((l) => t >= l.ini && t < l.fim);
+  const caixa = $("legenda");
+  caixa.replaceChildren();
+  if (fala) {
+    const span = document.createElement("span");
+    span.textContent = fala.texto;
+    caixa.append(span);
+  }
+};
+</script>
+</body>
+</html>
