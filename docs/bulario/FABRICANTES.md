@@ -37,6 +37,8 @@ Sem página de imprensa ou contato levantada: Viatris, Merck, Eli Lilly, Novo No
 
 ## Sobre os links em embalagens.json
 
-- Incluídos por decisão do dono. Quase todos são de uma farmácia (Drogal); não é indicação de compra.
-- Parte dos endereços veio de consulta por script ao catálogo público de farmácias; uma consulta seguinte foi bloqueada pela proteção automática da ferramenta. Não repetir esse método.
-- As fotos nas páginas não foram vistas por uma pessoa. Conferir antes de divulgar.
+Conferência visual dos 80 links coletados (13/12/2026): 6 mostravam a caixa, 3 outra foto real e 71 um desenho genérico ou o aviso "Sem imagem por determinação RDC 96/2008". Os 71 foram retirados; ficaram 9, de medicamentos vendidos sem receita.
+
+- Para remédios com receita, sites de farmácia em geral não mostram a caixa. Caminhos: foto tirada pela liga ou arquivo autorizado pelo fabricante.
+- Antes de exibir fotos de remédios com receita, pedir ao farmacêutico que confirme as regras da Anvisa sobre divulgação de imagem.
+- Os endereços iniciais vieram em parte de consulta por script ao catálogo de farmácias, depois bloqueada pela proteção da ferramenta. Não repetir esse método.
