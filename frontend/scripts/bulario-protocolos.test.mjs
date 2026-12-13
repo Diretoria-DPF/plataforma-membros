@@ -53,3 +53,17 @@ test('mapa por país: só país existente, links da web e nada além de título,
     assert.ok(p.noticias.length <= 5 && p.artigos.length <= 6, iso);
   }
 });
+
+test('reconhecer: dados da Anvisa com nomes de caixa e fotos só com autor, licença e origem', () => {
+  const dado = (n) => JSON.parse(fs.readFileSync(new URL('../modulos/bulario/dados/' + n + '.json', import.meta.url), 'utf8'));
+  const a = dado('anvisa');
+  assert.ok(a.substancias.length > 80);
+  const losartana = a.substancias.find((s) => s.nome === 'Losartana');
+  assert.ok(losartana.novos.includes('COZAAR') && losartana.genericos > 0);
+  for (const lista of Object.values(dado('fotos'))) {
+    for (const f of lista) {
+      assert.ok(f.autor && f.licenca && /^https:\/\//.test(f.pagina), f.arquivo);
+      assert.ok(fs.existsSync(new URL('../modulos/bulario/dados/' + f.arquivo, import.meta.url)), f.arquivo);
+    }
+  }
+});

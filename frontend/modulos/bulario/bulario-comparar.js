@@ -20,7 +20,7 @@
     ['Citada nos protocolos para', function (s) { return (s.condicoes || []).join(', ') || 'não citada no levantamento'; }],
     ['Produtos de categoria "Novo"', function (s) { return lista(s.novos); }],
     ['Registros de genérico', function (s) { return String(s.genericos); }],
-    ['Similares (nomes)', function (s) { return lista(s.similares) + (s.total_similares > (s.similares || []).length ? ' e outros' : ''); }],
+    ['Similares (nomes)', function (s) { return lista((s.similares || []).slice(0, 12)) + (s.total_similares > 12 ? ' e outros' : ''); }],
     ['Produtos biológicos', function (s) { return (s.biologicos || []).join(', ') || 'não se aplica'; }],
   ];
 

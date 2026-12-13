@@ -56,8 +56,8 @@ for (const l of linhas.slice(1)) {
 }
 const substancias = [...achados.values()].sort((a, b) => a.nome.localeCompare(b.nome, 'pt-BR')).map((s) => ({
   condicoes: [...(usos.get(chave(s.nome)) || [])],
-  nome: s.nome.charAt(0).toUpperCase() + s.nome.slice(1), classes: [...s.classes].slice(0, 3), novos: [...s.novos].sort().slice(0, 8), genericos: s.genericos, biologicos: [...s.biologicos].sort().slice(0, 12),
-  similares: [...s.similares].sort().slice(0, 12), total_similares: s.similares.size,
+  nome: s.nome.charAt(0).toUpperCase() + s.nome.slice(1), classes: [...s.classes].slice(0, 3), novos: [...s.novos].sort().slice(0, 30), genericos: s.genericos, biologicos: [...s.biologicos].sort().slice(0, 12),
+  similares: [...s.similares].sort().slice(0, 60), total_similares: s.similares.size,
 }));
 fs.writeFileSync(path.join(DIR, 'anvisa.json'), JSON.stringify({ fonte: 'Anvisa, dados abertos (DADOS_ABERTOS_MEDICAMENTOS.csv)', url: 'https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv', baixadoEm: DATA, substancias }));
 console.log('substâncias procuradas', alvo.size, 'encontradas', substancias.length, '| sem registro achado:', [...alvo.keys()].filter((k) => !achados.has(k)).join('; '));

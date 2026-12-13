@@ -50,7 +50,13 @@
     var mini = el('div', 'bu-item-emb');
     mini.appendChild(embalagem(B.ficha(i.id)));
     li.appendChild(mini);
-    li.appendChild(topo); li.appendChild(chips); li.appendChild(como); li.appendChild(b);
+    var caixas = el('p', 'lm-mini');
+    li.appendChild(topo); li.appendChild(caixas); li.appendChild(chips); li.appendChild(como); li.appendChild(b);
+    var R = root.LaiftBularioReconhecer;
+    if (R) R.carregar().then(function (d) {
+      var nomes = R.nomesDeCaixa(d, B.principios(i.id));
+      if (nomes.length) caixas.textContent = 'Na caixa também: ' + nomes.slice(0, 5).join(', ') + (nomes.length > 5 ? '…' : '');
+    });
     return li;
   }
 
@@ -97,6 +103,9 @@
 
     var trat = root.LaiftBularioTratamentos ? M.botao('Tratamentos por condição', 'lm-btn-sec', function () { root.LaiftBularioTratamentos.abrir(app, biblioteca); }) : null;
     var comp = root.LaiftBularioComparar ? M.botao('Comparar medicamentos', 'lm-btn-sec', function () { root.LaiftBularioComparar.abrir(app, biblioteca); }) : null;
+    var rec = root.LaiftBularioReconhecer ? M.botao('Reconhecer pela caixa', 'lm-btn-sec', function () { root.LaiftBularioReconhecer.abrir(app, biblioteca); }) : null;
+    var atalhos = el('div', 'lm-grupo-botoes');
+    [rec, trat, comp].forEach(function (n) { if (n) atalhos.appendChild(n); });
     var sec = el('section', 'lm-secao');
     sec.setAttribute('aria-label', 'Biblioteca de fichas');
     sec.appendChild(form);
@@ -104,8 +113,7 @@
     sec.appendChild(grade);
     M.substituir(app, [
       M.cabecalho('Bulário', 'Biblioteca das fichas de medicamentos: procure pelo nome e filtre por classe, parte do corpo ou condição. Toque em "Abrir a ficha" para ler tudo em linguagem simples ou técnica.', B.SELO),
-      trat,
-      comp,
+      atalhos,
       sec,
       el('p', 'lm-rodape', B.FONTE + ' Para decisões sobre o seu tratamento, procure o farmacêutico ou o prescritor.'),
     ]);
