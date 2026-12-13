@@ -6,7 +6,7 @@
 /* Bulário: biblioteca de fichas e ficha detalhada. Base em ../shared/laift-modulo.css. */
 :root { --module-accent-light: #24516e; --module-accent-dark: #7fb8e0; --module-on-accent-dark: #08202f; }
 .bu-filtros { display: grid; grid-template-columns: minmax(0, 1fr); gap: 10px; align-items: end; }
-@media (min-width: 720px) { .bu-filtros { grid-template-columns: 2fr 1fr 1fr 1fr auto; } }
+@media (min-width: 720px) { .bu-filtros { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 .bu-grade { list-style: none; margin: 12px 0 0; padding: 0; display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; }
 @media (min-width: 720px) { .bu-grade { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (min-width: 1040px) { .bu-grade { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
@@ -95,3 +95,25 @@
 .bu-anim-bateria[data-estado="depois"] .bat-nivel { transform: scaleX(0.14); fill: #c62828; }
 .bu-anim-bateria .bat-alerta { font-size: 22px; font-weight: 800; fill: #c62828; opacity: 0; }
 .bu-anim-bateria[data-estado="depois"] .bat-alerta { opacity: 1; }
+.bu-item-emb { max-width: 220px; align-self: center; width: 100%; }
+.bu-pendente { color: var(--laift-muted); font-style: italic; }
+.bu-rel { margin: 2px 4px; }
+.bu-link { display: inline-block; font-size: 0.9rem; }
+.bu-ficha-emb .lm-grupo-botoes { margin: 8px 0 4px; }
+
+.bu-lista { margin: 0; padding-left: 1.1rem; display: grid; gap: .45rem; overflow-wrap: anywhere; }
+.bu-fonte { display: block; }
+.bu-alerta { font-weight: 700; margin-left: .35rem; }
+.bu-aviso { border: 1px solid currentColor; border-radius: 8px; padding: .6rem .8rem; }
+.bu-niveis { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0; }
+.bu-niveis [aria-pressed="true"] { background: var(--module-accent); color: var(--module-on-accent); border-color: var(--module-accent); }
+.bu-par { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; overflow-wrap: anywhere; }
+.bu-rec-grade .bu-par { grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); }
+.bu-rec-fig { margin: 0; text-align: center; }
+.bu-rec-foto { width: 100%; max-height: 220px; object-fit: contain; border-radius: 8px; background: #fff; }
+.bu-rec-marca { font-size: 19px; font-weight: 800; fill: #16211b; }
+.bu-rec-nome { font-size: 16px; font-weight: 800; fill: #16211b; }
+.bu-rec-sub { font-size: 11px; fill: #2e3d34; }
+.bu-rec-faixa { font-size: 13px; font-weight: 700; fill: #16211b; }
+.bu-rec-g { font-size: 28px; font-weight: 800; fill: #16211b; }
+.bu-rec-nota { font-size: 8px; fill: #4a5a51; }

@@ -1,0 +1,78 @@
+{
+  "id": "asma",
+  "nome": "Asma",
+  "resumo_simples": "Doença inflamatória crônica das vias aéreas, com chiado, falta de ar, aperto no peito e tosse que vão e voltam. O objetivo é controlar os sintomas e reduzir crises, perda de função pulmonar e efeitos dos remédios. Todo paciente deve receber tratamento com corticoide inalatório.",
+  "fontes": [
+    {"id": "pcdt", "titulo": "Protocolo Clínico e Diretrizes Terapêuticas da Asma (Portaria Conjunta SAES/SCTIE nº 43, de 24/03/2026)", "orgao": "Ministério da Saúde / Conitec", "ano": "2026", "url": "https://www.gov.br/conitec/pt-br/midias/protocolos/2026/asma-portaria-conjunta-saes-sctie-no-43.pdf/@@display-file/file"}
+  ],
+  "linhas": [
+    {"etapa": "Base (todos)", "texto": "Educação, plano de ação por escrito e revisão da técnica inalatória em toda consulta. Parar de fumar, evitar fumaça, alérgenos e exposições do trabalho. Atividade física, peso saudável e vacinas em dia. Nunca tratar só com broncodilatador de curta ação.", "medicamentos": []},
+    {"etapa": "12 anos ou mais: etapas 1 e 2 (regime preferencial)", "texto": "Corticoide inalatório com formoterol em dose baixa, só quando houver sintomas (sintomas pouco frequentes).",
+      "medicamentos": [
+        {"nome": "Formoterol + budesonida (6/200 mcg)", "dose": "1 inalação sob demanda; máximo de 12 inalações ao dia", "fonte": "pcdt", "local": "Quadro 11", "conferir": false}
+      ]},
+    {"etapa": "12 anos ou mais: etapa 3", "texto": "Sintomas na maioria dos dias ou que acordam à noite. O mesmo inalador serve para manutenção e alívio (estratégia chamada MART).",
+      "medicamentos": [
+        {"nome": "Formoterol + budesonida (6/200 mcg)", "dose": "1 inalação, uma ou duas vezes ao dia + 1 inalação sob demanda; máximo de 12 inalações ao dia", "fonte": "pcdt", "local": "Quadro 11", "conferir": false}
+      ]},
+    {"etapa": "12 anos ou mais: etapa 4", "texto": "Sintomas diários e baixa função pulmonar: MART em dose média.",
+      "medicamentos": [
+        {"nome": "Formoterol + budesonida (6/200 mcg)", "dose": "2 inalações, duas vezes ao dia + 1 inalação sob demanda; máximo de 12 inalações ao dia (72 mcg de formoterol)", "fonte": "pcdt", "local": "Quadro 11", "conferir": false}
+      ]},
+    {"etapa": "12 anos ou mais: regime 2 (alternativo)", "texto": "Para quando o preferencial não é viável, ou paciente estável, com boa adesão e sem crises no último ano. Manutenção com corticoide inalatório (sozinho ou com LABA, um broncodilatador de ação longa) e salbutamol ou fenoterol no alívio.",
+      "medicamentos": [
+        {"nome": "Budesonida (inalatória)", "dose": "≥12 anos, mcg/dia: baixa 200-400; média >400-800; alta >800", "fonte": "pcdt", "local": "Quadro 10", "conferir": false},
+        {"nome": "Beclometasona (partícula padrão)", "dose": "≥12 anos, mcg/dia: baixa 200-500; média >500-1.000; alta >1.000", "fonte": "pcdt", "local": "Quadro 10", "conferir": false}
+      ]},
+    {"etapa": "12 anos ou mais: etapa 5 (asma grave)", "texto": "Avaliação por especialista. Antes, identificar o tipo de asma (fenótipo). Dose alta de corticoide inalatório só por tempo limitado (3 a 6 meses). Imunobiológicos (anticorpos aplicados por injeção) conforme critérios do Quadro 8. O tiotrópio não foi incorporado ao SUS para asma.",
+      "medicamentos": [
+        {"nome": "Formoterol + budesonida (6/200 mcg)", "dose": "2 inalações, duas vezes ao dia + 1 inalação sob demanda", "fonte": "pcdt", "local": "Quadro 11", "conferir": false},
+        {"nome": "Omalizumabe", "dose": "75 a 600 mg por aplicação, subcutâneo, a cada 2 ou 4 semanas, conforme IgE e peso", "fonte": "pcdt", "local": "Item 7.4.1 e Quadros 12 e 13", "conferir": false},
+        {"nome": "Mepolizumabe", "dose": "12 anos ou mais: 100 mg subcutâneo a cada 4 semanas; 6 a 11 anos: 40 mg a cada 4 semanas", "fonte": "pcdt", "local": "Item 7.4.1", "conferir": false},
+        {"nome": "Benralizumabe (adultos)", "dose": "30 mg subcutâneo a cada 4 semanas nas três primeiras doses; depois a cada 8 semanas", "fonte": "pcdt", "local": "Item 7.4.1", "conferir": false},
+        {"nome": "Dupilumabe", "dose": "≥12 anos em uso de corticoide oral: 600 mg iniciais e depois 300 mg a cada 2 semanas; demais: 400 mg iniciais e depois 200 mg a cada 2 semanas. 6 a 11 anos: 15 a <30 kg, 300 mg a cada 4 semanas; ≥30 kg, 200 mg a cada 2 semanas", "fonte": "pcdt", "local": "Item 7.4.1", "conferir": false},
+        {"nome": "Prednisona (último recurso na asma grave do adulto)", "dose": "Até 7,5 mg/dia (ou equivalente)", "fonte": "pcdt", "local": "Item 7.4.1", "conferir": false}
+      ]},
+    {"etapa": "Crianças de 6 a 11 anos", "texto": "Etapa 1: corticoide inalatório em dose baixa sempre que usar o broncodilatador. Etapa 2: corticoide inalatório diário em dose baixa. Etapa 3: corticoide + LABA em dose baixa, ou corticoide em dose média. Etapa 4: corticoide + LABA em dose média. Alívio com broncodilatador de curta ação sob demanda.",
+      "medicamentos": [
+        {"nome": "Budesonida (inalatória)", "dose": "mcg/dia: baixa 100-200; média >200-400; alta >400", "fonte": "pcdt", "local": "Quadro 10", "conferir": false},
+        {"nome": "Beclometasona (partícula padrão)", "dose": "mcg/dia: baixa 100-200; média >200-400; alta >400", "fonte": "pcdt", "local": "Quadro 10", "conferir": false}
+      ]},
+    {"etapa": "Crianças de 5 anos ou menos", "texto": "Broncodilatador de curta ação para alívio. Corticoide inalatório diário se houver sintomas mais de 2 vezes por semana ou crise grave no último ano. Etapa 3: dobrar a dose baixa. Sem controle, encaminhar.",
+      "medicamentos": [
+        {"nome": "Beclometasona (partícula padrão)", "dose": "Dose baixa: 100 mcg/dia", "fonte": "pcdt", "local": "Quadro 9", "conferir": false}
+      ]},
+    {"etapa": "Crise (exacerbação)", "texto": "Leve a moderada: broncodilatador repetido, de preferência com spray e espaçador. Grave: oxigênio, corticoide sistêmico e transferência urgente. Saturação abaixo de 90% pede tratamento intensivo. Rever de 2 a 7 dias após a alta.",
+      "medicamentos": [
+        {"nome": "Salbutamol (100 mcg por jato)", "dose": "Crise leve a moderada: 4 a 10 jatos a cada 20 minutos na primeira hora; depois 4 a 10 jatos a cada 3 a 4 horas ou 6 a 10 jatos a cada 1 a 2 horas, conforme resposta", "fonte": "pcdt", "local": "Item 7.4.1", "conferir": false},
+        {"nome": "Fenoterol (aerossol 100 mcg)", "dose": "O texto cita junto com o salbutamol, mas a posologia detalhada é a do salbutamol", "fonte": "pcdt", "local": "Item 7.4.1", "conferir": true},
+        {"nome": "Prednisolona ou prednisona (crise grave)", "dose": "Adultos e adolescentes: 40 a 50 mg/dia por 5 a 7 dias. 6 a 11 anos (prednisolona): 1 a 2 mg/kg/dia, máximo 40 mg/dia, por 3 a 5 dias", "fonte": "pcdt", "local": "Item 7.4.1", "conferir": false}
+      ]}
+  ],
+  "exames": [
+    {"nome": "Espirometria com broncodilatador", "para_que": "Confirmar o diagnóstico (adultos: ganho de 12% e 200 mL no VEF1 ou CVF). Repetir 3 a 6 meses após iniciar o tratamento e depois a cada 1 a 2 anos.", "fonte": "pcdt"},
+    {"nome": "Pico de fluxo expiratório (PFE)", "para_que": "Alternativa quando não há espirometria; medir a variação do fluxo.", "fonte": "pcdt"},
+    {"nome": "Teste de provocação brônquica", "para_que": "Ajudar quando a espirometria não confirma.", "fonte": "pcdt"},
+    {"nome": "Radiografia de tórax", "para_que": "Descartar outras doenças na avaliação inicial, se necessário. Não serve para medir resposta.", "fonte": "pcdt"},
+    {"nome": "Hemograma e contagem de eosinófilos", "para_que": "Ver anemia e definir o perfil inflamatório na asma grave.", "fonte": "pcdt"},
+    {"nome": "Teste cutâneo ou IgE específica", "para_que": "Investigar alergia a alérgenos do ambiente.", "fonte": "pcdt"},
+    {"nome": "IgE total", "para_que": "Critério e cálculo de dose do omalizumabe.", "fonte": "pcdt"},
+    {"nome": "Tomografia de tórax ou dos seios da face", "para_que": "Casos específicos: comorbidades ou diagnóstico diferencial.", "fonte": "pcdt"}
+  ],
+  "especialidades": [
+    {"nome": "Atenção Primária", "quando": "Porta de entrada: diagnostica, inicia o tratamento e acompanha.", "fonte": "pcdt"},
+    {"nome": "Pneumologista, alergista ou pediatra", "quando": "Asma de difícil controle ou grave (etapa 5), dúvida no diagnóstico, necessidade de terapias específicas, crianças de até 5 anos sem controle.", "fonte": "pcdt"},
+    {"nome": "Psicologia ou psiquiatria", "quando": "Sintomas de ansiedade ou depressão.", "fonte": "pcdt"},
+    {"nome": "Avaliação especializada em asma ocupacional", "quando": "Suspeita ou confirmação de asma ligada ao trabalho, se disponível.", "fonte": "pcdt"}
+  ],
+  "lacunas": [
+    "As Figuras 1 a 3 (fluxos das etapas) são imagens e não foram lidas. As etapas vieram do texto e dos Quadros 7, 9, 10 e 11.",
+    "Quadros 9, 10 e 11 passaram por segunda conferência no texto extraído do PDF, não na página em imagem. A dose de beclometasona extrafina não foi transcrita (o quadro informa que a apresentação ainda não está disponível no Brasil).",
+    "Tabela de doses do omalizumabe (Quadros 12 e 13) não transcrita.",
+    "Critérios completos de inclusão dos imunobiológicos: ver Quadro 8 e seção 4 do PCDT.",
+    "O próprio PCDT diverge no alívio: o texto do item 7.4.1 fala em 1 a 2 doses por vez; o Quadro 11 traz 1 inalação. Os valores exibidos são os do Quadro 11.",
+    "Formoterol isolado 12 mcg está na lista de apresentações, sem esquema próprio de dose.",
+    "A disponibilidade e o componente de cada item devem ser conferidos na RENAME vigente.",
+    "Falta revisão farmacêutica."
+  ]
+}

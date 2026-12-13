@@ -38,7 +38,29 @@ def numeros_fora(texto: str, fonte: str) -> list[str]:
 MAX_PARA_IA = 10000  # ~3 mil tokens: cabe no limite por minuto dos planos gratuitos (Groq: 8 mil tokens/min)
 
 
-def texto_para_ia(conteudo) -> str:
+BLOCO = 1500
+CABECA = 800
+
+
+def trechos_de_foco(texto: str, url: str, termos: list[str]) -> str:
+    """Documento longo: em vez dos primeiros caracteres (capa e sumário), o começo mais os blocos com mais termos de
+    interesse, na ordem do texto. `#parte=N` na URL pede a N-ésima leva de blocos; leva sem bloco devolve vazio."""
+    m = re.search(r"#parte=(\d+)$", url or "")
+    parte = int(m.group(1)) if m else 1
+    if len(texto) <= MAX_PARA_IA:
+        return texto if parte == 1 else ""
+    rx = re.compile("|".join(termos), re.I)
+    blocos = [texto[i:i + BLOCO] for i in range(0, len(texto), BLOCO)]
+    notas = sorted(((len(rx.findall(b)), i) for i, b in enumerate(blocos) if i), key=lambda n: (-n[0], n[1]))
+    notas = [i for n, i in notas if n]
+    por_parte = (MAX_PARA_IA - CABECA) // BLOCO
+    escolhidos = sorted(notas[(parte - 1) * por_parte:parte * por_parte])
+    if not escolhidos and parte > 1:
+        return ""
+    return "\n[...]\n".join([texto[:CABECA]] + [blocos[i] for i in escolhidos])[:MAX_PARA_IA]
+
+
+def texto_para_ia(conteudo, foco: list[str] | None = None) -> str:
     """Conteúdo enviado à IA: JSON de API compactado (sem listas longas) e tudo cortado em MAX_PARA_IA caracteres."""
     if conteudo.dados is not None:
         def podar(o, nivel=0):
@@ -48,6 +70,8 @@ def texto_para_ia(conteudo) -> str:
                 return [podar(v, nivel + 1) for v in o[:8]]
             return o[:600] if isinstance(o, str) else o
         txt = json.dumps(podar(conteudo.dados), ensure_ascii=False, separators=(",", ":"))
+    elif foco:
+        return trechos_de_foco(conteudo.texto, conteudo.url, foco)
     else:
         txt = conteudo.texto
     return txt[:MAX_PARA_IA]
@@ -56,7 +80,7 @@ def texto_para_ia(conteudo) -> str:
 def montar_pedido(colecao: dict, conteudo) -> list[dict]:
     campos = "\n".join(f"- {c['nome']}{' (OBRIGATÓRIO)' if c.get('obrigatorio') else ''}: {c.get('descricao', '')}" for c in colecao.get("campos", []))
     corpo = (f"Coleção: {colecao['nome']} — {colecao.get('descricao', '')}\nCampos pedidos:\n{campos}\n\n"
-             f"URL: {conteudo.url}\nTítulo: {conteudo.titulo}\n\nConteúdo:\n{texto_para_ia(conteudo)}")
+             f"URL: {conteudo.url}\nTítulo: {conteudo.titulo}\n\nConteúdo:\n{texto_para_ia(conteudo, colecao.get('foco'))}")
     if conteudo.campos:
         corpo += "\n\nValores já localizados por seletor:\n" + json.dumps(conteudo.campos, ensure_ascii=False)[:4000]
     return [{"role": "system", "content": SISTEMA}, {"role": "user", "content": corpo}]

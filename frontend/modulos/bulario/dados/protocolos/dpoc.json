@@ -1,0 +1,241 @@
+{
+ "id": "dpoc",
+ "nome": "Doença pulmonar obstrutiva crônica",
+ "resumo_simples": "Doença dos pulmões em que o ar sai com dificuldade, e isso não volta totalmente ao normal. Causa falta de ar, tosse e catarro, e o fumo é o principal fator. O tratamento busca aliviar sintomas, evitar crises e proteger a função do pulmão.",
+ "fontes": [
+  {
+   "id": "pcdt",
+   "titulo": "Protocolo Clínico e Diretrizes Terapêuticas da DPOC (Portaria Conjunta SAES/SCTIE nº 29, de 27/11/2025)",
+   "orgao": "Ministério da Saúde / Conitec",
+   "ano": "2025",
+   "url": "https://www.gov.br/conitec/pt-br/midias/protocolos/pcdt-da-doenca-pulmonar-obstrutiva-cronica/@@display-file/file"
+  }
+ ],
+ "linhas": [
+  {
+   "etapa": "Tratamento não medicamentoso (todos)",
+   "texto": "Parar de fumar é a medida mais eficaz e deve ser reforçada em toda consulta. Reduzir fumaça, poeira e gases. Atividade física, alimentação adequada, educação, plano de ação por escrito e revisão da técnica inalatória. Reabilitação pulmonar, com prioridade para quem tem muita falta de ar. Vacina contra gripe todo ano. Vacinas pneumocócicas (13 e 23 valentes) para sintomáticos, exacerbadores ou com comorbidades de risco.",
+   "medicamentos": []
+  },
+  {
+   "etapa": "Alívio de sintomas (todos os grupos)",
+   "texto": "Broncodilatador de curta ação sob demanda. Não serve como tratamento de manutenção.",
+   "medicamentos": [
+    {
+     "nome": "Salbutamol (aerossol 100 mcg/dose)",
+     "dose": "200 a 400 mcg (2 a 4 jatos), em dose única antes do esforço ou a cada 4 a 6 horas até melhora",
+     "fonte": "pcdt",
+     "local": "Quadro 6 (p. 19-22)",
+     "conferir": false
+    },
+    {
+     "nome": "Fenoterol (aerossol 100 mcg/dose)",
+     "dose": "100 a 200 mcg (1 a 2 jatos)",
+     "fonte": "pcdt",
+     "local": "Quadro 6 (p. 19-22)",
+     "conferir": false
+    },
+    {
+     "nome": "Ipratrópio (aerossol 20 mcg/dose)",
+     "dose": "Paciente estável: 40 mcg (2 jatos), 3 a 4 vezes ao dia; máximo de 240 mcg/dia",
+     "fonte": "pcdt",
+     "local": "Quadro 6 (p. 19-22)",
+     "conferir": false
+    }
+   ]
+  },
+  {
+   "etapa": "Grupo A (poucos sintomas, baixo risco)",
+   "texto": "Zero ou uma exacerbação moderada no ano, sem internação, mMRC 0-1 ou CAT menor que 10 (questionários de falta de ar e de sintomas). Broncodilatador de curta ou longa ação conforme a necessidade; considerar LABA (broncodilatador de ação longa) se os sintomas forem frequentes.",
+   "medicamentos": [
+    {
+     "nome": "Formoterol",
+     "dose": "12 a 24 mcg, 2 vezes ao dia; máximo de 48 mcg/dia",
+     "fonte": "pcdt",
+     "local": "Quadro 6 (p. 19-22)",
+     "conferir": false
+    }
+   ]
+  },
+  {
+   "etapa": "Grupo B (muitos sintomas, baixo risco)",
+   "texto": "mMRC 2 ou mais, ou CAT 10 ou mais. Preferência: LAMA + LABA (dois broncodilatadores de ação longa) em uso contínuo. LAMA ou LABA isolado em casos selecionados. Considerar reabilitação pulmonar.",
+   "medicamentos": [
+    {
+     "nome": "Umeclidínio + vilanterol (62,5 mcg + 25 mcg)",
+     "dose": "62,5 mcg + 25 mcg, uma vez ao dia",
+     "fonte": "pcdt",
+     "local": "Quadro 6 (p. 19-22)",
+     "conferir": false
+    }
+   ]
+  },
+  {
+   "etapa": "Grupo E (alto risco de exacerbação)",
+   "texto": "Uma ou mais internações, ou duas ou mais exacerbações moderadas em 12 meses. Preferência: LAMA + LABA. Tiotrópio + olodaterol fica restrito a obstrução GOLD 3 ou 4 (VEF1 menor que 50%) com perfil exacerbador.",
+   "medicamentos": [
+    {
+     "nome": "Umeclidínio + vilanterol (62,5 mcg + 25 mcg)",
+     "dose": "62,5 mcg + 25 mcg, uma vez ao dia",
+     "fonte": "pcdt",
+     "local": "Quadro 6 (p. 19-22)",
+     "conferir": false
+    },
+    {
+     "nome": "Tiotrópio + olodaterol (2,5 mcg + 2,5 mcg por acionamento)",
+     "dose": "Dois acionamentos seguidos (5 mcg + 5 mcg), uma vez ao dia",
+     "fonte": "pcdt",
+     "local": "Quadro 6 (p. 19-22)",
+     "conferir": false
+    }
+   ]
+  },
+  {
+   "etapa": "Grupo E com indicação de corticoide inalatório: terapia tripla",
+   "texto": "LAMA + LABA + ICS (corticoide inalado) se eosinófilos (células de defesa do sangue) 300 células/µL ou mais. Entre 100 e 299 com exacerbações frequentes, avaliar individualmente. Evitar ICS com eosinófilos abaixo de 100 ou história de pneumonia. ICS sozinho não é recomendado; LABA + ICS não é a opção preferida. A combinação em dose fixa é indicada para DPOC grave com perfil exacerbador.",
+   "medicamentos": [
+    {
+     "nome": "Beclometasona + formoterol + glicopirrônio (100 + 6 + 12,5 mcg)",
+     "dose": "Duas inalações, duas vezes ao dia",
+     "fonte": "pcdt",
+     "local": "Quadro 6 (p. 19-22)",
+     "conferir": false
+    },
+    {
+     "nome": "Furoato de fluticasona + umeclidínio + vilanterol (100 + 62,5 + 25 mcg)",
+     "dose": "Uma vez ao dia",
+     "fonte": "pcdt",
+     "local": "Quadro 6 (p. 19-22)",
+     "conferir": false
+    },
+    {
+     "nome": "Budesonida (tripla aberta, somada a LAMA + LABA)",
+     "dose": "400 a 800 mcg, uma vez ao dia (400 mcg em alto risco de pneumonia)",
+     "fonte": "pcdt",
+     "local": "Quadro 6 (p. 19-22)",
+     "conferir": false
+    },
+    {
+     "nome": "Beclometasona (tripla aberta, somada a LAMA + LABA)",
+     "dose": "400 mcg, duas vezes ao dia",
+     "fonte": "pcdt",
+     "local": "Quadro 6 (p. 19-22)",
+     "conferir": false
+    }
+   ]
+  },
+  {
+   "etapa": "Crise (exacerbação)",
+   "texto": "Procurar a causa e a gravidade, ajustar o broncodilatador de curta ação e, se indicado, usar corticoide sistêmico (5 dias) ou antibiótico. Se não melhorar até o 5º dia, o corticoide pode ir a 10-14 dias. Internar conforme a gravidade.",
+   "medicamentos": [
+    {
+     "nome": "Prednisona ou prednisolona (via oral)",
+     "dose": "40 mg/dia por 5 dias",
+     "fonte": "pcdt",
+     "local": "Quadro 6 (p. 19-22)",
+     "conferir": false
+    },
+    {
+     "nome": "Hidrocortisona (intravenosa, sem via oral possível)",
+     "dose": "200 mg a cada 6 horas, até a transição para a via oral",
+     "fonte": "pcdt",
+     "local": "Quadro 6 (p. 19-22)",
+     "conferir": true
+    },
+    {
+     "nome": "Salbutamol (nebulização)",
+     "dose": "2,5 mg em 2 a 4 mL de soro fisiológico, a cada 4 a 6 horas; na crise aguda pode repetir a cada 20 minutos nas primeiras horas, com monitoramento",
+     "fonte": "pcdt",
+     "local": "Quadro 6 (p. 19-22)",
+     "conferir": false
+    },
+    {
+     "nome": "Ipratrópio (nebulização)",
+     "dose": "0,25 a 0,5 mg (20 a 40 gotas) a cada 4 a 6 horas até melhora",
+     "fonte": "pcdt",
+     "local": "Quadro 6 (p. 19-22)",
+     "conferir": false
+    }
+   ]
+  },
+  {
+   "etapa": "Doença avançada",
+   "texto": "Oxigênio domiciliar por mais de 15 horas/dia se PaO2 abaixo de 55 mmHg ou SpO2 abaixo de 88% (confirmado em duas ocasiões), ou PaO2 55-60 ou SpO2 88% com hipertensão pulmonar, edema sugestivo de insuficiência cardíaca ou hematócrito acima de 55%. Ventilação não invasiva em casos selecionados. Cirurgia ou transplante: avaliar em GOLD 3-4 muito sintomático após tratamento e reabilitação.",
+   "medicamentos": []
+  }
+ ],
+ "exames": [
+  {
+   "nome": "Espirometria pós-broncodilatador",
+   "para_que": "Confirmar a obstrução (VEF1/CVF menor que 0,7), graduar (GOLD 1 a 4) e acompanhar.",
+   "fonte": "pcdt"
+  },
+  {
+   "nome": "Questionários mMRC ou CAT",
+   "para_que": "Medir a intensidade dos sintomas.",
+   "fonte": "pcdt"
+  },
+  {
+   "nome": "Radiografia de tórax",
+   "para_que": "Ver comprometimento pulmonar e outras doenças.",
+   "fonte": "pcdt"
+  },
+  {
+   "nome": "Hemograma",
+   "para_que": "Procurar anemia ou policitemia; a contagem de eosinófilos ajuda a avaliar o corticoide.",
+   "fonte": "pcdt"
+  },
+  {
+   "nome": "Oximetria de pulso e gasometria",
+   "para_que": "Ver a oxigenação; SpO2 baixa pede gasometria.",
+   "fonte": "pcdt"
+  },
+  {
+   "nome": "Alfa-1-antitripsina",
+   "para_que": "Enfisema precoce, sobretudo em quem não fuma.",
+   "fonte": "pcdt"
+  },
+  {
+   "nome": "Tomografia de tórax",
+   "para_que": "Apoio quando a espirometria é duvidosa.",
+   "fonte": "pcdt"
+  },
+  {
+   "nome": "Eletrocardiograma e ecocardiograma",
+   "para_que": "Suspeita de hipertensão pulmonar ou doença do coração.",
+   "fonte": "pcdt"
+  }
+ ],
+ "especialidades": [
+  {
+   "nome": "Atenção primária",
+   "quando": "Acompanha as pessoas com DPOC, sobretudo do grupo A.",
+   "fonte": "pcdt"
+  },
+  {
+   "nome": "Pneumologia",
+   "quando": "GOLD 3 ou 4, deficiência de alfa-1-antitripsina, hipoxemia ou exacerbações apesar de LAMA + LABA.",
+   "fonte": "pcdt"
+  },
+  {
+   "nome": "Reabilitação pulmonar / fisioterapia",
+   "quando": "Falta de ar com baixa tolerância ao exercício.",
+   "fonte": "pcdt"
+  },
+  {
+   "nome": "Cirurgia torácica",
+   "quando": "Avaliação de cirurgia ou transplante em casos graves.",
+   "fonte": "pcdt"
+  }
+ ],
+ "lacunas": [
+  "Não houve revisão farmacêutica; material de estudo.",
+  "Hidrocortisona: o PCDT escreve 200 mg a cada 6 horas (800 mg/dia). Pela equivalência usual (20 mg de hidrocortisona para 5 mg de prednisona, vista só em resumo de busca), é bem mais que os 40 mg/dia de prednisona do mesmo protocolo. Conferir com farmacêutico.",
+  "O PCDT tem redação ambígua: os critérios de inclusão citam as terapias triplas para GOLD 3 e 4 com perfil exacerbador, e o Quadro 5 orienta o corticoide pelos eosinófilos.",
+  "O calendário de vacinas pneumocócicas do PCDT (13 e 23 valentes) pode ter mudado no PNI; conferir o calendário vigente.",
+  "O PCDT se baseia no GOLD 2025; há GOLD 2027, com mudança no grupo A.",
+  "Doses de antibióticos e de azitromicina não são detalhadas no PCDT.",
+  "A Figura 1 (fluxograma) não foi lida como imagem.",
+  "Dupilumabe: citado no PCDT como não incorporado ao SUS."
+ ]
+}

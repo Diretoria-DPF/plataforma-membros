@@ -58,3 +58,5 @@ html[data-theme="dark"], html.laift-always-dark {
 .mp-meta { font-size: 0.8rem; font-weight: 400; color: var(--laift-muted); }
 .mp-ficha a { color: var(--module-accent); overflow-wrap: anywhere; }
 @media (max-width: 800px) { .mp-legenda:not([open]) #mp-legenda { display: none; } }
+.mp-saude h3 { margin: 12px 0 4px; font-size: 1rem; }
+.mp-fontes { margin: 0; padding-left: 1.1rem; display: grid; gap: .45rem; overflow-wrap: anywhere; }

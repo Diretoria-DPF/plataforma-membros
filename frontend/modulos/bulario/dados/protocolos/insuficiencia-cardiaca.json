@@ -1,0 +1,223 @@
+{
+ "id": "insuficiencia-cardiaca",
+ "nome": "Insuficiência cardíaca",
+ "resumo_simples": "O coração não consegue bombear o sangue como o corpo precisa, causando falta de ar, cansaço e inchaço. Este protocolo trata da forma crônica com fração de ejeção reduzida (abaixo de 40%). O tratamento busca aumentar a sobrevida, evitar internações e melhorar os sintomas.",
+ "fontes": [
+  {
+   "id": "pcdt",
+   "titulo": "Protocolo Clínico e Diretrizes Terapêuticas da Insuficiência Cardíaca com Fração de Ejeção Reduzida (Portaria Conjunta SAES/SECTICS nº 10, de 13/09/2024)",
+   "orgao": "Ministério da Saúde / Conitec",
+   "ano": "2024",
+   "url": "https://www.gov.br/conitec/pt-br/midias/protocolos/pcdt-de-insuficiencia-cardiaca/@@display-file/file"
+  }
+ ],
+ "linhas": [
+  {
+   "etapa": "Tratamento não medicamentoso (todos)",
+   "texto": "Autocuidado com equipe: exercício aeróbico e reabilitação cardíaca quando estável (não em classe IV, a mais grave, ou em piora aguda). Sal em quantidade normal (cerca de 7 g/dia), sem dieta muito restrita. Restringir líquidos (1,5 a 2 L/dia) só com congestão (acúmulo de líquido) persistente, classe III-IV ou sódio baixo. Reduzir peso se IMC acima de 35. Vacina anual contra gripe; pneumococo e covid-19 também indicadas.",
+   "medicamentos": []
+  },
+  {
+   "etapa": "Base: IECA (ou BRA) + betabloqueador",
+   "texto": "IECA para quem tem fração reduzida, com ou sem sintomas, salvo contraindicação. BRA (losartana) se não tolerar IECA. Não associar IECA e BRA. Começar em dose baixa e subir até a maior tolerada. IECA e BRA não são usados em gestantes.",
+   "medicamentos": [
+    {
+     "nome": "Enalapril",
+     "dose": "Início 2,5 mg, 2 vezes ao dia; alvo 10 a 20 mg, 2 vezes ao dia",
+     "fonte": "pcdt",
+     "local": "Quadro 5",
+     "conferir": false
+    },
+    {
+     "nome": "Captopril",
+     "dose": "Início 6,25 mg, 3 vezes ao dia; alvo 50 mg, 3 vezes ao dia",
+     "fonte": "pcdt",
+     "local": "Quadro 5",
+     "conferir": false
+    },
+    {
+     "nome": "Losartana (se intolerância ao IECA)",
+     "dose": "Início 25 mg, 1 vez ao dia; alvo 150 mg ao dia (dose única ou dividida em 2)",
+     "fonte": "pcdt",
+     "local": "Quadro 5",
+     "conferir": false
+    },
+    {
+     "nome": "Carvedilol",
+     "dose": "Início 3,125 mg, 2 vezes ao dia; alvo 25 mg, 2 vezes ao dia",
+     "fonte": "pcdt",
+     "local": "Quadro 5",
+     "conferir": false
+    },
+    {
+     "nome": "Succinato de metoprolol",
+     "dose": "Início 12,5 a 25 mg, 1 vez ao dia; alvo 200 mg, 1 vez ao dia",
+     "fonte": "pcdt",
+     "local": "Quadro 5",
+     "conferir": false
+    }
+   ]
+  },
+  {
+   "etapa": "Sintomáticos (NYHA II a IV): antagonista da aldosterona",
+   "texto": "Somar à base. Cuidado com o rim e com potássio acima de 5,0 mmol/L; dosar potássio periodicamente.",
+   "medicamentos": [
+    {
+     "nome": "Espironolactona",
+     "dose": "Início 12,5 a 25 mg, 1 vez ao dia; alvo 25 a 50 mg, 1 vez ao dia",
+     "fonte": "pcdt",
+     "local": "Quadro 5",
+     "conferir": false
+    }
+   ]
+  },
+  {
+   "etapa": "Sintomáticos com fração abaixo de 40%: dapagliflozina",
+   "texto": "Somar à terapia padrão em adultos, NYHA II a IV, com sintomas.",
+   "medicamentos": [
+    {
+     "nome": "Dapagliflozina",
+     "dose": "10 mg, 1 vez ao dia",
+     "fonte": "pcdt",
+     "local": "Quadro 5",
+     "conferir": false
+    }
+   ]
+  },
+  {
+   "etapa": "Congestão: diurético",
+   "texto": "Só quando há sinais de retenção de líquido. Preferir diurético de alça; o tiazídico pode ser associado na congestão resistente.",
+   "medicamentos": [
+    {
+     "nome": "Furosemida",
+     "dose": "Início 20 a 40 mg, 1 vez ao dia; dose usual 40 a 240 mg",
+     "fonte": "pcdt",
+     "local": "Quadro 5",
+     "conferir": false
+    },
+    {
+     "nome": "Hidroclorotiazida",
+     "dose": "Início 25 mg, 1 vez ao dia; dose usual 12,5 a 100 mg",
+     "fonte": "pcdt",
+     "local": "Quadro 5",
+     "conferir": false
+    }
+   ]
+  },
+  {
+   "etapa": "Troca do IECA/BRA por sacubitril valsartana",
+   "texto": "Menos de 75 anos, NYHA II, fração de ejeção até 35%, BNP acima de 150 ou NT-proBNP acima de 600 pg/mL, já em tratamento otimizado e com sintomas. Esperar 36 horas após o último IECA. Não associar a IECA ou BRA. Início preferencialmente por especialista.",
+   "medicamentos": [
+    {
+     "nome": "Sacubitril valsartana",
+     "dose": "Início 50 mg, 2 vezes ao dia (100 mg, 2 vezes ao dia se uso prévio de altas doses e pressão preservada); subir a cada 2 a 4 semanas até 200 mg, 2 vezes ao dia",
+     "fonte": "pcdt",
+     "local": "Seção 6.2.7 e Quadro 5",
+     "conferir": false
+    }
+   ]
+  },
+  {
+   "etapa": "Casos selecionados: hidralazina + nitrato",
+   "texto": "Intolerantes a IECA e BRA por potássio alto ou piora do rim; ou classe III-IV apesar do tratamento otimizado, especialmente em pessoas negras.",
+   "medicamentos": [
+    {
+     "nome": "Hidralazina",
+     "dose": "Início 12,5 a 25 mg, 3 vezes ao dia; alvo 50 a 100 mg, 3 vezes ao dia",
+     "fonte": "pcdt",
+     "local": "Quadro 5",
+     "conferir": false
+    },
+    {
+     "nome": "Mononitrato de isossorbida",
+     "dose": "Início 10 a 20 mg, 3 vezes ao dia; alvo 40 mg, 3 vezes ao dia",
+     "fonte": "pcdt",
+     "local": "Quadro 5",
+     "conferir": false
+    }
+   ]
+  },
+  {
+   "etapa": "Sintomas persistentes: digoxina",
+   "texto": "Só com tratamento já otimizado. Janela estreita: cuidado em idosos, baixo peso e rim alterado.",
+   "medicamentos": [
+    {
+     "nome": "Digoxina",
+     "dose": "0,125 mg em dias alternados a 0,25 mg, 1 vez ao dia; a dosagem no sangue pode ajudar no ajuste",
+     "fonte": "pcdt",
+     "local": "Quadro 5 (a seção 6.2.9 traz unidade errada)",
+     "conferir": true
+    }
+   ]
+  },
+  {
+   "etapa": "Encaminhamento e terapias especializadas",
+   "texto": "Ressincronizador, desfibrilador implantável e transplante ficam fora do escopo deste protocolo; o candidato deve ser encaminhado.",
+   "medicamentos": []
+  }
+ ],
+ "exames": [
+  {
+   "nome": "BNP ou NT-proBNP",
+   "para_que": "Apoiar o diagnóstico (cortes: 35 e 125 pg/mL) e checar critério para sacubitril valsartana.",
+   "fonte": "pcdt"
+  },
+  {
+   "nome": "Ecocardiograma transtorácico",
+   "para_que": "Confirmar e medir a fração de ejeção.",
+   "fonte": "pcdt"
+  },
+  {
+   "nome": "Eletrocardiograma",
+   "para_que": "Exame inicial de apoio.",
+   "fonte": "pcdt"
+  },
+  {
+   "nome": "Radiografia de tórax",
+   "para_que": "Ver congestão e tamanho do coração.",
+   "fonte": "pcdt"
+  },
+  {
+   "nome": "Função renal e eletrólitos (potássio, sódio, magnésio)",
+   "para_que": "Segurança dos remédios.",
+   "fonte": "pcdt"
+  },
+  {
+   "nome": "Digoxina no sangue",
+   "para_que": "Ajuste de dose ou suspeita de intoxicação.",
+   "fonte": "pcdt"
+  }
+ ],
+ "especialidades": [
+  {
+   "nome": "Atenção primária",
+   "quando": "Suspeita de IC, classes I e II e diagnóstico recente em ajuste.",
+   "fonte": "pcdt"
+  },
+  {
+   "nome": "Serviço especializado (cardiologia / IC)",
+   "quando": "Início de sacubitril valsartana, classes III-IV apesar do tratamento, internação no último ano, fibrilação atrial, fração preservada ou candidato a dispositivo ou transplante.",
+   "fonte": "pcdt"
+  },
+  {
+   "nome": "Emergência",
+   "quando": "Sinais de má perfusão, desmaio, piora recente com congestão ou suspeita de IC aguda.",
+   "fonte": "pcdt"
+  },
+  {
+   "nome": "Equipe multiprofissional",
+   "quando": "Autocuidado, exercício e adesão.",
+   "fonte": "pcdt"
+  }
+ ],
+ "lacunas": [
+  "Não houve revisão farmacêutica; material de estudo.",
+  "O PCDT não cobre IC aguda, descompensada ou com fração acima de 40%.",
+  "Sacubitril valsartana: o PCDT escreve 'até 35%' nos critérios e 'menor que 35%' em outra seção.",
+  "Digoxina: a seção 6.2.9 escreve '0,125 pg/mL', erro de unidade; o Quadro 5 usa mg.",
+  "No Quadro 5, dinitrato e mononitrato de isossorbida dividem o bloco de nitratos; a dose está na linha do mononitrato. Não há dose do dinitrato resumida aqui.",
+  "Diretrizes de 2025-2026 (ESC, NICE, SBC) são mais novas que o PCDT e indicam as quatro classes mais cedo.",
+  "Figuras de fluxograma não foram lidas como imagem.",
+  "O anexo consta no site como alterado em 12/11/2024; as alterações não foram comparadas."
+ ]
+}

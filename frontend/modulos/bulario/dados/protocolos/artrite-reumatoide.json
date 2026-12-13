@@ -1,0 +1,75 @@
+{
+  "id": "artrite-reumatoide",
+  "nome": "Artrite reumatoide",
+  "resumo_simples": "Doença inflamatória crônica em que o sistema de defesa ataca as articulações, causando dor, inchaço e rigidez, sobretudo nas mãos. Sem controle, pode destruir as articulações e atingir outros órgãos. O objetivo do tratamento é a remissão ou, pelo menos, a baixa atividade da doença.",
+  "fontes": [
+    {"id": "pcdt", "titulo": "Protocolo Clínico e Diretrizes Terapêuticas da Artrite Reumatoide (Portaria Conjunta SAES/SCTIE nº 33, de 19/01/2026)", "orgao": "Ministério da Saúde / Conitec", "ano": "2026", "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/a/artrite-reumatoide/@@download/file"}
+  ],
+  "linhas": [
+    {"etapa": "Sem remédio (vale para todos)", "texto": "Equipe multiprofissional. Educação do paciente e da família. Parar de fumar, reduzir álcool, reduzir o peso e fazer atividade física. Exercício regular, fisioterapia, terapia ocupacional e apoio psicológico, de forma individual. Órteses em casos avançados e cirurgia quando indicada. Vacinas em dia e controle de pressão, diabetes, colesterol e osteoporose.", "medicamentos": []},
+    {"etapa": "Meta do tratamento (todas as etapas)", "texto": "Tratar por meta: remissão ou baixa atividade, medida por índices de atividade da doença (SDAI, CDAI ou DAS-28). Aguardar pelo menos 3 meses antes de trocar de linha ou etapa por falta de efeito. Reavaliar a cada 1 a 3 meses no início.", "medicamentos": []},
+    {"etapa": "1ª etapa, 1ª linha", "texto": "Metotrexato sozinho é a primeira escolha, com ácido fólico para reduzir toxicidade. Se o metotrexato oral causar toxicidade: dividir a dose oral em pelo menos duas tomadas no mesmo dia ou usar o injetável. Se não puder usar: leflunomida ou sulfassalazina, de preferência sozinhas. Hidroxicloroquina ou cloroquina isoladas são pouco efetivas.",
+      "medicamentos": [
+        {"nome": "Metotrexato (oral, subcutâneo ou intramuscular)", "dose": "7,5 a 25 mg, 1 vez por SEMANA", "fonte": "pcdt", "local": "Quadro 4", "conferir": false},
+        {"nome": "Ácido fólico (proteção contra toxicidade do metotrexato)", "dose": "5 mg, 1 vez por semana, 36 horas após o metotrexato", "fonte": "pcdt", "local": "Item 6.2.1", "conferir": false},
+        {"nome": "Leflunomida", "dose": "20 mg, 1 vez ao dia", "fonte": "pcdt", "local": "Quadro 4", "conferir": false},
+        {"nome": "Sulfassalazina", "dose": "comprimido de 500 mg; 1 a 3 g/dia", "fonte": "pcdt", "local": "Quadro 4", "conferir": false}
+      ]},
+    {"etapa": "1ª etapa, 2ª linha", "texto": "Se a doença continuar ativa após 3 meses de tratamento otimizado: trocar de remédio ou combinar dois ou três. Duplas mais comuns: metotrexato ou leflunomida com hidroxicloroquina/cloroquina ou com sulfassalazina. Tripla: metotrexato, hidroxicloroquina/cloroquina e sulfassalazina. Preferir hidroxicloroquina à cloroquina. Biológicos e inibidores de JAK não são preconizados nesta etapa.",
+      "medicamentos": [
+        {"nome": "Hidroxicloroquina (sulfato)", "dose": "400 mg, 1 vez ao dia", "fonte": "pcdt", "local": "Quadro 4", "conferir": true},
+        {"nome": "Cloroquina (difosfato)", "dose": "4 mg/kg/dia, via oral", "fonte": "pcdt", "local": "Quadro 4", "conferir": false}
+      ]},
+    {"etapa": "2ª etapa", "texto": "Após pelo menos dois esquemas da 1ª etapa, por no mínimo 3 meses cada, com doença ainda ativa: um biológico ou um inibidor de JAK. O biológico vai junto com metotrexato (se contraindicado, pode-se associar leflunomida ou sulfassalazina). Os anti-TNF e não anti-TNF têm eficácia semelhante. Tofacitinibe e upadacitinibe podem ser usados sozinhos ou combinados. Baricitinibe, sozinho ou com metotrexato. Rituximabe só se houver contraindicação absoluta aos demais.",
+      "medicamentos": [
+        {"nome": "Adalimumabe (subcutâneo)", "dose": "40 mg a cada 2 semanas", "fonte": "pcdt", "local": "Quadro 4", "conferir": false},
+        {"nome": "Certolizumabe pegol (subcutâneo)", "dose": "400 mg nas semanas 0, 2 e 4; depois 200 mg a cada 2 semanas ou 400 mg a cada 4 semanas", "fonte": "pcdt", "local": "Quadro 4", "conferir": false},
+        {"nome": "Etanercepte (subcutâneo)", "dose": "50 mg, 1 vez por semana", "fonte": "pcdt", "local": "Quadro 4", "conferir": false},
+        {"nome": "Golimumabe (subcutâneo)", "dose": "50 mg a cada 4 semanas", "fonte": "pcdt", "local": "Quadro 4", "conferir": false},
+        {"nome": "Infliximabe (intravenoso)", "dose": "3 mg/kg/dose nas semanas 0, 2 e 6; depois a mesma dose a cada 8 semanas", "fonte": "pcdt", "local": "Quadro 4", "conferir": false},
+        {"nome": "Abatacepte (subcutâneo)", "dose": "125 mg, 1 vez por semana", "fonte": "pcdt", "local": "Quadro 4", "conferir": false},
+        {"nome": "Tocilizumabe (intravenoso)", "dose": "8 mg/kg/dose (máximo de 800 mg) a cada 4 semanas", "fonte": "pcdt", "local": "Quadro 4", "conferir": false},
+        {"nome": "Rituximabe (intravenoso)", "dose": "1.000 mg nos dias 0 e 14 (2.000 mg por ciclo); ciclos podem ser repetidos a cada 6 meses. Manutenção com 1.000 mg pode ser considerada se houver boa resposta", "fonte": "pcdt", "local": "Quadro 4", "conferir": false},
+        {"nome": "Baricitinibe (oral)", "dose": "4 mg, 1 vez ao dia; reduzir para 2 mg/dia acima de 75 anos, na insuficiência renal ou em controle prolongado elegível para redução", "fonte": "pcdt", "local": "Quadro 4", "conferir": false},
+        {"nome": "Tofacitinibe (oral)", "dose": "5 mg, 2 vezes ao dia", "fonte": "pcdt", "local": "Quadro 4", "conferir": false},
+        {"nome": "Upadacitinibe (oral)", "dose": "15 mg, 1 vez ao dia", "fonte": "pcdt", "local": "Quadro 4", "conferir": false}
+      ]},
+    {"etapa": "3ª etapa", "texto": "Após pelo menos 3 meses da 2ª etapa, com doença ativa ou toxicidade: outro biológico (anti-TNF ou não) ou inibidor de JAK ainda não usado, de preferência com metotrexato. Rituximabe só com contraindicação absoluta, toxicidade ou falha dos demais. Doses iguais às da 2ª etapa.", "medicamentos": []},
+    {"etapa": "Alívio dos sintomas (qualquer etapa)", "texto": "Anti-inflamatório ou corticoide na menor dose e pelo menor tempo. Na doença recente moderada ou alta: corticoide em dose baixa (até 10 mg/dia, por menos de 3 meses) como ponte até os outros remédios agirem. Não manter corticoide por longo prazo. Uso crônico de anti-inflamatório indica doença mal controlada.",
+      "medicamentos": [
+        {"nome": "Prednisona ou prednisolona (ponte)", "dose": "até 10 mg/dia por menos de 3 meses", "fonte": "pcdt", "local": "Item 6.2.3 (tratamento sintomático) e Quadro 3", "conferir": true},
+        {"nome": "Naproxeno", "dose": "500 a 1.000 mg/dia, 2 vezes ao dia", "fonte": "pcdt", "local": "Quadro 4", "conferir": false},
+        {"nome": "Ibuprofeno", "dose": "600 a 2.700 mg/dia, 3 vezes ao dia", "fonte": "pcdt", "local": "Quadro 4", "conferir": false},
+        {"nome": "Metilprednisolona (acetato, intra-articular ou periarticular)", "dose": "4 a 80 mg a cada 3 a 4 meses, conforme a articulação: grande 20 a 80 mg; média 10 a 40 mg; pequena 4 a 10 mg", "fonte": "pcdt", "local": "Quadro 4", "conferir": false}
+      ]},
+    {"etapa": "Situações graves fora das articulações", "texto": "Vasculite, neurite ou pneumonite com risco à vida ou a um órgão: atenção hospitalar, em geral pulsoterapia (dose alta na veia por poucos dias) com metilprednisolona. Às vezes, imunossupressores.",
+      "medicamentos": [
+        {"nome": "Azatioprina", "dose": "iniciar com 1 mg/kg/dia, 1 a 2 vezes ao dia; sem resposta, aumentar 0,5 mg/kg/dia a cada mês até 2,5 mg/kg/dia (máximo)", "fonte": "pcdt", "local": "Quadro 4", "conferir": false},
+        {"nome": "Ciclofosfamida (intravenosa)", "dose": "600 mg/m2 em pulsoterapia mensal por 3 a 6 meses", "fonte": "pcdt", "local": "Quadro 4", "conferir": false},
+        {"nome": "Ciclosporina", "dose": "iniciar com 2,5 mg/kg/dia em duas tomadas; aumentar de 0,5 a 0,75 mg/kg/dia a cada 2 ou 3 meses; na falha, até 4 mg/kg/dia", "fonte": "pcdt", "local": "Quadro 4", "conferir": false}
+      ]}
+  ],
+  "exames": [
+    {"nome": "Fator reumatoide", "para_que": "Apoia o diagnóstico e o prognóstico", "fonte": "pcdt"},
+    {"nome": "Anti-CCP", "para_que": "Ajuda na dúvida, em geral quando o fator reumatoide é negativo; não é obrigatório", "fonte": "pcdt"},
+    {"nome": "VHS e proteína C reativa", "para_que": "Medem a inflamação e entram nos índices de atividade", "fonte": "pcdt"},
+    {"nome": "Radiografia das articulações", "para_que": "Diagnóstico e acompanhamento do dano", "fonte": "pcdt"},
+    {"nome": "Ultrassonografia ou ressonância magnética", "para_que": "Detectam inflamação e dano inicial", "fonte": "pcdt"},
+    {"nome": "Índices de atividade (SDAI, CDAI, DAS-28)", "para_que": "Definir a conduta e verificar a meta; usar sempre o mesmo no mesmo paciente", "fonte": "pcdt"},
+    {"nome": "Questionário de capacidade funcional (HAQ-DI)", "para_que": "Medir a função, pelo menos 1 vez por ano", "fonte": "pcdt"},
+    {"nome": "Hemograma, creatinina e transaminases", "para_que": "Segurança dos remédios (a cada 2 a 4 semanas no começo, depois mais espaçado; hidroxicloroquina/cloroquina só na avaliação inicial)", "fonte": "pcdt"},
+    {"nome": "Prova tuberculínica ou IGRA e radiografia de tórax", "para_que": "Procurar tuberculose ativa ou latente antes de biológico ou inibidor de JAK; repetir o rastreio de latente anualmente quando negativo", "fonte": "pcdt"}
+  ],
+  "especialidades": [
+    {"nome": "Reumatologia", "quando": "Diagnóstico confirmado ou alta suspeita (3 ou mais articulações inchadas com rigidez matinal acima de 30 minutos, ou teste do aperto positivo); trocas e combinações após falha da monoterapia", "fonte": "pcdt"},
+    {"nome": "Atenção Primária", "quando": "Pode iniciar metotrexato enquanto aguarda o reumatologista, salvo com alterações no sangue, transaminases altas ou doença renal crônica", "fonte": "pcdt"},
+    {"nome": "Equipe multiprofissional (enfermagem, fisioterapia, terapia ocupacional, psicologia, nutrição, farmácia)", "quando": "Em todas as etapas", "fonte": "pcdt"}
+  ],
+  "lacunas": [
+    "Hidroxicloroquina: o PCDT traz 400 mg/dia fixos. Confirmar com farmacêutico o limite por peso usado para prevenir toxicidade na retina, não descrito no Quadro 4.",
+    "Corticoide: o texto e o Quadro 3 definem dose baixa como até 10 mg/dia; a coluna de posologia do Quadro 4 traz 'baixa dose: até 5 mg/dia' e 'alta dose: acima de 60 mg/dia'. Há divergência interna.",
+    "Não foram transcritas as doses intravenosas pediátricas ou por peso da metilprednisolona succinato (Quadro 4), que parecem voltadas a pulsoterapia.",
+    "Contraindicações completas e uso na gravidez e amamentação estão no item 6.2.4 do PCDT e precisam de revisão farmacêutica antes de resumo detalhado.",
+    "O Apêndice 1 registra ajuste pós-publicação (maio de 2026) só no Termo de Esclarecimento e Responsabilidade, para incluir medicamentos que faltavam. Não é mudança de dose."
+  ]
+}

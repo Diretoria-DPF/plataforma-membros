@@ -17,7 +17,7 @@
   var el = M.el, svg = M.svg;
   var app = doc.getElementById('lm-app');
 
-  var filtros = { busca: '', classe: '', sistema: '', condicao: '' };
+  var filtros = { busca: '', classe: '', sistema: '', condicao: '', ordem: 'nome' };
   var nivel = 'simples';
   var rolagemLista = 0;
   var fichaAtual = null;
@@ -47,7 +47,16 @@
     var b = M.botao('Abrir a ficha', 'lm-btn-sec bu-abrir', function () { abrirFicha(i.id); });
     b.setAttribute('aria-label', 'Abrir a ficha de ' + i.nome);
     b.dataset.med = i.id;
-    li.appendChild(topo); li.appendChild(chips); li.appendChild(como); li.appendChild(b);
+    var mini = el('div', 'bu-item-emb');
+    mini.appendChild(embalagem(B.ficha(i.id)));
+    li.appendChild(mini);
+    var caixas = el('p', 'lm-mini');
+    li.appendChild(topo); li.appendChild(caixas); li.appendChild(chips); li.appendChild(como); li.appendChild(b);
+    var R = root.LaiftBularioReconhecer;
+    if (R) R.carregar().then(function (d) {
+      var nomes = R.nomesDeCaixa(d, B.principios(i.id));
+      if (nomes.length) caixas.textContent = 'Na caixa também: ' + nomes.slice(0, 5).join(', ') + (nomes.length > 5 ? '…' : '');
+    });
     return li;
   }
 
@@ -74,9 +83,13 @@
     var sSistema = seletor('sistema', op.sistemas, 'Todas as partes', listar);
     var sCond = seletor('condicao', op.condicoes, 'Todas', listar);
     sClasse.id = 'bu-classe'; sSistema.id = 'bu-sistema'; sCond.id = 'bu-condicao';
+    var sOrdem = el('select');
+    B.ORDENS.forEach(function (o) { sOrdem.appendChild(M.opcao(o.id, o.nome)); });
+    sOrdem.id = 'bu-ordem'; sOrdem.value = filtros.ordem;
+    sOrdem.addEventListener('change', function () { filtros.ordem = sOrdem.value; listar(); });
     busca.addEventListener('input', function () { filtros.busca = busca.value; listar(); });
     var limpar = M.botao('Limpar filtros', 'lm-btn-sec', function () {
-      filtros = { busca: '', classe: '', sistema: '', condicao: '' };
+      filtros = { busca: '', classe: '', sistema: '', condicao: '', ordem: filtros.ordem };
       busca.value = ''; sClasse.value = ''; sSistema.value = ''; sCond.value = '';
       listar();
       busca.focus();
@@ -85,16 +98,22 @@
     form.setAttribute('role', 'search');
     form.setAttribute('aria-label', 'Filtros do bulário');
     form.addEventListener('submit', function (e) { e.preventDefault(); });
-    [M.campo('Buscar pelo nome', busca), M.campo('Classe farmacológica', sClasse), M.campo('Parte do corpo', sSistema), M.campo('Condição', sCond), limpar]
+    [M.campo('Buscar por nome, substância, classe ou condição', busca), M.campo('Ordenar por', sOrdem), M.campo('Classe farmacológica', sClasse), M.campo('Parte do corpo', sSistema), M.campo('Condição', sCond), limpar]
       .forEach(function (n) { form.appendChild(n); });
 
+    var trat = root.LaiftBularioTratamentos ? M.botao('Tratamentos por condição', 'lm-btn-sec', function () { root.LaiftBularioTratamentos.abrir(app, biblioteca); }) : null;
+    var comp = root.LaiftBularioComparar ? M.botao('Comparar medicamentos', 'lm-btn-sec', function () { root.LaiftBularioComparar.abrir(app, biblioteca); }) : null;
+    var rec = root.LaiftBularioReconhecer ? M.botao('Reconhecer pela caixa', 'lm-btn-sec', function () { root.LaiftBularioReconhecer.abrir(app, biblioteca); }) : null;
+    var atalhos = el('div', 'lm-grupo-botoes');
+    [rec, trat, comp].forEach(function (n) { if (n) atalhos.appendChild(n); });
     var sec = el('section', 'lm-secao');
-    sec.setAttribute('aria-label', 'Biblioteca de fichas');
+    sec.setAttribute('aria-label', 'Fichas de medicamentos');
     sec.appendChild(form);
     sec.appendChild(contagem);
     sec.appendChild(grade);
     M.substituir(app, [
-      M.cabecalho('Bulário', 'Biblioteca das fichas de medicamentos: procure pelo nome e filtre por classe, parte do corpo ou condição. Toque em "Abrir a ficha" para ler tudo em linguagem simples ou técnica.', B.SELO),
+      M.cabecalho('Bulário', 'Fichas de medicamentos: procure pelo nome e filtre por classe, parte do corpo ou condição. Toque em "Abrir a ficha" para ler tudo em linguagem simples ou técnica.', B.SELO),
+      atalhos,
       sec,
       el('p', 'lm-rodape', B.FONTE + ' Para decisões sobre o seu tratamento, procure o farmacêutico ou o prescritor.'),
     ]);
@@ -121,7 +140,7 @@
     return svg('circle', { cx: cx, cy: cy, r: 7.5 * s, fill: f, stroke: '#7a7a72', 'stroke-width': 1.2 });
   }
 
-  function embalagem(f) {
+  function embalagem(f, tipo) {
     var nome = f.nome;
     var cor = B.CORES_COMPRIMIDO.indexOf((f.comprimido && f.comprimido.cor_padrao) || 'branco');
     var formato = (f.comprimido && f.comprimido.formato) || 'redondo';
@@ -133,8 +152,12 @@
         M.textoSvg(x + w / 2, y + 13, nome.length > 22 ? nome.slice(0, 21) + '…' : nome, 'bu-emb-nome', { 'text-anchor': 'middle' }),
         M.textoSvg(x + w / 2, y + 25, B.ILUSTRACAO, 'bu-emb-ficticia', { 'text-anchor': 'middle' }));
     }
-    var forma = f.forma;
-    if (forma === 'caixa') {
+    var forma = tipo || f.forma;
+    if (forma === 'ampola') {
+      raiz.appendChild(svg('path', { d: 'M100 16 h20 v22 q14 10 14 26 v36 q0 8 -8 8 h-32 q-8 0 -8 -8 v-36 q0 -16 14 -26z', fill: '#f3e3b0', stroke: '#b88a3a', 'stroke-width': 2 }));
+      raiz.appendChild(svg('rect', { x: 100, y: 32, width: 20, height: 4, fill: '#c0392b' }));
+      raiz.appendChild(rotulo(52, 112, 116));
+    } else if (forma === 'caixa') {
       raiz.appendChild(svg('rect', { x: 40, y: 28, width: 140, height: 90, rx: 6, fill: '#e8f1ee', stroke: '#7da393', 'stroke-width': 2 }));
       raiz.appendChild(svg('rect', { x: 40, y: 28, width: 140, height: 18, fill: '#0f6f62', opacity: 0.85 }));
       raiz.appendChild(rotulo(52, 58, 116));
@@ -267,13 +290,19 @@
     destino.appendChild(p);
   }
 
+  function linkExterno(url, texto) {
+    var l = el('a', 'bu-link', texto);
+    l.href = url; l.target = '_blank'; l.rel = 'noopener noreferrer';
+    return l;
+  }
+
   function abrirFicha(id) {
     var f = B.ficha(id);
     if (!f) return;
     rolagemLista = root.scrollY || 0;
     fichaAtual = id;
     var item = B.itens().filter(function (i) { return i.id === id; })[0];
-    var voltar = M.botao('← Voltar à biblioteca', 'lm-btn-sec bu-voltar', function () { biblioteca(id); });
+    var voltar = M.botao('← Voltar ao Bulário', 'lm-btn-sec bu-voltar', function () { biblioteca(id); });
     var corpo = el('div', 'bu-corpo');
     var seletorNivel = el('div', 'lm-grupo-botoes');
     seletorNivel.setAttribute('role', 'group');
@@ -281,12 +310,35 @@
 
     function desenhar() {
       M.limpar(corpo);
-      B.SECOES.forEach(function (s) {
-        var sec = el('section', 'bu-secao-ficha');
-        sec.appendChild(el('h3', '', B.ROTULO_SECAO[s]));
-        paragrafo(f, s, sec);
+      B.PARTES.forEach(function (parte) {
+        var sec = el('section', 'bu-secao-ficha bu-parte-' + parte.id);
+        var h3 = el('h3');
+        var ic = el('span', 'bu-icone', parte.icone);
+        ic.setAttribute('aria-hidden', 'true');
+        h3.appendChild(ic);
+        h3.appendChild(doc.createTextNode(' ' + parte.titulo));
+        sec.appendChild(h3);
+        if (parte.de) paragrafo(f, parte.de, sec);
+        else if (parte.id === 'composicao') sec.appendChild(el('p', 'bu-texto', B.principios(f.id).join(' + ') + '. Os demais componentes variam por fabricante e constam na bula.'));
+        else {
+          var falta = el('p', 'bu-texto bu-pendente', 'Ainda não redigido nesta ficha. Consulte este item na bula oficial: ');
+          falta.appendChild(linkExterno(f.fonte.url, 'Bulário da Anvisa'));
+          sec.appendChild(falta);
+        }
         corpo.appendChild(sec);
       });
+      var perto = B.proximos(f.id);
+      var rel = el('section', 'bu-secao-ficha bu-proximos');
+      rel.appendChild(el('h3', '', 'Produtos relacionados'));
+      [['Mesmo princípio ativo', perto.mesmaSubstancia], ['Mesma classe, outra substância', perto.mesmaClasse]].forEach(function (grupo) {
+        var p = el('p', 'bu-texto');
+        p.appendChild(el('strong', '', grupo[0] + ': '));
+        if (!grupo[1].length) p.appendChild(doc.createTextNode('nenhuma outra ficha neste bulário.'));
+        grupo[1].forEach(function (i) { p.appendChild(M.botao(i.nome, 'lm-btn-sec bu-rel', function () { abrirFicha(i.id); })); });
+        rel.appendChild(p);
+      });
+      rel.appendChild(el('p', 'lm-mini', 'Referência é o produto que serviu de base para registro; genérico tem o nome da substância e equivalência comprovada; similar tem nome próprio. A lista de produtos de cada tipo ainda depende dos dados abertos da Anvisa.'));
+      corpo.appendChild(rel);
       var dl = el('dl', 'bu-glossario');
       f.termos.forEach(function (x) { dl.appendChild(el('dt', '', x.termo)); dl.appendChild(el('dd', '', x.significa)); });
       var det = el('details', 'bu-termos');
@@ -303,8 +355,32 @@
 
     var cab = el('div', 'bu-ficha-cab');
     var fig = el('figure', 'bu-ficha-emb');
-    fig.appendChild(embalagem(f));
-    fig.appendChild(el('figcaption', 'lm-mini', B.ILUSTRACAO));
+    var tipos = B.variacoes(f);
+    var quadro = el('div');
+    var reais = el('div');
+    var R = root.LaiftBularioReconhecer;
+    if (R) R.carregar().then(function (d) {
+      var bloco = R.fotosDaFicha(d, B.principios(f.id));
+      if (bloco) reais.appendChild(bloco);
+    });
+    var legenda = el('figcaption', 'lm-mini');
+    var botoes = el('div', 'lm-grupo-botoes');
+    botoes.setAttribute('role', 'group');
+    botoes.setAttribute('aria-label', 'Tipos de embalagem');
+    function mostrar(tipo) {
+      M.substituir(quadro, [embalagem(f, tipo)]);
+      legenda.textContent = B.ILUSTRACAO + ': ' + B.ROTULO_FORMA[tipo] + '. Cores e formatos reais variam por fabricante.';
+      Array.prototype.forEach.call(botoes.children, function (b) { b.setAttribute('aria-pressed', String(b.dataset.tipo === tipo)); });
+    }
+    if (tipos.length > 1) tipos.forEach(function (t) {
+      var b = M.botao(B.ROTULO_FORMA[t], 'lm-btn-sec', function () { mostrar(t); });
+      b.dataset.tipo = t;
+      botoes.appendChild(b);
+    });
+    fig.appendChild(quadro); fig.appendChild(botoes); fig.appendChild(legenda);
+    fig.appendChild(linkExterno('https://www.google.com/search?tbm=isch&q=' + encodeURIComponent('caixa remédio ' + f.nome), 'Ver embalagens reais (busca de imagens, fora da LAIFT)'));
+    fig.appendChild(reais);
+    mostrar(tipos[0]);
     var lado = el('div', 'bu-ficha-lado');
     lado.appendChild(el('span', 'lm-etiqueta', item ? item.classe_nome : f.classe));
     if (item) {
@@ -338,7 +414,7 @@
     }
     var rod = el('footer', 'bu-ficha-rodape');
     rod.appendChild(el('p', 'lm-mini', B.AVISO_FICHA));
-    rod.appendChild(el('p', 'lm-mini', 'Fonte de consulta: ' + f.fonte.nome + '. ' + f.fonte.nota));
+    rod.appendChild(el('p', 'lm-mini', 'Fonte de consulta: ' + f.fonte.nome + '. ' + f.fonte.nota + ' Texto redigido em ' + B.DATA_TEXTO + ', ainda sem revisão farmacêutica.'));
     // CON-01: aviso de erro para a diretoria (feedback já existente, pela plataforma); sem sessão, o diálogo explica.
     if (root.LaiftReviewSeal) {
       rod.appendChild(M.botao('Reportar erro', 'lm-btn-sec lm-reportar', function () {

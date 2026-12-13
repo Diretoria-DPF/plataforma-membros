@@ -1,0 +1,152 @@
+{
+ "id": "tabagismo",
+ "nome": "Tabagismo",
+ "resumo_simples": "Doença causada pela dependência da nicotina e ligada a cerca de 50 outras doenças. O objetivo é parar de fumar e evitar recaídas. O tratamento une aconselhamento e, quando indicado, remédios.",
+ "fontes": [
+  {
+   "id": "pcdt",
+   "titulo": "Protocolo Clínico e Diretrizes Terapêuticas do Tabagismo (Portaria Conjunta nº 10, de 16/04/2020)",
+   "orgao": "Ministério da Saúde / Conitec",
+   "ano": "2020",
+   "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/t/tabagismo/@@download/file"
+  }
+ ],
+ "linhas": [
+  {
+   "etapa": "Base (todos): tratamento não medicamentoso",
+   "texto": "Aconselhamento estruturado (abordagem intensiva), com base em terapia cognitivo-comportamental, de preferência em grupo. Sugestão: 4 sessões semanais, 2 quinzenais e 1 mensal até completar 1 ano. Disque Saúde 136 como apoio. Acupuntura, hipnoterapia e mindfulness não mostraram eficácia e não devem ser usadas sozinhas.",
+   "medicamentos": []
+  },
+  {
+   "etapa": "Quando preferir só aconselhamento",
+   "texto": "Sem sintomas de abstinência, até 5 cigarros por dia, primeiro cigarro 1 hora ou mais após acordar ou Fagerström de 4 ou menos. Também sem remédio quem tem contraindicação ou não quer usar.",
+   "medicamentos": []
+  },
+  {
+   "etapa": "1ª linha (preferencial): reposição de nicotina combinada",
+   "texto": "Adesivo (liberação lenta) mais goma ou pastilha (liberação rápida), junto com o aconselhamento. Começa no dia em que a pessoa para de fumar. Não usar junto com o cigarro. Referência do protocolo: 1 mg de nicotina por cigarro fumado, sem passar de 42 mg por dia.",
+   "medicamentos": [
+    {
+     "nome": "Nicotina, adesivo transdérmico (7, 14 ou 21 mg), dose inicial",
+     "dose": "De 6 a 10 cigarros/dia: 7 mg/dia; de 11 a 19: 14 mg/dia; 20 ou mais: 21 mg/dia. Até 5 cigarros/dia: adesivo não indicado",
+     "fonte": "pcdt",
+     "local": "Seções 7.5.1 a 7.5.3",
+     "conferir": false
+    },
+    {
+     "nome": "Nicotina (adesivo, esquema de 12 semanas)",
+     "dose": "1ª a 4ª semana: 21 mg a cada 24 h; 5ª a 8ª: 14 mg; 9ª a 12ª: 7 mg. Posologia condicionada ao número de cigarros/dia",
+     "fonte": "pcdt",
+     "local": "Tabela 1",
+     "conferir": false
+    },
+    {
+     "nome": "Nicotina, associação de adesivos (mais de 20 cigarros/dia)",
+     "dose": "Acima de 20 a 30 cigarros: 21 + 7 mg/dia; acima de 30 a 40: 21 + 14 mg/dia; mais de 40: 21 + 21 mg/dia. Retirada de 7 mg por semana, conforme os sintomas",
+     "fonte": "pcdt",
+     "local": "Seção 7.5.3",
+     "conferir": false
+    },
+    {
+     "nome": "Nicotina (goma ou pastilha de 2 mg, junto do adesivo)",
+     "dose": "Nos momentos de maior fissura; a boa prática recomenda não ultrapassar 5 gomas/pastilhas de 2 mg/dia. Até 5 cigarros/dia: até 5 de 2 mg ou 3 de 4 mg (a apresentação de 4 mg não está na lista de fármacos do protocolo)",
+     "fonte": "pcdt",
+     "local": "Tabela 1 e seção 7.5.2",
+     "conferir": true
+    }
+   ]
+  },
+  {
+   "etapa": "Alternativas: bupropiona ou nicotina isolada",
+   "texto": "Opções: bupropiona sozinha, reposição de nicotina em uma só forma, ou bupropiona com uma forma de nicotina. Considerar bupropiona, com avaliação médica, se houver contraindicação à nicotina ou transtorno como depressão e esquizofrenia. A bupropiona exige receita de controle especial.",
+   "medicamentos": [
+    {
+     "nome": "Bupropiona (comprimido de 150 mg, liberação prolongada)",
+     "dose": "Dias 1 a 3: 150 mg pela manhã; dias 4 a 84: 150 mg pela manhã e 150 mg 8 horas depois. Máximo 300 mg/dia; evitar a 2ª dose após as 16 h",
+     "fonte": "pcdt",
+     "local": "Tabela 1",
+     "conferir": false
+    },
+    {
+     "nome": "Nicotina (goma de 2 mg, isolada)",
+     "dose": "1ª a 4ª semana: 1 a cada 1 a 2 h; 5ª a 8ª: 1 a cada 2 a 4 h; 9ª a 12ª: 1 a cada 4 a 8 h. Máximo 15 gomas/dia",
+     "fonte": "pcdt",
+     "local": "Tabela 1",
+     "conferir": false
+    },
+    {
+     "nome": "Nicotina (pastilha de 2 mg, isolada)",
+     "dose": "1ª a 4ª semana: 1 a cada 1 a 2 h; 5ª a 8ª: 1 a cada 2 a 4 h; 9ª a 12ª: 1 a cada 4 a 8 h. Máximo 15 pastilhas/dia",
+     "fonte": "pcdt",
+     "local": "Tabela 1",
+     "conferir": false
+    }
+   ]
+  },
+  {
+   "etapa": "Ajustes da bupropiona",
+   "texto": "Doses menores ou específicas para alguns grupos.",
+   "medicamentos": [
+    {
+     "nome": "Bupropiona (idosos, doença renal crônica ou doença crônica do fígado)",
+     "dose": "150 mg/dia (idosos: dose única pela manhã; o protocolo cita acima de 65 anos)",
+     "fonte": "pcdt",
+     "local": "Seções 6.4 e 7.5.4",
+     "conferir": false
+    }
+   ]
+  },
+  {
+   "etapa": "Principais contraindicações",
+   "texto": "Bupropiona: epilepsia, convulsão febril na infância, tumor do sistema nervoso central, histórico de traumatismo cranioencefálico, EEG anormal e uso de IMAO (um tipo de antidepressivo; esperar 15 dias após suspender). Adesivo: infarto nos últimos 15 dias, arritmia grave, angina instável, doença vascular periférica, úlcera péptica, doenças de pele, gravidez e amamentação. Goma e pastilha têm restrições para boca, prótese móvel e úlcera.",
+   "medicamentos": []
+  },
+  {
+   "etapa": "Situações especiais",
+   "texto": "Gestantes e nutrizes: aconselhamento, sem remédios. Menores de 18 anos: aconselhamento; bupropiona não é preconizada. Câncer e tuberculose: unir aconselhamento e remédio. Infarto agudo: evitar nicotina nas duas primeiras semanas, salvo avaliação médica.",
+   "medicamentos": []
+  },
+  {
+   "etapa": "Falha ou recaída",
+   "texto": "Oferecer novo tratamento, considerando o motivo da falha e os efeitos adversos anteriores. Várias tentativas são esperadas. Acompanhar por até um ano.",
+   "medicamentos": []
+  }
+ ],
+ "exames": [
+  {
+   "nome": "Avaliação clínica da dependência (sem exame de laboratório ou imagem)",
+   "para_que": "Diagnóstico pelos critérios de dependência, com base no relato da pessoa",
+   "fonte": "pcdt"
+  },
+  {
+   "nome": "Teste de Fagerström (questionário de 6 perguntas, 0 a 10 pontos)",
+   "para_que": "Medir o grau de dependência; acima de 6 pontos sugere sintomas de abstinência",
+   "fonte": "pcdt"
+  }
+ ],
+ "especialidades": [
+  {
+   "nome": "Profissional de saúde de nível superior capacitado, na Atenção Primária",
+   "quando": "Coordena o aconselhamento e o acompanhamento",
+   "fonte": "pcdt"
+  },
+  {
+   "nome": "Médico",
+   "quando": "Prescrever bupropiona",
+   "fonte": "pcdt"
+  },
+  {
+   "nome": "Saúde mental",
+   "quando": "História ou suspeita de transtorno psiquiátrico",
+   "fonte": "pcdt"
+  }
+ ],
+ "lacunas": [
+  "O PCDT é de 2020. Não foi encontrada versão mais nova na busca; a data 21/01/2025 da página do gov.br é do arquivo, não de nova portaria.",
+  "Vareniclina (não incorporada pela Conitec) e citisina não fazem parte do PCDT, embora a OMS as recomende.",
+  "Limite de goma/pastilha diverge no documento: 5 por dia na combinada e 15 por dia na isolada; conferir.",
+  "O texto cita goma de 4 mg, mas lista apenas 2 mg como apresentação.",
+  "A Tabela 1 foi conferida em texto extraído do PDF (duas formas de extração), não na página desenhada. O fluxograma (figura) não foi lido.",
+  "Falta revisão farmacêutica."
+ ]
+}

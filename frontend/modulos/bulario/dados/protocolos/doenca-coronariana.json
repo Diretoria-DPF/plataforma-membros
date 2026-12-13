@@ -1,0 +1,89 @@
+{
+  "id": "doenca-coronariana",
+  "nome": "Doença coronariana crônica",
+  "resumo_simples": "As artérias do coração ficam estreitadas e podem causar dor no peito aos esforços (angina) e infarto. O tratamento tem dois objetivos: reduzir o risco de infarto e morte e controlar a angina. Este material não trata da fase aguda, que é emergência.",
+  "fontes": [
+    {"id": "encam", "titulo": "Protocolos de encaminhamento da Atenção Básica para a Atenção Especializada, v. 2: Cardiologia (versão preliminar)", "orgao": "Ministério da Saúde / UFRGS", "ano": "2016", "url": "https://bvsms.saude.gov.br/bvs/publicacoes/protocolos_atencao_basica_especializada_cardiologia_v_II.pdf"},
+    {"id": "sbc", "titulo": "Diretriz de Síndrome Coronariana Crônica - 2025", "orgao": "Sociedade Brasileira de Cardiologia (Arquivos Brasileiros de Cardiologia, acesso aberto)", "ano": "2025", "url": "https://www.scielo.br/j/abc/a/GKTmBKCfKXHmSdYCnyJv9PC/?lang=pt"}
+  ],
+  "linhas": [
+    {"etapa": "Base (todos)", "texto": "Mudança de estilo de vida junto com o remédio: alimentação, peso, exercício e reabilitação cardíaca, parar de fumar, cuidado com fatores psicossociais, adesão e vacinas. O tratamento clínico é a prioridade.", "medicamentos": []},
+    {"etapa": "Reduzir risco: antiagregante", "texto": "AAS após infarto ou revascularização (angioplastia ou ponte de safena). Sem esses antecedentes, pode ser considerado. Clopidogrel é a alternativa na intolerância e é usado após angioplastia (ICP). Dupla antiagregação (dois remédios contra coágulos) prolongada só em casos de alto risco e baixo risco de sangramento.",
+      "medicamentos": [
+        {"nome": "Ácido acetilsalicílico (AAS)", "dose": "100 mg/dia (o texto cita 75–100 mg/dia)", "fonte": "sbc", "local": "Item 4.1.1 e quadro de recomendações antitrombóticas", "conferir": false},
+        {"nome": "Clopidogrel", "dose": "75 mg/dia; após ICP, por pelo menos 6 meses (3 meses pode ser considerado se o risco de sangramento for alto)", "fonte": "sbc", "local": "Quadro de recomendações antitrombóticas", "conferir": false}
+      ]},
+    {"etapa": "Reduzir risco: colesterol", "texto": "Estatina de alta intensidade até a maior dose tolerada. Meta: LDL abaixo de 50 mg/dL e queda de mais de 50%. Sem meta, somar ezetimiba. Se ainda faltar, inibidor de PCSK9.",
+      "medicamentos": [
+        {"nome": "Atorvastatina", "dose": "10 - 80 mg, à noite", "fonte": "encam", "local": "Anexo, Tabela 1", "conferir": true},
+        {"nome": "Sinvastatina", "dose": "20 - 40 mg, à noite", "fonte": "encam", "local": "Anexo, Tabela 1 (documento de 2016, anterior às metas atuais)", "conferir": true},
+        {"nome": "Pravastatina", "dose": "20 - 80 mg, à noite", "fonte": "encam", "local": "Anexo, Tabela 1", "conferir": true},
+        {"nome": "Ezetimiba (somada à estatina)", "dose": "Não informada no trecho lido", "fonte": "sbc", "local": "Item 4.2.1", "conferir": true},
+        {"nome": "Evolocumabe ou alirocumabe (PCSK9)", "dose": "Não informada no trecho lido", "fonte": "sbc", "local": "Item 4.2.1", "conferir": true}
+      ]},
+    {"etapa": "Reduzir risco: pressão, coração e rim (casos selecionados)", "texto": "IECA (ou BRA, se não tolerar) quando houver hipertensão, FEVE (força de bombeamento do coração) abaixo de 40%, diabetes ou doença renal. Sem insuficiência cardíaca nem alto risco, em geral não é recomendado. IECA não melhora a angina.",
+      "medicamentos": [
+        {"nome": "Enalapril", "dose": "5,0 - 20 mg, 2 x ao dia", "fonte": "encam", "local": "Anexo, Tabela 1", "conferir": true},
+        {"nome": "Captopril", "dose": "12,5 - 50 mg, 3 x ao dia", "fonte": "encam", "local": "Anexo, Tabela 1", "conferir": true}
+      ]},
+    {"etapa": "Controlar a angina: opções iniciais", "texto": "Em geral, um ou dois remédios no começo. A diretriz de 2025 não separa mais em 1ª e 2ª linha: escolhe pelo perfil (pressão, frequência, função do coração, outras doenças). Muitas vezes combina 2 ou 3. Reavaliar em 30 dias. Betabloqueador: alvo de 55 a 60 batimentos por minuto e nunca parar de repente.",
+      "medicamentos": [
+        {"nome": "Propranolol", "dose": "40 - 80 mg, 3 x ao dia", "fonte": "encam", "local": "Anexo, Tabela 1", "conferir": true},
+        {"nome": "Atenolol", "dose": "25 - 100 mg, 1 x ao dia", "fonte": "encam", "local": "Anexo, Tabela 1", "conferir": true},
+        {"nome": "Metoprolol tartarato", "dose": "50 - 200 mg 2 x ao dia", "fonte": "encam", "local": "Anexo, Tabela 1. ⚠ Pela tabela, até 400 mg/dia; o PCDT de Hipertensão 2025 limita a 200 mg/dia (outra indicação)", "conferir": true},
+        {"nome": "Metoprolol succinato", "dose": "50 - 200 mg, 1 x ao dia", "fonte": "encam", "local": "Anexo, Tabela 1", "conferir": true},
+        {"nome": "Carvedilol", "dose": "3,125 - 50 mg, 1 x ao dia", "fonte": "encam", "local": "Anexo, Tabela 1. ⚠ O PCDT de Hipertensão 2025 traz 12,5 a 50 mg/dia em 1 a 2 vezes (outra indicação): conferir a frequência na bula", "conferir": true},
+        {"nome": "Anlodipino", "dose": "5,0 - 10 mg, 1 x ao dia", "fonte": "encam", "local": "Anexo, Tabela 1", "conferir": true},
+        {"nome": "Verapamil (evitar com betabloqueador e na disfunção do ventrículo)", "dose": "80 - 160 mg, 3 x ao dia", "fonte": "encam", "local": "Anexo, Tabela 1", "conferir": true}
+      ]},
+    {"etapa": "Controlar a angina: nitratos", "texto": "Nitrato de ação curta alivia a crise e pode prevenir a dor antes do esforço; tomar sentado. Nitrato de ação prolongada precisa de intervalo diário sem o remédio. Não associar com inibidores da fosfodiesterase (remédios para disfunção erétil).",
+      "medicamentos": [
+        {"nome": "Dinitrato de isossorbida sublingual", "dose": "5 mg a cada 5-10 min (se necessário); máximo de 15 mg em 15 minutos. Dor que persiste após a 3ª dose: urgência", "fonte": "encam", "local": "Anexo, Tabela 1; o máximo está no item 5.9 da diretriz SBC", "conferir": false},
+        {"nome": "Dinitrato de isossorbida oral", "dose": "10 - 40 mg, 2-3 x ao dia", "fonte": "encam", "local": "Anexo, Tabela 1", "conferir": true},
+        {"nome": "Mononitrato de isossorbida oral", "dose": "20 - 40 mg, 2-3 x ao dia", "fonte": "encam", "local": "Anexo, Tabela 1", "conferir": true},
+        {"nome": "Propatilnitrato sublingual", "dose": "Não informada no trecho lido", "fonte": "sbc", "local": "Item 5.9", "conferir": true}
+      ]},
+    {"etapa": "Controlar a angina: outros antianginosos", "texto": "Somados conforme o perfil ou quando a dor persiste. Não reduziram infarto ou morte na angina estável. Diltiazem segue os cuidados do verapamil.",
+      "medicamentos": [
+        {"nome": "Trimetazidina", "dose": "35 mg duas vezes ao dia ou 80 mg uma vez ao dia; com TFG abaixo de 60, 35 mg uma vez ao dia; não usar abaixo de 30", "fonte": "sbc", "local": "Item 5.2", "conferir": false},
+        {"nome": "Ivabradina", "dose": "Inicial até 5 mg duas vezes ao dia; manutenção até 7,5 mg duas vezes ao dia", "fonte": "sbc", "local": "Item 5.7", "conferir": false},
+        {"nome": "Ranolazina", "dose": "500 mg duas vezes ao dia, subindo para 1.000 mg duas vezes ao dia se bem tolerada", "fonte": "sbc", "local": "Item 5.8", "conferir": false},
+        {"nome": "Diltiazem", "dose": "Não informada no trecho lido", "fonte": "sbc", "local": "Item 5.5", "conferir": true}
+      ]},
+    {"etapa": "Terapia adicional em alto risco", "texto": "Colchicina só em quem segue em alto risco apesar do tratamento otimizado, com vigilância de efeitos e interações. Rivaroxabana em dose baixa com AAS foi estudada em alto risco. Com diabetes: pioglitazona (não na insuficiência cardíaca), inibidores de SGLT2 ou agonistas de GLP-1 (dois grupos de remédios para diabetes).",
+      "medicamentos": [
+        {"nome": "Colchicina", "dose": "0,5 mg/dia (dose dos estudos citados)", "fonte": "sbc", "local": "Item 4.5", "conferir": false},
+        {"nome": "Rivaroxabana (com AAS 100 mg)", "dose": "2,5 mg duas vezes ao dia (esquema do estudo COMPASS)", "fonte": "sbc", "local": "Itens 19.1 e 21.1 (dose também citada no 4.1.4)", "conferir": false}
+      ]},
+    {"etapa": "Tratamento invasivo", "texto": "Angioplastia (ICP) ou cirurgia entram para controlar sintomas que persistem ou quando a anatomia e o risco indicam. A decisão é do especialista.", "medicamentos": []}
+  ],
+  "exames": [
+    {"nome": "Eletrocardiograma", "para_que": "Avaliação inicial; deve ir junto no encaminhamento.", "fonte": "encam"},
+    {"nome": "Hemograma, TSH, T4 livre, glicose, HbA1c, creatinina e TFG", "para_que": "Procurar anemia, tireoide, diabetes e doença renal.", "fonte": "sbc"},
+    {"nome": "Perfil lipídico", "para_que": "Avaliar risco e acompanhar a meta de LDL.", "fonte": "sbc"},
+    {"nome": "Teste ergométrico", "para_que": "Confirmar o diagnóstico e estimar o risco, se a pessoa consegue se exercitar e o ECG permite leitura.", "fonte": "sbc"},
+    {"nome": "Ecocardiograma (repouso ou sob estresse)", "para_que": "Ver a força do coração e procurar isquemia.", "fonte": "sbc"},
+    {"nome": "Cintilografia ou ressonância cardíaca", "para_que": "Avaliar isquemia, cicatriz e risco quando indicado.", "fonte": "sbc"},
+    {"nome": "Angiotomografia de coronárias", "para_que": "Ver placas e estreitamentos sem cateterismo.", "fonte": "sbc"},
+    {"nome": "Cateterismo cardíaco", "para_que": "Casos de alto risco, angina importante apesar do tratamento ou dúvida após exames não invasivos.", "fonte": "encam"}
+  ],
+  "especialidades": [
+    {"nome": "Emergência", "quando": "Suspeita ou diagnóstico de síndrome coronariana aguda.", "fonte": "encam"},
+    {"nome": "Exames de investigação (ergometria, cintilografia ou eco de estresse)", "quando": "Dor no peito suspeita com probabilidade intermediária ou alta (acima de 10%), ou equivalente de angina (falta de ar ou suor no esforço).", "fonte": "encam"},
+    {"nome": "Cardiologia", "quando": "Precisa estratificar risco após evento agudo; sintomas apesar de tratamento otimizado ou remédios contraindicados; sem como fazer exame não invasivo ou indicação de cateterismo.", "fonte": "encam"}
+  ],
+  "lacunas": [
+    "Não foi localizado PCDT do Ministério da Saúde para a doença coronariana crônica.",
+    "A fonte oficial usada é de 2016 e marcada como versão preliminar. Doses e critérios precisam ser conferidos contra documento atual.",
+    "Em estatinas, a tabela oficial é anterior às metas da diretriz de 2025.",
+    "O documento 'DIC: recomendações para a atenção integral à saúde' (2025, BVS) recusou o acesso (403) e não foi lido. Pela busca, é da Secretaria de Saúde de São Paulo, não do Ministério.",
+    "Em 12/12/2026 não foi localizada versão federal mais nova do protocolo de encaminhamento de 2016.",
+    "⚠ Carvedilol (1 vez ao dia) e metoprolol tartarato (até 400 mg/dia) da tabela de 2016 divergem do PCDT de Hipertensão de 2025. Revisão farmacêutica antes de publicar.",
+    "⚠ A diretriz SBC 2025 limita a sinvastatina a 20 mg/dia quando usada com ranolazina.",
+    "Disponibilidade no SUS de cada item (ex.: trimetazidina, ivabradina, ranolazina, PCSK9) não foi conferida na RENAME.",
+    "Recomendações da OMS para esta condição não foram levantadas.",
+    "Doses de ezetimiba, PCSK9, diltiazem e propatilnitrato não foram obtidas. Para BRA, a tabela de 2016 só traz losartana 50 a 100 mg 1 vez ao dia, na insuficiência cardíaca.",
+    "Classes de recomendação em tabelas-imagem da diretriz não foram lidas.",
+    "Falta revisão farmacêutica."
+  ]
+}

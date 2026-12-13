@@ -1,0 +1,960 @@
+{
+ "hipertensao": [
+  {
+   "pais_ou_orgao": "OMS",
+   "regiao": "Mundo",
+   "ano": "2021",
+   "primeira_linha": "Diurético tiazídico ou similar, IECA ou BRA, e bloqueador de canal de cálcio di-hidropiridínico de ação longa. Sugere começar com dois deles, de preferência em um só comprimido.",
+   "observacao": "Meta abaixo de 140/90; sistólica abaixo de 130 se houver doença cardiovascular. Lido em artigo da OPAS que resume a diretriz.",
+   "tipo": "base",
+   "titulo": "Diretriz da OMS 2021 para tratamento farmacológico da hipertensão: implicações para as Américas (OPAS)",
+   "url": "https://europepmc.org/article/PMC/PMC9097927"
+  },
+  {
+   "pais_ou_orgao": "Hypertension Canada",
+   "regiao": "América do Norte (Canadá)",
+   "ano": "2025",
+   "primeira_linha": "Combinação já no início: IECA ou BRA com tiazídico/similar ou com bloqueador de canal de cálcio di-hidropiridínico. Betabloqueador não é primeira linha sem indicação específica.",
+   "observacao": "Define hipertensão a partir de 130/80 e usa meta sistólica abaixo de 130. Mais rígida que a OMS.",
+   "tipo": "diverge",
+   "titulo": "Hypertension Canada guideline for the diagnosis and treatment of hypertension in adults in primary care",
+   "url": "https://europepmc.org/article/PMC/PMC12150426"
+  },
+  {
+   "pais_ou_orgao": "AHA/ACC",
+   "regiao": "América do Norte (EUA)",
+   "ano": "2025",
+   "primeira_linha": "No estágio 2 (140/90 ou mais): dois anti-hipertensivos de primeira linha de classes diferentes, de preferência em um comprimido.",
+   "observacao": "Meta abaixo de 130/80, com incentivo a chegar abaixo de 120/80. Remédio a partir de 130/80 se o risco for alto. Lido em revisão, não no texto original.",
+   "tipo": "diverge",
+   "titulo": "Updates in the 2025 AHA/ACC Hypertension Guideline (revisão)",
+   "url": "https://europepmc.org/article/PMC/PMC12995957"
+  },
+  {
+   "pais_ou_orgao": "Sociedade Europeia de Cardiologia (ESC)",
+   "regiao": "Europa",
+   "ano": "2024",
+   "primeira_linha": "IECA ou BRA, bloqueador de canal de cálcio di-hidropiridínico e tiazídico/similar. Combinação dupla em dose baixa para a maioria.",
+   "observacao": "Meta sistólica de 120-129 para a maioria, mais baixa que a da OMS. Lido em resumo comentado.",
+   "tipo": "diverge",
+   "titulo": "2024 ESC Guidelines for elevated blood pressure and hypertension: what is new in pharmacotherapy?",
+   "url": "https://europepmc.org/article/PMC/PMC11805683"
+  },
+  {
+   "pais_ou_orgao": "Sociedade Japonesa de Hipertensão (JSH2025)",
+   "regiao": "Ásia (Japão)",
+   "ano": "2025",
+   "primeira_linha": "Bloqueador de canal de cálcio, BRA, IECA, tiazídico em dose baixa ou betabloqueador. Começa com um e sobe em etapas até dois ou três.",
+   "observacao": "Meta abaixo de 130/80 em qualquer idade. Diverge da OMS por aceitar betabloqueador no primeiro grupo e permitir início com um remédio.",
+   "tipo": "diverge",
+   "titulo": "Key highlights of the JSH 2025 guidelines",
+   "url": "https://www.nature.com/articles/s41440-025-02331-8"
+  },
+  {
+   "pais_ou_orgao": "Diretriz chinesa de prevenção e tratamento (revisão 2024)",
+   "regiao": "Ásia (China)",
+   "ano": "2024",
+   "primeira_linha": "Várias classes podem iniciar: bloqueador de canal de cálcio, IECA, BRA, tiazídico, betabloqueador e combinações em um comprimido (cita também ARNI).",
+   "observacao": "Meta geral abaixo de 140/90, e abaixo de 130/80 se tolerado ou se risco alto. Conferir a lista de classes: texto muito longo, leitura parcial.",
+   "tipo": "diverge",
+   "titulo": "Chinese Guidelines for the Prevention and Treatment of Hypertension (2024 revision)",
+   "url": "https://europepmc.org/article/PMC/PMC11937835"
+  },
+  {
+   "pais_ou_orgao": "Diretrizes indianas (IGH-IV 2019 e Ministério da Saúde 2016)",
+   "regiao": "Ásia (Índia)",
+   "ano": "2019",
+   "primeira_linha": "Bloqueadores do sistema renina-angiotensina, bloqueadores de canal de cálcio e diuréticos. Combinação inicial só com pressão bem alta (160/100 no IGH-IV; 180/110 no documento do Ministério).",
+   "observacao": "Diverge da OMS por demorar mais a combinar. Lido em artigo que compara as diretrizes.",
+   "tipo": "diverge",
+   "titulo": "Comparison of Indian clinical practice guidelines for hypertension with WHO and other guidelines",
+   "url": "https://europepmc.org/article/PMC/PMC10943557"
+  },
+  {
+   "pais_ou_orgao": "Diretriz da África do Sul",
+   "regiao": "África",
+   "ano": "2014",
+   "primeira_linha": "Um remédio ou combinação: diurético em dose baixa, bloqueador de canal de cálcio e IECA ou BRA. Combinação desde o início se 160/100 ou mais.",
+   "observacao": "Em pacientes negros, começa com diurético e/ou bloqueador de canal de cálcio. Documento antigo: conferir se há versão nova.",
+   "tipo": "complementa",
+   "titulo": "South African hypertension practice guideline 2014",
+   "url": "https://europepmc.org/article/PMC/PMC4327181"
+  },
+  {
+   "pais_ou_orgao": "Diretrizes Brasileiras de Hipertensão",
+   "regiao": "América Latina (Brasil)",
+   "ano": "2025",
+   "primeira_linha": "A maioria começa com dois remédios, de preferência em um comprimido. Classes preferenciais: tiazídico/similar, bloqueador do sistema renina-angiotensina e bloqueador de canal de cálcio. Um só remédio é exceção.",
+   "observacao": "Meta abaixo de 130/80, mais rígida que a da OMS.",
+   "tipo": "diverge",
+   "titulo": "Brazilian Guidelines of Hypertension - 2025",
+   "url": "https://europepmc.org/article/PMC/PMC13671149"
+  }
+ ],
+ "diabetes-tipo-2": [
+  {
+   "pais_ou_orgao": "OMS",
+   "regiao": "Mundo",
+   "ano": "2018",
+   "primeira_linha": "Metformina é o ponto de partida. A diretriz trata da etapa seguinte: acrescentar sulfonilureia; depois insulina humana. Se insulina não servir: inibidor de DPP-4, de SGLT-2 ou tiazolidinediona.",
+   "observacao": "Pensada para locais com poucos recursos. Não cobre agonistas de GLP-1. A OMS informou que está atualizando.",
+   "tipo": "base",
+   "titulo": "WHO Guidelines on Second- and Third-Line Medicines and Type of Insulin (sinopse)",
+   "url": "https://doi.org/10.7326/m18-1149"
+  },
+  {
+   "pais_ou_orgao": "American Diabetes Association (ADA)",
+   "regiao": "América do Norte (EUA)",
+   "ano": "2026",
+   "primeira_linha": "Escolha individual; metformina segue comum, mas não é primeira linha obrigatória. Com doença cardiovascular, insuficiência cardíaca ou doença renal: GLP-1 e/ou SGLT-2, qualquer que seja a HbA1c.",
+   "observacao": "Diverge da OMS: o órgão doente define o remédio antes do custo.",
+   "tipo": "diverge",
+   "titulo": "Standards of Care in Diabetes 2026, seção 9",
+   "url": "https://europepmc.org/article/PMC/PMC12690185"
+  },
+  {
+   "pais_ou_orgao": "Diabetes Canada",
+   "regiao": "América do Norte (Canadá)",
+   "ano": "2018",
+   "primeira_linha": "Metformina é o remédio inicial. Com doença cardiovascular e meta não atingida: acrescentar remédio com benefício comprovado (ex.: empagliflozina, liraglutida).",
+   "observacao": "Concorda no início; diverge na segunda etapa. Capítulo sem ano visível na página: conferir se há atualização.",
+   "tipo": "diverge",
+   "titulo": "Clinical Practice Guidelines, capítulo 13: Pharmacologic Glycemic Management",
+   "url": "https://www.diabetes.ca/for-professionals/full-guidelines/chapter-13"
+  },
+  {
+   "pais_ou_orgao": "ESC 2023, endossada pela sociedade holandesa (NVVC)",
+   "regiao": "Europa",
+   "ano": "2025",
+   "primeira_linha": "Com doença cardiovascular: SGLT-2 e GLP-1 com benefício comprovado, independentemente da glicemia ou do uso de metformina.",
+   "observacao": "Metformina aparece com benefício apenas sugerido. Diverge da OMS. Lido na declaração holandesa de endosso.",
+   "tipo": "diverge",
+   "titulo": "2023 ESC Guidelines for cardiovascular disease in diabetes: statement of endorsement by the NVVC",
+   "url": "https://europepmc.org/article/PMC/PMC12274173"
+  },
+  {
+   "pais_ou_orgao": "Japan Diabetes Society",
+   "regiao": "Ásia (Japão)",
+   "ano": "2023",
+   "primeira_linha": "Não fixa um remédio único. Algoritmo em 4 passos: perfil do diabetes, segurança, benefício em outras doenças e características do paciente.",
+   "observacao": "Diverge: metformina não é obrigatoriamente a primeira.",
+   "tipo": "diverge",
+   "titulo": "A proposed algorithm for pharmacotherapy in people with type 2 diabetes",
+   "url": "https://europepmc.org/article/PMC/PMC9807160"
+  },
+  {
+   "pais_ou_orgao": "Diretriz chinesa para idosos",
+   "regiao": "Ásia (China)",
+   "ano": "2024",
+   "primeira_linha": "Metformina é uma das primeiras opções; inibidor de DPP-4 também tem recomendação forte. Com aterosclerose, insuficiência cardíaca ou doença renal: SGLT-2 ou GLP-1.",
+   "observacao": "Vale para idosos, não para todos os adultos.",
+   "tipo": "complementa",
+   "titulo": "Guideline for the Management of Diabetes Mellitus in the Elderly in China (2024 Edition)",
+   "url": "https://europepmc.org/article/PMC/PMC10985780"
+  },
+  {
+   "pais_ou_orgao": "RSSDI-ESI",
+   "regiao": "Ásia (Índia)",
+   "ano": "2020",
+   "primeira_linha": "Metformina junto com mudança de estilo de vida já no diagnóstico. Considerar combinação inicial se a HbA1c estiver mais de 1,5 ponto acima da meta.",
+   "observacao": "Concorda com a metformina como base.",
+   "tipo": "concorda",
+   "titulo": "RSSDI-ESI Clinical Practice Recommendations for the Management of Type 2 Diabetes Mellitus 2020",
+   "url": "https://europepmc.org/article/PMC/PMC7328526"
+  }
+ ],
+ "dislipidemia": [
+  {
+   "pais_ou_orgao": "OMS",
+   "regiao": "Mundo",
+   "ano": "2025",
+   "primeira_linha": "Estatina para quem já teve evento cardiovascular, para diabetes ou doença renal a partir de 40 anos, risco em 10 anos de 20% ou mais, ou colesterol muito alto.",
+   "observacao": "A OMS não tem diretriz específica de dislipidemia: decide pelo risco, sem meta de LDL no material lido. Fonte é uma ficha de perguntas do escritório do Sudeste Asiático, sem data impressa (ano: conferir).",
+   "tipo": "base",
+   "titulo": "Use of statins to prevent cardiovascular events and mortality (WHO SEARO)",
+   "url": "https://cdn.who.int/media/docs/default-source/searo/ncd/use-of-statins.pdf"
+  },
+  {
+   "pais_ou_orgao": "ACC/AHA",
+   "regiao": "América do Norte (EUA)",
+   "ano": "2026",
+   "primeira_linha": "Estatina é a base, com intensidade conforme o risco. Depois: ezetimiba, anti-PCSK9, ácido bempedoico.",
+   "observacao": "Volta a usar metas de LDL (abaixo de 55 ou 70 mg/dL nos riscos maiores), diferente da OMS. Lido em revisão.",
+   "tipo": "diverge",
+   "titulo": "The 2026 ACC/AHA Dyslipidemia Guideline: A Critical and Transatlantic Perspective",
+   "url": "https://europepmc.org/article/PMC/PMC13608459"
+  },
+  {
+   "pais_ou_orgao": "ESC/EAS",
+   "regiao": "Europa",
+   "ano": "2025",
+   "primeira_linha": "Estatina primeiro; depois ezetimiba, anti-PCSK9 ou ácido bempedoico conforme o quanto falta para a meta.",
+   "observacao": "LDL abaixo de 70 (alto risco) e de 55 (muito alto risco). Risco pelo SCORE2. Lido em revisão que compara com os EUA.",
+   "tipo": "diverge",
+   "titulo": "The 2026 ACC/AHA Dyslipidemia Guideline: A Critical and Transatlantic Perspective (traz a atualização ESC/EAS 2025)",
+   "url": "https://europepmc.org/article/PMC/PMC13608459"
+  },
+  {
+   "pais_ou_orgao": "Canadian Cardiovascular Society",
+   "regiao": "América do Norte (Canadá)",
+   "ano": "2021",
+   "primeira_linha": "Estatina para aterosclerose, maioria dos diabéticos ou renais crônicos e LDL de 5 mmol/L ou mais. Há limiares para somar outros remédios.",
+   "observacao": "Grupos parecidos com os da OMS, mas usa limiares de lipídios. Lido só o resumo.",
+   "tipo": "complementa",
+   "titulo": "2021 CCS Guidelines for the Management of Dyslipidemia",
+   "url": "https://doi.org/10.1016/j.cjca.2021.03.016"
+  },
+  {
+   "pais_ou_orgao": "Diretriz chinesa de manejo de lipídios",
+   "regiao": "Ásia (China)",
+   "ano": "2023",
+   "primeira_linha": "Estatina de intensidade moderada no início; se não atingir a meta, somar inibidor de absorção de colesterol e/ou anti-PCSK9.",
+   "observacao": "Metas de LDL por risco. Diverge da OMS e evita começar com dose de alta intensidade.",
+   "tipo": "diverge",
+   "titulo": "2023 Chinese guideline for lipid management",
+   "url": "https://europepmc.org/article/PMC/PMC10498001"
+  },
+  {
+   "pais_ou_orgao": "Japan Atherosclerosis Society",
+   "regiao": "Ásia (Japão)",
+   "ano": "2022",
+   "primeira_linha": "Estatinas são a primeira escolha para LDL alto; resina é alternativa para quem não tolera.",
+   "observacao": "Usa metas de LDL por categoria de risco.",
+   "tipo": "complementa",
+   "titulo": "JAS Guidelines for Prevention of Atherosclerotic Cardiovascular Diseases 2022",
+   "url": "https://europepmc.org/article/PMC/PMC11150976"
+  },
+  {
+   "pais_ou_orgao": "Lipid Association of India",
+   "regiao": "Ásia (Índia)",
+   "ano": "2023",
+   "primeira_linha": "Estatina para pessoas de alto risco, com redução intensa e precoce do LDL.",
+   "observacao": "Prioriza o risco ao longo da vida, não só em 10 anos. Lido só o resumo.",
+   "tipo": "diverge",
+   "titulo": "LAI 2023 update: Consensus statement IV",
+   "url": "https://doi.org/10.1016/j.jacl.2024.01.006"
+  },
+  {
+   "pais_ou_orgao": "SA Heart e LASSA",
+   "regiao": "África (África do Sul)",
+   "ano": "2018",
+   "primeira_linha": "Estatina costuma ser a primeira linha, junto com mudança de estilo de vida.",
+   "observacao": "Metas de LDL: abaixo de 3, 2,5 ou 1,8 mmol/L conforme o risco. Lido só o resumo.",
+   "tipo": "complementa",
+   "titulo": "South African dyslipidaemia guideline consensus statement: 2018 update",
+   "url": "https://doi.org/10.1080/22201009.2012.10872296"
+  }
+ ],
+ "dor-cronica": [
+  {
+   "pais_ou_orgao": "OMS",
+   "regiao": "Mundo",
+   "ano": "2023",
+   "primeira_linha": "Só para dor lombar crônica primária: educação, exercício, terapias físicas e psicológicas; anti-inflamatório entre os remédios aceitos. Não recomenda opioides.",
+   "observacao": "A OMS não tem, no material lido, diretriz geral de dor crônica do adulto. Comparar com cuidado.",
+   "tipo": "base",
+   "titulo": "WHO releases guidelines on chronic low back pain",
+   "url": "https://www.who.int/news/item/07-12-2023-who-releases-guidelines-on-chronic-low-back-pain"
+  },
+  {
+   "pais_ou_orgao": "CDC",
+   "regiao": "América do Norte (EUA)",
+   "ano": "2022",
+   "primeira_linha": "Terapias sem opioide (com e sem remédio) são preferidas na dor subaguda e crônica. Opioide só se o benefício esperado superar o risco.",
+   "observacao": "Concorda em evitar opioide, mas não o exclui.",
+   "tipo": "complementa",
+   "titulo": "CDC Clinical Practice Guideline for Prescribing Opioids for Pain, 2022",
+   "url": "https://europepmc.org/article/PMC/PMC9639433"
+  },
+  {
+   "pais_ou_orgao": "Diretriz canadense de opioides",
+   "regiao": "América do Norte (Canadá)",
+   "ano": "2017",
+   "primeira_linha": "Otimizar antes os tratamentos sem opioide. Teste com opioide só se a dor persistir, sem transtorno por uso de substâncias.",
+   "observacao": "Restringe a dose inicial a menos de 90 mg de equivalente de morfina por dia (sugere menos de 50). Admite opioide, que a OMS rejeita na lombar.",
+   "tipo": "diverge",
+   "titulo": "Guideline for opioid therapy and chronic noncancer pain",
+   "url": "https://europepmc.org/article/PMC/PMC5422149"
+  },
+  {
+   "pais_ou_orgao": "SIGN 136",
+   "regiao": "Europa (Escócia)",
+   "ano": "2013",
+   "primeira_linha": "Autocuidado e exercício. Amitriptilina para fibromialgia e dor neuropática.",
+   "observacao": "Permite opioide forte na lombalgia ou artrose se houver alívio mantido, diferente da OMS. Lido em resumo; há revisão posterior a conferir.",
+   "tipo": "diverge",
+   "titulo": "Managing chronic pain in the non-specialist setting: a new SIGN guideline",
+   "url": "https://europepmc.org/article/PMC/PMC4073734"
+  },
+  {
+   "pais_ou_orgao": "Diretriz japonesa de dor crônica (10 sociedades)",
+   "regiao": "Ásia (Japão)",
+   "ano": "2021",
+   "primeira_linha": "Forte recomendação de gabapentinoides (pregabalina, gabapentina, mirogabalina) e duloxetina.",
+   "observacao": "Foco em dor neuropática, fora do escopo da OMS. Lido só o resumo de um artigo que cita a diretriz.",
+   "tipo": "complementa",
+   "titulo": "Medical Treatment of Chronic Pain (cita a diretriz de 2021)",
+   "url": "https://doi.org/10.11477/mf.1416202312"
+  },
+  {
+   "pais_ou_orgao": "Japan Society of Pain Clinicians (opioides)",
+   "regiao": "Ásia (Japão)",
+   "ano": "2025",
+   "primeira_linha": "Opioide só para casos selecionados, com causa orgânica clara e sem resposta a não opioides.",
+   "observacao": "Teto de 90 mg de equivalente de morfina por dia, por 3 a 6 meses. Mais permissiva que a OMS na lombar.",
+   "tipo": "diverge",
+   "titulo": "Executive summary of the guideline for opioid analgesics in chronic non-cancer pain (3ª edição)",
+   "url": "https://europepmc.org/article/PMC/PMC12464052"
+  }
+ ],
+ "depressao": [
+  {
+   "pais_ou_orgao": "OMS",
+   "regiao": "Mundo",
+   "ano": "2023",
+   "primeira_linha": "Terapia psicológica é a primeira opção. Na moderada ou grave pode somar antidepressivo (ISRS ou amitriptilina). Na leve, antidepressivo não é necessário.",
+   "observacao": "Ficha da OMS (2026) e recomendação mhGAP 2023 (força condicional, certeza muito baixa). Não usar antidepressivo em crianças.",
+   "tipo": "base",
+   "titulo": "Depression: fact sheet / mhGAP evidence centre",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/depression"
+  },
+  {
+   "pais_ou_orgao": "American College of Physicians",
+   "regiao": "América do Norte (EUA)",
+   "ano": "2023",
+   "primeira_linha": "Moderada a grave: terapia cognitivo-comportamental (TCC) ou antidepressivo de segunda geração; a combinação é sugerida como opção. Leve: TCC.",
+   "observacao": "Coloca TCC e remédio no mesmo nível na moderada a grave. Na leve, concorda.",
+   "tipo": "complementa",
+   "titulo": "Nonpharmacologic and Pharmacologic Treatments of Adults in the Acute Phase of MDD",
+   "url": "https://doi.org/10.7326/m22-2056"
+  },
+  {
+   "pais_ou_orgao": "CANMAT",
+   "regiao": "América do Norte (Canadá)",
+   "ano": "2023",
+   "primeira_linha": "Leve e de baixo risco: psicoterapia de preferência. Psicoterapia estruturada e antidepressivos de primeira linha têm eficácia parecida no curto prazo.",
+   "observacao": "Lista de primeira linha bem maior que a da OMS (17 antidepressivos).",
+   "tipo": "complementa",
+   "titulo": "CANMAT 2023 Update on Clinical Guidelines for MDD in Adults",
+   "url": "https://europepmc.org/article/PMC/PMC11351064"
+  },
+  {
+   "pais_ou_orgao": "Indian Psychiatric Society",
+   "regiao": "Ásia (Índia)",
+   "ano": "2017",
+   "primeira_linha": "ISRS são a primeira linha entre os antidepressivos; há outras opções (tricíclicos, mirtazapina, bupropiona, venlafaxina).",
+   "observacao": "Guia para psiquiatras; dá mais peso ao remédio que a OMS.",
+   "tipo": "complementa",
+   "titulo": "Clinical Practice Guidelines for the management of Depression",
+   "url": "https://europepmc.org/article/PMC/PMC5310101"
+  },
+  {
+   "pais_ou_orgao": "Japanese Society of Mood Disorders",
+   "regiao": "Ásia (Japão)",
+   "ano": "2016",
+   "primeira_linha": "Moderada ou grave: um único antidepressivo é o tratamento recomendado. Há orientação separada para a depressão leve.",
+   "observacao": "Diverge da OMS ao pôr o remédio como centro na moderada ou grave. Lido em artigo que usa a diretriz; há versão 2025 em japonês a conferir.",
+   "tipo": "diverge",
+   "titulo": "Individual fitness score based on the JSMD depression treatment guidelines",
+   "url": "https://europepmc.org/article/PMC/PMC10009429"
+  }
+ ],
+ "asma": [
+  {
+   "pais_ou_orgao": "OMS",
+   "regiao": "Mundo",
+   "ano": "2026",
+   "primeira_linha": "Inaladores: broncodilatador (ex.: salbutamol), corticoide inalado (ex.: beclometasona) e combinações. Protocolos no pacote PEN para atenção primária.",
+   "observacao": "A ficha da OMS não define etapas. A OMS diz que prepara diretriz nova para atenção primária.",
+   "tipo": "base",
+   "titulo": "Asthma: fact sheet",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/asthma"
+  },
+  {
+   "pais_ou_orgao": "GINA",
+   "regiao": "Mundo (iniciativa internacional)",
+   "ano": "2021",
+   "primeira_linha": "Preferido: corticoide inalado com formoterol quando precisar, na asma leve. Não tratar adulto ou adolescente só com broncodilatador de curta ação (SABA).",
+   "observacao": "Não é a OMS. Alternativa (trilha 2) usa SABA com corticoide.",
+   "tipo": "complementa",
+   "titulo": "GINA: resumo executivo da atualização (texto aberto)",
+   "url": "https://europepmc.org/article/PMC/PMC8719459"
+  },
+  {
+   "pais_ou_orgao": "NAEPP / NHLBI",
+   "regiao": "América do Norte (EUA)",
+   "ano": "2020",
+   "primeira_linha": "Etapa 1: SABA quando precisar. Etapa 2: corticoide inalado diário, ou corticoide + SABA quando precisar. Etapas 3 e 4: corticoide-formoterol de manutenção e alívio.",
+   "observacao": "Ainda aceita só SABA na etapa 1, diferente da GINA.",
+   "tipo": "diverge",
+   "titulo": "2020 Focused Updates to the Asthma Management Guidelines",
+   "url": "https://europepmc.org/article/PMC/PMC7924476"
+  },
+  {
+   "pais_ou_orgao": "Sociedade Japonesa (JGL 2021)",
+   "regiao": "Ásia (Japão)",
+   "ano": "2021",
+   "primeira_linha": "Quatro etapas, todas com corticoide inalado diário; somam-se beta de longa ação, antileucotrieno, teofilina ou LAMA.",
+   "observacao": "Mantém corticoide diário desde a etapa 1. Lido só o resumo.",
+   "tipo": "complementa",
+   "titulo": "Executive summary: Japanese guidelines for adult asthma 2021",
+   "url": "https://doi.org/10.1016/j.alit.2023.02.006"
+  },
+  {
+   "pais_ou_orgao": "South African Thoracic Society",
+   "regiao": "África (África do Sul)",
+   "ano": "2021",
+   "primeira_linha": "Na asma leve, preferir corticoide-formoterol quando precisar; se não for possível, SABA junto com corticoide inalado.",
+   "observacao": "Segue a linha da GINA.",
+   "tipo": "complementa",
+   "titulo": "Guidelines for the management of asthma in adults and adolescents: 2021 update",
+   "url": "https://europepmc.org/article/PMC/PMC8802209"
+  },
+  {
+   "pais_ou_orgao": "Sociedade Brasileira de Pneumologia e Tisiologia",
+   "regiao": "América Latina (Brasil)",
+   "ano": "2020",
+   "primeira_linha": "Adota como opções na asma leve o corticoide-formoterol quando precisar ou corticoide diário, com SABA associado a corticoide como alternativa.",
+   "observacao": "Segue em grande parte a GINA. Conferir figuras por faixa etária.",
+   "tipo": "complementa",
+   "titulo": "2020 Brazilian Thoracic Association recommendations for the management of asthma",
+   "url": "https://europepmc.org/article/PMC/PMC7462684"
+  }
+ ],
+ "doenca-coronariana": [
+  {
+   "pais_ou_orgao": "OMS",
+   "regiao": "Mundo",
+   "ano": "2025",
+   "primeira_linha": "Acesso a aspirina, betabloqueador, bloqueador de canal de cálcio, IECA, diuréticos e estatina para quem tem doença cardiovascular.",
+   "observacao": "A OMS não tem, no material lido, diretriz própria atual de doença coronariana crônica. A ficha só lista medicamentos básicos.",
+   "tipo": "base",
+   "titulo": "Cardiovascular diseases (CVDs): fact sheet",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/cardiovascular-diseases-(cvds)"
+  },
+  {
+   "pais_ou_orgao": "AHA/ACC",
+   "regiao": "América do Norte (EUA)",
+   "ano": "2023",
+   "primeira_linha": "Aspirina em dose baixa (ou clopidogrel se não tolerar), estatina de alta intensidade e controle de fatores de risco. Angina: betabloqueador, bloqueador de canal de cálcio ou nitrato.",
+   "observacao": "Reavaliar o betabloqueador 1 ano após infarto. SGLT-2 ou GLP-1 em casos selecionados, mesmo sem diabetes. Lido em revisão.",
+   "tipo": "complementa",
+   "titulo": "The ABCs of the 2023 AHA/ACC Chronic Coronary Disease guideline",
+   "url": "https://europepmc.org/article/PMC/PMC11103637"
+  },
+  {
+   "pais_ou_orgao": "ESC",
+   "regiao": "Europa",
+   "ano": "2024",
+   "primeira_linha": "Antiplaquetário único vitalício; clopidogrel é alternativa segura à aspirina após infarto ou angioplastia. LDL abaixo de 55 mg/dL com estatina de alta intensidade.",
+   "observacao": "Dá ao clopidogrel papel que a OMS não cita. Lido em artigo de atualização.",
+   "tipo": "diverge",
+   "titulo": "Management of Chronic Coronary Syndrome: 2024 Update",
+   "url": "https://europepmc.org/article/PMC/PMC11840264"
+  },
+  {
+   "pais_ou_orgao": "Korean Society of Interventional Cardiology",
+   "regiao": "Ásia (Coreia do Sul)",
+   "ano": "2026",
+   "primeira_linha": "Antiplaquetário único (aspirina ou clopidogrel). Antianginosos de primeira linha: betabloqueador, bloqueador de canal de cálcio e nitrato de ação longa.",
+   "observacao": "Após angioplastia, dois antiplaquetários em geral por 6 meses.",
+   "tipo": "complementa",
+   "titulo": "KSIC Expert Consensus for the Management of Chronic Coronary Syndrome: Part 1",
+   "url": "https://europepmc.org/article/PMC/PMC13368462"
+  },
+  {
+   "pais_ou_orgao": "Sociedade Brasileira de Cardiologia",
+   "regiao": "América Latina (Brasil)",
+   "ano": "2025",
+   "primeira_linha": "Aspirina 100 mg/dia após infarto ou revascularização (clopidogrel se intolerância) e estatina de alta intensidade. Sem hierarquia fixa entre antianginosos.",
+   "observacao": "Meta de LDL abaixo de 50 mg/dL, mais rígida que a europeia. Dose copiada da leitura de um trecho: conferir.",
+   "tipo": "complementa",
+   "titulo": "Guideline for Chronic Coronary Syndrome - 2025",
+   "url": "https://europepmc.org/article/PMC/PMC13400070"
+  }
+ ],
+ "dpoc": [
+  {
+   "pais_ou_orgao": "GOLD (iniciativa global)",
+   "tipo": "base",
+   "primeira_linha": "GOLD 2027: grupo A começa com LAMA; grupos B e E com LAMA+LABA; corticoide inalado conforme eosinófilos e exacerbações.",
+   "observacao": "Principal referência internacional, pois não há diretriz específica publicada pela OMS. O resumo de mudanças confirma nova orientação no grupo A; o detalhe (LAMA) foi lido em notícia da HCPLive. Grupos B e E lidos em resumos de terceiros sobre 2026. O PCDT usa o GOLD 2025.",
+   "titulo": "GOLD Report 2027: Key Changes Summary",
+   "url": "https://goldcopd.org/wp-content/uploads/2026/11/KEY-CHANGES-GOLD-2027-13Nov2026.pdf",
+   "ano": "2026"
+  },
+  {
+   "pais_ou_orgao": "OMS",
+   "tipo": "complementa",
+   "primeira_linha": "Sem diretriz específica publicada. A ficha da OMS aponta broncodilatadores inalados como principais remédios; os de longa ação podem ser combinados com corticoide inalado.",
+   "observacao": "Editorial da OMS (2026) informa diretriz de atenção primária para asma e DPOC prevista para o início de 2027 (https://pmc.ncbi.nlm.nih.gov/articles/PMC13404220/). A ficha cita 3,4 milhões de mortes em 2023.",
+   "titulo": "Chronic obstructive pulmonary disease (COPD): fact sheet",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/chronic-obstructive-pulmonary-disease-(copd)",
+   "ano": "2026"
+  },
+  {
+   "pais_ou_orgao": "Canadá (Canadian Thoracic Society)",
+   "tipo": "diverge",
+   "primeira_linha": "Sintomáticos: broncodilatador de longa ação. Muitos sintomas e baixo risco: LAMA+LABA. Alto risco de exacerbação: terapia tripla.",
+   "observacao": "No resumo, indica a tripla para alto risco sem a exigência de eosinófilos usada no PCDT.",
+   "titulo": "2023 Canadian Thoracic Society Guideline on Pharmacotherapy in Patients With Stable COPD",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37690008/",
+   "ano": "2023"
+  },
+  {
+   "pais_ou_orgao": "Espanha (GesEPOC)",
+   "tipo": "concorda",
+   "primeira_linha": "Broncodilatadores de longa ação são a base; corticoide inalado para exacerbadores eosinofílicos.",
+   "observacao": "Separa o alto risco em três perfis: não exacerbador, exacerbador eosinofílico e não eosinofílico.",
+   "titulo": "Update 2025 of the Spanish COPD Guidelines (GesEPOC): Pharmacological Treatment of Stable COPD",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41198528/",
+   "ano": "2025"
+  },
+  {
+   "pais_ou_orgao": "Japão (Japanese Respiratory Society)",
+   "tipo": "concorda",
+   "primeira_linha": "Broncodilatador inalado como peça central; corticoide inalado junto de longa ação na sobreposição asma-DPOC ou em exacerbadores com eosinofilia.",
+   "observacao": "Lido o resumo da 6ª edição (2022). A 7ª edição (2026, https://pubmed.ncbi.nlm.nih.gov/42447589/) recomenda dupilumabe em inflamação tipo 2; o resumo dela não detalha a primeira linha.",
+   "titulo": "Management goals and stable phase management of patients with chronic obstructive pulmonary disease in the Japanese respiratory society guideline 2022 (6th edition)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37741092/",
+   "ano": "2023"
+  },
+  {
+   "pais_ou_orgao": "Nova Zelândia (Asthma and Respiratory Foundation)",
+   "tipo": "complementa",
+   "primeira_linha": "Maioria dos sintomáticos: broncodilatador de longa ação, de preferência LAMA, com subida rápida para a dupla. Corticoide, em tripla num só inalador, se mais de uma exacerbação no ano ou uma internação.",
+   "observacao": "Não recomenda uso regular de broncodilatador de curta ação.",
+   "titulo": "New Zealand COPD Guidelines: 2025 update",
+   "url": "https://nzmj.org.nz/media/pages/journal/vol-138-no-1625/new-zealand-chronic-obstructive-pulmonary-disease-guidelines-2025-update/0620f73df4-1762211766/7149.pdf",
+   "ano": "2025"
+  }
+ ],
+ "insuficiencia-cardiaca": [
+  {
+   "pais_ou_orgao": "Europa (ESC)",
+   "tipo": "base",
+   "primeira_linha": "Fração reduzida: betabloqueador, IECA ou INRA ou BRA, antagonista de mineralocorticoide e iSGLT2. Antagonista de mineralocorticoide e iSGLT2 valem para qualquer fração de ejeção.",
+   "observacao": "Principal referência internacional; não foi encontrada diretriz específica da OMS. Lida em parte (sumário e algumas tabelas). Simplifica a classificação em fração reduzida e preservada.",
+   "titulo": "2026 ESC Guidelines for the management of heart failure",
+   "url": "https://academic.oup.com/eurheartj/advance-article/doi/10.1093/eurheartj/ehag100/8766302",
+   "ano": "2026"
+  },
+  {
+   "pais_ou_orgao": "Estados Unidos (AHA/ACC/HFSA)",
+   "tipo": "concorda",
+   "primeira_linha": "Quatro classes na fração reduzida: INRA (preferido), betabloqueador, antagonista de mineralocorticoide e iSGLT2.",
+   "observacao": "Lido em revisão sobre a diretriz, não no texto original.",
+   "titulo": "Updated ACC/AHA/HFSA 2022 guidelines on heart failure: what is new?",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9366633/",
+   "ano": "2022"
+  },
+  {
+   "pais_ou_orgao": "Canadá (CCS/CHFS)",
+   "tipo": "concorda",
+   "primeira_linha": "Quatro classes como padrão: INRA (de início ou após IECA/BRA), betabloqueador, antagonista de mineralocorticoide e iSGLT2.",
+   "observacao": "Usa o INRA mais cedo que o PCDT, que o restringe a critérios específicos.",
+   "titulo": "CCS/CHFS Heart Failure Guidelines Update: Defining a New Pharmacologic Standard of Care for HFrEF",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33827756/",
+   "ano": "2021"
+  },
+  {
+   "pais_ou_orgao": "Reino Unido (NICE NG106, atualização 2025)",
+   "tipo": "diverge",
+   "primeira_linha": "Quatro classes: IECA, betabloqueador, antagonista de mineralocorticoide e iSGLT2, iniciadas o mais cedo possível. INRA só se persistirem sintomas.",
+   "observacao": "Encaminha com NT-proBNP a partir de 400 ng/L. Lido em editorial do British Journal of General Practice; o site do NICE recusou o acesso.",
+   "titulo": "NICE chronic heart failure guideline update: implications for primary care",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13817822/",
+   "ano": "2026"
+  },
+  {
+   "pais_ou_orgao": "Japão (JCS/JHFS)",
+   "tipo": "concorda",
+   "primeira_linha": "iSGLT2, INRA e antagonista de mineralocorticoide com classe I na fração reduzida, dentro da terapia de quatro classes.",
+   "observacao": "Lido em notícia japonesa (CareNet), que não traz a classe atual do betabloqueador. Texto original não lido.",
+   "titulo": "JCS/JHFS 2025 Guideline on Diagnosis and Treatment of Heart Failure (resumo em CareNet)",
+   "url": "https://www.carenet.com/news/general/carenet/60486",
+   "ano": "2025"
+  },
+  {
+   "pais_ou_orgao": "China (Sociedade Chinesa de Cardiologia)",
+   "tipo": "concorda",
+   "primeira_linha": "Base: INRA ou IECA, betabloqueador, antagonista de mineralocorticoide e iSGLT2; BRA se não tolerar.",
+   "observacao": "Cita cápsulas da medicina tradicional chinesa como adicionais, ainda sem dados de mortalidade.",
+   "titulo": "Chinese Guidelines for the Diagnosis and Treatment of Heart Failure 2024",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12059564/",
+   "ano": "2025"
+  },
+  {
+   "pais_ou_orgao": "Brasil (Sociedade Brasileira de Cardiologia)",
+   "tipo": "diverge",
+   "primeira_linha": "Terapia fundamental: IECA, BRA ou sacubitril valsartana, betabloqueador, antagonista de mineralocorticoide e iSGLT2.",
+   "observacao": "Segundo resumo do portal Afya (https://portal.afya.com.br/cardiologia/diretriz-brasileira-de-insuficiencia-cardiaca-2026-entenda-as-principais-mudancas), fração reduzida passa a ser FEVE abaixo de 50% (PCDT usa abaixo de 40%). Página oficial lida em parte, sem os graus de recomendação.",
+   "titulo": "Diretriz Brasileira de Insuficiência Cardíaca 2026",
+   "url": "https://journals.cardiol.br/article/diretriz-brasileira-de-insuficiencia-cardiaca-2026/",
+   "ano": "2026"
+  }
+ ],
+ "doenca-renal-cronica": [
+  {
+   "pais_ou_orgao": "KDIGO (internacional; a OMS não tem diretriz localizada)",
+   "tipo": "base",
+   "primeira_linha": "IECA ou BRA quando há albuminúria moderada ou grave. Inibidor de SGLT2 com diabetes tipo 2 e TFG de 20 ou mais, com insuficiência cardíaca, ou com albumina/creatinina de 200 mg/g ou mais.",
+   "observacao": "Não foi localizada diretriz da OMS sobre doença renal crônica. Meta de pressão sistólica abaixo de 120 (medida padronizada). O PCDT só indica dapagliflozina com TFG de 25 a 75. Critérios lidos em resumo para farmacêuticos (PMC12158546) e na sinopse (PubMed 40063957).",
+   "titulo": "KDIGO 2024 clinical practice guideline on evaluation and management of chronic kidney disease: a primer on what pharmacists need to know",
+   "url": "https://europepmc.org/article/PMC/PMC12158546",
+   "ano": "2025"
+  },
+  {
+   "pais_ou_orgao": "Reino Unido (UK Kidney Association)",
+   "tipo": "concorda",
+   "primeira_linha": "Inibidor de SGLT2 recomendado em doença renal crônica com TFG a partir de 20, conforme cenários de diabetes, albuminúria ou insuficiência cardíaca.",
+   "observacao": "Trata só dos inibidores de SGLT2. Entre 45 e 60 de TFG, em parte dos casos, a recomendação é mais fraca (sugestão). Faixa mais ampla que a do PCDT.",
+   "titulo": "UK Kidney Association Clinical Practice Guideline: SGLT-2 Inhibition in Adults with Kidney Disease 2023 UPDATE",
+   "url": "https://europepmc.org/article/PMC/PMC10598949",
+   "ano": "2023"
+  },
+  {
+   "pais_ou_orgao": "Estados Unidos (American Diabetes Association)",
+   "tipo": "complementa",
+   "primeira_linha": "Em diabetes: IECA ou BRA na dose máxima tolerada se albumina/creatinina de 300 mg/g ou mais; inibidor de SGLT2 com TFG de 20 ou mais; agonista de GLP-1; antagonista mineralocorticoide não esteroide se houver albuminúria e TFG de 25 ou mais.",
+   "observacao": "Vale só para pessoas com diabetes. Meta de pressão abaixo de 130/80. Proteína de 0,8 g/kg no estágio 3 ou pior.",
+   "titulo": "11. Chronic Kidney Disease and Risk Management: Standards of Care in Diabetes-2026",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12690176/",
+   "ano": "2026"
+  },
+  {
+   "pais_ou_orgao": "Japão (Japanese Society of Nephrology)",
+   "tipo": "diverge",
+   "primeira_linha": "Na doença renal do diabetes, inibidor de SGLT2 recomendado. O tratamento inclui bloqueadores do sistema renina-angiotensina e antagonistas mineralocorticoides.",
+   "observacao": "Meta de pressão abaixo de 130/80 em diabéticos ou com proteinúria; menos rígida que a do KDIGO. Encaminhar ao nefrologista se a filtração cair 30% ou mais em três meses após IECA/BRA ou SGLT2.",
+   "titulo": "Essential points from evidence-based clinical practice guideline for chronic kidney disease 2023",
+   "url": "https://europepmc.org/article/PMC/PMC11116248",
+   "ano": "2024"
+  },
+  {
+   "pais_ou_orgao": "Estados Unidos (VA/DoD, atenção primária)",
+   "tipo": "complementa",
+   "primeira_linha": "A sinopse destaca IECA ou BRA, inibidores de SGLT2, agonistas de GLP-1, antagonistas mineralocorticoides não esteroides e estatinas.",
+   "observacao": "Só o resumo foi lido; ele não traz o texto nem a força das recomendações.",
+   "titulo": "2025 VA/DoD Clinical Practice Guideline for the Primary Care Management of Chronic Kidney Disease",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41461086/",
+   "ano": "2026"
+  },
+  {
+   "pais_ou_orgao": "Painel internacional (BMJ Rapid Recommendations, MAGIC)",
+   "tipo": "complementa",
+   "primeira_linha": "Inibidor de SGLT2 para adultos com doença renal crônica: recomendação forte no risco alto e muito alto, fraca no risco baixo e moderado.",
+   "observacao": "Vale com ou sem diabetes. Gradua a força pelo risco de cada pessoa, não por um corte de TFG.",
+   "titulo": "Sodium-glucose cotransporter-2 (SGLT-2) inhibitors for adults with chronic kidney disease: a clinical practice guideline",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39353639/",
+   "ano": "2024"
+  }
+ ],
+ "osteoporose": [
+  {
+   "pais_ou_orgao": "IOF/ESCEO (Europa; a OMS não tem diretriz de tratamento localizada)",
+   "tipo": "base",
+   "primeira_linha": "Alendronato tem sido considerado a intervenção de primeira linha, sobretudo pelo custo.",
+   "observacao": "Não foi localizada diretriz recente da OMS. O texto diz não haver diferença de eficácia comprovada entre a maioria dos tratamentos. Consulta por trechos do texto aberto.",
+   "titulo": "European guidance for the diagnosis and management of osteoporosis in postmenopausal women",
+   "url": "https://europepmc.org/article/PMC/PMC7026233",
+   "ano": "2019"
+  },
+  {
+   "pais_ou_orgao": "Reino Unido (NOGG)",
+   "tipo": "complementa",
+   "primeira_linha": "Antirreabsortivo é a primeira opção na maioria. Ácido zoledrônico após fratura de quadril. Em risco muito alto, pode-se começar com anabólico (teriparatida, abaloparatida ou romosozumabe).",
+   "observacao": "Também admite terapia hormonal como 1ª linha até os 60 anos com risco alto. No PCDT, romosozumabe só após falha e a teriparatida foi excluída.",
+   "titulo": "The 2024 UK clinical guideline for the prevention and treatment of osteoporosis",
+   "url": "https://europepmc.org/article/PMC/PMC12417299",
+   "ano": "2025"
+  },
+  {
+   "pais_ou_orgao": "Estados Unidos (American College of Physicians)",
+   "tipo": "concorda",
+   "primeira_linha": "Bisfosfonato como tratamento inicial (forte em mulheres na pós-menopausa; condicional em homens). Denosumabe em segundo lugar.",
+   "observacao": "Romosozumabe ou teriparatida, seguidos de bisfosfonato, só em mulheres com risco muito alto. Há uma atualização de 2026 (PubMed 42704897) cujo conteúdo não foi lido.",
+   "titulo": "Pharmacologic Treatment of Primary Osteoporosis or Low Bone Mass to Prevent Fractures in Adults: A Living Clinical Guideline",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36592456/",
+   "ano": "2023"
+  },
+  {
+   "pais_ou_orgao": "Austrália (RACGP e Healthy Bones Australia)",
+   "tipo": "diverge",
+   "primeira_linha": "Romosozumabe recomendado como 1ª linha em mulheres na pós-menopausa e homens com risco muito alto. Bisfosfonatos e denosumabe para os demais de risco alto.",
+   "observacao": "Cálcio e vitamina D isolados não são indicados de rotina nem como 1ª linha. Reavaliar bisfosfonato após 5 a 10 anos.",
+   "titulo": "2024 RACGP and Healthy Bones Australia guideline for osteoporosis management and fracture prevention",
+   "url": "https://europepmc.org/article/PMC/PMC12088310",
+   "ano": "2025"
+  },
+  {
+   "pais_ou_orgao": "Canadá (Osteoporosis Canada)",
+   "tipo": "concorda",
+   "primeira_linha": "Bisfosfonatos (alendronato, risedronato ou ácido zoledrônico). Denosumabe se houver contraindicação ou intolerância.",
+   "observacao": "Terapia hormonal é alternativa antes dos 60 anos com sintomas da menopausa. Sugere treino de força pelo menos duas vezes por semana.",
+   "titulo": "Clinical practice guideline for management of osteoporosis and fracture prevention in Canada: 2023 update",
+   "url": "https://europepmc.org/article/PMC/PMC10610956",
+   "ano": "2023"
+  },
+  {
+   "pais_ou_orgao": "Alemanha (diretriz DVO)",
+   "tipo": "diverge",
+   "primeira_linha": "Remédio escolhido pelo risco de fratura. Em risco muito alto (10% ou mais em três anos), tratamento anabólico com alta prioridade.",
+   "observacao": "Só o resumo foi lido.",
+   "titulo": "Clinical Practice Guideline: The Diagnosis and Treatment of Osteoporosis",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39803994/",
+   "ano": "2025"
+  },
+  {
+   "pais_ou_orgao": "Estados Unidos (USPSTF, rastreamento)",
+   "tipo": "complementa",
+   "primeira_linha": "Não trata de remédio. Recomenda rastrear mulheres com 65 anos ou mais e mais jovens na pós-menopausa com risco aumentado.",
+   "observacao": "Para homens, a evidência é insuficiente. O PCDT indica densitometria também a homens com 70 anos ou mais.",
+   "titulo": "Screening for Osteoporosis to Prevent Fractures: US Preventive Services Task Force Recommendation Statement",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39808425/",
+   "ano": "2025"
+  }
+ ],
+ "artrite-reumatoide": [
+  {
+   "pais_ou_orgao": "OMS",
+   "tipo": "complementa",
+   "primeira_linha": "Sem diretriz clínica da OMS localizada. A ficha informativa cita anti-inflamatórios, corticoides, MMCD e biológicos.",
+   "observacao": "Destaca reabilitação e diagnóstico precoce. Na Lista de Medicamentos Essenciais, o metotrexato oral consta para artrite reumatoide; a forma subcutânea não foi recomendada (https://list.essentialmeds.org/recommendations/367/print?format=pdf).",
+   "titulo": "Rheumatoid arthritis (ficha informativa)",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/rheumatoid-arthritis",
+   "ano": "2023"
+  },
+  {
+   "pais_ou_orgao": "EULAR (Europa)",
+   "tipo": "base",
+   "primeira_linha": "Metotrexato, de preferência com corticoide de curto prazo.",
+   "observacao": "Sem resposta suficiente em 3 a 6 meses, acrescentar biológico; inibidor de JAK após pesar riscos. Diverge do PCDT, que exige dois esquemas sintéticos antes do biológico.",
+   "titulo": "EULAR recommendations for the management of rheumatoid arthritis: 2025 update",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41826212/",
+   "ano": "2026"
+  },
+  {
+   "pais_ou_orgao": "American College of Rheumatology (EUA)",
+   "tipo": "concorda",
+   "primeira_linha": "Metotrexato em monoterapia na atividade moderada ou alta.",
+   "observacao": "Na atividade baixa, cogita primeiro hidroxicloroquina. Não trata corticoide como parte padrão do início, mais restritivo que o PCDT. Lido em resumo publicado pela American Family Physician.",
+   "titulo": "2021 ACR guideline (resumo: Practice Guidelines, AFP)",
+   "url": "https://www.aafp.org/afp/2022/0900/practice-guidelines-rheumatoid-arthritis",
+   "ano": "2021"
+  },
+  {
+   "pais_ou_orgao": "PANLAR (Pan-América)",
+   "tipo": "concorda",
+   "primeira_linha": "Início precoce de MMCD sintético, sobretudo metotrexato.",
+   "observacao": "Metotrexato injetável na intolerância, corticoide com cautela e troca de mecanismo após falha de biológico ou JAK. Considera custo e acesso na América Latina.",
+   "titulo": "PANLAR recommendations for the management of rheumatoid arthritis",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41240967/",
+   "ano": "2026"
+  },
+  {
+   "pais_ou_orgao": "China",
+   "tipo": "complementa",
+   "primeira_linha": "Metotrexato em monoterapia; corticoide de curto prazo conforme a atividade.",
+   "observacao": "Cita metotrexato oral de 7,5 a 20 mg por semana (PCDT: até 25 mg). Permite combinar biológico ou JAK quando um sintético não atinge a meta.",
+   "titulo": "Chinese guidelines for the diagnosis and treatment of rheumatoid arthritis: 2024 update",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39802551/",
+   "ano": "2024"
+  },
+  {
+   "pais_ou_orgao": "Sociedade Francesa de Reumatologia",
+   "tipo": "complementa",
+   "primeira_linha": "O resumo lido não detalha a primeira linha; parte das recomendações da EULAR.",
+   "observacao": "Acrescenta pessoas em risco de artrite e a doença pulmonar intersticial ligada à artrite.",
+   "titulo": "2024 update of the recommendations of the French Society of Rheumatology",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39389412/",
+   "ano": "2024"
+  }
+ ],
+ "obesidade": [
+  {
+   "pais_ou_orgao": "OMS",
+   "tipo": "base",
+   "primeira_linha": "Remédios GLP-1 (liraglutida, semaglutida, tirzepatida) podem ser usados a longo prazo por adultos com obesidade, exceto gestantes.",
+   "observacao": "Recomendação condicional; apoio comportamental intensivo junto (baixa certeza). Diverge do PCDT, que não preconiza remédios.",
+   "titulo": "WHO issues global guideline on the use of GLP-1 medicines in treating obesity",
+   "url": "https://www.who.int/news/item/01-12-2025-who-issues-global-guideline-on-the-use-of-glp-1-medicines-in-treating-obesity",
+   "ano": "2025"
+  },
+  {
+   "pais_ou_orgao": "American College of Physicians (EUA)",
+   "tipo": "diverge",
+   "primeira_linha": "Mudança de estilo de vida junto com remédio em adultos com IMC 30 ou mais: semaglutida ou tirzepatida primeiro.",
+   "observacao": "Recomendação condicional. Também para IMC de 27 a 30 com certas comorbidades. O PCDT não preconiza remédios.",
+   "titulo": "Pharmacologic Treatments With Lifestyle Modifications in Nonpregnant Adults With Overweight or Obesity",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42296496/",
+   "ano": "2026"
+  },
+  {
+   "pais_ou_orgao": "Canadá (Obesity Canada)",
+   "tipo": "diverge",
+   "primeira_linha": "Remédio integrado a mudanças de comportamento, individualizado, com uso de longo prazo.",
+   "observacao": "Usa medidas de gordura abdominal e complicações, além do IMC, para decidir.",
+   "titulo": "Pharmacotherapy for obesity management in adults: 2025 clinical practice guideline update",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40789597/",
+   "ano": "2025"
+  },
+  {
+   "pais_ou_orgao": "Reino Unido (NICE)",
+   "tipo": "complementa",
+   "primeira_linha": "Manejo comportamental de longo prazo, com metas combinadas e sem estigma.",
+   "observacao": "Para IMC abaixo de 35, recomenda medir também a razão cintura/altura. Remédios são tratados em avaliações separadas. Lido na versão do autor do resumo no BMJ.",
+   "titulo": "Overweight and obesity management: summary of updated NICE guidance",
+   "url": "https://ueaeprints.uea.ac.uk/101545/1/rba13-Parretti_Overweight_and_o.doc",
+   "ano": "2025"
+  },
+  {
+   "pais_ou_orgao": "China (Comissão Nacional de Saúde)",
+   "tipo": "complementa",
+   "primeira_linha": "O resumo lido não detalha a primeira linha.",
+   "observacao": "Propõe cuidado por equipe multidisciplinar, com classificação e estadiamento. Só o resumo da interpretação foi lido.",
+   "titulo": "Interpretation of national clinical practice guideline on obesity management (2024 edition)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40340216/",
+   "ano": "2025"
+  },
+  {
+   "pais_ou_orgao": "Chile (adaptação da diretriz canadense)",
+   "tipo": "complementa",
+   "primeira_linha": "O resumo lido não detalha a primeira linha.",
+   "observacao": "Trata a obesidade como doença crônica, com foco em saúde e não só em peso, como o PCDT.",
+   "titulo": "Obesity in adults: clinical practice guideline adapted for Chile",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36427185/",
+   "ano": "2022"
+  },
+  {
+   "pais_ou_orgao": "Irlanda",
+   "tipo": "complementa",
+   "primeira_linha": "Nutrição, atividade física, psicologia, remédios e cirurgia como opções de um cuidado crônico.",
+   "observacao": "Desloca o foco da perda de peso para desfechos de saúde e combate ao estigma.",
+   "titulo": "Obesity in Adults: A 2022 Adapted Clinical Practice Guideline for Ireland",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36279848/",
+   "ano": "2022"
+  }
+ ],
+ "tabagismo": [
+  {
+   "pais_ou_orgao": "OMS",
+   "tipo": "base",
+   "primeira_linha": "Apoio comportamental mais remédio: vareniclina, reposição de nicotina, bupropiona ou citisina.",
+   "observacao": "Primeira diretriz clínica da OMS para adultos (2024). Inclui aconselhamento breve de 30 s a 3 min e apoio digital. Lida a nota oficial de lançamento, não o texto completo.",
+   "titulo": "WHO releases first-ever clinical treatment guideline for tobacco cessation in adults",
+   "url": "https://www.who.int/news/item/02-07-2024-who-releases-first-ever-clinical-treatment-guideline-for-tobacco-cessation-in-adults",
+   "ano": "2024"
+  },
+  {
+   "pais_ou_orgao": "EUA (USPSTF)",
+   "tipo": "concorda",
+   "primeira_linha": "Intervenção comportamental mais remédio aprovado (reposição de nicotina, bupropiona ou vareniclina), grau A.",
+   "observacao": "Na gestação, só há recomendação comportamental; evidência insuficiente para remédios. Evidência insuficiente para cigarro eletrônico.",
+   "titulo": "Tobacco Smoking Cessation in Adults, Including Pregnant Persons: Interventions",
+   "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/tobacco-use-in-adults-and-pregnant-women-counseling-and-interventions",
+   "ano": "2021"
+  },
+  {
+   "pais_ou_orgao": "American Thoracic Society (EUA)",
+   "tipo": "diverge",
+   "primeira_linha": "Vareniclina em vez de adesivo de nicotina e em vez de bupropiona (recomendações fortes).",
+   "observacao": "Sugere vareniclina com adesivo e tratamento por mais de 12 semanas. O PCDT brasileiro prefere a nicotina combinada e não inclui vareniclina.",
+   "titulo": "Initiating Pharmacologic Treatment in Tobacco-Dependent Adults (guideline oficial da ATS)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32663106/",
+   "ano": "2020"
+  },
+  {
+   "pais_ou_orgao": "Canadá (Canadian Task Force)",
+   "tipo": "concorda",
+   "primeira_linha": "Oferecer a todos uma ou mais opções: comportamental, remédio (bupropiona, citisina, nicotina, vareniclina) ou ambos.",
+   "observacao": "Sugere não usar cigarro eletrônico para a maioria. Não vale para gestantes. Recomenda contra acupuntura e hipnoterapia.",
+   "titulo": "Recommendations on interventions for tobacco smoking in adults",
+   "url": "https://canadiantaskforce.ca/guidelines/published-guidelines/tobacco-smoking-in-adults/",
+   "ano": "2025"
+  },
+  {
+   "pais_ou_orgao": "Nova Zelândia (Ministério da Saúde)",
+   "tipo": "diverge",
+   "primeira_linha": "Apoio comportamental mais remédio; duas formas de nicotina funcionam melhor que uma.",
+   "observacao": "Diverge do PCDT em pontos: aceita nicotina na gravidez, pesando riscos; considera vaping; inclui vareniclina e nortriptilina.",
+   "titulo": "The New Zealand Guidelines for Helping People to Stop Smoking: 2021 Update",
+   "url": "https://health.govt.nz/system/files/2014-06/the-new-zealand-guidelines-for-helping-people-to-stop-smoking-2021.pdf",
+   "ano": "2021"
+  },
+  {
+   "pais_ou_orgao": "Espanha (SEPAR)",
+   "tipo": "complementa",
+   "primeira_linha": "Vareniclina e nicotina combinada são superiores às outras opções.",
+   "observacao": "Em alta dependência, combinar remédios. Em gestantes, priorizar o tratamento comportamental. Lido o resumo.",
+   "titulo": "Clinical Practice Guideline of SEPAR on Pharmacological Treatment of Tobacco Dependence 2023",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37567792/",
+   "ano": "2023"
+  },
+  {
+   "pais_ou_orgao": "Alemanha (diretriz S3, AWMF)",
+   "tipo": "complementa",
+   "primeira_linha": "Aconselhamento de fácil acesso; se não bastar, terapia comportamental, possivelmente com remédio.",
+   "observacao": "Se a nicotina não funcionar, oferecer vareniclina ou bupropiona. Citisina, hipnoterapia e mindfulness têm grau menor (no Brasil, hipnose e mindfulness não são indicadas como eficazes). Lido o resumo.",
+   "titulo": "S3 Guideline \"Smoking and Tobacco Dependence\" - Short Version",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35760048/",
+   "ano": "2022"
+  }
+ ],
+ "epilepsia": [
+  {
+   "pais_ou_orgao": "OMS",
+   "tipo": "base",
+   "primeira_linha": "Crises generalizadas: lamotrigina, levetiracetam ou valproato (sem valproato para quem pode engravidar). Crises focais: lamotrigina ou levetiracetam.",
+   "observacao": "Força forte, certeza alta. Focais: carbamazepina se faltarem as duas; lacosamida como segunda monoterapia. Manteve também recomendação de 2012 sobre fenobarbital e outros.",
+   "titulo": "mhGAP: Antiseizure medicines for management of epilepsy in adults and children (2023)",
+   "url": "https://www.who.int/teams/mental-health-and-substance-use/treatment-care/mental-health-gap-action-programme/evidence-centre/epilepsy-and-seizures/antiseizure-medicines-for-management-of-epilepsy-in-adults-and-children",
+   "ano": "2023"
+  },
+  {
+   "pais_ou_orgao": "Alemanha (DGN/DGfE, S2k)",
+   "tipo": "diverge",
+   "primeira_linha": "Focais: lamotrigina; se não puder, lacosamida ou levetiracetam. Genéticas generalizadas: valproato quando não há possibilidade de gravidez.",
+   "observacao": "Carbamazepina e valproato ficam fora da preferência nas focais, ao contrário do PCDT. Ausências: etossuximida. Lamotrigina ou levetiracetam para quem pode engravidar.",
+   "titulo": "S2k: Erster epileptischer Anfall und Epilepsien im Erwachsenenalter (versão curta)",
+   "url": "https://link.springer.com/content/pdf/10.1007/s10309-024-00663-y.pdf",
+   "ano": "2024"
+  },
+  {
+   "pais_ou_orgao": "Escócia (SIGN 143)",
+   "tipo": "diverge",
+   "primeira_linha": "Focais: lamotrigina. Genéticas generalizadas ou não classificadas: valproato.",
+   "observacao": "Carbamazepina e levetiracetam como alternativas nas focais. Documento de 2015, revisado em 2018; há alertas regulatórios posteriores não lidos aqui.",
+   "titulo": "Diagnosis and management of epilepsy in adults (SIGN 143)",
+   "url": "https://www.sign.ac.uk/media/1079/sign143_2018.pdf",
+   "ano": "2018"
+  },
+  {
+   "pais_ou_orgao": "EUA (AAN/AES)",
+   "tipo": "diverge",
+   "primeira_linha": "Epilepsia focal nova em adultos: lamotrigina (nível B); levetiracetam ou zonisamida podem ser considerados (nível C).",
+   "observacao": "Trata só dos fármacos de segunda e terceira geração. Na ausência infantil, etossuximida ou valproato antes de lamotrigina. Lido o resumo.",
+   "titulo": "Practice guideline update summary: new antiepileptic drugs I: new-onset epilepsy",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29898971/",
+   "ano": "2018"
+  },
+  {
+   "pais_ou_orgao": "EUA (AAN/AES/SMFM): gestação",
+   "tipo": "complementa",
+   "primeira_linha": "Considerar lamotrigina, levetiracetam ou oxcarbazepina; evitar valproato, se clinicamente possível.",
+   "observacao": "Também evitar topiramato pelo risco de bebê pequeno. Ácido fólico de pelo menos 0,4 mg/dia antes e durante a gravidez. Lido o resumo.",
+   "titulo": "Teratogenesis, Perinatal, and Neurodevelopmental Outcomes After In Utero Exposure to Antiseizure Medication: Practice Guideline",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38748979/",
+   "ano": "2024"
+  },
+  {
+   "pais_ou_orgao": "ILAE (liga internacional)",
+   "tipo": "complementa",
+   "primeira_linha": "Adultos com crises focais: nível A para carbamazepina, fenitoína, levetiracetam e zonisamida. Ausência infantil: etossuximida e valproato.",
+   "observacao": "É revisão de evidência, não recomendação de tratamento. O PCDT cita recomendações anteriores da ILAE. Lido o resumo.",
+   "titulo": "Updated ILAE evidence review of antiepileptic drug efficacy and effectiveness as initial monotherapy",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/23350722/",
+   "ano": "2013"
+  }
+ ]
+}

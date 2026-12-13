@@ -1,0 +1,214 @@
+{
+ "versao": "2026-12-12",
+ "niveis": [
+  {
+   "n": 1,
+   "nome": "Começar",
+   "descricao": "O que é a condição, em linguagem simples. Frases curtas, sem sigla sem explicação."
+  },
+  {
+   "n": 2,
+   "nome": "Tratamento",
+   "descricao": "Etapas do tratamento e grupos de remédios, na ordem do protocolo do SUS (PCDT)."
+  },
+  {
+   "n": 3,
+   "nome": "Aprofundar",
+   "descricao": "Doses de bula ou protocolo (nunca recomendação pessoal), exames de acompanhamento e comparação entre países."
+  },
+  {
+   "n": 4,
+   "nome": "Evidência",
+   "descricao": "Fontes avaliadas: o que foi lido (resumo ou texto completo), nível na hierarquia, instrumento aplicado e lacunas."
+  }
+ ],
+ "grupos": [
+  {
+   "id": "coracao",
+   "nome": "Coração e vasos",
+   "categorias": [
+    {
+     "id": "hipertensao",
+     "ordem": 1,
+     "motivo": "PNS 2019: 23,9% dos adultos (18 anos ou mais) referiram diagnóstico médico de hipertensão arterial, cerca de 38,1 milhões de pessoas. Maior prevalência entre as 7 condições.",
+     "fonte": {
+      "titulo": "IBGE. Pesquisa Nacional de Saúde 2019: percepção do estado de saúde, estilos de vida, doenças crônicas e saúde bucal. Rio de Janeiro: IBGE, 2020, p. 51 do PDF",
+      "url": "https://agenciadenoticias.ibge.gov.br/media/com_mediaibge/arquivos/6a25a69bd2bb7bdcdabd528a5bfb5f7d.pdf"
+     }
+    },
+    {
+     "id": "doenca-coronariana",
+     "ordem": 2,
+     "motivo": "PNS 2019: 5,3% dos adultos referiram diagnóstico médico de alguma doença do coração (8,4 milhões). Aproximação: a categoria da PNS é mais ampla que doença coronariana.",
+     "fonte": {
+      "titulo": "IBGE. Pesquisa Nacional de Saúde 2019 (mesma publicação), p. 64 do PDF",
+      "url": "https://agenciadenoticias.ibge.gov.br/media/com_mediaibge/arquivos/6a25a69bd2bb7bdcdabd528a5bfb5f7d.pdf"
+     }
+    },
+    {
+     "id": "insuficiencia-cardiaca",
+     "ordem": 3,
+     "motivo": "No Brasil, a prevalência autorreferida de insuficiência cardíaca é estimada em 1,1% dos adultos e 3,3% das pessoas acima de 60 anos.",
+     "fonte": {
+      "titulo": "Latado AL. Hospitalizations and In-Hospital Mortality from Heart Failure in Brazil: An Updated Overview (Arq Bras Cardiol, 2025)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12212390/"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ossos",
+   "nome": "Ossos, articulações e dor",
+   "categorias": [
+    {
+     "id": "dor-cronica",
+     "ordem": 1,
+     "motivo": "PNS 2019: 21,6% dos adultos referiram problema crônico de coluna (34,3 milhões). Aproximação: a PNS não mede dor crônica em geral; o número real de dor crônica não foi lido em fonte oficial.",
+     "fonte": {
+      "titulo": "IBGE. Pesquisa Nacional de Saúde 2019 (mesma publicação), p. 66 do PDF",
+      "url": "https://agenciadenoticias.ibge.gov.br/media/com_mediaibge/arquivos/6a25a69bd2bb7bdcdabd528a5bfb5f7d.pdf"
+     }
+    },
+    {
+     "id": "osteoporose",
+     "ordem": 2,
+     "motivo": "No estudo BRAZOS (2.420 brasileiros de 40 anos ou mais), fraturas por fragilidade ocorreram em 15,1% das mulheres e 12,8% dos homens.",
+     "fonte": {
+      "titulo": "Clinical risk factors for osteoporotic fractures in Brazilian women and men: the Brazilian Osteoporosis Study (BRAZOS).",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18597037/"
+     }
+    },
+    {
+     "id": "artrite-reumatoide",
+     "ordem": 3,
+     "motivo": "O PCDT cita prevalência de 0,46% em um estudo de Minas Gerais.",
+     "fonte": {
+      "titulo": "PCDT da Artrite Reumatoide (Portaria Conjunta SAES/SCTIE nº 33/2026)",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/a/artrite-reumatoide/@@download/file"
+     }
+    }
+   ]
+  },
+  {
+   "id": "metabolismo",
+   "nome": "Metabolismo e hormônios",
+   "categorias": [
+    {
+     "id": "dislipidemia",
+     "ordem": 1,
+     "motivo": "PNS 2019: 14,6% dos adultos referiram diagnóstico médico de colesterol alto (23,2 milhões). A PNS mede colesterol alto, não dislipidemia em todos os tipos.",
+     "fonte": {
+      "titulo": "IBGE. Pesquisa Nacional de Saúde 2019 (mesma publicação), p. 61 do PDF",
+      "url": "https://agenciadenoticias.ibge.gov.br/media/com_mediaibge/arquivos/6a25a69bd2bb7bdcdabd528a5bfb5f7d.pdf"
+     }
+    },
+    {
+     "id": "diabetes-tipo-2",
+     "ordem": 2,
+     "motivo": "PNS 2019: 7,7% dos adultos referiram diagnóstico médico de diabetes (12,3 milhões). A PNS não separa tipo 1 e tipo 2.",
+     "fonte": {
+      "titulo": "IBGE. Pesquisa Nacional de Saúde 2019 (mesma publicação), p. 58 do PDF",
+      "url": "https://agenciadenoticias.ibge.gov.br/media/com_mediaibge/arquivos/6a25a69bd2bb7bdcdabd528a5bfb5f7d.pdf"
+     }
+    },
+    {
+     "id": "obesidade",
+     "ordem": 3,
+     "motivo": "Vigitel, capitais brasileiras, 2024: 62,6% dos adultos com excesso de peso e 25,7% com obesidade.",
+     "fonte": {
+      "titulo": "Vigitel Brasil 2006-2024 (Ministério da Saúde)",
+      "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/svsa/vigitel/vigitel-brasil-2006-2024.pdf/@@download/file"
+     }
+    }
+   ]
+  },
+  {
+   "id": "mental",
+   "nome": "Saúde mental e dependência",
+   "categorias": [
+    {
+     "id": "depressao",
+     "ordem": 1,
+     "motivo": "PNS 2019: 10,2% dos adultos receberam diagnóstico de depressão por profissional de saúde mental (16,3 milhões).",
+     "fonte": {
+      "titulo": "IBGE. Pesquisa Nacional de Saúde 2019 (mesma publicação), p. 69 do PDF",
+      "url": "https://agenciadenoticias.ibge.gov.br/media/com_mediaibge/arquivos/6a25a69bd2bb7bdcdabd528a5bfb5f7d.pdf"
+     }
+    },
+    {
+     "id": "tabagismo",
+     "ordem": 2,
+     "motivo": "No Brasil, a prevalência de tabagismo em 2013 era de 18,9% entre homens e 11,0% entre mulheres (dados citados no PCDT).",
+     "fonte": {
+      "titulo": "PCDT do Tabagismo, seção 1 (Introdução)",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/t/tabagismo/@@download/file"
+     }
+    }
+   ]
+  },
+  {
+   "id": "respiratorio",
+   "nome": "Respiração",
+   "categorias": [
+    {
+     "id": "asma",
+     "ordem": 1,
+     "motivo": "PNS 2019: 5,3% dos adultos referiram diagnóstico médico de asma ou bronquite asmática (8,4 milhões).",
+     "fonte": {
+      "titulo": "IBGE. Pesquisa Nacional de Saúde 2019 (mesma publicação), p. 63 do PDF",
+      "url": "https://agenciadenoticias.ibge.gov.br/media/com_mediaibge/arquivos/6a25a69bd2bb7bdcdabd528a5bfb5f7d.pdf"
+     }
+    },
+    {
+     "id": "dpoc",
+     "ordem": 2,
+     "motivo": "Segundo o PCDT, a DPOC é a quinta causa de morte no Brasil. Na região metropolitana de São Paulo, a prevalência acima de 40 anos foi de 15,8%.",
+     "fonte": {
+      "titulo": "PCDT da DPOC, introdução (Ministério da Saúde, 2025)",
+      "url": "https://www.gov.br/conitec/pt-br/midias/protocolos/pcdt-da-doenca-pulmonar-obstrutiva-cronica/@@display-file/file"
+     }
+    }
+   ]
+  },
+  {
+   "id": "neuro",
+   "nome": "Cérebro e nervos",
+   "categorias": [
+    {
+     "id": "epilepsia",
+     "ordem": 1,
+     "motivo": "Estudo de base populacional no Brasil: epilepsia ativa em 5,4 por 1.000 pessoas; 38% desses com tratamento inadequado.",
+     "fonte": {
+      "titulo": "Noronha et al. Prevalence and pattern of epilepsy treatment in different socioeconomic classes in Brazil. Epilepsia, 2007 (resumo)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17326788/"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rins",
+   "nome": "Rins",
+   "categorias": [
+    {
+     "id": "doenca-renal-cronica",
+     "ordem": 1,
+     "motivo": "No estudo ELSA-Brasil (14.636 servidores de 35 a 74 anos, 2008-2010), 8,9% tinham doença renal crônica.",
+     "fonte": {
+      "titulo": "Chronic kidney disease among adult participants of the ELSA-Brasil cohort: association with race and socioeconomic position.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26511886/"
+     }
+    }
+   ]
+  }
+ ],
+ "ordem_geral": [
+  "hipertensao",
+  "dor-cronica",
+  "dislipidemia",
+  "depressao",
+  "diabetes-tipo-2",
+  "doenca-coronariana",
+  "asma"
+ ],
+ "criterio": "Grupos por sistema do corpo. Ordem dos grupos pela maior prevalência de cada grupo; ordem dentro do grupo e ordem geral pela prevalência de diagnóstico referido por adultos de 18 anos ou mais na PNS 2019 (IBGE), texto completo do capítulo de doenças crônicas lido em 12/12/2026. Empate (doença do coração e asma, ambas 5,3%): a prevalência não desempata; a ordem entre as duas é arbitrária. Dor crônica e doença coronariana usam aproximações (problema crônico de coluna; alguma doença do coração) e não são comparáveis em sentido estrito. Prevalência mede frequência, não gravidade nem mortalidade. O usuário pode mudar a ordem. Método completo: docs/bulario/METODO-CURADORIA.md. As condições acrescentadas depois vêm ao fim de cada grupo: o dado de prevalência delas vem de estudos diferentes e não permite comparar."
+}

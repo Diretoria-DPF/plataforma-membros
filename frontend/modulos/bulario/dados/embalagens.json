@@ -1,0 +1,73 @@
+{
+ "Ibuprofeno": [
+  {
+   "produto": "Advil (linha de cápsulas)",
+   "fabricante": "Haleon",
+   "pagina": "https://www.advil.com.br/produtos/",
+   "origem": "fabricante",
+   "conferida": true
+  },
+  {
+   "produto": "Ibuprofeno 400 mg cápsulas (genérico)",
+   "fabricante": "Medley",
+   "pagina": "https://www.drogal.com.br/ibuprofeno-400mg-medley-10-capsulas-gel/p",
+   "origem": "farmacia",
+   "conferida": true
+  }
+ ],
+ "Paracetamol": [
+  {
+   "produto": "Tylenol Múltiplas Dores 750 mg",
+   "fabricante": "Kenvue",
+   "pagina": "https://www.tylenol.com.br/produtos/adulto/tylenol-multiplas-dores-forte-contra-a-dor-750-mg",
+   "origem": "fabricante",
+   "conferida": true
+  },
+  {
+   "produto": "Tylenol Múltiplas Dores 750 mg",
+   "fabricante": "Kenvue",
+   "pagina": "https://www.drogal.com.br/tylenol-750mg-20-comprimidos-revestidos/p",
+   "origem": "farmacia",
+   "conferida": true
+  },
+  {
+   "produto": "Paracetamol 750 mg (genérico)",
+   "fabricante": "Teuto",
+   "pagina": "https://www.drogal.com.br/paracetamol-750mg-teuto-20-comprimidos-revestidos/p",
+   "origem": "farmacia",
+   "conferida": true
+  }
+ ],
+ "Dipirona": [
+  {
+   "produto": "Novalgina 500 mg (a caixa é a 2ª foto da página)",
+   "fabricante": "Opella",
+   "pagina": "https://www.novalgina.com.br/produtos/adulto/500mg-comprimido",
+   "origem": "fabricante",
+   "conferida": true
+  },
+  {
+   "produto": "Novalgina 1 g (a caixa é a 2ª foto da página)",
+   "fabricante": "Opella",
+   "pagina": "https://www.novalgina.com.br/produtos/adulto/1g-comprimido",
+   "origem": "fabricante",
+   "conferida": true
+  },
+  {
+   "produto": "Dipirona monoidratada 500 mg (genérico) (a página mostra a cartela)",
+   "fabricante": "Medley",
+   "pagina": "https://www.drogal.com.br/dipirona-monoidratada-500mg-medley-10-comprimidos/p",
+   "origem": "farmacia",
+   "conferida": true
+  }
+ ],
+ "Gengibre": [
+  {
+   "produto": "Gengimin 160 mg",
+   "fabricante": "Farmoquímica",
+   "pagina": "https://www.drogal.com.br/gengimin-160mg-15-comprimidos/p",
+   "origem": "farmacia",
+   "conferida": true
+  }
+ ]
+}

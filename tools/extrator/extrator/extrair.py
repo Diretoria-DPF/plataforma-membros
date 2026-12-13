@@ -7,6 +7,7 @@ Scrapling, com seletores adaptativos quando a coleção define seletores), JSON 
 """
 from __future__ import annotations
 
+import html
 import json
 import os
 import re
@@ -84,7 +85,18 @@ def de_html(url: str, html: str, seletores: dict | None = None, adaptativo: bool
     return Conteudo(url, "html", titulo, texto[:MAX_TEXTO], links[:500], tabelas, campos)
 
 
-def de_pdf(url: str, dado: bytes) -> Conteudo:
+def de_artigo_xml(url: str, s: str, max_texto: int = MAX_TEXTO) -> Conteudo:
+    """Artigo em texto completo (JATS, como o fullTextXML do Europe PMC): título e parágrafos, sem as referências."""
+    m = re.search(r"<article-title>([\s\S]*?)</article-title>", s)
+    s = re.sub(r"<(ref-list|front-stub|journal-meta)\b[\s\S]*?</\1>", " ", s)
+    s = re.sub(r"</(p|title|tr|sec|article-title)>", "\n", s)
+    texto = html.unescape(re.sub(r"<[^>]+>", " ", s))
+    texto = re.sub(r"[ \t]+", " ", re.sub(r"\s*\n\s*", "\n", texto)).strip()
+    titulo = html.unescape(re.sub(r"<[^>]+>", "", m.group(1))).strip()[:200] if m else ""
+    return Conteudo(url, "xml", titulo, texto[:max_texto])
+
+
+def de_pdf(url: str, dado: bytes, max_texto: int = MAX_TEXTO) -> Conteudo:
     with tempfile.TemporaryDirectory() as d:
         arq = os.path.join(d, "a.pdf")
         with open(arq, "wb") as f:
@@ -92,13 +104,16 @@ def de_pdf(url: str, dado: bytes) -> Conteudo:
         saida = subprocess.run(["pdftotext", "-layout", arq, "-"], capture_output=True, timeout=180, check=False)
     texto = _limpar(saida.stdout.decode("utf-8", "replace"))
     titulo = next((l.strip() for l in texto.splitlines() if l.strip()), "")[:200]
-    return Conteudo(url, "pdf", titulo, texto[:MAX_TEXTO])
+    return Conteudo(url, "pdf", titulo, texto[:max_texto])
 
 
-def de_resposta(url: str, tipo: str, dado: bytes, seletores: dict | None = None, adaptativo: bool = False) -> Conteudo:
+def de_resposta(url: str, tipo: str, dado: bytes, seletores: dict | None = None, adaptativo: bool = False,
+                max_texto: int = MAX_TEXTO) -> Conteudo:
     t = (tipo or "").lower()
     if "pdf" in t or dado[:5] == b"%PDF-":
-        return de_pdf(url, dado)
+        return de_pdf(url, dado, max_texto)
+    if "xml" in t and b"<article" in dado[:3000]:
+        return de_artigo_xml(url, dado.decode("utf-8", "replace"), max_texto)
     if "json" in t:
         try:
             j = json.loads(dado.decode("utf-8"))

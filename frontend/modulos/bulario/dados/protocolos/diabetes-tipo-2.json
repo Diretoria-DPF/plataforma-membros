@@ -1,0 +1,86 @@
+{
+  "id": "diabetes-tipo-2",
+  "nome": "Diabetes tipo 2",
+  "resumo_simples": "O açúcar no sangue fica alto porque o corpo usa mal a insulina ou produz menos que o necessário. O tratamento busca HbA1c de até 7% (em pessoas com 60 anos ou mais pode ser 7,5 a 8%) e prevenir complicações nos olhos, rins, nervos, coração e pés. Material de estudo, sem revisão farmacêutica.",
+  "fontes": [
+    {"id": "pcdt", "titulo": "PCDT do Diabete Melito Tipo 2 (Portaria SCTIE/MS nº 13, de 21/02/2026)", "orgao": "Ministério da Saúde", "ano": "2026", "url": "https://www.gov.br/conitec/pt-br/midias/protocolos/2026/pcdt-diabete-melito-tipo-2/@@display-file/file"}
+  ],
+  "linhas": [
+    {
+      "etapa": "Base (mudança do modo de vida)",
+      "texto": "Controle do peso, alimentação adequada, atividade física e educação em diabetes. Com diagnóstico há menos de 3 meses e sem fator de risco, começar só com essas medidas e reavaliar em 3 meses.",
+      "medicamentos": []
+    },
+    {
+      "etapa": "1ª linha",
+      "texto": "Metformina sozinha. Iniciar em dose baixa, uma vez ao dia, com a refeição, e subir aos poucos. Reavaliar a glicemia em 3 a 6 meses. Também é a primeira escolha em idosos.",
+      "medicamentos": [
+        {"nome": "Metformina", "dose": "Início 500 ou 850 mg em dose única; após 5 a 7 dias sem eventos, 2 vezes ao dia; máxima 2.550 mg/dia (850 mg 3 vezes). Com filtração 30 a 45 mL/min/1,73 m², no máximo 1 g/dia; suspender abaixo de 30", "fonte": "pcdt", "local": "Item 8.3.1; Quadro 15", "conferir": false}
+      ]
+    },
+    {
+      "etapa": "Intensificação (quando a meta não é atingida)",
+      "texto": "Somar outro medicamento à metformina. Se a HbA1c (média do açúcar no sangue dos últimos meses) estiver acima de 7,5% no diagnóstico, pode-se começar já em combinação, com sulfonilureia, iSGLT2 (remédio que elimina açúcar pela urina) ou insulina. A gliclazida de liberação prolongada causa menos hipoglicemia que a glibenclamida.",
+      "medicamentos": [
+        {"nome": "Gliclazida (sulfonilureia)", "dose": "30 ou 60 mg de liberação prolongada, 1 vez ao dia; máxima 120 mg/dia. Também há comprimido de 80 mg, sem dose própria no Quadro 15", "fonte": "pcdt", "local": "Item 8.3.2; Quadro 15", "conferir": false},
+        {"nome": "Glibenclamida (sulfonilureia)", "dose": "5 mg/dia, 1 a 2 vezes ao dia; máxima 20 mg/dia. Não recomendada a partir de 60 anos", "fonte": "pcdt", "local": "Quadro 15; item 8.9", "conferir": false}
+      ]
+    },
+    {
+      "etapa": "Segunda intensificação (com critério)",
+      "texto": "Dapagliflozina para quem precisa de nova intensificação e tem 40 anos ou mais com doença cardiovascular estabelecida, ou é homem a partir de 55 ou mulher a partir de 60 anos com alto risco (hipertensão, dislipidemia ou tabagismo).",
+      "medicamentos": [
+        {"nome": "Dapagliflozina (iSGLT2)", "dose": "10 mg 1 vez ao dia; não iniciar com filtração abaixo de 25 mL/min/1,73 m²", "fonte": "pcdt", "local": "Item 8.3.3; Quadro 15", "conferir": false}
+      ]
+    },
+    {
+      "etapa": "Insulina basal",
+      "texto": "Quando os comprimidos não controlam, ou há hiperglicemia importante (HbA1c acima de 9% ou jejum de 300 mg/dL ou mais), sintomas agudos ou internação. A NPH começa à noite. Os análogos de ação prolongada têm prioridade para grupos como idosos, risco de hipoglicemia grave ou noturna, IMC abaixo de 30, doença renal ou hepática e gestantes.",
+      "medicamentos": [
+        {"nome": "Insulina humana NPH", "dose": "Início 10 U ou 0,1 a 0,2 U/kg à noite; ajustar 2 U a cada 3 dias até jejum de 80 a 130 mg/dL; 1 a 2 vezes ao dia", "fonte": "pcdt", "local": "Item 8.3.4.1; Quadro 15", "conferir": false},
+        {"nome": "Insulina análoga de ação prolongada (glargina, degludeca)", "dose": "Início 0,1 a 0,2 U/kg/dia, 1 vez ao dia; titular como a NPH (degludeca em geral é ajustada semanalmente)", "fonte": "pcdt", "local": "Item 8.3.4.2; item 8.8; Quadro 15", "conferir": true}
+      ]
+    },
+    {
+      "etapa": "Insulina antes das refeições",
+      "texto": "Quando a HbA1c segue acima da meta, a glicemia de jejum está adequada e a pessoa já usa duas doses de NPH. A primeira dose vai na refeição com maior glicemia depois de comer.",
+      "medicamentos": [
+        {"nome": "Insulina humana regular", "dose": "Início 3 a 4 U antes da refeição; aumentar 1 U duas vezes por semana até glicemia pós-refeição de 90 a 180 mg/dL. O Quadro 15 traz \"> 50% da DTDI\" (dose total diária) na coluna de máxima, o que não combina com a divisão 50/50 do texto", "fonte": "pcdt", "local": "Item 8.3.4.3; Quadro 15", "conferir": true},
+        {"nome": "Insulina análoga de ação rápida", "dose": "Início 3 a 4 U antes das refeições principais, titulada pela glicemia. Coluna de máxima do Quadro 15 com a mesma dúvida da regular", "fonte": "pcdt", "local": "Quadro 15", "conferir": true}
+      ]
+    },
+    {
+      "etapa": "Atenção: contraindicações",
+      "texto": "Metformina, sulfonilureias e dapagliflozina não são usadas na gestação nem na amamentação; na gravidez troca-se para insulina. Metformina: filtração abaixo de 30, doença hepática grave, insuficiência cardíaca ou respiratória, infecção grave e exame com contraste. Sulfonilureias: filtração abaixo de 30, insuficiência hepática ou infecção grave.",
+      "medicamentos": []
+    }
+  ],
+  "exames": [
+    {"nome": "Glicemia de jejum e hemoglobina glicada", "para_que": "Diagnóstico (jejum 126 mg/dL ou mais; HbA1c 6,5% ou mais) e acompanhamento: a cada 6 meses; HbA1c a cada 3 meses se fora da meta", "fonte": "pcdt"},
+    {"nome": "Glicemia ao acaso ou teste de tolerância à glicose", "para_que": "Diagnóstico em quem tem sintomas ou quando os outros exames não fecham (ao acaso 200 mg/dL ou mais com sintomas)", "fonte": "pcdt"},
+    {"nome": "Colesterol total, HDL, LDL e triglicerídeos", "para_que": "Ao diagnóstico e anualmente", "fonte": "pcdt"},
+    {"nome": "Creatinina e albuminúria", "para_que": "Avaliar os rins ao diagnóstico e anualmente", "fonte": "pcdt"},
+    {"nome": "Fundo de olho", "para_que": "Procurar retinopatia ao diagnóstico e anualmente", "fonte": "pcdt"},
+    {"nome": "Avaliação dos pés", "para_que": "Ao diagnóstico e anualmente", "fonte": "pcdt"},
+    {"nome": "Peso e pressão arterial", "para_que": "Em cada consulta", "fonte": "pcdt"},
+    {"nome": "Estratificação do risco cardiovascular", "para_que": "Anualmente", "fonte": "pcdt"}
+  ],
+  "especialidades": [
+    {"nome": "Atenção Primária", "quando": "Acompanha e coordena o cuidado", "fonte": "pcdt"},
+    {"nome": "Endocrinologista", "quando": "Sem controle com insulina basal de 0,75 U/kg/dia ou mais e boa adesão, com hipoglicemias; complicações (fundo de olho alterado, albuminúria, menos sensibilidade nos pés); filtração abaixo de 25", "fonte": "pcdt"},
+    {"nome": "Nefrologista", "quando": "Filtração abaixo de 25, macroalbuminúria, perda rápida da função renal ou suspeita de outra causa", "fonte": "pcdt"},
+    {"nome": "Neurologista", "quando": "Neuropatia que piora ou não responde, ou sintomas atípicos", "fonte": "pcdt"},
+    {"nome": "Cirurgião vascular", "quando": "Doença arterial avançada ou claudicação sem melhora após 6 meses; isquemia aguda do membro vai para urgência", "fonte": "pcdt"},
+    {"nome": "Oftalmologista", "quando": "Retinopatia grave ou proliferativa, suspeita de maculopatia; perda súbita de visão é imediata", "fonte": "pcdt"},
+    {"nome": "Cardiologista", "quando": "Sinais de isquemia, insuficiência cardíaca, arritmias, bloqueios ou sopros", "fonte": "pcdt"},
+    {"nome": "Geriatria", "quando": "Idoso com várias doenças e remédios, hipoglicemias repetidas, quedas ou declínio funcional", "fonte": "pcdt"}
+  ],
+  "lacunas": [
+    "Quadro 15 com colunas quebradas nas insulinas: conferir doses máximas no PDF original.",
+    "Gliclazida de 80 mg: sem esquema de dose no Quadro 15.",
+    "Gliclazida e filtração abaixo de 30: o item 8.3.2 admite uso cauteloso da liberação modificada, mas o item 8.9 lista como contraindicação.",
+    "Idosos e sulfonilureias: o texto prefere gliclazida e também diz preferir formas de ação curta; conferir a redação.",
+    "Fluxogramas de tratamento e de insulina (Figuras 2 e 3) são imagens e não foram conferidos.",
+    "Doses para crianças e adolescentes não foram transcritas."
+  ]
+}

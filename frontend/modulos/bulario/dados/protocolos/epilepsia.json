@@ -1,0 +1,288 @@
+{
+ "id": "epilepsia",
+ "nome": "Epilepsia",
+ "resumo_simples": "Doença do cérebro com tendência permanente a ter crises epilépticas. O objetivo é controlar as crises, de preferência por completo, com o mínimo de efeitos adversos. A base do tratamento são os fármacos antiepilépticos.",
+ "fontes": [
+  {
+   "id": "pcdt",
+   "titulo": "Protocolo Clínico e Diretrizes Terapêuticas da Epilepsia (Portaria Conjunta nº 17, de 21/06/2018, com alterações até abril de 2026)",
+   "orgao": "Ministério da Saúde / Conitec",
+   "ano": "2018 (atualizado em 2026)",
+   "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/e/epilepsia"
+  }
+ ],
+ "linhas": [
+  {
+   "etapa": "Início do tratamento",
+   "texto": "Decidir pelo risco de novas crises, pelas consequências delas e pelos efeitos do remédio. Começar com um só fármaco, escolhido pelo tipo de crise e pela pessoa. A decisão fica mais forte após duas crises não provocadas com mais de 24 horas de intervalo.",
+   "medicamentos": []
+  },
+  {
+   "etapa": "Tratamento não medicamentoso: cuidados para todos",
+   "texto": "Evitar o que facilita crises, como falta de sono e abuso de álcool. Usar diário de crises. Manter a adesão. Rastrear ansiedade e depressão.",
+   "medicamentos": []
+  },
+  {
+   "etapa": "Monoterapia inicial: crises focais",
+   "texto": "O protocolo aponta a carbamazepina como primeira linha nas crises focais. Cita a recomendação da ILAE (Liga Internacional contra a Epilepsia) para adultos: carbamazepina, fenitoína ou ácido valproico. Em idosos: lamotrigina ou gabapentina. Ácido valproico deve ser evitado em mulheres que podem engravidar.",
+   "medicamentos": [
+    {
+     "nome": "Carbamazepina (200 e 400 mg; suspensão 20 mg/mL)",
+     "dose": "Adultos: início 200 mg/dia, aumento de 200 mg/dia por semana, máximo 1.800 mg/dia. 6 a 12 anos: 100 mg/dia, +100 mg/dia por semana, máximo 600 a 1.000 mg/dia. Menores de 6 anos: 5 a 10 mg/kg/dia, +5 a 10 mg/kg/dia por semana, máximo 35 mg/kg/dia. 3 a 4 tomadas se não for liberação lenta",
+     "fonte": "pcdt",
+     "local": "Seção 7.3",
+     "conferir": false
+    },
+    {
+     "nome": "Fenitoína (100 mg; suspensão 20 mg/mL)",
+     "dose": "Início 100 mg/dia; aumento de 100 mg/dia por semana; máximo 500 mg/dia; 1 a 2 tomadas. Contraindicada em crises de ausência",
+     "fonte": "pcdt",
+     "local": "Seção 7.3",
+     "conferir": false
+    }
+   ]
+  },
+  {
+   "etapa": "Monoterapia inicial: crises generalizadas",
+   "texto": "Ácido valproico é a primeira escolha para crises generalizadas. Indicado no protocolo para maiores de 10 anos, em qualquer forma de epilepsia. Em mulheres que podem engravidar, evitar sempre que possível; se indispensável, menor dose eficaz, quando possível até 500 a 600 mg/dia.",
+   "medicamentos": [
+    {
+     "nome": "Ácido valproico ou valproato de sódio (250 e 500 mg; 50 mg/mL)",
+     "dose": "Início 250 mg/dia; aumento de 250 mg/dia a cada 3 dias; máximo 3.000 mg/dia; 2 tomadas, após alimentação",
+     "fonte": "pcdt",
+     "local": "Seção 7.3",
+     "conferir": false
+    }
+   ]
+  },
+  {
+   "etapa": "Outra opção em qualquer idade",
+   "texto": "Fenobarbital trata crises focais e generalizadas em qualquer idade, inclusive recém-nascidos. É menos tolerado que a carbamazepina.",
+   "medicamentos": [
+    {
+     "nome": "Fenobarbital (100 mg; solução 40 mg/mL)",
+     "dose": "Início 50 mg/dia; aumento de 50 mg/dia por semana; máximo 300 mg/dia; dose única diária",
+     "fonte": "pcdt",
+     "local": "Seção 7.3",
+     "conferir": false
+    }
+   ]
+  },
+  {
+   "etapa": "Crises de ausência",
+   "texto": "Etossuximida (a partir de 3 anos) e ácido valproico têm eficácia semelhante e superior à da lamotrigina, segundo ensaio citado no protocolo.",
+   "medicamentos": [
+    {
+     "nome": "Etossuximida (xarope 50 mg/mL)",
+     "dose": "Início 250 mg/dia; aumento de 250 mg/dia por semana; máximo 1.500 mg/dia; 2 a 3 tomadas",
+     "fonte": "pcdt",
+     "local": "Seção 7.3",
+     "conferir": false
+    }
+   ]
+  },
+  {
+   "etapa": "Troca após falha ou intolerância (nova monoterapia)",
+   "texto": "Confirmar a adesão. Introduzir o segundo fármaco aos poucos e depois retirar o primeiro. Avaliar a resposta por 3 meses na dose máxima tolerada.",
+   "medicamentos": [
+    {
+     "nome": "Lamotrigina, monoterapia, maiores de 12 anos (25, 50 e 100 mg)",
+     "dose": "25 mg/dia por 2 semanas, 50 mg/dia por mais 2; aumento de 50 a 100 mg a cada 1 a 2 semanas; máximo 500 mg/dia (1 a 5 mg/kg/dia)",
+     "fonte": "pcdt",
+     "local": "Seção 7.3",
+     "conferir": false
+    },
+    {
+     "nome": "Topiramato, monoterapia, maiores de 10 anos (25, 50 e 100 mg)",
+     "dose": "Adultos: 25 mg/dia; aumento de 25 a 50 mg por semana ou a cada 14 dias; máximo 400 mg/dia. Crianças a partir de 10 anos: 0,5 a 1 mg/kg/dia; aumento de 0,5 a 1 mg/kg por semana ou a cada 14 dias; máximo 9 mg/kg/dia ou até 400 mg/dia. 2 tomadas. Insuficiência renal: metade da dose",
+     "fonte": "pcdt",
+     "local": "Seção 7.3",
+     "conferir": false
+    },
+    {
+     "nome": "Primidona, refratários ou intolerantes à 1ª linha (100 e 250 mg)",
+     "dose": "Início 100 mg/dia; aumento de 100 mg/dia por semana; máximo 750 mg/dia; 3 tomadas",
+     "fonte": "pcdt",
+     "local": "Seção 7.3",
+     "conferir": false
+    }
+   ]
+  },
+  {
+   "etapa": "Associação (após falha de duas monoterapias)",
+   "texto": "No máximo dois fármacos, com mecanismos diferentes: em geral um de espectro amplo com um de espectro restrito. Há sinergia entre ácido valproico e lamotrigina.",
+   "medicamentos": [
+    {
+     "nome": "Lamotrigina (junto com ácido valproico)",
+     "dose": "25 mg em dias alternados por 2 semanas, 25 mg/dia por mais 2; aumento de 25 a 50 mg a cada 1 a 2 semanas; máximo 500 mg/dia",
+     "fonte": "pcdt",
+     "local": "Seção 7.3",
+     "conferir": false
+    },
+    {
+     "nome": "Lamotrigina (junto com indutores enzimáticos)",
+     "dose": "50 mg/dia por 2 semanas, 100 mg/dia por mais 2; aumento de 100 mg a cada 1 a 2 semanas; máximo 700 mg/dia (o documento escreve \"5-15 mg/dia\" entre parênteses)",
+     "fonte": "pcdt",
+     "local": "Seção 7.3",
+     "conferir": true
+    },
+    {
+     "nome": "Levetiracetam, adjuvante, adultos e adolescentes de 50 kg ou mais (250 a 1.000 mg; 100 mg/mL)",
+     "dose": "Adultos (18 anos ou mais) e adolescentes de 12 a 17 anos com 50 kg ou mais: 1.000 mg/dia; aumento de 1.000 mg/dia a cada 2 a 4 semanas; máximo 3.000 mg/dia; 2 tomadas",
+     "fonte": "pcdt",
+     "local": "Seção 7.3",
+     "conferir": false
+    },
+    {
+     "nome": "Levetiracetam (crianças e adolescentes com menos de 50 kg)",
+     "dose": "A partir de 6 meses: 20 mg/kg/dia; aumento de 20 mg/kg/dia a cada 2 semanas; máximo 60 mg/kg/dia; 2 tomadas. De 1 a menos de 6 meses (crises focais): 14 mg/kg/dia, +14 a cada 2 semanas, máximo 42 mg/kg/dia",
+     "fonte": "pcdt",
+     "local": "Seção 7.3",
+     "conferir": false
+    },
+    {
+     "nome": "Gabapentina, adjuvante em crises focais, maiores de 3 anos (300 e 400 mg)",
+     "dose": "Início 15 mg/kg/dia ou máximo de 300 mg/dia; aumento de 300 mg/dia (15 mg/kg/dia); máximo 3.600 mg/dia (50 a 100 mg/kg/dia); 3 tomadas",
+     "fonte": "pcdt",
+     "local": "Seção 7.3",
+     "conferir": false
+    },
+    {
+     "nome": "Topiramato (adjuvante, maiores de 2 anos)",
+     "dose": "Adultos: 25 a 50 mg/dia; aumento de 25 a 50 mg por semana ou a cada 14 dias; máximo 400 mg/dia. Crianças acima de 2 anos: 1 a 3 mg/kg/dia; aumento de 1 a 3 mg/kg por semana; máximo 5 a 9 mg/kg/dia ou até 400 mg/dia. 2 tomadas",
+     "fonte": "pcdt",
+     "local": "Seção 7.3 (ver alteração de abril/2026 no Apêndice 3)",
+     "conferir": true
+    },
+    {
+     "nome": "Clobazam, adjuvante em crises refratárias (10 e 20 mg)",
+     "dose": "Início 5 a 10 mg/dia; aumento de 5 mg/dia por semana; máximo 40 mg/dia; 1 a 2 tomadas",
+     "fonte": "pcdt",
+     "local": "Seção 7.3",
+     "conferir": false
+    },
+    {
+     "nome": "Clonazepam, útil em crises mioclônicas (solução 2,5 mg/mL)",
+     "dose": "Início 0,25 mg/dia (2 a 12 anos: 0,01 mg/kg/dia); aumento de 0,25 mg/dia por semana (crianças: 0,1 a 0,2 mg/kg/dia por semana); máximo 10 mg/dia; 1 a 2 tomadas",
+     "fonte": "pcdt",
+     "local": "Seção 7.3",
+     "conferir": true
+    },
+    {
+     "nome": "Vigabatrina, adjuvante em crises focais; monoterapia em espasmos (500 mg)",
+     "dose": "Início 500 mg/dia; aumento de 500 mg por semana; máximo 3.000 mg/dia (150 a 200 mg/kg/dia); 1 a 2 tomadas. Exige cuidado com o campo visual (efeito adverso)",
+     "fonte": "pcdt",
+     "local": "Seção 7.3",
+     "conferir": false
+    }
+   ]
+  },
+  {
+   "etapa": "Refratariedade: tratamento não medicamentoso",
+   "texto": "Crises apesar de dois fármacos bem escolhidos: confirmar o diagnóstico e avaliar cirurgia; depois, estimulação do nervo vago. Dieta cetogênica em epilepsia refratária, da infância à vida adulta; é primeira linha na deficiência de GLUT-1 e de piruvato desidrogenase. A dieta tem contraindicações e exige acompanhamento.",
+   "medicamentos": []
+  },
+  {
+   "etapa": "Situações especiais",
+   "texto": "Espasmos epilépticos: tratar logo, com corticoide ou vigabatrina (vigabatrina na esclerose tuberosa). Idosos: evitar carbamazepina, fenitoína e fenobarbital; subir a dose devagar. Indutores enzimáticos (remédios que aceleram a eliminação de outros) reduzem o efeito da pílula anticoncepcional. Síndrome de Angelman: há relatos de piora com carbamazepina e vigabatrina. Crise febril simples: profilaxia contínua não recomendada.",
+   "medicamentos": [
+    {
+     "nome": "Diazepam, intermitente em crise febril (casos selecionados)",
+     "dose": "0,4 a 0,5 mg/kg no início da febre, retal (1ª escolha) ou oral; repetir após 8 horas se a febre persistir; em geral até 2 doses",
+     "fonte": "pcdt",
+     "local": "Seção 6 (Crises febris)",
+     "conferir": false
+    }
+   ]
+  },
+  {
+   "etapa": "Estado de mal convulsivo (urgência hospitalar)",
+   "texto": "Crise convulsiva com 5 minutos ou mais exige tratamento urgente. Sequência: benzodiazepínico, depois antiepiléptico na veia, depois anestesia geral em UTI (propofol, midazolam ou tiopental).",
+   "medicamentos": [
+    {
+     "nome": "Diazepam, EV (1ª linha)",
+     "dose": "Usual 5 a 10 mg conforme necessidade, até 20 mg; 5 mg/min",
+     "fonte": "pcdt",
+     "local": "Seção 6 (Estado de mal)",
+     "conferir": false
+    },
+    {
+     "nome": "Fenitoína, EV (2ª linha)",
+     "dose": "18 mg/kg (15 a 20); máximo 50 mg/min, com monitorização de ECG e pressão",
+     "fonte": "pcdt",
+     "local": "Seção 6 (Estado de mal)",
+     "conferir": false
+    },
+    {
+     "nome": "Fenobarbital, EV (2ª linha)",
+     "dose": "15 mg/kg, a 100 mg/min",
+     "fonte": "pcdt",
+     "local": "Seção 6 (Estado de mal)",
+     "conferir": false
+    }
+   ]
+  },
+  {
+   "etapa": "Duração e retirada",
+   "texto": "Não há tempo fixo. Livre de crises: pelo menos 1 ano, ou três vezes o intervalo anterior entre crises. Em crianças, esperar pelo menos 2 anos sem crises antes de retirar. A decisão é individual. Na epilepsia mioclônica juvenil o tratamento costuma ser para a vida toda.",
+   "medicamentos": []
+  }
+ ],
+ "exames": [
+  {
+   "nome": "Eletroencefalograma (EEG), com pelo menos 30 minutos",
+   "para_que": "Ajuda a classificar a crise e escolher o remédio; EEG normal não exclui epilepsia",
+   "fonte": "pcdt"
+  },
+  {
+   "nome": "Ressonância magnética do encéfalo ou tomografia",
+   "para_que": "Procurar causa estrutural; a ressonância ajuda muito nos casos refratários",
+   "fonte": "pcdt"
+  },
+  {
+   "nome": "Diário de crises",
+   "para_que": "Medir a resposta e os efeitos adversos",
+   "fonte": "pcdt"
+  },
+  {
+   "nome": "Exames anuais (hemograma, plaquetas, fígado, sódio, potássio, lipídios, vitamina D e tireoide)",
+   "para_que": "Vigiar efeitos dos fármacos",
+   "fonte": "pcdt"
+  },
+  {
+   "nome": "Nível do fármaco no sangue",
+   "para_que": "Avaliar adesão, intoxicação e ajuste de dose",
+   "fonte": "pcdt"
+  },
+  {
+   "nome": "Questionários GAD-7 e NDDI-E",
+   "para_que": "Identificar ansiedade e depressão",
+   "fonte": "pcdt"
+  }
+ ],
+ "especialidades": [
+  {
+   "nome": "Atenção Básica com encaminhamento ao atendimento especializado",
+   "quando": "Identificar fatores de risco e a doença no início",
+   "fonte": "pcdt"
+  },
+  {
+   "nome": "Centro especializado em epilepsia / cirurgia de epilepsia",
+   "quando": "Crises apesar de dois fármacos adequados",
+   "fonte": "pcdt"
+  },
+  {
+   "nome": "Saúde mental",
+   "quando": "Depressão, ansiedade ou psicose associadas",
+   "fonte": "pcdt"
+  }
+ ],
+ "lacunas": [
+  "O protocolo é de 2018; as alterações de 2021, 2025 e 2026 foram pontuais. Não reflete diretrizes mais novas que preferem lamotrigina ou levetiracetam.",
+  "Topiramato: o Apêndice 3 cita mudança para menores de 6 anos (abril/2026), sem dizer qual. O item 7.3 do mesmo PDF segue com adjuvante acima de 2 anos e monoterapia a partir de 10. Conferir na bula e com farmacêutico.",
+  "Lamotrigina com indutores: unidade \"5-15 mg/dia\" parece erro do documento; conferir.",
+  "Clonazepam: o PDF traz mesmo início de 0,01 mg/kg/dia e aumento de 0,1 a 0,2 mg/kg/dia por semana (10 a 20 vezes o início). Parece erro do documento; conferir em outra fonte.",
+  "Fenitoína, fenobarbital, gabapentina e outros: o quadro nem sempre separa doses por idade.",
+  "Corticoides para espasmos sem esquema de dose transcrito. Falta revisão farmacêutica."
+ ]
+}

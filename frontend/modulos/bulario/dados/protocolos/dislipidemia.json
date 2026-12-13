@@ -1,0 +1,72 @@
+{
+  "id": "dislipidemia",
+  "nome": "Dislipidemia (colesterol e triglicerídeos alterados)",
+  "resumo_simples": "São alterações das gorduras do sangue que aumentam o risco de infarto e AVC; triglicerídeos muito altos também podem causar pancreatite. O tratamento é guiado pelo risco cardiovascular da pessoa, não só pelo número do exame. Material de estudo, sem revisão farmacêutica.",
+  "fontes": [
+    {"id": "pcdt", "titulo": "PCDT da Dislipidemia: prevenção de eventos cardiovasculares e pancreatite (Portaria Conjunta SAES/SCTIE nº 8, de 30/07/2019; publicação de 2020)", "orgao": "Ministério da Saúde", "ano": "2019", "url": "https://www.gov.br/conitec/pt-br/midias/protocolos/publicacoes_ms/pcdt_dislipidemia_prevencaoeventoscardiovascularesepancreatite_isbn_18-08-2020.pdf/@@display-file/file"}
+  ],
+  "linhas": [
+    {
+      "etapa": "Base (todas as pessoas)",
+      "texto": "Alimentação com menos gordura saturada e sem gordura trans, exercícios 3 a 6 vezes por semana (cerca de 150 minutos) e parar de fumar. Nos triglicerídeos altos, também reduzir carboidratos, álcool e compensar o diabetes, conforme o caso.",
+      "medicamentos": []
+    },
+    {
+      "etapa": "1ª linha: estatina",
+      "texto": "Entram, por exemplo: risco cardiovascular acima de 10% em 10 anos; doença aterosclerótica (placas nas artérias) já manifesta; hipercolesterolemia familiar definitiva; diabetes (homem acima de 45, mulher acima de 50 anos) com um fator de risco maior. Uma vez ao dia, de preferência à noite. No uso de antirretrovirais (remédios contra o HIV), a pravastatina é a escolha.",
+      "medicamentos": [
+        {"nome": "Sinvastatina", "dose": "Inicial 20 mg; máxima 80 mg/dia (80 mg tem mais risco de toxicidade)", "fonte": "pcdt", "local": "Tabela 1, p. 19", "conferir": true},
+        {"nome": "Pravastatina", "dose": "Inicial 20 mg; máxima 40 mg/dia", "fonte": "pcdt", "local": "Tabela 1, p. 19", "conferir": true},
+        {"nome": "Lovastatina", "dose": "Inicial 20 mg; máxima 80 mg/dia", "fonte": "pcdt", "local": "Tabela 1, p. 19", "conferir": true},
+        {"nome": "Fluvastatina", "dose": "Inicial 20 mg; máxima 80 mg/dia", "fonte": "pcdt", "local": "Tabela 1, p. 19", "conferir": true},
+        {"nome": "Atorvastatina", "dose": "Inicial 10 mg; máxima 80 mg/dia (restrita a casos especiais, sendo 10 mg a dose usual)", "fonte": "pcdt", "local": "Tabela 1, p. 19", "conferir": true}
+      ]
+    },
+    {
+      "etapa": "Triglicerídeos acima de 500 mg/dL (prevenção de pancreatite)",
+      "texto": "Sem indicação de estatina: fibrato. Já em uso de estatina e com dieta e exercício, o protocolo cita a associação com fenofibrato. Fibrato em horário afastado da estatina, de manhã.",
+      "medicamentos": [
+        {"nome": "Fenofibrato", "dose": "Inicial 200 mg; máxima 250 mg/dia", "fonte": "pcdt", "local": "Tabela 1, p. 19", "conferir": true},
+        {"nome": "Bezafibrato", "dose": "Inicial 200 mg; máxima 400 mg/dia", "fonte": "pcdt", "local": "Tabela 1, p. 19", "conferir": true},
+        {"nome": "Ciprofibrato", "dose": "Inicial 100 mg; máxima 100 mg/dia", "fonte": "pcdt", "local": "Tabela 1, p. 19", "conferir": true},
+        {"nome": "Etofibrato", "dose": "Inicial 500 mg; máxima 500 mg/dia", "fonte": "pcdt", "local": "Tabela 1, p. 19", "conferir": true}
+      ]
+    },
+    {
+      "etapa": "Intolerância ou falha da estatina",
+      "texto": "Genfibrozila se houver intolerância ou falha à estatina com triglicerídeos acima de 200 e HDL abaixo de 40 (após 3 meses de dieta, em duas dosagens), ou triglicerídeos acima de 500. A genfibrozila nunca é usada junto com estatina.",
+      "medicamentos": [
+        {"nome": "Genfibrozila", "dose": "Inicial 600 mg; máxima 1200 mg/dia", "fonte": "pcdt", "local": "Tabela 1, p. 19", "conferir": true}
+      ]
+    },
+    {
+      "etapa": "Última opção",
+      "texto": "Ácido nicotínico só para quem tem indicação de estatina, não pode usá-la e não preenche critério para fibrato.",
+      "medicamentos": [
+        {"nome": "Ácido nicotínico", "dose": "Início 250 mg após o jantar, subindo a cada 2 a 4 semanas; usual 2 a 3 g/dia; máxima 3.000 mg/dia", "fonte": "pcdt", "local": "Item 7.4.3; Tabela 1, p. 19", "conferir": true}
+      ]
+    },
+    {
+      "etapa": "Segurança e o que não entra",
+      "texto": "Suspender se a CPK (enzima do músculo) passar de 10 vezes o normal, as transaminases (enzimas do fígado) de 3 vezes, ou surgir contraindicação. Ficam fora do protocolo gestantes e mulheres em idade fértil sem dois métodos contraceptivos, doença hepática grave e hipotireoidismo descompensado. Ezetimiba, evolocumabe e alirocumabe não são preconizados.",
+      "medicamentos": []
+    }
+  ],
+  "exames": [
+    {"nome": "Colesterol total, HDL e triglicerídeos (LDL calculado ou colesterol não HDL)", "para_que": "Diagnóstico. Com estatina para prevenção, não é preciso repetir; sem estatina, pode ser anual", "fonte": "pcdt"},
+    {"nome": "Triglicerídeos", "para_que": "Na prevenção de pancreatite, pode ser a cada 6 meses", "fonte": "pcdt"},
+    {"nome": "TGO e TGP (transaminases)", "para_que": "Segurança no fígado com estatina ou fibrato: no início, após 6 meses e a cada mudança de dose ou de associação", "fonte": "pcdt"},
+    {"nome": "CPK", "para_que": "Segurança muscular, nos mesmos momentos das transaminases", "fonte": "pcdt"},
+    {"nome": "TSH", "para_que": "Identificar hipotireoidismo descompensado (TSH acima de 10), que é critério de exclusão", "fonte": "pcdt"}
+  ],
+  "especialidades": [
+    {"nome": "Atenção Primária", "quando": "Responsável pela maior parte do diagnóstico e tratamento", "fonte": "pcdt"},
+    {"nome": "Atenção Terciária", "quando": "Sugerida para risco muito alto que possa precisar de estatina em dose alta", "fonte": "pcdt"}
+  ],
+  "lacunas": [
+    "Protocolo de 2019: há indicação de atualização em consulta pública (não verificada nesta tarefa). Por isso todas as doses estão marcadas para conferir.",
+    "Disponibilidade real de cada item no SUS precisa ser conferida na RENAME.",
+    "Atorvastatina: o asterisco da tabela precisa ser conferido no PDF original.",
+    "O protocolo não define meta de LDL como critério único; o cálculo do risco (Escore de Risco Global) não foi transcrito."
+  ]
+}

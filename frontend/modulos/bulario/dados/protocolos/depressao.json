@@ -1,0 +1,73 @@
+{
+  "id": "depressao",
+  "nome": "Depressão",
+  "resumo_simples": "Humor deprimido ou perda de interesse e prazer, na maior parte dos dias, por pelo menos duas semanas. O objetivo do tratamento é a remissão completa dos sintomas. A maioria dos casos pode ser cuidada na Atenção Primária, com apoio psicossocial e remédio se necessário.",
+  "fontes": [
+    {"id": "lc", "titulo": "Linha de Cuidado da Depressão no adulto: planejamento terapêutico na Atenção Primária (cópia de 04/02/2026 no Internet Archive; a página oficial deu erro 404)", "orgao": "Ministério da Saúde", "ano": "cópia de 2026", "url": "https://web.archive.org/web/20260204135709/https://linhasdecuidado.saude.gov.br/portal/depressao/unidade-de-atencao-primaria/planejamento-terapeutico/"},
+    {"id": "cab34", "titulo": "Cadernos de Atenção Básica nº 34: Saúde Mental", "orgao": "Ministério da Saúde", "ano": "2013", "url": "https://bvsms.saude.gov.br/bvs/publicacoes/cadernos_atencao_basica_34_saude_mental.pdf"},
+    {"id": "nt-citalopram", "titulo": "Nota Técnica nº 13/2012 sobre citalopram (atualizada em 23/11/2015), que cita a Carta Circular nº 12/2013 da Anvisa", "orgao": "Ministério da Saúde / Consultoria Jurídica", "ano": "2015", "url": "https://www.gov.br/saude/pt-br/composicao/conjur/demandas-judiciais/notas-tecnicas/notas-tecnicas-medicamentos/c/citalopram.pdf"},
+    {"id": "com-escitalopram", "titulo": "Comunicado aos profissionais de saúde: escitalopram e prolongamento do intervalo QT (15/02/2012)", "orgao": "Lundbeck Brasil, publicado no site da Anvisa", "ano": "2012", "url": "https://www.gov.br/anvisa/pt-br/assuntos/fiscalizacao-e-monitoramento/cartas-aos-profissionais-de-saude/2012/site_anvisa_carta_aos_profissionais_de_saude_lexapro_final/@@display-file/file"}
+  ],
+  "linhas": [
+    {"etapa": "Antes e junto do remédio", "texto": "Perguntar sobre ideia ou plano de suicídio em toda consulta. Investigar mania antes de dar antidepressivo. Oferecer psicoeducação, higiene do sono, atividade física (150 minutos por semana em adultos) e psicoterapia. Em quadros leves, a psicoterapia pode ser usada sozinha.", "medicamentos": []},
+    {"etapa": "1ª linha", "texto": "Antidepressivos são eficazes na depressão moderada a grave. Os ISRS, como a fluoxetina, são a primeira linha. Começar com dose baixa e subir aos poucos até a dose mínima efetiva em 7 a 14 dias. Testar um remédio em dose efetiva por pelo menos 8 semanas.",
+      "medicamentos": [
+        {"nome": "Fluoxetina (ISRS)", "dose": "Inicial 20 mg; mínima efetiva 20 mg; usual 20 a 80 mg (o quadro não informa a frequência)", "fonte": "lc", "local": "Quadro 'Fármacos disponíveis na RENAME', seção Tratamento Farmacológico", "conferir": false}
+      ]},
+    {"etapa": "Outras opções da RENAME (tricíclicos)", "texto": "Entram na escolha conforme resposta anterior, outras doenças, efeitos colaterais, custo e acesso. São tóxicos em sobredose: cautela se houver risco de suicídio. Evitar amitriptilina em idoso com problema cardíaco sem eletrocardiograma periódico.",
+      "medicamentos": [
+        {"nome": "Amitriptilina", "dose": "Inicial 25 mg; mínima efetiva 75 mg; usual 75 a 300 mg", "fonte": "lc", "local": "Quadro 'Fármacos disponíveis na RENAME', seção Tratamento Farmacológico", "conferir": false},
+        {"nome": "Nortriptilina", "dose": "Inicial 10 mg; mínima efetiva 75 mg; usual 25-100 mg", "fonte": "lc", "local": "Quadro 'Fármacos disponíveis na RENAME', seção Tratamento Farmacológico", "conferir": false},
+        {"nome": "Clomipramina", "dose": "Inicial 12,5-50 mg; mínima efetiva 100 mg; usual 100-250 mg", "fonte": "lc", "local": "Quadro 'Fármacos disponíveis na RENAME', seção Tratamento Farmacológico", "conferir": false}
+      ]},
+    {"etapa": "Opção fora da RENAME para este uso", "texto": "O documento avisa que a bupropiona não está listada na RENAME para depressão. Depende de pactuação local.",
+      "medicamentos": [
+        {"nome": "Bupropiona", "dose": "Inicial 75 mg; mínima efetiva 150 mg; usual 150-300 mg", "fonte": "lc", "local": "Quadro 'Fármacos disponíveis na RENAME', seção Tratamento Farmacológico, nota **", "conferir": false}
+      ]},
+    {"etapa": "2ª linha (resposta parcial ou ausente)", "texto": "Antes, avaliar adesão e efeitos colaterais. Resposta parcial: somar outro fármaco, de preferência de outra classe (o documento dá como exemplo fluoxetina 80 mg + amitriptilina 100 mg). Sem resposta: trocar de fármaco e usar até a dose máxima por 8 semanas.", "medicamentos": []},
+    {"etapa": "Potencialização", "texto": "Na resposta parcial, pode-se somar carbonato de lítio. Antes, avaliar tireoide, função renal e possibilidade de gravidez.",
+      "medicamentos": [
+        {"nome": "Carbonato de lítio", "dose": "300 a 600 mg (menor que a usual; alguns pacientes precisam de mais)", "fonte": "lc", "local": "Mesmo quadro, Estratégias terapêuticas efetivas, 3ª (repetido na nota 3 do fluxograma)", "conferir": false}
+      ]},
+    {"etapa": "Manutenção e retirada", "texto": "Manter por pelo menos 6 a 9 meses após a remissão. Com fatores de risco para recaída, por pelo menos 2 anos. Retirar aos poucos, em cerca de 4 semanas, observando se os sintomas voltam. Reavaliar 2 a 3 semanas após cada mudança.", "medicamentos": []},
+    {"etapa": "Situações especiais", "texto": "Transtorno bipolar: não usar antidepressivo sem estabilizador do humor. Gestação leve a moderada: psicoterapia primeiro; grave: antidepressivo. A fluoxetina é citada como segura e indicada; a paroxetina é a exceção entre os ISRS. Na lactação, ISRS são seguros. Idosos: aumentar devagar, evitar tricíclicos quando possível e esperar 8 a 12 semanas antes de falar em falha.",
+      "medicamentos": [
+        {"nome": "Sertralina (opção na gestação, se disponível)", "dose": "Não informada neste documento para a gestação", "fonte": "lc", "local": "Tratamento na gestação e lactação", "conferir": true},
+        {"nome": "Venlafaxina (gestação, após falha de ISRS, se disponível)", "dose": "Não informada neste documento", "fonte": "lc", "local": "Tratamento na gestação e lactação", "conferir": true}
+      ]},
+    {"etapa": "Outros antidepressivos citados (documento antigo)", "texto": "O Caderno 34, de 2013, traz dose usual e faixa terapêutica de mais antidepressivos. Não indica linha de tratamento para eles. ⚠ As faixas de citalopram e escitalopram deste caderno passam dos limites de segurança atuais. Estar na lista não significa estar disponível no SUS.",
+      "medicamentos": [
+        {"nome": "Sertralina", "dose": "Usual 50 a 150 mg; faixa 50 a 200 mg", "fonte": "cab34", "local": "Item 10.4.1, quadro Antidepressivos", "conferir": false},
+        {"nome": "Citalopram", "dose": "Usual 20 mg; o Caderno traz faixa 20 a 60 mg, desatualizada. ⚠ Anvisa: não usar mais de 40 mg/dia; máximo de 20 mg/dia acima de 60 anos ou com insuficiência hepática (risco para o ritmo do coração)", "fonte": "cab34", "local": "Caderno 34, item 10.4.1; limite atual: Nota Técnica do MS sobre citalopram (cita a Carta Circular 12/2013 da Anvisa)", "conferir": true},
+        {"nome": "Escitalopram", "dose": "Usual 10 mg; o Caderno traz faixa 10 a 30 mg, desatualizada. ⚠ Comunicado publicado pela Anvisa: máximo de 20 mg/dia em adultos; 10 mg/dia acima de 65 anos (risco para o ritmo do coração)", "fonte": "cab34", "local": "Caderno 34, item 10.4.1; limite atual: comunicado aos profissionais de 15/02/2012, no site da Anvisa", "conferir": true},
+        {"nome": "Paroxetina", "dose": "Usual 20 mg; faixa 10 a 50 mg", "fonte": "cab34", "local": "Item 10.4.1", "conferir": false},
+        {"nome": "Imipramina", "dose": "Usual 150 a 200 mg; faixa 50 a 300 mg", "fonte": "cab34", "local": "Item 10.4.1", "conferir": false}
+      ]}
+  ],
+  "exames": [
+    {"nome": "PHQ-9 (questionário)", "para_que": "Rastrear (9 pontos ou mais é positivo) e medir a melhora. Não fecha o diagnóstico, que é clínico.", "fonte": "lc"},
+    {"nome": "TSH", "para_que": "Pedir se houver suspeita de doença da tireoide. Não há exame de laboratório ou imagem que diagnostique depressão.", "fonte": "lc"},
+    {"nome": "Avaliação da tireoide e da função renal", "para_que": "Antes de iniciar lítio. Considerar também possibilidade de gravidez.", "fonte": "lc"},
+    {"nome": "Eletrocardiograma", "para_que": "Acompanhar idoso com problema cardíaco que use amitriptilina.", "fonte": "lc"},
+    {"nome": "Escala de Edimburgo (EPDS)", "para_que": "Complementar o rastreio na gestação e no pós-parto (11 ou mais indica risco).", "fonte": "lc"},
+    {"nome": "Escala de Depressão Geriátrica (GDS-15)", "para_que": "Complementar o rastreio em idosos.", "fonte": "lc"}
+  ],
+  "especialidades": [
+    {"nome": "Urgência e emergência", "quando": "Risco agudo de suicídio ou de agressão, sintomas psicóticos ou neurovegetativos marcados.", "fonte": "lc"},
+    {"nome": "Serviço especializado em saúde mental (psiquiatria)", "quando": "Falha de pelo menos duas estratégias com remédio, de 8 semanas cada; episódio grave com psicose ou catatonia; episódios graves anteriores; ideação suicida persistente sem melhora 12 semanas após o início do manejo.", "fonte": "lc"},
+    {"nome": "CAPS", "quando": "Transtornos graves e persistentes, perda importante de autonomia ou internações frequentes. Em alguns territórios, recebe todo caso que passa da capacidade da APS.", "fonte": "lc"},
+    {"nome": "Apoio matricial ou Telessaúde (0800 644 6543)", "quando": "Casos complexos ou suspeita de transtorno bipolar.", "fonte": "lc"}
+  ],
+  "lacunas": [
+    "Não foi localizado PCDT de depressão no adulto. A base é a Linha de Cuidado.",
+    "A página oficial da Linha de Cuidado seguia com erro 404 em 12/12/2026. A cópia usada (04/02/2026) é a mais recente do Internet Archive. Não foi localizada versão oficial mais nova.",
+    "⚠ Caderno 34 (2013) está desatualizado em segurança: citalopram até 60 mg e escitalopram até 30 mg passam dos limites divulgados pela Anvisa. Conferir na bula vigente.",
+    "O Caderno 34 diverge da Linha de Cuidado nos tricíclicos (amitriptilina e clomipramina: usual 150 a 200 mg, faixa 50 a 300 mg). Os valores exibidos são os da Linha de Cuidado.",
+    "O quadro de doses da Linha de Cuidado não informa frequência nem dose máxima. O alinhamento das colunas foi conferido na tabela HTML da cópia.",
+    "Contraindicações e efeitos colaterais por fármaco não foram transcritos. A tabela HTML da cópia permite a transcrição.",
+    "Apresentações (mg por comprimido ou cápsula) e disponibilidade no SUS precisam ser conferidas na RENAME vigente.",
+    "Guia mhGAP da OMS não foi obtido (o site testado recusou o acesso).",
+    "Crianças e adolescentes não foram levantados.",
+    "Falta revisão farmacêutica."
+  ]
+}
