@@ -31,3 +31,15 @@ O dono pediu usar fotos de lojas e farmácias por estarem "disponíveis na rede"
 - **Doses aparecem** conforme bulas e protocolos, com fonte; nunca como recomendação pessoal.
 - Repetições e contradições entre fontes devem ficar registradas e sinalizadas.
 - Patentes não valem como prova de eficácia.
+
+## Rodada de 13/12/2026
+- O dono pediu resolver as pendências, ampliar fontes, incluir mais condições e abrir o PR.
+- Entraram 8 condições (15 no total), a comparação de substâncias com dados abertos da Anvisa e o mapa com saúde por país.
+- Arquivo da Anvisa baixado em 13/12/2026 (46 MB) e guardado fora do repositório; só o resumo entra no código.
+
+### Pendências abertas
+- Revisão farmacêutica de doses e textos (nada foi revisado por profissional).
+- "200 medicamentos por utilização": o arquivo da Anvisa não traz consumo; falta uma fonte de uso.
+- Trilha "Comece aqui" com progresso, favoritos, link por ficha e materiais de divulgação.
+- Notícias por país: o serviço limita os pedidos; repetir em outro dia.
+- Extrator: confirmar a NVIDIA numa coleta de verdade; a cota gratuita da Cloudflare é diária.

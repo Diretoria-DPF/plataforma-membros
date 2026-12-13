@@ -1,35 +1,35 @@
 # Coleta por país: registro
 
-Coleta automática de 12/12/2026 (OMS, Europe PMC e GDELT). Guarda só título, link, data e origem. Sem avaliação de qualidade.
+Coleta automática de 12 e 13/12/2026 (OMS, Europe PMC e GDELT). Guarda só título, link, data e origem. Sem avaliação de qualidade.
 
 ## Cobertura
 | Medida | Número |
 |---|---|
 | Países e territórios | 228 |
-| Com as 25 fontes pedidas | 74 |
-| Com alguma fonte, menos de 25 | 106 |
-| Sem nenhuma fonte | 48 |
-| Com notícias | 89 |
-| Com falha na coleta (quase sempre limite do serviço de notícias) | 105 |
-| Fontes no total | 2590 |
+| Com as 25 fontes pedidas | 144 |
+| Com alguma fonte, menos de 25 | 70 |
+| Sem nenhuma fonte | 14 |
+| Com notícias | 90 |
+| Com falha na coleta (quase sempre limite do serviço de notícias) | 133 |
+| Fontes no total | 4257 |
 
-⚠ A meta de 25 fontes por país **não** foi atingida na maioria. Países pequenos têm pouca produção indexada.
+⚠ A meta de 25 fontes por país foi atingida em parte deles. Países pequenos têm pouca produção indexada, e a recoleta de 13/12 ampliou só os estudos, não as notícias.
 
 ## Repetidos
-232 títulos aparecem em mais de um país (221 são artigos). A causa mais comum é uma diretriz ou revisão com autores de vários países. No mapa, cada item repetido diz em quantos países aparece. Os 10 mais repetidos:
+361 títulos aparecem em mais de um país (350 são artigos). A causa mais comum é uma diretriz ou revisão com autores de vários países. No mapa, cada item repetido diz em quantos países aparece. Os 10 mais repetidos:
 
 | Países | Título |
 |---|---|
-| 24 | [Allergic Rhinitis and Its Impact on Asthma (ARIA)-EAACI Guidelines-2024-2025 Revision: Part I-Guidelines on Intranasal T](https://doi.org/10.1111/all.70131) |
-| 22 | [Allergic Rhinitis and Its Impact on Asthma (ARIA)-EAACI Guidelines-2024-2025 Revision: Part II-Guidelines on Oral and Oc](https://doi.org/10.1111/all.70305) |
+| 21 | [Allergic Rhinitis and Its Impact on Asthma (ARIA)-EAACI Guidelines-2024-2025 Revision: Part I-Guidelines on Intranasal T](https://doi.org/10.1111/all.70131) |
+| 20 | [Allergic Rhinitis and Its Impact on Asthma (ARIA)-EAACI Guidelines-2024-2025 Revision: Part II-Guidelines on Oral and Oc](https://doi.org/10.1111/all.70305) |
 | 16 | [Methodology for the Development of the Allergic Rhinitis and Its Impact on Asthma (ARIA)-EAACI 2024-2025 Guidelines: Fro](https://doi.org/10.1111/all.70100) |
 | 9 | [Cement discoplasty for degenerative low back pain: a delphi consensus survey of expert opinion.](https://doi.org/10.1007/s00586-026-10242-6) |
-| 9 | [Consensus on the management of hypertension in individuals with diabetes by Asian-Pacific Society of hypertension (APSH)](https://doi.org/10.1038/s41371-026-01150-9) |
-| 8 | [2026 International Society of Hypertension Global Hypertension Practice Guidelines.](https://doi.org/10.1097/hjh.0000000000004451) |
-| 8 | [2026 ISH guidelines for the management of hypertension in Africa: the International Society of Hypertension (ISH) Africa](https://doi.org/10.1097/hjh.0000000000004411) |
-| 7 | [Central American and Caribbean Consensus Document for the Optimal Management of Oral Anticoagulation in Patients with No](https://doi.org/10.3390/jcm13020314) |
-| 6 | [International consensus on adolescent metabolic health: prevention of obesity and type 2 diabetes.](https://doi.org/10.1186/s13098-026-02142-y) |
-| 6 | [Actual use of PROMs in asthma and rhinitis recommended by guidelines in clinical settings: PROMUSE respiratory study.](https://doi.org/10.3389/falgy.2026.1666241) |
+| 9 | [2026 ISH guidelines for the management of hypertension in Africa: the International Society of Hypertension (ISH) Africa](https://doi.org/10.1097/hjh.0000000000004411) |
+| 8 | [Bridging the gap: adapting heart failure guidelines for resource-limited settings: A European Journal of Heart Failure e](https://doi.org/10.1093/ejhf/xuag142) |
+| 7 | [International consensus on adolescent metabolic health: prevention of obesity and type 2 diabetes.](https://doi.org/10.1186/s13098-026-02142-y) |
+| 7 | [Consensus on the management of hypertension in individuals with diabetes by Asian-Pacific Society of hypertension (APSH)](https://doi.org/10.1038/s41371-026-01150-9) |
+| 6 | [Recommendations for the management of frailty in chronic kidney disease: a consensus report.](https://doi.org/10.1038/s41581-026-01128-3) |
+| 6 | [2026 ESC Guidelines for the management of cardiovascular disease and chronic kidney disease, in collaboration with the E](https://doi.org/10.1093/eurheartj/ehag098) |
 
 ## Contradições (divergências da OMS)
 Só as diretrizes foram comparadas. Títulos de notícias e artigos não permitem achar contradição.
@@ -57,6 +57,19 @@ Só as diretrizes foram comparadas. Títulos de notícias e artigos não permite
 | depressao | Japanese Society of Mood Disorders | Diverge da OMS ao pôr o remédio como centro na moderada ou grave. Lido em artigo que usa a diretriz; há versão 2025 em japonês a conferir. |
 | asma | NAEPP / NHLBI | Ainda aceita só SABA na etapa 1, diferente da GINA. |
 | doenca-coronariana | ESC | Dá ao clopidogrel papel que a OMS não cita. Lido em artigo de atualização. |
+| dpoc | Canadá (Canadian Thoracic Society) | No resumo, indica a tripla para alto risco sem a exigência de eosinófilos usada no PCDT. |
+| insuficiencia-cardiaca | Reino Unido (NICE NG106, atualização 2025) | Encaminha com NT-proBNP a partir de 400 ng/L. Lido em editorial do British Journal of General Practice; o site do NICE recusou o acesso. |
+| insuficiencia-cardiaca | Brasil (Sociedade Brasileira de Cardiologia) | Segundo resumo do portal Afya (https://portal.afya.com.br/cardiologia/diretriz-brasileira-de-insuficiencia-cardiaca-2026-entenda-as-principais-mudancas), fração reduzida passa a ser FEVE abaixo de 50% (PCDT usa abaixo de 40%). Página oficial lida em parte, sem os graus de recomendação. |
+| doenca-renal-cronica | Japão (Japanese Society of Nephrology) | Meta de pressão abaixo de 130/80 em diabéticos ou com proteinúria; menos rígida que a do KDIGO. Encaminhar ao nefrologista se a filtração cair 30% ou mais em três meses após IECA/BRA ou SGLT2. |
+| osteoporose | Austrália (RACGP e Healthy Bones Australia) | Cálcio e vitamina D isolados não são indicados de rotina nem como 1ª linha. Reavaliar bisfosfonato após 5 a 10 anos. |
+| osteoporose | Alemanha (diretriz DVO) | Só o resumo foi lido. |
+| obesidade | American College of Physicians (EUA) | Recomendação condicional. Também para IMC de 27 a 30 com certas comorbidades. O PCDT não preconiza remédios. |
+| obesidade | Canadá (Obesity Canada) | Usa medidas de gordura abdominal e complicações, além do IMC, para decidir. |
+| tabagismo | American Thoracic Society (EUA) | Sugere vareniclina com adesivo e tratamento por mais de 12 semanas. O PCDT brasileiro prefere a nicotina combinada e não inclui vareniclina. |
+| tabagismo | Nova Zelândia (Ministério da Saúde) | Diverge do PCDT em pontos: aceita nicotina na gravidez, pesando riscos; considera vaping; inclui vareniclina e nortriptilina. |
+| epilepsia | Alemanha (DGN/DGfE, S2k) | Carbamazepina e valproato ficam fora da preferência nas focais, ao contrário do PCDT. Ausências: etossuximida. Lamotrigina ou levetiracetam para quem pode engravidar. |
+| epilepsia | Escócia (SIGN 143) | Carbamazepina e levetiracetam como alternativas nas focais. Documento de 2015, revisado em 2018; há alertas regulatórios posteriores não lidos aqui. |
+| epilepsia | EUA (AAN/AES) | Trata só dos fármacos de segunda e terceira geração. Na ausência infantil, etossuximida ou valproato antes de lamotrigina. Lido o resumo. |
 
 ## Sem nenhuma fonte
-Aruba, Anguilla, Andorra, Bonaire, Saint Eustatius and Saba, Bolivia (Plurinational State of), Botswana, Cote d'Ivoire, Comoros, Curaçao, Djibouti, Dominica, Eritrea, Falkland Islands (Malvinas), Micronesia (Federated States of), Guinea-Bissau, Equatorial Guinea, Guyana, Isle of Man, Kiribati, Northern Mariana Islands, Martinique, New Caledonia, Niue, Netherlands (Kingdom of the), Naoero, Palau, Democratic People's Republic of Korea, occupied Palestinian territory, including east Jerusalem, French Polynesia, Sudan (former), St Helena, Ascension and Tristan da Cunha, Solomon Islands, San Marino, Saint Pierre and Miquelon, Sao Tome and Principe, Suriname, Sint Maarten (Dutch part), Seychelles, Turks and Caicos Islands, Tokelau, Turkmenistan, Timor-Leste, Tuvalu, Venezuela (Bolivarian Republic of), British Virgin Islands, Virgin Islands (USA), Vanuatu, Wallis and Futuna Islands.
+Bonaire, Saint Eustatius and Saba, Falkland Islands (Malvinas), Isle of Man, Northern Mariana Islands, Niue, Naoero, Sudan (former), St Helena, Ascension and Tristan da Cunha, Saint Pierre and Miquelon, Turks and Caicos Islands, Tokelau, Turkmenistan, Virgin Islands (USA), Wallis and Futuna Islands.
