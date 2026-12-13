@@ -123,3 +123,6 @@
 .bu-venda-receita { border-left: 4px solid #b5651d; padding-left: 8px; }
 .bu-indicacao { margin: 8px 0; }
 .bu-indicacao summary { cursor: pointer; font-weight: 700; min-height: 44px; display: flex; align-items: center; }
+.bu-referencia table.bu-tabela { width: 100%; border-collapse: collapse; margin: 8px 0; font-size: .9rem; }
+.bu-referencia th, .bu-referencia td { text-align: left; padding: 4px 6px; border-bottom: 1px solid #ccc; }
+.bu-referencia caption { text-align: left; font-weight: 700; }

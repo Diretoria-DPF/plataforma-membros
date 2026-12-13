@@ -214,7 +214,7 @@
       if (nivel === 2) return condicao ? nivelTratamento(condicao) : [];
       var e = origens(id)[Number(sOrigem.value)];
       var fora = e ? doExterior(e) : [el('p', 'bu-texto bu-pendente', 'Comparação internacional ainda não concluída.')];
-      return fora.concat(condicao ? doBrasil(condicao) : []);
+      return fora.concat(condicao ? doBrasil(condicao) : [], root.LaiftBularioReferencia ? [root.LaiftBularioReferencia.secao()] : []);
     }
 
     function desenhar() {

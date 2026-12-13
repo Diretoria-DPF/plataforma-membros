@@ -103,3 +103,14 @@ test('panorama: todo número tem fonte, ano e unidade; diabetes tipo 2 e dor cr�
   assert.ok(d.motivosMundo.depressao.mortalidade);
 });
 
+test('adulto de referência: sem altura média (licença) e sem número sem fonte', () => {
+  const d = JSON.parse(fs.readFileSync(new URL('../modulos/bulario/dados/referencia.json', import.meta.url), 'utf8'));
+  assert.ok(!d.fontes.some((f) => /ncd.?risc/i.test(`${f.titulo} ${f.url}`) && /altura/i.test(f.titulo)));
+  assert.equal(d.icrp89.homem.peso_kg, 73);
+  assert.equal(d.icrp89.mulher.altura_cm, 163);
+  for (const l of Object.values(d.locais)) {
+    for (const v of [l.idade, ...Object.values(l.imc)].filter(Boolean)) assert.ok(v[1] && d.fontes[v[2]]);
+    for (const linha of Object.values(l.faixas).flat()) assert.ok(linha[3] && /POF/.test(d.fontes[linha[4]].titulo));
+  }
+});
+

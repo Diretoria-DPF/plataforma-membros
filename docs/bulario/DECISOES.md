@@ -67,3 +67,7 @@ O dono pediu usar fotos de lojas e farmácias por estarem "disponíveis na rede"
 - Aparece no nível 1 de Tratamentos (Brasil, UF e mundo) e resumido (Brasil) em cada condição da ficha. Sem número: "sem dado", sem estimativa.
 - Mortalidade mundial (OMS GHE 2023, taxa calculada pela LAIFT) sai com aviso de que não se compara direto com o SIM.
 
+## Adulto de referência (13/12/2026)
+- Nota nas fichas e no nível 3 de Tratamentos: ICRP 89 como convenção; medianas da POF 2008-2009; IMC (OMS 2016) e idade mediana. A dose não vem da média da população.
+- Altura média (NCD-RisC) fora até confirmar a licença: nem o número vai para o repositório.
+
