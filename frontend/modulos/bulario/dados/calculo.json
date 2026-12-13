@@ -1,0 +1,823 @@
+{
+ "titulo": "Cálculo de doses, fracionamento e preparo",
+ "nivel": "enfermagem e técnico de enfermagem",
+ "aviso": "MATERIAL DE ESTUDO, NÃO É ORIENTAÇÃO CLÍNICA. Ainda NÃO revisado por enfermeiro nem farmacêutico: não usar para preparar ou administrar medicamento. Na prática valem a prescrição, a bula, o protocolo da instituição e o profissional responsável. Os exemplos usam medicamentos fictícios (Fármaco A, B, C): os números ensinam a conta, não são doses.",
+ "revisado": false,
+ "publicar_somente_apos_revisao": true,
+ "lacunas": [
+  "Sem livro de cálculo de medicação nem de farmacotécnica no acervo próprio (há Farmacopeia e Formulário).",
+  "Partição de comprimidos, ranhura e estabilidade após partir: sem norma brasileira encontrada.",
+  "Diluição (C1 × V1) e fator de diluição: sem referência conferida.",
+  "A relação mEq = milimols × valência: sem referência conferida.",
+  "Vias de administração e formas farmacêuticas: não desenvolvidas.",
+  "Protocolo do Ministério da Saúde (Portaria 2.095/2013): usada a adaptação do HC-UFG, não o texto original.",
+  "Lei 7.498 e Decreto 94.406 conferidos pelo texto no site do Cofen; Planalto não acessado.",
+  "Alterações da RDC 916/2024 posteriores a 2024: nenhuma localizada, sem garantia.",
+  "Resolução Cofen 736/2024 e pareceres do Cofen/Coren não lidos.",
+  "Método de cálculo apoiado em livro canadense (CC BY), com convenções locais a validar."
+ ],
+ "situacao_normas": {
+  "consultado_em": "2026-12-13",
+  "normas": [
+   {
+    "norma": "RDC 45/2003",
+    "situacao": "REVOGADA pela RDC 916/2024 (art. 129); substituída no módulo",
+    "conferido_em": "Anvisa Legis"
+   },
+   {
+    "norma": "RDC 916/2024",
+    "situacao": "Vigente (publicada no DOU em 26/09/2024)",
+    "conferido_em": "Anvisa Legis"
+   },
+   {
+    "norma": "RDC 67/2007",
+    "situacao": "Vigente com alterações; revisão em andamento segundo notícias",
+    "conferido_em": "Anvisa Legis"
+   },
+   {
+    "norma": "RDC 80/2006",
+    "situacao": "Vigente com alterações; trechos revogados pela RDC 768/2022",
+    "conferido_em": "Anvisa Legis"
+   },
+   {
+    "norma": "Resolução CFF 357/2001",
+    "situacao": "Sem revogação total localizada; alterada ou revogada em parte pelas Res. CFF 416/2004, 579/2013 e 597/2014. Normas posteriores: vigência não confirmada",
+    "conferido_em": "índice e textos do CFF"
+   },
+   {
+    "norma": "Lei 7.498/1986",
+    "situacao": "Referência confirmada; sem indicação de revogação",
+    "conferido_em": "site do Cofen (Planalto não acessado)"
+   },
+   {
+    "norma": "Decreto 94.406/1987",
+    "situacao": "Referência confirmada; sem indicação de revogação",
+    "conferido_em": "site do Cofen (Planalto não acessado)"
+   },
+   {
+    "norma": "Resolução Cofen 564/2017",
+    "situacao": "Referência confirmada; sem revogação localizada. Fonte não oficial cita minuta de novo código (não confirmado)",
+    "conferido_em": "site do Cofen e busca"
+   }
+  ]
+ },
+ "fontes": {
+  "livro": {
+   "titulo": "Langham J. A Guide to Numeracy in Nursing (CC BY 4.0; em inglês)",
+   "ano": 2023,
+   "url": "https://opentextbc.ca/nursingnumeracy/"
+  },
+  "gotas": {
+   "titulo": "Numeracy in Nursing, capítulo IV Flow Rates (CC BY 4.0)",
+   "ano": 2023,
+   "url": "https://opentextbc.ca/nursingnumeracy/chapter/iv-flow-rates/"
+  },
+  "reconst": {
+   "titulo": "Numeracy in Nursing, capítulo Reconstituting Medications (CC BY 4.0)",
+   "ano": 2023,
+   "url": "https://opentextbc.ca/nursingnumeracy/chapter/reconstituting-medications/"
+  },
+  "peso": {
+   "titulo": "Numeracy in Nursing, capítulo doses por peso (CC BY 4.0)",
+   "ano": 2023,
+   "url": "https://opentextbc.ca/nursingnumeracy/chapter/calculating-medication-doses-based-on-weight/"
+  },
+  "seringa": {
+   "titulo": "Numeracy in Nursing, capítulo Reading Syringes (CC BY 4.0)",
+   "ano": 2023,
+   "url": "https://opentextbc.ca/nursingnumeracy/chapter/reading-syringes/"
+  },
+  "sem": {
+   "titulo": "LACUNA: princípio matemático (a quantidade de soluto se conserva); sem referência de enfermagem ou farmácia conferida",
+   "ano": 2026,
+   "url": ""
+  },
+  "fb7": {
+   "titulo": "Farmacopeia Brasileira, 7ª edição, Volume I (acervo próprio)",
+   "ano": 2024,
+   "url": "https://www.gov.br/anvisa/pt-br/assuntos/farmacopeia"
+  },
+  "ftn": {
+   "titulo": "Formulário Terapêutico Nacional, Ministério da Saúde (acervo próprio)",
+   "ano": 2010,
+   "url": "https://bvsms.saude.gov.br/"
+  },
+  "mosteller": {
+   "titulo": "Mosteller RD. Simplified calculation of body-surface area. N Engl J Med 317(17):1098",
+   "ano": 1987,
+   "url": "https://doi.org/10.1056/NEJM198710223171717"
+  },
+  "pubchem": {
+   "titulo": "PubChem: massa molar de NaCl (58,44) e KCl (74,55)",
+   "ano": 2026,
+   "url": "https://pubchem.ncbi.nlm.nih.gov/compound/5234"
+  },
+  "rdc916": {
+   "titulo": "Anvisa, RDC 916/2024: boas práticas de utilização de soluções parenterais em serviços de saúde",
+   "ano": 2024,
+   "url": "https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&link=S&tipo=RDC&numeroAto=00000916&seqAto=000&valorAno=2024&orgao=RDC%2FDC%2FANVISA%2FMS&cod_modulo=310&cod_menu=9431"
+  },
+  "rdc67": {
+   "titulo": "Anvisa, RDC 67/2007: boas práticas de manipulação (Anexo VI, dose unitária)",
+   "ano": 2007,
+   "url": "https://bvsms.saude.gov.br/bvs/saudelegis/anvisa/2007/rdc0067_08_10_2007.html"
+  },
+  "rdc80": {
+   "titulo": "Anvisa, RDC 80/2006: fracionamento de medicamentos",
+   "ano": 2006,
+   "url": "https://bvsms.saude.gov.br/bvs/saudelegis/anvisa/2006/rdc0080_11_05_2006.html"
+  },
+  "ufg": {
+   "titulo": "HC-UFG/Ebserh, PRT.NUSP.003: segurança na prescrição, uso e administração (adaptação hospitalar)",
+   "ano": 2020,
+   "url": "https://www.gov.br/hubrasil/pt-br/hospitais-universitarios/regiao-centro-oeste/hc-ufg/saude/PRT.003.Segurananaprescriousoeadministraodemedicamentos.2020.pdf"
+  },
+  "lei": {
+   "titulo": "Lei 7.498/1986: exercício da enfermagem",
+   "ano": 1986,
+   "url": "https://www.cofen.gov.br/lei-n-749886-de-25-de-junho-de-1986/"
+  },
+  "dec": {
+   "titulo": "Decreto 94.406/1987: regulamenta a Lei 7.498",
+   "ano": 1987,
+   "url": "https://www.cofen.gov.br/decreto-n-9440687/"
+  },
+  "cofen": {
+   "titulo": "Resolução Cofen 564/2017: Código de Ética dos Profissionais de Enfermagem",
+   "ano": 2017,
+   "url": "https://www.cofen.gov.br/resolucao-cofen-no-5642017_59145.html"
+  },
+  "cff": {
+   "titulo": "Resolução CFF 357/2001: boas práticas de farmácia",
+   "ano": 2001,
+   "url": "https://www.cff.org.br/userfiles/file/resolucoes/357.pdf"
+  }
+ },
+ "blocos": [
+  {
+   "n": 1,
+   "slug": "01-fundamentos",
+   "nome": "Fundamentos de cálculo",
+   "topicos": [
+    {
+     "titulo": "Unidades e conversões",
+     "principio": "Só se calcula com quantidades na mesma unidade. Cada degrau entre g, mg e mcg vale 1.000.",
+     "passos": [
+      "Identifique a unidade da prescrição e a do rótulo.",
+      "Converta para a mesma unidade antes de qualquer conta.",
+      "Confira se o resultado faz sentido (ordem de grandeza)."
+     ],
+     "exemplos": [
+      {
+       "id": "1.1",
+       "enunciado": "Converter 0,25 g em mg.",
+       "passos": [
+        "0,25 × 1.000 = 250"
+       ],
+       "resposta": "250 mg",
+       "valor_calculado": 250,
+       "conferido": true
+      },
+      {
+       "id": "1.2",
+       "enunciado": "Converter 0,05 mg em mcg.",
+       "passos": [
+        "0,05 × 1.000 = 50"
+       ],
+       "resposta": "50 mcg",
+       "valor_calculado": 50,
+       "conferido": true
+      }
+     ],
+     "fontes": [
+      "livro"
+     ],
+     "alerta": "UI mede atividade biológica e é definida para cada substância: não se converte UI em mg por regra geral. Ao escrever, evite zero depois da vírgula (5 mg, não 5,0 mg)."
+    },
+    {
+     "titulo": "Regra de três (proporção)",
+     "principio": "A concentração é uma razão fixa: se há X mg em Y mL, o dobro do volume tem o dobro da massa.",
+     "passos": [
+      "Escreva o que o rótulo diz (massa em volume).",
+      "Escreva abaixo o que foi prescrito (massa em x mL).",
+      "Multiplique em cruz e isole x."
+     ],
+     "exemplos": [
+      {
+       "id": "1.3",
+       "enunciado": "Fármaco A: frasco 250 mg/5 mL. Prescrito 180 mg. Quantos mL?",
+       "passos": [
+        "250 mg ── 5 mL",
+        "180 mg ── x",
+        "x = 180 × 5 ÷ 250 = 3,6"
+       ],
+       "resposta": "3,6 mL",
+       "valor_calculado": 3.6,
+       "conferido": true
+      }
+     ],
+     "fontes": [
+      "livro"
+     ],
+     "alerta": ""
+    },
+    {
+     "titulo": "Comprimidos a partir da prescrição",
+     "principio": "Número de unidades = dose prescrita ÷ dose por unidade.",
+     "passos": [
+      "Confira as unidades.",
+      "Divida a dose pela apresentação.",
+      "Se der fração, veja no bloco 4 se o comprimido pode ser partido."
+     ],
+     "exemplos": [
+      {
+       "id": "1.4",
+       "enunciado": "Fármaco B: comprimido de 500 mg. Prescrito 750 mg. Quantos comprimidos?",
+       "passos": [
+        "750 ÷ 500 = 1,5"
+       ],
+       "resposta": "1,5 comprimido (só se o produto permitir partição)",
+       "valor_calculado": 1.5,
+       "conferido": true
+      }
+     ],
+     "fontes": [
+      "livro"
+     ],
+     "alerta": "Resultado muito alto ou muito baixo de comprimidos é sinal de erro: parar e conferir com o prescritor."
+    },
+    {
+     "titulo": "Dose por peso (mg/kg)",
+     "principio": "A dose acompanha o tamanho do corpo. Atenção ao que a prescrição define: mg/kg por dose ou mg/kg por dia.",
+     "passos": [
+      "Confirme o peso atual em kg.",
+      "Multiplique peso pela dose por kg.",
+      "Se for por dia, divida pelo número de tomadas.",
+      "Converta em volume pela concentração."
+     ],
+     "exemplos": [
+      {
+       "id": "1.5",
+       "enunciado": "Criança de 18 kg. Fármaco A, 10 mg/kg por dose, 250 mg/5 mL. Quantos mg e mL?",
+       "passos": [
+        "18 × 10 = 180 mg",
+        "180 × 5 ÷ 250 = 3,6 mL"
+       ],
+       "resposta": "180 mg = 3,6 mL",
+       "valor_calculado": 180,
+       "conferido": true
+      },
+      {
+       "id": "1.6",
+       "enunciado": "Criança de 20 kg. Fármaco C, 30 mg/kg/dia de 8 em 8 horas. Quanto por dose?",
+       "passos": [
+        "20 × 30 = 600 mg por dia",
+        "24 h ÷ 8 h = 3 tomadas",
+        "600 ÷ 3 = 200"
+       ],
+       "resposta": "200 mg por dose",
+       "valor_calculado": 200,
+       "conferido": true
+      }
+     ],
+     "fontes": [
+      "peso",
+      "ftn"
+     ],
+     "alerta": "O Formulário Terapêutico Nacional (p. 34) registra que não há consenso sobre como determinar a dose em crianças; vale a bula ou o protocolo do medicamento."
+    },
+    {
+     "titulo": "Dose por superfície corporal (mg/m²)",
+     "principio": "Alguns medicamentos se ajustam pela superfície do corpo, estimada de peso e altura. Fórmula de Mosteller: SC (m²) = √(altura em cm × peso em kg ÷ 3.600).",
+     "passos": [
+      "Meça peso e altura atuais.",
+      "Calcule a superfície corporal.",
+      "Multiplique pela dose por m²."
+     ],
+     "exemplos": [
+      {
+       "id": "1.7",
+       "enunciado": "Adulto de 180 cm e 80 kg. Fármaco C, 100 mg/m². Qual a dose?",
+       "passos": [
+        "√(180 × 80 ÷ 3.600) = √4 = 2,00 m²",
+        "100 × 2,00 = 200"
+       ],
+       "resposta": "200 mg",
+       "valor_calculado": 200,
+       "conferido": true
+      }
+     ],
+     "fontes": [
+      "mosteller"
+     ],
+     "alerta": "Uso típico em quimioterapia: exige dupla checagem por profissional habilitado."
+    },
+    {
+     "titulo": "Miliequivalente (mEq) e percentual de sais",
+     "principio": "mEq conta cargas: mEq = milimols × valência. Para Na⁺, K⁺ e Cl⁻ (valência 1), 1 mmol = 1 mEq.",
+     "passos": [
+      "Ache a massa do sal em mg.",
+      "Divida pela massa molar (mg por mmol).",
+      "Multiplique pela valência do íon."
+     ],
+     "exemplos": [
+      {
+       "id": "1.8",
+       "enunciado": "Quantos mEq de sódio há em 1 L de NaCl 0,9%?",
+       "passos": [
+        "0,9% p/v = 9 g por 1.000 mL = 9.000 mg",
+        "9.000 ÷ 58,44 = 154 mmol = 154 mEq"
+       ],
+       "resposta": "154 mEq",
+       "valor_calculado": 154.004,
+       "conferido": true
+      },
+      {
+       "id": "1.9",
+       "enunciado": "Quantos mEq de potássio há em uma ampola de 10 mL de KCl 10%?",
+       "passos": [
+        "10% p/v × 10 mL = 1 g = 1.000 mg",
+        "1.000 ÷ 74,55 = 13,4 mEq"
+       ],
+       "resposta": "13,4 mEq",
+       "valor_calculado": 13.414,
+       "conferido": true
+      }
+     ],
+     "fontes": [
+      "pubchem",
+      "fb7"
+     ],
+     "alerta": "A relação mEq = milimols × valência ainda precisa de referência farmacêutica (lacuna). Potássio concentrado é medicamento de alta vigilância: nunca preparar sem protocolo e dupla checagem."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "slug": "02-concentracao-diluicao",
+   "nome": "Concentração e diluição",
+   "topicos": [
+    {
+     "titulo": "O que significa % (p/v, v/v, p/p)",
+     "principio": "Farmacopeia Brasileira (7ª ed., p. 71): p/v = gramas em 100 mL; v/v = mL em 100 mL; p/p = gramas em 100 g.",
+     "passos": [
+      "Leia o tipo de percentual.",
+      "Em p/v, % × 10 = mg por mL."
+     ],
+     "exemplos": [
+      {
+       "id": "2.1",
+       "enunciado": "Glicose 5% p/v: quantos gramas há em 500 mL?",
+       "passos": [
+        "5 g ── 100 mL",
+        "x ── 500 mL",
+        "x = 25"
+       ],
+       "resposta": "25 g",
+       "valor_calculado": 25,
+       "conferido": true
+      },
+      {
+       "id": "2.2",
+       "enunciado": "Uma solução a 2% p/v tem quantos mg/mL?",
+       "passos": [
+        "2 g/100 mL = 2.000 mg/100 mL = 20"
+       ],
+       "resposta": "20 mg/mL",
+       "valor_calculado": 20,
+       "conferido": true
+      }
+     ],
+     "fontes": [
+      "fb7"
+     ],
+     "alerta": ""
+    },
+    {
+     "titulo": "Diluição (C1 × V1 = C2 × V2)",
+     "principio": "Ao diluir, a quantidade de soluto não muda: só o volume aumenta.",
+     "passos": [
+      "Defina concentração que tem (C1), que quer (C2) e volume final (V2).",
+      "Calcule V1 = C2 × V2 ÷ C1.",
+      "Complete com diluente até V2 (não some V2 de diluente)."
+     ],
+     "exemplos": [
+      {
+       "id": "2.3",
+       "enunciado": "Preparar 250 mL a 10% partindo de solução a 50%.",
+       "passos": [
+        "V1 = 10 × 250 ÷ 50 = 50 mL",
+        "Diluente: 250 − 50 = 200 mL"
+       ],
+       "resposta": "50 mL da solução + 200 mL de diluente",
+       "valor_calculado": 50,
+       "conferido": true
+      }
+     ],
+     "fontes": [
+      "sem"
+     ],
+     "alerta": "A conta supõe volumes aditivos e não verifica compatibilidade: diluente e estabilidade vêm da bula."
+    },
+    {
+     "titulo": "Fator de diluição",
+     "principio": "Diluição 1:10 significa 1 parte do produto em 10 partes finais (1 + 9).",
+     "passos": [
+      "Divida a concentração inicial pelo fator."
+     ],
+     "exemplos": [
+      {
+       "id": "2.4",
+       "enunciado": "Solução de 100 mg/mL diluída 1:10. Qual a concentração final?",
+       "passos": [
+        "100 ÷ 10 = 10"
+       ],
+       "resposta": "10 mg/mL",
+       "valor_calculado": 10,
+       "conferido": true
+      }
+     ],
+     "fontes": [
+      "sem"
+     ],
+     "alerta": "Há quem leia 1:10 como 1 + 10. Em caso de dúvida, peça o volume final por escrito."
+    },
+    {
+     "titulo": "Reconstituição de pó",
+     "principio": "O pó ocupa volume. A concentração é a massa do frasco dividida pelo volume FINAL, não pelo volume de diluente colocado.",
+     "passos": [
+      "Leia na bula o diluente, o volume e a concentração resultante.",
+      "Acrescente o diluente e homogeneíze como a bula manda.",
+      "Calcule o volume a aspirar pela concentração final.",
+      "Rotule com concentração, data, hora, validade e quem preparou."
+     ],
+     "exemplos": [
+      {
+       "id": "2.5",
+       "enunciado": "Frasco com 1 g de pó (Fármaco C). Bula: com 8 mL de diluente, volume final 10 mL. Prescrito 250 mg. Quanto aspirar?",
+       "passos": [
+        "1.000 mg ÷ 10 mL = 100 mg/mL",
+        "250 ÷ 100 = 2,5 mL"
+       ],
+       "resposta": "2,5 mL",
+       "valor_calculado": 2.5,
+       "conferido": true
+      }
+     ],
+     "fontes": [
+      "reconst",
+      "ftn"
+     ],
+     "alerta": "Se usar 8 mL como volume final, a conta dá 2 mL e o paciente recebe dose errada. Estabilidade após reconstituir é própria de cada produto."
+    },
+    {
+     "titulo": "Insulina e outras doses em UI",
+     "principio": "Com concentração em UI/mL, o volume é UI prescritas ÷ UI por mL. Use a seringa graduada para a mesma concentração.",
+     "passos": [
+      "Confira a concentração do frasco (ex.: U-100 = 100 UI/mL).",
+      "Use seringa de insulina compatível."
+     ],
+     "exemplos": [
+      {
+       "id": "2.6",
+       "enunciado": "Insulina 100 UI/mL, prescritas 12 UI. Quantos mL?",
+       "passos": [
+        "12 ÷ 100 = 0,12"
+       ],
+       "resposta": "0,12 mL",
+       "valor_calculado": 0.12,
+       "conferido": true
+      }
+     ],
+     "fontes": [
+      "seringa",
+      "ufg"
+     ],
+     "alerta": "Alta vigilância: dupla checagem."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "slug": "03-gotejamento-infusao",
+   "nome": "Gotejamento e infusão",
+   "topicos": [
+    {
+     "titulo": "Fator de gotejamento",
+     "principio": "O equipo define quantas gotas formam 1 mL; o número vem na embalagem. Nos exemplos: macrogotas 20 gotas/mL e microgotas 60/mL, logo 1 gota = 3 microgotas.",
+     "passos": [
+      "Leia o fator na embalagem do equipo antes de calcular."
+     ],
+     "exemplos": [
+      {
+       "id": "3.1",
+       "enunciado": "Quantas microgotas equivalem a 1 gota (equipos de 20 e 60 por mL)?",
+       "passos": [
+        "60 ÷ 20 = 3"
+       ],
+       "resposta": "3 microgotas",
+       "valor_calculado": 3,
+       "conferido": true
+      }
+     ],
+     "fontes": [
+      "gotas",
+      "fb7"
+     ],
+     "alerta": "Há equipos com outros fatores (10 ou 15 gotas/mL). A Farmacopeia (p. 122) usa 20 gotas/mL como padrão apenas em ensaio de conta-gotas sem relação declarada."
+    },
+    {
+     "titulo": "Gotas e microgotas por minuto",
+     "principio": "Gotas/min = volume (mL) × fator ÷ tempo (min). Atalhos para 20 e 60 gotas/mL: gotas = V ÷ (3 × horas); microgotas = V ÷ horas.",
+     "passos": [
+      "Converta horas em minutos.",
+      "Aplique o fator do equipo.",
+      "Arredonde para inteiro e conte as gotas em 1 minuto."
+     ],
+     "exemplos": [
+      {
+       "id": "3.2",
+       "enunciado": "Infundir 500 mL em 8 h com equipo de 20 gotas/mL.",
+       "passos": [
+        "500 × 20 ÷ 480 = 20,8",
+        "Atalho: 500 ÷ (3 × 8) = 20,8"
+       ],
+       "resposta": "21 gotas/min",
+       "valor_calculado": 20.833,
+       "conferido": true
+      },
+      {
+       "id": "3.3",
+       "enunciado": "Mesmo volume e tempo com microgotas (60/mL).",
+       "passos": [
+        "500 × 60 ÷ 480 = 62,5"
+       ],
+       "resposta": "63 microgotas/min",
+       "valor_calculado": 62.5,
+       "conferido": true
+      }
+     ],
+     "fontes": [
+      "gotas"
+     ],
+     "alerta": "O gotejamento por gravidade varia (posição do braço, altura do frasco): reconferir periodicamente."
+    },
+    {
+     "titulo": "mL/h (bomba de infusão)",
+     "principio": "A bomba trabalha em volume por hora: mL/h = volume ÷ tempo em horas.",
+     "passos": [
+      "Converta minutos em horas.",
+      "Programe e confira volume total e velocidade."
+     ],
+     "exemplos": [
+      {
+       "id": "3.4",
+       "enunciado": "Infundir 100 mL em 30 minutos. Quantos mL/h?",
+       "passos": [
+        "30 min = 0,5 h",
+        "100 ÷ 0,5 = 200"
+       ],
+       "resposta": "200 mL/h",
+       "valor_calculado": 200,
+       "conferido": true
+      }
+     ],
+     "fontes": [
+      "gotas",
+      "ufg"
+     ],
+     "alerta": "Com microgotas de 60/mL, o número de microgotas/min é igual ao de mL/h."
+    },
+    {
+     "titulo": "Tempo de infusão",
+     "principio": "Tempo (min) = volume × fator ÷ gotas por minuto.",
+     "passos": [
+      "Calcule o total de gotas.",
+      "Divida pelas gotas por minuto."
+     ],
+     "exemplos": [
+      {
+       "id": "3.5",
+       "enunciado": "1.000 mL a 28 gotas/min (20 gotas/mL). Quanto tempo?",
+       "passos": [
+        "1.000 × 20 = 20.000 gotas",
+        "20.000 ÷ 28 = 714 min = 11 h 54 min"
+       ],
+       "resposta": "714 min (11 h 54 min)",
+       "valor_calculado": 714.286,
+       "conferido": true
+      }
+     ],
+     "fontes": [
+      "gotas"
+     ],
+     "alerta": ""
+    },
+    {
+     "titulo": "Dose contínua (mcg/kg/min)",
+     "principio": "Converte-se a dose por minuto em volume por hora usando a concentração da solução preparada.",
+     "passos": [
+      "Concentração da solução em mcg/mL.",
+      "Dose por hora = dose × peso × 60.",
+      "mL/h = dose por hora ÷ concentração."
+     ],
+     "exemplos": [
+      {
+       "id": "3.6",
+       "enunciado": "Fármaco C a 5 mcg/kg/min, paciente de 70 kg. Solução: 200 mg em 250 mL. Quantos mL/h?",
+       "passos": [
+        "200.000 mcg ÷ 250 mL = 800 mcg/mL",
+        "5 × 70 × 60 = 21.000 mcg/h",
+        "21.000 ÷ 800 = 26,25"
+       ],
+       "resposta": "26,25 mL/h",
+       "valor_calculado": 26.25,
+       "conferido": true
+      }
+     ],
+     "fontes": [
+      "peso"
+     ],
+     "alerta": "Medicamentos de infusão contínua costumam ser de alta vigilância: dupla checagem do cálculo e da programação (protocolo HC-UFG)."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "slug": "04-fracionamento",
+   "nome": "Fracionamento",
+   "topicos": [
+    {
+     "titulo": "Três coisas diferentes com o mesmo nome",
+     "principio": "Fracionar para dispensar (RDC 80), preparar dose unitária no hospital (RDC 67, Anexo VI) e partir um comprimido são atos distintos, com regras distintas.",
+     "passos": [
+      "Identifique de qual se trata antes de aplicar a regra."
+     ],
+     "exemplos": [],
+     "fontes": [
+      "rdc80",
+      "rdc67"
+     ],
+     "alerta": ""
+    },
+    {
+     "titulo": "Fracionamento na farmácia e drogaria (RDC 80/2006)",
+     "principio": "O medicamento é subdividido a partir de embalagem feita para isso, mantendo a qualidade do produto registrado, para entregar a quantidade do tratamento.",
+     "passos": [
+      "Só farmácias e drogarias regularizadas (art. 10).",
+      "Sob responsabilidade e supervisão do farmacêutico (arts. 5º e 11).",
+      "Exige prescrição; a exceção são os isentos de prescrição (art. 8º).",
+      "Não se aplica a medicamentos de controle especial (art. 1º, parágrafo único).",
+      "Fracionar e dispensar no mesmo estabelecimento (art. 12).",
+      "Cada embalagem secundária leva um item da prescrição e a bula (art. 17)."
+     ],
+     "exemplos": [],
+     "fontes": [
+      "rdc80",
+      "cff"
+     ],
+     "alerta": "Norma vigente com alterações: a RDC 768/2022 revogou trechos de rotulagem (entre eles os arts. 23, 24 e 26)."
+    },
+    {
+     "titulo": "Dose unitária em serviços de saúde (RDC 67/2007)",
+     "principio": "A unitarização de doses no hospital é feita na farmácia, com boas práticas, registro e rotulagem.",
+     "passos": [
+      "Realizada em farmácia privativa de unidade hospitalar ou equivalente (Anexo VI)."
+     ],
+     "exemplos": [],
+     "fontes": [
+      "rdc67"
+     ],
+     "alerta": "Vigente com alterações. Há notícia de revisão em andamento na Anvisa."
+    },
+    {
+     "titulo": "Partir ou triturar comprimidos",
+     "principio": "A forma farmacêutica controla onde e como o fármaco é liberado. Partir ou triturar pode mudar isso.",
+     "passos": [
+      "Consulte bula e farmacêutico antes de partir ou triturar.",
+      "Presença de sulco, sozinha, não garante metades iguais: confirme o que a bula diz.",
+      "Revestimento e liberação modificada são sinais para NÃO alterar sem orientação."
+     ],
+     "exemplos": [],
+     "fontes": [
+      "ufg"
+     ],
+     "alerta": "LACUNA: não foi encontrada norma brasileira específica sobre partição de comprimidos, ranhura e estabilidade após partir. O protocolo do HC-UFG só lista fracionar ou triturar inadequadamente como erro de medicação. Os passos acima são princípios de cautela e precisam de validação do farmacêutico."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "slug": "05-preparo-administracao",
+   "nome": "Preparo e administração seguros",
+   "topicos": [
+    {
+     "titulo": "Os nove certos",
+     "principio": "Cada \"certo\" é uma barreira contra um tipo de erro.",
+     "passos": [
+      "Paciente certo: conferir nome completo.",
+      "Medicamento certo: nome, diluente, velocidade e alergias.",
+      "Via certa.",
+      "Hora certa.",
+      "Dose certa: unidade, gotejamento e programação; dupla checagem em alta vigilância.",
+      "Documentação certa: registrar horário e ocorrências.",
+      "Razão/orientação certa.",
+      "Forma certa.",
+      "Resposta certa: observar o efeito."
+     ],
+     "exemplos": [],
+     "fontes": [
+      "ufg"
+     ],
+     "alerta": "Prescrição vaga, ilegível ou com dúvida de unidade: não administrar, esclarecer com o prescritor."
+    },
+    {
+     "titulo": "Preparo de soluções parenterais",
+     "principio": "Parenteral rompe as barreiras do corpo: esterilidade e compatibilidade são a regra.",
+     "passos": [
+      "Conferir a prescrição e a compatibilidade (avaliada pelo farmacêutico).",
+      "Higienizar mãos, usar EPI, desinfetar ampolas, frascos e pontos de adição (art. 92).",
+      "Preparar em área de uso exclusivo ou seguir procedimento escrito que garanta esterilidade (arts. 93 e 94).",
+      "Rotular: paciente, leito, produtos e doses, volume, velocidade, via, data, hora e quem preparou nas de grande volume (art. 87); nas de pequeno volume, paciente, quarto/leito, medicamentos, dosagem, horário, via e quem preparou (art. 88).",
+      "Conferir o rótulo antes de administrar e interromper diante de anormalidade (arts. 113 e 114)."
+     ],
+     "exemplos": [],
+     "fontes": [
+      "rdc916"
+     ],
+     "alerta": "A RDC 916/2024 substituiu a RDC 45/2003 e não se aplica à nutrição parenteral."
+    },
+    {
+     "titulo": "Via oral",
+     "principio": "A via oral depende de o paciente engolir com segurança e de a forma farmacêutica chegar íntegra onde deve.",
+     "passos": [
+      "Conferir os certos.",
+      "Identificar o paciente.",
+      "Não alterar a forma farmacêutica sem orientação.",
+      "Registrar."
+     ],
+     "exemplos": [],
+     "fontes": [
+      "ufg"
+     ],
+     "alerta": "LACUNA: noções de vias e formas farmacêuticas não foram desenvolvidas; falta livro de farmacotécnica/enfermagem no acervo."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "slug": "06-papeis-e-limites",
+   "nome": "Papéis e limites legais",
+   "topicos": [
+    {
+     "titulo": "Enfermeiro",
+     "principio": "Exerce todas as atividades de enfermagem e responde pelas privativas (Lei 7.498, art. 11).",
+     "passos": [
+      "Privativo: direção, planejamento, consulta, prescrição da assistência, cuidado a pacientes graves com risco de vida e de maior complexidade.",
+      "Como integrante da equipe: prescreve medicamentos estabelecidos em programas de saúde pública e em rotina aprovada pela instituição.",
+      "Preparo de soluções parenterais: atividade individual ou conjunta do enfermeiro e do farmacêutico (RDC 916/2024, art. 82).",
+      "Administração: por pessoal legalmente habilitado e competente, com instruções escritas (RDC 916/2024, arts. 97 e 99)."
+     ],
+     "exemplos": [],
+     "fontes": [
+      "lei",
+      "rdc916"
+     ],
+     "alerta": "A RDC 45/2003 nomeava o enfermeiro como responsável pela administração; não localizei essa frase na RDC 916/2024, que a substituiu. Confirmar com o Cofen/Coren."
+    },
+    {
+     "titulo": "Técnico de enfermagem",
+     "principio": "Atividade de nível médio, sempre sob orientação e supervisão do enfermeiro em instituições e programas de saúde (Lei, arts. 12 e 15).",
+     "passos": [
+      "Executa ações assistenciais, exceto as privativas do enfermeiro (Lei, art. 12; Decreto, art. 10, II).",
+      "Ministrar medicamentos por via oral e parenteral consta no Decreto, art. 11, III, a, na lista de atividades auxiliares que o técnico também exerce (art. 10).",
+      "É proibido administrar sem conhecer indicação, ação, via e riscos (Cofen 564/2017, art. 78), e executar prescrição que comprometa a segurança (art. 80)."
+     ],
+     "exemplos": [],
+     "fontes": [
+      "lei",
+      "dec",
+      "cofen"
+     ],
+     "alerta": "Há pareceres dos Conselhos sobre casos específicos, com entendimentos que variam: confirmar no Coren do estado."
+    },
+    {
+     "titulo": "Farmacêutico",
+     "principio": "É a base farmacêutica do cálculo e do preparo.",
+     "passos": [
+      "Responsável pelo fracionamento na farmácia (RDC 80, arts. 5º e 11).",
+      "Estabelece os procedimentos escritos de fracionamento, diluição e adição em soluções parenterais (RDC 916/2024, art. 84).",
+      "Avalia compatibilidade físico-química antes do preparo (RDC 916/2024, art. 85)."
+     ],
+     "exemplos": [],
+     "fontes": [
+      "rdc80",
+      "rdc916",
+      "cff"
+     ],
+     "alerta": ""
+    }
+   ]
+  }
+ ]
+}

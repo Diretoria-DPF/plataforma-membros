@@ -67,3 +67,7 @@ O dono pediu usar fotos de lojas e farmácias por estarem "disponíveis na rede"
 - Aparece no nível 1 de Tratamentos (Brasil, UF e mundo) e resumido (Brasil) em cada condição da ficha. Sem número: "sem dado", sem estimativa.
 - Mortalidade mundial (OMS GHE 2023, taxa calculada pela LAIFT) sai com aviso de que não se compara direto com o SIM.
 
+## Cálculo e preparo e lista dos 200 (13/12/2026)
+- Seção de aprendizado gerada de conhecimento/biblioteca/calculo-preparo (6 blocos). NÃO revisada: PR em rascunho até enfermeiro ou farmacêutico revisar e o dono aprovar.
+- 200-MAIS-COMERCIALIZADOS.md: embalagens comercializadas em 2025 (CMED), não pessoas. Ainda não usado na tela.
+
