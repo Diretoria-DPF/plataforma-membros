@@ -17,7 +17,7 @@
 
   function semAcento(s) { return String(s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase(); }
   var SAIS = /\b(cloridrato|besilato|maleato|sulfato|fosfato|succinato|tartarato|hemifumarato|fumarato|propionato|dipropionato|potassic[oa]|sodic[oa]|humana|de|da|do)\b/g;
-  function chave(s) { return semAcento(s).replace(SAIS, ' ').replace(/\s+/g, ' ').trim(); }
+  function chave(s) { return semAcento(s).replace(SAIS, ' ').replace(/\s+/g, ' ').replace(/ ?\+ ?/g, '+').trim(); }
 
   function ler(nome) {
     return root.fetch('dados/' + nome, { credentials: 'same-origin' }).then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; });
@@ -26,7 +26,7 @@
     memoria = memoria || Promise.all([ler('anvisa.json'), ler('fotos.json'), ler('embalagens.json')]).then(function (r) {
       var paginas = {};
       Object.keys(r[2] || {}).forEach(function (n) { paginas[chave(n)] = r[2][n]; });
-      return { anvisa: r[0], fotos: r[1] || {}, paginas: paginas };
+      return { anvisa: r[0], fotos: r[1] || {}, paginas: paginas, nomesComLink: Object.keys(r[2] || {}) };
     });
     return memoria;
   }
@@ -134,9 +134,11 @@
   function filtrar(dados, consulta) {
     var q = semAcento(consulta).trim();
     var todas = ((dados.anvisa && dados.anvisa.substancias) || []).slice();
-    // Substâncias que têm foto, mas não estão na lista dos protocolos (ex.: levotiroxina).
+    // Substâncias com foto ou link, mas fora da lista dos protocolos (ex.: levotiroxina).
     var tem = todas.map(function (s) { return chave(s.nome); });
-    Object.keys(dados.fotos).forEach(function (k) { if (tem.indexOf(k) < 0) todas.push({ nome: titulo(k.slice(0, 1)) + k.slice(1) }); });
+    dados.nomesComLink.concat(Object.keys(dados.fotos).map(function (k) { return k.charAt(0).toUpperCase() + k.slice(1); })).forEach(function (n) {
+      if (tem.indexOf(chave(n)) < 0) { tem.push(chave(n)); todas.push({ nome: n }); }
+    });
     // Sem busca, quem tem foto aparece primeiro.
     if (!q) return todas.slice().sort(function (a, b) { return (dados.fotos[chave(b.nome)] ? 1 : 0) - (dados.fotos[chave(a.nome)] ? 1 : 0); });
     return todas.filter(function (s) { return [s.nome].concat(marcas(s)).some(function (n) { return semAcento(n).indexOf(q) >= 0; }); });

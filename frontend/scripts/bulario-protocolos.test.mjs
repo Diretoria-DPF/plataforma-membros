@@ -67,3 +67,14 @@ test('reconhecer: dados da Anvisa com nomes de caixa e fotos só com autor, lice
     }
   }
 });
+
+test('fotos reais: só links https de página, sem imagem copiada nem rastreador', () => {
+  const paginas = JSON.parse(fs.readFileSync(new URL('../modulos/bulario/dados/embalagens.json', import.meta.url), 'utf8'));
+  for (const [nome, lista] of Object.entries(paginas)) {
+    for (const x of lista) {
+      assert.ok(x.produto && /^https:\/\//.test(x.pagina), nome);
+      assert.doesNotMatch(x.pagina, /utm_|gclid|\.(jpe?g|png|webp)(\?|$)/i, nome);
+      assert.ok(['fabricante', 'farmacia'].includes(x.origem), nome);
+    }
+  }
+});
