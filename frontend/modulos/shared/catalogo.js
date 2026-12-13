@@ -27,7 +27,7 @@
       desc: 'Corpo humano 3D, farmacocinética visual e vias metabólicas.', tags: ['Simulação PK', 'Atlas 3D'] },
     // Módulos nativos (29/11/2026): cada um com pasta própria em modulos/<id>/, identidade e tokens da LAIFT (conteúdo em rascunho até revisão).
     { id: 'bulario', stat: 'bulario', icon: '📖', name: 'Bulário', path: 'modulos/bulario/index.html', subBase: 'Fichas de medicamentos', context: 'pharma',
-      desc: 'Biblioteca de 18 fichas educativas, com busca e filtros por classe, parte do corpo e condição.', tags: ['Fichas', 'Filtros'] },
+      desc: 'Fichas de medicamentos, reconhecimento pela caixa, tratamentos por condição e comparação.', tags: ['Fichas', 'Reconhecer', 'Tratamentos'] },
     { id: 'saude', stat: 'saude', icon: '🏥', name: 'Saúde', path: 'modulos/saude/index.html', subBase: 'Guias e atalhos oficiais', context: 'learn',
       desc: 'Atalhos oficiais (Meu SUS Digital, ANS, 136, 192, 188), guias da consulta e do exame e lembretes só no aparelho.', tags: ['Guias', 'Lembretes'] },
     { id: 'laminas', stat: 'laminas', icon: '🔬', name: 'Microscópio', path: 'modulos/microscopio/index.html', subBase: 'Identificar células com a Guia', context: 'lab',
