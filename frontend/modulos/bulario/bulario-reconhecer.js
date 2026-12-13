@@ -4,7 +4,8 @@
  * Licença proprietária: ver LICENSE na raiz do repositório.
  */
 // Reconhecer um medicamento pelo nome escrito na caixa: nomes registrados na Anvisa, desenho da caixa de marca e da
-// caixa de genérico (faixa amarela com G) e, quando houver, foto com licença em dados/fotos.json. Só DOM seguro.
+// caixa de genérico (faixa amarela com G), link para a foto real no site de quem vende ou fabrica
+// (dados/embalagens.json) e, quando houver, foto com licença em dados/fotos.json. Só DOM seguro.
 (function (root) {
   'use strict';
 
@@ -22,7 +23,11 @@
     return root.fetch('dados/' + nome, { credentials: 'same-origin' }).then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; });
   }
   function carregar() {
-    memoria = memoria || Promise.all([ler('anvisa.json'), ler('fotos.json')]).then(function (r) { return { anvisa: r[0], fotos: r[1] || {} }; });
+    memoria = memoria || Promise.all([ler('anvisa.json'), ler('fotos.json'), ler('embalagens.json')]).then(function (r) {
+      var paginas = {};
+      Object.keys(r[2] || {}).forEach(function (n) { paginas[chave(n)] = r[2][n]; });
+      return { anvisa: r[0], fotos: r[1] || {}, paginas: paginas };
+    });
     return memoria;
   }
 
@@ -68,6 +73,23 @@
     return a;
   }
 
+  // Fotos reais ficam no site de origem: aqui vai só o link, um por página.
+  function fotosReais(dados, nome) {
+    var itens = (dados.paginas[chave(nome)] || []).filter(function (x) { return /^https:\/\//.test(x.pagina || ''); });
+    if (!itens.length) return null;
+    var bloco = el('div', 'bu-reais');
+    bloco.appendChild(el('strong', '', 'Ver a foto da caixa real:'));
+    var ul = el('ul', 'bu-lista');
+    itens.forEach(function (x) {
+      var li = el('li');
+      li.appendChild(externo(x.pagina, x.produto + (x.fabricante ? ' (' + x.fabricante + ')' : '')));
+      li.appendChild(el('span', 'lm-mini bu-fonte', x.origem === 'fabricante' ? 'no site do fabricante' : 'no site de uma farmácia; não é indicação de compra'));
+      ul.appendChild(li);
+    });
+    bloco.appendChild(ul);
+    return bloco;
+  }
+
   function figura(conteudo, legenda) {
     var f = el('figure', 'bu-rec-fig');
     f.appendChild(conteudo);
@@ -75,10 +97,10 @@
     return f;
   }
 
-  function fotosDe(dados, s) {
-    return (dados.fotos[chave(s.nome)] || []).filter(function (x) { return /^fotos\/[\w.-]+\.(jpe?g|png|webp)$/.test(x.arquivo || ''); }).map(function (x) {
+  function fotosDe(dados, nome) {
+    return (dados.fotos[chave(nome)] || []).filter(function (x) { return /^fotos\/[\w.-]+\.(jpe?g|png|webp)$/.test(x.arquivo || ''); }).map(function (x) {
       var img = el('img', 'bu-rec-foto');
-      img.src = 'dados/' + x.arquivo; img.alt = x.legenda || ('Foto de ' + s.nome); img.loading = 'lazy';
+      img.src = 'dados/' + x.arquivo; img.alt = 'Foto de embalagem de ' + nome + '. ' + (x.legenda || ''); img.loading = 'lazy';
       var f = figura(img, [x.legenda, 'Foto: ' + x.autor, x.licenca].filter(Boolean).join(' · '));
       if (/^https:\/\//.test(x.pagina || '')) f.appendChild(externo(x.pagina, 'Ver a origem da foto'));
       return f;
@@ -92,7 +114,7 @@
     var achado = termo ? nomes.filter(function (n) { return semAcento(n).indexOf(termo) >= 0; })[0] : null;
     var principal = achado || nomes[0];
     li.appendChild(el('h3', 'bu-nome', s.nome));
-    var fotos = fotosDe(dados, s);
+    var fotos = fotosDe(dados, s.nome);
     fotos.forEach(function (f) { li.appendChild(f); });
     var par = el('div', 'bu-par');
     if (principal) par.appendChild(figura(caixa(principal, s.nome, false), 'Caixa com nome de marca'));
@@ -103,14 +125,20 @@
     p.appendChild(doc.createTextNode(nomes.length ? nomes.slice(0, 20).map(titulo).join(', ') + (nomes.length > 20 ? ' e outros' : '') : 'só o nome da substância.'));
     li.appendChild(p);
     if ((s.condicoes || []).length) li.appendChild(el('p', 'lm-mini', 'Citada nos protocolos para: ' + s.condicoes.join(', ')));
-    li.appendChild(externo('https://www.google.com/search?tbm=isch&q=' + encodeURIComponent('caixa ' + (principal || '') + ' ' + s.nome), 'Ver fotos da embalagem (busca de imagens, fora da LAIFT)'));
+    var reais = fotosReais(dados, s.nome);
+    if (reais) li.appendChild(reais);
+    li.appendChild(externo('https://www.google.com/search?tbm=isch&q=' + encodeURIComponent('caixa ' + (principal || '') + ' ' + s.nome), 'Mais fotos (busca de imagens, fora da LAIFT)'));
     return li;
   }
 
   function filtrar(dados, consulta) {
     var q = semAcento(consulta).trim();
-    var todas = (dados.anvisa && dados.anvisa.substancias) || [];
-    if (!q) return todas;
+    var todas = ((dados.anvisa && dados.anvisa.substancias) || []).slice();
+    // Substâncias que têm foto, mas não estão na lista dos protocolos (ex.: levotiroxina).
+    var tem = todas.map(function (s) { return chave(s.nome); });
+    Object.keys(dados.fotos).forEach(function (k) { if (tem.indexOf(k) < 0) todas.push({ nome: titulo(k.slice(0, 1)) + k.slice(1) }); });
+    // Sem busca, quem tem foto aparece primeiro.
+    if (!q) return todas.slice().sort(function (a, b) { return (dados.fotos[chave(b.nome)] ? 1 : 0) - (dados.fotos[chave(a.nome)] ? 1 : 0); });
     return todas.filter(function (s) { return [s.nome].concat(marcas(s)).some(function (n) { return semAcento(n).indexOf(q) >= 0; }); });
   }
 
@@ -155,6 +183,15 @@
 
   root.LaiftBularioReconhecer = {
     abrir: abrir, carregar: carregar,
+    // Fotos com licença e links para fotos, das substâncias de uma ficha.
+    fotosDaFicha: function (dados, principios) {
+      var nome = principios.join('+');
+      var bloco = el('div', 'bu-reais');
+      if (principios.length === 1) fotosDe(dados, nome).forEach(function (f) { bloco.appendChild(f); });
+      var links = principios.length ? fotosReais(dados, principios.map(chave).join('+')) : null;
+      if (links) bloco.appendChild(links);
+      return bloco.childNodes.length ? bloco : null;
+    },
     // Nomes de caixa das substâncias de uma ficha (uma só substância).
     nomesDeCaixa: function (dados, principios) {
       var s = principios.length === 1 ? achar(dados, principios[0]) : null;

@@ -357,6 +357,12 @@
     var fig = el('figure', 'bu-ficha-emb');
     var tipos = B.variacoes(f);
     var quadro = el('div');
+    var reais = el('div');
+    var R = root.LaiftBularioReconhecer;
+    if (R) R.carregar().then(function (d) {
+      var bloco = R.fotosDaFicha(d, B.principios(f.id));
+      if (bloco) reais.appendChild(bloco);
+    });
     var legenda = el('figcaption', 'lm-mini');
     var botoes = el('div', 'lm-grupo-botoes');
     botoes.setAttribute('role', 'group');
@@ -373,6 +379,7 @@
     });
     fig.appendChild(quadro); fig.appendChild(botoes); fig.appendChild(legenda);
     fig.appendChild(linkExterno('https://www.google.com/search?tbm=isch&q=' + encodeURIComponent('caixa remédio ' + f.nome), 'Ver embalagens reais (busca de imagens, fora da LAIFT)'));
+    fig.appendChild(reais);
     mostrar(tipos[0]);
     var lado = el('div', 'bu-ficha-lado');
     lado.appendChild(el('span', 'lm-etiqueta', item ? item.classe_nome : f.classe));
