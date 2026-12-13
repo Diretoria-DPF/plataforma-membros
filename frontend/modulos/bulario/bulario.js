@@ -104,8 +104,21 @@
     var trat = root.LaiftBularioTratamentos ? M.botao('Tratamentos por condição', 'lm-btn-sec', function () { root.LaiftBularioTratamentos.abrir(app, biblioteca); }) : null;
     var comp = root.LaiftBularioComparar ? M.botao('Comparar medicamentos', 'lm-btn-sec', function () { root.LaiftBularioComparar.abrir(app, biblioteca); }) : null;
     var rec = root.LaiftBularioReconhecer ? M.botao('Reconhecer pela caixa', 'lm-btn-sec', function () { root.LaiftBularioReconhecer.abrir(app, biblioteca); }) : null;
-    var atalhos = el('div', 'lm-grupo-botoes');
-    [rec, trat, comp].forEach(function (n) { if (n) atalhos.appendChild(n); });
+    // Trilha "Comece aqui": a ordem sugerida de uso. Não grava progresso.
+    var atalhos = el('nav', 'lm-secao bu-trilha');
+    atalhos.setAttribute('aria-label', 'Comece aqui');
+    atalhos.appendChild(el('h2', 'bu-nome', 'Comece aqui'));
+    var passos = el('ol', 'bu-trilha-passos');
+    [[rec, 'Tem uma caixa na mão? Descubra qual é a substância.'],
+      [null, 'Leia a ficha do medicamento, logo abaixo.'],
+      [trat, 'Entenda a condição, do básico aos estudos.'],
+      [comp, 'Compare duas substâncias lado a lado.']].forEach(function (x) {
+      var li = el('li');
+      li.appendChild(el('span', 'bu-texto', x[1]));
+      if (x[0]) li.appendChild(x[0]);
+      passos.appendChild(li);
+    });
+    atalhos.appendChild(passos);
     var sec = el('section', 'lm-secao');
     sec.setAttribute('aria-label', 'Fichas de medicamentos');
     sec.appendChild(form);

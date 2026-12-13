@@ -43,3 +43,17 @@ O dono pediu usar fotos de lojas e farmácias por estarem "disponíveis na rede"
 - Trilha "Comece aqui" com progresso, favoritos, link por ficha e materiais de divulgação.
 - Notícias por país: o serviço limita os pedidos; repetir em outro dia.
 - Extrator: confirmar a NVIDIA numa coleta de verdade; a cota gratuita da Cloudflare é diária.
+
+## Publicação (13/12/2026)
+- PR 305 aprovado pelo dono e publicado. A tela de entrada se chama "Fichas de medicamentos".
+- Links de fotos: só os 9 que mostram foto real (ver FABRICANTES.md).
+- Trilha "Comece aqui" feita sem gravar progresso, só no local (branch feat/bulario-trilha), aguardando aprovação.
+
+### Depende do dono
+- Revisão por farmacêutico (textos, doses, regra da Anvisa para foto de remédio com receita).
+- Fotos das caixas brasileiras: liga fotografa, ou enviar o pedido de autorização aos laboratórios.
+- Fonte de consumo para os "200 mais usados".
+- Favoritos e progresso: exigem guardar dados no aparelho; decidir se vale.
+- Link compartilhável por ficha: exige mexer na navegação da plataforma.
+- Materiais de divulgação (Instagram, blog, e-mail): envio só com OK.
+
