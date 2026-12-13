@@ -9,6 +9,16 @@ if (!SAIDA) throw new Error('informe a pasta de saída');
 const SO = process.argv.slice(3);
 const ALVO = 25, MAX_NOTICIAS = 15;
 const DOENCAS = '(hypertension OR diabetes OR cholesterol OR depression OR asthma OR "back pain")';
+const TEMAS = ['hypertension', 'diabetes', 'dyslipidemia', 'depression', 'asthma', '"back pain"', 'COPD', '"heart failure"', '"chronic kidney disease"', 'osteoporosis', '"rheumatoid arthritis"', 'obesity', 'smoking', 'epilepsy', '"coronary artery disease"'];
+const RODADA = 2;
+// Nomes que a OMS usa de um jeito e as afiliações ou o GDELT escrevem de outro. O primeiro vale para as notícias.
+const APELIDOS = {
+  USA: ['United States', 'USA'], GBR: ['United Kingdom', 'UK'], VNM: ['Vietnam', 'Viet Nam'], TUR: ['Turkey', 'Turkiye'], IRN: ['Iran'], RUS: ['Russia', 'Russian Federation'],
+  KOR: ['South Korea', 'Korea'], PRK: ['North Korea'], VEN: ['Venezuela'], BOL: ['Bolivia'], TZA: ['Tanzania'], SYR: ['Syria'], LAO: ['Laos'], MDA: ['Moldova'],
+  CIV: ["Cote d'Ivoire", 'Ivory Coast'], COD: ['Democratic Republic of the Congo'], CZE: ['Czech Republic', 'Czechia'], NLD: ['Netherlands'], PSE: ['Palestine'],
+  CPV: ['Cape Verde', 'Cabo Verde'], SWZ: ['Eswatini', 'Swaziland'], MKD: ['North Macedonia', 'Macedonia'], BRN: ['Brunei'], FSM: ['Micronesia'],
+};
+const nomes = (p) => APELIDOS[p.Code] || [p.Title];
 const INDICADORES = { expectativa_de_vida: 'WHOSIS_000001', hipertensao_prevalencia: 'NCD_HYP_PREVALENCE_A', diabetes_prevalencia: 'NCD_DIABETES_PREVALENCE_AGESTD' };
 const espera = (ms) => new Promise((r) => setTimeout(r, ms));
 
@@ -27,7 +37,7 @@ async function json(url, tentativas = 3) {
 const q = encodeURIComponent;
 let ultimaGdelt = 0;
 async function noticias(nome) {
-  await espera(Math.max(0, 11000 - (Date.now() - ultimaGdelt))); // o GDELT pede 1 consulta a cada 5 s
+  await espera(Math.max(0, 20000 - (Date.now() - ultimaGdelt))); // o GDELT pede 1 consulta a cada 5 s
   const pais = nome.normalize('NFD').replace(/[^a-zA-Z]/g, '').toLowerCase();
   const r = await json(`https://api.gdeltproject.org/api/v2/doc/doc?query=${q(`${DOENCAS} sourcecountry:${pais}`)}&mode=artlist&maxrecords=60&sort=datedesc&timespan=3m&format=json`);
   ultimaGdelt = Date.now();
@@ -42,11 +52,28 @@ async function noticias(nome) {
   return { itens };
 }
 
-async function literatura(nome, quantos) {
-  const consulta = `AFF:"${nome}" AND (TITLE:guideline OR TITLE:guidelines OR TITLE:consensus OR TITLE:protocol OR PUB_TYPE:"systematic review") AND (TITLE:hypertension OR TITLE:diabetes OR TITLE:dyslipidemia OR TITLE:depression OR TITLE:asthma OR TITLE:"back pain") AND FIRST_PDATE:[2019-01-01 TO 2026-12-31]`;
+async function consultar(consulta, quantos) {
   const r = await json(`https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=${q(consulta)}&format=json&resultType=lite&pageSize=${quantos}`);
   if (r.erro) return { itens: [], erro: r.erro };
-  return { itens: (r.dados.resultList?.result || []).map((a) => ({ tipo: 'artigo', titulo: a.title, url: a.doi ? `https://doi.org/${a.doi}` : `https://europepmc.org/article/${a.source}/${a.id}`, data: a.firstPublicationDate || String(a.pubYear), origem: a.journalTitle || a.source, classe: a.pubType })) };
+  return { itens: (r.dados.resultList?.result || []).map((a) => ({ tipo: 'artigo', titulo: a.title, url: a.doi ? `https://doi.org/${a.doi}` : `https://europepmc.org/article/${a.source}/${a.id}`, data: a.firstPublicationDate || String(a.pubYear), origem: a.journalTitle || a.source || 'Europe PMC', classe: a.pubType })) };
+}
+
+// Primeiro diretrizes e revisões; se faltar, amplia para outros estudos sobre os temas (autor ou título do país).
+async function literatura(lista, quantos) {
+  const aff = lista.map((n) => `AFF:"${n}"`).join(' OR '), tit = lista.map((n) => `TITLE:"${n}"`).join(' OR ');
+  const temas = TEMAS.map((t) => `TITLE:${t}`).join(' OR ');
+  const periodo = 'FIRST_PDATE:[2019-01-01 TO 2026-12-31]';
+  const vistos = new Set(), itens = [];
+  const juntar = (r) => r.itens.forEach((x) => { const k = (x.titulo || '').toLowerCase(); if (k && !vistos.has(k) && itens.length < quantos) { vistos.add(k); itens.push(x); } });
+  const um = await consultar(`(${aff}) AND (TITLE:guideline OR TITLE:guidelines OR TITLE:consensus OR TITLE:protocol OR PUB_TYPE:"systematic review") AND (${temas}) AND ${periodo}`, quantos);
+  juntar(um);
+  let erro = um.erro;
+  if (itens.length < quantos) {
+    const dois = await consultar(`((${tit}) AND (${temas}) AND ${periodo}) OR ((${aff}) AND (TITLE:treatment OR TITLE:management OR TITLE:prevalence) AND (${temas}) AND ${periodo})`, quantos);
+    juntar(dois);
+    erro = erro || dois.erro;
+  }
+  return { itens, erro };
 }
 
 async function indicadores() {
@@ -74,13 +101,15 @@ let n = 0;
 for (const p of paises) {
   n++;
   const arq = path.join(SAIDA, 'paises', `${p.Code}.json`);
-  if (fs.existsSync(arq) && !JSON.parse(fs.readFileSync(arq, 'utf8')).erros.length) continue;
-  const not = await noticias(p.Title);
-  const lit = await literatura(p.Title, ALVO - not.itens.length);
+  const antes = fs.existsSync(arq) ? JSON.parse(fs.readFileSync(arq, 'utf8')) : null;
+  if (antes && !antes.erros.length && (antes.rodada === RODADA || antes.total >= ALVO)) continue;
+  const tidas = (antes?.fontes || []).filter((f) => f.tipo === 'noticia');
+  const not = tidas.length ? { itens: tidas } : await noticias(nomes(p)[0]);
+  const lit = await literatura(nomes(p), ALVO - not.itens.length);
   const fontes = [...not.itens, ...lit.itens];
   const erros = [not.erro && `noticias: ${not.erro}`, lit.erro && `literatura: ${lit.erro}`].filter(Boolean);
   const indic = Object.fromEntries(Object.entries(ind).filter(([, m]) => m[p.Code]).map(([k, m]) => [k, m[p.Code]]));
-  fs.writeFileSync(arq, JSON.stringify({ iso3: p.Code, nome: p.Title, regiao: p.ParentTitle, coletadoEm: new Date().toISOString(), total: fontes.length, indicadores: indic, erros, fontes }, null, 1));
+  fs.writeFileSync(arq, JSON.stringify({ iso3: p.Code, nome: p.Title, regiao: p.ParentTitle, coletadoEm: new Date().toISOString(), rodada: RODADA, total: fontes.length, indicadores: indic, erros, fontes }, null, 1));
   console.log(`${n}/${paises.length} ${p.Code} noticias=${not.itens.length} artigos=${lit.itens.length}${erros.length ? ' ERRO ' + erros.join(' | ') : ''}`);
 }
 
