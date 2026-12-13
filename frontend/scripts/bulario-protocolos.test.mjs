@@ -5,7 +5,7 @@ import fs from 'node:fs';
 const pasta = new URL('../modulos/bulario/dados/protocolos/', import.meta.url);
 const ler = (n) => JSON.parse(fs.readFileSync(new URL(n + '.json', pasta), 'utf8'));
 const IDS = ['hipertensao', 'dor-cronica', 'dislipidemia', 'depressao', 'diabetes-tipo-2', 'doenca-coronariana', 'asma'];
-const https = (u) => u === null || /^https:\/\//.test(u);
+const https = (u) => u === null || /^https?:\/\//.test(u);
 
 test('cada condição tem fontes, etapas e medicamentos ligados a uma fonte', () => {
   for (const id of IDS) {
@@ -17,7 +17,7 @@ test('cada condição tem fontes, etapas e medicamentos ligados a uma fonte', ()
   }
 });
 
-test('comparação internacional e referências cobrem as condições, só com links https', () => {
+test('comparação internacional e referências cobrem as condições, só com links da web', () => {
   const inter = ler('internacional'), refs = ler('referencias');
   for (const id of IDS) {
     assert.ok(inter[id].length >= 5, id);

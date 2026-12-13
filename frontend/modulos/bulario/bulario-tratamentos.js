@@ -28,7 +28,7 @@
   }
 
   function link(url, texto) {
-    if (!/^https:\/\//.test(String(url || ''))) return el('span', '', texto);
+    if (!/^https?:\/\//.test(String(url || ''))) return el('span', '', texto);
     var a = el('a', 'bu-link', texto);
     a.href = url; a.target = '_blank'; a.rel = 'noopener noreferrer';
     return a;
