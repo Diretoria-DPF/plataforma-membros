@@ -4,6 +4,7 @@
  * Licença proprietária: ver LICENSE na raiz do repositório.
  */
 // Bulário v2: busca ampliada, ordenação, variações de embalagem, produtos relacionados e partes da bula.
+import fs from 'node:fs';
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { createRequire } from 'node:module';
@@ -44,4 +45,33 @@ test('partes da bula: as redigidas apontam para seções existentes; as demais f
   const redigidas = Bul.PARTES.filter((p) => p.de).map((p) => p.de);
   assert.deepEqual([...redigidas].sort(), [...Bul.SECOES].sort());
   assert.deepEqual(Bul.PARTES.filter((p) => !p.de).map((p) => p.id), ['composicao', 'contraindicacoes', 'reacoes', 'interacoes']);
+});
+
+test('favoritas e progresso: só no aparelho, só identificadores, apagáveis', () => {
+  const guardado = {};
+  globalThis.localStorage = {
+    getItem: (k) => (k in guardado ? guardado[k] : null),
+    setItem: (k, v) => { guardado[k] = String(v); },
+    removeItem: (k) => { delete guardado[k]; },
+  };
+  const G = createRequire(import.meta.url)('../modulos/bulario/bulario-guardados.js');
+  G.apagar();
+  assert.equal(G.alternar('losartana'), true);
+  G.marcarVista('losartana');
+  G.marcarVista('losartana');
+  G.marcarVista('<script>');
+  assert.deepEqual(JSON.parse(guardado[G.CHAVE]), { favoritas: ['losartana'], vistas: ['losartana'] });
+  assert.equal(G.quantas(['losartana', 'enalapril']), 1);
+  assert.equal(G.alternar('losartana'), false);
+  G.apagar();
+  assert.equal(guardado[G.CHAVE], undefined);
+  assert.equal(G.temDados(), false);
+  delete globalThis.localStorage;
+});
+
+test('link por ficha: a plataforma abre #bula=<id> e o módulo lê #ficha=<id>', () => {
+  const ler = (p) => fs.readFileSync(new URL('../' + p, import.meta.url), 'utf8');
+  assert.match(ler('app.js'), /#bula=/);
+  assert.match(ler('learning.js'), /openBulaLink/);
+  assert.match(ler('modulos/bulario/bulario.js'), /#ficha=/);
 });

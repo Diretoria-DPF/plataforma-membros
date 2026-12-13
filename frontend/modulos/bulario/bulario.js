@@ -5,7 +5,8 @@
  */
 // Tela do Bulário: biblioteca das fichas (busca e filtros por classe, parte do corpo e condição, "como funciona") e a
 // ficha detalhada (para que serve, como usar, cuidados, guardar, descartar; linguagem simples ou técnica; termos
-// explicáveis; embalagem ilustrada fictícia e analogias). Regras em bulario-core.js. Nada é gravado nem enviado.
+// explicáveis; embalagem ilustrada fictícia e analogias). Regras em bulario-core.js. Favoritas e progresso ficam só no
+// aparelho (bulario-guardados.js); nada é enviado. Cada ficha tem link próprio (#bula=<id> na plataforma).
 // Só DOM seguro (createElement e textContent).
 (function (root) {
   'use strict';
@@ -21,6 +22,7 @@
   var nivel = 'simples';
   var rolagemLista = 0;
   var fichaAtual = null;
+  var soFavoritas = false;
 
   // ------------------------------------------------------------ biblioteca
   function seletor(chave, lista, rotuloTodos, aoMudar) {
@@ -37,6 +39,9 @@
     var topo = el('div', 'bu-item-topo');
     topo.appendChild(el('h2', 'bu-nome', i.nome));
     topo.appendChild(el('span', 'lm-etiqueta', i.classe_nome));
+    var G = root.LaiftBularioGuardados;
+    if (G && G.favorita(i.id)) topo.appendChild(el('span', 'lm-etiqueta', '★ Favorita'));
+    if (G && G.vista(i.id)) topo.appendChild(el('span', 'lm-mini', '✓ já aberta'));
     var chips = el('ul', 'bu-chips');
     chips.setAttribute('aria-label', 'Parte do corpo e condições');
     chips.appendChild(el('li', 'bu-chip bu-chip-sistema', i.sistema_nome));
@@ -72,10 +77,11 @@
     var grade = el('ul', 'bu-grade');
 
     function listar() {
-      var achados = B.filtrar(filtros);
+      var G = root.LaiftBularioGuardados;
+      var achados = B.filtrar(filtros).filter(function (i) { return !soFavoritas || !G || G.favorita(i.id); });
       contagem.textContent = achados.length + ' de ' + B.TOTAL + ' medicamentos';
       M.limpar(grade);
-      if (!achados.length) grade.appendChild(el('li', 'bu-vazio', 'Nenhum medicamento encontrado. Tente outro nome ou limpe os filtros.'));
+      if (!achados.length) grade.appendChild(el('li', 'bu-vazio', soFavoritas ? 'Nenhuma favorita aqui. Abra uma ficha e toque em "Favoritar".' : 'Nenhum medicamento encontrado. Tente outro nome ou limpe os filtros.'));
       achados.forEach(function (i) { grade.appendChild(cartao(i)); });
     }
 
@@ -90,21 +96,29 @@
     busca.addEventListener('input', function () { filtros.busca = busca.value; listar(); });
     var limpar = M.botao('Limpar filtros', 'lm-btn-sec', function () {
       filtros = { busca: '', classe: '', sistema: '', condicao: '', ordem: filtros.ordem };
+      soFavoritas = false;
+      if (fav) fav.setAttribute('aria-pressed', 'false');
       busca.value = ''; sClasse.value = ''; sSistema.value = ''; sCond.value = '';
       listar();
       busca.focus();
     });
+    var fav = root.LaiftBularioGuardados ? M.botao('Só favoritas', 'lm-btn-sec bu-favoritas', function () {
+      soFavoritas = !soFavoritas;
+      fav.setAttribute('aria-pressed', String(soFavoritas));
+      listar();
+    }) : null;
+    if (fav) fav.setAttribute('aria-pressed', String(soFavoritas));
     var form = el('form', 'bu-filtros');
     form.setAttribute('role', 'search');
     form.setAttribute('aria-label', 'Filtros do bulário');
     form.addEventListener('submit', function (e) { e.preventDefault(); });
-    [M.campo('Buscar por nome, substância, classe ou condição', busca), M.campo('Ordenar por', sOrdem), M.campo('Classe farmacológica', sClasse), M.campo('Parte do corpo', sSistema), M.campo('Condição', sCond), limpar]
-      .forEach(function (n) { form.appendChild(n); });
+    [M.campo('Buscar por nome, substância, classe ou condição', busca), M.campo('Ordenar por', sOrdem), M.campo('Classe farmacológica', sClasse), M.campo('Parte do corpo', sSistema), M.campo('Condição', sCond), fav, limpar]
+      .forEach(function (n) { if (n) form.appendChild(n); });
 
     var trat = root.LaiftBularioTratamentos ? M.botao('Tratamentos por condição', 'lm-btn-sec', function () { root.LaiftBularioTratamentos.abrir(app, biblioteca); }) : null;
     var comp = root.LaiftBularioComparar ? M.botao('Comparar medicamentos', 'lm-btn-sec', function () { root.LaiftBularioComparar.abrir(app, biblioteca); }) : null;
     var rec = root.LaiftBularioReconhecer ? M.botao('Reconhecer pela caixa', 'lm-btn-sec', function () { root.LaiftBularioReconhecer.abrir(app, biblioteca); }) : null;
-    // Trilha "Comece aqui": a ordem sugerida de uso. Não grava progresso.
+    // Trilha "Comece aqui": a ordem sugerida de uso, com o progresso guardado só no aparelho.
     var atalhos = el('nav', 'lm-secao bu-trilha');
     atalhos.setAttribute('aria-label', 'Comece aqui');
     atalhos.appendChild(el('h2', 'bu-nome', 'Comece aqui'));
@@ -119,6 +133,12 @@
       passos.appendChild(li);
     });
     atalhos.appendChild(passos);
+    var G = root.LaiftBularioGuardados;
+    if (G) {
+      var ids = B.itens().map(function (i) { return i.id; });
+      atalhos.appendChild(el('p', 'lm-mini bu-progresso', 'Você já abriu ' + G.quantas(ids) + ' de ' + ids.length + ' fichas. Isso e as favoritas ficam só neste aparelho.'));
+      if (G.temDados()) atalhos.appendChild(M.botao('Apagar favoritas e progresso', 'lm-btn-sec bu-apagar', function () { G.apagar(); soFavoritas = false; biblioteca(); }));
+    }
     var sec = el('section', 'lm-secao');
     sec.setAttribute('aria-label', 'Fichas de medicamentos');
     sec.appendChild(form);
@@ -309,13 +329,51 @@
     return l;
   }
 
+  // Link compartilhável: a plataforma abre a ficha a partir de /#bula=<id> (depois do login).
+  function enderecoDaFicha(id) { return root.location.origin + '/#bula=' + id; }
+  function copiarLink(id, aviso) {
+    var url = enderecoDaFicha(id);
+    function mostrar() {
+      var campo = el('input');
+      campo.type = 'text'; campo.readOnly = true; campo.value = url;
+      campo.setAttribute('aria-label', 'Link desta ficha');
+      M.substituir(aviso, [doc.createTextNode('Copie o link: '), campo]);
+      campo.select();
+    }
+    var area = root.navigator && root.navigator.clipboard;
+    if (!area || !area.writeText) { mostrar(); return; }
+    area.writeText(url).then(function () { aviso.textContent = 'Link copiado. Quem abrir precisa entrar na plataforma.'; }, mostrar);
+  }
+  function limparLink() {
+    if (root.location.hash && root.history && root.history.replaceState) root.history.replaceState(null, '', root.location.pathname + root.location.search);
+  }
+  function fichaDoEndereco() {
+    var m = /^#ficha=([a-z0-9_-]{1,60})$/.exec(root.location.hash || '');
+    return m && B.ficha(m[1]) ? m[1] : null;
+  }
+
   function abrirFicha(id) {
     var f = B.ficha(id);
     if (!f) return;
     rolagemLista = root.scrollY || 0;
     fichaAtual = id;
     var item = B.itens().filter(function (i) { return i.id === id; })[0];
-    var voltar = M.botao('← Voltar ao Bulário', 'lm-btn-sec bu-voltar', function () { biblioteca(id); });
+    var voltar = M.botao('← Voltar ao Bulário', 'lm-btn-sec bu-voltar', function () { limparLink(); biblioteca(id); });
+    var acoes = el('div', 'lm-grupo-botoes');
+    var G = root.LaiftBularioGuardados;
+    if (G) {
+      G.marcarVista(id);
+      var estrela = M.botao('', 'lm-btn-sec bu-favoritar', function () { G.alternar(id); rotular(); });
+      var rotular = function () {
+        estrela.textContent = G.favorita(id) ? '★ Favorita' : '☆ Favoritar';
+        estrela.setAttribute('aria-pressed', String(G.favorita(id)));
+      };
+      rotular();
+      acoes.appendChild(estrela);
+    }
+    var aviso = el('p', 'lm-status bu-link-aviso');
+    aviso.setAttribute('role', 'status');
+    acoes.appendChild(M.botao('Copiar link desta ficha', 'lm-btn-sec bu-copiar', function () { copiarLink(id, aviso); }));
     var corpo = el('div', 'bu-corpo');
     var seletorNivel = el('div', 'lm-grupo-botoes');
     seletorNivel.setAttribute('role', 'group');
@@ -415,6 +473,8 @@
     h.id = 'bu-ficha-titulo';
     h.tabIndex = -1;
     art.appendChild(h);
+    art.appendChild(acoes);
+    art.appendChild(aviso);
     art.appendChild(cab);
     art.appendChild(corpo);
     var analogias = B.analogiasDa(f);
@@ -444,9 +504,11 @@
   }
 
   doc.addEventListener('keydown', function (e) {
-    if (e.key === 'Escape' && fichaAtual) biblioteca(fichaAtual);
+    if (e.key === 'Escape' && fichaAtual) { limparLink(); biblioteca(fichaAtual); }
   });
 
   root.LaiftBularioTela = { abrirFicha: abrirFicha, biblioteca: biblioteca };
+  root.addEventListener('hashchange', function () { var id = fichaDoEndereco(); if (id) abrirFicha(id); });
   biblioteca();
+  if (fichaDoEndereco()) abrirFicha(fichaDoEndereco());
 })(typeof window !== 'undefined' ? window : globalThis);
