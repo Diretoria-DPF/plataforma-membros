@@ -4,6 +4,7 @@
  * Licença proprietária: ver LICENSE na raiz do repositório.
  */
 // Bulário v2: busca ampliada, ordenação, variações de embalagem, produtos relacionados e partes da bula.
+import fs from 'node:fs';
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { createRequire } from 'node:module';
@@ -45,3 +46,60 @@ test('partes da bula: as redigidas apontam para seções existentes; as demais f
   assert.deepEqual([...redigidas].sort(), [...Bul.SECOES].sort());
   assert.deepEqual(Bul.PARTES.filter((p) => !p.de).map((p) => p.id), ['composicao', 'contraindicacoes', 'reacoes', 'interacoes']);
 });
+
+test('favoritas e progresso: só no aparelho, só identificadores, apagáveis', () => {
+  const guardado = {};
+  globalThis.localStorage = {
+    getItem: (k) => (k in guardado ? guardado[k] : null),
+    setItem: (k, v) => { guardado[k] = String(v); },
+    removeItem: (k) => { delete guardado[k]; },
+  };
+  const G = createRequire(import.meta.url)('../modulos/bulario/bulario-guardados.js');
+  G.apagar();
+  assert.equal(G.alternar('losartana'), true);
+  G.marcarVista('losartana');
+  G.marcarVista('losartana');
+  G.marcarVista('<script>');
+  assert.deepEqual(JSON.parse(guardado[G.CHAVE]), { favoritas: ['losartana'], vistas: ['losartana'] });
+  assert.equal(G.quantas(['losartana', 'enalapril']), 1);
+  assert.equal(G.alternar('losartana'), false);
+  G.apagar();
+  assert.equal(guardado[G.CHAVE], undefined);
+  assert.equal(G.temDados(), false);
+  delete globalThis.localStorage;
+});
+
+test('ficha: indicações saem dos protocolos, com fonte e sem dose própria', async () => {
+  const gravado = JSON.parse(fs.readFileSync(new URL('../modulos/bulario/dados/indicacoes.json', import.meta.url), 'utf8'));
+  const { montar } = await import('../../tools/bulario/montar-indicacoes.mjs');
+  assert.deepEqual(gravado, montar(), 'rode: node tools/bulario/montar-indicacoes.mjs');
+  assert.ok(gravado.losartana.some((c) => c.condicao === 'hipertensao'));
+  for (const lista of Object.values(gravado)) {
+    for (const c of lista) assert.ok(c.etapas.length && c.primeiro.remedios.length && /^https:\/\//.test(c.fonte.url));
+  }
+});
+
+test('fotos: tudo que não está na lista de isentos é tratado como venda sob prescrição', () => {
+  const venda = JSON.parse(fs.readFileSync(new URL('../modulos/bulario/dados/venda.json', import.meta.url), 'utf8'));
+  assert.ok(['avisar', 'ocultar'].includes(venda.modoFotosComReceita));
+  assert.ok(venda.isentos.paracetamol && /^https:\/\/www\.gov\.br\//.test(venda.fonte.url));
+  for (const nome of ['losartana', 'clonazepam', 'fluoxetina']) assert.equal(venda.isentos[nome], undefined);
+});
+
+test('panorama: todo número tem fonte, ano e unidade; diabetes tipo 2 e dor crônica sem prevalência', () => {
+  const d = JSON.parse(fs.readFileSync(new URL('../modulos/bulario/dados/panorama.json', import.meta.url), 'utf8'));
+  for (const locais of Object.values(d.dados)) {
+    for (const medidas of Object.values(locais)) {
+      for (const v of Object.values(medidas)) {
+        assert.ok(Number.isFinite(v[0]) && v[1] >= 2000 && d.textos[v[2]] && d.textos[v[5]]);
+        assert.match(d.textos[v[6]], /^https:\/\//);
+      }
+    }
+  }
+  assert.equal(d.dados['diabetes-tipo-2'].BR.prevalencia, undefined);
+  assert.equal(d.dados['dor-cronica']?.BR, undefined);
+  assert.ok(d.motivos['diabetes-tipo-2']);
+  assert.equal(d.dados.depressao.global?.mortalidade, undefined);
+  assert.ok(d.motivosMundo.depressao.mortalidade);
+});
+

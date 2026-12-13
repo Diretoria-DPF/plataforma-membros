@@ -117,3 +117,9 @@
 .bu-rec-faixa { font-size: 13px; font-weight: 700; fill: #16211b; }
 .bu-rec-g { font-size: 28px; font-weight: 800; fill: #16211b; }
 .bu-rec-nota { font-size: 8px; fill: #4a5a51; }
+.bu-trilha-passos { display: grid; gap: 10px; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); padding-left: 20px; margin: 0; }
+.bu-trilha-passos li > .bu-texto { display: block; margin-bottom: 6px; }
+.bu-venda { font-size: .85rem; margin: 6px 0; }
+.bu-venda-receita { border-left: 4px solid #b5651d; padding-left: 8px; }
+.bu-indicacao { margin: 8px 0; }
+.bu-indicacao summary { cursor: pointer; font-weight: 700; min-height: 44px; display: flex; align-items: center; }

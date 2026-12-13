@@ -23,10 +23,10 @@
     return root.fetch('dados/' + nome, { credentials: 'same-origin' }).then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; });
   }
   function carregar() {
-    memoria = memoria || Promise.all([ler('anvisa.json'), ler('fotos.json'), ler('embalagens.json')]).then(function (r) {
+    memoria = memoria || Promise.all([ler('anvisa.json'), ler('fotos.json'), ler('embalagens.json'), ler('venda.json')]).then(function (r) {
       var paginas = {};
       Object.keys(r[2] || {}).forEach(function (n) { paginas[chave(n)] = r[2][n]; });
-      return { anvisa: r[0], fotos: r[1] || {}, paginas: paginas, nomesComLink: Object.keys(r[2] || {}) };
+      return { anvisa: r[0], fotos: r[1] || {}, paginas: paginas, nomesComLink: Object.keys(r[2] || {}), venda: r[3] || {} };
     });
     return memoria;
   }
@@ -90,6 +90,17 @@
     return bloco;
   }
 
+  // Regra de venda: só é "sem receita" o que está na lista lida da Anvisa (dados/venda.json), e só em certas doses
+  // e formas. Todo o resto é tratado como venda sob prescrição (o lado cauteloso).
+  function isencao(dados, nome) { return ((dados.venda && dados.venda.isentos) || {})[chave(nome)] || null; }
+  function avisoVenda(dados, nome) {
+    var condicao = isencao(dados, nome);
+    return condicao
+      ? el('p', 'bu-venda', 'Há apresentações vendidas sem receita: ' + condicao + '. As demais exigem receita.')
+      : el('p', 'bu-venda bu-venda-receita', 'Venda sob prescrição. A imagem serve só para reconhecer o que você já tem; não é propaganda nem indicação de uso. Não use sem receita.');
+  }
+  function mostraFotos(dados, nome) { return !!isencao(dados, nome) || !dados.venda || dados.venda.modoFotosComReceita !== 'ocultar'; }
+
   function figura(conteudo, legenda) {
     var f = el('figure', 'bu-rec-fig');
     f.appendChild(conteudo);
@@ -98,6 +109,7 @@
   }
 
   function fotosDe(dados, nome) {
+    if (!mostraFotos(dados, nome)) return [];
     return (dados.fotos[chave(nome)] || []).filter(function (x) { return /^fotos\/[\w.-]+\.(jpe?g|png|webp)$/.test(x.arquivo || ''); }).map(function (x) {
       var img = el('img', 'bu-rec-foto');
       img.src = 'dados/' + x.arquivo; img.alt = 'Foto de embalagem de ' + nome + '. ' + (x.legenda || ''); img.loading = 'lazy';
@@ -114,6 +126,7 @@
     var achado = termo ? nomes.filter(function (n) { return semAcento(n).indexOf(termo) >= 0; })[0] : null;
     var principal = achado || nomes[0];
     li.appendChild(el('h3', 'bu-nome', s.nome));
+    li.appendChild(avisoVenda(dados, s.nome));
     var fotos = fotosDe(dados, s.nome);
     fotos.forEach(function (f) { li.appendChild(f); });
     var par = el('div', 'bu-par');
@@ -189,6 +202,7 @@
     fotosDaFicha: function (dados, principios) {
       var nome = principios.join('+');
       var bloco = el('div', 'bu-reais');
+      if (principios.length) bloco.appendChild(avisoVenda(dados, nome));
       if (principios.length === 1) fotosDe(dados, nome).forEach(function (f) { bloco.appendChild(f); });
       var links = principios.length ? fotosReais(dados, principios.map(chave).join('+')) : null;
       if (links) bloco.appendChild(links);
