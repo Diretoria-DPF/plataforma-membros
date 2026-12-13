@@ -226,7 +226,7 @@ class Rodizio:
                     self._registrar(c, esgotar=self.provedores[c.provedor].get("preferidos", []), **extra)
                 elif e.code == 413:  # pedido grande demais para o limite por minuto: espera, sem esgotar o modelo
                     self._registrar(c, pausa=max(ra, 20), **extra)
-                elif e.code in (400, 404):
+                elif e.code in (400, 404, 410):  # 410: o provedor desligou o modelo
                     self._registrar(c, modelo_esgotado=modelo, **extra)  # modelo retirado ou sem suporte a JSON
                 else:
                     self._registrar(c, pausa=10, **extra)

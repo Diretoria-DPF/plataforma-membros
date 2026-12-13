@@ -66,7 +66,9 @@
       "preferidos": [
         "openai/gpt-oss-120b",
         "qwen/qwen3.8-27b",
-        "nvidia/nemotron-3.5-lightning-30b-a3b"
+        "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "nvidia/nemotron-3-ultra-550b-a55b",
+        "openai/gpt-oss-20b"
       ],
       "json": false,
       "env_alt": "NVIDIA_API_KEY"
