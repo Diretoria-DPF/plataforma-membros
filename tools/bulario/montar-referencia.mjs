@@ -4,7 +4,8 @@
  * Licença proprietária: ver LICENSE na raiz do repositório.
  */
 // Gera dados/referencia.json (nota do adulto de referência) a partir do recorte de parâmetros, fora do repositório.
-// A altura MÉDIA (NCD-RisC) não é copiada enquanto a licença não for confirmada. Nada é calculado nem estimado.
+// Sem licença confirmada, o número não é copiado: altura MÉDIA (NCD-RisC) e idade mediana MUNDIAL (ONU); a tela
+// mostra só o link. Nada é calculado nem estimado.
 // Uso: node tools/bulario/montar-referencia.mjs <pasta com bulario-parametros.json>
 import fs from 'node:fs';
 import path from 'node:path';
@@ -21,6 +22,7 @@ const f = (r) => {
 const locais = {};
 for (const r of bruto.registros) {
   if (r.valor === null || r.indicador === 'altura_media' || r.indicador === 'peso_medio') continue;
+  if (r.local === 'global' && r.indicador === 'idade_mediana') continue;
   const l = (locais[r.local] ??= { nome: r.nome, idade: null, imc: {}, faixas: {} });
   if (r.indicador === 'idade_mediana') l.idade = [r.valor, r.ano, f(r)];
   else if (r.indicador === 'imc_medio') l.imc[r.sexo] = [r.valor, r.ano, f(r)];

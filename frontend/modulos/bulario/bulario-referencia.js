@@ -38,6 +38,17 @@
     return p;
   }
 
+  // Dado sem licença confirmada para republicar: só o link para a fonte, sem o número.
+  function soLink(rotulo, titulo, url) {
+    var p = el('p', 'bu-texto');
+    p.appendChild(el('strong', '', rotulo + ': '));
+    p.appendChild(doc.createTextNode('a confirmar licença. '));
+    var a = el('a', 'bu-link lm-mini', 'Ver na fonte: ' + titulo);
+    a.href = url; a.target = '_blank'; a.rel = 'noopener noreferrer';
+    p.appendChild(a);
+    return p;
+  }
+
   function tabela(titulo, linhas) {
     var t = el('table', 'bu-tabela');
     t.appendChild(el('caption', '', titulo));
@@ -58,10 +69,14 @@
   function doLocal(d, id) {
     var l = d.locais[id] || { imc: {}, faixas: {} };
     var nos = [el('h4', '', id === 'global' ? 'Mundo' : (l.nome || id))];
-    nos.push(linha('Idade mediana', l.idade, 'anos', d));
+    nos.push(id === 'global'
+      ? soLink('Idade mediana', 'ONU, World Population Prospects 2024', 'https://population.un.org/wpp/')
+      : linha('Idade mediana', l.idade, 'anos', d));
     nos.push(linha('IMC médio, homens', l.imc.homens, 'kg/m²', d));
     nos.push(linha('IMC médio, mulheres', l.imc.mulheres, 'kg/m²', d));
-    nos.push(el('p', 'bu-texto', 'Altura média: a confirmar licença. Peso médio: sem dado.'));
+    if (l.imc.homens || l.imc.mulheres) nos.push(el('p', 'lm-mini', 'IMC médio: dados da OMS, licença CC BY 4.0. O uso não significa que a OMS aprove este material.'));
+    nos.push(soLink('Altura média', 'NCD-RisC, altura adulta', 'https://www.ncdrisc.org/'));
+    nos.push(el('p', 'bu-texto', 'Peso médio: sem dado.'));
     var fonte = null;
     [['homens', 'Homens'], ['mulheres', 'Mulheres']].forEach(function (s) {
       var linhas = l.faixas[s[0]];

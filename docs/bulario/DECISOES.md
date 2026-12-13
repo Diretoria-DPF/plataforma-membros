@@ -69,5 +69,6 @@ O dono pediu usar fotos de lojas e farmácias por estarem "disponíveis na rede"
 
 ## Adulto de referência (13/12/2026)
 - Nota nas fichas e no nível 3 de Tratamentos: ICRP 89 como convenção; medianas da POF 2008-2009; IMC (OMS 2016) e idade mediana. A dose não vem da média da população.
-- Altura média (NCD-RisC) fora até confirmar a licença: nem o número vai para o repositório.
+- Altura média (NCD-RisC) e idade mediana mundial (ONU) só como link até confirmar a licença.
+- IMC médio (OMS, CC BY 4.0) com atribuição e sem sugerir endosso.
 
