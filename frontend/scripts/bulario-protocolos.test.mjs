@@ -39,3 +39,16 @@ test('guia: cada condição tem texto inicial, grupo, estudos lidos e referênci
     for (const x of refs[id]) assert.ok(x.verificada === true && https(x.url ?? null), id + ' ' + x.titulo);
   }
 });
+
+test('mapa por país: só país existente, links da web e nada além de título, link, data e origem', () => {
+  const mapa = (n) => JSON.parse(fs.readFileSync(new URL('../modulos/mapa/dados/' + n + '.json', import.meta.url), 'utf8'));
+  const isos = new Set(mapa('fronteiras').paises.map((p) => p.iso3));
+  for (const [iso, p] of Object.entries(mapa('saude-por-pais').paises)) {
+    assert.ok(isos.has(iso), iso);
+    for (const x of [...p.artigos, ...p.noticias]) {
+      assert.ok(x.url && https(x.url), iso + ' ' + x.url);
+      assert.deepEqual(Object.keys(x).sort().filter((k) => !['data', 'origem', 'paises', 'titulo', 'url'].includes(k)), [], iso);
+    }
+    assert.ok(p.noticias.length <= 5 && p.artigos.length <= 6, iso);
+  }
+});

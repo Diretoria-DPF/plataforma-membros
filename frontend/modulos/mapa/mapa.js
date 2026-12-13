@@ -116,6 +116,49 @@
     });
   }
 
+  // Diretrizes, estudos e notícias do país. Carrega só quando a primeira ficha é aberta.
+  var porPais = null;
+  function linkSeguro(url, texto) {
+    var a = el('a', {}, texto);
+    if (K.urlSegura(url)) { a.setAttribute('href', url); a.setAttribute('target', '_blank'); a.setAttribute('rel', 'noopener noreferrer'); }
+    return a;
+  }
+  function blocoSaude(titulo, nota, itens, linha) {
+    var s = el('section', { class: 'mp-item' });
+    s.appendChild(el('h3', {}, titulo));
+    if (nota) s.appendChild(el('p', { class: 'mp-meta' }, nota));
+    var ul = el('ul', { class: 'mp-fontes' });
+    itens.forEach(function (x) { ul.appendChild(linha(x)); });
+    s.appendChild(ul);
+    return s;
+  }
+  function fonteColetada(x) {
+    var li = el('li');
+    li.appendChild(linkSeguro(x.url, x.titulo));
+    li.appendChild(el('div', { class: 'mp-meta' }, [x.origem, x.data, x.paises > 1 ? 'repetido em ' + x.paises + ' países' : ''].filter(Boolean).join(' · ')));
+    return li;
+  }
+  function anexarSaude(iso) {
+    porPais = porPais || json('saude-por-pais.json').catch(function () { porPais = null; return null; });
+    porPais.then(function (d) {
+      var corpo = $('mp-ficha-corpo');
+      var p = d && d.paises[iso];
+      if (!p || estado.sel !== iso || corpo.querySelector('.mp-saude')) return;
+      var bloco = el('div', { class: 'mp-saude' });
+      if (p.diretrizes.length) {
+        bloco.appendChild(blocoSaude('Diretrizes de tratamento', '⚠ marca quando a orientação diverge da OMS.', p.diretrizes, function (x) {
+          var li = el('li');
+          li.appendChild(linkSeguro(x.url, x.condicao + ': ' + x.orgao));
+          if (x.diverge) li.appendChild(el('div', { class: 'mp-meta' }, '⚠ Diverge da OMS'));
+          return li;
+        }));
+      }
+      if (p.artigos.length) bloco.appendChild(blocoSaude('Estudos com autores deste país', 'Busca automática, sem avaliação de qualidade.', p.artigos, fonteColetada));
+      if (p.noticias.length) bloco.appendChild(blocoSaude('Notícias de saúde do país', 'Triagem automática. Notícia não é prova científica.', p.noticias, fonteColetada));
+      corpo.appendChild(bloco);
+    });
+  }
+
   function abrirFicha(iso, foco) {
     var p = estado.porIso.get(iso);
     if (!p) return;
@@ -145,6 +188,7 @@
       dl.appendChild(item);
     });
     M.substituir($('mp-ficha-corpo'), [dl]);
+    anexarSaude(iso);
     ficha.hidden = false;
     if (foco !== false) { ficha.focus({ preventScroll: true }); if (ficha.scrollIntoView) ficha.scrollIntoView({ block: 'nearest', behavior: 'smooth' }); }
   }
