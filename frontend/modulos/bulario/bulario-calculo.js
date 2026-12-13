@@ -81,7 +81,19 @@
         lac.appendChild(el('summary', '', '⚠ O que este material ainda não tem ou não conferiu'));
         lac.appendChild(passos(d.lacunas.concat(['As contas tiveram só a aritmética conferida, não a adequação clínica.',
           'Os medicamentos dos exemplos são fictícios, exceto insulina, glicose, cloreto de sódio e cloreto de potássio.'])));
-        M.substituir(lugar, [lac, M.campo('Bloco', sel), corpo]);
+        var sn = d.situacao_normas || { normas: [] };
+        var normas = el('details', 'bu-termos');
+        normas.appendChild(el('summary', '', 'Situação das normas citadas (consulta em ' + String(sn.consultado_em || '').split('-').reverse().join('/') + ')'));
+        var ul = el('ul', 'bu-lista');
+        sn.normas.forEach(function (n) {
+          var li = el('li');
+          li.appendChild(el('strong', '', n.norma));
+          li.appendChild(doc.createTextNode(': ' + n.situacao));
+          li.appendChild(el('span', 'lm-mini bu-fonte', 'Conferido em: ' + n.conferido_em));
+          ul.appendChild(li);
+        });
+        normas.appendChild(ul);
+        M.substituir(lugar, [lac, normas, M.campo('Bloco', sel), corpo]);
         desenhar();
       });
   }

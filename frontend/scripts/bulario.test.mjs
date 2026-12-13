@@ -107,6 +107,8 @@ test('cálculo e preparo: marcado como não revisado, exemplos conferidos e font
   const d = JSON.parse(fs.readFileSync(new URL('../modulos/bulario/dados/calculo.json', import.meta.url), 'utf8'));
   const tela = fs.readFileSync(new URL('../modulos/bulario/bulario-calculo.js', import.meta.url), 'utf8');
   assert.match(tela, /NÃO revisado/);
+  assert.equal(d.fontes.rdc45, undefined, 'RDC 45/2003 foi revogada pela RDC 916/2024');
+  assert.ok(d.fontes.rdc916 && d.situacao_normas.normas.every((n) => n.norma && n.situacao));
   assert.equal(d.revisado, false, 'ao revisar, atualizar o aviso da tela');
   for (const t of d.blocos.flatMap((b) => b.topicos)) {
     assert.ok((t.exemplos || []).every((x) => x.conferido && x.resposta));
