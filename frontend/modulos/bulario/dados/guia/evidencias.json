@@ -1,0 +1,1010 @@
+{
+ "hipertensao": {
+  "busca": {
+   "data": "2026-12-12",
+   "base": "PubMed (NCBI E-utilities); Europe PMC apenas para contagem de controle",
+   "estrategia": {
+    "principal": "(\"Hypertension\"[Majr] OR hypertension[ti] OR \"blood pressure\"[ti]) AND (\"Antihypertensive Agents\"[Mesh] OR \"Antihypertensive Agents\"[Pharmacological Action] OR antihypertensive*[tiab] OR \"blood pressure lowering\"[tiab] OR \"blood pressure-lowering\"[tiab]) AND (systematic review[pt] OR meta-analysis[pt]) AND (\"2021/12/12\"[dp] : \"2026/12/12\"[dp]) AND (\"Cochrane Database Syst Rev\"[ta] OR \"Lancet\"[ta] OR \"BMJ\"[ta] OR \"JAMA\"[ta] OR \"JAMA Intern Med\"[ta] OR \"JAMA Netw Open\"[ta] OR \"Ann Intern Med\"[ta] OR \"N Engl J Med\"[ta] OR \"PLoS Med\"[ta] OR \"Hypertension\"[ta] OR \"J Hypertens\"[ta] OR \"Circulation\"[ta] OR \"J Am Coll Cardiol\"[ta] OR \"Eur Heart J\"[ta])",
+    "busca_ampla_so_contagem": {
+     "string": "(\"Hypertension\"[Majr] OR hypertension[ti] OR \"blood pressure\"[ti]) AND (\"Antihypertensive Agents\"[Mesh] OR \"Antihypertensive Agents\"[Pharmacological Action] OR antihypertensive*[tiab] OR \"blood pressure lowering\"[tiab] OR \"blood pressure-lowering\"[tiab]) AND (systematic review[pt] OR meta-analysis[pt]) AND (\"2021/12/12\"[dp] : \"2026/12/12\"[dp])",
+     "encontrados": 592
+    },
+    "europe_pmc_so_contagem": {
+     "string": "TITLE:hypertension AND (TITLE_ABS:antihypertensive OR TITLE_ABS:\"blood pressure lowering\") AND (PUB_TYPE:\"systematic review\" OR PUB_TYPE:\"meta-analysis\") AND (FIRST_PDATE:[2021-12-12 TO 2026-12-12])",
+     "encontrados": 141
+    }
+   },
+   "filtros": "Publicação de 12/12/2021 a 12/12/2026; tipo revisão sistemática ou meta-análise; busca principal limitada a periódicos selecionados (ver string); sem filtro de idioma",
+   "encontrados": 89,
+   "duplicatas": 0,
+   "triados": 89,
+   "incluidos": 6,
+   "excluidos_motivos": [
+    {
+     "motivo": "fora do escopo (não avalia tratamento medicamentoso da condição: diagnóstico, prevalência, genética, intervenção não medicamentosa, adesão, custo, método)",
+     "n": 28
+    },
+    {
+     "motivo": "população ou doença específica fora do foco do guia",
+     "n": 18
+    },
+    {
+     "motivo": "protocolo de revisão, sem resultados",
+     "n": 0
+    },
+    {
+     "motivo": "relacionado, mas não priorizado (limite de 3 a 6 por condição, sobreposição ou pergunta muito restrita)",
+     "n": 37
+    }
+   ],
+   "triagem": "Por título, feita uma vez por IA; resumo lido só nos incluídos. Sem dupla revisão humana."
+  },
+  "estudos": [
+   {
+    "titulo": "Blood pressure-lowering efficacy of antihypertensive drugs and their combinations: a systematic review and meta-analysis of randomised, double-blind, placebo-controlled trials.",
+    "autores": "Wang N, Salam A, Pant R, et al.",
+    "ano": 2025,
+    "revista": "Lancet",
+    "doi": "10.1016/S0140-6736(25)00991-2",
+    "pmid": "40885583",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40885583/",
+    "desenho": "Revisão sistemática com meta-análise de 484 ensaios contra placebo (104.176 adultos, 4 a 26 semanas)",
+    "achado": "Um remédio em dose padrão baixou a pressão sistólica em média 8,7 mmHg. Dois remédios em dose padrão baixaram 14,9 mmHg.",
+    "certeza": null,
+    "lido": "resumo",
+    "amstar2": null,
+    "limites": "Mede só a queda da pressão no curto prazo, não infarto, AVC ou morte."
+   },
+   {
+    "titulo": "Adverse Effects and Treatment Discontinuation of Blood Pressure-Lowering Drugs and Combinations: A Network Meta-Analysis.",
+    "autores": "Wang N, Van Der Hoorn S, Pant R, et al.",
+    "ano": 2026,
+    "revista": "JAMA",
+    "doi": "10.1001/jama.2026.6214",
+    "pmid": "42207501",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42207501/",
+    "desenho": "Meta-análise em rede de 716 ensaios duplo-cegos de curta duração (159.362 participantes)",
+    "achado": "O abandono por efeito indesejado variou com a classe. Esquemas com BRA tiveram menos abandonos que o placebo, e várias combinações foram mais bem toleradas.",
+    "certeza": null,
+    "lido": "resumo",
+    "amstar2": null,
+    "limites": "Curto prazo. Os autores avisam que o resultado pode não valer para uma pessoa em particular."
+   },
+   {
+    "titulo": "Benefit-harm trade-offs of intensive blood pressure control versus standard blood pressure control on cardiovascular and renal outcomes: an individual participant data analysis of randomised controlled trials.",
+    "autores": "Guo X, Sun G, Xu Y, et al.",
+    "ano": 2025,
+    "revista": "Lancet",
+    "doi": "10.1016/S0140-6736(25)01391-1",
+    "pmid": "40902616",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40902616/",
+    "desenho": "Análise de dados individuais de 6 ensaios (80.220 participantes), pós-hoc, com revisão sistemática",
+    "achado": "Meta de sistólica abaixo de 120 ou 130 reduziu eventos cardiovasculares (razão de risco 0,76), com mais efeitos adversos. O saldo foi considerado favorável.",
+    "certeza": null,
+    "lido": "resumo",
+    "amstar2": null,
+    "limites": "⚠ Diverge: o protocolo usa meta abaixo de 140/90 (130/80 se tolerado e menos de 65 anos). Maioria dos participantes asiáticos (82,6%). Análise pós-hoc."
+   },
+   {
+    "titulo": "Calcium channel blockers versus other classes of drugs for hypertension.",
+    "autores": "Zhu J, Chen N, Zhou M, et al.",
+    "ano": 2022,
+    "revista": "Cochrane Database Syst Rev",
+    "doi": "10.1002/14651858.CD003654.pub6",
+    "pmid": "35000192",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35000192/",
+    "desenho": "Revisão Cochrane de 23 ensaios (153.849 participantes)",
+    "achado": "A mortalidade geral foi parecida entre bloqueadores de cálcio e outras classes. Diuréticos evitaram mais eventos cardiovasculares e insuficiência cardíaca; bloqueadores de cálcio foram melhores que betabloqueadores.",
+    "certeza": "baixa a moderada",
+    "lido": "resumo",
+    "amstar2": null,
+    "limites": "Busca até setembro de 2020. Os autores dizem que muitas diferenças não são robustas."
+   },
+   {
+    "titulo": "Pharmacotherapy for mild hypertension.",
+    "autores": "Wang D, Wright JM, Adams SP, et al.",
+    "ano": 2026,
+    "revista": "Cochrane Database Syst Rev",
+    "doi": "10.1002/14651858.CD006742.pub4",
+    "pmid": "41925078",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41925078/",
+    "desenho": "Revisão Cochrane (atualização) com dados individuais de 5 ensaios (9.124 participantes), hipertensão leve sem doença cardiovascular",
+    "achado": "Na hipertensão leve sem doença do coração, o remédio pode não reduzir mortes nem eventos cardiovasculares totais. Pode reduzir AVC e pode aumentar abandonos por efeito adverso.",
+    "certeza": "baixa",
+    "lido": "resumo",
+    "amstar2": null,
+    "limites": "⚠ Diverge em parte: o protocolo indica iniciar remédio no grau 1 (um no baixo risco, dois no risco moderado ou alto)."
+   },
+   {
+    "titulo": "Pharmacotherapy for hypertension in adults 60 years or older.",
+    "autores": "Musini VM, Tejani AM, Bassett K, et al.",
+    "ano": 2025,
+    "revista": "Cochrane Database Syst Rev",
+    "doi": "10.1002/14651858.CD000028.pub4",
+    "pmid": "41065416",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41065416/",
+    "desenho": "Revisão Cochrane de 16 ensaios (26.795 pessoas com 60 anos ou mais)",
+    "achado": "Em idosos com hipertensão moderada a grave, tratar reduziu a mortalidade e provavelmente reduziu eventos do coração e AVC. Os abandonos por efeito adverso podem ter aumentado.",
+    "certeza": "alta (mortalidade geral); moderada (eventos cardiovasculares e cerebrais); baixa (abandono)",
+    "lido": "resumo",
+    "amstar2": null,
+    "limites": "A maioria dos ensaios usou tiazídico primeiro. Sem ensaios novos; a revisão não será mais atualizada."
+   }
+  ]
+ },
+ "dor-cronica": {
+  "busca": {
+   "data": "2026-12-12",
+   "base": "PubMed (NCBI E-utilities); Europe PMC apenas para contagem de controle",
+   "estrategia": {
+    "principal": "(\"Chronic Pain\"[Mesh] OR \"chronic pain\"[ti] OR \"low back pain\"[ti] OR osteoarthritis[ti] OR neuropathic[ti] OR fibromyalgia[ti]) AND (\"Analgesics\"[Mesh] OR \"Analgesics\"[Pharmacological Action] OR analgesic*[tiab] OR opioid*[tiab] OR \"anti-inflammatory\"[tiab] OR antidepressant*[tiab] OR gabapentin*[tiab] OR pregabalin[tiab] OR paracetamol[tiab] OR pharmacological[tiab]) AND (systematic review[pt] OR meta-analysis[pt]) AND (\"2021/12/12\"[dp] : \"2026/12/12\"[dp]) AND (\"Cochrane Database Syst Rev\"[ta] OR \"Lancet\"[ta] OR \"BMJ\"[ta] OR \"JAMA\"[ta] OR \"JAMA Intern Med\"[ta] OR \"JAMA Netw Open\"[ta] OR \"Ann Intern Med\"[ta] OR \"N Engl J Med\"[ta] OR \"PLoS Med\"[ta] OR \"Pain\"[ta] OR \"Ann Rheum Dis\"[ta] OR \"Lancet Neurol\"[ta] OR \"Br J Anaesth\"[ta] OR \"Lancet Rheumatol\"[ta])",
+    "busca_ampla_so_contagem": {
+     "string": "(\"Chronic Pain\"[Mesh] OR \"chronic pain\"[ti] OR \"low back pain\"[ti] OR osteoarthritis[ti] OR neuropathic[ti] OR fibromyalgia[ti]) AND (\"Analgesics\"[Mesh] OR \"Analgesics\"[Pharmacological Action] OR analgesic*[tiab] OR opioid*[tiab] OR \"anti-inflammatory\"[tiab] OR antidepressant*[tiab] OR gabapentin*[tiab] OR pregabalin[tiab] OR paracetamol[tiab] OR pharmacological[tiab]) AND (systematic review[pt] OR meta-analysis[pt]) AND (\"2021/12/12\"[dp] : \"2026/12/12\"[dp])",
+     "encontrados": 556
+    },
+    "europe_pmc_so_contagem": {
+     "string": "(TITLE:\"chronic pain\" OR TITLE:\"low back pain\" OR TITLE:osteoarthritis OR TITLE:neuropathic OR TITLE:fibromyalgia) AND (TITLE_ABS:analgesic OR TITLE_ABS:opioid OR TITLE_ABS:antidepressant OR TITLE_ABS:pharmacological) AND (PUB_TYPE:\"systematic review\" OR PUB_TYPE:\"meta-analysis\") AND (FIRST_PDATE:[2021-12-12 TO 2026-12-12])",
+     "encontrados": 278
+    },
+    "suplementares": [
+     {
+      "id": "S1",
+      "string": "(paracetamol[ti] OR acetaminophen[ti] OR dipyrone[ti] OR metamizole[ti] OR \"anti-inflammatory drugs\"[ti] OR NSAID*[ti]) AND (osteoarthritis[tiab] OR \"low back pain\"[tiab] OR \"chronic pain\"[tiab]) AND (Cochrane Database Syst Rev[ta] OR BMJ[ta] OR Lancet[ta] OR JAMA[ta] OR Ann Intern Med[ta] OR Osteoarthritis Cartilage[ta] OR Ann Rheum Dis[ta] OR Drugs[ta]) AND (systematic review[pt] OR meta-analysis[pt]) AND (\"2021/12/12\"[dp] : \"2026/12/12\"[dp])",
+      "encontrados": 2,
+      "triados": 2
+     },
+     {
+      "id": "S2",
+      "string": "(paracetamol[ti] OR acetaminophen[ti] OR dipyrone[ti] OR \"anti-inflammatory\"[ti] OR NSAIDs[ti]) AND (osteoarthritis[ti] OR \"low back pain\"[ti]) AND (systematic review[pt] OR meta-analysis[pt]) AND (\"2021/12/12\"[dp] : \"2026/12/12\"[dp])",
+      "encontrados": 13,
+      "triados": 13
+     }
+    ]
+   },
+   "filtros": "Publicação de 12/12/2021 a 12/12/2026; tipo revisão sistemática ou meta-análise; busca principal limitada a periódicos selecionados (ver string); sem filtro de idioma",
+   "encontrados": 62,
+   "duplicatas": 2,
+   "triados": 60,
+   "incluidos": 6,
+   "excluidos_motivos": [
+    {
+     "motivo": "fora do escopo (não avalia tratamento medicamentoso da condição: diagnóstico, prevalência, genética, intervenção não medicamentosa, adesão, custo, método)",
+     "n": 22
+    },
+    {
+     "motivo": "população ou doença específica fora do foco do guia",
+     "n": 9
+    },
+    {
+     "motivo": "protocolo de revisão, sem resultados",
+     "n": 0
+    },
+    {
+     "motivo": "relacionado, mas não priorizado (limite de 3 a 6 por condição, sobreposição ou pergunta muito restrita)",
+     "n": 23
+    }
+   ],
+   "triagem": "Por título, feita uma vez por IA; resumo lido só nos incluídos. Sem dupla revisão humana."
+  },
+  "estudos": [
+   {
+    "titulo": "Antidepressants for pain management in adults with chronic pain: a network meta-analysis.",
+    "autores": "Birkinshaw H, Friedrich CM, Cole P, et al.",
+    "ano": 2023,
+    "revista": "Cochrane Database Syst Rev",
+    "doi": "10.1002/14651858.CD014682.pub2",
+    "pmid": "37160297",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37160297/",
+    "desenho": "Revisão Cochrane com meta-análise em rede (176 estudos, 28.664 adultos, dor crônica sem cefaleia)",
+    "achado": "A duloxetina foi o único antidepressivo com efeito em que os autores confiam: efeito pequeno a moderado. Para os demais a evidência é fraca, e a segurança é muito incerta.",
+    "certeza": "moderada (duloxetina); baixa (outros); muito baixa (segurança)",
+    "lido": "resumo",
+    "amstar2": null,
+    "limites": "⚠ Diverge: o protocolo cita tricíclicos como adjuvantes e a duloxetina não foi incorporada ao SUS. Há pouca evidência de longo prazo."
+   },
+   {
+    "titulo": "Pharmacotherapy and non-invasive neuromodulation for neuropathic pain: a systematic review and meta-analysis.",
+    "autores": "Soliman N, Moisset X, Ferraro MC, et al.",
+    "ano": 2025,
+    "revista": "Lancet Neurol",
+    "doi": "10.1016/S1474-4422(25)00068-7",
+    "pmid": "40252663",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40252663/",
+    "desenho": "Revisão sistemática e meta-análise (313 ensaios, dor neuropática)",
+    "achado": "Tricíclicos, gabapentinoides (ligantes α2δ) e os inibidores de serotonina e noradrenalina (IRSN) ajudam parte das pessoas e são indicados como primeira linha. Os resultados são modestos.",
+    "certeza": "moderada (tricíclicos, α2δ, IRSN); baixa (opioides)",
+    "lido": "resumo",
+    "amstar2": null,
+    "limites": "Pregabalina e duloxetina não foram incorporadas ao SUS, segundo o protocolo. Há errata publicada (não lida)."
+   },
+   {
+    "titulo": "Antidepressants for low back pain and spine-related leg pain.",
+    "autores": "Ferraro MC, Urquhart DM, Ferreira GE, et al.",
+    "ano": 2025,
+    "revista": "Cochrane Database Syst Rev",
+    "doi": "10.1002/14651858.CD001703.pub4",
+    "pmid": "40058767",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40058767/",
+    "desenho": "Revisão Cochrane de 26 ensaios (dor lombar inespecífica e dor irradiada para a perna)",
+    "achado": "Na dor lombar, os IRSN provavelmente têm efeito pequeno na dor. Os tricíclicos provavelmente não reduzem a dor, mas podem melhorar um pouco a incapacidade.",
+    "certeza": "moderada (IRSN e tricíclicos na dor lombar); baixa a muito baixa (demais)",
+    "lido": "resumo",
+    "amstar2": null,
+    "limites": "⚠ Diverge em parte: o protocolo diz que antidepressivos não superaram o placebo na dor lombar sem componente neuropático."
+   },
+   {
+    "titulo": "Comparative benefits and harms of individual opioids for chronic non-cancer pain: a systematic review and network meta-analysis of randomised trials.",
+    "autores": "Noori A, Sadeghirad B, Wang L, et al.",
+    "ano": 2022,
+    "revista": "Br J Anaesth",
+    "doi": "10.1016/j.bja.2022.05.031",
+    "pmid": "35817616",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35817616/",
+    "desenho": "Meta-análise em rede de 82 ensaios (22.619 pessoas, dor crônica não oncológica)",
+    "achado": "Nas estimativas mais confiáveis, não houve diferença entre os opioides. Todos aumentaram efeitos no estômago e intestino em comparação com o placebo.",
+    "certeza": "moderada (parte das comparações); baixa a muito baixa (liberação prolongada x imediata)",
+    "lido": "resumo",
+    "amstar2": null,
+    "limites": "Busca até março de 2021. O resumo não informa o tamanho do benefício. O protocolo pede parcimônia com opioides."
+   },
+   {
+    "titulo": "Comparative efficacy of exercise therapy and oral non-steroidal anti-inflammatory drugs and paracetamol for knee or hip osteoarthritis: a network meta-analysis of randomised controlled trials.",
+    "autores": "Weng Q, Goh SL, Wu J, et al.",
+    "ano": 2023,
+    "revista": "Br J Sports Med",
+    "doi": "10.1136/bjsports-2022-105898",
+    "pmid": "36593092",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36593092/",
+    "desenho": "Meta-análise em rede de 152 ensaios (17.431 pessoas com artrose de joelho ou quadril)",
+    "achado": "O exercício teve efeito sobre dor e função parecido com o de anti-inflamatórios orais e paracetamol.",
+    "certeza": null,
+    "lido": "texto completo",
+    "amstar2": {
+     "atende": [
+      "1 pergunta e critérios PICO",
+      "4 busca ampla (parcial: 5 bases e referências, sem registros de ensaios)",
+      "5 seleção em duplicata",
+      "6 extração em duplicata",
+      "8 descrição dos estudos (parcial: tabelas no suplemento, não lido)",
+      "9 risco de viés (ferramenta Cochrane)",
+      "10 financiamento dos estudos (19 ensaios comerciais informados)",
+      "11 método estatístico (rede bayesiana)",
+      "12 impacto do viés (análise de sensibilidade por sigilo de alocação)",
+      "13 viés considerado na discussão",
+      "14 heterogeneidade discutida",
+      "15 viés de publicação (funil, no suplemento)",
+      "16 conflitos de interesse e financiamento"
+     ],
+     "nao_atende": [
+      "2 protocolo (registro PROSPERO citado; conteúdo não conferido)",
+      "3 justificativa do desenho incluído",
+      "7 lista de excluídos com motivos (não vista no texto principal; suplemento não lido)"
+     ]
+    },
+    "limites": "Comparação sobretudo indireta, sem cegamento e com muita variação entre estudos em 4 e 24 semanas. Junta anti-inflamatórios e paracetamol num só grupo."
+   },
+   {
+    "titulo": "Cannabis-based medicines for chronic neuropathic pain in adults.",
+    "autores": "Ateş G, Welsch P, Klose P, et al.",
+    "ano": 2026,
+    "revista": "Cochrane Database Syst Rev",
+    "doi": "10.1002/14651858.CD012182.pub3",
+    "pmid": "41548880",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41548880/",
+    "desenho": "Revisão Cochrane de 21 ensaios (2.187 adultos com dor neuropática)",
+    "achado": "Não há evidência clara de que medicamentos à base de cannabis aliviem a dor em 50% ou mais. Alguns aumentam efeitos adversos.",
+    "certeza": "muito baixa a baixa",
+    "lido": "resumo",
+    "amstar2": null,
+    "limites": "Ensaios curtos (2 a 26 semanas). Cannabis não aparece entre os medicamentos do protocolo."
+   }
+  ]
+ },
+ "dislipidemia": {
+  "busca": {
+   "data": "2026-12-12",
+   "base": "PubMed (NCBI E-utilities); Europe PMC apenas para contagem de controle",
+   "estrategia": {
+    "principal": "(\"Dyslipidemias\"[Majr] OR dyslipid*[ti] OR hypercholesterol*[ti] OR hypertriglycerid*[ti] OR cholesterol[ti] OR statin*[ti] OR triglyceride*[ti]) AND (\"Hypolipidemic Agents\"[Mesh] OR \"Hypolipidemic Agents\"[Pharmacological Action] OR statin*[tiab] OR fibrate*[tiab] OR ezetimibe[tiab] OR PCSK9[tiab] OR \"lipid-lowering\"[tiab]) AND (systematic review[pt] OR meta-analysis[pt]) AND (\"2021/12/12\"[dp] : \"2026/12/12\"[dp]) AND (\"Cochrane Database Syst Rev\"[ta] OR \"Lancet\"[ta] OR \"BMJ\"[ta] OR \"JAMA\"[ta] OR \"JAMA Intern Med\"[ta] OR \"JAMA Netw Open\"[ta] OR \"Ann Intern Med\"[ta] OR \"N Engl J Med\"[ta] OR \"PLoS Med\"[ta] OR \"Circulation\"[ta] OR \"J Am Coll Cardiol\"[ta] OR \"Eur Heart J\"[ta] OR \"JAMA Cardiol\"[ta] OR \"Lancet Diabetes Endocrinol\"[ta])",
+    "busca_ampla_so_contagem": {
+     "string": "(\"Dyslipidemias\"[Majr] OR dyslipid*[ti] OR hypercholesterol*[ti] OR hypertriglycerid*[ti] OR cholesterol[ti] OR statin*[ti] OR triglyceride*[ti]) AND (\"Hypolipidemic Agents\"[Mesh] OR \"Hypolipidemic Agents\"[Pharmacological Action] OR statin*[tiab] OR fibrate*[tiab] OR ezetimibe[tiab] OR PCSK9[tiab] OR \"lipid-lowering\"[tiab]) AND (systematic review[pt] OR meta-analysis[pt]) AND (\"2021/12/12\"[dp] : \"2026/12/12\"[dp])",
+     "encontrados": 567
+    },
+    "europe_pmc_so_contagem": {
+     "string": "(TITLE:dyslipidemia OR TITLE:cholesterol OR TITLE:statin OR TITLE:hypertriglyceridemia) AND (TITLE_ABS:statin OR TITLE_ABS:\"lipid-lowering\") AND (PUB_TYPE:\"systematic review\" OR PUB_TYPE:\"meta-analysis\") AND (FIRST_PDATE:[2021-12-12 TO 2026-12-12])",
+     "encontrados": 227
+    },
+    "suplementares": [
+     {
+      "id": "S1",
+      "string": "(fibrate*[ti] OR fenofibrate[ti] OR bezafibrate[ti] OR gemfibrozil[ti] OR pemafibrate[ti] OR hypertriglyceridemia[ti]) AND (cardiovascular[tiab] OR pancreatitis[tiab]) AND (systematic review[pt] OR meta-analysis[pt]) AND (\"2021/12/12\"[dp] : \"2026/12/12\"[dp])",
+      "encontrados": 24,
+      "triados": 24
+     }
+    ]
+   },
+   "filtros": "Publicação de 12/12/2021 a 12/12/2026; tipo revisão sistemática ou meta-análise; busca principal limitada a periódicos selecionados (ver string); sem filtro de idioma",
+   "encontrados": 46,
+   "duplicatas": 0,
+   "triados": 46,
+   "incluidos": 5,
+   "excluidos_motivos": [
+    {
+     "motivo": "fora do escopo (não avalia tratamento medicamentoso da condição: diagnóstico, prevalência, genética, intervenção não medicamentosa, adesão, custo, método)",
+     "n": 5
+    },
+    {
+     "motivo": "população ou doença específica fora do foco do guia",
+     "n": 16
+    },
+    {
+     "motivo": "protocolo de revisão, sem resultados",
+     "n": 1
+    },
+    {
+     "motivo": "relacionado, mas não priorizado (limite de 3 a 6 por condição, sobreposição ou pergunta muito restrita)",
+     "n": 19
+    }
+   ],
+   "triagem": "Por título, feita uma vez por IA; resumo lido só nos incluídos. Sem dupla revisão humana."
+  },
+  "estudos": [
+   {
+    "titulo": "PCSK9 inhibitors and ezetimibe with or without statin therapy for cardiovascular risk reduction: a systematic review and network meta-analysis.",
+    "autores": "Khan SU, Yedlapati SH, Lone AN, et al.",
+    "ano": 2022,
+    "revista": "BMJ",
+    "doi": "10.1136/bmj-2021-069116",
+    "pmid": "35508321",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35508321/",
+    "desenho": "Meta-análise em rede com GRADE (14 ensaios, 83.660 adultos em uso de estatina)",
+    "achado": "Somar ezetimiba ou inibidor de PCSK9 à estatina pode reduzir infarto e AVC em quem tem risco alto ou muito alto. Em risco baixo ou moderado, quase não há benefício. Não houve redução de mortes.",
+    "certeza": "moderada a alta (PCSK9 no risco muito alto); baixa a moderada em outras comparações",
+    "lido": "resumo",
+    "amstar2": null,
+    "limites": "⚠ Diverge: o protocolo não preconiza ezetimiba, evolocumabe nem alirocumabe."
+   },
+   {
+    "titulo": "Statin Use for the Primary Prevention of Cardiovascular Disease in Adults: Updated Evidence Report and Systematic Review for the US Preventive Services Task Force.",
+    "autores": "Chou R, Cantor A, Dana T, et al.",
+    "ano": 2022,
+    "revista": "JAMA",
+    "doi": "10.1001/jama.2022.12138",
+    "pmid": "35997724",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35997724/",
+    "desenho": "Revisão de evidências para a força-tarefa dos EUA (26 estudos; prevenção primária)",
+    "achado": "Em adultos com risco aumentado e sem doença prévia, a estatina reduziu mortes em geral, infarto e AVC.",
+    "certeza": null,
+    "lido": "resumo",
+    "amstar2": null,
+    "limites": "Poucos dados acima de 75 anos. Compatível com o uso de estatina por risco no protocolo."
+   },
+   {
+    "titulo": "Effect of statin therapy on muscle symptoms: an individual participant data meta-analysis of large-scale, randomised, double-blind trials.",
+    "autores": "Cholesterol Treatment Trialists' Collaboration",
+    "ano": 2022,
+    "revista": "Lancet",
+    "doi": "10.1016/S0140-6736(22)01545-8",
+    "pmid": "36049498",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36049498/",
+    "desenho": "Meta-análise de dados individuais de ensaios duplo-cegos (19 contra placebo, 123.940 pessoas; 4 de intensidade)",
+    "achado": "A estatina causou pequeno excesso de dor muscular, em geral leve e no primeiro ano. Mais de 90% das queixas musculares não eram causadas pelo remédio.",
+    "certeza": null,
+    "lido": "texto completo",
+    "amstar2": {
+     "atende": [
+      "1 pergunta e critérios PICO",
+      "2 análises pré-especificadas (parcial: sem registro público citado)",
+      "3 justificativa de usar só ensaios duplo-cegos",
+      "8 descrição dos estudos",
+      "10 financiamento dos ensaios (informado em conjunto)",
+      "11 método estatístico (dados individuais)",
+      "14 heterogeneidade testada e discutida",
+      "16 conflitos de interesse e financiamento"
+     ],
+     "nao_atende": [
+      "4 busca ampla (usa ensaios da colaboração CTT; estratégia completa não descrita)",
+      "5 seleção em duplicata (não descrita)",
+      "6 extração em duplicata (não descrita)",
+      "7 lista de excluídos",
+      "9 ferramenta de risco de viés",
+      "12 impacto do viés",
+      "13 viés na interpretação (sem avaliação formal)",
+      "15 viés de publicação (sem análise formal)"
+     ]
+    },
+    "limites": "Definições de sintoma muscular variaram entre ensaios; CPK faltou na maioria dos relatos. Há errata publicada (não lida)."
+   },
+   {
+    "titulo": "Assessment of adverse effects attributed to statin therapy in product labels: a meta-analysis of double-blind randomised controlled trials.",
+    "autores": "Cholesterol Treatment Trialists' (CTT) Collaboration. Electronic address: ctt@ndph.ox.ac.uk, Cholesterol Treatment Trialists' (CTT) Collaboration",
+    "ano": 2026,
+    "revista": "Lancet",
+    "doi": "10.1016/S0140-6736(25)01578-8",
+    "pmid": "41655587",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41655587/",
+    "desenho": "Meta-análise de dados individuais de ensaios duplo-cegos (19 contra placebo, 123.940 pessoas)",
+    "achado": "A maioria dos efeitos listados em bula, como perda de memória, depressão e alteração do sono, não se confirmou. Houve pequeno aumento de alterações em exames do fígado.",
+    "certeza": null,
+    "lido": "resumo",
+    "amstar2": null,
+    "limites": "Não reavaliou músculo e diabetes, já conhecidos. Só ensaios grandes e longos."
+   },
+   {
+    "titulo": "The effect of fibrates on lowering low-density lipoprotein cholesterol and cardiovascular risk reduction: a systemic review and meta-analysis.",
+    "autores": "Kim KA, Kim NJ, Choo EH",
+    "ano": 2024,
+    "revista": "Eur J Prev Cardiol",
+    "doi": "10.1093/eurjpc/zwad331",
+    "pmid": "37855457",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37855457/",
+    "desenho": "Meta-análise de 12 ensaios de fibratos contra placebo",
+    "achado": "Os fibratos se associaram a 13% menos eventos cardiovasculares. O ganho se ligou à queda do LDL, não à dos triglicerídeos.",
+    "certeza": null,
+    "lido": "resumo",
+    "amstar2": null,
+    "limites": "Heterogeneidade moderada. Não avalia pancreatite, que é o motivo do fibrato no protocolo para triglicerídeos acima de 500. Há errata publicada (não lida)."
+   }
+  ]
+ },
+ "depressao": {
+  "busca": {
+   "data": "2026-12-12",
+   "base": "PubMed (NCBI E-utilities); Europe PMC apenas para contagem de controle",
+   "estrategia": {
+    "principal": "(\"Depressive Disorder\"[Majr] OR depression[ti] OR depressive[ti]) AND (\"Antidepressive Agents\"[Mesh] OR \"Antidepressive Agents\"[Pharmacological Action] OR antidepressant*[tiab]) AND (systematic review[pt] OR meta-analysis[pt]) AND (\"2021/12/12\"[dp] : \"2026/12/12\"[dp]) AND (\"Cochrane Database Syst Rev\"[ta] OR \"Lancet\"[ta] OR \"BMJ\"[ta] OR \"JAMA\"[ta] OR \"JAMA Intern Med\"[ta] OR \"JAMA Netw Open\"[ta] OR \"Ann Intern Med\"[ta] OR \"N Engl J Med\"[ta] OR \"PLoS Med\"[ta] OR \"Lancet Psychiatry\"[ta] OR \"JAMA Psychiatry\"[ta] OR \"World Psychiatry\"[ta] OR \"Am J Psychiatry\"[ta] OR \"Mol Psychiatry\"[ta])",
+    "busca_ampla_so_contagem": {
+     "string": "(\"Depressive Disorder\"[Majr] OR depression[ti] OR depressive[ti]) AND (\"Antidepressive Agents\"[Mesh] OR \"Antidepressive Agents\"[Pharmacological Action] OR antidepressant*[tiab]) AND (systematic review[pt] OR meta-analysis[pt]) AND (\"2021/12/12\"[dp] : \"2026/12/12\"[dp])",
+     "encontrados": 748
+    },
+    "europe_pmc_so_contagem": {
+     "string": "(TITLE:depression OR TITLE:depressive) AND TITLE_ABS:antidepressant AND (PUB_TYPE:\"systematic review\" OR PUB_TYPE:\"meta-analysis\") AND (FIRST_PDATE:[2021-12-12 TO 2026-12-12])",
+     "encontrados": 415
+    }
+   },
+   "filtros": "Publicação de 12/12/2021 a 12/12/2026; tipo revisão sistemática ou meta-análise; busca principal limitada a periódicos selecionados (ver string); sem filtro de idioma",
+   "encontrados": 48,
+   "duplicatas": 0,
+   "triados": 48,
+   "incluidos": 5,
+   "excluidos_motivos": [
+    {
+     "motivo": "fora do escopo (não avalia tratamento medicamentoso da condição: diagnóstico, prevalência, genética, intervenção não medicamentosa, adesão, custo, método)",
+     "n": 16
+    },
+    {
+     "motivo": "população ou doença específica fora do foco do guia",
+     "n": 8
+    },
+    {
+     "motivo": "protocolo de revisão, sem resultados",
+     "n": 0
+    },
+    {
+     "motivo": "relacionado, mas não priorizado (limite de 3 a 6 por condição, sobreposição ou pergunta muito restrita)",
+     "n": 19
+    }
+   ],
+   "triagem": "Por título, feita uma vez por IA; resumo lido só nos incluídos. Sem dupla revisão humana."
+  },
+  "estudos": [
+   {
+    "titulo": "Comparative efficacy and acceptability of antidepressants in the long-term treatment of major depressive disorder: a systematic review and network meta-analysis.",
+    "autores": "van Haaren PCF, van Gaalen JM, Ostinelli EG, et al.",
+    "ano": 2026,
+    "revista": "Lancet Psychiatry",
+    "doi": "10.1016/S2215-0366(26)00326-3",
+    "pmid": "43008763",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43008763/",
+    "desenho": "Revisão sistemática e meta-análise em rede (115 estudos, 30.428 adultos; tratamento acima de 12 semanas)",
+    "achado": "No longo prazo, escitalopram, duloxetina e agomelatina mantiveram mais a resposta que a fluoxetina. Escitalopram e duloxetina tiveram menos abandono.",
+    "certeza": "certeza limitada, segundo os autores (nível não informado no resumo)",
+    "lido": "resumo",
+    "amstar2": null,
+    "limites": "⚠ Diverge em parte: o protocolo põe a fluoxetina como exemplo de primeira linha. 54% dos estudos da análise principal tinham alto risco de viés. Há errata publicada (não lida)."
+   },
+   {
+    "titulo": "Comparison of antidepressant deprescribing strategies in individuals with clinically remitted depression: a systematic review and network meta-analysis.",
+    "autores": "Zaccoletti D, Mosconi C, Gastaldon C, et al.",
+    "ano": 2026,
+    "revista": "Lancet Psychiatry",
+    "doi": "10.1016/S2215-0366(25)00330-X",
+    "pmid": "41386898",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41386898/",
+    "desenho": "Revisão sistemática e meta-análise em rede (76 ensaios, 17.379 adultos em remissão)",
+    "achado": "Retirar devagar (mais de 4 semanas) com apoio psicológico evitou recaída quase como continuar o remédio. Parar de repente ou rápido foi pior.",
+    "certeza": "moderada (principais comparações); baixa a muito baixa (outras)",
+    "lido": "resumo",
+    "amstar2": null,
+    "limites": "⚠ Diverge: o protocolo cita retirada em cerca de 4 semanas. Inclui também transtornos de ansiedade; maioria de pessoas brancas."
+   },
+   {
+    "titulo": "Combining Antidepressants vs Antidepressant Monotherapy for Treatment of Patients With Acute Depression: A Systematic Review and Meta-analysis.",
+    "autores": "Henssler J, Alexander D, Schwarzer G, et al.",
+    "ano": 2022,
+    "revista": "JAMA Psychiatry",
+    "doi": "10.1001/jamapsychiatry.2021.4313",
+    "pmid": "35171215",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35171215/",
+    "desenho": "Revisão sistemática e meta-análise (39 ensaios, 6.751 pacientes)",
+    "achado": "Combinar dois antidepressivos foi melhor que um só, sem mais abandonos. Combinações com bupropiona não superaram um só remédio.",
+    "certeza": null,
+    "lido": "resumo",
+    "amstar2": null,
+    "limites": "Há heterogeneidade e sinal de viés de publicação. Depressão aguda, não apenas resposta parcial."
+   },
+   {
+    "titulo": "Nonpharmacologic and Pharmacologic Treatments of Adult Patients With Major Depressive Disorder: A Systematic Review and Network Meta-analysis for a Clinical Guideline by the American College of Physicians.",
+    "autores": "Gartlehner G, Dobrescu A, Chapman A, et al.",
+    "ano": 2023,
+    "revista": "Ann Intern Med",
+    "doi": "10.7326/M22-1845",
+    "pmid": "36689750",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36689750/",
+    "desenho": "Revisão sistemática e meta-análise em rede para diretriz do American College of Physicians (65 ensaios)",
+    "achado": "Na primeira tentativa, a maioria dos tratamentos sem remédio teve benefício parecido com o dos antidepressivos. Após falha, trocar ou somar tiveram alívio parecido.",
+    "certeza": "baixa",
+    "lido": "resumo",
+    "amstar2": null,
+    "limites": "Existe atualização posterior (PMID 39008857, sem resumo, não lida)."
+   },
+   {
+    "titulo": "Adjunctive Antipsychotics in Major Depressive Disorder: A Systematic Review and Network Meta-Analysis.",
+    "autores": "McIntyre RS, Stahl SM, Shim SR, et al.",
+    "ano": 2026,
+    "revista": "JAMA Psychiatry",
+    "doi": "10.1001/jamapsychiatry.2026.0658",
+    "pmid": "42090141",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42090141/",
+    "desenho": "Revisão sistemática e meta-análise em rede (22 estudos, 10.962 participantes)",
+    "achado": "Somar certos antipsicóticos ao antidepressivo aumenta a resposta no curto prazo. Eles diferem em eficácia e em abandono.",
+    "certeza": null,
+    "lido": "resumo",
+    "amstar2": null,
+    "limites": "Só antipsicóticos aprovados nos EUA; sem dados de manutenção. O protocolo cita o lítio como potencialização e não trata dessa opção."
+   }
+  ]
+ },
+ "diabetes-tipo-2": {
+  "busca": {
+   "data": "2026-12-12",
+   "base": "PubMed (NCBI E-utilities); Europe PMC apenas para contagem de controle",
+   "estrategia": {
+    "principal": "(\"Diabetes Mellitus, Type 2\"[Majr] OR \"type 2 diabetes\"[ti]) AND (\"Hypoglycemic Agents\"[Mesh] OR \"Hypoglycemic Agents\"[Pharmacological Action] OR metformin[tiab] OR SGLT2[tiab] OR \"GLP-1\"[tiab] OR sulfonylurea*[tiab] OR insulin*[ti] OR \"glucose-lowering\"[tiab]) AND (systematic review[pt] OR meta-analysis[pt]) AND (\"2021/12/12\"[dp] : \"2026/12/12\"[dp]) AND (\"Cochrane Database Syst Rev\"[ta] OR \"Lancet\"[ta] OR \"BMJ\"[ta] OR \"JAMA\"[ta] OR \"JAMA Intern Med\"[ta] OR \"JAMA Netw Open\"[ta] OR \"Ann Intern Med\"[ta] OR \"N Engl J Med\"[ta] OR \"PLoS Med\"[ta] OR \"Lancet Diabetes Endocrinol\"[ta] OR \"Diabetes Care\"[ta] OR \"Diabetologia\"[ta])",
+    "busca_ampla_so_contagem": {
+     "string": "(\"Diabetes Mellitus, Type 2\"[Majr] OR \"type 2 diabetes\"[ti]) AND (\"Hypoglycemic Agents\"[Mesh] OR \"Hypoglycemic Agents\"[Pharmacological Action] OR metformin[tiab] OR SGLT2[tiab] OR \"GLP-1\"[tiab] OR sulfonylurea*[tiab] OR insulin*[ti] OR \"glucose-lowering\"[tiab]) AND (systematic review[pt] OR meta-analysis[pt]) AND (\"2021/12/12\"[dp] : \"2026/12/12\"[dp])",
+     "encontrados": 1498
+    },
+    "europe_pmc_so_contagem": {
+     "string": "TITLE:\"type 2 diabetes\" AND (TITLE_ABS:metformin OR TITLE_ABS:SGLT2 OR TITLE_ABS:\"GLP-1\" OR TITLE_ABS:insulin OR TITLE_ABS:\"glucose-lowering\") AND (PUB_TYPE:\"systematic review\" OR PUB_TYPE:\"meta-analysis\") AND (FIRST_PDATE:[2021-12-12 TO 2026-12-12])",
+     "encontrados": 717
+    }
+   },
+   "filtros": "Publicação de 12/12/2021 a 12/12/2026; tipo revisão sistemática ou meta-análise; busca principal limitada a periódicos selecionados (ver string); sem filtro de idioma",
+   "encontrados": 57,
+   "duplicatas": 0,
+   "triados": 57,
+   "incluidos": 6,
+   "excluidos_motivos": [
+    {
+     "motivo": "fora do escopo (não avalia tratamento medicamentoso da condição: diagnóstico, prevalência, genética, intervenção não medicamentosa, adesão, custo, método)",
+     "n": 12
+    },
+    {
+     "motivo": "população ou doença específica fora do foco do guia",
+     "n": 9
+    },
+    {
+     "motivo": "protocolo de revisão, sem resultados",
+     "n": 0
+    },
+    {
+     "motivo": "relacionado, mas não priorizado (limite de 3 a 6 por condição, sobreposição ou pergunta muito restrita)",
+     "n": 30
+    }
+   ],
+   "triagem": "Por título, feita uma vez por IA; resumo lido só nos incluídos. Sem dupla revisão humana."
+  },
+  "estudos": [
+   {
+    "titulo": "Medications for adults with type 2 diabetes: a living systematic review and network meta-analysis.",
+    "autores": "Nong K, Jeppesen BT, Shi Q, et al.",
+    "ano": 2025,
+    "revista": "BMJ",
+    "doi": "10.1136/bmj-2024-083039",
+    "pmid": "40813122",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40813122/",
+    "desenho": "Revisão sistemática viva com meta-análise em rede e GRADE (869 ensaios, 493.168 participantes)",
+    "achado": "Inibidores de SGLT2, agonistas de GLP-1 e finerenona (na doença renal) protegem coração e rins. Cada classe tem riscos próprios, e o ganho depende do risco da pessoa.",
+    "certeza": "moderada a alta (benefícios principais); baixa a muito baixa (outras complicações)",
+    "lido": "resumo",
+    "amstar2": null,
+    "limites": "⚠ Diverge em parte: o protocolo limita a dapagliflozina a grupos de alto risco e não inclui agonistas de GLP-1 nas etapas."
+   },
+   {
+    "titulo": "Newer Pharmacologic Treatments in Adults With Type 2 Diabetes: A Systematic Review and Network Meta-analysis for the American College of Physicians.",
+    "autores": "Drake T, Landsteiner A, Langsetmo L, et al.",
+    "ano": 2024,
+    "revista": "Ann Intern Med",
+    "doi": "10.7326/M23-1490",
+    "pmid": "38639549",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38639549/",
+    "desenho": "Revisão sistemática e meta-análise em rede para o American College of Physicians (84 ensaios)",
+    "achado": "SGLT2 e GLP-1 reduziram mortes e eventos cardiovasculares em relação ao cuidado usual. DPP-4, insulina e tirzepatida não reduziram mortalidade.",
+    "certeza": "alta a moderada nos principais; baixa a alta conforme a comparação",
+    "lido": "resumo",
+    "amstar2": null,
+    "limites": "As reduções não atingiram o limite de importância clínica definido pela diretriz. Poucas comparações diretas."
+   },
+   {
+    "titulo": "Effects of GLP-1 receptor agonists on kidney and cardiovascular disease outcomes: a meta-analysis of randomised controlled trials.",
+    "autores": "Badve SV, Bilal A, Lee MMY, et al.",
+    "ano": 2025,
+    "revista": "Lancet Diabetes Endocrinol",
+    "doi": "10.1016/S2213-8587(24)00271-7",
+    "pmid": "39608381",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39608381/",
+    "desenho": "Meta-análise de 11 ensaios (85.373 participantes)",
+    "achado": "Agonistas de GLP-1 reduziram desfechos renais em 18%, eventos cardiovasculares em 13% e mortes em 12% no diabetes tipo 2. Houve mais abandono por efeitos adversos.",
+    "certeza": null,
+    "lido": "resumo",
+    "amstar2": null,
+    "limites": "Incluiu depois o estudo SELECT (sem diabetes). O protocolo não inclui GLP-1 nas etapas."
+   },
+   {
+    "titulo": "Effect of SGLT2 inhibitors on heart failure outcomes and cardiovascular death across the cardiometabolic disease spectrum: a systematic review and meta-analysis.",
+    "autores": "Usman MS, Bhatt DL, Hameed I, et al.",
+    "ano": 2024,
+    "revista": "Lancet Diabetes Endocrinol",
+    "doi": "10.1016/S2213-8587(24)00102-5",
+    "pmid": "38768620",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38768620/",
+    "desenho": "Revisão sistemática e meta-análise (15 ensaios, 100.952 pessoas)",
+    "achado": "No diabetes tipo 2, os inibidores de SGLT2 reduziram internação por insuficiência cardíaca em 28% e morte cardiovascular em 15%.",
+    "certeza": null,
+    "lido": "resumo",
+    "amstar2": null,
+    "limites": "Dados em nível de estudo, de ensaios grandes; várias doenças além do diabetes."
+   },
+   {
+    "titulo": "SGLT2 Inhibitors and Kidney Outcomes by Glomerular Filtration Rate and Albuminuria: A Meta-Analysis.",
+    "autores": "Neuen BL, Fletcher RA, Anker SD, et al.",
+    "ano": 2026,
+    "revista": "JAMA",
+    "doi": "10.1001/jama.2025.20834",
+    "pmid": "41203232",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41203232/",
+    "desenho": "Meta-análise de 10 ensaios (70.361 participantes)",
+    "achado": "Os inibidores de SGLT2 reduziram a piora da doença renal em qualquer nível de função dos rins e de albumina na urina.",
+    "certeza": null,
+    "lido": "resumo",
+    "amstar2": null,
+    "limites": "Inclui pessoas sem diabetes. O protocolo não inicia dapagliflozina com filtração abaixo de 25."
+   },
+   {
+    "titulo": "Effects of insulin regimens for type 2 diabetes mellitus: a systematic review and network meta-analysis.",
+    "autores": "Bertuol VC, Iorra F, Vieceli T, et al.",
+    "ano": 2026,
+    "revista": "Diabetologia",
+    "doi": "10.1007/s00125-025-06633-x",
+    "pmid": "41436667",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41436667/",
+    "desenho": "Revisão sistemática e meta-análise em rede (58 ensaios, 19.122 adultos)",
+    "achado": "Esquemas de insulina mais complexos baixaram um pouco mais a HbA1c que só a basal, com cerca de 1 kg a mais de peso e possível aumento de hipoglicemia grave.",
+    "certeza": "moderada",
+    "lido": "resumo",
+    "amstar2": null,
+    "limites": "Poucos dados de qualidade de vida. Compatível com começar pela insulina basal."
+   }
+  ]
+ },
+ "doenca-coronariana": {
+  "busca": {
+   "data": "2026-12-12",
+   "base": "PubMed (NCBI E-utilities); Europe PMC apenas para contagem de controle",
+   "estrategia": {
+    "principal": "(\"Coronary Disease\"[Majr] OR \"coronary artery disease\"[ti] OR \"coronary heart disease\"[ti] OR \"coronary syndrome*\"[ti] OR angina[ti] OR \"secondary prevention\"[ti] OR \"myocardial infarction\"[ti]) AND (aspirin[tiab] OR antiplatelet[tiab] OR clopidogrel[tiab] OR statin*[tiab] OR \"lipid-lowering\"[tiab] OR \"beta-blocker*\"[tiab] OR colchicine[tiab] OR antianginal[tiab] OR rivaroxaban[tiab] OR \"Platelet Aggregation Inhibitors\"[Mesh] OR \"Adrenergic beta-Antagonists\"[Mesh]) AND (systematic review[pt] OR meta-analysis[pt]) AND (\"2021/12/12\"[dp] : \"2026/12/12\"[dp]) AND (\"Cochrane Database Syst Rev\"[ta] OR \"Lancet\"[ta] OR \"BMJ\"[ta] OR \"JAMA\"[ta] OR \"JAMA Intern Med\"[ta] OR \"JAMA Netw Open\"[ta] OR \"Ann Intern Med\"[ta] OR \"N Engl J Med\"[ta] OR \"PLoS Med\"[ta] OR \"Circulation\"[ta] OR \"J Am Coll Cardiol\"[ta] OR \"Eur Heart J\"[ta] OR \"JAMA Cardiol\"[ta] OR \"Heart\"[ta])",
+    "busca_ampla_so_contagem": {
+     "string": "(\"Coronary Disease\"[Majr] OR \"coronary artery disease\"[ti] OR \"coronary heart disease\"[ti] OR \"coronary syndrome*\"[ti] OR angina[ti] OR \"secondary prevention\"[ti] OR \"myocardial infarction\"[ti]) AND (aspirin[tiab] OR antiplatelet[tiab] OR clopidogrel[tiab] OR statin*[tiab] OR \"lipid-lowering\"[tiab] OR \"beta-blocker*\"[tiab] OR colchicine[tiab] OR antianginal[tiab] OR rivaroxaban[tiab] OR \"Platelet Aggregation Inhibitors\"[Mesh] OR \"Adrenergic beta-Antagonists\"[Mesh]) AND (systematic review[pt] OR meta-analysis[pt]) AND (\"2021/12/12\"[dp] : \"2026/12/12\"[dp])",
+     "encontrados": 384
+    },
+    "europe_pmc_so_contagem": {
+     "string": "(TITLE:\"coronary\" OR TITLE:\"myocardial infarction\") AND (TITLE_ABS:aspirin OR TITLE_ABS:antiplatelet OR TITLE_ABS:statin OR TITLE_ABS:\"beta-blocker\" OR TITLE_ABS:colchicine) AND (PUB_TYPE:\"systematic review\" OR PUB_TYPE:\"meta-analysis\") AND (FIRST_PDATE:[2021-12-12 TO 2026-12-12])",
+     "encontrados": 307
+    },
+    "cruzamento": "1 estudo (PMID 39565634) veio da busca principal de dislipidemia"
+   },
+   "filtros": "Publicação de 12/12/2021 a 12/12/2026; tipo revisão sistemática ou meta-análise; busca principal limitada a periódicos selecionados (ver string); sem filtro de idioma",
+   "encontrados": 28,
+   "duplicatas": 0,
+   "triados": 28,
+   "incluidos": 6,
+   "excluidos_motivos": [
+    {
+     "motivo": "fora do escopo (não avalia tratamento medicamentoso da condição: diagnóstico, prevalência, genética, intervenção não medicamentosa, adesão, custo, método)",
+     "n": 3
+    },
+    {
+     "motivo": "população ou doença específica fora do foco do guia",
+     "n": 6
+    },
+    {
+     "motivo": "protocolo de revisão, sem resultados",
+     "n": 1
+    },
+    {
+     "motivo": "relacionado, mas não priorizado (limite de 3 a 6 por condição, sobreposição ou pergunta muito restrita)",
+     "n": 12
+    }
+   ],
+   "triagem": "Por título, feita uma vez por IA; resumo lido só nos incluídos. Sem dupla revisão humana."
+  },
+  "estudos": [
+   {
+    "titulo": "Beta-Blockers after Myocardial Infarction with Normal Ejection Fraction.",
+    "autores": "Kristensen AMD, Rossello X, Atar D, et al.",
+    "ano": 2026,
+    "revista": "N Engl J Med",
+    "doi": "10.1056/NEJMoa2512686",
+    "pmid": "41211954",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41211954/",
+    "desenho": "Meta-análise de dados individuais de 5 ensaios abertos (17.801 pacientes pós-infarto, fração de ejeção 50% ou mais)",
+    "achado": "Depois do infarto, com coração bombeando normalmente e sem outra indicação, o betabloqueador não reduziu morte, novo infarto ou insuficiência cardíaca.",
+    "certeza": null,
+    "lido": "resumo",
+    "amstar2": null,
+    "limites": "⚠ Os protocolos citam pós-infarto como indicação de betabloqueador (ver hipertensão) sem separar pela fração de ejeção. Não avalia o uso para angina."
+   },
+   {
+    "titulo": "β blockers after myocardial infarction with mildly reduced ejection fraction: an individual patient data meta-analysis of randomised controlled trials.",
+    "autores": "Rossello X, Prescott EIB, Kristensen AMD, et al.",
+    "ano": 2025,
+    "revista": "Lancet",
+    "doi": "10.1016/S0140-6736(25)01592-2",
+    "pmid": "40897190",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40897190/",
+    "desenho": "Meta-análise de dados individuais de 4 ensaios (1.885 pacientes pós-infarto, fração de ejeção levemente reduzida)",
+    "achado": "Nesse grupo, o betabloqueador reduziu o conjunto de morte, novo infarto ou insuficiência cardíaca (razão de risco 0,75).",
+    "certeza": null,
+    "lido": "resumo",
+    "amstar2": null,
+    "limites": "Análise de subgrupo reunida, com poucos eventos. Não vale para fração de ejeção normal."
+   },
+   {
+    "titulo": "Clopidogrel versus aspirin for secondary prevention of coronary artery disease: a systematic review and individual patient data meta-analysis.",
+    "autores": "Valgimigli M, Choi KH, Giacoppo D, et al.",
+    "ano": 2025,
+    "revista": "Lancet",
+    "doi": "10.1016/S0140-6736(25)01562-4",
+    "pmid": "40902613",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40902613/",
+    "desenho": "Revisão sistemática e meta-análise de dados individuais (7 ensaios, 28.982 pacientes)",
+    "achado": "O clopidogrel sozinho evitou mais infarto, AVC e morte cardiovascular que o AAS sozinho, sem mais sangramento grave. A mortalidade não mudou.",
+    "certeza": null,
+    "lido": "resumo",
+    "amstar2": null,
+    "limites": "⚠ Diverge: o protocolo põe o AAS como primeira escolha e o clopidogrel como alternativa."
+   },
+   {
+    "titulo": "P2Y12 inhibitor or aspirin after percutaneous coronary intervention: individual patient data meta-analysis of randomised clinical trials.",
+    "autores": "Giacoppo D, Gragnano F, Watanabe H, et al.",
+    "ano": 2025,
+    "revista": "BMJ",
+    "doi": "10.1136/bmj-2024-082561",
+    "pmid": "40467090",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40467090/",
+    "desenho": "Meta-análise de dados individuais de 5 ensaios (16.117 pacientes após angioplastia)",
+    "achado": "Após o fim da dupla antiagregação, clopidogrel ou ticagrelor sozinhos tiveram menos infarto e AVC que o AAS sozinho, sem mais sangramento grave.",
+    "certeza": null,
+    "lido": "texto completo",
+    "amstar2": {
+     "atende": [
+      "1 pergunta e critérios PICO",
+      "2 protocolo registrado (parcial: PROSPERO citado, conteúdo não conferido)",
+      "4 busca ampla (4 bases, congressos, registros e referências)",
+      "5 seleção em duplicata",
+      "6 extração (dados individuais conferidos com os investigadores)",
+      "8 descrição dos estudos (parcial: tabelas no suplemento, não lido)",
+      "9 risco de viés (RoB 2 em duplicata)",
+      "11 método estatístico (dados individuais, 1 e 2 estágios)",
+      "14 heterogeneidade medida e discutida",
+      "16 conflitos de interesse e financiamento"
+     ],
+     "nao_atende": [
+      "3 justificativa do desenho incluído",
+      "7 lista de excluídos com motivos (não vista no texto principal)",
+      "10 financiamento dos ensaios incluídos",
+      "12 impacto do viés nos resultados (não analisado)",
+      "13 viés na interpretação",
+      "15 viés de publicação"
+     ]
+    },
+    "limites": "⚠ Diverge do AAS como padrão. Sangramento variou muito entre estudos; sem dados de prasugrel; muitos autores com vínculos com a indústria. Pode repetir ensaios do estudo anterior (não conferido)."
+   },
+   {
+    "titulo": "Colchicine for the secondary prevention of cardiovascular events.",
+    "autores": "Ebrahimi F, Ebrahimi R, Beer M, et al.",
+    "ano": 2025,
+    "revista": "Cochrane Database Syst Rev",
+    "doi": "10.1002/14651858.CD014808.pub2",
+    "pmid": "41224205",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41224205/",
+    "desenho": "Revisão Cochrane de 12 ensaios (22.983 pessoas com doença cardiovascular)",
+    "achado": "Colchicina em dose baixa reduziu infarto e AVC, sem mais eventos adversos graves. Causou mais sintomas digestivos e não reduziu mortes.",
+    "certeza": "alta (infarto, AVC, eventos graves); moderada (mortalidade)",
+    "lido": "resumo",
+    "amstar2": null,
+    "limites": "Inclui também pessoas com AVC. O protocolo reserva a colchicina para risco alto persistente."
+   },
+   {
+    "titulo": "Alternative LDL Cholesterol-Lowering Strategy vs High-Intensity Statins in Atherosclerotic Cardiovascular Disease: A Systematic Review and Individual Patient Data Meta-Analysis.",
+    "autores": "Lee YJ, Hong BK, Yun KH, et al.",
+    "ano": 2025,
+    "revista": "JAMA Cardiol",
+    "doi": "10.1001/jamacardio.2024.3911",
+    "pmid": "39565634",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39565634/",
+    "desenho": "Revisão sistemática com dados individuais de 2 ensaios (8.180 pacientes)",
+    "achado": "Uma estratégia alternativa para baixar o LDL teve resultado parecido ao da estatina de alta intensidade, com menos diabetes novo e menos intolerância.",
+    "certeza": null,
+    "lido": "resumo",
+    "amstar2": null,
+    "limites": "Só 2 ensaios. O resumo não detalha a estratégia alternativa. O protocolo pede estatina de alta intensidade."
+   }
+  ]
+ },
+ "asma": {
+  "busca": {
+   "data": "2026-12-12",
+   "base": "PubMed (NCBI E-utilities); Europe PMC apenas para contagem de controle",
+   "estrategia": {
+    "principal": "(\"Asthma\"[Majr] OR asthma*[ti]) AND (\"Anti-Asthmatic Agents\"[Mesh] OR \"Anti-Asthmatic Agents\"[Pharmacological Action] OR corticosteroid*[tiab] OR formoterol[tiab] OR \"beta-agonist*\"[tiab] OR biologic*[tiab] OR tiotropium[tiab] OR montelukast[tiab]) AND (systematic review[pt] OR meta-analysis[pt]) AND (\"2021/12/12\"[dp] : \"2026/12/12\"[dp]) AND (\"Cochrane Database Syst Rev\"[ta] OR \"Lancet\"[ta] OR \"BMJ\"[ta] OR \"JAMA\"[ta] OR \"JAMA Intern Med\"[ta] OR \"JAMA Netw Open\"[ta] OR \"Ann Intern Med\"[ta] OR \"N Engl J Med\"[ta] OR \"PLoS Med\"[ta] OR \"Lancet Respir Med\"[ta] OR \"Eur Respir J\"[ta] OR \"Thorax\"[ta] OR \"Am J Respir Crit Care Med\"[ta] OR \"J Allergy Clin Immunol Pract\"[ta])",
+    "busca_ampla_so_contagem": {
+     "string": "(\"Asthma\"[Majr] OR asthma*[ti]) AND (\"Anti-Asthmatic Agents\"[Mesh] OR \"Anti-Asthmatic Agents\"[Pharmacological Action] OR corticosteroid*[tiab] OR formoterol[tiab] OR \"beta-agonist*\"[tiab] OR biologic*[tiab] OR tiotropium[tiab] OR montelukast[tiab]) AND (systematic review[pt] OR meta-analysis[pt]) AND (\"2021/12/12\"[dp] : \"2026/12/12\"[dp])",
+     "encontrados": 281
+    },
+    "europe_pmc_so_contagem": {
+     "string": "TITLE:asthma AND (TITLE_ABS:corticosteroid OR TITLE_ABS:formoterol OR TITLE_ABS:biologic) AND (PUB_TYPE:\"systematic review\" OR PUB_TYPE:\"meta-analysis\") AND (FIRST_PDATE:[2021-12-12 TO 2026-12-12])",
+     "encontrados": 78
+    }
+   },
+   "filtros": "Publicação de 12/12/2021 a 12/12/2026; tipo revisão sistemática ou meta-análise; busca principal limitada a periódicos selecionados (ver string); sem filtro de idioma",
+   "encontrados": 43,
+   "duplicatas": 0,
+   "triados": 43,
+   "incluidos": 6,
+   "excluidos_motivos": [
+    {
+     "motivo": "fora do escopo (não avalia tratamento medicamentoso da condição: diagnóstico, prevalência, genética, intervenção não medicamentosa, adesão, custo, método)",
+     "n": 16
+    },
+    {
+     "motivo": "população ou doença específica fora do foco do guia",
+     "n": 5
+    },
+    {
+     "motivo": "protocolo de revisão, sem resultados",
+     "n": 0
+    },
+    {
+     "motivo": "relacionado, mas não priorizado (limite de 3 a 6 por condição, sobreposição ou pergunta muito restrita)",
+     "n": 16
+    }
+   ],
+   "triagem": "Por título, feita uma vez por IA; resumo lido só nos incluídos. Sem dupla revisão humana."
+  },
+  "estudos": [
+   {
+    "titulo": "Inhaled Reliever Therapies for Asthma: A Systematic Review and Meta-Analysis.",
+    "autores": "Rayner DG, Ferri DM, Guyatt GH, et al.",
+    "ano": 2025,
+    "revista": "JAMA",
+    "doi": "10.1001/jama.2024.22700",
+    "pmid": "39465893",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39465893/",
+    "desenho": "Revisão sistemática e meta-análise em rede (27 ensaios, 50.496 pacientes)",
+    "achado": "Alívio com corticoide junto do broncodilatador (com formoterol ou salbutamol) teve menos crises graves que o broncodilatador de curta ação sozinho.",
+    "certeza": "alta (contra broncodilatador sozinho); moderada (formoterol x salbutamol, indireta)",
+    "lido": "resumo",
+    "amstar2": null,
+    "limites": "⚠ Diverge em parte: o regime alternativo do protocolo usa salbutamol ou fenoterol sozinhos no alívio, com manutenção."
+   },
+   {
+    "titulo": "Evaluation of Budesonide-Formoterol for Maintenance and Reliever Therapy Among Patients With Poorly Controlled Asthma: A Systematic Review and Meta-analysis.",
+    "autores": "Beasley R, Harrison T, Peterson S, et al.",
+    "ano": 2022,
+    "revista": "JAMA Netw Open",
+    "doi": "10.1001/jamanetworkopen.2022.0615",
+    "pmid": "35230437",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35230437/",
+    "desenho": "Revisão sistemática com dados individuais de 5 ensaios (4.863 pacientes com asma mal controlada)",
+    "achado": "Usar budesonida com formoterol para manutenção e alívio adiou a primeira crise grave, com risco cerca de 30% menor.",
+    "certeza": null,
+    "lido": "texto completo",
+    "amstar2": {
+     "atende": [
+      "1 pergunta e critérios PICO",
+      "2 protocolo registrado, mudanças justificadas (PROSPERO)",
+      "8 descrição dos estudos (parcial: detalhes no suplemento, não lido)",
+      "11 método estatístico (dados individuais, Cox)"
+     ],
+     "nao_atende": [
+      "3 justificativa do desenho incluído",
+      "4 busca ampla (referências de revisão anterior, literatura e bases internas; até 02/2018)",
+      "5 seleção em duplicata (não descrita)",
+      "6 extração em duplicata (não descrita com clareza)",
+      "7 lista de excluídos (parcial no suplemento, não lido)",
+      "9 risco de viés",
+      "10 financiamento dos estudos",
+      "12 impacto do viés",
+      "13 viés na interpretação",
+      "14 explicação da heterogeneidade",
+      "15 viés de publicação",
+      "16 conflitos de interesse (declaração não estava no texto obtido)"
+     ]
+    },
+    "limites": "Busca até 2018, inclui bases internas da AstraZeneca. Só budesonida-formoterol. Há errata publicada (não lida). Compatível com o protocolo."
+   },
+   {
+    "titulo": "Addition of long-acting beta2 agonists or long-acting muscarinic antagonists versus doubling the dose of inhaled corticosteroids (ICS) in adolescents and adults with uncontrolled asthma with medium dose ICS: a systematic review and network meta-analysis.",
+    "autores": "Oba Y, Anwer S, Patel T, et al.",
+    "ano": 2023,
+    "revista": "Cochrane Database Syst Rev",
+    "doi": "10.1002/14651858.CD013797.pub2",
+    "pmid": "37602534",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37602534/",
+    "desenho": "Revisão Cochrane com meta-análise em rede (35 estudos, 38.276 adolescentes e adultos)",
+    "achado": "Sem controle com corticoide em dose média, somar LABA ou LAMA reduziu crises moderadas a graves. Só dobrar o corticoide provavelmente não.",
+    "certeza": "baixa a moderada (crises); baixa a alta (outros desfechos)",
+    "lido": "resumo",
+    "amstar2": null,
+    "limites": "Não houve redução clara de crises graves. Estudos de cerca de 6 meses."
+   },
+   {
+    "titulo": "Anti-IL-5 therapies for asthma.",
+    "autores": "Farne HA, Wilson A, Milan S, et al.",
+    "ano": 2022,
+    "revista": "Cochrane Database Syst Rev",
+    "doi": "10.1002/14651858.CD010834.pub4",
+    "pmid": "35838542",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35838542/",
+    "desenho": "Revisão Cochrane de 17 estudos (cerca de 7.600 participantes)",
+    "achado": "Em asma eosinofílica grave, os anticorpos anti-IL-5 reduziram as crises à metade, aproximadamente.",
+    "certeza": "alta (na maioria das comparações)",
+    "lido": "resumo",
+    "amstar2": null,
+    "limites": "Poucos dados em crianças menores de 12 anos. Reslizumabe não está na lista do protocolo."
+   },
+   {
+    "titulo": "Best step-up treatments for children with uncontrolled asthma: a systematic review and network meta-analysis of individual participant data.",
+    "autores": "Cividini S, Sinha I, Donegan S, et al.",
+    "ano": 2023,
+    "revista": "Eur Respir J",
+    "doi": "10.1183/13993003.01011-2023",
+    "pmid": "37945034",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37945034/",
+    "desenho": "Revisão sistemática e meta-análise em rede com dados individuais (menores de 18 anos)",
+    "achado": "Em crianças e adolescentes sem controle com dose baixa, dose média de corticoide com LABA teve menos crises. O montelucaste e similares foram a pior opção.",
+    "certeza": null,
+    "lido": "resumo",
+    "amstar2": null,
+    "limites": "⚠ Diverge em parte: na etapa 3 (6 a 11 anos) o protocolo aceita LABA com dose baixa. Dados individuais só de 29 dos ensaios."
+   },
+   {
+    "titulo": "Increased versus stable doses of inhaled corticosteroids for exacerbations of chronic asthma in adults and children.",
+    "autores": "Kew KM, Flemyng E, Quon BS, et al.",
+    "ano": 2022,
+    "revista": "Cochrane Database Syst Rev",
+    "doi": "10.1002/14651858.CD007524.pub5",
+    "pmid": "36161875",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36161875/",
+    "desenho": "Revisão Cochrane de 9 ensaios (1.923 participantes com asma leve a moderada)",
+    "achado": "Aumentar o corticoide inalatório no início da crise provavelmente não reduz a necessidade de corticoide oral.",
+    "certeza": "moderada",
+    "lido": "resumo",
+    "amstar2": null,
+    "limites": "Não inclui estudos abertos recentes que mostraram benefício com aumentos maiores."
+   }
+  ]
+ }
+}

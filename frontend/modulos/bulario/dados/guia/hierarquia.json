@@ -1,0 +1,50 @@
+{
+  "versao": "2026-12-12",
+  "niveis": [
+    {"n": 1, "nome": "Começar", "descricao": "O que é a condição, em linguagem simples. Frases curtas, sem sigla sem explicação."},
+    {"n": 2, "nome": "Tratamento", "descricao": "Etapas do tratamento e grupos de remédios, na ordem do protocolo do SUS (PCDT)."},
+    {"n": 3, "nome": "Aprofundar", "descricao": "Doses de bula ou protocolo (nunca recomendação pessoal), exames de acompanhamento e comparação entre países."},
+    {"n": 4, "nome": "Evidência", "descricao": "Fontes avaliadas: o que foi lido (resumo ou texto completo), nível na hierarquia, instrumento aplicado e lacunas."}
+  ],
+  "grupos": [
+    {
+      "id": "coracao-vasos",
+      "nome": "Coração e vasos",
+      "categorias": [
+        {"id": "hipertensao", "ordem": 1, "motivo": "PNS 2019: 23,9% dos adultos (18 anos ou mais) referiram diagnóstico médico de hipertensão arterial, cerca de 38,1 milhões de pessoas. Maior prevalência entre as 7 condições.", "fonte": {"titulo": "IBGE. Pesquisa Nacional de Saúde 2019: percepção do estado de saúde, estilos de vida, doenças crônicas e saúde bucal. Rio de Janeiro: IBGE, 2020, p. 51 do PDF", "url": "https://agenciadenoticias.ibge.gov.br/media/com_mediaibge/arquivos/6a25a69bd2bb7bdcdabd528a5bfb5f7d.pdf"}},
+        {"id": "doenca-coronariana", "ordem": 2, "motivo": "PNS 2019: 5,3% dos adultos referiram diagnóstico médico de alguma doença do coração (8,4 milhões). Aproximação: a categoria da PNS é mais ampla que doença coronariana.", "fonte": {"titulo": "IBGE. Pesquisa Nacional de Saúde 2019 (mesma publicação), p. 64 do PDF", "url": "https://agenciadenoticias.ibge.gov.br/media/com_mediaibge/arquivos/6a25a69bd2bb7bdcdabd528a5bfb5f7d.pdf"}}
+      ]
+    },
+    {
+      "id": "dor-musculoesqueletico",
+      "nome": "Dor e sistema musculoesquelético",
+      "categorias": [
+        {"id": "dor-cronica", "ordem": 1, "motivo": "PNS 2019: 21,6% dos adultos referiram problema crônico de coluna (34,3 milhões). Aproximação: a PNS não mede dor crônica em geral; o número real de dor crônica não foi lido em fonte oficial.", "fonte": {"titulo": "IBGE. Pesquisa Nacional de Saúde 2019 (mesma publicação), p. 66 do PDF", "url": "https://agenciadenoticias.ibge.gov.br/media/com_mediaibge/arquivos/6a25a69bd2bb7bdcdabd528a5bfb5f7d.pdf"}}
+      ]
+    },
+    {
+      "id": "metabolismo",
+      "nome": "Metabolismo e hormônios",
+      "categorias": [
+        {"id": "dislipidemia", "ordem": 1, "motivo": "PNS 2019: 14,6% dos adultos referiram diagnóstico médico de colesterol alto (23,2 milhões). A PNS mede colesterol alto, não dislipidemia em todos os tipos.", "fonte": {"titulo": "IBGE. Pesquisa Nacional de Saúde 2019 (mesma publicação), p. 61 do PDF", "url": "https://agenciadenoticias.ibge.gov.br/media/com_mediaibge/arquivos/6a25a69bd2bb7bdcdabd528a5bfb5f7d.pdf"}},
+        {"id": "diabetes-tipo-2", "ordem": 2, "motivo": "PNS 2019: 7,7% dos adultos referiram diagnóstico médico de diabetes (12,3 milhões). A PNS não separa tipo 1 e tipo 2.", "fonte": {"titulo": "IBGE. Pesquisa Nacional de Saúde 2019 (mesma publicação), p. 58 do PDF", "url": "https://agenciadenoticias.ibge.gov.br/media/com_mediaibge/arquivos/6a25a69bd2bb7bdcdabd528a5bfb5f7d.pdf"}}
+      ]
+    },
+    {
+      "id": "saude-mental",
+      "nome": "Saúde mental",
+      "categorias": [
+        {"id": "depressao", "ordem": 1, "motivo": "PNS 2019: 10,2% dos adultos receberam diagnóstico de depressão por profissional de saúde mental (16,3 milhões).", "fonte": {"titulo": "IBGE. Pesquisa Nacional de Saúde 2019 (mesma publicação), p. 69 do PDF", "url": "https://agenciadenoticias.ibge.gov.br/media/com_mediaibge/arquivos/6a25a69bd2bb7bdcdabd528a5bfb5f7d.pdf"}}
+      ]
+    },
+    {
+      "id": "respiratorio",
+      "nome": "Sistema respiratório",
+      "categorias": [
+        {"id": "asma", "ordem": 1, "motivo": "PNS 2019: 5,3% dos adultos referiram diagnóstico médico de asma ou bronquite asmática (8,4 milhões).", "fonte": {"titulo": "IBGE. Pesquisa Nacional de Saúde 2019 (mesma publicação), p. 63 do PDF", "url": "https://agenciadenoticias.ibge.gov.br/media/com_mediaibge/arquivos/6a25a69bd2bb7bdcdabd528a5bfb5f7d.pdf"}}
+      ]
+    }
+  ],
+  "ordem_geral": ["hipertensao", "dor-cronica", "dislipidemia", "depressao", "diabetes-tipo-2", "doenca-coronariana", "asma"],
+  "criterio": "Grupos por sistema do corpo. Ordem dos grupos pela maior prevalência de cada grupo; ordem dentro do grupo e ordem geral pela prevalência de diagnóstico referido por adultos de 18 anos ou mais na PNS 2019 (IBGE), texto completo do capítulo de doenças crônicas lido em 12/12/2026. Empate (doença do coração e asma, ambas 5,3%): a prevalência não desempata; a ordem entre as duas é arbitrária. Dor crônica e doença coronariana usam aproximações (problema crônico de coluna; alguma doença do coração) e não são comparáveis em sentido estrito. Prevalência mede frequência, não gravidade nem mortalidade. O usuário pode mudar a ordem. Método completo: docs/bulario/METODO-CURADORIA.md."
+}

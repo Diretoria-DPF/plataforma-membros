@@ -1,0 +1,202 @@
+{
+  "hipertensao": {
+    "o_que_e": "A pressão arterial fica alta de forma constante. Em geral não causa sintomas. Considera-se alta quando fica em 140/90 mmHg ou mais, em medidas repetidas.",
+    "objetivo": "Manter a pressão abaixo de 140/90 mmHg. Em alguns casos, a meta é 130/80 mmHg, segundo o protocolo. O objetivo é proteger coração, cérebro e rins.",
+    "como_se_trata": [
+      "Para todos, vale reduzir o sal e os alimentos ultraprocessados.",
+      "Faça atividade física moderada, cerca de 150 minutos por semana.",
+      "Controle o peso, não fume e reduza ou pare de beber álcool.",
+      "Cuide do estresse e do sono.",
+      "Em muitos casos, o tratamento inclui remédios, escolhidos pelo médico.",
+      "Se a meta não for atingida, o médico avalia se o tratamento está sendo seguido.",
+      "Depois, o médico pode ajustar o tratamento ou somar outro remédio."
+    ],
+    "exames_em_palavras_simples": [
+      "Exames de sangue para sódio, potássio, rins, ácido úrico, gordura e glicose.",
+      "Exame de urina, para ver se os rins foram afetados.",
+      "Eletrocardiograma, para avaliar o ritmo e o coração.",
+      "Medidas repetidas da pressão (MAPA ou MRPA), para confirmar o diagnóstico.",
+      "Ultrassom ou ecocardiograma, quando o caso pedir."
+    ],
+    "quando_procurar_ajuda": "Em emergência ou urgência hipertensiva, procure atendimento de urgência. Exemplos: AVC, síndrome coronariana, edema agudo de pulmão ou dissecção de aorta.",
+    "palavras": [
+      {"termo": "mmHg", "significado": "Unidade usada para medir a pressão arterial. Exemplo: 140/90 mmHg."},
+      {"termo": "IECA e BRA", "significado": "Classes de remédios citadas no protocolo para pressão alta. São preferidos em casos com diabetes, proteína na urina, insuficiência cardíaca ou doença renal."},
+      {"termo": "MAPA ou MRPA", "significado": "Medidas repetidas da pressão, usadas para confirmar o diagnóstico."},
+      {"termo": "Hipertensão resistente", "significado": "Pressão que continua alta mesmo com três remédios em doses máximas toleradas e uso correto."},
+      {"termo": "Lesão de órgão", "significado": "Dano em órgão, como coração, cérebro ou rins, causado pela pressão alta."}
+    ]
+  },
+  "dor-cronica": {
+    "o_que_e": "É a dor que dura três meses ou mais. Exemplos: dor nas costas, osteoartrite, dor de nervo ou fibromialgia.",
+    "objetivo": "Reduzir o sofrimento e melhorar a função. Nem sempre é possível eliminar a dor. O tratamento combina medidas com e sem remédios.",
+    "como_se_trata": [
+      "Aprenda sobre a dor e mantenha-se ativo. Atividade física é recomendada.",
+      "Faça exercícios terapêuticos e evite repouso absoluto.",
+      "A terapia cognitivo-comportamental pode ajudar.",
+      "Terapia manual e acupuntura podem ser consideradas.",
+      "Os remédios são uma parte do tratamento, usados em degraus, conforme a intensidade da dor.",
+      "Se o remédio não trouxer benefício após 2 a 4 semanas, o médico deve trocar a opção.",
+      "Na osteoartrite de joelho, o protocolo indica encaminhar para fisioterapia."
+    ],
+    "exames_em_palavras_simples": [
+      "Exames de sangue para função dos rins e do fígado, sódio, potássio e gorduras, quando necessário.",
+      "Radiografia, para fraturas, artrite e deformidades.",
+      "Ultrassom, para músculos, ligamentos e tendões.",
+      "Tomografia ou ressonância, conforme critério do médico. A ressonância não é indicada para osteoartrite de joelho e quadril.",
+      "Eletroneuromiografia, para nervos e músculos.",
+      "Questionários DN4 e LANSS, para diferenciar dor de nervo de outras dores."
+    ],
+    "quando_procurar_ajuda": null,
+    "palavras": [
+      {"termo": "Dor neuropática", "significado": "Dor de nervo."},
+      {"termo": "Dor nociplástica", "significado": "Tipo de dor em que o protocolo cita a fibromialgia como exemplo."},
+      {"termo": "Opioide", "significado": "Tipo de remédio para dor, usado em degraus mais altos da escada de tratamento."},
+      {"termo": "Adjuvantes", "significado": "Remédios usados junto com os analgésicos em dor de nervo ou nociplástica."},
+      {"termo": "Terapia cognitivo-comportamental", "significado": "Tipo de psicoterapia citado no protocolo como parte do cuidado."}
+    ]
+  },
+  "dislipidemia": {
+    "o_que_e": "São alterações nas gorduras do sangue, como colesterol e triglicerídeos. Elas aumentam o risco de infarto e de AVC.",
+    "objetivo": "Reduzir o risco cardiovascular. O tratamento depende do risco de cada pessoa, e não só do número do exame.",
+    "como_se_trata": [
+      "Prefira uma alimentação com menos gordura saturada e sem gordura trans.",
+      "Faça exercícios, cerca de 150 minutos por semana.",
+      "Pare de fumar.",
+      "Se os triglicerídeos estiverem muito altos, reduza carboidratos e álcool, conforme o caso.",
+      "Em muitos casos, a primeira opção de remédio é a estatina.",
+      "Outros remédios são usados em situações específicas, conforme o médico.",
+      "Durante o tratamento, exames verificam o fígado e os músculos."
+    ],
+    "exames_em_palavras_simples": [
+      "Colesterol total, HDL e triglicerídeos, para diagnóstico e acompanhamento.",
+      "Triglicerídeos, para acompanhar o risco de pancreatite em alguns casos.",
+      "Transaminases (TGO e TGP), para checar o fígado durante o tratamento.",
+      "CPK, para checar os músculos durante o tratamento.",
+      "TSH, para verificar se a tireoide está descompensada."
+    ],
+    "quando_procurar_ajuda": null,
+    "palavras": [
+      {"termo": "Estatina", "significado": "Grupo de remédios citado como primeira opção para colesterol alto."},
+      {"termo": "Fibrato", "significado": "Grupo de remédios usado quando os triglicerídeos estão muito altos."},
+      {"termo": "Triglicerídeos", "significado": "Gordura do sangue. Em níveis muito altos, pode causar pancreatite."},
+      {"termo": "Pancreatite", "significado": "Inflamação do pâncreas, citada como risco quando os triglicerídeos estão muito altos."},
+      {"termo": "Transaminases", "significado": "Enzimas do fígado, medidas para checar a segurança do tratamento."}
+    ]
+  },
+  "depressao": {
+    "o_que_e": "É humor deprimido, ou perda de interesse e prazer, na maior parte dos dias, por pelo menos duas semanas.",
+    "objetivo": "Chegar à melhora completa dos sintomas. A maioria dos casos pode ser cuidada na Atenção Primária.",
+    "como_se_trata": [
+      "Os profissionais perguntam sobre pensamentos de suicídio em toda consulta.",
+      "Atividade física, sono regular e psicoterapia podem ajudar.",
+      "Em quadros leves, a psicoterapia pode ser usada sozinha.",
+      "Se necessário, o médico pode indicar um antidepressivo.",
+      "Um remédio costuma ser testado por pelo menos 8 semanas antes de se avaliar o resultado.",
+      "Se não houver melhora, o médico avalia o uso e os efeitos, e pode trocar ou somar outro remédio.",
+      "Após a melhora, o remédio é mantido por um tempo. A retirada deve ser gradual."
+    ],
+    "exames_em_palavras_simples": [
+      "Questionário PHQ-9, para rastrear e medir a melhora. Não fecha o diagnóstico.",
+      "Exame de tireoide (TSH), se houver suspeita de problema na tireoide.",
+      "Não existe exame de sangue ou imagem que diagnostique depressão.",
+      "Eletrocardiograma, em idosos com problema cardíaco que usam amitriptilina.",
+      "Escalas EPDS (gestação e pós-parto) e GDS-15 (idosos), como complemento do rastreio."
+    ],
+    "quando_procurar_ajuda": "Em risco agudo de suicídio ou de agressão, ou com sintomas psicóticos ou muito intensos, procure urgência ou emergência.",
+    "palavras": [
+      {"termo": "Remissão", "significado": "Melhora completa dos sintomas."},
+      {"termo": "ISRS", "significado": "Classe de antidepressivo, citada como primeira linha. A fluoxetina é o exemplo do protocolo."},
+      {"termo": "Carbonato de lítio", "significado": "Remédio que pode ser somado ao antidepressivo quando a resposta é parcial."},
+      {"termo": "Transtorno bipolar", "significado": "Quadro com episódios de mania. O protocolo pede estabilizador do humor antes de antidepressivo."},
+      {"termo": "Psicoeducação", "significado": "Orientação sobre a doença e o tratamento."}
+    ]
+  },
+  "diabetes-tipo-2": {
+    "o_que_e": "O açúcar no sangue fica alto. O corpo usa mal a insulina ou produz menos do que precisa.",
+    "objetivo": "Manter a HbA1c em até 7%. Em pessoas com 60 anos ou mais, a meta pode ser de 7,5 a 8%. Prevenir complicações nos olhos, rins, nervos, coração e pés.",
+    "como_se_trata": [
+      "A base do tratamento é o modo de vida: peso, alimentação, atividade física e educação em diabetes.",
+      "No diagnóstico recente, sem fatores de risco, o protocolo indica começar só com essas medidas.",
+      "Se for preciso remédio, a primeira opção citada é a metformina.",
+      "Se a meta não for atingida, outro remédio pode ser somado.",
+      "Quando os comprimidos não bastam, a insulina pode ser indicada.",
+      "Na gravidez, os remédios orais citados não são usados. A troca é para insulina."
+    ],
+    "exames_em_palavras_simples": [
+      "Glicemia de jejum e HbA1c, para diagnóstico e acompanhamento.",
+      "Colesterol e triglicerídeos, no diagnóstico e uma vez por ano.",
+      "Creatinina e albuminúria, para avaliar os rins, no diagnóstico e uma vez por ano.",
+      "Fundo de olho, para procurar problemas na retina.",
+      "Exame dos pés, no diagnóstico e uma vez por ano.",
+      "Peso e pressão arterial, em cada consulta."
+    ],
+    "quando_procurar_ajuda": "Perda súbita de visão exige atendimento imediato. Em idosos, hipoglicemias repetidas e quedas devem ser avaliadas.",
+    "palavras": [
+      {"termo": "HbA1c", "significado": "Exame que mostra o controle do açúcar no sangue ao longo de alguns meses. É usado para medir a meta."},
+      {"termo": "Metformina", "significado": "Remédio citado como primeira opção para diabetes tipo 2."},
+      {"termo": "Insulina NPH", "significado": "Tipo de insulina. Segundo o protocolo, começa à noite."},
+      {"termo": "Retinopatia", "significado": "Dano na retina, parte do olho, que pode ser causado pelo diabetes."},
+      {"termo": "Albuminúria", "significado": "Proteína na urina, usada para avaliar os rins."}
+    ]
+  },
+  "doenca-coronariana": {
+    "o_que_e": "As artérias do coração ficam estreitadas. Isso pode causar dor no peito aos esforços, chamada angina, e infarto.",
+    "objetivo": "Reduzir o risco de infarto e de morte, e controlar a angina. Este texto não trata da fase aguda, que é emergência.",
+    "como_se_trata": [
+      "O tratamento com remédios é a prioridade.",
+      "Mude o estilo de vida junto com o remédio: alimentação, peso e exercício.",
+      "Pare de fumar. Faça reabilitação cardíaca quando indicada.",
+      "Há remédios para reduzir o risco, como o antiagregante e a estatina de alta intensidade.",
+      "Para controlar a angina, o médico escolhe um ou mais remédios e reavalia em cerca de 30 dias.",
+      "Os nitratos aliviam a crise e devem ser usados sentado.",
+      "Em casos selecionados, pode ser indicado procedimento, como angioplastia ou cirurgia. A decisão é do especialista."
+    ],
+    "exames_em_palavras_simples": [
+      "Eletrocardiograma, exame inicial do coração.",
+      "Sangue para hemograma, tireoide, glicose, HbA1c, rins e colesterol.",
+      "Teste de esforço (ergométrico), para confirmar o diagnóstico, se a pessoa consegue se exercitar.",
+      "Ecocardiograma, para ver a força do coração.",
+      "Cintilografia ou ressonância cardíaca, quando indicado.",
+      "Angiotomografia de coronárias, para ver placas e estreitamentos sem cateterismo.",
+      "Cateterismo cardíaco, em casos de alto risco ou dúvida após outros exames."
+    ],
+    "quando_procurar_ajuda": "Suspeita de síndrome coronariana aguda é emergência. Dor no peito com suspeita de doença do coração deve ser investigada por médico.",
+    "palavras": [
+      {"termo": "Angina", "significado": "Dor no peito aos esforços, causada pelo estreitamento das artérias do coração."},
+      {"termo": "Antiagregante", "significado": "Remédio que reduz o risco de eventos nas artérias. O AAS é o exemplo citado."},
+      {"termo": "Estatina", "significado": "Grupo de remédios usado para reduzir o colesterol e o risco."},
+      {"termo": "PCSK9", "significado": "Classe de remédio citada quando a estatina e a ezetimiba não bastam para a meta."},
+      {"termo": "Angioplastia", "significado": "Procedimento para abrir uma artéria estreitada, com cateter."}
+    ]
+  },
+  "asma": {
+    "o_que_e": "É uma doença inflamatória crônica das vias aéreas. Causa chiado, falta de ar, aperto no peito e tosse que vão e voltam.",
+    "objetivo": "Controlar os sintomas e reduzir as crises. Também evitar a perda de função do pulmão e os efeitos dos remédios.",
+    "como_se_trata": [
+      "Todo paciente deve receber tratamento com corticoide inalatório.",
+      "Aprenda a usar o inalador corretamente. A técnica é revisada em toda consulta.",
+      "Tenha um plano de ação escrito.",
+      "Evite fumaça, alérgenos e exposições do trabalho. Não fume.",
+      "Nunca trate só com broncodilatador de curta ação.",
+      "O tratamento sobe ou desce em etapas, conforme os sintomas e o controle.",
+      "Nas crises leves a moderadas, o broncodilatador pode ser repetido."
+    ],
+    "exames_em_palavras_simples": [
+      "Espirometria com broncodilatador, para confirmar o diagnóstico e acompanhar.",
+      "Pico de fluxo, alternativa quando não há espirometria.",
+      "Teste de provocação brônquica, quando a espirometria não confirma.",
+      "Radiografia de tórax, para descartar outras doenças, se necessário.",
+      "Hemograma e contagem de eosinófilos, em casos de asma grave.",
+      "Teste cutâneo ou IgE específica, para investigar alergias do ambiente."
+    ],
+    "quando_procurar_ajuda": "Em crise grave, procure atendimento urgente. Saturação abaixo de 90% pede tratamento intensivo.",
+    "palavras": [
+      {"termo": "Corticoide inalatório", "significado": "Remédio inalado que reduz a inflamação das vias aéreas. É a base do tratamento."},
+      {"termo": "Broncodilatador de curta ação", "significado": "Remédio que abre as vias aéreas rapidamente, para alívio das crises."},
+      {"termo": "MART", "significado": "Inalador que une corticoide e broncodilatador, usado para manutenção e alívio."},
+      {"termo": "Espirometria", "significado": "Exame que mede o ar que sai dos pulmões, para confirmar o diagnóstico."},
+      {"termo": "Etapa", "significado": "Nível do tratamento. Sobe ou desce conforme o controle da asma."}
+    ]
+  }
+}

@@ -11,7 +11,7 @@
     {"etapa": "Reduzir risco: antiagregante", "texto": "AAS após infarto ou revascularização. Sem esses antecedentes, pode ser considerado. Clopidogrel é a alternativa na intolerância e é usado após angioplastia (ICP). Dupla antiagregação prolongada só em casos de alto risco e baixo risco de sangramento.",
       "medicamentos": [
         {"nome": "Ácido acetilsalicílico (AAS)", "dose": "100 mg/dia (o texto cita 75–100 mg/dia)", "fonte": "sbc", "local": "Item 4.1.1 e quadro de recomendações antitrombóticas", "conferir": false},
-        {"nome": "Clopidogrel", "dose": "75 mg/dia; após ICP, por pelo menos 6 meses", "fonte": "sbc", "local": "Quadro de recomendações antitrombóticas", "conferir": false}
+        {"nome": "Clopidogrel", "dose": "75 mg/dia; após ICP, por pelo menos 6 meses (3 meses pode ser considerado se o risco de sangramento for alto)", "fonte": "sbc", "local": "Quadro de recomendações antitrombóticas", "conferir": false}
       ]},
     {"etapa": "Reduzir risco: colesterol", "texto": "Estatina de alta intensidade até a maior dose tolerada. Meta: LDL abaixo de 50 mg/dL e queda de mais de 50%. Sem meta, somar ezetimiba. Se ainda faltar, inibidor de PCSK9.",
       "medicamentos": [
@@ -30,15 +30,15 @@
       "medicamentos": [
         {"nome": "Propranolol", "dose": "40 - 80 mg, 3 x ao dia", "fonte": "encam", "local": "Anexo, Tabela 1", "conferir": true},
         {"nome": "Atenolol", "dose": "25 - 100 mg, 1 x ao dia", "fonte": "encam", "local": "Anexo, Tabela 1", "conferir": true},
-        {"nome": "Metoprolol tartarato", "dose": "50 - 200 mg 2 x ao dia", "fonte": "encam", "local": "Anexo, Tabela 1", "conferir": true},
+        {"nome": "Metoprolol tartarato", "dose": "50 - 200 mg 2 x ao dia", "fonte": "encam", "local": "Anexo, Tabela 1. ⚠ Pela tabela, até 400 mg/dia; o PCDT de Hipertensão 2025 limita a 200 mg/dia (outra indicação)", "conferir": true},
         {"nome": "Metoprolol succinato", "dose": "50 - 200 mg, 1 x ao dia", "fonte": "encam", "local": "Anexo, Tabela 1", "conferir": true},
-        {"nome": "Carvedilol", "dose": "3,125 - 50 mg, 1 x ao dia", "fonte": "encam", "local": "Anexo, Tabela 1", "conferir": true},
+        {"nome": "Carvedilol", "dose": "3,125 - 50 mg, 1 x ao dia", "fonte": "encam", "local": "Anexo, Tabela 1. ⚠ O PCDT de Hipertensão 2025 traz 12,5 a 50 mg/dia em 1 a 2 vezes (outra indicação): conferir a frequência na bula", "conferir": true},
         {"nome": "Anlodipino", "dose": "5,0 - 10 mg, 1 x ao dia", "fonte": "encam", "local": "Anexo, Tabela 1", "conferir": true},
         {"nome": "Verapamil (evitar com betabloqueador e na disfunção do ventrículo)", "dose": "80 - 160 mg, 3 x ao dia", "fonte": "encam", "local": "Anexo, Tabela 1", "conferir": true}
       ]},
     {"etapa": "Controlar a angina: nitratos", "texto": "Nitrato de ação curta alivia a crise e pode prevenir a dor antes do esforço; tomar sentado. Nitrato de ação prolongada precisa de intervalo diário sem o remédio. Não associar com inibidores da fosfodiesterase (remédios para disfunção erétil).",
       "medicamentos": [
-        {"nome": "Dinitrato de isossorbida sublingual", "dose": "5 mg a cada 5-10 min (se necessário); máximo de 15 mg em 15 minutos. Dor que persiste após a 3ª dose: urgência", "fonte": "encam", "local": "Anexo, Tabela 1; o máximo está no item 5.9 da diretriz SBC", "conferir": true},
+        {"nome": "Dinitrato de isossorbida sublingual", "dose": "5 mg a cada 5-10 min (se necessário); máximo de 15 mg em 15 minutos. Dor que persiste após a 3ª dose: urgência", "fonte": "encam", "local": "Anexo, Tabela 1; o máximo está no item 5.9 da diretriz SBC", "conferir": false},
         {"nome": "Dinitrato de isossorbida oral", "dose": "10 - 40 mg, 2-3 x ao dia", "fonte": "encam", "local": "Anexo, Tabela 1", "conferir": true},
         {"nome": "Mononitrato de isossorbida oral", "dose": "20 - 40 mg, 2-3 x ao dia", "fonte": "encam", "local": "Anexo, Tabela 1", "conferir": true},
         {"nome": "Propatilnitrato sublingual", "dose": "Não informada no trecho lido", "fonte": "sbc", "local": "Item 5.9", "conferir": true}
@@ -52,8 +52,8 @@
       ]},
     {"etapa": "Terapia adicional em alto risco", "texto": "Colchicina só em quem segue em alto risco apesar do tratamento otimizado, com vigilância de efeitos e interações. Rivaroxabana em dose baixa com AAS foi estudada em alto risco. Com diabetes: pioglitazona (não na insuficiência cardíaca), inibidores de SGLT2 ou agonistas de GLP-1.",
       "medicamentos": [
-        {"nome": "Colchicina", "dose": "0,5 mg/dia (dose dos estudos citados)", "fonte": "sbc", "local": "Item 4.5", "conferir": true},
-        {"nome": "Rivaroxabana (com AAS 100 mg)", "dose": "2,5 mg (dose do estudo COMPASS; o texto não informa a frequência)", "fonte": "sbc", "local": "Item 4.1.4", "conferir": true}
+        {"nome": "Colchicina", "dose": "0,5 mg/dia (dose dos estudos citados)", "fonte": "sbc", "local": "Item 4.5", "conferir": false},
+        {"nome": "Rivaroxabana (com AAS 100 mg)", "dose": "2,5 mg duas vezes ao dia (esquema do estudo COMPASS)", "fonte": "sbc", "local": "Itens 19.1 e 21.1 (dose também citada no 4.1.4)", "conferir": false}
       ]},
     {"etapa": "Tratamento invasivo", "texto": "Angioplastia (ICP) ou cirurgia entram para controlar sintomas que persistem ou quando a anatomia e o risco indicam. A decisão é do especialista.", "medicamentos": []}
   ],
@@ -76,10 +76,13 @@
     "Não foi localizado PCDT do Ministério da Saúde para a doença coronariana crônica.",
     "A fonte oficial usada é de 2016 e marcada como versão preliminar. Doses e critérios precisam ser conferidos contra documento atual.",
     "Em estatinas, a tabela oficial é anterior às metas da diretriz de 2025.",
-    "O documento 'DIC: recomendações para a atenção integral à saúde' (BVS, 2025) recusou o acesso (403) e não foi lido.",
+    "O documento 'DIC: recomendações para a atenção integral à saúde' (2025, BVS) recusou o acesso (403) e não foi lido. Pela busca, é da Secretaria de Saúde de São Paulo, não do Ministério.",
+    "Em 12/12/2026 não foi localizada versão federal mais nova do protocolo de encaminhamento de 2016.",
+    "⚠ Carvedilol (1 vez ao dia) e metoprolol tartarato (até 400 mg/dia) da tabela de 2016 divergem do PCDT de Hipertensão de 2025. Revisão farmacêutica antes de publicar.",
+    "⚠ A diretriz SBC 2025 limita a sinvastatina a 20 mg/dia quando usada com ranolazina.",
     "Disponibilidade no SUS de cada item (ex.: trimetazidina, ivabradina, ranolazina, PCSK9) não foi conferida na RENAME.",
     "Recomendações da OMS para esta condição não foram levantadas.",
-    "Doses de ezetimiba, PCSK9, diltiazem, propatilnitrato e BRA não foram obtidas.",
+    "Doses de ezetimiba, PCSK9, diltiazem e propatilnitrato não foram obtidas. Para BRA, a tabela de 2016 só traz losartana 50 a 100 mg 1 vez ao dia, na insuficiência cardíaca.",
     "Classes de recomendação em tabelas-imagem da diretriz não foram lidas.",
     "Falta revisão farmacêutica."
   ]

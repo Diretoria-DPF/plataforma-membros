@@ -25,3 +25,17 @@ test('comparação internacional e referências cobrem as condições, só com l
     for (const x of [...inter[id], ...refs[id]]) assert.ok(https(x.url ?? null), id + ' ' + x.url);
   }
 });
+
+test('guia: cada condição tem texto inicial, grupo, estudos lidos e referências verificadas', () => {
+  const guia = (n) => JSON.parse(fs.readFileSync(new URL('../modulos/bulario/dados/guia/' + n + '.json', import.meta.url), 'utf8'));
+  const inicio = guia('comecar'), evid = guia('evidencias'), refs = guia('referencias-avaliadas'), h = guia('hierarquia');
+  const agrupadas = h.grupos.flatMap((g) => g.categorias.map((c) => c.id));
+  assert.deepEqual([...agrupadas].sort(), [...IDS].sort());
+  for (const id of IDS) {
+    assert.ok(inicio[id].o_que_e && inicio[id].como_se_trata.length, id);
+    assert.doesNotMatch(JSON.stringify(inicio[id]), /\d\s?(mg|mcg|mL)\b/, id + ' tem dose no nível 1');
+    assert.equal(evid[id].estudos.length, Number(evid[id].busca.incluidos), id);
+    for (const x of evid[id].estudos) assert.ok(x.lido && https(x.url), id + ' ' + x.titulo);
+    for (const x of refs[id]) assert.ok(x.verificada === true && https(x.url ?? null), id + ' ' + x.titulo);
+  }
+});

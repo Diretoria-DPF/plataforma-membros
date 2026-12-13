@@ -105,3 +105,5 @@
 .bu-fonte { display: block; }
 .bu-alerta { font-weight: 700; margin-left: .35rem; }
 .bu-aviso { border: 1px solid currentColor; border-radius: 8px; padding: .6rem .8rem; }
+.bu-niveis { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0; }
+.bu-niveis [aria-pressed="true"] { background: var(--module-accent); color: var(--module-on-accent); border-color: var(--module-accent); }
