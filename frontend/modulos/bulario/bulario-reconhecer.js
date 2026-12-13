@@ -16,7 +16,7 @@
   var memoria = null;
 
   function semAcento(s) { return String(s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase(); }
-  var SAIS = /\b(cloridrato|besilato|maleato|sulfato|fosfato|succinato|tartarato|hemifumarato|fumarato|propionato|dipropionato|potassic[oa]|sodic[oa]|de|da|do)\b/g;
+  var SAIS = /\b(cloridrato|besilato|maleato|sulfato|fosfato|succinato|tartarato|hemifumarato|fumarato|propionato|dipropionato|potassic[oa]|sodic[oa]|humana|de|da|do)\b/g;
   function chave(s) { return semAcento(s).replace(SAIS, ' ').replace(/\s+/g, ' ').trim(); }
 
   function ler(nome) {
