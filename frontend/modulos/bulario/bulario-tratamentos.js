@@ -209,7 +209,7 @@
     });
 
     function blocos(id) {
-      if (nivel === 1) return nivelComecar(condicao, inicio && inicio[id]);
+      if (nivel === 1) return nivelComecar(condicao, inicio && inicio[id]).concat(root.LaiftBularioPanorama ? [root.LaiftBularioPanorama.secao(id, true)] : []);
       if (nivel === 4) return nivelEvidencia(condicao, evid && evid[id], refs && refs[id]);
       if (nivel === 2) return condicao ? nivelTratamento(condicao) : [];
       var e = origens(id)[Number(sOrigem.value)];

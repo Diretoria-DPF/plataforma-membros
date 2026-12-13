@@ -42,6 +42,7 @@
       a.href = c.fonte.url; a.target = '_blank'; a.rel = 'noopener noreferrer';
       d.appendChild(a);
     }
+    if (root.LaiftBularioPanorama) d.appendChild(root.LaiftBularioPanorama.secao(c.condicao, false));
     return d;
   }
 

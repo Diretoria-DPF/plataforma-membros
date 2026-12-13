@@ -62,3 +62,7 @@ O dono pediu usar fotos de lojas e farmácias por estarem "disponíveis na rede"
 - Fotos: a pesquisa (PESQUISA-ANVISA-E-CONSUMO.md) não achou proibição nem autorização expressa para uso educativo. Fica o aviso; para ocultar as de remédio com receita, trocar `modoFotosComReceita` para `ocultar` em dados/venda.json. Recomendado: consultar Anvisa ou advogado.
 - "200 mais usados": não há lista oficial de uso. Proposta: anexo do Anuário CMED 2025 (embalagens comercializadas). Falta autorização do dono para baixar.
 
+## Panorama na população (13/12/2026)
+- Números do recorte em conhecimento/saude-populacao (PNS 2019, SIM 2023/Censo 2022, OMS), convertidos por tools/bulario/montar-panorama.mjs.
+- Aparece no nível 1 de Tratamentos (Brasil, UF e mundo) e resumido (Brasil) em cada condição da ficha. Sem número: "sem dado", sem estimativa.
+

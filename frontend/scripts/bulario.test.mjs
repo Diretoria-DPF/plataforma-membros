@@ -86,3 +86,18 @@ test('fotos: tudo que não está na lista de isentos é tratado como venda sob p
   for (const nome of ['losartana', 'clonazepam', 'fluoxetina']) assert.equal(venda.isentos[nome], undefined);
 });
 
+test('panorama: todo número tem fonte, ano e unidade; diabetes tipo 2 e dor crônica sem prevalência', () => {
+  const d = JSON.parse(fs.readFileSync(new URL('../modulos/bulario/dados/panorama.json', import.meta.url), 'utf8'));
+  for (const locais of Object.values(d.dados)) {
+    for (const medidas of Object.values(locais)) {
+      for (const v of Object.values(medidas)) {
+        assert.ok(Number.isFinite(v[0]) && v[1] >= 2000 && d.textos[v[2]] && d.textos[v[5]]);
+        assert.match(d.textos[v[6]], /^https:\/\//);
+      }
+    }
+  }
+  assert.equal(d.dados['diabetes-tipo-2'].BR.prevalencia, undefined);
+  assert.equal(d.dados['dor-cronica']?.BR, undefined);
+  assert.ok(d.motivos['diabetes-tipo-2']);
+});
+
