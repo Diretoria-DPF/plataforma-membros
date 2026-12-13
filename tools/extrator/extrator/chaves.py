@@ -55,6 +55,7 @@ class Chave:
     tempo: float = 0.0  # segundos somados das chamadas terminadas (para o tempo médio)
     saude_erro: float = 0.0  # média móvel (0 a 1) da taxa de erro recente: quem acerta sobe na preferência
     em_voo: int = 0  # chamadas em andamento agora (concorrência)
+    ultimo_erro: str = ""  # código HTTP ou tipo da última falha, para diagnóstico (nunca o corpo nem a chave)
 
     @property
     def rotulo(self) -> str:
@@ -216,6 +217,7 @@ class Rodizio:
                 self._registrar(c, ok=True, segundos=self._relogio() - t0, tokens=uso)
                 return {"conteudo": conteudo, "modelo": modelo, "chave": c.rotulo, "provedor": c.provedor, "tokens": uso}
             except urllib.error.HTTPError as e:
+                c.ultimo_erro = f"HTTP {e.code}"
                 ra = float(e.headers.get("retry-after") or 0) if e.headers else 0
                 extra = {"segundos": self._relogio() - t0, "ok": False}
                 if e.code == 429:
@@ -228,13 +230,14 @@ class Rodizio:
                     self._registrar(c, modelo_esgotado=modelo, **extra)  # modelo retirado ou sem suporte a JSON
                 else:
                     self._registrar(c, pausa=10, **extra)
-            except (urllib.error.URLError, TimeoutError, KeyError, IndexError, TypeError, json.JSONDecodeError):
+            except (urllib.error.URLError, TimeoutError, KeyError, IndexError, TypeError, json.JSONDecodeError) as e:
+                c.ultimo_erro = type(e).__name__
                 self._registrar(c, ok=False, segundos=self._relogio() - t0, pausa=10)
 
     def uso(self) -> list[dict]:
         with self._cond:
             return [{"chave": c.rotulo, "provedor": c.provedor, "chamadas": c.chamadas, "ok": c.ok, "tokens": c.tokens, "erros": c.erros,
-                     "segundos": round(c.tempo, 3), "esgotados": sorted(c.esgotados)} for c in self.chaves]
+                     "segundos": round(c.tempo, 3), "esgotados": sorted(c.esgotados), "ultimo_erro": c.ultimo_erro} for c in self.chaves]
 
     def uso_por_provedor(self) -> dict:
         return agregar_por_provedor(self.uso())
