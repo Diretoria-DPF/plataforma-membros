@@ -14,7 +14,7 @@
     },
     {
       "etapa": "Início do tratamento (cinco classes principais)",
-      "texto": "Um medicamento no grau 1 com baixo risco cardiovascular ou no idoso frágil. Dois de mecanismos diferentes no grau 1 com risco moderado ou alto ou lesão de órgão, e nos graus 2 e 3. Classes: IECA, BRA, bloqueador de canal de cálcio, tiazídico e betabloqueador. IECA/BRA são preferidos com diabetes, proteinúria, insuficiência cardíaca ou doença renal. Na população preta, priorizar tiazídico, com ou sem bloqueador de cálcio. Betabloqueador entra quando há indicação específica, como angina ou pós-infarto.",
+      "texto": "Um medicamento no grau 1 com baixo risco cardiovascular ou no idoso frágil. Dois de mecanismos diferentes no grau 1 com risco moderado ou alto ou lesão de órgão, e nos graus 2 e 3. Classes: IECA (inibidor da enzima conversora de angiotensina), BRA (bloqueador do receptor de angiotensina), bloqueador de canal de cálcio, tiazídico (um diurético) e betabloqueador. IECA/BRA são preferidos com diabetes, proteinúria (proteína na urina), insuficiência cardíaca ou doença renal. Na população preta, priorizar tiazídico, com ou sem bloqueador de cálcio. Betabloqueador entra quando há indicação específica, como angina ou pós-infarto.",
       "medicamentos": [
         {"nome": "Enalapril (IECA)", "dose": "Habitual 5 a 40 mg/dia; máxima 40 mg/dia; 1 a 2 vezes ao dia", "fonte": "pcdt", "local": "Quadro 18", "conferir": false},
         {"nome": "Captopril (IECA)", "dose": "Habitual 25 a 150 mg/dia; máxima 250 mg/dia; 2 a 3 vezes ao dia. O resumido traz outro texto na dose habitual (\"7,5–25 mg 1x/semana\"), que parece erro", "fonte": "pcdt", "local": "Quadro 18; Quadro VIII do resumido", "conferir": true},
@@ -36,7 +36,7 @@
     },
     {
       "etapa": "Hipertensão resistente (quarto medicamento)",
-      "texto": "PA alta após seis meses com três classes (IECA ou BRA, bloqueador de cálcio e tiazídico) em doses máximas toleradas e boa adesão. A espironolactona é a quarta opção preferencial, com cautela na doença renal pelo risco de potássio alto. Outras: metildopa, doxazosina, vasodilatador direto e betabloqueador.",
+      "texto": "Pressão que continua alta após seis meses com três classes (IECA ou BRA, bloqueador de cálcio e tiazídico) em doses máximas toleradas e boa adesão. A espironolactona é a quarta opção preferencial, com cautela na doença renal pelo risco de potássio alto. Outras: metildopa, doxazosina, vasodilatador direto e betabloqueador.",
       "medicamentos": [
         {"nome": "Espironolactona", "dose": "Habitual 25 a 100 mg/dia; máxima 200 mg/dia; 1 a 2 vezes ao dia", "fonte": "pcdt", "local": "Quadro 18", "conferir": false},
         {"nome": "Metildopa", "dose": "Habitual 500 a 2000 mg/dia; máxima 3 g/dia; 2 a 3 vezes ao dia", "fonte": "pcdt", "local": "Quadro 18", "conferir": false},
@@ -53,7 +53,7 @@
     },
     {
       "etapa": "Atenção: gestação e outras contraindicações",
-      "texto": "Na gestação são contraindicados IECA, BRA, antagonistas mineralocorticoides (como a espironolactona) e atenolol. IECA não se usa com histórico de angioedema. Betabloqueador é contraindicado em asma grave e bloqueios cardíacos; a retirada deve ser gradual.",
+      "texto": "Na gestação são contraindicados IECA, BRA, antagonistas mineralocorticoides (como a espironolactona) e atenolol. IECA não se usa com histórico de angioedema (inchaço de face, lábios ou garganta). Betabloqueador é contraindicado em asma grave e bloqueios cardíacos; a retirada deve ser gradual.",
       "medicamentos": []
     }
   ],

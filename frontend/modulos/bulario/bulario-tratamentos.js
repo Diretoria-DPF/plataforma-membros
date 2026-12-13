@@ -74,7 +74,7 @@
     if (ini.objetivo) saida.push(paragrafo('O que o tratamento busca', ini.objetivo));
     if ((ini.como_se_trata || []).length) saida.push(topicos('Como se trata', ini.como_se_trata));
     if ((ini.exames_em_palavras_simples || []).length) saida.push(topicos('Exames', ini.exames_em_palavras_simples));
-    if (ini.quando_procurar_ajuda) saida.push(paragrafo('Quando procurar ajuda', ini.quando_procurar_ajuda));
+    saida.push(paragrafo('Quando procurar ajuda', ini.quando_procurar_ajuda || 'Se piorar muito ou passar mal de repente, procure um serviço de saúde. Emergência: 192 (SAMU).'));
     if ((ini.palavras || []).length) {
       saida.push(topicos('Palavras para entender', ini.palavras, function (p) {
         var li = el('li');

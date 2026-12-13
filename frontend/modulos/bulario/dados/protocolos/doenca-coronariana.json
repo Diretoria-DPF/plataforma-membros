@@ -8,7 +8,7 @@
   ],
   "linhas": [
     {"etapa": "Base (todos)", "texto": "Mudança de estilo de vida junto com o remédio: alimentação, peso, exercício e reabilitação cardíaca, parar de fumar, cuidado com fatores psicossociais, adesão e vacinas. O tratamento clínico é a prioridade.", "medicamentos": []},
-    {"etapa": "Reduzir risco: antiagregante", "texto": "AAS após infarto ou revascularização. Sem esses antecedentes, pode ser considerado. Clopidogrel é a alternativa na intolerância e é usado após angioplastia (ICP). Dupla antiagregação prolongada só em casos de alto risco e baixo risco de sangramento.",
+    {"etapa": "Reduzir risco: antiagregante", "texto": "AAS após infarto ou revascularização (angioplastia ou ponte de safena). Sem esses antecedentes, pode ser considerado. Clopidogrel é a alternativa na intolerância e é usado após angioplastia (ICP). Dupla antiagregação (dois remédios contra coágulos) prolongada só em casos de alto risco e baixo risco de sangramento.",
       "medicamentos": [
         {"nome": "Ácido acetilsalicílico (AAS)", "dose": "100 mg/dia (o texto cita 75–100 mg/dia)", "fonte": "sbc", "local": "Item 4.1.1 e quadro de recomendações antitrombóticas", "conferir": false},
         {"nome": "Clopidogrel", "dose": "75 mg/dia; após ICP, por pelo menos 6 meses (3 meses pode ser considerado se o risco de sangramento for alto)", "fonte": "sbc", "local": "Quadro de recomendações antitrombóticas", "conferir": false}
@@ -21,7 +21,7 @@
         {"nome": "Ezetimiba (somada à estatina)", "dose": "Não informada no trecho lido", "fonte": "sbc", "local": "Item 4.2.1", "conferir": true},
         {"nome": "Evolocumabe ou alirocumabe (PCSK9)", "dose": "Não informada no trecho lido", "fonte": "sbc", "local": "Item 4.2.1", "conferir": true}
       ]},
-    {"etapa": "Reduzir risco: pressão, coração e rim (casos selecionados)", "texto": "IECA (ou BRA, se não tolerar) quando houver hipertensão, FEVE abaixo de 40%, diabetes ou doença renal. Sem insuficiência cardíaca nem alto risco, em geral não é recomendado. IECA não melhora a angina.",
+    {"etapa": "Reduzir risco: pressão, coração e rim (casos selecionados)", "texto": "IECA (ou BRA, se não tolerar) quando houver hipertensão, FEVE (força de bombeamento do coração) abaixo de 40%, diabetes ou doença renal. Sem insuficiência cardíaca nem alto risco, em geral não é recomendado. IECA não melhora a angina.",
       "medicamentos": [
         {"nome": "Enalapril", "dose": "5,0 - 20 mg, 2 x ao dia", "fonte": "encam", "local": "Anexo, Tabela 1", "conferir": true},
         {"nome": "Captopril", "dose": "12,5 - 50 mg, 3 x ao dia", "fonte": "encam", "local": "Anexo, Tabela 1", "conferir": true}
@@ -50,7 +50,7 @@
         {"nome": "Ranolazina", "dose": "500 mg duas vezes ao dia, subindo para 1.000 mg duas vezes ao dia se bem tolerada", "fonte": "sbc", "local": "Item 5.8", "conferir": false},
         {"nome": "Diltiazem", "dose": "Não informada no trecho lido", "fonte": "sbc", "local": "Item 5.5", "conferir": true}
       ]},
-    {"etapa": "Terapia adicional em alto risco", "texto": "Colchicina só em quem segue em alto risco apesar do tratamento otimizado, com vigilância de efeitos e interações. Rivaroxabana em dose baixa com AAS foi estudada em alto risco. Com diabetes: pioglitazona (não na insuficiência cardíaca), inibidores de SGLT2 ou agonistas de GLP-1.",
+    {"etapa": "Terapia adicional em alto risco", "texto": "Colchicina só em quem segue em alto risco apesar do tratamento otimizado, com vigilância de efeitos e interações. Rivaroxabana em dose baixa com AAS foi estudada em alto risco. Com diabetes: pioglitazona (não na insuficiência cardíaca), inibidores de SGLT2 ou agonistas de GLP-1 (dois grupos de remédios para diabetes).",
       "medicamentos": [
         {"nome": "Colchicina", "dose": "0,5 mg/dia (dose dos estudos citados)", "fonte": "sbc", "local": "Item 4.5", "conferir": false},
         {"nome": "Rivaroxabana (com AAS 100 mg)", "dose": "2,5 mg duas vezes ao dia (esquema do estudo COMPASS)", "fonte": "sbc", "local": "Itens 19.1 e 21.1 (dose também citada no 4.1.4)", "conferir": false}

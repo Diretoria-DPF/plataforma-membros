@@ -40,7 +40,7 @@
     },
     {
       "etapa": "Dor neuropática e nociplástica (adjuvantes)",
-      "texto": "Antidepressivos tricíclicos e gabapentina; carbamazepina pode ser considerada na neuralgia do trigêmeo e outras dores neuropáticas. Na dor lombar sem componente neuropático, antidepressivos e anticonvulsivantes não superaram o placebo. Na nociplástica, como fibromialgia, opioide é desencorajado. Pregabalina e duloxetina não foram incorporadas ao SUS; relaxante muscular não é recomendado.",
+      "texto": "Antidepressivos tricíclicos e gabapentina; carbamazepina pode ser considerada na neuralgia do trigêmeo e outras dores neuropáticas. Na dor lombar sem componente neuropático (dor de nervo), antidepressivos e anticonvulsivantes não superaram o placebo. Na dor nociplástica (sem lesão que a explique por completo), como fibromialgia, opioide é desencorajado. Pregabalina e duloxetina não foram incorporadas ao SUS; relaxante muscular não é recomendado.",
       "medicamentos": [
         {"nome": "Amitriptilina", "dose": "Adultos: 25 a 100 mg/dia; máxima 150 mg/dia. Idosos: 10 a 50 mg/dia, de preferência ao dormir", "fonte": "pcdt", "local": "Quadro 2", "conferir": false},
         {"nome": "Nortriptilina", "dose": "Adultos: 25 mg, 3 ou 4 vezes por dia; máxima 150 mg/dia. Idosos: 30 a 50 mg/dia", "fonte": "pcdt", "local": "Quadro 2", "conferir": false},

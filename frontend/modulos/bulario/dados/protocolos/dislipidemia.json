@@ -13,7 +13,7 @@
     },
     {
       "etapa": "1ª linha: estatina",
-      "texto": "Entram, por exemplo: risco cardiovascular acima de 10% em 10 anos; doença aterosclerótica já manifesta; hipercolesterolemia familiar definitiva; diabetes (homem acima de 45, mulher acima de 50 anos) com um fator de risco maior. Uma vez ao dia, de preferência à noite. No uso de antirretrovirais, a pravastatina é a escolha.",
+      "texto": "Entram, por exemplo: risco cardiovascular acima de 10% em 10 anos; doença aterosclerótica (placas nas artérias) já manifesta; hipercolesterolemia familiar definitiva; diabetes (homem acima de 45, mulher acima de 50 anos) com um fator de risco maior. Uma vez ao dia, de preferência à noite. No uso de antirretrovirais (remédios contra o HIV), a pravastatina é a escolha.",
       "medicamentos": [
         {"nome": "Sinvastatina", "dose": "Inicial 20 mg; máxima 80 mg/dia (80 mg tem mais risco de toxicidade)", "fonte": "pcdt", "local": "Tabela 1, p. 19", "conferir": true},
         {"nome": "Pravastatina", "dose": "Inicial 20 mg; máxima 40 mg/dia", "fonte": "pcdt", "local": "Tabela 1, p. 19", "conferir": true},
@@ -48,7 +48,7 @@
     },
     {
       "etapa": "Segurança e o que não entra",
-      "texto": "Suspender se a CPK passar de 10 vezes o normal, as transaminases de 3 vezes, ou surgir contraindicação. Ficam fora do protocolo gestantes e mulheres em idade fértil sem dois métodos contraceptivos, doença hepática grave e hipotireoidismo descompensado. Ezetimiba, evolocumabe e alirocumabe não são preconizados.",
+      "texto": "Suspender se a CPK (enzima do músculo) passar de 10 vezes o normal, as transaminases (enzimas do fígado) de 3 vezes, ou surgir contraindicação. Ficam fora do protocolo gestantes e mulheres em idade fértil sem dois métodos contraceptivos, doença hepática grave e hipotireoidismo descompensado. Ezetimiba, evolocumabe e alirocumabe não são preconizados.",
       "medicamentos": []
     }
   ],

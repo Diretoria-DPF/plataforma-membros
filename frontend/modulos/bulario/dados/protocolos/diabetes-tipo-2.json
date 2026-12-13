@@ -20,7 +20,7 @@
     },
     {
       "etapa": "Intensificação (quando a meta não é atingida)",
-      "texto": "Somar outro medicamento à metformina. Se a HbA1c estiver acima de 7,5% no diagnóstico, pode-se começar já em combinação, com sulfonilureia, iSGLT2 ou insulina. A gliclazida de liberação prolongada causa menos hipoglicemia que a glibenclamida.",
+      "texto": "Somar outro medicamento à metformina. Se a HbA1c (média do açúcar no sangue dos últimos meses) estiver acima de 7,5% no diagnóstico, pode-se começar já em combinação, com sulfonilureia, iSGLT2 (remédio que elimina açúcar pela urina) ou insulina. A gliclazida de liberação prolongada causa menos hipoglicemia que a glibenclamida.",
       "medicamentos": [
         {"nome": "Gliclazida (sulfonilureia)", "dose": "30 ou 60 mg de liberação prolongada, 1 vez ao dia; máxima 120 mg/dia. Também há comprimido de 80 mg, sem dose própria no Quadro 15", "fonte": "pcdt", "local": "Item 8.3.2; Quadro 15", "conferir": false},
         {"nome": "Glibenclamida (sulfonilureia)", "dose": "5 mg/dia, 1 a 2 vezes ao dia; máxima 20 mg/dia. Não recomendada a partir de 60 anos", "fonte": "pcdt", "local": "Quadro 15; item 8.9", "conferir": false}

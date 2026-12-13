@@ -46,7 +46,7 @@
   },
   {
    "etapa": "Grupo A (poucos sintomas, baixo risco)",
-   "texto": "Zero ou uma exacerbação moderada no ano, sem internação, mMRC 0-1 ou CAT menor que 10. Broncodilatador de curta ou longa ação conforme a necessidade; considerar LABA se os sintomas forem frequentes.",
+   "texto": "Zero ou uma exacerbação moderada no ano, sem internação, mMRC 0-1 ou CAT menor que 10 (questionários de falta de ar e de sintomas). Broncodilatador de curta ou longa ação conforme a necessidade; considerar LABA (broncodilatador de ação longa) se os sintomas forem frequentes.",
    "medicamentos": [
     {
      "nome": "Formoterol",
@@ -59,7 +59,7 @@
   },
   {
    "etapa": "Grupo B (muitos sintomas, baixo risco)",
-   "texto": "mMRC 2 ou mais, ou CAT 10 ou mais. Preferência: LAMA + LABA contínuo. LAMA ou LABA isolado em casos selecionados. Considerar reabilitação pulmonar.",
+   "texto": "mMRC 2 ou mais, ou CAT 10 ou mais. Preferência: LAMA + LABA (dois broncodilatadores de ação longa) em uso contínuo. LAMA ou LABA isolado em casos selecionados. Considerar reabilitação pulmonar.",
    "medicamentos": [
     {
      "nome": "Umeclidínio + vilanterol (62,5 mcg + 25 mcg)",
@@ -92,7 +92,7 @@
   },
   {
    "etapa": "Grupo E com indicação de corticoide inalatório: terapia tripla",
-   "texto": "LAMA + LABA + ICS se eosinófilos 300 células/µL ou mais. Entre 100 e 299 com exacerbações frequentes, avaliar individualmente. Evitar ICS com eosinófilos abaixo de 100 ou história de pneumonia. ICS sozinho não é recomendado; LABA + ICS não é a opção preferida. A combinação em dose fixa é indicada para DPOC grave com perfil exacerbador.",
+   "texto": "LAMA + LABA + ICS (corticoide inalado) se eosinófilos (células de defesa do sangue) 300 células/µL ou mais. Entre 100 e 299 com exacerbações frequentes, avaliar individualmente. Evitar ICS com eosinófilos abaixo de 100 ou história de pneumonia. ICS sozinho não é recomendado; LABA + ICS não é a opção preferida. A combinação em dose fixa é indicada para DPOC grave com perfil exacerbador.",
    "medicamentos": [
     {
      "nome": "Beclometasona + formoterol + glicopirrônio (100 + 6 + 12,5 mcg)",

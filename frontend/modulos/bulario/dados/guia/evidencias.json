@@ -764,7 +764,7 @@
     "pmid": "40897190",
     "url": "https://pubmed.ncbi.nlm.nih.gov/40897190/",
     "desenho": "Meta-análise de dados individuais de 4 ensaios (1.885 pacientes pós-infarto, fração de ejeção levemente reduzida)",
-    "achado": "Nesse grupo, o betabloqueador reduziu o conjunto de morte, novo infarto ou insuficiência cardíaca (razão de risco 0,75).",
+    "achado": "Depois do infarto, com força de bombeamento do coração levemente reduzida, o betabloqueador reduziu o conjunto de morte, novo infarto ou insuficiência cardíaca (razão de risco 0,75).",
     "certeza": null,
     "lido": "resumo",
     "amstar2": null,
@@ -1649,7 +1649,7 @@
     "certeza": "Alta para cigarro eletrônico, vareniclina, citisina, adesivo, forma rápida e bupropiona; não avaliada para a combinação",
     "lido": "resumo",
     "amstar2": null,
-    "limites": "Poucos ensaios com baixo risco de viés; parte com financiamento de indústria; dados escassos sobre eventos graves."
+    "limites": "Poucos ensaios com baixo risco de viés; parte com financiamento de indústria; dados escassos sobre eventos graves. No Brasil, a venda de cigarro eletrônico é proibida pela Anvisa."
    },
    {
     "titulo": "Nicotine receptor partial agonists for smoking cessation",

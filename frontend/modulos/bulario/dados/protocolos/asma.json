@@ -11,7 +11,7 @@
       "medicamentos": [
         {"nome": "Formoterol + budesonida (6/200 mcg)", "dose": "1 inalação sob demanda; máximo de 12 inalações ao dia", "fonte": "pcdt", "local": "Quadro 11", "conferir": false}
       ]},
-    {"etapa": "12 anos ou mais: etapa 3", "texto": "Sintomas na maioria dos dias ou que acordam à noite. O mesmo inalador serve para manutenção e alívio (MART).",
+    {"etapa": "12 anos ou mais: etapa 3", "texto": "Sintomas na maioria dos dias ou que acordam à noite. O mesmo inalador serve para manutenção e alívio (estratégia chamada MART).",
       "medicamentos": [
         {"nome": "Formoterol + budesonida (6/200 mcg)", "dose": "1 inalação, uma ou duas vezes ao dia + 1 inalação sob demanda; máximo de 12 inalações ao dia", "fonte": "pcdt", "local": "Quadro 11", "conferir": false}
       ]},
@@ -19,12 +19,12 @@
       "medicamentos": [
         {"nome": "Formoterol + budesonida (6/200 mcg)", "dose": "2 inalações, duas vezes ao dia + 1 inalação sob demanda; máximo de 12 inalações ao dia (72 mcg de formoterol)", "fonte": "pcdt", "local": "Quadro 11", "conferir": false}
       ]},
-    {"etapa": "12 anos ou mais: regime 2 (alternativo)", "texto": "Para quando o preferencial não é viável, ou paciente estável, com boa adesão e sem crises no último ano. Manutenção com corticoide inalatório (sozinho ou com LABA) e salbutamol ou fenoterol no alívio.",
+    {"etapa": "12 anos ou mais: regime 2 (alternativo)", "texto": "Para quando o preferencial não é viável, ou paciente estável, com boa adesão e sem crises no último ano. Manutenção com corticoide inalatório (sozinho ou com LABA, um broncodilatador de ação longa) e salbutamol ou fenoterol no alívio.",
       "medicamentos": [
         {"nome": "Budesonida (inalatória)", "dose": "≥12 anos, mcg/dia: baixa 200-400; média >400-800; alta >800", "fonte": "pcdt", "local": "Quadro 10", "conferir": false},
         {"nome": "Beclometasona (partícula padrão)", "dose": "≥12 anos, mcg/dia: baixa 200-500; média >500-1.000; alta >1.000", "fonte": "pcdt", "local": "Quadro 10", "conferir": false}
       ]},
-    {"etapa": "12 anos ou mais: etapa 5 (asma grave)", "texto": "Avaliação por especialista. Fenotipar antes. Dose alta de corticoide inalatório só por tempo limitado (3 a 6 meses). Imunobiológicos conforme critérios do Quadro 8. O tiotrópio não foi incorporado ao SUS para asma.",
+    {"etapa": "12 anos ou mais: etapa 5 (asma grave)", "texto": "Avaliação por especialista. Antes, identificar o tipo de asma (fenótipo). Dose alta de corticoide inalatório só por tempo limitado (3 a 6 meses). Imunobiológicos (anticorpos aplicados por injeção) conforme critérios do Quadro 8. O tiotrópio não foi incorporado ao SUS para asma.",
       "medicamentos": [
         {"nome": "Formoterol + budesonida (6/200 mcg)", "dose": "2 inalações, duas vezes ao dia + 1 inalação sob demanda", "fonte": "pcdt", "local": "Quadro 11", "conferir": false},
         {"nome": "Omalizumabe", "dose": "75 a 600 mg por aplicação, subcutâneo, a cada 2 ou 4 semanas, conforme IgE e peso", "fonte": "pcdt", "local": "Item 7.4.1 e Quadros 12 e 13", "conferir": false},

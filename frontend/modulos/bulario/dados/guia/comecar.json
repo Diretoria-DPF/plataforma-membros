@@ -18,7 +18,7 @@
    "Medidas repetidas da pressão (MAPA ou MRPA), para confirmar o diagnóstico.",
    "Ultrassom ou ecocardiograma, quando o caso pedir."
   ],
-  "quando_procurar_ajuda": "Em emergência ou urgência hipertensiva, procure atendimento de urgência. Exemplos: AVC, síndrome coronariana, edema agudo de pulmão ou dissecção de aorta.",
+  "quando_procurar_ajuda": "Em emergência ou urgência hipertensiva, procure atendimento de urgência. Exemplos: AVC (derrame), síndrome coronariana (como o infarto), edema agudo de pulmão (água no pulmão) ou dissecção de aorta (rasgo na principal artéria do corpo).",
   "palavras": [
    {
     "termo": "mmHg",
@@ -43,7 +43,7 @@
   ]
  },
  "dor-cronica": {
-  "o_que_e": "É a dor que dura três meses ou mais. Exemplos: dor nas costas, osteoartrite, dor de nervo ou fibromialgia.",
+  "o_que_e": "É a dor que dura três meses ou mais. Exemplos: dor nas costas, osteoartrite (artrose, nas juntas), dor de nervo ou fibromialgia.",
   "objetivo": "Reduzir o sofrimento e melhorar a função. Nem sempre é possível eliminar a dor. O tratamento combina medidas com e sem remédios.",
   "como_se_trata": [
    "Aprenda sobre a dor e mantenha-se ativo. Atividade física é recomendada.",
@@ -145,10 +145,10 @@
    "Questionário PHQ-9, para rastrear e medir a melhora. Não fecha o diagnóstico.",
    "Exame de tireoide (TSH), se houver suspeita de problema na tireoide.",
    "Não existe exame de sangue ou imagem que diagnostique depressão.",
-   "Eletrocardiograma, em idosos com problema cardíaco que usam amitriptilina.",
+   "Eletrocardiograma, em idosos com problema cardíaco que usam amitriptilina (um tipo de antidepressivo).",
    "Escalas EPDS (gestação e pós-parto) e GDS-15 (idosos), como complemento do rastreio."
   ],
-  "quando_procurar_ajuda": "Em risco agudo de suicídio ou de agressão, ou com sintomas psicóticos ou muito intensos, procure urgência ou emergência.",
+  "quando_procurar_ajuda": "Em risco agudo de suicídio ou de agressão, ou com sintomas muito intensos ou psicóticos (como perder o contato com a realidade), procure urgência ou emergência.",
   "palavras": [
    {
     "termo": "Remissão",
@@ -191,7 +191,7 @@
    "Exame dos pés, no diagnóstico e uma vez por ano.",
    "Peso e pressão arterial, em cada consulta."
   ],
-  "quando_procurar_ajuda": "Perda súbita de visão exige atendimento imediato. Em idosos, hipoglicemias repetidas e quedas devem ser avaliadas.",
+  "quando_procurar_ajuda": "Perda súbita de visão exige atendimento imediato. Em idosos, quedas e crises repetidas de açúcar baixo (hipoglicemia) devem ser avaliadas.",
   "palavras": [
    {
     "termo": "HbA1c",
@@ -222,7 +222,7 @@
    "O tratamento com remédios é a prioridade.",
    "Mude o estilo de vida junto com o remédio: alimentação, peso e exercício.",
    "Pare de fumar. Faça reabilitação cardíaca quando indicada.",
-   "Há remédios para reduzir o risco, como o antiagregante e a estatina de alta intensidade.",
+   "Há remédios para reduzir o risco, como o antiagregante (contra coágulos) e a estatina de alta intensidade (remédio forte para o colesterol).",
    "Para controlar a angina, o médico escolhe um ou mais remédios e reavalia em cerca de 30 dias.",
    "Os nitratos aliviam a crise e devem ser usados sentado.",
    "Em casos selecionados, pode ser indicado procedimento, como angioplastia ou cirurgia. A decisão é do especialista."
@@ -236,7 +236,7 @@
    "Angiotomografia de coronárias, para ver placas e estreitamentos sem cateterismo.",
    "Cateterismo cardíaco, em casos de alto risco ou dúvida após outros exames."
   ],
-  "quando_procurar_ajuda": "Suspeita de síndrome coronariana aguda é emergência. Dor no peito com suspeita de doença do coração deve ser investigada por médico.",
+  "quando_procurar_ajuda": "Suspeita de síndrome coronariana aguda (como o infarto) é emergência. Dor no peito com suspeita de doença do coração deve ser investigada por médico. Dor no peito forte ou que não passa: ligue 192 (SAMU).",
   "palavras": [
    {
     "termo": "Angina",
@@ -264,10 +264,10 @@
   "o_que_e": "É uma doença inflamatória crônica das vias aéreas. Causa chiado, falta de ar, aperto no peito e tosse que vão e voltam.",
   "objetivo": "Controlar os sintomas e reduzir as crises. Também evitar a perda de função do pulmão e os efeitos dos remédios.",
   "como_se_trata": [
-   "Todo paciente deve receber tratamento com corticoide inalatório.",
+   "Adultos e adolescentes usam corticoide inalatório. Crianças pequenas seguem etapas próprias.",
    "Aprenda a usar o inalador corretamente. A técnica é revisada em toda consulta.",
    "Tenha um plano de ação escrito.",
-   "Evite fumaça, alérgenos e exposições do trabalho. Não fume.",
+   "Evite fumaça, coisas que causam alergia (alérgenos) e exposições do trabalho. Não fume.",
    "Nunca trate só com broncodilatador de curta ação.",
    "O tratamento sobe ou desce em etapas, conforme os sintomas e o controle.",
    "Nas crises leves a moderadas, o broncodilatador pode ser repetido."
@@ -278,9 +278,9 @@
    "Teste de provocação brônquica, quando a espirometria não confirma.",
    "Radiografia de tórax, para descartar outras doenças, se necessário.",
    "Hemograma e contagem de eosinófilos, em casos de asma grave.",
-   "Teste cutâneo ou IgE específica, para investigar alergias do ambiente."
+   "Teste na pele (cutâneo) ou IgE específica (anticorpo de alergia), para investigar alergias do ambiente."
   ],
-  "quando_procurar_ajuda": "Em crise grave, procure atendimento urgente. Saturação abaixo de 90% pede tratamento intensivo.",
+  "quando_procurar_ajuda": "Em crise grave, procure atendimento urgente. Oxigênio no sangue (saturação) abaixo de 90% pede tratamento intensivo. Se a falta de ar não melhorar com o broncodilatador, ligue 192 (SAMU).",
   "palavras": [
    {
     "termo": "Corticoide inalatório",
@@ -484,7 +484,7 @@
  },
  "artrite-reumatoide": {
   "o_que_e": "Doença em que a defesa do corpo ataca as juntas. Causa dor, inchaço e rigidez.",
-  "objetivo": "Parar a inflamação ou deixá-la bem baixa. Assim se protege as juntas e o movimento.",
+  "objetivo": "Parar a inflamação ou deixá-la bem baixa. Assim se protegem as juntas e o movimento.",
   "como_se_trata": [
    "Começar cedo ajuda a evitar danos nas juntas.",
    "Um remédio que controla a doença costuma ser o primeiro passo.",
