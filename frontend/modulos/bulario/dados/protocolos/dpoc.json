@@ -140,7 +140,7 @@
      "dose": "200 mg a cada 6 horas, até a transição para a via oral",
      "fonte": "pcdt",
      "local": "Quadro 6 (p. 19-22)",
-     "conferir": false
+     "conferir": true
     },
     {
      "nome": "Salbutamol (nebulização)",
@@ -230,6 +230,7 @@
  ],
  "lacunas": [
   "Não houve revisão farmacêutica; material de estudo.",
+  "Hidrocortisona: o PCDT escreve 200 mg a cada 6 horas (800 mg/dia). Pela equivalência usual (20 mg de hidrocortisona para 5 mg de prednisona, vista só em resumo de busca), é bem mais que os 40 mg/dia de prednisona do mesmo protocolo. Conferir com farmacêutico.",
   "O PCDT tem redação ambígua: os critérios de inclusão citam as terapias triplas para GOLD 3 e 4 com perfil exacerbador, e o Quadro 5 orienta o corticoide pelos eosinófilos.",
   "O calendário de vacinas pneumocócicas do PCDT (13 e 23 valentes) pode ter mudado no PNI; conferir o calendário vigente.",
   "O PCDT se baseia no GOLD 2025; há GOLD 2027, com mudança no grupo A.",

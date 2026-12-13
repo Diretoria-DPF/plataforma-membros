@@ -11,7 +11,7 @@
       "medicamentos": [
         {"nome": "Carbonato de cálcio", "dose": "500 a 1.400 mg de cálcio elementar por dia, em tomadas de no máximo 500 mg. Em outro trecho o documento diz que a dose deve ser inferior a 1.400 mg/dia", "fonte": "pcdt", "local": "Itens 7.2.1 e 7.2.8", "conferir": true},
         {"nome": "Fosfato de cálcio tribásico + colecalciferol", "dose": "600 a 1.200 mg de cálcio elementar por dia, em tomadas de no máximo 600 mg", "fonte": "pcdt", "local": "Item 7.2.8", "conferir": false},
-        {"nome": "Colecalciferol (vitamina D)", "dose": "Pelo menos 800 a 1.000 UI por dia ou 7.000 UI por semana; a partir dos 60 anos pode ser necessário até 2.000 UI por dia ou 14.000 UI por semana. Doses maiores podem ser usadas com 25-hidroxivitamina D abaixo de 20 ng/mL", "fonte": "pcdt", "local": "Item 7.2.1", "conferir": false}
+        {"nome": "Colecalciferol (vitamina D)", "dose": "Pelo menos 800 a 1.000 UI por dia ou 7.000 UI por semana; a partir dos 60 anos pode ser necessário até 2.000 UI por dia ou 14.000 UI por semana. Com 25-hidroxivitamina D abaixo de 20 ng/mL e a partir dos 60 anos, o documento admite doses maiores, até o nível ficar acima de 30 ng/mL", "fonte": "pcdt", "local": "Item 7.2.1", "conferir": false}
       ]},
     {"etapa": "1ª linha: bisfosfonato por via oral", "texto": "Somado a cálcio e vitamina D. Não usar com hipocalcemia, gravidez, amamentação, depuração de creatinina abaixo de 30 mL/min ou se a pessoa não consegue ficar sentada ou em pé por 30 a 60 minutos.",
       "medicamentos": [

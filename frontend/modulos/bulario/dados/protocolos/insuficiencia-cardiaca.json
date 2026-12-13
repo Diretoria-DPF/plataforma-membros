@@ -100,7 +100,7 @@
      "dose": "Início 25 mg, 1 vez ao dia; dose usual 12,5 a 100 mg",
      "fonte": "pcdt",
      "local": "Quadro 5",
-     "conferir": true
+     "conferir": false
     }
    ]
   },
@@ -133,7 +133,7 @@
      "dose": "Início 10 a 20 mg, 3 vezes ao dia; alvo 40 mg, 3 vezes ao dia",
      "fonte": "pcdt",
      "local": "Quadro 5",
-     "conferir": true
+     "conferir": false
     }
    ]
   },
@@ -215,7 +215,7 @@
   "O PCDT não cobre IC aguda, descompensada ou com fração acima de 40%.",
   "Sacubitril valsartana: o PCDT escreve 'até 35%' nos critérios e 'menor que 35%' em outra seção.",
   "Digoxina: a seção 6.2.9 escreve '0,125 pg/mL', erro de unidade; o Quadro 5 usa mg.",
-  "Hidroclorotiazida e nitratos no Quadro 5 pedem conferência (tabela irregular no texto extraído).",
+  "No Quadro 5, dinitrato e mononitrato de isossorbida dividem o bloco de nitratos; a dose está na linha do mononitrato. Não há dose do dinitrato resumida aqui.",
   "Diretrizes de 2025-2026 (ESC, NICE, SBC) são mais novas que o PCDT e indicam as quatro classes mais cedo.",
   "Figuras de fluxograma não foram lidas como imagem.",
   "O anexo consta no site como alterado em 12/11/2024; as alterações não foram comparadas."
