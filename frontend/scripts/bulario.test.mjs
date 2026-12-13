@@ -103,3 +103,14 @@ test('panorama: todo número tem fonte, ano e unidade; diabetes tipo 2 e dor cr�
   assert.ok(d.motivosMundo.depressao.mortalidade);
 });
 
+test('cálculo e preparo: marcado como não revisado, exemplos conferidos e fontes existentes', () => {
+  const d = JSON.parse(fs.readFileSync(new URL('../modulos/bulario/dados/calculo.json', import.meta.url), 'utf8'));
+  const tela = fs.readFileSync(new URL('../modulos/bulario/bulario-calculo.js', import.meta.url), 'utf8');
+  assert.match(tela, /NÃO revisado/);
+  assert.equal(d.revisado, false, 'ao revisar, atualizar o aviso da tela');
+  for (const t of d.blocos.flatMap((b) => b.topicos)) {
+    assert.ok((t.exemplos || []).every((x) => x.conferido && x.resposta));
+    assert.ok((t.fontes || []).every((f) => d.fontes[f]));
+  }
+});
+
