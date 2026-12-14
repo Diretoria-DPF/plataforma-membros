@@ -460,6 +460,7 @@
       art.appendChild(an);
     }
     var rod = el('footer', 'bu-ficha-rodape');
+    if (root.LaiftBularioReferencia) rod.appendChild(root.LaiftBularioReferencia.secao());
     rod.appendChild(el('p', 'lm-mini', B.AVISO_FICHA));
     rod.appendChild(el('p', 'lm-mini', 'Fonte de consulta: ' + f.fonte.nome + '. ' + f.fonte.nota + ' Texto redigido em ' + B.DATA_TEXTO + ', ainda sem revisão farmacêutica.'));
     // CON-01: aviso de erro para a diretoria (feedback já existente, pela plataforma); sem sessão, o diálogo explica.
