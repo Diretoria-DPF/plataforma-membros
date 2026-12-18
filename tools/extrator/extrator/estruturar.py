@@ -88,10 +88,40 @@ def montar_pedido(colecao: dict, conteudo) -> list[dict]:
 
 CAMPOS_DO_TITULO = ("nome", "titulo")  # obrigatório ausente que o título da página resolve sem gastar outra chamada de IA
 
+# Valores-lixo que a IA às vezes devolve no lugar de um nome: contam como "sem nome", para não
+# virar trecho "None (fonte)" na base da Guia (qualidade do material).
+PLACEHOLDERS_NOME = frozenset({
+    "none", "null", "nan", "nil", "undefined", "n/a", "na", "-", "--", "—",
+    "sem nome", "desconhecido", "indefinido", "não informado", "nao informado",
+})
+
+
+def _placeholder(s) -> bool:
+    return str(s or "").strip().lower() in PLACEHOLDERS_NOME
+
+
+def _nome_util(j: dict, titulo: str) -> str:
+    """Nome real do item, ignorando placeholders ('None', 'null'...): cai para o título da página
+    e, por fim, para o campo `nome`/`titulo` que a própria IA preencheu."""
+    n = str(j.get("nome") or "").strip()
+    if n and not _placeholder(n):
+        return n
+    if titulo and not _placeholder(titulo):
+        return titulo
+    campos = j.get("campos") or {}
+    for c in CAMPOS_DO_TITULO:
+        v = campos.get(c)
+        valor = str((v or {}).get("valor") or "").strip() if isinstance(v, dict) else ""
+        if valor and not _placeholder(valor):
+            return valor
+    return ""
+
 
 def validar(bruto: str, colecao: dict, fonte_texto: str, titulo: str = "") -> dict:
     """{ok, item} ou {ok: False, motivo}. `titulo` (da página) completa nome/título obrigatório que a IA esqueceu."""
     titulo = (titulo or "").strip()
+    if _placeholder(titulo):
+        titulo = ""
     if titulo:
         fonte_texto = f"{fonte_texto} {titulo}"
     try:
@@ -101,10 +131,10 @@ def validar(bruto: str, colecao: dict, fonte_texto: str, titulo: str = "") -> di
         return {"ok": False, "motivo": "JSON inválido"}
     if not isinstance(j, dict):
         return {"ok": False, "motivo": "JSON inválido"}
-    if not str(j.get("nome") or "").strip():
-        if not titulo:
-            return {"ok": False, "motivo": "sem nome"}
-        j["nome"] = titulo
+    nome = _nome_util(j, titulo)
+    if not nome:
+        return {"ok": False, "motivo": "sem nome"}
+    j["nome"] = nome
     permitidos = {c["nome"] for c in colecao.get("campos", [])}
     campos = {k: v for k, v in (j.get("campos") or {}).items() if k in permitidos and isinstance(v, dict) and "valor" in v}
     for c in colecao.get("campos", []):

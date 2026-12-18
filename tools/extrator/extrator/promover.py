@@ -55,8 +55,30 @@ def url_publica(item: dict) -> str | None:
     return url if url.startswith("https://") else None
 
 
+# Valores-lixo que não servem de nome (espelha estruturar.PLACEHOLDERS_NOME). Mantém trechos já
+# coletados fora de "None (fonte)" na base da Guia.
+PLACEHOLDERS_NOME = frozenset({
+    "none", "null", "nan", "nil", "undefined", "n/a", "na", "-", "--", "—",
+    "sem nome", "desconhecido", "indefinido", "não informado", "nao informado",
+})
+
+
+def nome_do_item(item: dict) -> str:
+    """Nome legível do item; se veio placeholder ('None'...) ou vazio, cai para o campo nome/titulo."""
+    n = str(item.get("nome") or "").strip()
+    if n and n.lower() not in PLACEHOLDERS_NOME:
+        return n
+    campos = item.get("campos") or {}
+    for c in ("nome", "titulo"):
+        v = campos.get(c)
+        valor = str((v or {}).get("valor") or "").strip() if isinstance(v, dict) else ""
+        if valor and valor.lower() not in PLACEHOLDERS_NOME:
+            return valor
+    return ""
+
+
 def trecho_do_item(item: dict, fonte: str) -> str:
-    linhas = [str(item.get("nome") or "").strip()]
+    linhas = [nome_do_item(item)]
     for nome, v in sorted((item.get("campos") or {}).items()):
         if not isinstance(v, dict) or v.get("valor") in (None, "", []):
             continue
@@ -85,7 +107,7 @@ def montar(raiz: Path, colecoes: dict[str, dict]) -> dict[str, list[dict]]:
             if not re.fullmatch(r"[0-9a-f]{6,40}", iid) or not re.fullmatch(r"[a-z0-9_-]{2,30}", fonte):
                 continue
             baldes.setdefault(f"{nome}/{fonte}/{iid[:2]}", []).append({
-                "id": iid, "secao": f"{str(item.get('nome') or '')[:150]} ({fonte})", "conteudo": trecho_do_item(item, fonte),
+                "id": iid, "secao": (f"{nome_do_item(item)[:150]} ({fonte})" if nome_do_item(item) else f"({fonte})"), "conteudo": trecho_do_item(item, fonte),
                 "modulos": modulos, "url": url_publica(item),
             })
     for k in baldes:
