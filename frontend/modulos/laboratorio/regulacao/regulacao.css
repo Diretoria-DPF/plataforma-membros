@@ -42,3 +42,7 @@ fieldset { border: 1px solid var(--rg-borda); border-radius: 10px; margin: 8px 0
   .rg-tabela { font-size: 0.85rem; }
   .rg-tabela th, .rg-tabela td { padding: 6px 4px; }
 }
+
+/* Texto não selecionável (mesma regra de modulos/shared/laift-tokens.css, que esta página não carrega). */
+body { -webkit-user-select: none; user-select: none; }
+input, textarea, select, code, pre, a[href^="mailto:"] { -webkit-user-select: text; user-select: text; }

@@ -335,3 +335,11 @@ html.laift-always-dark > body {
   .lia-svg, .lia-svg * { animation: none !important; }
   .lia[data-state="suspended"] { transition: none !important; }
 }
+
+/* Texto da interface não selecionável, por decisão do dono (2026-12-19). Continuam selecionáveis os campos de digitação
+   e o que a pessoa precisa copiar: chave e códigos da verificação em duas etapas, citações, códigos e e-mails.
+   É conforto de uso, não proteção de conteúdo. */
+body { -webkit-user-select: none; user-select: none; }
+input, textarea, select, [contenteditable]:not([contenteditable="false"]), code, pre, .mfa-codes, .library-citacao, a[href^="mailto:"] {
+  -webkit-user-select: text; user-select: text;
+}

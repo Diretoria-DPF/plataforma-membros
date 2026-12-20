@@ -73,3 +73,7 @@ body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, san
 #csMais { margin: 12px 0; }
 .cs-alvos-lista ul { margin: 2px 0 6px; }
 .cs-atlas { color: var(--cs-destaque, inherit); font-weight: 600; }
+
+/* Texto não selecionável (mesma regra de modulos/shared/laift-tokens.css, que esta página não carrega). */
+body { -webkit-user-select: none; user-select: none; }
+input, textarea, select, code, pre, a[href^="mailto:"] { -webkit-user-select: text; user-select: text; }
