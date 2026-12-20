@@ -13,6 +13,8 @@ from __future__ import annotations
 import json
 import re
 
+from .nomes import nome_legivel, serve
+
 SISTEMA = """Você extrai dados de páginas e documentos para uma base de estudo de Farmácia, em português do Brasil.
 Use SOMENTE o conteúdo fornecido. Não invente valores, datas, doses, nomes nem referências.
 Todo número que você escrever precisa aparecer literalmente no conteúdo. Sem rota de síntese nem preparo.
@@ -88,39 +90,15 @@ def montar_pedido(colecao: dict, conteudo) -> list[dict]:
 
 CAMPOS_DO_TITULO = ("nome", "titulo")  # obrigatório ausente que o título da página resolve sem gastar outra chamada de IA
 
-# Valores-lixo que a IA às vezes devolve no lugar de um nome: contam como "sem nome", para não
-# virar trecho "None (fonte)" na base da Guia (qualidade do material).
-PLACEHOLDERS_NOME = frozenset({
-    "none", "null", "nan", "nil", "undefined", "n/a", "na", "-", "--", "—",
-    "sem nome", "desconhecido", "indefinido", "não informado", "nao informado",
-})
-
-
-def _placeholder(s) -> bool:
-    return str(s or "").strip().lower() in PLACEHOLDERS_NOME
-
-
 def _nome_util(j: dict, titulo: str) -> str:
-    """Nome real do item, ignorando placeholders ('None', 'null'...): cai para o título da página
-    e, por fim, para o campo `nome`/`titulo` que a própria IA preencheu."""
-    n = str(j.get("nome") or "").strip()
-    if n and not _placeholder(n):
-        return n
-    if titulo and not _placeholder(titulo):
-        return titulo
-    campos = j.get("campos") or {}
-    for c in CAMPOS_DO_TITULO:
-        v = campos.get(c)
-        valor = str((v or {}).get("valor") or "").strip() if isinstance(v, dict) else ""
-        if valor and not _placeholder(valor):
-            return valor
-    return ""
+    """Nome real do item (nomes.py): ignora "None", objeto e código solto; cai para o campo nome ou o título da página."""
+    return nome_legivel(j.get("nome"), j.get("campos"), titulo)
 
 
 def validar(bruto: str, colecao: dict, fonte_texto: str, titulo: str = "") -> dict:
     """{ok, item} ou {ok: False, motivo}. `titulo` (da página) completa nome/título obrigatório que a IA esqueceu."""
     titulo = (titulo or "").strip()
-    if _placeholder(titulo):
+    if not serve(titulo):
         titulo = ""
     if titulo:
         fonte_texto = f"{fonte_texto} {titulo}"
