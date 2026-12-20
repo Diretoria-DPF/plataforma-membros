@@ -4,14 +4,11 @@ Tela de abertura para quem ainda não entrou, atrás da flag `entrada_v2_enabled
 
 ## O que é
 
-- Herói com a promessa, "Criar conta" e o link "Conheça a LAIFT" (leva a `liga.html`).
-- Seção "Explore a LAIFT" logo abaixo da vitrine: Conheça a LAIFT, Blog, Biblioteca e Processo seletivo, em botões grandes (o rodapé continua com os links legais e os mesmos atalhos).
-- Vitrine "O que a plataforma oferece": cinco cartões deslizantes com cadeado (quiz do dia, Atlas 3D, a Guia, casos clínicos, Liga) que levam ao cadastro.
-- "Como funciona" em três passos.
-- "Acontecendo na Liga" e "Novidades do blog": só aparecem com dado real. Eventos vêm de `apiListEvents` sem sessão (apenas os públicos, futuros ou em andamento); o blog vem de `blog/index.json`. Sem dado, a seção fica escondida. Nada é inventado.
-- Barra fixa de convite no celular (some a partir de 900 px).
+- Tela enxuta (decisão do dono, 2026-12-20): logotipo, frase, o que é a LAIFT em uma linha, "Entrar" e "Criar conta".
+- Quatro atalhos: Conheça a LAIFT, Blog, Biblioteca e Processo seletivo. Vitrine, módulos, passos, eventos e publicações saíram daqui e ficam nas próprias páginas.
+- As folhas decorativas passam por cima do verde: o fundo do herói fica em `::before` com `z-index: -2`, abaixo de `.leaf-field` (-1).
 - Folha com as abas Entrar e Criar conta (folha de baixo no celular, janela centralizada a partir de 768 px).
-- Links Termos, Privacidade, Blog, Processo seletivo, Biblioteca e Conheça a LAIFT no rodapé.
+- Rodapé: Termos, Privacidade e Créditos e licenças.
 
 ## Como funciona por dentro
 

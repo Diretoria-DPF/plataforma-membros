@@ -16,21 +16,14 @@ const { startApp, check } = require('./harness');
 
 const SHOTS_DIR = path.join(__dirname, '.shots');
 const MIN_ALVO_PX = 44;
-const DIA_MS = 24 * 60 * 60 * 1000;
 const CENARIOS = [
   { esquema: 'light', largura: 375, altura: 812, celular: true },
   { esquema: 'dark', largura: 1280, altura: 800, celular: false },
 ];
 
-const eventosFicticios = () => [
-  { id: 'e1', title: 'Encontro de farmacologia (teste)', eventDate: new Date(Date.now() + 3 * DIA_MS).toISOString(), status: 'published', location: 'Auditório (teste)', capacity: null, spotsLeft: null },
-  { id: 'e2', title: 'Evento já encerrado (teste)', eventDate: new Date(Date.now() - 9 * DIA_MS).toISOString(), status: 'published' },
-];
-
-function handlers({ flag, eventos }) {
+function handlers({ flag }) {
   return {
     apiGetFeatureFlags: () => ({ success: true, flags: flag ? { entrada_v2_enabled: true } : {} }),
-    apiListEvents: () => ({ success: true, events: eventos || [] }),
     apiRegister: () => ({ success: true, message: 'Cadastro recebido (teste).' }),
   };
 }
@@ -65,46 +58,29 @@ async function verificarPagina(app, rotulo) {
   await page.waitForFunction(() => document.querySelectorAll('#screen-welcome > .auth-card, #screen-welcome > nav').length === 0 || Array.from(document.querySelectorAll('#screen-welcome > .auth-card, #screen-welcome > nav')).every((e) => e.getClientRects().length === 0), null, { timeout: 8000 });
   const s = await page.evaluate(() => ({
     h1: Array.from(document.querySelectorAll('h1')).filter((h) => h.getClientRects().length).map((h) => h.textContent.trim()),
-    cartoes: document.querySelectorAll('.ev2-cartao').length,
-    passos: document.querySelectorAll('.ev2-passo').length,
     transborda: document.documentElement.scrollWidth - document.documentElement.clientWidth,
     legado: Array.from(document.querySelectorAll('#screen-welcome > .auth-card, #screen-welcome > nav')).filter((e) => e.getClientRects().length).length,
     folhaOculta: document.getElementById('ev2-folha').hidden,
     formNaFolha: !!document.querySelector('#ev2-painel-entrar #form-login') && !!document.querySelector('#ev2-painel-criar #form-register'),
     links: Array.from(document.querySelectorAll('.ev2-rodape a')).map((a) => a.getAttribute('href')),
     explorar: Array.from(document.querySelectorAll('.ev2-explorar__item')).map((a) => a.getAttribute('href')),
-    heroiHref: (document.querySelector('.ev2-btn--sec') || {}).getAttribute ? document.querySelector('.ev2-btn--sec').getAttribute('href') : null,
     rotulos: Array.from(document.querySelectorAll('.ev2-btn--pri, .ev2-btn--sec')).map((b) => b.textContent.trim()),
   }));
   check(s.h1.length === 1 && /farmacologia/i.test(s.h1[0]), `${rotulo}: um único h1 visível com a promessa (${JSON.stringify(s.h1)})`);
-  check(s.rotulos.includes('Criar conta') && s.rotulos.includes('Conheça a LAIFT'), `${rotulo}: botões "Criar conta" e "Conheça a LAIFT"`);
+  check(s.rotulos.join() === 'Entrar,Criar conta', `${rotulo}: só os botões "Entrar" e "Criar conta" (${s.rotulos.join()})`);
   check(JSON.stringify(s.explorar) === JSON.stringify(['/liga', '/blog', '/biblioteca', '/processo-seletivo']), `${rotulo}: seção Explore com Liga, Blog, Biblioteca e Processo seletivo no corpo (${JSON.stringify(s.explorar)})`);
-  check(s.heroiHref === '/liga', `${rotulo}: "Conheça a LAIFT" do herói é link para /liga (${s.heroiHref})`);
-  check(s.cartoes === 5, `${rotulo}: vitrine com 5 cartões com cadeado (${s.cartoes})`);
-  check(s.passos === 3, `${rotulo}: "Como funciona" em 3 passos (${s.passos})`);
   check(s.legado === 0, `${rotulo}: cartões antigos de login e atalhos escondidos (${s.legado})`);
   check(s.folhaOculta, `${rotulo}: folha fechada ao abrir a página`);
   check(s.formNaFolha, `${rotulo}: #form-login e #form-register estão na folha (mesmos elementos do app)`);
-  check(['/termos', '/privacidade', '/blog', '/processo-seletivo'].every((l) => s.links.includes(l)), `${rotulo}: links Termos, Privacidade, Blog e Processo seletivo (${s.links.join(', ')})`);
+  check(['/termos', '/privacidade', '/licencas'].every((l) => s.links.includes(l)), `${rotulo}: links Termos, Privacidade e Licenças (${s.links.join(', ')})`);
   check(s.transborda <= 0, `${rotulo}: sem rolagem horizontal (${s.transborda} px)`);
   const pequenos = await page.evaluate(alvosPequenos, { seletor: '.ev2 button, .ev2 a', minimo: MIN_ALVO_PX });
   check(pequenos.length === 0, `${rotulo}: alvos de toque >= ${MIN_ALVO_PX} px (${JSON.stringify(pequenos)})`);
 }
 
-async function verificarDados(app, rotulo) {
-  const { page } = app;
-  const liga = await page.evaluate(() => {
-    const s = document.getElementById('ev2-liga');
-    return { oculta: s.hidden, itens: Array.from(s.querySelectorAll('.ev2-item strong')).map((e) => e.textContent) };
-  });
-  check(!liga.oculta && liga.itens.length === 1 && /Encontro de farmacologia/.test(liga.itens[0]), `${rotulo}: "Acontecendo na Liga" mostra só o evento futuro vindo de apiListEvents (${JSON.stringify(liga.itens)})`);
-  const blog = await page.evaluate(() => Array.from(document.querySelectorAll('#ev2-blog a')).map((a) => a.getAttribute('href')));
-  check(blog.every((h) => /^blog\/[a-z0-9-]+\.html$/.test(h)), `${rotulo}: links do blog vêm do índice real (${blog.length})`);
-}
-
 async function verificarFolha(app, rotulo, celular) {
   const { page } = app;
-  await page.click('.ev2-heroi .ev2-btn--pri');
+  await page.click('.ev2-btn--sec');
   check(await folhaAberta(page), `${rotulo}: "Criar conta" abre a folha`);
   await page.waitForTimeout(450); // fim da animação de entrada
   const d = await page.evaluate(() => {
@@ -132,8 +108,8 @@ async function verificarFolha(app, rotulo, celular) {
   const foco = await page.evaluate(() => document.activeElement.textContent.trim());
   check(foco === 'Criar conta', `${rotulo}: Esc fecha e devolve o foco ao botão que abriu (${foco})`);
 
-  await page.click('.ev2-btn-fantasma');
-  check(await folhaAberta(page), `${rotulo}: "Entrar" da barra abre a folha`);
+  await page.click('.ev2-btn--pri');
+  check(await folhaAberta(page), `${rotulo}: "Entrar" abre a folha`);
   const aba = await page.evaluate(() => document.getElementById('ev2-aba-entrar').getAttribute('aria-selected'));
   check(aba === 'true', `${rotulo}: abre na aba Entrar`);
   await page.keyboard.press('ArrowRight');
@@ -153,25 +129,18 @@ async function verificarFolha(app, rotulo, celular) {
   await page.click('.ev2-veu', { position: { x: 5, y: 5 } });
   await aguardarFolhaFechada(page);
   check(!(await folhaAberta(page)), `${rotulo}: clique no fundo fecha a folha`);
-  await page.click('.ev2-btn-fantasma');
+  await page.click('.ev2-btn--pri');
   await page.click('#ev2-folha .ev2-fechar');
   await aguardarFolhaFechada(page);
-  await page.click('.ev2-btn-fantasma');
+  await page.click('.ev2-btn--pri');
   await page.click('#ev2-folha .ev2-agora-nao');
   await aguardarFolhaFechada(page);
   check(true, `${rotulo}: botões "Fechar" e "Agora não" fecham a folha`);
 }
 
-async function verificarCartaoELogin(app, rotulo) {
+async function verificarLogin(app, rotulo) {
   const { page, calls } = app;
-  // Cartões com prévia (Quiz, Atlas, Casos) são links para /demo#<módulo>; os demais pedem conta (cadeado).
-  const previas = await page.$$eval('a.ev2-cartao--demo', (els) => els.map((a) => a.getAttribute('href')));
-  check(JSON.stringify(previas) === JSON.stringify(['/demo#farmaco', '/demo#anatomia', '/demo#clinica']), `${rotulo}: 3 cartões levam à prévia sem conta (${JSON.stringify(previas)})`);
-  check((await page.locator('button.ev2-cartao').count()) === 2, `${rotulo}: 2 cartões com cadeado (Guia e Liga)`);
-  await page.locator('button.ev2-cartao').first().click();
-  const nome = await page.evaluate(() => document.getElementById('ev2-titulo').textContent);
-  check(await folhaAberta(page) && /Criar conta/.test(nome), `${rotulo}: cartão com cadeado leva ao cadastro`);
-  await page.click('#ev2-aba-entrar');
+  await page.click('.ev2-btn--pri');
   await page.fill('#login-email', 'ana@exemplo.com');
   await page.fill('#login-password', 'senha-de-teste-123');
   await page.click('#form-login button[type=submit]');
@@ -184,7 +153,7 @@ async function verificarCartaoELogin(app, rotulo) {
 
 async function verificarCadastro(app, rotulo) {
   const { page, calls } = app;
-  await page.click('.ev2-heroi .ev2-btn--pri');
+  await page.click('.ev2-btn--sec');
   await page.fill('#reg-name', 'Maria Teste');
   await page.fill('#reg-username', 'maria.teste');
   await page.fill('#reg-email', 'maria@exemplo.com');
@@ -203,7 +172,7 @@ async function verificarCadastro(app, rotulo) {
 
 async function verificarEsqueci(app, rotulo) {
   const { page } = app;
-  await page.click('.ev2-btn-fantasma');
+  await page.click('.ev2-btn--pri');
   await page.click('#ev2-folha .auth-esqueci');
   await page.waitForSelector('#screen-forgot:not(.hidden)');
   await aguardarFolhaFechada(page);
@@ -217,30 +186,26 @@ async function cenarioLigado(cen) {
   const rotulo = `${cen.esquema}/${cen.largura}x${cen.altura}`;
   console.log(`\n▶ flag ligada ${rotulo}`);
   const viewport = { width: cen.largura, height: cen.altura };
-  let app = await startApp({ viewport, workerHandlers: handlers({ flag: true, eventos: eventosFicticios() }) });
+  let app = await startApp({ viewport, workerHandlers: handlers({ flag: true }) });
   try {
     await abrir(app, cen);
-    await app.page.waitForSelector('#ev2-liga:not([hidden])', { timeout: 8000 });
     await verificarPagina(app, rotulo);
-    await verificarDados(app, rotulo);
     await app.page.screenshot({ path: path.join(SHOTS_DIR, `entrada-v2-${cen.esquema}-${cen.largura}x${cen.altura}.png`), fullPage: true });
     await verificarFolha(app, rotulo, cen.celular);
     await verificarEsqueci(app, rotulo);
     await app.page.reload();
     await app.page.waitForSelector('.ev2');
-    await verificarCartaoELogin(app, rotulo);
+    await verificarLogin(app, rotulo);
     const violacoes = await app.page.evaluate(() => window.__cspViolacoes || []);
     check(violacoes.length === 0, `${rotulo}: sem violação de CSP` + (violacoes.length ? `: ${violacoes.join(' | ')}` : ''));
     check(app.errors.length === 0, `${rotulo}: sem erros de JavaScript` + (app.errors.length ? `: ${app.errors.join(' | ')}` : ''));
   } finally {
     await app.close();
   }
-  app = await startApp({ viewport, workerHandlers: handlers({ flag: true, eventos: [] }) });
+  app = await startApp({ viewport, workerHandlers: handlers({ flag: true }) });
   try {
     await abrir(app, cen);
     await verificarCadastro(app, rotulo);
-    const oculta = await app.page.evaluate(() => document.getElementById('ev2-liga').hidden);
-    check(oculta, `${rotulo}: sem evento público, a seção "Acontecendo na Liga" fica escondida`);
   } finally {
     await app.close();
   }
@@ -251,7 +216,7 @@ async function cenarioReduzido() {
   const app = await startApp({ viewport: { width: 375, height: 812 }, workerHandlers: handlers({ flag: true }) });
   try {
     await abrir(app, { esquema: 'light', reduzido: true });
-    await app.page.click('.ev2-btn-fantasma');
+    await app.page.click('.ev2-btn--pri');
     check(await folhaAberta(app.page), 'reduzido: a folha abre');
     await app.page.keyboard.press('Escape');
     const oculta = await app.page.evaluate(() => document.getElementById('ev2-folha').hidden);
