@@ -158,3 +158,25 @@ html[data-theme="dark"] .ev2-heroi { background: radial-gradient(110% 80% at 90%
 
 /* Texto de marca no herói (visível, também para quem lê a página sem a imagem) */
 .ev2-sobre { margin: 0 0 16px; max-width: 46ch; font-size: 15px; line-height: 1.5; color: #fff; }
+
+/* Destaque do dia (herói) e módulos de estudo: dados do catálogo único */
+.ev2-destaque {
+  display: inline-flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; box-sizing: border-box; min-height: 44px; margin-top: 16px; padding: 10px 16px;
+  border-radius: 14px; background: rgba(0, 0, 0, 0.25); color: #fff; font-size: 14px; text-decoration: none;
+}
+.ev2-destaque:hover { background: rgba(0, 0, 0, 0.38); }
+.ev2-destaque__rotulo { font-size: 12px; font-weight: 700; padding: 3px 9px; border-radius: 99px; background: #fff; color: #0a4f6b; }
+.ev2-modulos__lista { display: grid; gap: 10px; margin: 0; padding: 0; list-style: none; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+@media (min-width: 700px) { .ev2-modulos__lista { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.ev2-modulo {
+  display: grid; align-content: start; gap: 2px; box-sizing: border-box; height: 100%; min-height: 64px; padding: 12px 14px; border-radius: 16px;
+  background: var(--surface); border: 1px solid var(--border); color: var(--text); text-decoration: none; overflow-wrap: anywhere;
+}
+.ev2-modulo:hover { border-color: var(--primary, #0f6f62); }
+.ev2-modulo span { font-size: 13px; color: var(--muted); }
+/* Cinco cartões por linha: etiqueta e "Ver prévia" menores para não se sobreporem */
+@media (min-width: 900px) {
+  .ev2-etiqueta { font-size: 11px; padding: 4px 8px; margin-left: -4px; }
+  .ev2-ver-previa { font-size: 11px; padding: 4px 8px; right: 8px; }
+}
+@media (min-width: 900px) and (max-width: 1023px) { .ev2-ver-previa { display: none; } }

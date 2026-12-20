@@ -107,6 +107,16 @@ test('conteúdo: promessas só sobre o que a plataforma tem; sem texto proibido 
   for (const h of ['/termos', '/privacidade', '/blog', '/processo-seletivo']) assert.ok(hrefs.includes(h), h);
 });
 
+test('destaque do dia: um módulo por data, em rodízio, virando à meia-noite de Brasília', () => {
+  const mods = ['a', 'b', 'c'];
+  const dia = (iso) => V2.destaqueDoDia(mods, Date.parse(iso));
+  assert.equal(dia('2026-12-20T03:00:00Z'), dia('2026-12-21T02:59:59Z'));
+  assert.notEqual(dia('2026-12-21T02:59:59Z'), dia('2026-12-21T03:00:00Z'));
+  assert.equal(new Set(['20', '21', '22'].map((d) => dia(`2026-12-${d}T12:00:00Z`))).size, 3);
+  assert.equal(V2.destaqueDoDia([], AGORA), null);
+  assert.equal(V2.destaqueDoDia(undefined, AGORA), null);
+});
+
 test('conteúdo: nada de evento nem número inventado no código (dados vêm da API e do índice do blog)', () => {
   const js = read('entrada-v2.js');
   assert.match(js, /apiListEvents/);

@@ -28,16 +28,16 @@
     criar: { titulo: 'Criar conta', apoio: 'Sua conta começa como visitante. Confirme o e-mail para entrar.' },
   };
   var VITRINE = [
-    { tag: 'Quiz do dia', titulo: 'Uma questão nova todo dia', texto: 'Acerte, mantenha a sequência e acompanhe seu ritmo.', demo: 'farmaco' },
-    { tag: 'Atlas 3D', titulo: 'Gire estruturas em 3D', texto: 'Anatomia e moléculas na palma da mão.', demo: 'anatomia' },
+    { tag: 'Quiz do dia', titulo: 'Uma questão nova todo dia', texto: 'Responda, veja a explicação e acompanhe seu progresso.', demo: 'farmaco' },
+    { tag: 'Atlas 3D', titulo: 'Gire estruturas em 3D', texto: 'Anatomia, vias e moléculas para explorar.', demo: 'anatomia' },
     { tag: 'A Guia', titulo: 'Tire dúvidas com a Guia', texto: 'Respostas com referências e cuidado clínico.' },
-    { tag: 'Casos clínicos', titulo: 'Simulações passo a passo', texto: 'Treine o raciocínio antes do plantão.', demo: 'clinica' },
+    { tag: 'Casos clínicos', titulo: 'Simulações passo a passo', texto: 'Pratique o raciocínio clínico em cenários simulados.', demo: 'clinica' },
     { tag: 'Liga', titulo: 'Eventos e comunidade', texto: 'Encontros, tarefas e propostas da Liga.' },
   ];
   var PASSOS = [
     { titulo: 'Crie sua conta', texto: 'Nome, usuário, e-mail, telefone e senha. Confirme pelo link enviado ao e-mail.' },
     { titulo: 'Responda o quiz do dia', texto: 'Entre e comece a estudar pela questão de hoje.' },
-    { titulo: 'Volte amanhã', texto: 'Sequência e meta diária só para você, sem ranking público.' },
+    { titulo: 'Acompanhe seu progresso', texto: 'Meta diária e desempenho visíveis só para você, sem ranking público.' },
   ];
   // Atalhos em destaque (corpo da página, não só no rodapé). Ícones do sprite blog/icones.svg.
   var EXPLORAR = [
@@ -73,6 +73,18 @@
     return new Intl.DateTimeFormat('pt-BR', {
       day: '2-digit', month: 'short', hour: '2-digit', minute: '2-digit', timeZone: 'America/Sao_Paulo',
     }).format(new Date(ms));
+  }
+
+  /** Destaque do dia: um módulo do catálogo por data (fuso de Brasília), em rodízio; null sem catálogo. */
+  function destaqueDoDia(modulos, agoraMs) {
+    if (!Array.isArray(modulos) || !modulos.length) return null;
+    var dia = Math.floor((agoraMs - 3 * 60 * 60 * 1000) / (24 * 60 * 60 * 1000));
+    return modulos[((dia % modulos.length) + modulos.length) % modulos.length];
+  }
+
+  /** Módulos do catálogo único (modulos/shared/catalogo.js, já carregado pelo index.html). */
+  function catalogo() {
+    return (root.LaiftModules && root.LaiftModules.MODULES) || [];
   }
 
   function dataPost(data) {
@@ -198,10 +210,10 @@
     barra.appendChild(no(doc, 'span', 'ev2-logo', 'LAIFT'));
     barra.appendChild(botao(doc, 'ev2-btn-fantasma', 'Entrar', 'entrar'));
     wrap.appendChild(barra);
-    var h1 = no(doc, 'h1', null, 'LAIFT · Estude farmacologia de um jeito que dá vontade de voltar.');
+    var h1 = no(doc, 'h1', null, 'LAIFT · Farmacologia e toxicologia, da teoria à prática.');
     h1.id = 'ev2-h1';
     wrap.appendChild(h1);
-    wrap.appendChild(no(doc, 'p', 'ev2-sub', 'Quiz do dia, Atlas 3D, a Guia e a comunidade da Liga. Tudo no seu celular, no seu ritmo.'));
+    wrap.appendChild(no(doc, 'p', 'ev2-sub', 'Questões, casos clínicos, laboratório virtual e atlas 3D em um só lugar.'));
     // Texto visível com a marca por extenso: a entrada v2 esconde o bloco "O que é a LAIFT" da entrada comum.
     wrap.appendChild(no(doc, 'p', 'ev2-sobre', 'A LAIFT é a Liga Acadêmica Interdisciplinar de Farmacologia e Toxicologia da UNINASSAU Salvador, para estudantes da área da saúde.'));
     var ctas = no(doc, 'div', 'ev2-ctas');
@@ -211,6 +223,15 @@
     ctas.appendChild(conhecer);
     wrap.appendChild(ctas);
     wrap.appendChild(no(doc, 'p', 'ev2-micro', 'Confirmação por e-mail.'));
+    var destaque = destaqueDoDia(catalogo(), Date.now());
+    if (destaque) {
+      var link = no(doc, 'a', 'ev2-destaque');
+      link.href = '/demo#' + destaque.id;
+      link.appendChild(no(doc, 'span', 'ev2-destaque__rotulo', 'Destaque de hoje'));
+      link.appendChild(no(doc, 'strong', null, destaque.name));
+      link.appendChild(no(doc, 'span', null, destaque.sub + ' ›'));
+      wrap.appendChild(link);
+    }
     heroi.appendChild(wrap);
     return heroi;
   }
@@ -221,6 +242,25 @@
     var trilho = no(doc, 'div', 'ev2-trilho');
     VITRINE.forEach(function (item) { trilho.appendChild(cartaoVitrine(doc, item)); });
     s.appendChild(trilho);
+    return s;
+  }
+
+  /** Todos os módulos do catálogo, cada um com a prévia sem conta (/demo#<id>). Sem catálogo, a seção não aparece. */
+  function construirModulos(doc) {
+    var modulos = catalogo();
+    if (!modulos.length) return null;
+    var s = secao(doc, 'ev2-modulos', 'ev2-modulos-t', 'Módulos de estudo');
+    var lista = no(doc, 'ul', 'ev2-modulos__lista');
+    modulos.forEach(function (m) {
+      var li = no(doc, 'li');
+      var a = no(doc, 'a', 'ev2-modulo');
+      a.href = '/demo#' + m.id;
+      a.appendChild(no(doc, 'strong', null, m.name));
+      a.appendChild(no(doc, 'span', null, m.sub));
+      li.appendChild(a);
+      lista.appendChild(li);
+    });
+    s.appendChild(lista);
     return s;
   }
 
@@ -306,6 +346,8 @@
     pagina.appendChild(construirHeroi(doc));
     var main = no(doc, 'div', 'ev2-corpo');
     main.appendChild(construirVitrine(doc));
+    var modulos = construirModulos(doc);
+    if (modulos) main.appendChild(modulos);
     main.appendChild(construirExplorar(doc));
     main.appendChild(construirPassos(doc));
     main.appendChild(construirSecaoVazia(doc, 'ev2-liga', 'ev2-liga', 'Acontecendo na Liga'));
@@ -665,7 +707,7 @@
 
   if (typeof module !== 'undefined' && module.exports) {
     module.exports = {
-      FLAG_ATTR: FLAG_ATTR, escolherEventos: escolherEventos, rotuloData: rotuloData, escolherPosts: escolherPosts, rotuloDataPost: rotuloDataPost,
+      FLAG_ATTR: FLAG_ATTR, escolherEventos: escolherEventos, destaqueDoDia: destaqueDoDia, rotuloData: rotuloData, escolherPosts: escolherPosts, rotuloDataPost: rotuloDataPost,
       abaPorTecla: abaPorTecla, armadilha: armadilha, abaDaHash: abaDaHash, VITRINE: VITRINE, PASSOS: PASSOS, LINKS: LINKS, EXPLORAR: EXPLORAR,
     };
     return;
