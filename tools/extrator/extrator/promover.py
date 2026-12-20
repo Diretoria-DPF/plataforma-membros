@@ -22,6 +22,7 @@ import re
 from pathlib import Path
 
 from .armazenar import Base, _dump, gravar_gz
+from .nomes import PAGINA_TECNICA, nome_legivel
 
 ABERTA = re.compile(r"\b(cc0|cc[- ]?by(?:[- ]?4\.0|[- ]?3\.0|[- ]?2\.\d)?|dom[ií]nio p[uú]blico|public domain|documento p[uú]blico|ato p[uú]blico)\b", re.I)
 FECHADA = re.compile(r"\b(nc|non[- ]?commercial|n[aã]o[- ]comercial|sa|share[- ]?alike|nd|todos os direitos|all rights reserved|uso interno)\b", re.I)
@@ -42,8 +43,15 @@ def licenca_aberta(texto: str) -> bool:
     return bool(ABERTA.search(t)) and not FECHADA.search(t)
 
 
+def sem_conteudo(item: dict) -> bool:
+    """A coleta leu só o título técnico da página (ex.: "Django REST framework"): não há o que ensinar à Guia."""
+    campos = item.get("campos") or {}
+    nome = campos.get("nome")
+    return set(campos) <= {"nome"} and isinstance(nome, dict) and bool(PAGINA_TECNICA.search(str(nome.get("trecho") or "")))
+
+
 def pode_promover(item: dict) -> bool:
-    return item.get("uso") == "publicavel" and licenca_aberta(licenca_do_item(item))
+    return item.get("uso") == "publicavel" and licenca_aberta(licenca_do_item(item)) and not sem_conteudo(item)
 
 
 def url_publica(item: dict) -> str | None:
@@ -55,13 +63,26 @@ def url_publica(item: dict) -> str | None:
     return url if url.startswith("https://") else None
 
 
+def nome_do_item(item: dict) -> str:
+    """Nome legível do item (nomes.py); corrige até o material já coletado, sem coletar de novo."""
+    return nome_legivel(item.get("nome"), item.get("campos"), url=item.get("url") or "")
+
+
+# "Citação" em que a IA diz que a fonte não fala do assunto: o campo não tem apoio na fonte e fica fora do trecho.
+SEM_APOIO = re.compile(r"\bn(?:enhum|enhuma|ão|ao)\b.{0,60}\b(?:mencionad|informad|especificad|descrit|encontrad)", re.I)
+
+
 def trecho_do_item(item: dict, fonte: str) -> str:
-    linhas = [str(item.get("nome") or "").strip()]
+    linhas = [nome_do_item(item)]
     for nome, v in sorted((item.get("campos") or {}).items()):
         if not isinstance(v, dict) or v.get("valor") in (None, "", []):
             continue
         valor = ", ".join(map(str, v["valor"])) if isinstance(v["valor"], list) else str(v["valor"])
         citado = str(v.get("trecho") or "").strip()
+        if SEM_APOIO.search(citado):
+            continue
+        if nome == "nome":
+            valor = linhas[0] or valor
         linhas.append(f"{nome.replace('_', ' ')}: {valor}" + (f' ("{citado[:400]}")' if citado else ""))
     if item.get("status") == "aprovado" and item.get("resumo"):
         linhas.append("Resumo: " + str(item["resumo"]).strip())
@@ -85,7 +106,7 @@ def montar(raiz: Path, colecoes: dict[str, dict]) -> dict[str, list[dict]]:
             if not re.fullmatch(r"[0-9a-f]{6,40}", iid) or not re.fullmatch(r"[a-z0-9_-]{2,30}", fonte):
                 continue
             baldes.setdefault(f"{nome}/{fonte}/{iid[:2]}", []).append({
-                "id": iid, "secao": f"{str(item.get('nome') or '')[:150]} ({fonte})", "conteudo": trecho_do_item(item, fonte),
+                "id": iid, "secao": (f"{nome_do_item(item)[:150]} ({fonte})" if nome_do_item(item) else f"({fonte})"), "conteudo": trecho_do_item(item, fonte),
                 "modulos": modulos, "url": url_publica(item),
             })
     for k in baldes:

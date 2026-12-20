@@ -13,6 +13,8 @@ from __future__ import annotations
 import json
 import re
 
+from .nomes import nome_legivel, serve
+
 SISTEMA = """Você extrai dados de páginas e documentos para uma base de estudo de Farmácia, em português do Brasil.
 Use SOMENTE o conteúdo fornecido. Não invente valores, datas, doses, nomes nem referências.
 Todo número que você escrever precisa aparecer literalmente no conteúdo. Sem rota de síntese nem preparo.
@@ -88,10 +90,16 @@ def montar_pedido(colecao: dict, conteudo) -> list[dict]:
 
 CAMPOS_DO_TITULO = ("nome", "titulo")  # obrigatório ausente que o título da página resolve sem gastar outra chamada de IA
 
+def _nome_util(j: dict, titulo: str) -> str:
+    """Nome real do item (nomes.py): ignora "None", objeto e código solto; cai para o campo nome ou o título da página."""
+    return nome_legivel(j.get("nome"), j.get("campos"), titulo)
+
 
 def validar(bruto: str, colecao: dict, fonte_texto: str, titulo: str = "") -> dict:
     """{ok, item} ou {ok: False, motivo}. `titulo` (da página) completa nome/título obrigatório que a IA esqueceu."""
     titulo = (titulo or "").strip()
+    if not serve(titulo):
+        titulo = ""
     if titulo:
         fonte_texto = f"{fonte_texto} {titulo}"
     try:
@@ -101,10 +109,10 @@ def validar(bruto: str, colecao: dict, fonte_texto: str, titulo: str = "") -> di
         return {"ok": False, "motivo": "JSON inválido"}
     if not isinstance(j, dict):
         return {"ok": False, "motivo": "JSON inválido"}
-    if not str(j.get("nome") or "").strip():
-        if not titulo:
-            return {"ok": False, "motivo": "sem nome"}
-        j["nome"] = titulo
+    nome = _nome_util(j, titulo)
+    if not nome:
+        return {"ok": False, "motivo": "sem nome"}
+    j["nome"] = nome
     permitidos = {c["nome"] for c in colecao.get("campos", [])}
     campos = {k: v for k, v in (j.get("campos") or {}).items() if k in permitidos and isinstance(v, dict) and "valor" in v}
     for c in colecao.get("campos", []):
