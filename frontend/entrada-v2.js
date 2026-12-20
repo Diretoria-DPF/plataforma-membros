@@ -3,9 +3,9 @@
  * © 2026 Daniel Pires Francisco. Todos os direitos reservados.
  * Licença proprietária: ver LICENSE na raiz do repositório.
  */
-// Entrada v2 (flag entrada_v2_enabled): tela de abertura para quem ainda não entrou, enxuta: frase,
-// Entrar, Criar conta, quatro atalhos e uma folha com as abas Entrar e
-// Criar conta. A folha NÃO tem formulários próprios: ela recebe os MESMOS elementos do index.html
+// Entrada v2 (flag entrada_v2_enabled): tela de abertura para quem ainda não entrou: frase, Entrar,
+// Criar conta, bancada ilustrada (bancada.js) cujos objetos abrem uma atividade curta (entrada-atividades.js) e uma folha
+// com as abas Entrar e Criar conta. A folha NÃO tem formulários próprios: ela recebe os MESMOS elementos do index.html
 // (#form-login, #form-login-mfa, #form-register, mensagens, caixas de senha e de termos), então app.js,
 // mfa.js, entrada.js e resend-confirmation.js seguem funcionando sem mudança. Ao desligar a flag, tudo
 // volta ao lugar de origem. Pacote sob demanda (lazy-bundles.js, "entradaV2"): só baixa com a flag ligada
@@ -15,7 +15,6 @@
 
   var FLAG_ATTR = 'data-flag-entrada-v2-enabled';
   var CSS_HREF = 'entrada-v2.css';
-  var SVG_NS = 'http://www.w3.org/2000/svg';
   var ANIM_MS = 300;
   var FOCAVEIS = 'a[href], button:not([disabled]), input:not([disabled]):not([type="hidden"]), select:not([disabled]), textarea:not([disabled]), summary, [tabindex]:not([tabindex="-1"])';
   var ABAS = ['entrar', 'criar'];
@@ -23,13 +22,17 @@
     entrar: { titulo: 'Entrar', apoio: '' },
     criar: { titulo: 'Criar conta', apoio: 'Sua conta começa como visitante. Confirme o e-mail para entrar.' },
   };
-  // Tela de entrada enxuta (decisão do dono, 2026-12-20): só entrar, criar conta e quatro atalhos. O resto fica nas páginas.
-  var EXPLORAR = [
-    { titulo: 'Conheça a LAIFT', href: '/liga', icone: 'liga' },
-    { titulo: 'Blog', href: '/blog', icone: 'novidades' },
-    { titulo: 'Biblioteca', href: '/biblioteca', icone: 'aprender' },
-    { titulo: 'Processo seletivo', href: '/processo-seletivo', icone: 'bemvindo' },
+  var CHAVE_ORDEM = 'laift-bancada-entrada';
+  var CHAVE_FOLHAS = 'laift-folhas-paradas';
+  // Bancada (opção B escolhida pelo dono, 2026-12-20): cada objeto abre uma atividade que funciona sem conta.
+  var OBJETOS = [
+    { id: 'questoes', rotulo: 'Questões', titulo: 'Teste o que você sabe', texto: '240 questões de farmacologia e 240 de toxicologia, com explicação em cada uma.' },
+    { id: 'casos', rotulo: 'Casos', titulo: 'Decida como no plantão', texto: 'Casos clínicos simulados para treinar raciocínio e conduta.' },
+    { id: 'laboratorio', rotulo: 'Laboratório', titulo: 'Mexa e veja o que acontece', texto: 'Bancada virtual com ensaios, reagentes e missões guiadas.' },
+    { id: 'moleculas', rotulo: 'Moléculas', titulo: 'Gire e explore', texto: 'Moléculas e anatomia em 3D, com as vias e os alvos dos fármacos.' },
   ];
+  var OBJETO_INICIAL = 'laboratorio';
+  var EXPLORAR = [['Blog', '/blog'], ['Biblioteca', '/biblioteca'], ['Processo seletivo', '/processo-seletivo']];
   var LINKS = [['Termos', '/termos'], ['Privacidade', '/privacidade'], ['Créditos e licenças', '/licencas']];
 
   // ---------------------------------------------------------------------------
@@ -83,58 +86,97 @@
   function construirHeroi(doc) {
     var heroi = no(doc, 'header', 'ev2-heroi');
     var wrap = no(doc, 'div', 'ev2-wrap');
+    var topo = no(doc, 'div', 'ev2-topo');
     var logo = no(doc, 'img', 'ev2-logo');
     logo.src = 'modulos/cracha/laift-marca-200.webp';
-    logo.alt = ''; // decorativo: a marca está no título
-    logo.width = 64;
-    logo.height = 64;
-    wrap.appendChild(logo);
+    logo.alt = ''; // decorativo: a marca está ao lado
+    logo.width = 44;
+    logo.height = 44;
+    topo.appendChild(logo);
+    topo.appendChild(no(doc, 'span', 'ev2-marca', 'LAIFT'));
+    topo.appendChild(botao(doc, 'ev2-btn ev2-btn--sec', 'Entrar', 'entrar'));
+    wrap.appendChild(topo);
     var h1 = no(doc, 'h1', null, 'LAIFT · Estudo e prática em farmacologia e toxicologia.');
     h1.id = 'ev2-h1';
     wrap.appendChild(h1);
     // Texto visível com a marca por extenso: a entrada v2 esconde o bloco "O que é a LAIFT" da entrada comum.
-    wrap.appendChild(no(doc, 'p', 'ev2-sobre', 'A LAIFT é a Liga Acadêmica Interdisciplinar de Farmacologia e Toxicologia da UNINASSAU Salvador.'));
+    wrap.appendChild(no(doc, 'p', 'ev2-sobre', 'A LAIFT é a Liga Acadêmica Interdisciplinar de Farmacologia e Toxicologia da UNINASSAU Salvador, para estudantes da saúde.'));
     var ctas = no(doc, 'div', 'ev2-ctas');
-    ctas.appendChild(botao(doc, 'ev2-btn ev2-btn--pri', 'Entrar', 'entrar'));
-    ctas.appendChild(botao(doc, 'ev2-btn ev2-btn--sec', 'Criar conta', 'criar'));
+    ctas.appendChild(botao(doc, 'ev2-btn ev2-btn--pri', 'Criar conta', 'criar'));
+    var liga = no(doc, 'a', 'ev2-btn ev2-btn--sec', 'Conheça a LAIFT');
+    liga.href = '/liga';
+    ctas.appendChild(liga);
     wrap.appendChild(ctas);
     heroi.appendChild(wrap);
     return heroi;
   }
 
-  function iconeExplorar(doc, id) {
-    var svg = doc.createElementNS(SVG_NS, 'svg');
-    svg.setAttribute('class', 'ev2-explorar__icone');
-    svg.setAttribute('aria-hidden', 'true');
-    svg.setAttribute('focusable', 'false');
-    var uso = doc.createElementNS(SVG_NS, 'use');
-    uso.setAttribute('href', 'blog/icones.svg#' + id);
-    svg.appendChild(uso);
-    return svg;
+  function construirAtividade(doc) {
+    var secao = no(doc, 'section', 'ev2-wrap ev2-atividade');
+    secao.setAttribute('aria-label', 'Experimente sem conta');
+    var fala = no(doc, 'div', 'ev2-fala');
+    fala.appendChild(no(doc, 'p', 'ev2-fala__titulo'));
+    fala.appendChild(no(doc, 'p', 'ev2-fala__texto'));
+    secao.appendChild(fala);
+    secao.appendChild(no(doc, 'div', 'ev2-jogo'));
+    secao.appendChild(botao(doc, 'ev2-btn ev2-btn--mais', 'Criar conta para continuar', 'criar'));
+    return secao;
   }
 
-  function construirExplorar(doc) {
-    var nav = no(doc, 'nav', 'ev2-wrap ev2-explorar');
-    nav.setAttribute('aria-label', 'Conheça a LAIFT, o blog, a Biblioteca e o processo seletivo');
-    EXPLORAR.forEach(function (item) {
-      var a = no(doc, 'a', 'ev2-explorar__item');
-      a.href = item.href;
-      a.appendChild(iconeExplorar(doc, item.icone));
-      a.appendChild(no(doc, 'span', null, item.titulo));
-      nav.appendChild(a);
+  function mostrarAtividade(doc, secao, id) {
+    var objeto = OBJETOS.filter(function (o) { return o.id === id; })[0];
+    secao.setAttribute('data-objeto', id);
+    secao.querySelector('.ev2-fala__titulo').textContent = objeto.titulo;
+    secao.querySelector('.ev2-fala__texto').textContent = objeto.texto;
+    root.LaiftAtividades.mostrar(doc, secao.querySelector('.ev2-jogo'), id);
+  }
+
+  function construirBancada(doc, secao) {
+    var pronta = false;
+    var bancada = root.LaiftBancada.criar(doc, {
+      chave: CHAVE_ORDEM,
+      rotulo: 'Bancada: escolha um objeto para experimentar',
+      itens: OBJETOS.map(function (o) { return { id: o.id, rotulo: o.rotulo, arte: 'icons/bancada-' + o.id + '.svg' }; }),
+      aoEscolher: function (id) {
+        mostrarAtividade(doc, secao, id);
+        if (pronta) secao.querySelector('.ev2-jogo').scrollIntoView({ block: 'nearest', behavior: reduzMovimento(doc.defaultView || root) ? 'auto' : 'smooth' });
+      },
     });
-    return nav;
+    bancada.escolher(OBJETO_INICIAL);
+    pronta = true;
+    return bancada.el;
+  }
+
+  /** Botão de parar as folhas: movimento contínuo precisa de um controle visível (WCAG 2.2.2). */
+  function construirPararFolhas(doc) {
+    var win = doc.defaultView || root;
+    var html = doc.documentElement;
+    var b = botao(doc, 'ev2-folhas', '');
+    function aplicar(paradas) {
+      html.classList.toggle('folhas-paradas', paradas);
+      b.textContent = paradas ? 'Mostrar folhas' : 'Parar folhas';
+    }
+    var salvo = false;
+    try { salvo = win.localStorage.getItem(CHAVE_FOLHAS) === '1'; } catch (e) { /* sem armazenamento */ }
+    aplicar(salvo);
+    b.addEventListener('click', function () {
+      var paradas = !html.classList.contains('folhas-paradas');
+      aplicar(paradas);
+      try { win.localStorage.setItem(CHAVE_FOLHAS, paradas ? '1' : '0'); } catch (e) { /* vale só nesta visita */ }
+    });
+    return b;
   }
 
   function construirRodape(doc) {
     var rodape = no(doc, 'footer', 'ev2-wrap ev2-rodape');
     var nav = no(doc, 'nav');
-    nav.setAttribute('aria-label', 'Termos, privacidade e licenças');
-    LINKS.forEach(function (par) {
+    nav.setAttribute('aria-label', 'Blog, Biblioteca, processo seletivo, termos e licenças');
+    EXPLORAR.concat(LINKS).forEach(function (par) {
       var a = no(doc, 'a', null, par[0]);
       a.href = par[1];
       nav.appendChild(a);
     });
+    if (!reduzMovimento(doc.defaultView || root)) nav.appendChild(construirPararFolhas(doc));
     rodape.appendChild(nav);
     return rodape;
   }
@@ -145,8 +187,11 @@
     aviso.setAttribute('role', 'status');
     aviso.hidden = true;
     pagina.appendChild(aviso);
-    pagina.appendChild(construirHeroi(doc));
-    pagina.appendChild(construirExplorar(doc));
+    var heroi = construirHeroi(doc);
+    var secao = construirAtividade(doc);
+    heroi.appendChild(construirBancada(doc, secao));
+    pagina.appendChild(heroi);
+    pagina.appendChild(secao);
     pagina.appendChild(construirRodape(doc));
     return pagina;
   }
@@ -418,7 +463,7 @@
       partes.tela.classList.remove('ev2-ativo');
       partes.casca.classList.remove('ev2-ativo');
       [pagina, folha, veu].forEach(function (n) { if (n.parentNode) n.parentNode.removeChild(n); });
-      html.classList.remove('ev2-travado');
+      html.classList.remove('ev2-travado', 'folhas-paradas');
     }
 
     partes.tela.insertBefore(pagina, partes.tela.firstChild);
@@ -455,7 +500,7 @@
 
   if (typeof module !== 'undefined' && module.exports) {
     module.exports = {
-      FLAG_ATTR: FLAG_ATTR, abaPorTecla: abaPorTecla, armadilha: armadilha, abaDaHash: abaDaHash, LINKS: LINKS, EXPLORAR: EXPLORAR,
+      FLAG_ATTR: FLAG_ATTR, abaPorTecla: abaPorTecla, armadilha: armadilha, abaDaHash: abaDaHash, LINKS: LINKS, EXPLORAR: EXPLORAR, OBJETOS: OBJETOS,
     };
     return;
   }

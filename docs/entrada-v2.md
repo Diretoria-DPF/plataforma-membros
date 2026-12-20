@@ -4,11 +4,12 @@ Tela de abertura para quem ainda não entrou, atrás da flag `entrada_v2_enabled
 
 ## O que é
 
-- Tela enxuta (decisão do dono, 2026-12-20): logotipo, frase, o que é a LAIFT em uma linha, "Entrar" e "Criar conta".
-- Quatro atalhos: Conheça a LAIFT, Blog, Biblioteca e Processo seletivo. Vitrine, módulos, passos, eventos e publicações saíram daqui e ficam nas próprias páginas.
+- Bancada ilustrada (opção B, escolhida pelo dono em 2026-12-20): frase, o que é a LAIFT em uma linha, "Entrar", "Criar conta", "Conheça a LAIFT" e quatro objetos (Questões, Casos, Laboratório, Moléculas) sempre lado a lado.
+- Tocar em um objeto abre uma atividade curta logo abaixo, sem conta e sem rede (`entrada-atividades.js`). Arrastar reorganiza; "Organizar" mostra setas para quem não arrasta. A ordem fica só no aparelho (`laift-bancada-entrada`).
+- `bancada.js` é reutilizável: `LaiftBancada.criar(doc, { itens, chave, rotulo, aoEscolher })`. As artes são `icons/bancada-*.svg`.
 - As folhas decorativas passam por cima do verde: o fundo do herói fica em `::before` com `z-index: -2`, abaixo de `.leaf-field` (-1).
 - Folha com as abas Entrar e Criar conta (folha de baixo no celular, janela centralizada a partir de 768 px).
-- Rodapé: Termos, Privacidade e Créditos e licenças.
+- Rodapé: Blog, Biblioteca, Processo seletivo, Termos, Privacidade, Créditos e licenças e "Parar folhas".
 
 ## Como funciona por dentro
 

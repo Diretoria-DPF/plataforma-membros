@@ -5,8 +5,8 @@
  */
 /**
  * entrada-v2.e2e.js — Entrada v2 (flag entrada_v2_enabled; frontend/entrada-v2.js e entrada-v2.css).
- * Roda sobre o BUILD (frontend/dist/), sem login. Com a flag ligada, em 375x812 e 1280x800: herói, vitrine,
- * passos, seções com dado real, folha (abrir, fechar, Esc, foco preso, abas) e os MESMOS formulários do app
+ * Roda sobre o BUILD (frontend/dist/), sem login. Com a flag ligada, em 375x812 e 1280x800: herói, bancada
+ * (tocar, arrastar, organizar, ordem guardada), folha (abrir, fechar, Esc, foco preso, abas) e os MESMOS formulários do app
  * chegando aos mesmos handlers (apiLogin, apiRegister). Com a flag desligada: tela de login de sempre.
  * A flag é simulada pela resposta de apiGetFeatureFlags (a migração dela é de outro agente).
  */
@@ -63,24 +63,58 @@ async function verificarPagina(app, rotulo) {
     folhaOculta: document.getElementById('ev2-folha').hidden,
     formNaFolha: !!document.querySelector('#ev2-painel-entrar #form-login') && !!document.querySelector('#ev2-painel-criar #form-register'),
     links: Array.from(document.querySelectorAll('.ev2-rodape a')).map((a) => a.getAttribute('href')),
-    explorar: Array.from(document.querySelectorAll('.ev2-explorar__item')).map((a) => a.getAttribute('href')),
-    rotulos: Array.from(document.querySelectorAll('.ev2-btn--pri, .ev2-btn--sec')).map((b) => b.textContent.trim()),
+    explorar: Array.from(document.querySelectorAll('.ev2-heroi a')).map((a) => a.getAttribute('href')),
+    rotulos: Array.from(document.querySelectorAll('.ev2-heroi [data-ev2-abrir]')).map((b) => b.textContent.trim()),
   }));
   check(s.h1.length === 1 && /farmacologia/i.test(s.h1[0]), `${rotulo}: um único h1 visível com a promessa (${JSON.stringify(s.h1)})`);
   check(s.rotulos.join() === 'Entrar,Criar conta', `${rotulo}: só os botões "Entrar" e "Criar conta" (${s.rotulos.join()})`);
-  check(JSON.stringify(s.explorar) === JSON.stringify(['/liga', '/blog', '/biblioteca', '/processo-seletivo']), `${rotulo}: seção Explore com Liga, Blog, Biblioteca e Processo seletivo no corpo (${JSON.stringify(s.explorar)})`);
+  check(JSON.stringify(s.explorar) === JSON.stringify(['/liga']), `${rotulo}: "Conheça a LAIFT" no herói (${JSON.stringify(s.explorar)})`);
   check(s.legado === 0, `${rotulo}: cartões antigos de login e atalhos escondidos (${s.legado})`);
   check(s.folhaOculta, `${rotulo}: folha fechada ao abrir a página`);
   check(s.formNaFolha, `${rotulo}: #form-login e #form-register estão na folha (mesmos elementos do app)`);
-  check(['/termos', '/privacidade', '/licencas'].every((l) => s.links.includes(l)), `${rotulo}: links Termos, Privacidade e Licenças (${s.links.join(', ')})`);
+  check(['/blog', '/biblioteca', '/processo-seletivo', '/termos', '/privacidade', '/licencas'].every((l) => s.links.includes(l)), `${rotulo}: links Blog, Biblioteca, Processo seletivo, Termos, Privacidade e Licenças (${s.links.join(', ')})`);
   check(s.transborda <= 0, `${rotulo}: sem rolagem horizontal (${s.transborda} px)`);
   const pequenos = await page.evaluate(alvosPequenos, { seletor: '.ev2 button, .ev2 a', minimo: MIN_ALVO_PX });
   check(pequenos.length === 0, `${rotulo}: alvos de toque >= ${MIN_ALVO_PX} px (${JSON.stringify(pequenos)})`);
 }
 
+async function verificarBancada(app, rotulo) {
+  const { page } = app;
+  const ordem = () => page.evaluate(() => Array.from(document.querySelectorAll('.bancada-peca')).map((p) => p.dataset.id).join());
+  const objeto = () => page.getAttribute('.ev2-atividade', 'data-objeto');
+  check(await ordem() === 'questoes,casos,laboratorio,moleculas' && await objeto() === 'laboratorio', `${rotulo}: bancada na ordem original, com o Laboratório aberto`);
+  await page.fill('#atv-ph', '12');
+  check(/pH 12 · Básico/.test(await page.textContent('.atv-ph')), `${rotulo}: o controle de pH muda o indicador`);
+  await page.click('.bancada-peca--casos .bancada-objeto');
+  await page.click('.atv-opcoes button:has-text("Naloxona")');
+  check(/^Isso mesmo/.test(await page.textContent('.atv-resposta')), `${rotulo}: tocar no objeto abre o caso e a resposta é corrigida`);
+  await page.click('.bancada-peca--moleculas .bancada-objeto');
+  const sobra = await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth + Math.max(0, document.querySelector('.atv-molecula').getBoundingClientRect().right - window.innerWidth));
+  check(sobra <= 0, `${rotulo}: a molécula cabe na tela (${sobra})`);
+  await page.click('.bancada-peca--questoes .bancada-objeto');
+  const caixa = (id) => page.locator(`.bancada-peca--${id} .bancada-arte`).boundingBox();
+  const de = await caixa('questoes');
+  const para = await caixa('moleculas');
+  await page.mouse.move(de.x + de.width / 2, de.y + de.height / 2);
+  await page.mouse.down();
+  await page.mouse.move(para.x + para.width / 2 + 5, de.y + de.height / 2, { steps: 12 });
+  await page.mouse.up();
+  check(await ordem() === 'casos,laboratorio,moleculas,questoes', `${rotulo}: arrastar leva o objeto ao fim (${await ordem()})`);
+  await page.click('.bancada-organizar');
+  const pequenos = await page.evaluate(alvosPequenos, { seletor: '.bancada button', minimo: MIN_ALVO_PX });
+  check(pequenos.length === 0, `${rotulo}: setas de organizar >= ${MIN_ALVO_PX} px (${JSON.stringify(pequenos)})`);
+  await page.click('.bancada-peca--casos [data-passo="1"]');
+  check(await ordem() === 'laboratorio,casos,moleculas,questoes', `${rotulo}: as setas também reorganizam`);
+  await page.reload();
+  await page.waitForSelector('.bancada');
+  check(await ordem() === 'laboratorio,casos,moleculas,questoes', `${rotulo}: a ordem continua depois de recarregar`);
+  await page.click('.ev2-folhas');
+  check(await page.evaluate(() => Array.from(document.querySelectorAll('.leaf')).every((f) => !f.getClientRects().length)), `${rotulo}: "Parar folhas" tira as folhas de cena`);
+}
+
 async function verificarFolha(app, rotulo, celular) {
   const { page } = app;
-  await page.click('.ev2-btn--sec');
+  await page.click('.ev2-heroi [data-ev2-abrir=criar]');
   check(await folhaAberta(page), `${rotulo}: "Criar conta" abre a folha`);
   await page.waitForTimeout(450); // fim da animação de entrada
   const d = await page.evaluate(() => {
@@ -108,7 +142,7 @@ async function verificarFolha(app, rotulo, celular) {
   const foco = await page.evaluate(() => document.activeElement.textContent.trim());
   check(foco === 'Criar conta', `${rotulo}: Esc fecha e devolve o foco ao botão que abriu (${foco})`);
 
-  await page.click('.ev2-btn--pri');
+  await page.click('.ev2-heroi [data-ev2-abrir=entrar]');
   check(await folhaAberta(page), `${rotulo}: "Entrar" abre a folha`);
   const aba = await page.evaluate(() => document.getElementById('ev2-aba-entrar').getAttribute('aria-selected'));
   check(aba === 'true', `${rotulo}: abre na aba Entrar`);
@@ -129,10 +163,10 @@ async function verificarFolha(app, rotulo, celular) {
   await page.click('.ev2-veu', { position: { x: 5, y: 5 } });
   await aguardarFolhaFechada(page);
   check(!(await folhaAberta(page)), `${rotulo}: clique no fundo fecha a folha`);
-  await page.click('.ev2-btn--pri');
+  await page.click('.ev2-heroi [data-ev2-abrir=entrar]');
   await page.click('#ev2-folha .ev2-fechar');
   await aguardarFolhaFechada(page);
-  await page.click('.ev2-btn--pri');
+  await page.click('.ev2-heroi [data-ev2-abrir=entrar]');
   await page.click('#ev2-folha .ev2-agora-nao');
   await aguardarFolhaFechada(page);
   check(true, `${rotulo}: botões "Fechar" e "Agora não" fecham a folha`);
@@ -140,7 +174,7 @@ async function verificarFolha(app, rotulo, celular) {
 
 async function verificarLogin(app, rotulo) {
   const { page, calls } = app;
-  await page.click('.ev2-btn--pri');
+  await page.click('.ev2-heroi [data-ev2-abrir=entrar]');
   await page.fill('#login-email', 'ana@exemplo.com');
   await page.fill('#login-password', 'senha-de-teste-123');
   await page.click('#form-login button[type=submit]');
@@ -153,7 +187,7 @@ async function verificarLogin(app, rotulo) {
 
 async function verificarCadastro(app, rotulo) {
   const { page, calls } = app;
-  await page.click('.ev2-btn--sec');
+  await page.click('.ev2-heroi [data-ev2-abrir=criar]');
   await page.fill('#reg-name', 'Maria Teste');
   await page.fill('#reg-username', 'maria.teste');
   await page.fill('#reg-email', 'maria@exemplo.com');
@@ -172,7 +206,7 @@ async function verificarCadastro(app, rotulo) {
 
 async function verificarEsqueci(app, rotulo) {
   const { page } = app;
-  await page.click('.ev2-btn--pri');
+  await page.click('.ev2-heroi [data-ev2-abrir=entrar]');
   await page.click('#ev2-folha .auth-esqueci');
   await page.waitForSelector('#screen-forgot:not(.hidden)');
   await aguardarFolhaFechada(page);
@@ -191,6 +225,7 @@ async function cenarioLigado(cen) {
     await abrir(app, cen);
     await verificarPagina(app, rotulo);
     await app.page.screenshot({ path: path.join(SHOTS_DIR, `entrada-v2-${cen.esquema}-${cen.largura}x${cen.altura}.png`), fullPage: true });
+    await verificarBancada(app, rotulo);
     await verificarFolha(app, rotulo, cen.celular);
     await verificarEsqueci(app, rotulo);
     await app.page.reload();
@@ -216,7 +251,7 @@ async function cenarioReduzido() {
   const app = await startApp({ viewport: { width: 375, height: 812 }, workerHandlers: handlers({ flag: true }) });
   try {
     await abrir(app, { esquema: 'light', reduzido: true });
-    await app.page.click('.ev2-btn--pri');
+    await app.page.click('.ev2-heroi [data-ev2-abrir=entrar]');
     check(await folhaAberta(app.page), 'reduzido: a folha abre');
     await app.page.keyboard.press('Escape');
     const oculta = await app.page.evaluate(() => document.getElementById('ev2-folha').hidden);

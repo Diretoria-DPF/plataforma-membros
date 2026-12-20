@@ -49,7 +49,7 @@
     // Mentoria (ROL-04): tela Mentoria do menu Participação (flag mentoring_enabled); baixa só ao abrir a tela.
     mentoria: ['mentoring.js'],
     // Entrada v2 (flag entrada_v2_enabled): tela de abertura de quem não está logado; o CSS é injetado pelo próprio script.
-    entradaV2: ['entrada-v2.js'],
+    entradaV2: ['bancada.js', 'entrada-atividades.js', 'entrada-v2.js'],
     // Desempenho no Perfil (O8): cartão por competência, só neste aparelho; lê o mesmo armazenamento que a trilha do Laboratório alimenta.
     desempenho: ['modulos/laboratorio/js/lab-boletim.js', 'desempenho.js'],
     // Início v3: tela nova e navegação responsiva, só com a flag home_v2_enabled ligada (app.js).

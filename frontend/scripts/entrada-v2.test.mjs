@@ -16,6 +16,8 @@ const frontend = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..'
 const require = createRequire(import.meta.url);
 const read = (rel) => fs.readFileSync(path.join(frontend, rel), 'utf8');
 const V2 = require('../entrada-v2.js');
+const Bancada = require('../bancada.js');
+const Atividades = require('../entrada-atividades.js');
 const Lazy = require('../lazy-bundles.js');
 
 test('abaPorTecla: setas dão a volta, Home e End vão às pontas, outras teclas não movem', () => {
@@ -45,9 +47,12 @@ test('abaDaHash: #entrar e #inscricao abrem Entrar; #cadastro abre Criar conta',
   assert.equal(V2.abaDaHash(''), null);
 });
 
-test('conteúdo: tela enxuta, só entrar, criar conta, quatro atalhos e os links legais', () => {
+test('conteúdo: bancada com quatro objetos, cada um com arte e atividade, e os links do rodapé', () => {
   const js = read('entrada-v2.js');
-  assert.deepEqual(V2.EXPLORAR.map((e) => e.href), ['/liga', '/blog', '/biblioteca', '/processo-seletivo']);
+  assert.deepEqual(V2.OBJETOS.map((o) => o.id), ['questoes', 'casos', 'laboratorio', 'moleculas']);
+  V2.OBJETOS.forEach((o) => assert.ok(fs.existsSync(path.join(frontend, `icons/bancada-${o.id}.svg`)), `arte de ${o.id}`));
+  assert.match(js, /liga\.href = '\/liga'/);
+  assert.deepEqual(V2.EXPLORAR.map((e) => e[1]), ['/blog', '/biblioteca', '/processo-seletivo']);
   assert.deepEqual(V2.LINKS.map((l) => l[1]), ['/termos', '/privacidade', '/licencas']);
   assert.doesNotMatch(js, /gostinho|espiar|espie|certificado/i);
   assert.doesNotMatch(js, /apiListEvents|blog\/index\.json|\/demo#/, 'eventos, publicações e prévias ficam nas próprias páginas');
@@ -60,18 +65,43 @@ test('folhas decorativas passam por cima do verde: fundo abaixo de .leaf-field (
   assert.doesNotMatch(/\n\.ev2 \{[^}]*\}/.exec(css)[0], /z-index/);
 });
 
+test('bancada: ordem salva é saneada e a posição vem do centro do objeto arrastado', () => {
+  const ids = ['a', 'b', 'c'];
+  assert.deepEqual(Bancada.normalizarOrdem(['c', 'x', 'c', 'a'], ids), ['c', 'a', 'b'], 'tira desconhecido e repetido; completa o que falta');
+  assert.deepEqual(Bancada.normalizarOrdem(null, ids), ids);
+  assert.deepEqual(Bancada.normalizarOrdem('abc', ids), ids);
+  assert.equal(Bancada.posicaoPorCentro(10, [50, 150]), 0);
+  assert.equal(Bancada.posicaoPorCentro(100, [50, 150]), 1);
+  assert.equal(Bancada.posicaoPorCentro(200, [50, 150]), 2);
+});
+
+test('atividades: gabarito coerente com o banco do Simulador, pH e molécula íntegros', () => {
+  const q = Atividades.QUESTOES.questoes;
+  const banco = read('modulos/quiz/questions.js');
+  const linha = banco.split('\n').find((l) => l.includes('{ id: 1,'));
+  q.opcoes.forEach((o) => assert.ok(linha.includes(`"${o}"`), o));
+  assert.equal(Number(/correct: (\d)/.exec(linha)[1]), q.certa);
+  assert.equal(Atividades.QUESTOES.casos.opcoes[Atividades.QUESTOES.casos.certa], 'Naloxona');
+  assert.deepEqual([3, 7, 12].map(Atividades.tipoPh), ['Ácido', 'Neutro', 'Básico']);
+  assert.equal(Atividades.CORES_PH.length, 13);
+  const n = (e) => Atividades.ATOMOS.filter((a) => a[2] === e).length;
+  assert.deepEqual([n('C'), n('N'), n('O')], [8, 4, 2], 'cafeína: C8 N4 O2');
+  Atividades.LIGACOES.forEach(([a, b]) => assert.ok(a < 14 && b < 14));
+});
+
 test('CSP: sem innerHTML, insertAdjacentHTML, eval nem estilo inline no script', () => {
+  for (const f of ['bancada.js', 'entrada-atividades.js']) assert.doesNotMatch(read(f), /innerHTML|outerHTML|insertAdjacentHTML|document\.write|\beval\(|new Function|setAttribute\('style'/, f);
   const js = read('entrada-v2.js');
   assert.doesNotMatch(js, /innerHTML|outerHTML|insertAdjacentHTML|document\.write|\beval\(|new Function|setAttribute\('style'|\.style\./);
 });
 
 test('carga sob demanda: pacote entradaV2 fora do index.html e do precache; build publica js e css', () => {
-  assert.deepEqual(Lazy.BUNDLES.entradaV2, ['entrada-v2.js']);
+  assert.deepEqual(Lazy.BUNDLES.entradaV2, ['bancada.js', 'entrada-atividades.js', 'entrada-v2.js']);
   const html = read('index.html');
   assert.ok(!/entrada-v2/.test(html), 'index.html não carrega a Entrada v2 de imediato');
   assert.ok(!/entrada-v2/.test(read('sw.js')), 'o service worker não pré-cacheia a Entrada v2');
   const build = read('scripts/build.js');
-  assert.ok(build.includes("'entrada-v2.js'") && build.includes("'entrada-v2.css'"));
+  assert.ok(build.includes("'bancada.js', 'entrada-atividades.js', 'entrada-v2.js'") && build.includes("'entrada-v2.css'"));
 });
 
 test('app.js: só monta com a flag no <html> e sem sessão; senão devolve os formulários (reset)', () => {
