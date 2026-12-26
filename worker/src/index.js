@@ -26,6 +26,7 @@ import { statusOf, wantsRealStatus, STATUS_REQUEST_HEADER } from './httpStatus.j
 import { securityHeaders } from './securityHeaders.js';
 import { HARDENING_BODY_LIMITS, CLIENT_ERRORS } from './constants.js';
 import { isEnabled } from './services/featureFlagService.js';
+import * as SocialAuthService from './services/socialAuthService.js';
 import {
   SESSION_CREATING_ACTIONS, SESSION_ENDING_ACTIONS, cookieAllowedForOrigin, isMarker, readSessionCookie, resolveArgs,
   splitLoginResult, buildSetCookie, buildClearCookie,
@@ -33,6 +34,31 @@ import {
 
 const API_PATHS = new Set(['/', '/v1', '/v1/']);
 const HEALTH_PATH = '/health';
+// Volta do Google/Apple (login rápido, sql/063): form_post do provedor. Responde só com 303 para o endereço fixo do site.
+const OAUTH_CALLBACK_PATH = '/v1/oauth/callback';
+const OAUTH_FIELDS = ['state', 'id_token', 'error', 'user'];
+
+async function oauthCallbackResponse(request, env) {
+  const headers = { ...securityHeaders({ noStore: true }), 'Referrer-Policy': 'no-referrer' };
+  const raw = await readLimitedBody(request, HARDENING_BODY_LIMITS);
+  const params = new URLSearchParams(raw.tooLarge ? '' : raw.text);
+  const form = {};
+  OAUTH_FIELDS.forEach((k) => { const v = params.get(k); if (typeof v === 'string') form[k] = v.slice(0, 8192); });
+  const sql = createDb(env.DATABASE_URL);
+  const requestEnv = Object.assign({}, env, { clientIp: request.headers.get('CF-Connecting-IP') || '' });
+  let out;
+  try {
+    out = await SocialAuthService.callback(sql, requestEnv, form, newCorrelationId());
+  } catch (err) {
+    out = null;
+  }
+  if (!out || !out.location) {
+    return new Response('Não foi possível concluir o login. Volte ao site e tente de novo.', {
+      status: 400, headers: { ...headers, 'Content-Type': 'text/plain; charset=utf-8' },
+    });
+  }
+  return new Response(null, { status: 303, headers: { ...headers, Location: out.location } });
+}
 const TOO_LARGE = { success: false, message: 'Requisição grande demais.' };
 const COOKIE_FLAG = 'session_cookie_enabled';
 const SESSION_INVALID = { success: false, message: 'Sessão inválida ou expirada. Faça login novamente.' };
@@ -118,6 +144,8 @@ export default {
     if (request.method !== 'POST') {
       return jsonResponse({ success: false, message: 'Método não suportado.' }, request, env, 405);
     }
+
+    if (new URL(request.url).pathname === OAUTH_CALLBACK_PATH) return oauthCallbackResponse(request, env);
 
     // `/v1/` é o endereço versionado (worker/openapi.yaml); a raiz continua
     // valendo para o front-end já instalado/em cache. Qualquer outro caminho

@@ -89,6 +89,9 @@ import * as CourseService from './services/courseService.js';
 import * as AssessmentService from './services/assessmentService.js';
 import * as CertificateService from './services/certificateService.js';
 import * as EventPrereqService from './services/eventPrereqService.js';
+// Login rápido com Google e Apple e níveis de acesso do organograma (sql/063; flags desligadas)
+import * as SocialAuthService from './services/socialAuthService.js';
+import * as AccessTierService from './services/accessTierService.js';
 import { recordActivity } from './analytics/usage.js';
 import { statusForError, tagStatus } from './httpStatus.js';
 
@@ -143,6 +146,12 @@ export const API_REGISTRY = {
   apiConfirmPasswordReset: (sql, env, [token, newPassword]) => run(sql, (cid) => AuthService.confirmPasswordReset(sql, env, token, newPassword, cid)),
   // SEC-02: reenvio do link de confirmação (resposta uniforme; ver confirmationService.js).
   apiResendConfirmation: (sql, env, [input]) => run(sql, (cid) => AuthService.resendConfirmation(sql, env, asInput(input).email, cid)),
+  // Login rápido (Google e Apple por redirecionamento; sql/063, flag social_login_enabled). A volta do provedor chega em
+  // POST /v1/oauth/callback (index.js); a tela troca o ticket por apiSocialRedeem, que tem a mesma saída do apiLogin.
+  apiSocialConfig: (sql, env) => run(sql, () => SocialAuthService.config(sql, env)),
+  apiSocialStart: (sql, env, [input]) => run(sql, () => SocialAuthService.start(sql, env, asInput(input))),
+  apiSocialRedeem: (sql, env, [input]) => run(sql, (cid) => SocialAuthService.redeem(sql, env, asInput(input), '', cid)),
+  apiSocialSignup: (sql, env, [input]) => run(sql, (cid) => SocialAuthService.signup(sql, env, asInput(input), '', cid)),
 
   // ---- Verificação em duas etapas ----
   apiLoginMfa: (sql, env, [mfaToken, code]) => run(sql, (cid) => MfaService.completeLogin(sql, env, mfaToken, code, '', cid)),
@@ -153,6 +162,11 @@ export const API_REGISTRY = {
   apiMfaRegenerateRecoveryCodes: (sql, env, [sessionToken, input]) => runWithSession(sql, env, sessionToken, (identity, cid) => MfaService.regenerateRecoveryCodes(sql, env, identity, input || {}, cid)),
   apiMfaDisable: (sql, env, [sessionToken, input]) => runWithSession(sql, env, sessionToken, (identity, cid) => MfaService.disable(sql, env, identity, input || {}, cid)),
   apiAdminResetUserMfa: (sql, env, [sessionToken, targetProfileId, input]) => runWithSession(sql, env, sessionToken, (identity, cid) => MfaService.adminResetUserMfa(sql, env, identity, targetProfileId, input || {}, cid)),
+
+  // ---- Níveis de acesso do organograma (sql/063, flag access_tiers_enabled) ----
+  apiMyAccessTier: (sql, env, [sessionToken]) => runWithSession(sql, env, sessionToken, (identity) => AccessTierService.myAccessTier(sql, identity)),
+  apiTeamBelow: (sql, env, [sessionToken]) => runWithSession(sql, env, sessionToken, (identity) => AccessTierService.teamBelow(sql, identity)),
+  apiTeamMember: (sql, env, [sessionToken, targetProfileId]) => runWithSession(sql, env, sessionToken, (identity) => AccessTierService.teamMember(sql, identity, targetProfileId)),
 
   // ---- Sessão ----
   apiLogout: (sql, env, [sessionToken]) => run(sql, (cid) => AuthService.logout(sql, env, sessionToken, cid)),

@@ -13,12 +13,15 @@ import {
 } from '../src/roles/capabilities.js';
 
 const EXPECTED = {
-  gestor: ['events.manage', 'tasks.manage', 'attendance.manage', 'proposals.review', 'orgchart.edit', 'home.curate'],
+  gestor: ['events.manage', 'tasks.manage', 'attendance.manage', 'proposals.review', 'orgchart.edit', 'home.curate', 'team.view'],
   revisor_conteudo: ['content.review', 'sim.review'],
   moderador: ['reports.moderate', 'assistant.feedback.moderate'],
   curador: ['library.curate'],
   mentor: ['mentoring.offer'],
   secretaria: ['attendance.manage'],
+  // Níveis de acesso (sql/063): diretoria e gestão veem só quem está abaixo (team.view).
+  professor: ['team.view'],
+  supervisor: ['team.view', 'tasks.manage', 'proposals.review'],
 };
 const ADMIN_ONLY = ['users.manage', 'flags', 'mfa.reset', 'audit.read', 'metrics.read', 'roles.grant', 'kb.reindex', 'certificates.revoke'];
 
@@ -48,8 +51,8 @@ describe('capacidades — tabela', () => {
     expect(() => { 'use strict'; ROLE_CAPS.gestor.push('flags'); }).toThrow();
   });
 
-  test('cargos privilegiados (exigem MFA): gestor, revisor de conteúdo, moderador, curador e secretaria', () => {
-    expect([...PRIVILEGED_ROLES].sort()).toEqual(['curador', 'gestor', 'moderador', 'revisor_conteudo', 'secretaria']);
+  test('cargos privilegiados (exigem MFA): gestor, revisor de conteúdo, moderador, curador, secretaria, professor e supervisor', () => {
+    expect([...PRIVILEGED_ROLES].sort()).toEqual(['curador', 'gestor', 'moderador', 'professor', 'revisor_conteudo', 'secretaria', 'supervisor']);
   });
 });
 

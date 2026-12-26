@@ -118,6 +118,10 @@ export const LIMITS = {
   FEEDBACK_MIN: 3,
   FEEDBACK_MAX: 2000,
   SESSION_TTL_MINUTES: 30,
+  // Login rápido (sql/063): o nonce vive o bastante para a janela do Google/Apple; o passo de cadastro, um pouco mais.
+  OAUTH_NONCE_TTL_MINUTES: 10,
+  OAUTH_TICKET_TTL_MINUTES: 2,
+  OAUTH_PENDING_SIGNUP_TTL_MINUTES: 30,
   SESSION_ABSOLUTE_MAX_HOURS: 12,
   SESSION_TOUCH_MIN_INTERVAL_MINUTES: 5,
   EMAIL_TOKEN_TTL_HOURS: 48,
@@ -221,6 +225,9 @@ export const RATE_LIMITS = {
   // um script, que faz centenas, é barrado (e o teto global continua valendo).
   REGISTER_IP: { MAX_ATTEMPTS: 40, WINDOW_SECONDS: 3600 },
   RESET_REQUEST_IP: { MAX_ATTEMPTS: 40, WINDOW_SECONDS: 3600 },
+  // Login rápido com Google e Apple (socialAuthService.js, sql/063). Por IP, com a mesma folga do NAT de campus.
+  SOCIAL_START_IP: { MAX_ATTEMPTS: 60, WINDOW_SECONDS: 900 },
+  SOCIAL_LOGIN_IP: { MAX_ATTEMPTS: 30, WINDOW_SECONDS: 900 },
   // Verificação em duas etapas (mfaService.js).
   MFA_VERIFY: { MAX_ATTEMPTS: 10, WINDOW_SECONDS: 900 },
   MFA_VERIFY_IP: { MAX_ATTEMPTS: 30, WINDOW_SECONDS: 900 },

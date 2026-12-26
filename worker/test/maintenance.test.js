@@ -49,7 +49,7 @@ describe('maintenance.runMaintenance', () => {
       semanticCache: 0, aiAlerts: 0, assistantModeration: 0,
       assistantFeedbackAnonymize: 2, assistantFeedbackPurge: 1, assistantMessagesPurge: 0, assistantIncidentsPurge: 3,
       ragReindex: 0, liaResearchPurge: 0, agentTracesPurge: 0, unconfirmedProfilesPurge: 0, usageDailyPurge: 0, activityDaysPurge: 0,
-      selectionDraftsExpire: 0, selectionAnonymize: 0, selectionEventsPurge: 0,
+      selectionDraftsExpire: 0, selectionAnonymize: 0, selectionEventsPurge: 0, oauthLeftovers: 0,
     });
     expect(queryText(sql, 7)).toMatch(/DELETE FROM mfa_challenges/);
     expect(queryText(sql, 8)).toMatch(/DELETE FROM ai_semantic_cache/);
@@ -119,7 +119,7 @@ describe('maintenance.runMaintenance', () => {
       semanticCache: 0, aiAlerts: 0, assistantModeration: 0,
       assistantFeedbackAnonymize: 0, assistantFeedbackPurge: 0, assistantMessagesPurge: 0, assistantIncidentsPurge: 0,
       ragReindex: 0, liaResearchPurge: 0, agentTracesPurge: 0, unconfirmedProfilesPurge: 0, usageDailyPurge: 0, activityDaysPurge: 0,
-      selectionDraftsExpire: 0, selectionAnonymize: 0, selectionEventsPurge: 0,
+      selectionDraftsExpire: 0, selectionAnonymize: 0, selectionEventsPurge: 0, oauthLeftovers: 0,
     });
     expect(queryText(sql, 1)).toMatch(/error_logs/);
   });
@@ -174,8 +174,9 @@ describe('index.js — handler scheduled (Cron Trigger)', () => {
     // + 1 da purga dos rastros dos agentes (agentTracesPurge, sql/035)
     // + 2 das purgas de analytics (usageDailyPurge e activityDaysPurge, sql/040)
     // + 3 da retenção do processo seletivo (expirar rascunhos, anonimizar, apagar eventos)
-    // + 1 da purga dos erros do navegador (clientErrorsPurge, sql/045).
-    expect(sql).toHaveBeenCalledTimes(26);
+    // + 1 da purga dos erros do navegador (clientErrorsPurge, sql/045)
+    // + 1 da purga das sobras do login rápido (oauthLeftovers, sql/063).
+    expect(sql).toHaveBeenCalledTimes(27);
   });
 });
 

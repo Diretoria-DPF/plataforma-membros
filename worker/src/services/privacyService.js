@@ -124,6 +124,9 @@ function exportQueries(sql, id) {
     consents: () => sql`SELECT document_type, document_version, accepted_at FROM consents
       WHERE profile_id = ${id}::uuid ORDER BY accepted_at DESC LIMIT ${EXPORT_LIMIT}`,
     roles: () => sql`SELECT role, granted_at FROM member_roles WHERE profile_id = ${id}::uuid LIMIT ${EXPORT_LIMIT}`,
+    // Contas Google/Apple ligadas pelo login rápido (sql/063).
+    linkedAccounts: () => sql`SELECT provider, subject, email_at_link, created_at, last_login_at FROM auth_identities
+      WHERE profile_id = ${id}::uuid ORDER BY created_at LIMIT ${EXPORT_LIMIT}`,
     connections: () => sql`SELECT o.username, c.status, c.requested_via, c.created_at, c.responded_at, (c.requester_id = ${id}::uuid) AS sent
       FROM connections c JOIN profiles o ON o.id = CASE WHEN c.requester_id = ${id}::uuid THEN c.addressee_id ELSE c.requester_id END
       WHERE c.requester_id = ${id}::uuid OR c.addressee_id = ${id}::uuid ORDER BY c.created_at DESC LIMIT ${EXPORT_LIMIT}`,
@@ -255,6 +258,7 @@ export async function exportMyData(sql, identity, correlationId) {
     data: {
       profile: profileOut(profile),
       memberRoles: r.roles.map((x) => ({ role: x.role, grantedAt: iso(x.granted_at) })),
+      linkedAccounts: r.linkedAccounts.map((x) => ({ provider: x.provider, subject: x.subject, email: x.email_at_link || null, linkedAt: iso(x.created_at), lastLoginAt: iso(x.last_login_at) })),
       selection: r.selection.map((s) => ({
         status: s.status, step: s.step, receiptCode: s.receipt_code || null, startedAt: iso(s.started_at),
         submittedAt: iso(s.submitted_at), decidedAt: iso(s.decided_at), appealAt: iso(s.appeal_at), appealNote: s.appeal_note || null,

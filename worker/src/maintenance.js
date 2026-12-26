@@ -268,6 +268,12 @@ export async function runMaintenance(sql, correlationId, env) {
     selectionDraftsExpire: () => SelectionRetention.expireIdleDrafts(sql),
     selectionAnonymize: () => SelectionRetention.anonymizeOldApplications(sql),
     selectionEventsPurge: () => SelectionRetention.purgeOldEvents(sql),
+    // Login rápido (sql/063): nonces (10 min), tickets (2 min) e passos de cadastro (30 min) vencidos há mais de um dia.
+    oauthLeftovers: () => sql`
+      WITH n AS (DELETE FROM oauth_nonces WHERE expires_at < now() - interval '1 day' RETURNING 1),
+           t AS (DELETE FROM oauth_tickets WHERE expires_at < now() - interval '1 day' RETURNING 1),
+           p AS (DELETE FROM oauth_pending_signups WHERE expires_at < now() - interval '1 day' RETURNING 1)
+      SELECT 1 FROM n UNION ALL SELECT 1 FROM t UNION ALL SELECT 1 FROM p`,
     // Memória de estudo (banco separado): vazio sem DATABASE_URL_MEMORY/MEMORY_SUBJECT_KEY. Cada tarefa é isolada abaixo.
     ...memoryTasks(sql, env),
   };

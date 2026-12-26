@@ -100,7 +100,7 @@ describe('marcador e resposta de login', () => {
   });
 
   test('as ações que criam e encerram sessão são as conhecidas', () => {
-    expect(SESSION_CREATING_ACTIONS).toEqual(['apiLogin', 'apiLoginMfa']);
+    expect(SESSION_CREATING_ACTIONS).toEqual(['apiLogin', 'apiLoginMfa', 'apiSocialRedeem', 'apiSocialSignup']);
     expect(SESSION_ENDING_ACTIONS).toEqual(['apiLogout']);
   });
 });

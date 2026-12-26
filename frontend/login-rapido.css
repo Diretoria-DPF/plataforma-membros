@@ -1,0 +1,76 @@
+/*
+ * Plataforma de Membros LAIFT
+ * © 2026 Daniel Pires Francisco. Todos os direitos reservados.
+ * Licença proprietária: ver LICENSE na raiz do repositório.
+ */
+/* Login rápido (login-rapido.js, injetado sob demanda). Botões nas cores que o Google e a Apple pedem para
+   "Continuar com…" (claro: branco com borda; Apple: preto), em pílula, com toque mínimo de 44 px e foco visível
+   da LAIFT. O resto segue os tokens da marca (claro e escuro). */
+.login-rapido[hidden] { display: none !important; }
+.login-rapido { margin: 4px 0 18px; }
+
+.login-rapido__botoes {
+  display: grid;
+  gap: 10px;
+  max-width: 360px;
+  margin: 0 auto;
+}
+
+.login-rapido__botao {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  width: 100%;
+  min-height: 44px;
+  padding: 10px 18px;
+  border-radius: 999px;
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: 0.005em;
+  line-height: 1.2;
+  transition: background-color 120ms ease, box-shadow 120ms ease;
+}
+.login-rapido__botao:focus-visible { outline: 2px solid var(--primary); outline-offset: 3px; }
+.login-rapido__botao:disabled { opacity: 0.6; cursor: progress; }
+.login-rapido__logo { width: 18px; height: 18px; flex: none; }
+
+.login-rapido__botao--google {
+  background: #ffffff;
+  color: #1f1f1f;
+  border: 1px solid #747775;
+}
+.login-rapido__botao--google:hover:not(:disabled) { background: #f8f9fa; box-shadow: 0 1px 2px rgba(60, 64, 67, 0.2); }
+
+.login-rapido__botao--apple {
+  background: #000000;
+  color: #ffffff;
+  border: 1px solid #000000;
+}
+.login-rapido__botao--apple:hover:not(:disabled) { background: #1c1c1e; }
+
+/* Divisor "ou entre com e-mail": linha fina, texto discreto. */
+.login-rapido__ou {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 16px 0 0;
+  color: var(--muted);
+  font-size: 13px;
+  letter-spacing: 0.01em;
+}
+.login-rapido__ou::before,
+.login-rapido__ou::after { content: ''; flex: 1; height: 1px; background: var(--border); }
+
+.login-rapido__cadastro { display: grid; gap: 12px; }
+.login-rapido__titulo { margin: 0; font-size: 18px; color: var(--text); }
+.login-rapido__conta { margin: 0; font-size: 14px; overflow-wrap: anywhere; }
+
+@media (prefers-reduced-motion: no-preference) {
+  .login-rapido:not([hidden]),
+  .login-rapido__cadastro:not(.hidden) { animation: login-rapido-entra 180ms ease-out; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .login-rapido__botao { transition: none; }
+}
+@keyframes login-rapido-entra { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: none; } }

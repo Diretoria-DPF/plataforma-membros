@@ -48,6 +48,7 @@ const COBERTAS = {
   'agent_traces.profile_id': 'agentTraces',
   'member_memory_consent.profile_id': 'memoryConsent',
   'member_roles.profile_id': 'memberRoles',
+  'auth_identities.profile_id': 'linkedAccounts',
   'mentorships.mentor_id': 'mentorships',
   'mentorships.mentee_id': 'mentorships',
   'mentorships.requested_by': 'mentorships',

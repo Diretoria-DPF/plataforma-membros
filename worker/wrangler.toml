@@ -17,6 +17,8 @@ custom_domain = true
 # fora do repositório. Ver docs/DEPLOYMENT.md e docs/FASE_3_IA_CLINICA.md.
 [vars]
 APP_BASE_URL = "https://laift.com.br/"
+# Login rápido (sql/063): volta do Google/Apple. Os client IDs entram como segredos (docs/login-rapido-e-niveis.md).
+OAUTH_CALLBACK_URL = "https://api.laift.com.br/v1/oauth/callback"
 # localhost:4174 é o servidor de pré-visualização local (frontend/dev-server.js) —
 # mantido na lista só para permitir testar mudanças de front-end localmente
 # antes de publicar; não concede acesso a nada que o token de sessão já não
@@ -145,6 +147,7 @@ custom_domain = true
 
 [env.staging.vars]
 APP_BASE_URL = "https://staging.laift.com.br/"
+OAUTH_CALLBACK_URL = "https://staging-api.laift.com.br/v1/oauth/callback"
 ALLOWED_ORIGINS = "https://staging.laift.com.br,http://localhost:4174,http://localhost:4175"
 SESSION_COOKIE_SITE = "laift.com.br"
 MAIL_FROM_NAME = "Plataforma de Membros (homologação)"

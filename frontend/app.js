@@ -633,6 +633,7 @@
     });
     refreshUiFlags();
     mountEntradaV2();
+    mountLoginRapido();
     signalReady();
   }
 
@@ -653,6 +654,12 @@
     });
   }
 
+  // Login rápido (login-rapido.js, sob demanda): flag social_login_enabled ou volta do Google/Apple.
+  function mountLoginRapido() {
+    if (!/^#login-rapido/.test(location.hash) && (state.sessionToken || !document.documentElement.hasAttribute('data-flag-social-login-enabled'))) return;
+    withBundle('loginRapido', function () { if (window.LaiftLoginRapido) window.LaiftLoginRapido.mount(window.App, document); });
+  }
+
   // Flags públicas -> atributos data-flag-* no <html> (ux-v2.js; docs/FEATURE_FLAGS.md).
   // O CSS do visual v2 se condiciona a data-flag-ux-v2-enabled; sem a flag vale a UI anterior.
   // Memoizado por token: o login/logout pede de novo, a navegação entre telas não.
@@ -666,6 +673,7 @@
       if (res && res.success === true) {
         window.LaiftUx.applyAndRememberFlags(document.documentElement, res.flags, window.localStorage);
         mountEntradaV2(); // a flag chega depois do primeiro desenho da tela pública
+        mountLoginRapido();
         if (res.flags && res.flags.highlights_enabled === true && currentPanelId === 'panel-home' && state.sessionToken) mountHighlights(); // a flag chega depois do primeiro desenho da Início
         if (res.flags && res.flags.home_v2_enabled === true) enableHomeV2(); // Início v3 e navegação responsiva
         if (res.flags && res.flags.library_v2_enabled === true && currentPanelId === 'panel-library') mountLibraryV2(); // a flag chega depois da abertura da Biblioteca

@@ -17,7 +17,7 @@
 export const COOKIE_NAME = '__Host-pm_session';
 export const COOKIE_MARKER = 'cookie';
 export const COOKIE_MAX_AGE_SECONDS = 24 * 60 * 60;
-export const SESSION_CREATING_ACTIONS = Object.freeze(['apiLogin', 'apiLoginMfa']);
+export const SESSION_CREATING_ACTIONS = Object.freeze(['apiLogin', 'apiLoginMfa', 'apiSocialRedeem', 'apiSocialSignup']);
 export const SESSION_ENDING_ACTIONS = Object.freeze(['apiLogout']);
 
 const TOKEN_RE = /^[A-Za-z0-9._~-]{16,200}$/;

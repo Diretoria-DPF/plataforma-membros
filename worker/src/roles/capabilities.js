@@ -19,12 +19,16 @@
 const freezeList = (list) => Object.freeze(list.slice());
 
 export const ROLE_CAPS = Object.freeze({
-  gestor: freezeList(['events.manage', 'tasks.manage', 'attendance.manage', 'proposals.review', 'orgchart.edit', 'home.curate']),
+  gestor: freezeList(['events.manage', 'tasks.manage', 'attendance.manage', 'proposals.review', 'orgchart.edit', 'home.curate', 'team.view']),
   revisor_conteudo: freezeList(['content.review', 'sim.review']),
   moderador: freezeList(['reports.moderate', 'assistant.feedback.moderate']),
   curador: freezeList(['library.curate']),
   mentor: freezeList(['mentoring.offer']),
   secretaria: freezeList(['attendance.manage']),
+  // Níveis de acesso (sql/063; accessTiers.js). professor = diretoria (professores e mentores da diretoria);
+  // supervisor = gestão e supervisão do fluxo. team.view: ver quem está ABAIXO do próprio nível (laift_can_view_profile).
+  professor: freezeList(['team.view']),
+  supervisor: freezeList(['team.view', 'tasks.manage', 'proposals.review']),
 });
 
 /**
@@ -39,6 +43,8 @@ export const ROLE_CATALOG = Object.freeze({
   curador: Object.freeze({ label: 'Curador', description: 'Cuida do acervo da Biblioteca.' }),
   mentor: Object.freeze({ label: 'Mentor', description: 'Oferece mentoria a outros membros.' }),
   secretaria: Object.freeze({ label: 'Secretaria', description: 'Controla a portaria: lê a presença nos eventos e emite crachás. Nada além disso.' }),
+  professor: Object.freeze({ label: 'Diretoria: professor ou mentor', description: 'Nível diretoria. Acompanha os membros abaixo do seu nível. Para dar mentoria, some o cargo Mentor.' }),
+  supervisor: Object.freeze({ label: 'Gestão: supervisor', description: 'Nível gestão. Supervisiona o fluxo de tarefas e propostas e acompanha quem está abaixo do seu nível.' }),
 });
 
 /** Nomes dos cargos (o CHECK de member_roles na 038 aceita exatamente estes). */
@@ -54,7 +60,7 @@ export const CAPABILITIES = freezeList([
 ]);
 
 /** Cargos que dão poder sobre o conteúdo ou sobre outras pessoas: exigem verificação em duas etapas. */
-export const PRIVILEGED_ROLES = freezeList(['gestor', 'revisor_conteudo', 'moderador', 'curador', 'secretaria']);
+export const PRIVILEGED_ROLES = freezeList(['gestor', 'revisor_conteudo', 'moderador', 'curador', 'secretaria', 'professor', 'supervisor']);
 
 const BASE_ADMIN = 'admin';
 const BASE_MEMBER = 'member';

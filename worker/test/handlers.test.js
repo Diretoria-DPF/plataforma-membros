@@ -116,6 +116,8 @@ describe('handlers.js — API_REGISTRY (allowlist)', () => {
     expected.push('apiLearnCourseList', 'apiLearnCourseGet', 'apiLearnCourseLesson', 'apiLearnCourseMarkLesson', 'apiLearnCourseExamStart',
       'apiLearnCourseExamSubmit', 'apiLearnCertificateIssue', 'apiLearnCertificateListMine', 'apiLearnEventPrereqStatus', 'apiAdminLearnCourseList',
       'apiAdminLearnCourseSetStatus', 'apiAdminLearnCertificateRevoke', 'apiAdminLearnEventSetRequirements', 'apiAdminLearnEventWaive', 'apiCertificateVerify');
+    // Login rápido com Google e Apple e níveis de acesso do organograma (sql/063)
+    expected.push('apiSocialConfig', 'apiSocialStart', 'apiSocialRedeem', 'apiSocialSignup', 'apiMyAccessTier', 'apiTeamBelow', 'apiTeamMember');
     expect(Object.keys(API_REGISTRY).sort()).toEqual(expected.sort());
   });
 
