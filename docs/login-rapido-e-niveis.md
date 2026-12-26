@@ -1,16 +1,20 @@
-# Login rápido (Google e Apple) e níveis de acesso
+# Login rápido (Google) e níveis de acesso
 
 Ramo `feat/login-rapido-niveis-acesso`. Nada está no ar: as duas flags nascem **desligadas**
 (`social_login_enabled` e `access_tiers_enabled`) e só o admin liga, depois da publicação.
 
+**Decisão de 26/12/2026:** agora só o que é rápido e grátis. Fica o **Google**. A **Apple** está desligada
+(`APPLE_LOGIN_ENABLED = "false"` em `worker/wrangler.toml`), porque exige um programa pago; o código e os testes
+dela continuam prontos para quando houver orçamento.
+
 ## O que muda para quem usa
 
-- **Tela de entrada:** dois botões acima do e-mail e senha: "Continuar com o Google" e "Continuar com a Apple".
-  Quem toca vai à página do Google ou da Apple e volta já dentro da plataforma.
-- **Primeira vez com Google/Apple:** um passo curto (nome, nome de usuário, telefone e aceite dos Termos e da
+- **Tela de entrada:** o botão "Continuar com o Google" acima do e-mail e senha. Quem toca escolhe a conta Google
+  e volta já dentro da plataforma.
+- **Primeira vez com o Google:** um passo curto (nome, nome de usuário, telefone e aceite dos Termos e da
   Privacidade). A pessoa entra como **visitante**, igual ao cadastro por e-mail; virar membro continua sendo decisão
   da administração.
-- **Quem já tem cadastro confirmado** com o mesmo e-mail: a conta Google/Apple é ligada ao cadastro que já existe.
+- **Quem já tem cadastro confirmado** com o mesmo e-mail: a conta Google é ligada ao cadastro que já existe.
 - **Cadastro próprio por e-mail e senha:** continua igual.
 - **Quem tem verificação em duas etapas** continua precisando do código, também no login rápido.
 
@@ -33,61 +37,49 @@ Ramo `feat/login-rapido-niveis-acesso`. Nada está no ar: as duas flags nascem *
 - O cargo **Mentor** de antes continua igual (mentoria entre membros, nível 1). Para um professor também dar
   mentoria, o admin soma os dois cargos.
 
-## O que só você pode fazer
+## O que só você pode fazer: criar o ID do Google (grátis, uns 10 minutos)
 
-Nenhuma chave vai no chat nem em arquivo do repositório. Tudo entra como segredo do Worker.
+O ID do cliente não é senha, mas mesmo assim ele vai como segredo do servidor. Nada disso vai no chat nem em
+arquivo do repositório.
 
-### 1. Google (gratuito)
+1. Entre em https://console.cloud.google.com com a conta Google da LAIFT.
+2. No topo, crie um projeto chamado **LAIFT Plataforma** (ou escolha um que já exista).
+3. No menu, abra **Google Auth Platform** (em algumas contas aparece como **APIs e serviços > Tela de consentimento
+   OAuth**) e toque em **Começar**:
+   - Nome do app: **LAIFT**
+   - E-mail de suporte: o e-mail da liga
+   - Público-alvo: **Externo**
+   - Contato do desenvolvedor: o seu e-mail
+4. Em **Público-alvo**, deixe o app **Em teste** e, em **Usuários de teste**, adicione os e-mails de quem vai
+   testar primeiro (até 100 pessoas). Em teste, só essas pessoas conseguem entrar com o Google.
+5. Em **Branding**, preencha o domínio `laift.com.br`, os Termos (`https://laift.com.br/termos`) e a Privacidade
+   (`https://laift.com.br/privacidade`). Use só os acessos básicos: `openid`, `email` e `profile`.
+6. Em **Clientes**, toque em **Criar cliente**:
+   - Tipo: **Aplicativo da Web**
+   - Nome: **LAIFT Web**
+   - **URIs de redirecionamento autorizados** (copie exatamente):
+     - `https://api.laift.com.br/v1/oauth/callback`
+     - `https://staging-api.laift.com.br/v1/oauth/callback`
+   - Toque em **Criar**.
+7. Aparece o **ID do cliente** (termina em `.apps.googleusercontent.com`). Copie só ele. A **chave secreta do
+   cliente** não é usada aqui; não precisa copiar nem guardar.
+8. Coloque o ID como segredo do servidor. Na pasta `worker` do projeto, com o Wrangler logado na conta Cloudflare
+   da LAIFT:
 
-1. Abra o Google Cloud Console com a conta da LAIFT e crie (ou escolha) um projeto.
-2. Em **APIs e serviços > Tela de consentimento OAuth**: tipo **Externo**, nome "LAIFT", e-mail de suporte,
-   domínio `laift.com.br`, links dos Termos (`https://laift.com.br/termos`) e da Privacidade
-   (`https://laift.com.br/privacidade`). Escopos: só `openid`, `email` e `profile`. Publique a tela
-   ("Em produção").
-3. Em **Credenciais > Criar credenciais > ID do cliente OAuth > Aplicativo da Web**, em
-   **URIs de redirecionamento autorizados**, coloque:
-   - `https://api.laift.com.br/v1/oauth/callback`
-   - `https://staging-api.laift.com.br/v1/oauth/callback` (homologação)
-4. Copie só o **ID do cliente** (termina em `.apps.googleusercontent.com`). A chave secreta do cliente **não** é
-   usada; não precisa copiar.
+   ```
+   npx wrangler secret put GOOGLE_CLIENT_ID
+   ```
 
-### 2. Apple (pago: a decisão e a compra são suas)
+   O comando pede o valor no terminal: cole o ID ali e confirme. Para homologação, repita com `--env staging`.
+9. Quando quiser abrir para todos os membros: em **Público-alvo**, toque em **Publicar app** ("Em produção"). Com só
+   os acessos básicos, o Google não cobra nada e normalmente não pede verificação.
 
-O "Iniciar sessão com a Apple" exige o **Apple Developer Program**, que é pago por ano. Sem ele, o botão da Apple
-simplesmente não aparece; o do Google funciona sozinho.
+### Logotipo oficial
 
-1. Em **Certificates, Identifiers & Profiles > Identifiers**: crie um **App ID** com "Sign in with Apple" ligado.
-2. Crie um **Services ID** (por exemplo `br.com.laift.web`) e, em "Sign in with Apple > Configure":
-   - Domínios: `laift.com.br` e `api.laift.com.br`
-   - Return URLs: `https://api.laift.com.br/v1/oauth/callback` (e a de homologação, se for testar lá)
-3. O **Services ID** é o identificador que o Worker usa. Nenhuma chave `.p8` é necessária.
-4. Quem esconde o e-mail recebe um endereço `@privaterelay.appleid.com`. Para os e-mails da plataforma chegarem a
-   essas pessoas, registre o domínio de envio em **Sign in with Apple for Email Communication**
-   (`laift.com.br` e o remetente `nao-responda@laift.com.br`).
+Baixe o "G" oficial nas diretrizes de marca do Google Identity e salve em `frontend/icons/login/google.svg`. Sem o
+arquivo, o botão aparece só com o texto.
 
-### 3. Onde colar (segredos do Worker)
-
-Na pasta `worker`, com o Wrangler logado na conta Cloudflare da LAIFT:
-
-```
-npx wrangler secret put GOOGLE_CLIENT_ID
-npx wrangler secret put APPLE_SERVICE_ID
-```
-
-Cada comando pede o valor no terminal; ele fica guardado na Cloudflare, fora do código. Para homologação, os mesmos
-comandos com `--env staging`. O endereço de volta (`OAUTH_CALLBACK_URL`) já está em `worker/wrangler.toml`.
-
-### 4. Logotipos oficiais
-
-Os botões seguem as cores pedidas pelo Google e pela Apple, mas os logotipos precisam vir dos kits oficiais
-(diretrizes de marca do Google Identity e recursos de design do "Sign in with Apple"). Salve:
-
-- `frontend/icons/login/google.svg` (o "G" colorido)
-- `frontend/icons/login/apple-branco.svg` (a maçã branca, para o botão preto)
-
-Sem os arquivos, os botões aparecem só com o texto.
-
-### 5. Publicar (depois do seu sim)
+### Publicar (depois do seu sim)
 
 1. Revisar e juntar o ramo ao `main`.
 2. Aplicar a migração `sql/063_login_rapido_e_niveis.sql` no Neon (é aditiva; reversão em `sql/down/`).
@@ -95,6 +87,18 @@ Sem os arquivos, os botões aparecem só com o texto.
    como nos ramos `chore/cache-*`.
 4. No painel de administração, em **Flags**: ligar `social_login_enabled` e, quando os cargos estiverem dados,
    `access_tiers_enabled`.
+
+## Para depois: Apple
+
+Fica pronto no código, desligado. Quando houver orçamento para o **Apple Developer Program** (pago por ano):
+
+1. Em **Certificates, Identifiers & Profiles**: um **App ID** com "Sign in with Apple" e um **Services ID**
+   (por exemplo `br.com.laift.web`), com domínios `laift.com.br` e `api.laift.com.br` e Return URL
+   `https://api.laift.com.br/v1/oauth/callback`. Nenhuma chave `.p8` é necessária.
+2. Registrar `laift.com.br` e `nao-responda@laift.com.br` em **Sign in with Apple for Email Communication**, para
+   os e-mails chegarem a quem esconde o e-mail.
+3. `npx wrangler secret put APPLE_SERVICE_ID`, trocar `APPLE_LOGIN_ENABLED` para `"true"` em `worker/wrangler.toml`
+   e salvar o logotipo em `frontend/icons/login/apple-branco.svg`.
 
 ## Como foi testado
 
@@ -104,7 +108,8 @@ Sem os arquivos, os botões aparecem só com o texto.
   - `test/socialAuthFlow.test.js`: o caminho inteiro pelo roteador do Worker, com Postgres real em memória: ida,
     volta por `POST /v1/oauth/callback`, troca do ticket, cadastro curto, ligação com cadastro existente, conta
     banida, verificação em duas etapas, uso único do state, do nonce e do ticket, e o ticket preso ao navegador que
-    começou (um ticket roubado não serve em outro navegador).
+    começou (um ticket roubado não serve em outro navegador). A Apple desligada não aparece, não começa e não
+    entra, mesmo com o Services ID configurado.
   - `test/accessTiers.test.js`: o nível de cada pessoa, a regra do banco igual à do Worker para todas as combinações,
     e cada nível vendo só quem está abaixo.
 - `frontend`: `node --test scripts/*.test.mjs`. O botão não muda a CSP do site nem carrega script de terceiros; o

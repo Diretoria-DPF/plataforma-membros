@@ -111,6 +111,7 @@ beforeEach(async () => {
     OAUTH_CALLBACK_URL: CALLBACK,
     GOOGLE_CLIENT_ID: GOOGLE_CLIENT,
     APPLE_SERVICE_ID: APPLE_CLIENT,
+    APPLE_LOGIN_ENABLED: 'true', // nos testes a Apple fica ligada para provar o caminho; em produção nasce desligada
     clientIp: '198.51.100.' + ipSeq,
     fetchImpl: jwksFetch({ [PROVIDERS.google.jwksUrl]: [google.jwk], [PROVIDERS.apple.jwksUrl]: [apple.jwk] }),
   });
@@ -138,6 +139,21 @@ describe('flag social_login_enabled e configuração', () => {
     expect(await call('apiSocialStart', { provider: 'apple', browserKey: KEY })).toMatchObject({ success: false, message: 'Forma de login indisponível.' });
     env.OAUTH_CALLBACK_URL = 'http://inseguro.example/cb'; // sem https: nada aparece
     expect((await call('apiSocialConfig')).enabled).toBe(false);
+  });
+
+  test('Apple desligada por padrão: sem APPLE_LOGIN_ENABLED="true" o botão some e o começo recusa, mesmo com o Services ID', async () => {
+    delete env.APPLE_LOGIN_ENABLED;
+    expect((await call('apiSocialConfig')).providers.map((p) => p.provider)).toEqual(['google']);
+    expect(await call('apiSocialStart', { provider: 'apple', browserKey: KEY })).toMatchObject({ success: false, message: 'Forma de login indisponível.' });
+    env.APPLE_LOGIN_ENABLED = 'false';
+    expect((await call('apiSocialConfig')).providers.map((p) => p.provider)).toEqual(['google']);
+    // A volta de uma tentativa da Apple começada antes de desligar também não vira login.
+    env.APPLE_LOGIN_ENABLED = 'true';
+    const a = new URL((await call('apiSocialStart', { provider: 'apple', browserKey: KEY })).authorizeUrl);
+    delete env.APPLE_LOGIN_ENABLED;
+    const token = await signToken(apple, { ...appleClaims({ sub: 'apple-desligada' }), nonce: a.searchParams.get('nonce') });
+    expect(fragmentOf(await postCallback({ state: a.searchParams.get('state'), id_token: token })).get('login-rapido-erro')).toBe('indisponivel');
+    expect((await one("SELECT count(*)::int AS n FROM oauth_tickets WHERE subject = 'apple-desligada'")).n).toBe(0);
   });
 
   test('o endereço de autorização é do provedor, com form_post, o callback fixo e nonce/state que só o banco conhece em hash', async () => {

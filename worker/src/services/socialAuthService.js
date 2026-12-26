@@ -62,9 +62,15 @@ function httpsUrl(value) {
   }
 }
 
+// A Apple exige o programa pago de desenvolvedor: por decisão do Daniel (26/12), fica DESLIGADA até ele ligar de
+// propósito (APPLE_LOGIN_ENABLED = "true"), mesmo que alguém configure o APPLE_SERVICE_ID. O código fica pronto.
+function providerSwitchedOn(env, p) {
+  return p !== 'apple' || String((env && env.APPLE_LOGIN_ENABLED) || '').trim().toLowerCase() === 'true';
+}
+
 function configuredProviders(env) {
   if (!httpsUrl(env && env.OAUTH_CALLBACK_URL) || !httpsUrl(env && env.APP_BASE_URL)) return [];
-  return Object.keys(PROVIDERS).filter((p) => audiencesFor(env, p).length > 0);
+  return Object.keys(PROVIDERS).filter((p) => providerSwitchedOn(env, p) && audiencesFor(env, p).length > 0);
 }
 
 async function assertEnabled(sql) {
@@ -164,6 +170,11 @@ export async function callback(sql, env, form, correlationId) {
       UPDATE oauth_nonces SET used_at = now() WHERE nonce_hash = ${row.nonce_hash} AND used_at IS NULL RETURNING provider
     `;
 
+    if (!configuredProviders(env).includes(row.provider)) {
+      await consume(); // provedor desligado depois que a tentativa começou
+      return fail('indisponivel');
+    }
+
     if (f.error || !f.id_token) {
       await consume();
       const cancelled = f.error === 'access_denied' || f.error === 'user_cancelled_authorize';
@@ -253,6 +264,7 @@ export async function redeem(sql, env, input, userAgent, correlationId) {
   }
   const t = rows[0];
   const provider = t.provider;
+  if (!configuredProviders(env).includes(provider)) throw E.ForbiddenError('Forma de login indisponível.');
   const claims = { subject: t.subject, email: t.email, emailVerified: t.email_verified === true, name: t.suggested_name };
 
   const linked = await sql`
