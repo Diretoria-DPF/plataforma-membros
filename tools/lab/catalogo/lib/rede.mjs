@@ -104,7 +104,8 @@ export async function buscar(url, { tipo = 'json', cache, metodo = 'GET', corpo,
         erro = new Error(`HTTP ${r.status} em ${url}`);
         const ocupado = r.status === 503 || r.status === 429;
         const ms = ocupado ? Math.min(300000, 30000 * 2 ** t) : 2000 * 2 ** t;
-        if (ocupado) console.log(`  ${host} ocupado (${r.headers.get('x-throttling-control') || r.status}); esperando ${ms / 1000} s`);
+        const motivo = ocupado ? ` ocupado (${r.headers.get('x-throttling-control') || r.status})` : `: HTTP ${r.status}`;
+        console.log(`  ${host}${motivo}; esperando ${ms / 1000} s (tentativa ${t + 1}/${tentativas})`);
         // Atrasa todo o host, não só esta chamada: as outras em paralelo também param.
         ultimo.set(host, Date.now() + ms);
         await esperar(ms);
@@ -122,6 +123,7 @@ export async function buscar(url, { tipo = 'json', cache, metodo = 'GET', corpo,
     } catch (e) {
       erro = e;
       if (/HTTP 4\d\d/.test(e.message)) throw e;
+      console.log(`  ${host}: ${e.message} (tentativa ${t + 1}/${tentativas})`);
       await esperar(1500 * 2 ** t);
     }
   }
