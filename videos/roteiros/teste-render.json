@@ -1,0 +1,40 @@
+{
+  "slug": "teste-render",
+  "status": "aprovado",
+  "tema": "laift",
+  "origem": "teste automático do gerador (não publicar)",
+  "voz_do_video": [
+    "kokoro-dora",
+    "voxcpm-feminina"
+  ],
+  "selo": "TESTE LAIFT",
+  "rodape": "Teste do gerador · não publicar",
+  "laco": false,
+  "cenas": [
+    {
+      "visual": "captura",
+      "titulo": "Cena de captura",
+      "destaques": [
+        "Moldura de celular"
+      ],
+      "fala": "Este é um teste da cena de captura de tela do gerador.",
+      "legenda": [
+        "Este é um teste da cena",
+        "de captura de tela do gerador."
+      ],
+      "imagem": "teste-captura.png"
+    },
+    {
+      "visual": "marca",
+      "titulo": "Nome da Liga",
+      "destaques": [
+        "Tema LAIFT"
+      ],
+      "fala": "Veja como a voz fala o nome da {nome}.",
+      "legenda": [
+        "Veja como a voz fala o nome da LAIFT."
+      ]
+    }
+  ],
+  "publicacao": "Teste interno.\n\nNarração gerada por inteligência artificial."
+}

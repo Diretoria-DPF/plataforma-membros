@@ -1,0 +1,60 @@
+{
+  "voz_do_video": [
+    "kokoro-dora",
+    "voxcpm-feminina"
+  ],
+  "rodape": "Ferramenta de ensino · conteúdo educativo",
+  "selo": "ATLAS LAIFT",
+  "laco": false,
+  "tema": "laift",
+  "status": "rascunho",
+  "depende_de": [
+    "atlas-publicado",
+    "ok-do-dono",
+    "capturas-de-tela"
+  ],
+  "slug": "atlas-v2-do-corpo-ao-neuronio",
+  "origem": "V2",
+  "cenas": [
+    {
+      "visual": "captura",
+      "titulo": "Um zoom, quatro escalas",
+      "destaques": [
+        "Corpo → nervo → neurônio → sinapse"
+      ],
+      "fala": "Zoom. Do corpo inteiro até dentro de um neurônio.",
+      "legenda": [
+        "Zoom.",
+        "Do corpo inteiro até dentro de um neurônio."
+      ],
+      "imagem": "atlas-v2-01-zoom.png"
+    },
+    {
+      "visual": "captura",
+      "titulo": "Macro e micro",
+      "destaques": [
+        "Sem trocar de app"
+      ],
+      "fala": "A {nome} liga a anatomia à célula: você vê onde o nervo está e como ele conversa na sinapse.",
+      "legenda": [
+        "A LAIFT liga a anatomia à célula:",
+        "você vê onde o nervo está",
+        "e como ele conversa na sinapse."
+      ],
+      "imagem": "atlas-v2-02-sinapse.png"
+    },
+    {
+      "visual": "marca",
+      "titulo": "Farmacologia em 3D",
+      "destaques": [
+        "Onde o fármaco age"
+      ],
+      "fala": "Para entender farmacologia: veja onde o fármaco age. Explore no Atlas da {nome}.",
+      "legenda": [
+        "Para entender farmacologia:",
+        "veja onde o fármaco age."
+      ]
+    }
+  ],
+  "publicacao": "Do corpo ao neurônio num zoom só: Atlas da LAIFT.\n\nFerramenta de ensino; conferir a cena da sinapse com docente antes de postar.\n\nNarração gerada por inteligência artificial.\n\n#LAIFT #Anatomia #Farmacologia #Atlas3D"
+}
